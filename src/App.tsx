@@ -15,6 +15,7 @@ import {
   RefreshCw,
   RotateCcw,
   Upload,
+  User,
   X,
 } from 'lucide-react';
 import {
@@ -23,6 +24,7 @@ import {
   triggerPdfReindex,
 } from './api/aiClient';
 import { AiAnalyticsView } from './components/AiAnalyticsView';
+import { AuthModal } from './components/AuthModal';
 import { DashboardView } from './components/DashboardView';
 import { ErrorNotebookView } from './components/ErrorNotebookView';
 import { FlashcardsView } from './components/FlashcardsView';
@@ -33,6 +35,7 @@ import {
   TestEngineView,
 } from './components/TestEngineView';
 import { portalData } from './data/dataLoader';
+import { useAuth } from './state/useAuth';
 import { useStudyStore } from './state/useStudyStore';
 import type {
   ActiveQuizConfig,
@@ -45,8 +48,14 @@ import type {
 type TabId = 'dashboard' | 'lessons' | 'tests' | 'errors' | 'flashcards' | 'ai-analysis';
 
 export default function App() {
+  const auth = useAuth();
+  const [showAuthModal, setShowAuthModal] = useState<boolean>(false);
+
   const {
     state,
+    syncStatus,
+    lastSyncedAt,
+    pushLocalToCloud,
     recordAnswer,
     toggleUnsure,
     recordSession,
@@ -58,7 +67,7 @@ export default function App() {
     resetProgress,
     exportProgress,
     importProgress,
-  } = useStudyStore();
+  } = useStudyStore(auth.user?.id ?? null);
 
   const [activeTab, setActiveTab] = useState<TabId>('dashboard');
   const [testSubTab, setTestSubTab] = useState<EngineSubTab>('bank');
@@ -327,22 +336,41 @@ export default function App() {
             })}
           </nav>
 
-          <button
-            onClick={() => {
-              setModalFeedback(null);
-              refreshHealth();
-              setShowDataModal(true);
-            }}
-            className="inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 rounded-lg border border-slate-200 px-3 py-2 text-xs font-semibold text-slate-700 hover:border-[#1E3A5F]/40 hover:text-[#1E3A5F] cursor-pointer"
-          >
-            <span
-              className={`h-2 w-2 rounded-full ${
-                aiHealth?.aiConfigured ? 'bg-emerald-500' : 'bg-amber-500'
+          <div className="flex items-center gap-1.5 shrink-0">
+            <button
+              onClick={() => setShowAuthModal(true)}
+              className={`inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 rounded-lg border px-2.5 sm:px-3 py-2 text-xs font-semibold transition cursor-pointer ${
+                auth.user
+                  ? 'border-[#1E3A5F]/25 bg-[#EEF2F7] text-[#1E3A5F]'
+                  : 'border-[#E8D595] bg-[#FBF6E6] text-[#7D610C] hover:bg-[#F3DE9A]/50'
               }`}
-            />
-            <Database className="h-3.5 w-3.5 text-[#C9A227]" />
-            <span>{aiHealth?.aiConfigured ? 'AI Canlı' : 'AI & Hafıza'}</span>
-          </button>
+              title={auth.user ? `Hesabım: ${auth.displayName}` : 'Giriş Yap / Kayıt Ol'}
+            >
+              <User className="h-3.5 w-3.5 shrink-0" />
+              <span className="max-w-[84px] truncate">
+                {auth.user ? auth.displayName.split(' ')[0] : 'Giriş Yap'}
+              </span>
+            </button>
+
+            <button
+              onClick={() => {
+                setModalFeedback(null);
+                refreshHealth();
+                setShowDataModal(true);
+              }}
+              className="inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 rounded-lg border border-slate-200 px-2.5 sm:px-3 py-2 text-xs font-semibold text-slate-700 hover:border-[#1E3A5F]/40 hover:text-[#1E3A5F] cursor-pointer"
+            >
+              <span
+                className={`h-2 w-2 rounded-full ${
+                  aiHealth?.aiConfigured ? 'bg-emerald-500' : 'bg-amber-500'
+                }`}
+              />
+              <Database className="h-3.5 w-3.5 text-[#C9A227]" />
+              <span className="hidden sm:inline">
+                {aiHealth?.aiConfigured ? 'AI Canlı' : 'AI & Hafıza'}
+              </span>
+            </button>
+          </div>
         </div>
       </header>
 
@@ -469,6 +497,16 @@ export default function App() {
           })}
         </div>
       </nav>
+
+      <AuthModal
+        open={showAuthModal}
+        onClose={() => setShowAuthModal(false)}
+        auth={auth}
+        syncStatus={syncStatus}
+        lastSyncedAt={lastSyncedAt}
+        localSolvedCount={Object.keys(state.attempts).length}
+        onPushLocalToCloud={pushLocalToCloud}
+      />
 
       {/* AI Configuration, PDF Knowledge Base & Backup Modal */}
       {showDataModal && (

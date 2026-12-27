@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { supabase } from '../lib/supabase';
 import type {
   FlashcardStatus,
   LoadedTest,
@@ -9,6 +10,10 @@ import type {
 } from '../types';
 
 const STORAGE_KEY = 'tymm_ekys_study_state_v1';
+
+function storageKeyForUser(userId: string | null): string {
+  return userId ? `tymm_ekys_study_state_user_${userId}` : STORAGE_KEY;
+}
 
 export function getTodayKey(): string {
   const now = new Date();
@@ -33,23 +38,27 @@ function createInitialState(): StudyState {
   };
 }
 
-function loadState(): StudyState {
+function normalizeState(parsed: Partial<StudyState> | null | undefined): StudyState {
+  if (!parsed || typeof parsed !== 'object') return createInitialState();
+  return {
+    version: 2,
+    attempts: parsed.attempts ?? {},
+    errorPool: parsed.errorPool ?? {},
+    dailyLog: parsed.dailyLog ?? {},
+    sessions: Array.isArray(parsed.sessions) ? parsed.sessions : [],
+    flashcardStatus: parsed.flashcardStatus ?? {},
+    completedLessons: parsed.completedLessons ?? {},
+    aiReports: Array.isArray(parsed.aiReports) ? parsed.aiReports : [],
+    customAiTests: Array.isArray(parsed.customAiTests) ? parsed.customAiTests : [],
+    clearedCount: typeof parsed.clearedCount === 'number' ? parsed.clearedCount : 0,
+  };
+}
+
+function loadState(key = STORAGE_KEY): StudyState {
   try {
-    const raw = window.localStorage.getItem(STORAGE_KEY);
+    const raw = window.localStorage.getItem(key);
     if (!raw) return createInitialState();
-    const parsed = JSON.parse(raw) as Partial<StudyState>;
-    return {
-      version: 2,
-      attempts: parsed.attempts ?? {},
-      errorPool: parsed.errorPool ?? {},
-      dailyLog: parsed.dailyLog ?? {},
-      sessions: Array.isArray(parsed.sessions) ? parsed.sessions : [],
-      flashcardStatus: parsed.flashcardStatus ?? {},
-      completedLessons: parsed.completedLessons ?? {},
-      aiReports: Array.isArray(parsed.aiReports) ? parsed.aiReports : [],
-      customAiTests: Array.isArray(parsed.customAiTests) ? parsed.customAiTests : [],
-      clearedCount: typeof parsed.clearedCount === 'number' ? parsed.clearedCount : 0,
-    };
+    return normalizeState(JSON.parse(raw) as Partial<StudyState>);
   } catch {
     return createInitialState();
   }
@@ -61,18 +70,133 @@ export interface AnswerOutcome {
   newStreak: number | null;
 }
 
-export function useStudyStore() {
-  const [state, setState] = useState<StudyState>(() => loadState());
+export function useStudyStore(userId: string | null = null) {
+  const [state, setState] = useState<StudyState>(() => loadState(storageKeyForUser(userId)));
   const stateRef = useRef<StudyState>(state);
   stateRef.current = state;
 
+  const [syncStatus, setSyncStatus] = useState<'idle' | 'syncing' | 'synced' | 'error'>('idle');
+  const [lastSyncedAt, setLastSyncedAt] = useState<string | null>(null);
+  const cloudReadyRef = useRef<boolean>(false);
+  const activeUserRef = useRef<string | null>(userId);
+
+  // Switch local cache & pull from Supabase whenever user changes
+  useEffect(() => {
+    activeUserRef.current = userId;
+    cloudReadyRef.current = false;
+
+    if (!userId) {
+      setState(loadState(STORAGE_KEY));
+      setSyncStatus('idle');
+      return;
+    }
+
+    let cancelled = false;
+    const userKey = storageKeyForUser(userId);
+    const cachedUser = loadState(userKey);
+    const guestState = loadState(STORAGE_KEY);
+    setState(cachedUser);
+    setSyncStatus('syncing');
+
+    (async () => {
+      try {
+        const { data, error } = await supabase
+          .from('user_study_state')
+          .select('state, updated_at')
+          .eq('user_id', userId)
+          .maybeSingle();
+
+        if (cancelled) return;
+        if (error) {
+          setSyncStatus('error');
+          cloudReadyRef.current = true;
+          return;
+        }
+
+        const hasCloudData =
+          data?.state &&
+          typeof data.state === 'object' &&
+          Object.keys((data.state as Partial<StudyState>).attempts ?? {}).length +
+            Object.keys((data.state as Partial<StudyState>).completedLessons ?? {}).length +
+            ((data.state as Partial<StudyState>).sessions?.length ?? 0) >
+            0;
+
+        if (hasCloudData) {
+          const next = normalizeState(data.state as Partial<StudyState>);
+          setState(next);
+          setLastSyncedAt(data.updated_at ?? new Date().toISOString());
+          setSyncStatus('synced');
+        } else {
+          // First sign-in: migrate existing device progress if present
+          const guestCount =
+            Object.keys(guestState.attempts).length +
+            Object.keys(guestState.completedLessons).length +
+            guestState.sessions.length;
+          const seed = guestCount > 0 ? guestState : cachedUser;
+          setState(seed);
+          const { error: upErr } = await supabase
+            .from('user_study_state')
+            .upsert({ user_id: userId, state: seed });
+          if (cancelled) return;
+          if (upErr) {
+            setSyncStatus('error');
+          } else {
+            setLastSyncedAt(new Date().toISOString());
+            setSyncStatus('synced');
+          }
+        }
+      } catch {
+        if (!cancelled) setSyncStatus('error');
+      } finally {
+        if (!cancelled) cloudReadyRef.current = true;
+      }
+    })();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [userId]);
+
+  // Persist locally to the active user's isolated key
   useEffect(() => {
     try {
-      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      window.localStorage.setItem(storageKeyForUser(activeUserRef.current), JSON.stringify(state));
     } catch {
       // localStorage quota exceeded or disabled
     }
   }, [state]);
+
+  // Debounced cloud sync when signed in
+  useEffect(() => {
+    if (!userId || !cloudReadyRef.current) return;
+    const timer = window.setTimeout(async () => {
+      setSyncStatus('syncing');
+      const { error } = await supabase
+        .from('user_study_state')
+        .upsert({ user_id: userId, state: stateRef.current });
+      if (error) {
+        setSyncStatus('error');
+      } else {
+        setLastSyncedAt(new Date().toISOString());
+        setSyncStatus('synced');
+      }
+    }, 1200);
+    return () => window.clearTimeout(timer);
+  }, [state, userId]);
+
+  const pushLocalToCloud = useCallback(async () => {
+    if (!userId) return;
+    setSyncStatus('syncing');
+    const { error } = await supabase
+      .from('user_study_state')
+      .upsert({ user_id: userId, state: stateRef.current });
+    if (error) {
+      setSyncStatus('error');
+    } else {
+      setLastSyncedAt(new Date().toISOString());
+      setSyncStatus('synced');
+    }
+  }, [userId]);
 
   const recordAnswer = useCallback(
     (
@@ -306,6 +430,9 @@ export function useStudyStore() {
 
   return {
     state,
+    syncStatus,
+    lastSyncedAt,
+    pushLocalToCloud,
     recordAnswer,
     toggleUnsure,
     recordSession,
