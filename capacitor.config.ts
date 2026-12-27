@@ -5,7 +5,9 @@ const config: CapacitorConfig = {
   appName: 'MEB EKYS AI',
   webDir: 'dist',
   server: {
+    url: 'https://maarif-ekys.vercel.app',
     androidScheme: 'https',
+    cleartext: false,
   },
   android: {
     allowMixedContent: false,
