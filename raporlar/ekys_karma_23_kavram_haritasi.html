@@ -1,0 +1,3379 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<title>MEB-EKYS — EB + İnkılap + GK 23 Kavram Haritası Kitapçığı</title>
+<style>
+  @page { size: A4 landscape; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+  body { font-family: 'Segoe UI', Inter, Arial, sans-serif; color: #0F172A; background: #FFFFFF; }
+  .cover { width: 297mm; height: 210mm; page-break-after: always; position: relative; overflow: hidden; background: linear-gradient(135deg, #0F2035 0%, #1E3A5F 58%, #162C49 100%); color: #FFF; padding: 13mm 15mm; display: flex; flex-direction: column; justify-content: space-between; }
+  .cover::before { content: ""; position: absolute; inset: 6mm; border: 1.5px solid rgba(201,162,39,0.45); border-radius: 14px; pointer-events: none; }
+  .cover-top { display: flex; justify-content: space-between; align-items: center; }
+  .cover-badge { background: rgba(201,162,39,0.18); border: 1px solid #C9A227; color: #F3DE9A; padding: 5px 14px; border-radius: 999px; font-size: 11px; font-weight: 700; letter-spacing: 1px; }
+  .cover-weight { font-size: 11px; color: #CBD5E1; font-weight: 600; }
+  .cover-hero h1 { font-family: Georgia, serif; font-size: 31px; line-height: 1.15; }
+  .cover-hero h1 span { color: #F3DE9A; }
+  .cover-hero p { margin-top: 6px; font-size: 13px; color: #CBD5E1; }
+  .cover-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  .cov-item { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14); border-radius: 7px; padding: 5.5px 8px; display: flex; align-items: center; gap: 6px; font-size: 9.2px; }
+  .cov-code { background: #C9A227; color: #12243B; font-weight: 800; font-size: 8.6px; padding: 1.5px 5px; border-radius: 4px; flex-shrink: 0; }
+  .cover-foot { display: flex; justify-content: space-between; font-size: 10.5px; color: #94A3B8; border-top: 1px solid rgba(255,255,255,0.15); padding-top: 8px; }
+  .page { width: 297mm; height: 210mm; page-break-after: always; overflow: hidden; padding: 9mm 11mm 8mm; display: flex; flex-direction: column; justify-content: space-between; background-color: #FFF; background-image: radial-gradient(circle, rgba(30,58,95,0.07) 1px, transparent 1px); background-size: 16px 16px; }
+  .page:last-child { page-break-after: auto; }
+  .top-bar { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #1E3A5F; padding-bottom: 6px; background: rgba(255,255,255,0.92); }
+  .top-left { display: flex; align-items: center; gap: 9px; }
+  .code-pill { background: #1E3A5F; color: #F3DE9A; font-weight: 800; font-size: 13px; padding: 5px 10px; border-radius: 8px; }
+  .sec-pill { background: #FDF8E8; border: 1px solid #C9A227; color: #7D610C; font-weight: 700; font-size: 10px; padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
+  .titles h1 { font-family: Georgia, serif; font-size: 16px; color: #1E3A5F; line-height: 1.15; }
+  .titles p { font-size: 10.4px; color: #475569; margin-top: 2px; }
+  .top-right { text-align: right; flex-shrink: 0; }
+  .page-num { font-size: 12px; font-weight: 800; color: #1E3A5F; }
+  .brand-mini { font-size: 8.8px; font-weight: 700; color: #8E6F10; }
+  .memory-box { margin-top: 6px; border: 1.5px solid #C9A227; border-radius: 9px; overflow: hidden; background: #FFF; }
+  .mem-row { display: flex; align-items: center; gap: 9px; padding: 5px 11px; }
+  .mem-code { background: #FDF8E8; border-bottom: 1px dashed #C9A22788; font-size: 10.8px; }
+  .mem-scene { background: #F0F6FF; font-size: 10.4px; }
+  .m-icon { background: #1E3A5F; color: #F3DE9A; font-weight: 800; font-size: 9px; padding: 2.5px 8px; border-radius: 5px; white-space: nowrap; flex-shrink: 0; }
+  .m-text { color: #1E293B; font-weight: 700; }
+  .s-icon { background: #0D9488; color: #FFF; font-weight: 800; font-size: 9px; padding: 2.5px 8px; border-radius: 5px; white-space: nowrap; flex-shrink: 0; }
+  .s-text { color: #1E3A5F; font-style: italic; font-weight: 500; }
+  .hl { font-weight: 800; font-style: normal; color: #0F172A; }
+  .mem-scene .hl { color: #12243B; text-decoration: underline; text-decoration-color: #C9A22788; text-underline-offset: 2px; }
+  .canvas { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 8px 0; }
+  .grid { display: grid; gap: 10px; }
+  .g2 { grid-template-columns: repeat(2, 1fr); }
+  .g3 { grid-template-columns: repeat(3, 1fr); }
+  .g4 { grid-template-columns: repeat(4, 1fr); }
+  .g5 { grid-template-columns: repeat(5, 1fr); }
+  .card { border: 1.8px solid #1E3A5F; border-radius: 11px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 2px 6px rgba(15,23,42,0.05); }
+  .card-head { padding: 8px 11px; font-size: 12px; font-weight: 800; display: flex; align-items: center; gap: 7px; }
+  .c-num { background: rgba(255,255,255,0.22); border-radius: 999px; padding: 1px 6.5px; font-size: 10px; }
+  .card-body { padding: 10px 11px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 7px; }
+  .tree { list-style: none; border-left: 2px solid #CBD5E1; padding-left: 10px; display: flex; flex-direction: column; gap: 8px; }
+  .tree li { position: relative; font-size: 11px; line-height: 1.35; }
+  .dot { position: absolute; left: -14.8px; top: 4.5px; width: 7px; height: 7px; border-radius: 50%; border: 1.5px solid #FFF; }
+  .li-top { display: flex; align-items: center; flex-wrap: wrap; gap: 5px; }
+  .li-top strong { color: #0F172A; font-size: 11.4px; }
+  .badge { font-size: 8.6px; font-weight: 800; padding: 1px 5.5px; border-radius: 4px; }
+  .li-desc { color: #475569; margin-top: 1.5px; font-size: 10.4px; }
+  .card-note { padding: 6px 9px; border-radius: 6px; font-size: 10px; font-weight: 600; }
+  .flow-3 { display: grid; grid-template-columns: 1fr 22px 1fr 22px 1fr; align-items: center; gap: 5px; }
+  .flow-4 { display: grid; grid-template-columns: 1fr 18px 1fr 18px 1fr 18px 1fr; align-items: center; gap: 4px; }
+  .flow-step { border: 1.8px solid #1E3A5F; border-radius: 10px; padding: 9px 11px; text-align: center; display: flex; flex-direction: column; gap: 2px; }
+  .flow-step strong { font-size: 11.2px; color: #1E3A5F; }
+  .flow-step span { font-size: 9.8px; color: #475569; }
+  .flow-arrow { text-align: center; font-size: 17px; font-weight: 800; color: #C9A227; }
+  .back-grid { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px 10px; padding: 14px 0; align-content: space-between; }
+  .ch-item { display: flex; align-items: center; gap: 7px; font-size: 10.5px; background: #FFF; border: 1px solid #CBD5E1; border-radius: 7px; padding: 7px 10px; }
+  .ch-item span { background: #1E3A5F; color: #F3DE9A; font-weight: 800; font-size: 9px; padding: 2px 6px; border-radius: 4px; flex-shrink: 0; }
+  .trap-bar { background: #FFF1F2; border: 1.5px solid #FDA4AF; border-radius: 8px; padding: 6.5px 12px; display: flex; align-items: center; gap: 9px; font-size: 10.8px; }
+  .trap-badge { background: #BE123C; color: #FFF; font-weight: 800; font-size: 9.2px; padding: 2.5px 8px; border-radius: 5px; white-space: nowrap; }
+  .trap-text { color: #881337; font-weight: 600; }
+</style>
+</head>
+<body>
+  <section class="cover">
+    <div class="cover-top">
+      <span class="cover-badge">2027 MEB-EKYS • KARMA 23 KAVRAM HARİTASI</span>
+      <span class="cover-weight">Sınav Ağırlığı: %50 • 40 Soru (EB + İnkılap + GK)</span>
+    </div>
+    <div class="cover-hero">
+      <h1>Eğitim Bilimleri • İnkılap • Genel Kültür<br/><span>23 Tek Bakışta Kavram Haritası</span></h1>
+      <p>8 Eğitim Bilimleri + 7 İnkılap Tarihi + 8 Genel Kültür haritasıyla 55/55 tam görsel çalışma arşivi.</p>
+    </div>
+    <div class="cover-grid">
+      <div class="cov-item"><span class="cov-code">E-01</span><span>Yönetim Kuramları</span></div><div class="cov-item"><span class="cov-code">E-02</span><span>Liderlik Stilleri &amp; French-Raven 5 Güç Kaynağı</span></div><div class="cov-item"><span class="cov-code">E-03</span><span>Örgüt Kültürü, İklimi, Adalet &amp; Bağlılık</span></div><div class="cov-item"><span class="cov-code">E-04</span><span>Eğitim Denetimi Yaklaşımları</span></div><div class="cov-item"><span class="cov-code">E-05</span><span>Motivasyon Kuramları &amp; 5 Çatışma Yönetimi Stratejisi</span></div><div class="cov-item"><span class="cov-code">E-06</span><span>Katz Yönetici Yeterlilikleri &amp; Örgütsel İletişim Ağları</span></div><div class="cov-item"><span class="cov-code">E-07</span><span>Program Türleri</span></div><div class="cov-item"><span class="cov-code">E-08</span><span>Okul Güvenliği, 5×5 İSG Risk Matrisi &amp; Kriz Aşamaları</span></div><div class="cov-item"><span class="cov-code">İ-01</span><span>Trablusgarp, Balkanlar, I. Dünya Savaşı &amp; Mondros</span></div><div class="cov-item"><span class="cov-code">İ-02</span><span>Cemiyetler, Genelgeler &amp; Kongreler Zinciri</span></div><div class="cov-item"><span class="cov-code">İ-03</span><span>I. TBMM, Sevr &amp; 3 Cephe</span></div><div class="cov-item"><span class="cov-code">İ-04</span><span>Mudanya'dan Lozan'a</span></div><div class="cov-item"><span class="cov-code">İ-05</span><span>Atatürk'ün 6 İlkesi &amp; Anahtar Kelimeler Çarkı</span></div><div class="cov-item"><span class="cov-code">İ-06</span><span>5 Alanda Cumhuriyet İnkılapları Kronolojik Tablosu</span></div><div class="cov-item"><span class="cov-code">İ-07</span><span>Atatürk Dönemi Türk Dış Politikası &amp; Çok Partili Hayat</span></div><div class="cov-item"><span class="cov-code">G-01</span><span>İslamiyet Öncesi Türk Devletleri &amp; Kültür-Medeniyet</span></div><div class="cov-item"><span class="cov-code">G-02</span><span>Türk-İslam Devletleri, Bilginler &amp; İlk Türkçe Eserler</span></div><div class="cov-item"><span class="cov-code">G-03</span><span>Osmanlı Devlet Teşkilatı</span></div><div class="cov-item"><span class="cov-code">G-04</span><span>Lale Devri'nden Meşrutiyet'e Islahatlar &amp; Fikir Akımları</span></div><div class="cov-item"><span class="cov-code">G-05</span><span>Türkiye Yer Şekilleri</span></div><div class="cov-item"><span class="cov-code">G-06</span><span>Türkiye İklimi, Rüzgârlar</span></div><div class="cov-item"><span class="cov-code">G-07</span><span>Türkiye Nüfusu, Tarım, Madenler &amp; Enerji Kaynakları</span></div><div class="cov-item"><span class="cov-code">G-08</span><span>Uluslararası Örgütler, UNESCO Türkiye &amp; Millî Teknoloji</span></div>
+    </div>
+    <div class="cover-foot">
+      <span>MEB EKYS Yapay Zekâ Çalışma Portalı</span>
+      <span>25 Sayfa (Kapak + 23 Harita + Özet) • A4 Yatay</span>
+    </div>
+  </section>
+  
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">E-01</span>
+        <span class="sec-pill">Yönetim Kuramları</span>
+        <div class="titles">
+          <h1>Yönetim Kuramları: Klasik → Neo-Klasik → Modern → Postmodern</h1>
+          <p>Tarihsel evrim, öncü kuramcılar ve okul yönetimine yansımaları</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">1 / 23</div>
+        <div class="brand-mini">2027 MEB-EKYS • EĞİTİM BİLİMLERİ</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">K-N-M-P</strong> = <strong class="hl">K</strong>lasik (Makine) → <strong class="hl">N</strong>eo-Klasik (İnsan) → <strong class="hl">M</strong>odern (Sistem/Durum) → <strong class="hl">P</strong>ostmodern (Kaos/Kültür)</span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Bir okul önce saat gibi işleyen fabrika (<strong class="hl">Klasik</strong>), sonra insan ilişkileri yuvası (<strong class="hl">Neo-Klasik</strong>), ardından çevreyle etkileşen canlı sistem (<strong class="hl">Modern</strong>), bugün ise belirsizliğe uyum sağlayan öğrenen topluluk (<strong class="hl">Postmodern</strong>) olarak görülür.</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g4">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Klasik (1900–1930)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>F. Taylor</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">BİLİMSEL</span>
+              </div>
+              <div class="li-desc">Zaman-hareket etüdü, verimlilik ve standartlaştırma.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>H. Fayol</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">SÜREÇ</span>
+              </div>
+              <div class="li-desc">Planlama, örgütleme, emir-komuta, eşgüdüm, kontrol (14 ilke).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>M. Weber</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">BÜROKRASİ</span>
+              </div>
+              <div class="li-desc">Yazılı kural, hiyerarşi, liyakat ve Gayrişahsilik.</div>
+            </div>
+          </li>
+      </ul>
+      <div class="card-note" style="background:#EEF3F9; color:#1E3A5F; border-left:3px solid #1E3A5F;">İnsanı "rasyonel/ekonomik makine" olarak görür.</div>
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Neo-Klasik (1930–1950)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Elton Mayo</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">HAWTHORNE</span>
+              </div>
+              <div class="li-desc">Fiziksel şartlardan çok sosyal ilgi ve grup normları etkilidir.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>McGregor</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">X ve Y</span>
+              </div>
+              <div class="li-desc">X: Çalışmayı sevmeyen • Y: Sorumluluk alan ve üretken insan.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İnformal Örgüt</strong>
+                
+              </div>
+              <div class="li-desc">Arkadaşlık, moral ve iletişim verimliliği artırır.</div>
+            </div>
+          </li>
+      </ul>
+      <div class="card-note" style="background:#ECFDF5; color:#065F46; border-left:3px solid #059669;">Odak: "Sosyal insan" ve insan ilişkileri.</div>
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>Modern (1950–1980)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Sistem Yaklaşımı</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">AÇIK SİSTEM</span>
+              </div>
+              <div class="li-desc">Girdi → Süreç → Çıktı → Dönüt • Çevreyle sürekli etkileşim.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Durumsallık</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">TEK DOĞRU YOK</span>
+              </div>
+              <div class="li-desc">En iyi yönetim biçimi duruma, çevreye ve göreve göre değişir.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Entropi / Sinerji</strong>
+                
+              </div>
+              <div class="li-desc">Negatif entropi sistemi yaşatır; sinerji 2+2=5 etkisi.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#4F46E5; background:#FFFFFF;">
+    <div class="card-head" style="background:#4338CA; color:#FFFFFF;">
+      <span class="c-num">4</span>
+      <span>Modern Sonrası (1980+)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#4F46E544;">
+        
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Toplam Kalite (TKY)</strong>
+                
+              </div>
+              <div class="li-desc">Sürekli iyileştirme (Kaizen), paydaş odaklılık ve katılım.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kaos &amp; Karmaşıklık</strong>
+                
+              </div>
+              <div class="li-desc">Kelebek etkisi ve öngörülemez çevreye hızlı adaptasyon.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Öğrenen Örgüt</strong>
+                <span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #4F46E555;">SENGE</span>
+              </div>
+              <div class="li-desc">5 disiplin: Sistem düşüncesi, zihni modeller, ortak vizyon.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text"><strong class="hl">Hawthorne araştırmaları</strong> (Mayo) <strong class="hl">Neo-Klasik</strong> dönemin dönüm noktasıdır; <strong class="hl">Bilimsel Yönetim</strong> (Taylor) ve <strong class="hl">Bürokrasi</strong> (Weber) ise <strong class="hl">Klasik</strong> dönemdedir!</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">E-02</span>
+        <span class="sec-pill">Liderlik &amp; Güç</span>
+        <div class="titles">
+          <h1>Liderlik Stilleri &amp; French-Raven 5 Güç Kaynağı</h1>
+          <p>Okul yöneticiliğinde çağdaş liderlik yaklaşımları ve örgütsel güç kaynakları</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">2 / 23</div>
+        <div class="brand-mini">2027 MEB-EKYS • EĞİTİM BİLİMLERİ</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">D-Ö-E-S</strong> (Dönüşümcü • Öğretimsel • Etik • Sosyal Adalet)  |  <strong class="hl">5 Güç: Y-Ö-Z-U-K</strong> (Yasal, Ödül, Zorlayıcı, Uzmanlık, Karizmatik)</span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Makamından dolayı imza atan müdür <strong class="hl">Yasal</strong>, takdir veren <strong class="hl">Ödül</strong>, ceza kesen <strong class="hl">Zorlayıcı</strong>, bilgisinden dolayı dinlenen <strong class="hl">Uzmanlık</strong>, kişiliğiyle ilham veren ise <strong class="hl">Karizmatik</strong> güç kullanır!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g2">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Çağdaş Liderlik Yaklaşımları</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Dönüşümcü (Bass)</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">İLHAM</span>
+              </div>
+              <div class="li-desc">4I: İdeal etki, ilham verici motivasyon, entelektüel uyarım, bireysel ilgi.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Etkileşimci</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">TAKAS</span>
+              </div>
+              <div class="li-desc">Ödül-ceza ve mevcut düzenin korunması odaklı (koşullu ödül).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Öğretimsel (Hallinger)</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">OKUL</span>
+              </div>
+              <div class="li-desc">Misyon belirleme, öğretim programını yönetme, olumlu iklim.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Dağıtılmış &amp; Etik</strong>
+                
+              </div>
+              <div class="li-desc">Yetkinin öğretmenlere paylaşılması; adalet, dürüstlük ve saygı.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>French &amp; Raven 5 Güç Kaynağı</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Yasal Güç</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">MAKAM</span>
+              </div>
+              <div class="li-desc">Mevzuat ve pozisyondan kaynaklanan resmî yetki.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Ödül Gücü</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">MAKAM</span>
+              </div>
+              <div class="li-desc">Terfi, teşekkür, olumlu görevlendirme verme imkânı.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Zorlayıcı Güç</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">MAKAM</span>
+              </div>
+              <div class="li-desc">Korku, yaptırım ve disiplin cezası uygulama gücü.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Uzmanlık &amp; Karizmatik</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">KİŞİSEL</span>
+              </div>
+              <div class="li-desc">Mesleki bilgi/beceri (Uzmanlık) ve kişisel çekim/saygı (Karizma).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">En kalıcı ve yüksek bağlılık üreten güçler <strong class="hl">Uzmanlık</strong> ve <strong class="hl">Karizmatik</strong> (kişisel güçler)dir; <strong class="hl">Zorlayıcı</strong> güç sadece geçici ve yüzeysel uyum sağlar.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">E-03</span>
+        <span class="sec-pill">Örgüt Davranışı</span>
+        <div class="titles">
+          <h1>Örgüt Kültürü, İklimi, Adalet &amp; Bağlılık</h1>
+          <p>Schein'ın 3 kültür katmanı, iklim tipleri, 3 adalet ve 3 bağlılık türü</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">3 / 23</div>
+        <div class="brand-mini">2027 MEB-EKYS • EĞİTİM BİLİMLERİ</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">Kültür = KÖK (Kalıcı)</strong> • <strong class="hl">İklim = HAVA (Anlık)</strong>  |  <strong class="hl">Bağlılık = D-D-N</strong> (Duygusal • Devam • Normatif)</span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Bir okulda "<strong class="hl">İstediğim</strong> için kalıyorum" (<strong class="hl">Duygusal</strong>), "<strong class="hl">Çıkarsam kaybederim</strong>" (<strong class="hl">Devam</strong>), "<strong class="hl">Vefa borcum var</strong>" (<strong class="hl">Normatif</strong>) demek 3 bağlılığı anında ayırır!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g3">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Schein 3 Kültür Katmanı</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>1. Artefaktlar</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">GÖRÜNÜR</span>
+              </div>
+              <div class="li-desc">Logo, törenler, bina düzeni, giyim, sloganlar.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>2. Değerler</strong>
+                
+              </div>
+              <div class="li-desc">Paylaşılan inançlar, okul ilkeleri ve hedefler.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>3. Temel Varsayımlar</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">EN DERİN</span>
+              </div>
+              <div class="li-desc">Bilinçdışı, sorgulanmayan köklü kabuller.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>3 Örgütsel Adalet Türü</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Dağıtım Adaleti</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">SONUÇ</span>
+              </div>
+              <div class="li-desc">Ödül, ek ders ve nöbet dağılımının adil algılanması.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Süreç (İşlem) Adaleti</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">YÖNTEM</span>
+              </div>
+              <div class="li-desc">Kararların şeffaf, tarafsız ve katılımlı alınması.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Etkileşim Adaleti</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">SAYGI</span>
+              </div>
+              <div class="li-desc">Yöneticinin nazik, dürüst ve bilgilendirici iletişimi.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>3 Örgütsel Bağlılık (Meyer-Allen)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Duygusal Bağlılık</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">İSTEK</span>
+              </div>
+              <div class="li-desc">Okulu sevdiği ve benimsediği için kalır (en değerlisi).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Devam Bağlılığı</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">ZORUNLULUK</span>
+              </div>
+              <div class="li-desc">Ayrılmanın maliyeti yüksek olduğu için kalır.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Normatif Bağlılık</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">VEFA</span>
+              </div>
+              <div class="li-desc">Ahlaki yükümlülük ve borçluluk hissettiği için kalır.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">Sınavda en sık çıkan fark: <strong class="hl">Örgüt Kültürü</strong> köklü ve zor değişen değer/varsayımlardır; <strong class="hl">Örgüt İklimi</strong> ise daha yüzeysel ve hızlı değişebilen atmosferdir.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">E-04</span>
+        <span class="sec-pill">Denetim Yaklaşımları</span>
+        <div class="titles">
+          <h1>Eğitim Denetimi Yaklaşımları (Klinik → Sanatsal)</h1>
+          <p>Teftişten rehberlik ve mesleki gelişim odaklı çağdaş denetim modellerine</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">4 / 23</div>
+        <div class="brand-mini">2027 MEB-EKYS • EĞİTİM BİLİMLERİ</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">Klinik = Gözlem + Dönüt</strong> • <strong class="hl">Gelişimsel = Öğretmene Göre</strong> • <strong class="hl">Farklılaştırılmış = Seçenekli</strong> • <strong class="hl">Sanatsal = Eleştirmen Gözü</strong></span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Müdürü derse misafir edip öncesinde görüşen, not alıp sonrasında objektif dönüt veren öğretmen <strong class="hl">Klinik Denetim</strong> yaşar; okulun ruhunu bir sanat eleştirmeni gibi sezen müfettiş ise <strong class="hl">Sanatsal Denetim</strong> yapar!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g3">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Klinik Denetim (5 Aşama)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>1–2. Görüşme &amp; Plan</strong>
+                
+              </div>
+              <div class="li-desc">Ön görüşme ve ders gözlem ölçütlerini belirleme.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>3. Sınıf Gözlemi</strong>
+                
+              </div>
+              <div class="li-desc">Objektif veri ve etkileşim kaydı alma.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>4–5. Analiz &amp; Dönüt</strong>
+                
+              </div>
+              <div class="li-desc">Verileri düzenleme ve yapıcı son görüşme.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Gelişimsel (Glickman)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Yönlendirici</strong>
+                
+              </div>
+              <div class="li-desc">Düşük gelişim düzeyindeki öğretmene net yapı.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İş Birlikli</strong>
+                
+              </div>
+              <div class="li-desc">Orta düzey öğretmene ortak çözüm üretme.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Yönlendirici Olmayan</strong>
+                
+              </div>
+              <div class="li-desc">Yüksek düzey/uzman öğretmene tam özerklik.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>Diğer Çağdaş Modeller</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Farklılaştırılmış (Glatthorn)</strong>
+                
+              </div>
+              <div class="li-desc">Öğretmenin deneyimine göre yoğun/iş birlikli/öz yönelimli.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Sanatsal (Eisner)</strong>
+                
+              </div>
+              <div class="li-desc">Sınıfı canlı bir bütün ve estetik deneyim olarak değerlendirme.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Öğretimsel Denetim</strong>
+                
+              </div>
+              <div class="li-desc">Doğrudan öğrenme-öğretme kalitesini yükseltmeye odak.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text"><strong class="hl">Klinik denetim</strong> "sorunlu/hasta öğretmeni tedavi" DEĞİLDİR; yüz yüze, bilimsel gözleme dayalı <strong class="hl">yapıcı mesleki geliştirme</strong> sürecidir.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">E-05</span>
+        <span class="sec-pill">İK, Motivasyon &amp; Çatışma</span>
+        <div class="titles">
+          <h1>Motivasyon Kuramları &amp; 5 Çatışma Yönetimi Stratejisi</h1>
+          <p>Maslow, Herzberg, Vroom, Adams, McClelland ve Thomas-Kilmann / Rahim matrisi</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">5 / 23</div>
+        <div class="brand-mini">2027 MEB-EKYS • EĞİTİM BİLİMLERİ</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">Herzberg = Hijyen (Dış) vs. Motive Edici (İç)</strong>  |  <strong class="hl">5 Çatışma: İ-U-R-K-K</strong> (İş Birliği • Uzlaşma • Rekabet • Kaçınma • Kabullenme)</span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Yüksek maaş (<strong class="hl">Hijyen</strong>) mutsuzluğu önler ama öğretmeni coşturmaz; asıl coşkuyu takdir, başarı ve gelişim (<strong class="hl">Motive Edici</strong>) verir! İki öğretmen tartışırken <strong class="hl">kazan-kazan</strong> üreten <strong class="hl">İş Birliği</strong>dir.</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g2">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Temel Motivasyon Kuramları</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Maslow (İhtiyaçlar)</strong>
+                
+              </div>
+              <div class="li-desc">Fizyolojik → Güvenlik → Ait Olma → Saygınlık → Kendini Gerçekleştirme.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Herzberg (Çift Faktör)</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">HİJYEN/MOTİVE</span>
+              </div>
+              <div class="li-desc">Hijyen: ücret, ortam, güvenlik • Motive: başarı, takdir, sorumluluk.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Vroom (Beklenti)</strong>
+                
+              </div>
+              <div class="li-desc">Motivasyon = Beklenti × Araçsallık × Valans.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Adams (Eşitlik)</strong>
+                
+              </div>
+              <div class="li-desc">Kişinin kendi girdi/çıktı oranını başkalarıyla kıyaslaması.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>5 Çatışma Yönetimi Stratejisi</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İş Birliği (Bütünleştirme)</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">KAZAN–KAZAN</span>
+              </div>
+              <div class="li-desc">Her iki tarafın da ihtiyacını tam karşılayan en yapıcı yol.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Uzlaşma</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">ORTA YOL</span>
+              </div>
+              <div class="li-desc">Karşılıklı taviz vererek kısmi anlaşma.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Rekabet (Hükmetme)</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">KAZAN–KAYBET</span>
+              </div>
+              <div class="li-desc">Acil/hayati krizde hızlı ve tek yönlü karar.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kaçınma &amp; Uyum (Kabullenme)</strong>
+                
+              </div>
+              <div class="li-desc">Önemsiz konuda bekleme (kaçınma) veya ilişkiyi koruma (uyum).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text"><strong class="hl">Herzberg</strong>'de ücret, çalışma şartları ve güvence <strong class="hl">hijyen (koruyucu)</strong> faktördür; <strong class="hl">motivasyon faktörü DEĞİLDİR!</strong></span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">E-06</span>
+        <span class="sec-pill">Yeterlilik &amp; İletişim</span>
+        <div class="titles">
+          <h1>Katz Yönetici Yeterlilikleri &amp; Örgütsel İletişim Ağları</h1>
+          <p>Teknik • İnsani • Kavramsal beceri piramidi ve merkezi/merkezi olmayan ağlar</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">6 / 23</div>
+        <div class="brand-mini">2027 MEB-EKYS • EĞİTİM BİLİMLERİ</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">Katz Piramidi: Teknik (Alt) • İnsani (Her Düzey Eşit!) • Kavramsal (Üst)</strong>  |  <strong class="hl">İletişim: Tekerlek (Hızlı) vs. Tam Kanal (Katılımcı)</strong></span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Bakan (Üst) büyük resmi görür (<strong class="hl">Kavramsal</strong>), usta/şef (Alt) işi bizzat yapar (<strong class="hl">Teknik</strong>), ama <strong class="hl">İnsani</strong> beceri okul müdüründen Bakana <strong class="hl">her kademede eşit derecede</strong> şarttır!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g2">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Katz 3 Yönetici Yeterliliği</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Teknik Yeterlilik</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">ALT DÜZEY</span>
+              </div>
+              <div class="li-desc">Uzmanlık, mevzuat, yazılım ve uygulama bilgisi.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İnsani Yeterlilik</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">HER DÜZEY</span>
+              </div>
+              <div class="li-desc">Empati, iletişim, motivasyon ve ekip çalışması.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kavramsal Yeterlilik</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">ÜST DÜZEY</span>
+              </div>
+              <div class="li-desc">Örgütü bir bütün olarak görme ve stratejik vizyon.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>İletişim Ağları &amp; Engeller</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Tekerlek / Zincir / Y</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">MERKEZİ</span>
+              </div>
+              <div class="li-desc">Hızlı ve düzenli ama yaratıcılık ile doyum düşüktür.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Daire &amp; Tam Kanal</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">SERBEST</span>
+              </div>
+              <div class="li-desc">Katılım, yaratıcılık ve doyum yüksek; karmaşık soruna ideal.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Başlıca Engeller</strong>
+                
+              </div>
+              <div class="li-desc">Algıda seçicilik, filtreleme, aşırı bilgi yükü, semantik engeller.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">Sınav tuzağı: <strong class="hl">İnsani (sosyal) yeterlilik</strong> yönetim basamakları yükseldikçe azalmaz veya artmaz — <strong class="hl">tüm düzeylerde aynı yüksek öneme sahiptir!</strong></span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">E-07</span>
+        <span class="sec-pill">Program &amp; Ölçme</span>
+        <div class="titles">
+          <h1>Program Türleri (Posner), Yöntemler &amp; Ölçme Kavramları</h1>
+          <p>Resmî–Uygulamadaki–Örtük–İhmal–Ekstra programlar ile Geçerlik/Güvenirlik</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">7 / 23</div>
+        <div class="brand-mini">2027 MEB-EKYS • EĞİTİM BİLİMLERİ</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">Posner 5 Program: R-U-Ö-İ-E</strong> (Resmî • Uygulamadaki • Örtük • İhmal Edilen • Ekstra)  |  <strong class="hl">Geçerlik = Amaç • Güvenirlik = Tutarlılık</strong></span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Öğretmenin koridorda selamlaşmasıyla öğrettiği nezaket <strong class="hl">Örtük Program</strong>, sınavda çıkmayacağı için atladığı konu <strong class="hl">İhmal Edilen Program</strong>, kulüp çalışmaları ise <strong class="hl">Ekstra Program</strong>dır!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g2">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Posner 5 Program Türü</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Resmî Program</strong>
+                
+              </div>
+              <div class="li-desc">MEB tarafından yazılı olarak hazırlanan hedefler.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Uygulamadaki Program</strong>
+                
+              </div>
+              <div class="li-desc">Öğretmenin sınıfta gerçekte işlediği program.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Örtük Program</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">YAZISIZ</span>
+              </div>
+              <div class="li-desc">Okul iklimi, rol model olma ve yazılı olmayan normlar.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İhmal Edilen &amp; Ekstra</strong>
+                
+              </div>
+              <div class="li-desc">Kasten atlanan (İhmal) • Kulüp/spor/tiyatro (Ekstra).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Ölçmede Temel Kavramlar</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Geçerlik</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">AMACA UYGUN</span>
+              </div>
+              <div class="li-desc">Ölçmek istenen özelliği başka özelliklere karıştırmadan ölçme.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Güvenirlik</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">TESADÜFİ HATA</span>
+              </div>
+              <div class="li-desc">Tekrarlarda benzer sonuç verme, kararlılık ve iç tutarlılık.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kullanışlılık</strong>
+                
+              </div>
+              <div class="li-desc">Ekonomik, uygulanabilir ve kolay puanlanabilir olma.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Mutlak vs. Bağıl</strong>
+                
+              </div>
+              <div class="li-desc">Sabit ölçüt (Mutlak) • Sınıf ortalaması/norm (Bağıl).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text"><strong class="hl">Güvenirlik geçerliğin ön koşuludur ama yeterli değildir:</strong> Bir sınav tutarlı (güvenilir) olup yine de yanlış şeyi ölçüyor (geçersiz) olabilir!</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">E-08</span>
+        <span class="sec-pill">Okul Güvenliği &amp; Kriz</span>
+        <div class="titles">
+          <h1>Okul Güvenliği, 5×5 İSG Risk Matrisi &amp; Kriz Aşamaları</h1>
+          <p>Proaktif risk yönetimi, kriz öncesi–anı–sonrası döngüsü ve zorbalıkla mücadele</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">8 / 23</div>
+        <div class="brand-mini">2027 MEB-EKYS • EĞİTİM BİLİMLERİ</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">Risk = Olasılık × Şiddet (5×5 = 25)</strong>  |  <strong class="hl">Kriz: Öncesi (Hazırlık) → Anı (Müdahale) → Sonrası (İyileştirme)</strong></span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Deprem olmadan tatbikat yapan okul <strong class="hl">Kriz Öncesi</strong>, sarsıntıda tahliye eden <strong class="hl">Kriz Anı</strong>, olay sonrası psikososyal destek veren ise <strong class="hl">Kriz Sonrası</strong> aşamadadır!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="flow-3" style="margin-bottom:10px;">
+        <div class="flow-step" style="background:#EEF3F9; border-color:#1E3A5F;"><strong>1. KRİZ ÖNCESİ (ÖNLEME)</strong><span>Risk analizi, tatbikat, erken uyarı ve plan</span></div>
+        <div class="flow-arrow">➜</div>
+        <div class="flow-step" style="background:#FFF1F2; border-color:#BE123C;"><strong>2. KRİZ ANI (MÜDAHALE)</strong><span>İlk müdahale, tahliye, iletişim ve güvenlik</span></div>
+        <div class="flow-arrow">➜</div>
+        <div class="flow-step" style="background:#ECFDF5; border-color:#059669;"><strong>3. KRİZ SONRASI (İYİLEŞTİRME)</strong><span>Psikososyal destek, değerlendirme ve öğrenme</span></div>
+      </div>
+      <div class="grid g2">
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>5×5 İSG Risk Matrisi</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Formül</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">R = O × Ş</span>
+              </div>
+              <div class="li-desc">Olasılık (1–5) × Şiddet (1–5) = 1–25 arası skor.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kabul Edilemez</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">15–25</span>
+              </div>
+              <div class="li-desc">İş derhâl durdurulur, acil önlem alınır.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Orta / Düşük</strong>
+                
+              </div>
+              <div class="li-desc">Dikkate değer (8–12) • Kabul edilebilir (1–6).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#E11D48; background:#FFFFFF;">
+    <div class="card-head" style="background:#BE123C; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Güvenli Okul &amp; Zorbalık</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#E11D4844;">
+        
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>3 Zorbalık Ölçütü</strong>
+                
+              </div>
+              <div class="li-desc">Kasıt • Tekrar (süreklilik) • Güç dengesizliği.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Önleyici Adımlar</strong>
+                
+              </div>
+              <div class="li-desc">Siber güvenlik eğitimi, nöbet planı, okul-veli-rehberlik iş birliği.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">Akran zorbalığını sıradan şakadan ayıran <strong class="hl">3 şart</strong>: <strong class="hl">Kasıtlı zarar + Süreklilik (tekrar) + Güç dengesizliği</strong>!</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">İ-01</span>
+        <span class="sec-pill">1911–1918</span>
+        <div class="titles">
+          <h1>Trablusgarp, Balkanlar, I. Dünya Savaşı &amp; Mondros</h1>
+          <p>Mustafa Kemal'in ilk savaşı, cephe türleri (Taarruz / Savunma / Yardım) ve işgaller</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">9 / 23</div>
+        <div class="brand-mini">2027 MEB-EKYS • İNKILAP TARİHİ</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">Taarruz Cepheleri: K-K</strong> (<strong class="hl">K</strong>afkas • <strong class="hl">K</strong>anal)  |  <strong class="hl">Yardım: G-M-R</strong> (<strong class="hl">G</strong>aliçya • <strong class="hl">M</strong>akedonya • <strong class="hl">R</strong>omanya)  |  <strong class="hl">Mondros m.7 &amp; m.24</strong></span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Taarruza geçtiklerimiz <strong class="hl">K</strong> harfli (<strong class="hl">Kafkas, Kanal</strong>); müttefiklere yardıma gittiklerimiz Avrupa'daki 3 ülke (<strong class="hl">Galiçya, Makedonya, Romanya</strong>); gerisi <strong class="hl">Savunma</strong>dır!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g3">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Trablusgarp &amp; Balkan Savaşları</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Trablusgarp (1911)</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">UŞİ</span>
+              </div>
+              <div class="li-desc">M. Kemal'in ilk askeri başarısı (Derne-Tobruk); Kuzey Afrika'daki son toprak.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>I. Balkan (1912)</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">LONDRA</span>
+              </div>
+              <div class="li-desc">Midye-Enez sınırı; Arnavutluk bağımsız oldu.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>II. Balkan (1913)</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">BÜKREŞ</span>
+              </div>
+              <div class="li-desc">Edirne ve Kırklareli geri alındı (Enver Paşa).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>I. Dünya Savaşı Cepheleri</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Taarruz (2)</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">K-K</span>
+              </div>
+              <div class="li-desc">Kafkas (Sarıkamış/Brest-Litovsk) • Kanal (Süveyş).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Savunma (4)</strong>
+                
+              </div>
+              <div class="li-desc">Çanakkale (tek zafer!) • Irak (Kut'ül Amare) • Hicaz-Yemen • Suriye-Filistin.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Yardım (3)</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">G-M-R</span>
+              </div>
+              <div class="li-desc">Galiçya, Makedonya, Romanya.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#E11D48; background:#FFFFFF;">
+    <div class="card-head" style="background:#BE123C; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>Mondros &amp; İlk Tepki (1918)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#E11D4844;">
+        
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Mondros m.7</strong>
+                <span class="badge" style="background:#FFF1F2; color:#9F1239; border:1px solid #E11D4855;">EN AĞIR</span>
+              </div>
+              <div class="li-desc">Güvenlik bahanesiyle herhangi bir stratejik noktanın işgali.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Mondros m.24</strong>
+                
+              </div>
+              <div class="li-desc">Vilayat-ı Sitte'de karışıklıkta işgal hakkı.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Wilson İlkeleri</strong>
+                
+              </div>
+              <div class="li-desc">Yenenler yenilenlerden toprak/tazminat almayacak; azınlıklara çoğunluk.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text"><strong class="hl">Mondros m.7</strong> tüm yurdun işgaline, <strong class="hl">m.24</strong> ise <strong class="hl">Vilayat-ı Sitte</strong>'de (6 doğu ili) Ermeni devleti kurulmasına zemin hazırlamıştır!</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">İ-02</span>
+        <span class="sec-pill">Hazırlık Dönemi (1919)</span>
+        <div class="titles">
+          <h1>Cemiyetler, Genelgeler &amp; Kongreler Zinciri</h1>
+          <p>Millî Mücadele'nin teşkilatlanması: Havza → Amasya → Erzurum → Sivas → Misak-ı Millî</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">10 / 23</div>
+        <div class="brand-mini">2027 MEB-EKYS • İNKILAP TARİHİ</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">H-A-E-S-A-M</strong> (<strong class="hl">H</strong>avza → <strong class="hl">A</strong>masya Gen. → <strong class="hl">E</strong>rzurum → <strong class="hl">S</strong>ivas → <strong class="hl">A</strong>masya Gör. → <strong class="hl">M</strong>isak-ı Millî)</span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text"><strong class="hl">Erzurum</strong>'da toplanış bölgesel ama kararlar ulusal (*Manda ilk kez red*); <strong class="hl">Sivas</strong>'ta hem toplanış hem karar ulusal (*Tüm cemiyetler birleşti, manda kesin red*)!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="flow-4" style="margin-bottom:10px;">
+        <div class="flow-step" style="background:#EEF3F9;"><strong>HAVZA (Mayıs 1919)</strong><span>İlk protesto ve miting çağrısı</span></div>
+        <div class="flow-arrow">➜</div>
+        <div class="flow-step" style="background:#FDF8E8;"><strong>AMASYA GEN.</strong><span>Amaç, gerekçe ve yöntem belirlendi</span></div>
+        <div class="flow-arrow">➜</div>
+        <div class="flow-step" style="background:#ECFDF5;"><strong>ERZURUM (Tem. 1919)</strong><span>İlk kez millî sınırlar ve Temsil Heyeti</span></div>
+        <div class="flow-arrow">➜</div>
+        <div class="flow-step" style="background:#EEF2FF;"><strong>SİVAS (Eyl. 1919)</strong><span>Tek çatı: A-R-M-H-C + İrade-i Milliye</span></div>
+      </div>
+      <div class="grid g2">
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Yararlı (Millî) Cemiyetler</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Trakya-Paşaeli • İzmir</strong>
+                
+              </div>
+              <div class="li-desc">Bölgesel savunma ve işgale direniş.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kilikyalılar</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">YARARLI!</span>
+              </div>
+              <div class="li-desc">Adı yabancı gibi ama Çukurova'yı savunan millî cemiyettir!</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Doğu Anadolu • Millî Kongre</strong>
+                
+              </div>
+              <div class="li-desc">Millî Kongre basın-yayınla tüm yurdu savunan tek cemiyet.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#E11D48; background:#FFFFFF;">
+    <div class="card-head" style="background:#BE123C; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Zararlı Cemiyetler</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#E11D4844;">
+        
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Azınlık Cemiyetleri</strong>
+                
+              </div>
+              <div class="li-desc">Mavri Mira, Etnik-i Eterya, Pontus Rum, Hınçak-Taşnak, Alyans.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Millî Varlığa Düşman</strong>
+                
+              </div>
+              <div class="li-desc">Wilson Prensipleri, İngiliz Muhipleri, Sulh ve Selamet-i Osmaniye, Kürt Teali.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">Mustafa Kemal <strong class="hl">Balıkesir ve Alaşehir</strong> kongrelerine <strong class="hl">katılmamıştır</strong>! <strong class="hl">Amasya Görüşmeleri</strong> ile İstanbul Hükûmeti <strong class="hl">Temsil Heyeti'ni resmen tanımıştır</strong>.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">İ-03</span>
+        <span class="sec-pill">1920–1922</span>
+        <div class="titles">
+          <h1>I. TBMM, Sevr &amp; 3 Cephe (Doğu • Güney • Batı)</h1>
+          <p>Kurtuluş Savaşı muharebeleri, komutanlar ve kazanılan antlaşmalar</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">11 / 23</div>
+        <div class="brand-mini">2027 MEB-EKYS • İNKILAP TARİHİ</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">Batı Sırası: 1-2-K-S-B</strong> (<strong class="hl">I. İnönü</strong> → <strong class="hl">II. İnönü</strong> → <strong class="hl">Kütahya-Eskişehir</strong> → <strong class="hl">Sakarya</strong> → <strong class="hl">Büyük Taarruz</strong>)  |  <strong class="hl">I. İnönü Sonuç: T-A-L-İ-M</strong></span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text"><strong class="hl">I. İnönü</strong>'den sonra <strong class="hl">TALİM</strong> geldi: <strong class="hl">T</strong>eşkilat-ı Esasiye, <strong class="hl">A</strong>fgan Dostluk, <strong class="hl">L</strong>ondra Konferansı, <strong class="hl">İ</strong>stiklal Marşı, <strong class="hl">M</strong>oskova Antlaşması!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g3">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Doğu &amp; Güney Cepheleri</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Doğu (Kazım Karabekir)</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">GÜMRÜ</span>
+              </div>
+              <div class="li-desc">3 Aralık 1920 — TBMM'yi tanıyan ilk devlet Ermenistan.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Güney (Kuvayı Milliye)</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">ANKARA 1921</span>
+              </div>
+              <div class="li-desc">Maraş, Urfa, Antep direnişi • Fransa ile antlaşma (Hatay hariç).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Sevr (10 Ağustos 1920)</strong>
+                
+              </div>
+              <div class="li-desc">Osmanlı Mebusan Meclisi onaylamadığı için hukuken ölü doğmuştur.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Batı Cephesi (5 Muharebe)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>I. İnönü (Ocak 1921)</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">TALİM</span>
+              </div>
+              <div class="li-desc">Teşkilat-ı Esasiye, Afgan, Londra, İstiklal Marşı, Moskova.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>II. İnönü &amp; Kütahya</strong>
+                
+              </div>
+              <div class="li-desc">II. İnönü'de İtalya çekilmeye başladı; Kütahya'da Sakarya doğusuna çekilme.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Sakarya (Ağustos 1921)</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">KARS + ANKARA</span>
+              </div>
+              <div class="li-desc">Hattı müdafaa yoktur, sathı müdafaa vardır • Gazi ve Mareşal unvanı.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Büyük Taarruz (1922)</strong>
+                
+              </div>
+              <div class="li-desc">Ordular ilk hedefiniz Akdeniz'dir • Mudanya Ateşkesi.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>I. TBMM Özellikleri</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Güçler Birliği</strong>
+                
+              </div>
+              <div class="li-desc">Yasama + yürütme + yargı (İstiklal Mahkemeleri) tek elde.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Meclis Hükûmeti</strong>
+                
+              </div>
+              <div class="li-desc">Meclis başkanı aynı zamanda hükûmet başkanıdır.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Yaptığı Tek İnkılap</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">SALTANAT</span>
+              </div>
+              <div class="li-desc">1 Kasım 1922'de Saltanatın kaldırılması.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text"><strong class="hl">Doğu Cephesi</strong> → <strong class="hl">Gümrü</strong> (Ermenistan, TBMM'nin ilk uluslararası zaferi); <strong class="hl">Güney</strong> → <strong class="hl">Ankara Antlaşması (1921)</strong> (Fransa, ilk İtilaf devleti tanıması); <strong class="hl">Sakarya</strong> → <strong class="hl">Kars Antlaşması</strong> (Doğu sınırı kesinleşti)!</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">İ-04</span>
+        <span class="sec-pill">1922–1923</span>
+        <div class="titles">
+          <h1>Mudanya'dan Lozan'a: Çözülen vs. Çözülemeyen Konular</h1>
+          <p>24 Temmuz 1923 Lozan Barış Antlaşması'nın kesin kazanımları ve ertelenen sorunlar</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">12 / 23</div>
+        <div class="brand-mini">2027 MEB-EKYS • İNKILAP TARİHİ</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">Mudanya = İstanbul + Boğazlar + Doğu Trakya</strong> (savaşılmadan!)  |  <strong class="hl">Lozan'da Çözülemeyen Tek Konu: MUSUL (Irak Sınırı)!</strong></span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text"><strong class="hl">Kapitülasyonlar</strong>, <strong class="hl">Düyun-ı Umumiye</strong> ve <strong class="hl">azınlık ayrıcalıkları</strong> Lozan'da tarihe gömüldü; sadece <strong class="hl">Musul</strong> çözülmedi, <strong class="hl">Boğazlar</strong> ise <strong class="hl">Montrö (1936)</strong> ile tam egemenliğimize geçti!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g2">
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Lozan'da Kesin Çözülen / Kazanımlar</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kapitülasyonlar</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">TAMAMEN KALDIRILDI</span>
+              </div>
+              <div class="li-desc">Ekonomik ve hukuki tam bağımsızlık sağlandı.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Azınlıklar</strong>
+                
+              </div>
+              <div class="li-desc">Tümü Türk vatandaşı kabul edildi; dış müdahale önlendi.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Dış Borçlar</strong>
+                
+              </div>
+              <div class="li-desc">Osmanlı'dan ayrılan devletlere paylaştırıldı; Düyun-ı Umumiye bitti.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Savaş Tazminatı</strong>
+                
+              </div>
+              <div class="li-desc">Yunanistan, Karaağaç'ı tazminat olarak verdi.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#E11D48; background:#FFFFFF;">
+    <div class="card-head" style="background:#BE123C; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Kısmen Çözülen / Ertelenen Konular</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#E11D4844;">
+        
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Irak Sınırı (Musul)</strong>
+                <span class="badge" style="background:#FFF1F2; color:#9F1239; border:1px solid #E11D4855;">ÇÖZÜLEMEDİ</span>
+              </div>
+              <div class="li-desc">9 ay içinde İngiltere ile ikili görüşmeye bırakıldı (1926 Ankara Ant.).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Boğazlar</strong>
+                <span class="badge" style="background:#FFF1F2; color:#9F1239; border:1px solid #E11D4855;">KOMİSYON</span>
+              </div>
+              <div class="li-desc">Başkanı Türk olan uluslararası komisyon → Montrö (1936) ile kalktı.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Yabancı Okullar</strong>
+                
+              </div>
+              <div class="li-desc">İç mesele sayıldı; Türk kanunlarına uymayanlar kapatıldı.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Hatay</strong>
+                
+              </div>
+              <div class="li-desc">Fransa mandasında özel yönetim → 1939'da ana vatana katıldı.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">Sınavda en sık sorulan: <strong class="hl">Lozan'da çözülemeyip sonraya bırakılan TEK konu Irak sınırı (Musul)</strong>dur; <strong class="hl">Hatay</strong> ise 1921 Ankara Antlaşmasıyla sınır dışı kalıp 1939'da katıldı.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">İ-05</span>
+        <span class="sec-pill">Atatürk İlkeleri</span>
+        <div class="titles">
+          <h1>Atatürk'ün 6 İlkesi &amp; Anahtar Kelimeler Çarkı</h1>
+          <p>Cumhuriyetçilik • Milliyetçilik • Halkçılık • Devletçilik • Laiklik • İnkılapçılık</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">13 / 23</div>
+        <div class="brand-mini">2027 MEB-EKYS • İNKILAP TARİHİ</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">C-M-H-D-L-İ</strong> = <strong class="hl">C</strong> (Seçim/Oy) • <strong class="hl">M</strong> (Dil/Tarih/Birlik) • <strong class="hl">H</strong> (Eşitlik/İmtiyazsız) • <strong class="hl">D</strong> (Fabrika/Plan) • <strong class="hl">L</strong> (Akıl/Bilim) • <strong class="hl">İ</strong> (Çağdaş/Dinamik)</span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text"><strong class="hl">Seçim ve TBMM</strong> görürsen <strong class="hl">Cumhuriyetçilik</strong>, <strong class="hl">eşitlik ve Soyadı</strong> görürsen <strong class="hl">Halkçılık</strong>, <strong class="hl">Sümerbank/plan</strong> görürsen <strong class="hl">Devletçilik</strong>, <strong class="hl">akıl-bilim ve Medeni Kanun</strong> görürsen <strong class="hl">Laiklik</strong> işaretle!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g3">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Cumhuriyetçilik</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Anahtar</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">EGEMENLİK</span>
+              </div>
+              <div class="li-desc">Seçme-seçilme, demokrasi, çok partili hayat, TBMM.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İnkılaplar</strong>
+                
+              </div>
+              <div class="li-desc">Saltanatın/Hilafetin kaldırılması, Cumhuriyetin ilanı, kadın hakları.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#E11D48; background:#FFFFFF;">
+    <div class="card-head" style="background:#BE123C; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Milliyetçilik</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#E11D4844;">
+        
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Anahtar</strong>
+                <span class="badge" style="background:#FFF1F2; color:#9F1239; border:1px solid #E11D4855;">BİRLİK</span>
+              </div>
+              <div class="li-desc">Ortak dil-tarih-ülkü, tam bağımsızlık, yerli malı.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İnkılaplar</strong>
+                
+              </div>
+              <div class="li-desc">TTK, TDK, Kabotaj Kanunu, Tevhid-i Tedrisat, İstiklal Marşı.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>Halkçılık</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Anahtar</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">EŞİTLİK</span>
+              </div>
+              <div class="li-desc">Sınıfsız ve imtiyazsız toplum, sosyal devlet, kamu yararı.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İnkılaplar</strong>
+                
+              </div>
+              <div class="li-desc">Aşar vergisinin kaldırılması, Soyadı Kanunu, kılık-kıyafet.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">4</span>
+      <span>Devletçilik</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Anahtar</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">KALKINMA</span>
+              </div>
+              <div class="li-desc">Özel sektörün yetersiz kaldığı alanda devlet yatırımı.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İnkılaplar</strong>
+                
+              </div>
+              <div class="li-desc">I. Beş Yıllık Sanayi Planı, Sümerbank, Etibank, MTA.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#4F46E5; background:#FFFFFF;">
+    <div class="card-head" style="background:#4338CA; color:#FFFFFF;">
+      <span class="c-num">5</span>
+      <span>Laiklik</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#4F46E544;">
+        
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Anahtar</strong>
+                <span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #4F46E555;">AKIL &amp; BİLİM</span>
+              </div>
+              <div class="li-desc">Din-devlet işlerinin ayrılması, vicdan özgürlüğü.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İnkılaplar</strong>
+                
+              </div>
+              <div class="li-desc">Halifeliğin/Şeriye Vekâletinin kaldırılması, Medeni Kanun, Tevhid-i Tedrisat.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#0D9488; background:#FFFFFF;">
+    <div class="card-head" style="background:#0F766E; color:#FFFFFF;">
+      <span class="c-num">6</span>
+      <span>İnkılapçılık</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#0D948844;">
+        
+          <li>
+            <span class="dot" style="background:#0D9488;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Anahtar</strong>
+                <span class="badge" style="background:#F0FDFA; color:#115E59; border:1px solid #0D948855;">DİNAMİZM</span>
+              </div>
+              <div class="li-desc">Çağdaşlaşma, yenileşme, durağanlığa karşı olma.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#0D9488;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İnkılaplar</strong>
+                
+              </div>
+              <div class="li-desc">Harf İnkılabı, takvim-saat-ölçü değişimi, tüm çağdaşlaşma adımları.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text"><strong class="hl">Türk Medeni Kanunu</strong> (1926) kadınlara <strong class="hl">siyasi hak vermemiştir!</strong> (Belediye 1930 • Muhtar 1933 • Vekil 1934 → <strong class="hl">BMW = 0-3-4</strong>).</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">İ-06</span>
+        <span class="sec-pill">1922–1937</span>
+        <div class="titles">
+          <h1>5 Alanda Cumhuriyet İnkılapları Kronolojik Tablosu</h1>
+          <p>Siyasi • Hukuk • Eğitim-Kültür • Toplumsal • Ekonomi alanındaki temel devrimler</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">14 / 23</div>
+        <div class="brand-mini">2027 MEB-EKYS • İNKILAP TARİHİ</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">BMV = 0-3-4</strong> (Kadın Siyasi Hakları: <strong class="hl">B</strong>elediye 1930 • <strong class="hl">M</strong>uhtar 1933 • <strong class="hl">V</strong>ekil 1934)  |  <strong class="hl">Tevhid-i Tedrisat = 3 Mart 1924</strong></span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text"><strong class="hl">3 Mart 1924</strong> üçlü devrim günüdür: <strong class="hl">Halifelik</strong> kalktı, <strong class="hl">Tevhid-i Tedrisat</strong> ile eğitim birleşti, <strong class="hl">Şeriye ve Evkaf</strong> kaldırıldı!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g5">
+        <div class="card" style="border-color:#1E3A5F;"><div class="card-head" style="background:#1E3A5F; color:#FFF; font-size:11px;">Siyasi</div><div class="card-body" style="padding:8px;"><ul class="tree" style="border-left-color:#1E3A5F44; gap:6px;"><li style="font-size:10px;"><span class="dot" style="background:#1E3A5F;"></span>1922 Saltanatın kaldırılması</li><li style="font-size:10px;"><span class="dot" style="background:#1E3A5F;"></span>1923 Cumhuriyetin ilanı</li><li style="font-size:10px;"><span class="dot" style="background:#1E3A5F;"></span>1924 Halifeliğin kaldırılması</li><li style="font-size:10px;"><span class="dot" style="background:#1E3A5F;"></span>1924/1928/1937 Anayasa değ.</li></ul></div></div><div class="card" style="border-color:#4F46E5;"><div class="card-head" style="background:#4338CA; color:#FFF; font-size:11px;">Hukuk</div><div class="card-body" style="padding:8px;"><ul class="tree" style="border-left-color:#4F46E544; gap:6px;"><li style="font-size:10px;"><span class="dot" style="background:#4F46E5;"></span>1924 Anayasası</li><li style="font-size:10px;"><span class="dot" style="background:#4F46E5;"></span>1926 Türk Medeni Kanunu (İsviçre)</li><li style="font-size:10px;"><span class="dot" style="background:#4F46E5;"></span>1926 Borçlar / Ceza Kanunu</li><li style="font-size:10px;"><span class="dot" style="background:#4F46E5;"></span>1930-33-34 Kadın siyasi hakları</li></ul></div></div><div class="card" style="border-color:#059669;"><div class="card-head" style="background:#047857; color:#FFF; font-size:11px;">Eğitim-Kültür</div><div class="card-body" style="padding:8px;"><ul class="tree" style="border-left-color:#05966944; gap:6px;"><li style="font-size:10px;"><span class="dot" style="background:#059669;"></span>1924 Tevhid-i Tedrisat</li><li style="font-size:10px;"><span class="dot" style="background:#059669;"></span>1928 Yeni Türk Harfleri</li><li style="font-size:10px;"><span class="dot" style="background:#059669;"></span>1928 Millet Mektepleri</li><li style="font-size:10px;"><span class="dot" style="background:#059669;"></span>1931 TTK • 1932 TDK • 1933 Ünv.</li></ul></div></div><div class="card" style="border-color:#C9A227;"><div class="card-head" style="background:#B38B16; color:#FFF; font-size:11px;">Toplumsal</div><div class="card-body" style="padding:8px;"><ul class="tree" style="border-left-color:#C9A22744; gap:6px;"><li style="font-size:10px;"><span class="dot" style="background:#C9A227;"></span>1925 Şapka Kanunu</li><li style="font-size:10px;"><span class="dot" style="background:#C9A227;"></span>1925 Tekke ve Zaviyeler</li><li style="font-size:10px;"><span class="dot" style="background:#C9A227;"></span>1926 Takvim-Saat-Ölçü</li><li style="font-size:10px;"><span class="dot" style="background:#C9A227;"></span>1934 Soyadı Kanunu</li></ul></div></div><div class="card" style="border-color:#E11D48;"><div class="card-head" style="background:#BE123C; color:#FFF; font-size:11px;">Ekonomi</div><div class="card-body" style="padding:8px;"><ul class="tree" style="border-left-color:#E11D4844; gap:6px;"><li style="font-size:10px;"><span class="dot" style="background:#E11D48;"></span>1923 İzmir İktisat Kongresi</li><li style="font-size:10px;"><span class="dot" style="background:#E11D48;"></span>1925 Aşar vergisinin kald.</li><li style="font-size:10px;"><span class="dot" style="background:#E11D48;"></span>1926 Kabotaj • 1927 Teşvik-i Sanayi</li><li style="font-size:10px;"><span class="dot" style="background:#E11D48;"></span>1933 I. Beş Yıllık Plan</li></ul></div></div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text"><strong class="hl">Kabotaj Kanunu (1 Temmuz 1926)</strong> Türk denizlerinde ticaret ve taşıma hakkını <strong class="hl">Türk vatandaşlarına</strong> vererek <strong class="hl">Milliyetçilik</strong> ilkesinin en net örneği olmuştur.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">İ-07</span>
+        <span class="sec-pill">1923–1939</span>
+        <div class="titles">
+          <h1>Atatürk Dönemi Türk Dış Politikası &amp; Çok Partili Hayat</h1>
+          <p>Barışçıl dış politika hamleleri (1926–1939) ve çok partili hayata geçiş denemeleri</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">15 / 23</div>
+        <div class="brand-mini">2027 MEB-EKYS • İNKILAP TARİHİ</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">TAYYAR</strong> (Balkan Antantı: <strong class="hl">T</strong>ürkiye, <strong class="hl">Y</strong>unanistan, <strong class="hl">Y</strong>ugoslavya, <strong class="hl">R</strong>omanya)  |  <strong class="hl">İ-İ-T-A</strong> (Sadabat Paktı: <strong class="hl">İ</strong>ran, <strong class="hl">İ</strong>rak, <strong class="hl">T</strong>ürkiye, <strong class="hl">A</strong>fganistan)</span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Batı sınırını <strong class="hl">Balkan Antantı (1934)</strong>, Boğazları <strong class="hl">Montrö (1936)</strong>, Doğu sınırını <strong class="hl">Sadabat Paktı (1937)</strong> ile güvenceye alan Türkiye, son barışçıl hamleyle <strong class="hl">Hatay'ı (1939)</strong> kazandı!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g2">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>1923–1939 Türk Dış Politikası</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>1926 Ankara Antlaşması</strong>
+                
+              </div>
+              <div class="li-desc">Musul İngiltere mandasındaki Irak'a bırakıldı.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>1930 Nüfus Mübadelesi</strong>
+                
+              </div>
+              <div class="li-desc">Yunanistan ile etabli sorunu çözüldü (dostluk dönemi).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>1932 Milletler Cemiyeti</strong>
+                
+              </div>
+              <div class="li-desc">İspanya'nın teklifi, Yunanistan'ın desteğiyle üyelik.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>1934 Balkan • 1936 Montrö • 1937 Sadabat</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">BARIŞ</span>
+              </div>
+              <div class="li-desc">1939: Hatay Meclisi kararıyla ana vatana katıldı.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Çok Partili Hayata Geçiş Denemeleri</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Cumhuriyet Halk Fırkası (1923)</strong>
+                
+              </div>
+              <div class="li-desc">İlk siyasi parti; kurucusu Mustafa Kemal.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Terakkiperver CF (1924)</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">İLK MUHALEFET</span>
+              </div>
+              <div class="li-desc">Kazım Karabekir liderliğinde; Şeyh Sait isyanıyla kapatıldı.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Serbest Cumhuriyet Fırkası (1930)</strong>
+                
+              </div>
+              <div class="li-desc">Fethi Okyar liderliğinde; rejim karşıtları sızınca kendini feshetti.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text"><strong class="hl">Terakkiperver CF</strong> (1924, Şeyh Sait sonrası) ve <strong class="hl">Serbest CF</strong> (1930, Menemen öncesi) Atatürk döneminde kapatılmıştır; çok partili hayata kalıcı geçiş <strong class="hl">1946</strong>'dadır.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">G-01</span>
+        <span class="sec-pill">Tarih — İlk Türkler</span>
+        <div class="titles">
+          <h1>İslamiyet Öncesi Türk Devletleri &amp; Kültür-Medeniyet</h1>
+          <p>Asya Hun, Kök Türk, Uygur özellikleri ile yönetim, ordu ve yazıtlar</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">16 / 23</div>
+        <div class="brand-mini">2027 MEB-EKYS • GENEL KÜLTÜR</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">Mete = Onlu Sistem</strong> • <strong class="hl">Kök Türk = İlk Millî Alfabe (Orhun)</strong> • <strong class="hl">Uygur = Yerleşik Hayat + Matbaa + Maniheizm</strong></span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Çadırda göçebe yaşayan Türkler, <strong class="hl">Uygur</strong> döneminde <strong class="hl">Maniheizm</strong> ile et yemeyi ve savaşı bırakıp <strong class="hl">yerleşik hayata, tapınağa ve kâğıt-matbaaya</strong> geçti!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g3">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Önemli Devletler</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Asya Hun (Mete Han)</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">MÖ 209</span>
+              </div>
+              <div class="li-desc">Bilinen ilk teşkilatlı Türk devleti; Onlu sistem (kara kuvvetleri).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>I. &amp; II. Kök Türk</strong>
+                
+              </div>
+              <div class="li-desc">Türk adını ilk kullanan; Orhun Yazıtları (Bilge Kağan, Kültigin, Tonyukuk).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Uygurlar</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">YERLEŞİK</span>
+              </div>
+              <div class="li-desc">Maniheizm, kâğıt-matbaa, duvar resmi (fresk), ilk kütüphane.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Yönetim &amp; Toplum</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kut Anlayışı</strong>
+                
+              </div>
+              <div class="li-desc">Yönetme yetkisinin Gök Tanrı'dan kan bağıyla geçtiğine inanış.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kurultay (Toy / Kengeş)</strong>
+                
+              </div>
+              <div class="li-desc">Devlet işlerinin görüşüldüğü danışma meclisi.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İkili Teşkilat</strong>
+                
+              </div>
+              <div class="li-desc">Doğu (asıl kağan) ve Batı (Yabgu) yönetimi.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>Kültür, Sanat &amp; Din</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Destanlar</strong>
+                
+              </div>
+              <div class="li-desc">Oğuz Kağan (Hun), Bozkurt-Ergenekon (Kök Türk), Türeyiş-Göç (Uygur).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Sanat &amp; Ölüm</strong>
+                
+              </div>
+              <div class="li-desc">Hayvan üslubu • Kurgan (mezar) • Balbal (mezar taşı).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text"><strong class="hl">Töre</strong>nin değişmez 4 ilkesi (<strong class="hl">K-U-T-İ</strong>): <strong class="hl">K</strong>önilik (Adalet), <strong class="hl">U</strong>zluk (İyilik), <strong class="hl">T</strong>üzlük (Eşitlik), <strong class="hl">K</strong>işilik (İnsanlık)!</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">G-02</span>
+        <span class="sec-pill">Tarih — Türk-İslam</span>
+        <div class="titles">
+          <h1>Türk-İslam Devletleri, Bilginler &amp; İlk Türkçe Eserler</h1>
+          <p>Karahanlılar, Gazneliler, Büyük Selçuklu ve 4 temel başyapıt</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">17 / 23</div>
+        <div class="brand-mini">2027 MEB-EKYS • GENEL KÜLTÜR</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">K-D-A-D</strong> (4 Büyük Eser: <strong class="hl">K</strong>utadgu Bilig [Yusuf Has Hacip] • <strong class="hl">D</strong>ivanü Lügati't-Türk [Kaşgarlı] • <strong class="hl">A</strong>tabetü'l-Hakayık [Edip Ahmet] • <strong class="hl">D</strong>ivan-ı Hikmet [Yesevi])</span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text"><strong class="hl">1071 Malazgirt</strong> ile Anadolu kapısı açıldı; <strong class="hl">Nizamülmülk</strong>'ün kurduğu <strong class="hl">Nizamiye Medreseleri</strong> ve <strong class="hl">Bimaristanlar</strong> (hem hastane hem tıp okulu!) bilim yuvası oldu.</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g2">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>İlk 4 Türk-İslam Eseri</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kutadgu Bilig (1069)</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">YUSUF HAS HACİP</span>
+              </div>
+              <div class="li-desc">Mutluluk veren bilgi • İlk siyasetname &amp; mesnevi.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Divanü Lügati't-Türk</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">KAŞGARLI MAHMUT</span>
+              </div>
+              <div class="li-desc">İlk Türkçe sözlük ve ilk Türk dünyası haritası.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Atabetü'l-Hakayık</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">EDİP AHMET</span>
+              </div>
+              <div class="li-desc">Hakikatlerin eşiği • Ahlak ve nasihat kitabı.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Divan-ı Hikmet</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">AHMET YESEVİ</span>
+              </div>
+              <div class="li-desc">İlk tasavvufi eser (hece ölçüsü).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Büyük Bilginler &amp; Kurumlar</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Farabi • İbn-i Sina</strong>
+                
+              </div>
+              <div class="li-desc">Muallim-i Sani (Farabi) • Tıbbın Kanunu / Avicenna (İbn-i Sina).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Harezmi • Biruni</strong>
+                
+              </div>
+              <div class="li-desc">Cebir ve sıfır (Harezmi) • Asarü'l-Bakiye (Biruni).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Nizamiye Medresesi</strong>
+                
+              </div>
+              <div class="li-desc">Büyük Selçuklu'da burslu ve özerk eğitim kurumu.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Bimaristan</strong>
+                
+              </div>
+              <div class="li-desc">Hem hasta tedavisi hem uygulamalı tıp eğitimi.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text"><strong class="hl">İlk Türk-İslam devleti</strong> (Orta Asya) <strong class="hl">Karahanlılar</strong>dır; <strong class="hl">İslamiyeti kabul eden ilk Türk boyu</strong> ise <strong class="hl">Karluklar</strong> (Talas 751)!</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">G-03</span>
+        <span class="sec-pill">Osmanlı Kültür-Medeniyet</span>
+        <div class="titles">
+          <h1>Osmanlı Devlet Teşkilatı: Divan, 3 Sınıf &amp; Toprak</h1>
+          <p>Seyfiye • İlmiye • Kalemiye, Divan-ı Hümayun üyeleri ve Dirlik toprak sistemi</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">18 / 23</div>
+        <div class="brand-mini">2027 MEB-EKYS • GENEL KÜLTÜR</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">S-İ-K</strong> = <strong class="hl">S</strong>eyfiye (Kılıç/Asker) • <strong class="hl">İ</strong>lmiye (Din/Hukuk/Eğitim) • <strong class="hl">K</strong>alemiye (Kalem/Bürokrasi-Maliye)</span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Savaşta kılıç çeken <strong class="hl">Sadrazam/Kaptan-ı Derya (Seyfiye)</strong>, mahkemede karar veren <strong class="hl">Kazasker/Kadı (İlmiye)</strong>, ferman yazıp vergi sayan <strong class="hl">Nişancı/Defterdar (Kalemiye)</strong>dir!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g3">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>3 Yönetici Sınıf</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Seyfiye (Ehl-i Örf)</strong>
+                
+              </div>
+              <div class="li-desc">Sadrazam, Vezirler, Kaptan-ı Derya, Yeniçeri Ağası.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İlmiye (Ehl-i Şer)</strong>
+                
+              </div>
+              <div class="li-desc">Şeyhülislam, Kazasker, Kadı, Müderris.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kalemiye (Ehl-i Kalem)</strong>
+                
+              </div>
+              <div class="li-desc">Nişancı, Defterdar, Reisülküttab.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Toprak Sistemi (Miri)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Dirlik (Tımar)</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">H-Z-T</span>
+              </div>
+              <div class="li-desc">Has (100b+) • Zeamet (20–100b) • Tımar (3–20b) → Cebelü (atlı asker).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Mukataa / İltizam</strong>
+                
+              </div>
+              <div class="li-desc">Geliri doğrudan hazineye giden; vergi toplama ihalesi.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Vakıf Toprak</strong>
+                
+              </div>
+              <div class="li-desc">Hayır, eğitim ve sağlık hizmetlerine ayrılan gelir.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>Eğitim &amp; Sosyal Kurumlar</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Enderun Mektebi</strong>
+                
+              </div>
+              <div class="li-desc">Saray içinde devşirme yönetici yetiştiren okul.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Medreseler</strong>
+                
+              </div>
+              <div class="li-desc">İlk medrese İznik (Orhan Bey); Sahn-ı Seman (Fatih).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Darülaceze / Darüleytam</strong>
+                
+              </div>
+              <div class="li-desc">1895 Darülaceze (II. Abdülhamid) • 1914 Darüleytam (yetim).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text"><strong class="hl">Dirlik (Tımar)</strong> sisteminde toprak <strong class="hl">Miri (Devlet)</strong> malıdır; <strong class="hl">Has</strong> (100 bin akçe+), <strong class="hl">Zeamet</strong> (20–100 bin), <strong class="hl">Tımar</strong> (3–20 bin) olarak ayrılır.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">G-04</span>
+        <span class="sec-pill">Osmanlı Islahatları</span>
+        <div class="titles">
+          <h1>Lale Devri'nden Meşrutiyet'e Islahatlar &amp; Fikir Akımları</h1>
+          <p>Batılılaşma adımları, Tanzimat–Islahat fermanları ve 4 fikir akımı</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">19 / 23</div>
+        <div class="brand-mini">2027 MEB-EKYS • GENEL KÜLTÜR</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">T-I-M</strong> (<strong class="hl">T</strong>anzimat 1839 → <strong class="hl">I</strong>slahat 1856 → <strong class="hl">M</strong>eşrutiyet 1876/1908)  |  <strong class="hl">4 Fikir: O-İ-T-B</strong> (Osmanlıcılık, İslamcılık, Türkçülük, Batıcılık)</span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text"><strong class="hl">Lale Devri</strong>'nde Batı'dan ilk kez matbaa geldi (III. Ahmet); <strong class="hl">Tanzimat</strong> ile herkes eşitlendi, <strong class="hl">Islahat</strong> ile azınlıklara haklar arttı, <strong class="hl">1876 Kanun-ı Esasi</strong> ile ilk kez Meclis açıldı!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g2">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Önemli Islahat Dönemleri</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Lale Devri (1718–1730)</strong>
+                
+              </div>
+              <div class="li-desc">Pasarofça–Patrona Halil • Matbaa, geçici elçilik, çiçek aşısı, tulumbacılar.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>III. Selim (Nizam-ı Cedid)</strong>
+                
+              </div>
+              <div class="li-desc">Daimî elçilikler (Londra), İrad-ı Cedid hazinesi.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>II. Mahmut</strong>
+                
+              </div>
+              <div class="li-desc">Yeniçeri Ocağı kaldırma (1826), Takvim-i Vekayi, ilköğretim zorunluluğu.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Tanzimat (1839) • Islahat (1856)</strong>
+                
+              </div>
+              <div class="li-desc">Hukuk üstünlüğü ve anayasal yönetime geçiş (1876 Kanun-ı Esasi).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>4 Fikir Akımı</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Osmanlıcılık</strong>
+                
+              </div>
+              <div class="li-desc">Din-dil ayrımı olmadan tüm tebaayı eşit vatandaş sayma (Jön Türkler).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İslamcılık (Ümmetçilik)</strong>
+                
+              </div>
+              <div class="li-desc">Tüm Müslümanları halife etrafında toplama (M. Akif).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Türkçülük (Milliyetçilik)</strong>
+                
+              </div>
+              <div class="li-desc">Millî bilinç ve dil-kültür birliği (Ziya Gökalp, Ö. Seyfettin).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Batıcılık</strong>
+                
+              </div>
+              <div class="li-desc">Bilim, teknik ve hukukta Avrupa'yı örnek alma (T. Fikret).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text"><strong class="hl">İlk Türk matbaası</strong> (İbrahim Müteferrika, 1727) <strong class="hl">Lale Devri</strong>nde <strong class="hl">III. Ahmet</strong> zamanında açıldı (<strong class="hl">dini kitap basılmadı!</strong>).</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">G-05</span>
+        <span class="sec-pill">Türkiye Fiziki Coğrafya</span>
+        <div class="titles">
+          <h1>Türkiye Yer Şekilleri: Dağlar, Ovalar, Göller &amp; Akarsular</h1>
+          <p>Kıvrım-kırık-volkanik dağlar, karstik şekiller ve dışa/kapalı akarsu havzaları</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">20 / 23</div>
+        <div class="brand-mini">2027 MEB-EKYS • GENEL KÜLTÜR</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">Kırık Dağlar: K-A-Z-M-A-Y-U-T-B-O-Z</strong> (Kaz, Madra, Yunt, Boz, Aydın, Menteşe, Nur)  |  <strong class="hl">Karstik Ovalar: T-A-K-K-E-M</strong></span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text"><strong class="hl">Ege'deki kırık dağlar</strong> (*horst-graben*) denize <strong class="hl">dik</strong> uzanır; o yüzden deniz havası içeri girer ve girintili çıkıntılı kıyılar oluşur!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g3">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Dağ Tipleri</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kıvrım Dağlar</strong>
+                
+              </div>
+              <div class="li-desc">Kuzey Anadolu (Kaçkar, Ilgaz) ve Toroslar (Bolkar, Aladağlar).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kırık Dağlar (Horst)</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">EGE + NUR</span>
+              </div>
+              <div class="li-desc">Kaz, Madra, Yunt, Boz, Aydın, Menteşe, Amanos (Nur).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Volkanik Dağlar</strong>
+                
+              </div>
+              <div class="li-desc">Ağrı, Tendürek, Süphan, Nemrut • Erciyes, Hasan, Melendiz.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Karstik &amp; Delta Ovaları</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Karstik (TAKKEM)</strong>
+                
+              </div>
+              <div class="li-desc">Tefenni, Acıpayam, Korkuteli, Kestel, Elmalı, Muğla.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Delta Ovaları</strong>
+                
+              </div>
+              <div class="li-desc">Çukurova (Seyhan-Ceyhan), Bafra (Kızılırmak), Çarşamba (Yeşilırmak).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kıyı Tipleri</strong>
+                
+              </div>
+              <div class="li-desc">Boyuna (Karadeniz-Akdeniz) • Enine (Ege) • Ria (Boğazlar) • Dalmaçya (Kaş).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>Göller &amp; Akarsular</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Tektonik / Karstik</strong>
+                
+              </div>
+              <div class="li-desc">Tuz, İznik, Sapanca (Tektonik) • Salda, Kestel (Karstik).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Volkanik Set</strong>
+                
+              </div>
+              <div class="li-desc">Van Gölü (en büyük!), Nemrut (krater), Erçek, Çıldır.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Dışa Akanlar</strong>
+                
+              </div>
+              <div class="li-desc">Fırat, Dicle (Basra) • Aras, Kura (Hazar) • Çoruh (Karadeniz).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text"><strong class="hl">Tuz Gölü, Van Gölü, Burdur ve Acıgöl</strong> <strong class="hl">kapalı havza</strong>dır; <strong class="hl">Fırat, Dicle, Aras, Kura, Çoruh</strong> ise <strong class="hl">Türkiye'den doğup yurt dışına</strong> dökülür!</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">G-06</span>
+        <span class="sec-pill">İklim, Rüzgâr &amp; Bitki</span>
+        <div class="titles">
+          <h1>Türkiye İklimi, Rüzgârlar (KAYIP SAKAL) &amp; Toprak/Bitki</h1>
+          <p>Basınç merkezleri, yerel rüzgâr yönleri, 4 iklim tipi ve karakteristik bitki örtüsü</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">21 / 23</div>
+        <div class="brand-mini">2027 MEB-EKYS • GENEL KÜLTÜR</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">KA-YIP SA-KAL</strong> (Saat Yönü: <strong class="hl">Ka</strong>rayel • <strong class="hl">Yı</strong>ldız • <strong class="hl">P</strong>oyraz [SOĞUK]  |  <strong class="hl">Sa</strong>myeli • <strong class="hl">K</strong>ıble • <strong class="hl">L</strong>odos [SICAK])</span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Kuzeyden esen <strong class="hl">K-Y-P</strong> soğutur (Sibirya/İzlanda), güneyden esen <strong class="hl">S-K-L</strong> ısıtır (Basra/Asor) — <strong class="hl">Lodos</strong> kışın soba zehirlenmesine yol açan sıcak rüzgârdır!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g2">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Yerel Rüzgârlar (KAYIP SAKAL)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Soğuk (Kuzeyden)</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">KA-YIP</span>
+              </div>
+              <div class="li-desc">Karayel (KB) • Yıldız (K) • Poyraz (KD).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Sıcak (Güneyden)</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">SA-KAL</span>
+              </div>
+              <div class="li-desc">Samyeli/Keşişleme (GD) • Kıble (G) • Lodos (GB).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Fön Rüzgârı</strong>
+                
+              </div>
+              <div class="li-desc">Dağ yamacından inerken her 100 m'de +1 °C ısınan kurutucu rüzgâr (Rize mikroklima).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>İklim • Toprak • Bitki Eşlemesi</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Akdeniz İklimi</strong>
+                
+              </div>
+              <div class="li-desc">Terra-Rossa (kırmızı toprak) • Kızılçam / Maki • Kış yağışlı.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Karadeniz İklimi</strong>
+                
+              </div>
+              <div class="li-desc">Kahverengi orman toprağı • Geniş/iğne yaprak • Her mevsim yağışlı.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Karasal (Bozkır)</strong>
+                
+              </div>
+              <div class="li-desc">Kestane/kahverengi step • Bozkır • İlkbahar yağışlı.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Sert Karasal (Erzurum-Kars)</strong>
+                
+              </div>
+              <div class="li-desc">Çernezyom (kara toprak — en verimli!) • Alpin çayır • Yaz yağışlı.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text"><strong class="hl">En fazla yağış:</strong> Karadeniz → <strong class="hl">Sonbahar</strong> • İç/Doğu Anadolu → <strong class="hl">İlkbahar/Yaz (42’ler)</strong> • Akdeniz → <strong class="hl">Kış</strong>!</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">G-07</span>
+        <span class="sec-pill">Beşerî &amp; Ekonomik</span>
+        <div class="titles">
+          <h1>Türkiye Nüfusu, Tarım, Madenler &amp; Enerji Kaynakları</h1>
+          <p>Yoğunluk türleri, lider tarım/maden ürünleri ve stratejik enerji-ulaşım projeleri</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">22 / 23</div>
+        <div class="brand-mini">2027 MEB-EKYS • GENEL KÜLTÜR</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">Aritmetik = Alan</strong> • <strong class="hl">Fizyolojik = Ekili Alan</strong> • <strong class="hl">Tarımsal = Çiftçi / Ekili Alan</strong>  |  <strong class="hl">BOR = Dünya %73 Lider!</strong></span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Çay <strong class="hl">Rize</strong>'de, fındık <strong class="hl">Ordu</strong>'da, incir-zeytin <strong class="hl">Ege</strong>'de, bor <strong class="hl">Eskişehir-Balıkesir</strong>'de, taş kömürü <strong class="hl">Zonguldak</strong>'ta, linyit <strong class="hl">Afşin-Elbistan</strong>'da!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g3">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Nüfus &amp; Yoğunluk</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Aritmetik Yoğunluk</strong>
+                
+              </div>
+              <div class="li-desc">Toplam nüfus / Toplam yüz ölçümü.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Fizyolojik Yoğunluk</strong>
+                
+              </div>
+              <div class="li-desc">Toplam nüfus / Ekili-dikili tarım alanı.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Tarımsal Yoğunluk</strong>
+                
+              </div>
+              <div class="li-desc">Tarım nüfusu / Tarım alanı (en yüksek: Doğu Karadeniz).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Madenler &amp; Enerji</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Bor (Dünya 1.'si)</strong>
+                
+              </div>
+              <div class="li-desc">Bigadiç, Susurluk, Emet, Kırka.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Taş Kömürü / Linyit</strong>
+                
+              </div>
+              <div class="li-desc">Zonguldak (demir-çelik) • Afşin-Elbistan, Soma, Tunçbilek.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Doğal Gaz / Petrol</strong>
+                
+              </div>
+              <div class="li-desc">Karadeniz Sakarya Gaz Sahası • Batman/Gabar petrol.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>Boru Hatları &amp; Projeler</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Doğal Gaz Hatları</strong>
+                
+              </div>
+              <div class="li-desc">TANAP (Azerbaycan) • TürkAkım (Rusya) • Mavi Akım.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Nükleer &amp; Yenilenebilir</strong>
+                
+              </div>
+              <div class="li-desc">Akkuyu NGS • Güneş (Karapınar) • Rüzgâr (Ege-Marmara).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text"><strong class="hl">Tarımsal nüfus yoğunluğu</strong> dağlık ve tarım alanı dar olan <strong class="hl">Doğu Karadeniz ve Doğu Anadolu</strong>'da çok <strong class="hl">YÜKSEK</strong>, düz olan <strong class="hl">Konya ve Çukurova</strong>'da <strong class="hl">DÜŞÜK</strong>tür!</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">G-08</span>
+        <span class="sec-pill">Kuruluşlar &amp; Güncel</span>
+        <div class="titles">
+          <h1>Uluslararası Örgütler, UNESCO Türkiye &amp; Millî Teknoloji</h1>
+          <p>BM organları, NATO, OECD, TDT, güncel UNESCO mirasları ve savunma-uzay projeleri</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">23 / 23</div>
+        <div class="brand-mini">2027 MEB-EKYS • GENEL KÜLTÜR</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">BM 5 Daimî (F-İ-R-Ç-A):</strong> <strong class="hl">F</strong>ransa • <strong class="hl">İ</strong>ngiltere • <strong class="hl">R</strong>usya • <strong class="hl">Ç</strong>in • <strong class="hl">A</strong>BD  |  <strong class="hl">2023 UNESCO: Gordion + Ahşap Hipostil Camiler</strong></span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text"><strong class="hl">BM Güvenlik Konseyi</strong>'ndeki veto yetkili 5 ülke <strong class="hl">FIRÇA</strong>'dır; <strong class="hl">Türkiye'nin UNESCO mirası</strong>na 2023'te <strong class="hl">Gordion</strong> ve <strong class="hl">5 Ahşap Hipostil Cami</strong> eklendi!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g3">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>BM &amp; Büyük Örgütler</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>BM (1945 — New York)</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">FIRÇA</span>
+              </div>
+              <div class="li-desc">5 daimî veto üyesi: Fransa, İngiltere, Rusya, Çin, ABD.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>NATO (1949 — Brüksel)</strong>
+                
+              </div>
+              <div class="li-desc">Türkiye 1952'de üye oldu.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>UNESCO / OECD / TDT</strong>
+                
+              </div>
+              <div class="li-desc">UNESCO (Paris) • OECD (Paris) • TDT (İstanbul Sekreterya).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>UNESCO Türkiye Mirasları</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İlk Eklenenler (1985)</strong>
+                
+              </div>
+              <div class="li-desc">İstanbul Tarihi Alanları, Divriği Ulu Cami, Göreme.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Son Eklenenler (2023)</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">2023</span>
+              </div>
+              <div class="li-desc">Gordion (Ankara) • Anadolu'nun Orta Çağ Ahşap Hipostil Camileri.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Diğer Ünlüler</strong>
+                
+              </div>
+              <div class="li-desc">Göbeklitepe (2018), Arslantepe (2021), Efes, Troya, Nemrut.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>Millî Teknoloji &amp; Uzay</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Havacılık &amp; Savunma</strong>
+                
+              </div>
+              <div class="li-desc">KAAN, Kızılelma, Bayraktar TB2/TB3, Akıncı, Hürjet, TCG Anadolu.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Otomotiv &amp; Uzay</strong>
+                
+              </div>
+              <div class="li-desc">TOGG • Türksat 6A (ilk yerli haberleşme uydusu) • İlk astronot Alper Gezeravcı.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text"><strong class="hl">Uluslararası Adalet Divanı</strong> merkezi <strong class="hl">Lahey</strong>'dedir (BM'nin New York dışındaki tek ana organı!). <strong class="hl">UNESCO</strong> merkezi <strong class="hl">Paris</strong>, <strong class="hl">NATO</strong> merkezi <strong class="hl">Brüksel</strong>'dedir.</span>
+    </div>
+  </section>
+  
+  <section class="page back-page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill" style="background:#C9A227; color:#12243B;">ÖZET</span>
+        <span class="sec-pill">55/55 Kavram Haritası Tamamlandı</span>
+        <div class="titles">
+          <h1>Tek Bakışta EB • İnkılap • GK: 23 Hafıza Şifresi &amp; Kritik Özet</h1>
+          <p>TYMM (16) + Mevzuat (16) + EB (8) + İnkılap (7) + GK (8) = 55 haritalık tam EKYS görsel arşivi</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">25 / 25</div>
+        <div class="brand-mini">ARKA KAPAK • ÖZET</div>
+      </div>
+    </div>
+    <div class="back-grid">
+      <div class="ch-item"><span>E-01</span><strong>Yönetim Kuramları</strong></div><div class="ch-item"><span>E-02</span><strong>Liderlik Stilleri &amp; French-Raven 5 Güç Kaynağı</strong></div><div class="ch-item"><span>E-03</span><strong>Örgüt Kültürü, İklimi, Adalet &amp; Bağlılık</strong></div><div class="ch-item"><span>E-04</span><strong>Eğitim Denetimi Yaklaşımları</strong></div><div class="ch-item"><span>E-05</span><strong>Motivasyon Kuramları &amp; 5 Çatışma Yönetimi Stratejisi</strong></div><div class="ch-item"><span>E-06</span><strong>Katz Yönetici Yeterlilikleri &amp; Örgütsel İletişim Ağları</strong></div><div class="ch-item"><span>E-07</span><strong>Program Türleri</strong></div><div class="ch-item"><span>E-08</span><strong>Okul Güvenliği, 5×5 İSG Risk Matrisi &amp; Kriz Aşamaları</strong></div><div class="ch-item"><span>İ-01</span><strong>Trablusgarp, Balkanlar, I. Dünya Savaşı &amp; Mondros</strong></div><div class="ch-item"><span>İ-02</span><strong>Cemiyetler, Genelgeler &amp; Kongreler Zinciri</strong></div><div class="ch-item"><span>İ-03</span><strong>I. TBMM, Sevr &amp; 3 Cephe</strong></div><div class="ch-item"><span>İ-04</span><strong>Mudanya'dan Lozan'a</strong></div><div class="ch-item"><span>İ-05</span><strong>Atatürk'ün 6 İlkesi &amp; Anahtar Kelimeler Çarkı</strong></div><div class="ch-item"><span>İ-06</span><strong>5 Alanda Cumhuriyet İnkılapları Kronolojik Tablosu</strong></div><div class="ch-item"><span>İ-07</span><strong>Atatürk Dönemi Türk Dış Politikası &amp; Çok Partili Hayat</strong></div><div class="ch-item"><span>G-01</span><strong>İslamiyet Öncesi Türk Devletleri &amp; Kültür-Medeniyet</strong></div><div class="ch-item"><span>G-02</span><strong>Türk-İslam Devletleri, Bilginler &amp; İlk Türkçe Eserler</strong></div><div class="ch-item"><span>G-03</span><strong>Osmanlı Devlet Teşkilatı</strong></div><div class="ch-item"><span>G-04</span><strong>Lale Devri'nden Meşrutiyet'e Islahatlar &amp; Fikir Akımları</strong></div><div class="ch-item"><span>G-05</span><strong>Türkiye Yer Şekilleri</strong></div><div class="ch-item"><span>G-06</span><strong>Türkiye İklimi, Rüzgârlar</strong></div><div class="ch-item"><span>G-07</span><strong>Türkiye Nüfusu, Tarım, Madenler &amp; Enerji Kaynakları</strong></div><div class="ch-item"><span>G-08</span><strong>Uluslararası Örgütler, UNESCO Türkiye &amp; Millî Teknoloji</strong></div>
+    </div>
+    <div class="trap-bar" style="background:#EEF3F9; border-color:#1E3A5F55;">
+      <span class="trap-badge" style="background:#1E3A5F; color:#F3DE9A;">★ TÜM SERİ HAZIR</span>
+      <span class="trap-text" style="color:#1E3A5F;">3 kitapçıkla toplam <strong>55 görsel kavram haritası</strong> (TYMM 16 + Mevzuat 16 + EB/İnkılap/GK 23) eksiksiz tamamlandı!</span>
+    </div>
+  </section>
+</body>
+</html>

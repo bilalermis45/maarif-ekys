@@ -1,0 +1,343 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-cografya",
+  "modul_adi": "Türkiye Coğrafyası",
+  "test_no": 30,
+  "test_adi": "Coğrafya — Seri 11 (Türkiye Fiziki Coğrafyası: Dağlar, Platolar, Ovalar, Kıyı Tipleri, Basınç Merkezleri, Rüzgârlar ve Toprak Tipleri)",
+  "sorular": [
+    {
+      "id": "gk-t30-s01",
+      "kazanim": "Türkiye'deki kıvrım ve kırık (horst-graben) dağ oluşumlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ülkemizde III. Jeolojik Zaman'da oluşan sert yapılı kütlelerin yan basınçlara dayanamayarak kırılması sonucunda Batı Anadolu'da horst-graben sistemleri gelişmiştir. Aşağıdaki dağlardan hangisi bu kırılma (orojenez) süreciyle oluşan horst dağlarından biri **değildir**?",
+      "siklar": {
+        "A": "Edremit Körfezi kuzeyinde uzanan Kaz Dağları",
+        "B": "Bakırçay ile Gediz grabenleri arasındaki Yunt Dağları",
+        "C": "Doğu Karadeniz'in kıvrım kuşağındaki Kaçkar Dağları",
+        "D": "Küçük Menderes ile Büyük Menderes arasındaki Aydın Dağları",
+        "E": "Hatay sınırları içinde yer alan Amanos (Nur) Dağları"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kaçkar Dağları, Kuzey Anadolu Dağları sistemi içinde Alp-Himalaya orojenezine bağlı kıvrılma sonucunda oluşmuş bir kıvrım dağıdır; kırık (horst) dağı **değildir**. En güçlü çeldirici olan Amanos (Nur) Dağları ise Ege Bölgesi dışında yer almasına rağmen Türkiye'deki en belirgin kırık (horst) dağlarından biridir.",
+      "ilgili_kavramlar": [
+        "Kırık Dağlar",
+        "Horst-Graben",
+        "Kıvrım Dağları",
+        "Kaçkar Dağları",
+        "Amanos Dağları"
+      ]
+    },
+    {
+      "id": "gk-t30-s02",
+      "kazanim": "Türkiye'deki plato türlerini ve oluşum özelliklerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Akarsular tarafından derince yarılmış, çevresine göre yüksekte kalan hafif dalgalı düzlüklere plato denir. Türkiye'de kalker gibi kolay eriyebilen kayaçlar üzerinde gelişmiş, nüfus yoğunluğu düşük ve kıl keçisi yetiştiriciliğinin yaygın olduğu karstik plato aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Akdeniz Bölgesi'ndeki Taşeli Platosu",
+        "B": "İç Anadolu'da yer alan Haymana Platosu",
+        "C": "Doğu Anadolu'daki Erzurum-Kars Platosu",
+        "D": "Marmara Bölgesi'ndeki Çatalca-Kocaeli Platosu",
+        "E": "Güney Doğu Anadolu'daki Gaziantep Platosu"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Taşeli Platosu (Teke Platosu ile birlikte), kalkerli (karstik) arazi yapısı nedeniyle suların yer altına sızdığı, tarım alanlarının dar olduğu ve kıl keçisi yetiştiriciliğinin öne çıktığı karstik platodur. En güçlü çeldirici olan Obruk dışındaki İç Anadolu platolarından Haymana ise yatay duruşlu (tabaka düzlüğü) plato özelliği taşır.",
+      "ilgili_kavramlar": [
+        "Taşeli Platosu",
+        "Karstik Plato",
+        "Tabaka Düzlüğü",
+        "Aşınım Platosu"
+      ]
+    },
+    {
+      "id": "gk-t30-s03",
+      "kazanim": "Türkiye'deki kıyı tiplerini ve görüldükleri yöreleri eşleştirme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Kıyıya paralel uzanan dağ sıraları arasındaki vadilerin deniz suları altında kalmasıyla oluşan, çok sayıda küçük ada ve kıyıya paralel uzanan ince adacıkların bulunduğu Dalmaçya kıyı tipinin Türkiye'deki en tipik örneği aşağıdakilerden hangisinde görülür?",
+      "siklar": {
+        "A": "Karadeniz'de Sinop ve Samsun arasındaki kıyılarda",
+        "B": "Marmara Denizi'ndeki Büyükçekmece ve Terkos çevresinde",
+        "C": "Güneybatı Anadolu'da Gökova ve Fethiye körfezlerinde",
+        "D": "Ege kıyılarında Çeşme ile Kuşadası arasındaki alanda",
+        "E": "Antalya'nın Kaş ilçesi ile Kekova arasındaki kıyılarda"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Dalmaçya kıyı tipinin Türkiye'deki en tipik örneği Antalya ilinin Kaş ilçesi ile Kekova (Finike) arasındaki kıyılarda görülür. En güçlü çeldirici olan Büyükçekmece ve Terkos çevresinde ise koy ve körfez önlerinin kıyı kordonlarıyla kapanması sonucu oluşan limanlı kıyı tipi hâkimdir.",
+      "ilgili_kavramlar": [
+        "Dalmaçya Kıyı Tipi",
+        "Kaş-Kekova",
+        "Limanlı Kıyı Tipi",
+        "Ria Kıyı Tipi"
+      ]
+    },
+    {
+      "id": "gk-t30-s04",
+      "kazanim": "Türkiye'de görülen zonal toprak tiplerini ve iklim ilişkilerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Doğu Karadeniz'in yüksek kesimlerinde, özellikle Erzurum-Kars yöresindeki çayır bitki örtüsü altında oluşan; humus bakımından son derece zengin, koyu renkli ve doğal verimliliği çok yüksek olmasına karşın düşük sıcaklık nedeniyle tarımda sınırlı yararlanılabilen toprak tipi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Akdeniz iklim kuşağının kireçli arazilerindeki Terra Rossa",
+        "B": "Sert karasal iklim ve çayır altındaki Çernezyom topraklar",
+        "C": "İç Anadolu'nun yarı kurak steplerindeki Kahverengi step toprağı",
+        "D": "Karadeniz'in aşırı yıkanmış orman altındaki Podzol toprakları",
+        "E": "Akarsuların taşıyıp biriktirdiği verimli Alüvyal topraklar"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Çernezyom (kara toprak), sert karasal iklimin hüküm sürdüğü Erzurum-Kars platosunda gür çayır bitki örtüsü altında gelişir; humus oranı çok yüksek olmasına rağmen uzun ve soğuk kışlar tarımsal kullanımı sınırlandırır. En güçlü çeldirici olan Terra Rossa ise Akdeniz iklim kuşağında kalker üzerinde oluşan demir oksitçe zengin kırmızı renkli topraklardır.",
+      "ilgili_kavramlar": [
+        "Çernezyom",
+        "Terra Rossa",
+        "Zonal Topraklar",
+        "Alüvyal Toprak"
+      ]
+    },
+    {
+      "id": "gk-t30-s05",
+      "kazanim": "Türkiye'deki yerel rüzgârların (KAYIP SAKAL) yön ve sıcaklık etkilerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'yi etkileyen yerel rüzgârlar 'KAYIP SAKAL' kodlamasıyla özetlenmektedir.\n\nI. Kuzeybatıdan esen Karayel ve kuzeyden esen Yıldız, enlem etkisiyle sıcaklığı düşürür.\nII. Güneybatıdan esen Lodos, kış mevsiminde fırtınalara ve soba zehirlenmelerine yol açabilir.\nIII. Güneydoğudan esen Samyeli (Keşişleme), İç Anadolu'ya serinletici ve bol yağışlı hava taşır.\n\nYukarıdaki ifadelerden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kuzey sektörlü Karayel, Yıldız ve Poyraz kutup kökenli olduğu için sıcaklığı düşürür (I doğru); güneybatıdan esen Lodos sıcaklığı artırır ve kışın ters rüzgâr etkisiyle baca zehirlenmelerine neden olabilir (II doğru). III. öncül yanlıştır; çünkü güneydoğudan esen Samyeli (Keşişleme) sıcak ve kuru hava taşıyarak buharlaşmayı artırır.",
+      "ilgili_kavramlar": [
+        "KAYIP SAKAL",
+        "Karayel",
+        "Yıldız",
+        "Lodos",
+        "Samyeli"
+      ]
+    },
+    {
+      "id": "gk-t30-s06",
+      "kazanim": "Türkiye'yi etkileyen basınç merkezlerinin mevsimlik etkilerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'nin iklim koşullarını yıl boyunca etkileyen dört temel basınç merkezi bulunmaktadır.\n\nI. Sibirya Termik Yüksek Basıncı kışın etkili olduğunda Doğu Anadolu'da ayaz ve çok düşük sıcaklıklar görülür.\nII. Basra Termik Alçak Basıncı yaz mevsiminde Güneydoğu Anadolu'da aşırı sıcak ve kuraklığa yol açar.\nIII. İzlanda Dinamik Alçak Basıncı yalnızca yaz mevsiminde etkili olarak iç kesimlere konveksiyonel yağış getirir.\n\nYukarıdaki bilgilerden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Sibirya Termik Yüksek Basıncı kışın sert soğuklara (I), Basra Termik Alçak Basıncı ise yazın Güneydoğu Anadolu'da aşırı sıcaklık ve buharlaşmaya (II) neden olur. III. öncül yanlıştır; İzlanda Dinamik Alçak Basıncı yıl boyunca (özellikle kışın) etkili olarak batıdan ılık ve yağışlı cephesel hava kütleleri taşır.",
+      "ilgili_kavramlar": [
+        "Sibirya YB",
+        "Basra AB",
+        "İzlanda AB",
+        "Asor YB"
+      ]
+    },
+    {
+      "id": "gk-t30-s07",
+      "kazanim": "Türkiye'deki delta ve karstik ovaların dağılışını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'nin yer şekilleri içinde tarımsal verimliliği yüksek ovalar oluşum kökenlerine göre farklılık gösterir.\n\nI. Bafra ve Çarşamba ovaları Karadeniz kıyısında akarsuların taşıdığı alüvyonlarla oluşmuş delta ovalarıdır.\nII. Acıpayam, Elmalı ve Kestel ovaları Akdeniz Bölgesi ve çevresindeki karstik (polye) ovalara örnektir.\nIII. Çukurova ve Silifke ovaları Batı Anadolu'daki graben çukurlarında yer alan tektonik ovalardır.\n\nYukarıdaki eşleştirmelerden hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "Yalnız I",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Kızılırmak'ın oluşturduğu Bafra ve Yeşilırmak'ın oluşturduğu Çarşamba tipik delta ovalarıdır (I doğru). Acıpayam, Elmalı ve Kestel ise 'TAKKE' kodlamasında yer alan karstik (polye) ovalardır (II doğru). III. öncül yanlıştır; çünkü Çukurova (Seyhan-Ceyhan) ve Silifke (Göksu) Akdeniz kıyısında oluşan delta ovalarıdır.",
+      "ilgili_kavramlar": [
+        "Delta Ovaları",
+        "Karstik Ovalar",
+        "Bafra-Çarşamba",
+        "Çukurova",
+        "Polye"
+      ]
+    },
+    {
+      "id": "gk-t30-s08",
+      "kazanim": "Türkiye'deki dağların kıyıya uzanış yönünün sonuçlarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Dağların kıyıya paralel veya dik uzanması Türkiye'de iklim, ulaşım ve kıyı şekillenmesini doğrudan etkiler.\n\nI. Karadeniz ve Akdeniz kıyılarında kıta sahanlığının dar olması ve boyuna kıyı tipinin görülmesi.\nII. Ege kıyılarında denizel etkinin iç kesimlere daha geniş bir alanda sokulabilmesi.\nIII. İç bölgeler ile kıyılar arasındaki karayolu ulaşımının Ege Bölgesi'nde dağlara bağlı olarak daha yüksek geçitlerle sağlanması.\n\nYukarıdaki yargılardan hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Karadeniz ve Akdeniz'de dağlar kıyıya paralel uzandığı için kıta sahanlığı dardır ve boyuna kıyı tipi oluşur (I doğru). Ege'de dağların kıyıya dik uzanması denizel etkinin iç kesimlere sokulmasını sağlar (II doğru). III. öncül yanlıştır; yüksek geçit ve tünellere ihtiyaç duyulan yerler Ege değil, Karadeniz ve Akdeniz'dir.",
+      "ilgili_kavramlar": [
+        "Boyuna Kıyı",
+        "Enine Kıyı",
+        "Kıta Sahanlığı",
+        "Hinterland"
+      ]
+    },
+    {
+      "id": "gk-t30-s09",
+      "kazanim": "Türkiye'deki volkanik dağ ve platoların dağılışını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye genç oluşumlu bir ülke olduğundan volkanik faaliyetlere bağlı dağ ve platolar geniş yer kaplar.\n\nI. Doğu Anadolu'daki Nemrut, Süphan, Tendürek ve Ağrı dağları volkanik kökenli dağlardır.\nII. İç Anadolu'da Erciyes, Hasan Dağı ve Melendiz volkanik araziler içinde yer alır.\nIII. Karadeniz'deki Küre ve Ilgaz dağları püskürük kayaçlardan oluşan aktif volkanlardır.\n\nYukarıdaki ifadelerden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Doğu Anadolu'daki Nemrut, Süphan, Tendürek ve Ağrı ile İç Anadolu'daki Erciyes, Hasan Dağı ve Melendiz volkanik kökenlidir (I ve II doğru). III. öncül yanlıştır; çünkü Küre ve Ilgaz dağları kıvrım dağıdır ve Türkiye'de günümüzde aktif yanardağ bulunmamaktadır.",
+      "ilgili_kavramlar": [
+        "Volkanik Dağlar",
+        "Ağrı Dağı",
+        "Erciyes",
+        "Kıvrım Dağları"
+      ]
+    },
+    {
+      "id": "gk-t30-s10",
+      "kazanim": "Türkiye'deki azonal ve intrazonal toprak tiplerinin özelliklerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Toprak oluşumunda iklimin yanı sıra ana kaya, eğim ve taşınma süreçleri de belirleyici olabilmektedir.\n\nI. Alüvyal topraklar akarsularca taşındığından bulundukları yörenin iklim özelliklerini tam olarak yansıtmaz.\nII. Vertisol (dönen toprak) killi yapısı nedeniyle kurak dönemde çatlayıp yağışlı dönemde şişer.\nIII. Kolüvyal topraklar düz delta ağızlarında değil, eğimli dağ eteklerinde biriken iri taneli topraklardır.\n\nYukarıdaki yargılardan hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Alüvyal topraklar azonal (taşınmış) oldukları için horizonları gelişmemiştir ve yerel iklimi yansıtmaz (I doğru). Vertisoller killi yapıda olup özellikle Trakya (Ergene) ve Güney Marmara'da ayçiçeği tarımında öne çıkar (II doğru). Kolüvyal topraklar ise dağ eteklerinde birikinti konileri çevresinde oluşur (III doğru).",
+      "ilgili_kavramlar": [
+        "Alüvyal Toprak",
+        "Vertisol",
+        "Kolüvyal Toprak",
+        "Azonal Topraklar"
+      ]
+    },
+    {
+      "id": "gk-t30-s11",
+      "kazanim": "Föhn rüzgârının yerel iklim ve tarım üzerindeki etkisini senaryo üzerinden yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Rize'de görev yapan bir okul müdürü, coğrafya dersi kapsamında öğrencileriyle yaptığı gözlemde, kış mevsiminde kuzeydeki denizden gelen havanın aksine güneyden Kaçkar Dağları'nı aşarak kıyıya inen rüzgârların sıcaklığı kısa sürede birkaç derece yükselttiğini ve kar erimelerini hızlandırdığını fark etmiştir. Aynı bölgede mikroklima özelliğiyle turunçgil yetiştirilebilmesinin bu durumla ilişkili olduğunu vurgulamıştır.\n\nMüdürün öğrencilerine anlattığı bu yerel rüzgâr türü ve temel oluşum mekanizması aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kutup kökenli soğuk havanın kuzeyden deniz üzerine sokularak yayılmasıyla oluşan Yıldız rüzgârı",
+        "B": "Dağ yamacı boyunca alçalan hava kütlesinin sürtünmeyle ısınıp kurumasıyla oluşan Föhn rüzgârı",
+        "C": "Güneydoğu Anadolu'daki yüksek basınçtan kaynaklanan sıcak ve kuru Samyeli (Keşişleme) rüzgârı",
+        "D": "Gündüzleri karaların çabuk ısınmasına bağlı olarak denizden karaya esen serin Meltem rüzgârı",
+        "E": "Kış mevsiminde Ege ve Marmara kıyılarında etkili olan yağışlı güneybatı Lodos rüzgârı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Bir dağ yamacını aşarak diğer yamaçtan alçalan hava kütlesi her 100 metrede yaklaşık 1 °C ısınır ve nem açığı büyür; bu olaya Föhn (fön) rüzgârı denir ve Rize çevresinde turunçgil tarımını mümkün kılar. En güçlü çeldirici olan Samyeli ise dağ yamacından alçalma mekanizmasına değil, güneydoğu kaynaklı genel basınç farkına dayanır.",
+      "ilgili_kavramlar": [
+        "Föhn Rüzgârı",
+        "Mikroklima",
+        "Rize",
+        "Turunçgil"
+      ]
+    },
+    {
+      "id": "gk-t30-s12",
+      "kazanim": "Türkiye'deki kıyı tiplerini saha gezisi senaryosu içinde ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğünün düzenlediği arazi inceleme gezisinde yönetici adayları önce İstanbul ve Çanakkale boğazlarında eski akarsu vadilerinin deniz sularıyla dolması sonucu oluşmuş derin ve girintili kıyı hatlarını incelemişlerdir. Ardından gezi grubu, Muğla'nın güneybatısında aynı oluşum sürecinin benzer örneklerini gözlemlemiştir.\n\nGezi grubunun incelediği bu kıyı tipi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kıyıdaki koyların kum setleriyle kapanarak lagüne dönüştüğü Limanlı kıyı tipi",
+        "B": "Buzulların aşındırdığı derin vadilerin deniz altında kaldığı Fiyort kıyı tipi",
+        "C": "Kıyıya paralel uzanan dağların arasındaki adalardan oluşan Dalmaçya kıyı tipi",
+        "D": "Gelgit genliğinin yüksek olduğu okyanus kıyılarında gelişen Haliçli kıyı tipi",
+        "E": "Eski akarsu vadilerinin deniz altında kalmasıyla oluşan Ria kıyı tipi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "İstanbul ve Çanakkale boğazları, Haliç ile Muğla'nın güneybatısındaki kıyılar (Menteşe yöresi, Gökova çevresi) eski akarsu vadilerinin IV. Jeolojik Zaman'da sular altında kalmasıyla oluşan Ria kıyı tipine örnektir. En güçlü çeldirici olan Fiyort kıyı tipi ise yüksek enlemlerdeki buzullaşmaya bağlı olduğundan Türkiye'de görülmez.",
+      "ilgili_kavramlar": [
+        "Ria Kıyı Tipi",
+        "İstanbul Boğazı",
+        "Menteşe Yöresi",
+        "Fiyort"
+      ]
+    },
+    {
+      "id": "gk-t30-s13",
+      "kazanim": "Basınç merkezlerinin Türkiye'deki mevsimlik hava olaylarına etkisini yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Erzurum'da görev yapan bir müdür yardımcısı, ocak ayı ortasında meteoroloji verilerini incelediğinde hava sıcaklığının günlerce -20 °C'nin altında seyrettiğini, gökyüzünün açık ve yağışsız olduğunu, sabahları ise yoğun kırağı ve ayaz yaşandığını görmüştür. Öğrencilerine bu durumun Türkiye'yi kuzeydoğudan etkileyen geçici (termik) bir basınç merkezinden kaynaklandığını açıklamıştır.\n\nBu senaryoda sözü edilen basınç merkezi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kuzeybatıdan gelerek kışın yağışlı ve ılıman hava taşıyan İzlanda Dinamik Alçak Basıncı",
+        "B": "Güneydoğudan sokularak yaz mevsiminde aşırı sıcaklara neden olan Basra Termik Alçak Basıncı",
+        "C": "Kuzeydoğudan etkisini göstererek soğuk ve ayazlı kışlar yaşatan Sibirya Termik Yüksek Basıncı",
+        "D": "Güneybatıdan yıl boyunca etkili olup yazın kuraklığı artıran Asor Dinamik Yüksek Basıncı",
+        "E": "Ekvator kuşağından yükselerek Türkiye'de muson benzeri yaz yağışı oluşturan Termik Alçak Basınç"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Sibirya Termik Yüksek Basıncı, kış mevsiminde kara üzerindeki aşırı soğuma nedeniyle oluşur ve Türkiye'de etkili olduğunda açık, yağışsız, ayazlı ve dondurucu soğuklar yaşanır. En güçlü çeldirici olan İzlanda Dinamik Alçak Basıncı ise kışın etkili olduğunda tam tersine ılık ve yağışlı hava koşullarını beraberinde getirir.",
+      "ilgili_kavramlar": [
+        "Sibirya Termik Yüksek Basıncı",
+        "Ayaz",
+        "İzlanda AB",
+        "Basra AB"
+      ]
+    },
+    {
+      "id": "gk-t30-s14",
+      "kazanim": "Türkiye'deki toprak tiplerinin yanlış arazi kullanımı ve erozyonla ilişkisini analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "İç Anadolu Bölgesi'nde görev yapan bir okul müdürü, tarım lisesinde yürüttüğü proje kapsamında yarı kurak iklimde bitki örtüsünün cılız olduğu alanlarda rüzgâr erozyonunun arttığını tespit etmiştir. Ayrıca bu toprakların tuz ve kireç oranının yüksek, humus miktarının ise düşük olduğunu raporlamıştır.\n\nProje raporunda özellikleri belirtilen bu toprak tipi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yarı kurak step ikliminde oluşan Kahverengi ve Kestane renkli bozkır toprakları",
+        "B": "Akdeniz ikliminde kalkerli araziler üzerinde gelişen kırmızı renkli Terra Rossa",
+        "C": "Erzurum-Kars platosunun gür çayırları altında oluşan koyu renkli Çernezyomlar",
+        "D": "Doğu Karadeniz'in bol yağışlı ve iğne yapraklı orman kuşağındaki Podzol topraklar",
+        "E": "Akarsuların eğimin azaldığı kıyı ovalarında biriktirdiği verimli Alüvyal topraklar"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Kahverengi ve kestane renkli bozkır (step) toprakları, yağışın az olduğu İç Anadolu ve Güneydoğu Anadolu'da görülür; yıkanma yetersiz olduğu için kireç-tuz oranı yüksek, bitki örtüsü cılız olduğu için humus oranı düşüktür ve erozyona açıktır. En güçlü çeldirici olan Podzol toprakları ise nemli ve soğuk orman altında oluştuğundan aşırı yıkanmıştır.",
+      "ilgili_kavramlar": [
+        "Bozkır Toprağı",
+        "Rüzgâr Erozyonu",
+        "Humus",
+        "İç Anadolu"
+      ]
+    },
+    {
+      "id": "gk-t30-s15",
+      "kazanim": "Türkiye'deki delta ovalarının oluşum şartlarını değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Sosyal bilgiler öğretmeni, bir akarsuyun denize döküldüğü yerde delta ovası oluşturabilmesi için kıta sahanlığının geniş olması, kıyıda güçlü dalga ve akıntıların olmaması, gelgit genliğinin az bulunması ve akarsuyun bol alüvyon taşıması gerektiğini belirtmiştir. Ardından öğrencilerinden Karadeniz kıyısında geniş bir delta oluşmamasının temel sebebini sormuştur.\n\nÖğretmenin sorusuna verilecek en doğru coğrafi gerekçe aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Karadeniz kıyılarında okyanuslara özgü çok yüksek gelgit genliğinin yıl boyunca görülmesi",
+        "B": "Karadeniz'e dökülen tüm akarsuların çok kısa boylu olup hiç alüvyon taşımaması",
+        "C": "Karadeniz Bölgesi'nde dağların kıyıya dik uzanması sonucu körfez sayısının fazla olması",
+        "D": "Bafra ve Çarşamba dışında dağların kıyıya paralel uzanıp denizin hızla derinleşmesi",
+        "E": "Karadeniz sularındaki aşırı tuzluluk oranının alüvyonların çökelmesini tamamen engellemesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Karadeniz'de Bafra (Kızılırmak) ve Çarşamba (Yeşilırmak) dışında geniş delta oluşmamasının temel nedeni, dağların kıyıya paralel ve çok yakın uzanması nedeniyle kıta sahanlığının dar olması ve denizin hızla derinleşmesidir. En güçlü çeldirici olan yüksek gelgit genliği ise kapalı deniz özelliği gösteren Karadeniz'de çok düşüktür.",
+      "ilgili_kavramlar": [
+        "Delta Ovası",
+        "Kıta Sahanlığı",
+        "Karadeniz Kıyıları",
+        "Bafra-Çarşamba"
+      ]
+    }
+  ]
+}

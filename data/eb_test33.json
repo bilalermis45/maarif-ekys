@@ -1,0 +1,325 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-yeterlilik",
+  "modul_adi": "Eğitim Yöneticilerinin Yeterlilik Alanları",
+  "test_no": 33,
+  "test_adi": "Eğitim Yöneticisi Liderlik Yeterlilikleri — Seri 8 (Öğretimsel, Kültürel, Sosyal Adalet, Etik ve Dağıtılmış Liderlik)",
+  "sorular": [
+    {
+      "id": "eb-t33-s01",
+      "kazanim": "Öğretimsel liderliğin temel odağını ve diğer liderlik türlerinden farkını tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Okul müdürlerinin yalnızca yönetsel ve bürokratik işleri yürütmekle kalmayıp öğretim programının niteliğini izlediği, öğretmenlerin mesleki gelişimini desteklediği ve tüm okul iklimini öğrenmeye odakladığı liderlik yaklaşımı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Geçmişten gelen değer ve sembolleri yaşatmaya odaklanan kültürel liderlik",
+        "B": "Görev ve yetkileri kurullarla birlikte yürüten dağıtılmış liderlik anlayışı",
+        "C": "Öğretimsel liderlik",
+        "D": "Kişisel çıkarlardan uzak, toplumsal hizmeti önceleyen etik liderlik",
+        "E": "Çalışanların performansına göre ödül-ceza veren etkileşimci liderlik"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Öğretimsel liderlik; okulun temel varlık amacı olan öğrenme-öğretme sürecini merkeze alarak program koordinasyonu, öğrenci başarısının izlenmesi, öğretmenlere dönüt verilmesi ve olumlu bir öğrenme ikliminin oluşturulmasını hedefler. En güçlü çeldirici olan kültürel liderlik ise öğretim süreçlerinden çok okulun ortak misyon, değer, norm ve sembollerinin korunup geliştirilmesine odaklanır.",
+      "ilgili_kavramlar": [
+        "Öğretimsel Liderlik",
+        "Öğrenme İklimi",
+        "Müdür Yeterlilikleri"
+      ]
+    },
+    {
+      "id": "eb-t33-s02",
+      "kazanim": "Dağıtılmış (dağıtımcı) liderliğin temel ilkesini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Okul yönetiminde karmaşık görevlerin tek bir yöneticinin omuzlarına yüklenemeyeceği görüşünden hareketle; karar alma süreçlerinin, sorumlulukların ve liderlik rollerinin zümre başkanları, öğretmenler ve paydaşlar arasında iş birliği içinde paylaşıldığı liderlik yaklaşımı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Dağıtılmış liderlik",
+        "B": "Kararların tek merkezden ve kesin emirlerle alındığı otokratik liderlik",
+        "C": "Yöneticinin süreçlere müdahale etmediği serbest bırakıcı liderlik",
+        "D": "Liderin olağanüstü kişisel özelliklerine dayanan karizmatik liderlik",
+        "E": "Kuralları ve yazılı hiyerarşiyi mutlak öncelik sayan bürokratik liderlik"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Dağıtılmış (dağıtımcı/paylaştırılmış) liderlik; okulun hedeflerine tek başına ulaşılamayacağı kabulüyle liderliği resmi makama indirgemeyip ekipler, zümreler ve tüm paydaşlar arasındaki iş birliği ve etkileşime yayar. En güçlü çeldirici olan serbest bırakıcı liderlikte ise yöneticinin sorumluluğu paylaşması değil, yönetim ve rehberlik görevinden tamamen çekilmesi söz konusudur.",
+      "ilgili_kavramlar": [
+        "Dağıtılmış Liderlik",
+        "Paylaştırılmış Liderlik",
+        "İş Birliği"
+      ]
+    },
+    {
+      "id": "eb-t33-s03",
+      "kazanim": "Etik liderliğin hizmete yönelik boyutunu açıklama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Etik liderlik türleri kapsamında; yöneticinin kendi bireysel çıkarlarını bir kenara bırakarak kuruma, çalışanlara, öğrencilere ve topluma hizmet etmeyi ahlaki bir görev ve öncelik olarak gördüğü liderlik anlayışı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kural ve prosedürlere sıkı sıkıya bağlı geleneksel yönetim anlayışı",
+        "B": "Üstün başarı gösterenlere maddi ödül sunan etkileşimci liderlik",
+        "C": "Rekabeti ve bireysel performansı öne çıkaran girişimci liderlik",
+        "D": "Duruma göre farklı yönetim tarzları seçen durumsallık yaklaşımı",
+        "E": "Hizmete yönelik liderlik"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Alanyazında etik liderlik; hizmete yönelik, otantik ve ilke merkezli olmak üzere üç başlıkta incelenir. Hizmete yönelik liderlikte temel amaç, kişisel çıkarları aşarak okula, çalışanlara ve topluma karşı ahlaki bir sorumlulukla hizmet sunmaktır. En güçlü çeldirici olan etkileşimci liderlik ise ahlaki hizmet idealinden çok görev-ödül dengesi üzerine kurulu bir değiş tokuş ilişkisini ifade eder.",
+      "ilgili_kavramlar": [
+        "Etik Liderlik",
+        "Hizmete Yönelik Liderlik",
+        "Toplumsal Sorumluluk"
+      ]
+    },
+    {
+      "id": "eb-t33-s04",
+      "kazanim": "Kültürel liderliğin temel işlevini tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Sergiovanni'nin liderlik sınıflandırmasında da yer alan ve okul yöneticisinin kurumun ortak misyonunu, temel değerlerini, törenlerini ve sembollerini canlı tutarak gerektiğinde yeni bir okul kültürü inşa etmesini ifade eden liderlik türü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kaynak tahsisi ve bütçe kontrolüne odaklanan teknik liderlik",
+        "B": "Kültürel liderlik",
+        "C": "Müfredat ve ders gözlemlerini yöneten öğretimsel liderlik",
+        "D": "Kriz anlarında hızlı müdahale eden acil durum yönetimi",
+        "E": "Resmî yazışmaları ve yönetmelikleri uygulayan yasal liderlik"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Kültürel liderlik, okulun misyon, amaç ve değerlerinin lider tarafından tanımlanması, korunması ve gerektiğinde dönüştürülerek yeni bir ortak kültür oluşturulması sürecidir. En güçlü çeldirici olan teknik liderlik ise planlama, bütçeleme ve örgütleme gibi yönetsel araçların rasyonel biçimde kullanımına odaklanır; okulun değer ve semboller dünyasını kapsamaz.",
+      "ilgili_kavramlar": [
+        "Kültürel Liderlik",
+        "Okul Kültürü",
+        "Sergiovanni"
+      ]
+    },
+    {
+      "id": "eb-t33-s05",
+      "kazanim": "Sosyal adalet liderliğinin okuldaki yansımalarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Sosyal adalet liderliğini benimseyen bir okul yöneticisinin uygulamalarıyla ilgili;\n\nI. Sosyoekonomik açıdan dezavantajlı öğrencilerin nitelikli öğrenme fırsatlarına erişimini kolaylaştırmaya yönelik ek destek mekanizmaları kurar.\nII. Okuldaki farklı kültürel, dilsel ve bireysel özellikleri bir tehdit değil, zenginlik olarak kabul eder.\nIII. Kaynak ve zaman dağılımında her öğrencinin ihtiyacına bakmaksızın mutlak biçimsel eşitlik uygulayarak bireysel farklılıkları göz ardı eder.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Sosyal adalet liderliği, dezavantajlı grupların eğitim hakkını ve fırsat eşitliğini korumayı, farklılıkları kapsayıcı bir kültürle yönetmeyi esas alır. Üçüncü öncül yanlıştır; çünkü sosyal adalet yalnızca herkese aynı şeyi vermek (biçimsel eşitlik) değil, ihtiyaçlara göre destek sağlayarak hakkaniyeti (adaleti) tesis etmektir.",
+      "ilgili_kavramlar": [
+        "Sosyal Adalet Liderliği",
+        "Fırsat Eşitliği",
+        "Kapsayıcı Eğitim"
+      ]
+    },
+    {
+      "id": "eb-t33-s06",
+      "kazanim": "Hallinger ve Murphy'nin öğretimsel liderlik boyutlarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Öğretimsel liderlik sürecinde okul müdürünün üstlendiği görevlerle ilgili;\n\nI. Okulun akademik amaçlarını belirleme ve bu amaçları tüm paydaşlarla paylaşma.\nII. Öğretim programını koordine etme ve öğrencilerin öğrenme gelişimini izleme.\nIII. Ders saatlerini koruma, öğretmenlerin mesleki gelişimini teşvik etme ve yüksek beklentileri destekleme.\n\nyargılarından hangileri okulun öğretimsel liderlik kapsamında doğrudan yerine getirdiği işlevlerdendir?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Hallinger ve Murphy'nin öğretimsel liderlik çerçevesi üç temel boyuttan oluşur: okulun misyonunu tanımlama (I), öğretim programını yönetme (II) ve olumlu bir okul öğrenme iklimi geliştirme (III). Bu nedenle verilen öncüllerin üçü de öğretimsel liderin doğrudan sorumluluk alanına girer; 'I ve II' gibi eksik seçenekler en güçlü çeldiricilerdir.",
+      "ilgili_kavramlar": [
+        "Öğretimsel Liderlik",
+        "Okul Misyonu",
+        "Öğrenme İklimi"
+      ]
+    },
+    {
+      "id": "eb-t33-s07",
+      "kazanim": "Etik liderliğin temel ilkelerini ve yöneticiden beklenen davranışları ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Aşağıdakilerden hangisi etik liderlik yeterliliğine sahip bir okul müdüründen beklenen davranışlardan biri **değildir**?",
+      "siklar": {
+        "A": "Kararlarını alırken kişisel yakınlıklar yerine hakkaniyet ve nesnel ölçütlere dayanması",
+        "B": "Öğretmenlerin farklı görüş ve eleştirilerini özgürce ifade edebilecekleri güvenli ortam sunması",
+        "C": "Kurum içinde çalışanların emeğine, kimliğine ve mesleki yetkinliğine değer vermesi",
+        "D": "Toplumsal sorumluluk bilinciyle kamu kaynaklarını şeffaf ve hesap verebilir biçimde kullanması",
+        "E": "Kurumun itibarını korumak amacıyla okulda yaşanan etik ihlalleri ve şikâyetleri gizlemesi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Etik liderlik; doğruluk, hakkaniyet, şeffaflık, katılım, kimliğe saygı ve hesap verebilirlik ilkelerini yaşama geçirmeyi gerektirir. Kurumun görüntüsünü kurtarmak uğruna ihlalleri gizlemek dürüstlük ve hesap verebilirlik ilkelerine açıkça aykırıdır. Diğer seçeneklerin tümü etik liderin temel tutum ve davranışlarını doğru biçimde yansıtmaktadır.",
+      "ilgili_kavramlar": [
+        "Etik Liderlik",
+        "Hakkaniyet",
+        "Hesap Verebilirlik"
+      ]
+    },
+    {
+      "id": "eb-t33-s08",
+      "kazanim": "Dağıtılmış liderliğin örgütsel avantajlarını ve sınırlarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Bir okulda dağıtılmış liderlik anlayışının benimsenmesi sürecinde;\n\nI. Karar süreçlerine katılan öğretmenlerin kuruma yönelik sahiplenme ve sorumluluk duygusu artar.\nII. Okul müdürü, yasal ve kurumsal hesap verebilirlik sorumluluğunun tamamını öğretmenlere devretmiş olur.\nIII. Uzmanlıkların birleştirilmesi sayesinde zümreler ve çalışma takımları arası eşgüdüm güçlenir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve III",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Dağıtılmış liderlik, öğretmenlerin kararlara katılımını artırarak örgütsel sahiplenmeyi güçlendirir ve farklı uzmanlıkları ekiplerde birleştirerek eşgüdüm sağlar. İkinci öncül yanlıştır; çünkü görev ve liderlik rolleri paylaşılsa da okul müdürünün üst makamlara ve kamuoyuna karşı nihai yasal hesap verebilirlik sorumluluğu ortadan kalkmaz.",
+      "ilgili_kavramlar": [
+        "Dağıtılmış Liderlik",
+        "Hesap Verebilirlik",
+        "Kurumsal Sahiplenme"
+      ]
+    },
+    {
+      "id": "eb-t33-s09",
+      "kazanim": "Kültürel liderin var olan okul kültürüyle ilişkisini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul yönetiminde kültürel liderlik yaklaşımıyla ilgili olarak aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Lider, okulun temel değerlerini ve kilit ilkelerini paydaşlara açıklayarak canlı tutar.",
+        "B": "Geleneksel tören, ritüel ve başarı hikâyeleri okul kültürünü pekiştiren araçlar olarak kullanılır.",
+        "C": "Kültürel lider yalnızca mevcut yapıyı korur; işlevsizleşen okul kültürünü değiştirmekten kaçınır.",
+        "D": "Ortak misyon ve hedefler etrafında birleşen çalışanlar arasında aidiyet duygusu gelişir.",
+        "E": "Okulun sembolik anlamları ve yazılı olmayan normları yönetici tarafından dikkate alınır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kültürel liderlik, hem olumlu kurumsal değerleri koruyup yaşatmayı hem de okulun gelişimini engelleyen veya işlevini yitiren kültürel unsurları dönüştürerek yeni bir kültür inşa etmeyi içerir. Bu nedenle kültürel liderin değişimden kaçındığını söylemek yanlıştır. En güçlü çeldirici olan A seçeneği ise kültürel liderliğin temel işlevlerinden birini doğru ifade etmektedir.",
+      "ilgili_kavramlar": [
+        "Kültürel Liderlik",
+        "Okul Kültürü",
+        "Kültürel Dönüşüm"
+      ]
+    },
+    {
+      "id": "eb-t33-s10",
+      "kazanim": "Eğitim liderliği standartlarında eşitlik ve çok kültürlülük boyutunu yorumlama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Etkili eğitim liderliği standartları arasında yer alan 'eşitlik ve çok kültürlülük' boyutuyla ilgili;\n\nI. Her öğrencinin akademik başarısını ve iyi oluşunu artırmak için fırsat eşitliğini savunmak.\nII. Farklı sosyokültürel geçmişlerden gelen öğrencilerin okul ortamında saygı ve aidiyet hissetmesini sağlamak.\nIII. Öğretmenlerin öğrencilere yönelik örtük önyargılarını fark edip dönüştürmelerine rehberlik etmek.\n\nyargılarından hangileri bu standart kapsamında değerlendirilir?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Eşitlik ve çok kültürlülük standardı; fırsat eşitliğini savunmayı (I), tüm öğrencilerin kültürel geçmişine saygı duyulan kapsayıcı bir iklim kurmayı (II) ve öğrenme sürecini olumsuz etkileyen önyargılarla mücadele etmeyi (III) birlikte kapsar. Bu nedenle üç öncülün birlikte yer aldığı 'I, II ve III' seçeneği doğrudur.",
+      "ilgili_kavramlar": [
+        "Çok Kültürlülük",
+        "Eğitimde Eşitlik",
+        "Sosyal Adalet"
+      ]
+    },
+    {
+      "id": "eb-t33-s11",
+      "kazanim": "Öğretimsel liderliği günlük okul yönetimi senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda göreve yeni başlayan müdür Ayşe Hanım, ilk dönemde zamanının büyük bölümünü zümre başkanlarıyla birlikte öğrenci kazanım eksiklerinin analizine, sınıf içi gözlem sonrası yapıcı dönüt görüşmelerine ve ders zamanının bölünmesini önleyecek önlemlere ayırmaktadır. Ayrıca öğretmenlerin akran gözlemi yapmaları için program esnekliği sağlamaktadır. Ayşe Hanım'ın bu uygulamaları aşağıdaki liderlik yeterliliklerinden hangisiyle en doğrudan ilişkilidir?",
+      "siklar": {
+        "A": "Öğretimsel liderlik",
+        "B": "Kurumsal tarih ve törenlere odaklanan sembolik kültürel liderlik",
+        "C": "Yetkiyi kurallarla sınırlandıran klasik bürokratik yöneticilik",
+        "D": "Kişisel çıkar gözetmeden veli taleplerini karşılayan halkla ilişkiler",
+        "E": "Ödül ve yaptırım dengesine dayalı geleneksel etkileşimci liderlik"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Öğrenci kazanım verilerini izleme, ders zamanını koruma, sınıf gözlemine dayalı dönüt verme ve mesleki gelişim için akran gözlemini teşvik etme doğrudan öğretimsel liderliğin temel göstergeleridir. En güçlü çeldirici olan sembolik kültürel liderlik ise törenler, hikâyeler ve kurumsal kimlik üzerinden anlam oluşturmaya odaklanır.",
+      "ilgili_kavramlar": [
+        "Öğretimsel Liderlik",
+        "Akran Gözlemi",
+        "Öğrenme Süreci"
+      ]
+    },
+    {
+      "id": "eb-t33-s12",
+      "kazanim": "Sosyal adalet liderliği perspektifiyle okul kaynağı ve destek kararı alma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Büyükşehir çeperindeki bir ilkokulda görev yapan müdür Kemal Bey, okul bütçesiyle alınan tablet ve kitap setlerini sınıflara öğrenci sayısına göre eşit bölmek yerine; önce evde internet erişimi veya çalışma ortamı olmayan öğrencileri tespit ederek destekleme kursları ve ödünç materyal havuzu oluşturmuştur. Ayrıca velilerin katılabileceği esnek saatlerde bilgilendirme toplantıları düzenlemiştir. Kemal Bey'in bu yaklaşımı aşağıdaki liderlik türlerinden hangisini örneklendirmektedir?",
+      "siklar": {
+        "A": "Ekonomik verimliliği ve bütçe tasarrufunu öne çıkaran teknik liderlik",
+        "B": "Rekabetçi sınav başarısını tek ölçüt sayan sonuç odaklı liderlik",
+        "C": "Çalışanların duygusal enerjisini artırmaya dayalı karizmatik liderlik",
+        "D": "Sosyal adalet liderliği",
+        "E": "Sadece yasal mevzuat metinlerini birebir uygulayan bürokratik liderlik"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Sosyal adalet lideri, dezavantajlı öğrencilerin yapısal engellerini görünür kılar ve kaynakları mutlak eşitlik yerine hakkaniyet ve ihtiyaç esasına göre dağıtarak öğrenmeye katılımı güçlendirir. En güçlü çeldirici olan teknik liderlik bütçe planlaması ve yönetsel araçların rasyonel kullanımıyla ilgilidir; eşitsizlikleri gidermeye yönelik değer temelli önceliği yansıtmaz.",
+      "ilgili_kavramlar": [
+        "Sosyal Adalet Liderliği",
+        "Hakkaniyet",
+        "Dezavantajlı Öğrenciler"
+      ]
+    },
+    {
+      "id": "eb-t33-s13",
+      "kazanim": "Etik liderlik ilkelerini çıkar çatışması durumunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Lise müdürü Serkan Bey, okul aile birliğine bağış sözü veren bir velinin çocuğunu, kurallara aykırı biçimde farklı bir şubeye nakletme ve ders notlarına ilişkin esneklik sağlama talebiyle karşılaşmıştır. Serkan Bey'in etik liderlik ilkeleri doğrultusunda aşağıdaki davranışlardan hangisini sergilemesi **beklenmez**?",
+      "siklar": {
+        "A": "Talebi, tüm öğrencilere eşit uygulanan yazılı ölçütlere aykırı olduğu gerekçesiyle reddetmesi",
+        "B": "Not ve şube yerleştirme süreçlerinin şeffaf ve tarafsız işlediğini veliye nazikçe açıklaması",
+        "C": "Bağışın hiçbir koşula veya ayrıcalığa bağlanamayacağını açık bir dille vurgulaması",
+        "D": "Öğretmenlerin değerlendirme bağımsızlığını ve mesleki özerkliğini koruyan tutum alması",
+        "E": "Okulun maddi ihtiyacını gerekçe göstererek şube değişikliğini sessizce onaylaması"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Etik liderlik; doğruluk, tarafsızlık, adalet ve kamu yararını kişisel veya kurumsal kısa vadeli menfaatlerin üzerinde tutmayı gerektirir. Bağış karşılığında kural dışı şube değişikliği yapmak hakkaniyet ve eşitlik ilkelerini ağır biçimde zedeler. Diğer dört seçenek, etik bir yöneticinin şeffaf ve ilkeli duruşunu doğru yansıtmaktadır.",
+      "ilgili_kavramlar": [
+        "Etik Liderlik",
+        "Çıkar Çatışması",
+        "Tarafsızlık"
+      ]
+    },
+    {
+      "id": "eb-t33-s14",
+      "kazanim": "Dağıtılmış liderliği proje ve değişim süreçlerinde hayata geçirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okulun dijital dönüşüm projesini yürütmek isteyen müdür Elif Hanım, projeyi tek başına yönetmek yerine; bilişim teknolojileri öğretmenine teknik koordinasyon, rehber öğretmene dijital iyi oluş modülü, zümre başkanlarına ise ders içi materyal geliştirme sorumluluğu vermiş ve kararları haftalık ortak kurul toplantılarında şekillendirmiştir. Bu süreçte Elif Hanım'ın temel kazancı aşağıdakilerden hangisi olur?",
+      "siklar": {
+        "A": "Projenin tüm yasal sorumluluğunu tamamen çalışanların üzerine devretme imkânı bulması",
+        "B": "Uzmanlıkları birleştirerek örgütsel sahiplenmeyi ve etkililiği artırması",
+        "C": "Öğretmenlerin kendi branşları dışındaki idari yazışmalarla daha fazla vakit geçirmesi",
+        "D": "Karar alma süreçlerini gizli tutarak olası eleştirilerin önüne geçmesi",
+        "E": "Hiyerarşik kontrolü sertleştirerek tüm alt kurulların özerkliğini sınırlandırması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Elif Hanım'ın uyguladığı dağıtılmış liderlik modeli, uzmanlık alanlarını ortak bir amaç doğrultusunda harekete geçirerek öğretmenlerin projeyi benimsemesini (örgütsel sahiplenme) ve değişimin sürdürülebilirliğini güçlendirir. En güçlü çeldirici olan A seçeneği yanlıştır; çünkü dağıtılmış liderlikte yasal hesap verebilirlik müdürde kalmaya devam eder.",
+      "ilgili_kavramlar": [
+        "Dağıtılmış Liderlik",
+        "Uzmanlık Paylaşımı",
+        "Örgütsel Sahiplenme"
+      ]
+    },
+    {
+      "id": "eb-t33-s15",
+      "kazanim": "Kültürel liderlik yoluyla okul aidiyetini ve ortak değerleri güçlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Öğretmen sirkülasyonunun yüksek olduğu ve yeni gelen personelin kuruma uyum sağlamakta zorlandığı bir okulda göreve başlayan müdür Murat Bey; dönem başında 'Hoş Geldin ve Paylaşım Günü' başlatmış, okulun geçmiş başarılarını koridorda sergiletmiş, mezunlarla öğrencileri buluşturmuş ve herkesin benimsediği üç temel okul değerini ortak kararlarla görünür kılmıştır. Murat Bey'in bu uygulamaları öncelikle hangi liderlik rolünün göstergesidir?",
+      "siklar": {
+        "A": "Bütçe ve bina bakımını planlamaya yönelik teknik liderlik rolü",
+        "B": "Sınav sonuçlarına göre ödül dağıtan etkileşimci liderlik rolü",
+        "C": "Kültürel liderlik rolü",
+        "D": "Kural ihlallerini raporlamaya dayalı bürokratik denetim rolü",
+        "E": "Bireysel karar alma hızını artıran otokratik liderlik rolü"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ritüeller oluşturma (Hoş Geldin Günü), başarı öykülerini görünür kılma, mezunlarla kurumsal belleği canlı tutma ve ortak değerleri benimsetme, doğrudan kültürel liderliğin temel araçlarıdır. En güçlü çeldirici olan etkileşimci liderlik ise ortak değer ve aidiyet inşasından çok somut hedefler karşılığında ödül-ceza ilişkisine dayanır.",
+      "ilgili_kavramlar": [
+        "Kültürel Liderlik",
+        "Kurumsal Bellek",
+        "Okul Değerleri"
+      ]
+    }
+  ]
+}

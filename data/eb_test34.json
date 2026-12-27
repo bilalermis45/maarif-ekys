@@ -1,0 +1,325 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-yonetim-denetim",
+  "modul_adi": "Eğitim Yönetimi ve Denetimi",
+  "test_no": 34,
+  "test_adi": "Stratejik Planlama, Kalite ve Değişim Yönetimi — Seri 9 (SWOT/PEST, TKY, Değişim ve Karar Ağaçları)",
+  "sorular": [
+    {
+      "id": "eb-t34-s01",
+      "kazanim": "Stratejik planlamada durum analizi (SWOT/GZFT) bileşenlerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir okulun stratejik planlama sürecinde gerçekleştirdiği SWOT (GZFT) analizinde; okulun kontrolü dışındaki makro çevreden kaynaklanan ancak okulun hedeflerine ulaşmasını olumsuz etkileyebilecek olası riskler aşağıdaki boyutlardan hangisinde sınıflandırılır?",
+      "siklar": {
+        "A": "Kurum içi kaynak ve yetkinliklerden doğan güçlü yönler",
+        "B": "Okulun kendi bünyesinde iyileştirilebilen zayıf yönler",
+        "C": "Dış çevrenin sunduğu avantajları gösteren fırsatlar",
+        "D": "Tehditler",
+        "E": "Planın sonunda ölçülen stratejik performans göstergeleri"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "SWOT (GZFT) analizinde güçlü ve zayıf yönler okulun iç çevresine, fırsatlar ve tehditler ise dış çevresine aittir. Dış çevreden kaynaklanan ve okulun amaçlarına ulaşmasını zorlaştırabilecek olumsuz etkenler 'tehditler' boyutunda ele alınır. En güçlü çeldirici olan zayıf yönler de olumsuz nitelik taşır; ancak okulun kendi iç yapısındaki eksiklikleri ifade eder.",
+      "ilgili_kavramlar": [
+        "SWOT Analizi",
+        "GZFT",
+        "Stratejik Planlama"
+      ]
+    },
+    {
+      "id": "eb-t34-s02",
+      "kazanim": "PEST analizinin kapsadığı dış çevre boyutlarını tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Eğitim kurumlarında stratejik planlamanın durum analizi aşamasında; okulun faaliyet gösterdiği çevredeki politik, ekonomik, sosyokültürel ve teknolojik eğilimleri sistematik biçimde incelemek için kullanılan analiz aracı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kurum içi iş süreçlerinin hatalarını belirleyen Pareto analizi",
+        "B": "PEST analizi",
+        "C": "Sorunların kök nedenlerini görselleştiren balık kılçığı diyagramı",
+        "D": "Çalışanların rol ve görev sınırlarını gösteren görev tanımları",
+        "E": "Ders içi başarı dağılımını izleyen norm referanslı ölçme analizi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "PEST analizi, bir kurumun dış çevresini Politik (Political), Ekonomik (Economic), Sosyal/Sosyokültürel (Social) ve Teknolojik (Technological) boyutlarıyla değerlendiren stratejik analiz aracıdır. En güçlü çeldirici olan balık kılçığı diyagramı ise dış çevre eğilimlerini değil, belirli bir sorunun olası iç nedenlerini (insan, yöntem, malzeme vb.) ortaya koyar.",
+      "ilgili_kavramlar": [
+        "PEST Analizi",
+        "Dış Çevre Analizi",
+        "Stratejik Yönetim"
+      ]
+    },
+    {
+      "id": "eb-t34-s03",
+      "kazanim": "Toplam Kalite Yönetiminin (TKY) temel ilkesini açıklama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Toplam Kalite Yönetimi (TKY) anlayışında; yalnızca belirli bir denetim ekibinin değil tüm çalışanların katılımıyla süreçlerin küçük ama kesintisiz adımlarla her zaman daha iyiye götürülmesini ifade eden temel kavram aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sürekli iyileştirme (Kaizen)",
+        "B": "Kurumsal sonuçları yalnızca sınav puanıyla ölçen çıktı denetimi",
+        "C": "Hiyerarşik kademeleri artırmaya dayalı katı bürokratik yapılanma",
+        "D": "Ani ve kökten yeniden yapılanmayı esas alan kriz müdahalesi",
+        "E": "Sadece en yüksek puan alan kurumu taklit etmeye dayalı sıralama"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "TKY'nin temel taşlarından olan sürekli iyileştirme (Kaizen), büyük ve riskli sıçramalardan çok tüm çalışanların katılımıyla süreçlerin düzenli, küçük ve sürdürülebilir adımlarla geliştirilmesidir. En güçlü çeldirici olan çıktı denetimi ise süreç iyileştirmeye odaklanmak yerine yalnızca ortaya çıkan nihai sonucun kontrolüyle yetinir.",
+      "ilgili_kavramlar": [
+        "Toplam Kalite Yönetimi",
+        "Kaizen",
+        "Sürekli İyileştirme"
+      ]
+    },
+    {
+      "id": "eb-t34-s04",
+      "kazanim": "Karar ağacının yönetsel karar alma sürecindeki işlevini tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Eğitim yönetiminde belirsizlik veya risk içeren karmaşık bir sorunda; olası karar seçeneklerini, bu seçeneklere bağlı olayları, gerçekleşme olasılıklarını ve beklenen sonuçları dallanan bir şema üzerinde görselleştirerek en uygun seçeneğin belirlenmesini sağlayan teknik aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Grup içi yaratıcı fikir üretmeyi sağlayan beyin fırtınası tekniği",
+        "B": "Uzman görüşlerini gizlilikle uzlaştıran klasik Delphi tekniği",
+        "C": "Görevlerin zaman çizelgesini gösteren proje Gantt diyagramı",
+        "D": "Örgütteki resmî emir-komuta zincirini gösteren teşkilat şeması",
+        "E": "Karar ağacı tekniği"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Karar ağacı; karar noktalarını, belirsiz olay olasılıklarını ve her yolun olası getiri/maliyet sonuçlarını dallanan grafik biçiminde sunarak yöneticinin rasyonel ve karşılaştırılabilir seçim yapmasını sağlar. En güçlü çeldirici olan Gantt diyagramı ise alternatif seçimi ve olasılık hesabı için değil, belirlenmiş bir iş planındaki faaliyetlerin zamanlamasını takip etmek için kullanılır.",
+      "ilgili_kavramlar": [
+        "Karar Ağacı",
+        "Karar Verme Teknikleri",
+        "Risk Analizi"
+      ]
+    },
+    {
+      "id": "eb-t34-s05",
+      "kazanim": "Stratejik planlama sürecinin temel aşamalarını ve önceliğini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okullarda yürütülen stratejik planlama süreciyle ilgili;\n\nI. Hazırlık ve tanılama aşamaları yalnızca okul yöneticisinin kişisel görüşleriyle sınırlandırılmalıdır.\nII. Stratejik planlama aşamasında okul gelişiminin temel önceliği öğrenme-öğretme süreçleri olmalıdır.\nIII. Hazırlanan plan, uygulama sürecindeki izleme ve değerlendirme sonuçlarına göre güncellenmelidir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Okul stratejik planlamasında öğrenme-öğretme süreci merkeze alınmalı (II) ve plan, dinamik bir araç olarak izleme-değerlendirme verileriyle sürekli gözden geçirilmelidir (III). Birinci öncül yanlıştır; çünkü tanılama ve hazırlık sürecinde yalnızca yöneticinin görüşleri yetersiz kalır, öğretmen, öğrenci, veli ve çevre paydaşlarının katılımı esastır.",
+      "ilgili_kavramlar": [
+        "Stratejik Planlama",
+        "Katılımcılık",
+        "İzleme ve Değerlendirme"
+      ]
+    },
+    {
+      "id": "eb-t34-s06",
+      "kazanim": "Toplam Kalite Yönetiminde (TKY) PUKÖ döngüsünün işlevini yorumlama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Toplam Kalite Yönetiminde kullanılan PUKÖ (Planla-Uygula-Kontrol Et-Önlem Al) döngüsüyle ilgili;\n\nI. 'Planla' aşamasında sorun tanımlanır, hedefler konur ve izlenecek yol haritası belirlenir.\nII. 'Kontrol Et' aşamasında uygulama sonuçları belirlenen hedeflerle karşılaştırılarak sapmalar incelenir.\nIII. 'Önlem Al' aşaması tamamlandıktan sonra süreç sonlandırılır ve yeni bir iyileştirme döngüsüne gerek duyulmaz.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "PUKÖ döngüsünde Planla aşaması hedef ve yöntem belirlemeyi (I), Kontrol Et aşaması ise elde edilen sonuçların hedeflerle kıyaslanmasını (II) içerir. Üçüncü öncül yanlıştır; çünkü PUKÖ tek seferlik bir işlem değil, sürekli iyileştirme (Kaizen) gereği her döngü sonunda yeni standartlarla yeniden başlatılan sarmal bir süreçtir.",
+      "ilgili_kavramlar": [
+        "PUKÖ Döngüsü",
+        "Toplam Kalite Yönetimi",
+        "Kalite Güvencesi"
+      ]
+    },
+    {
+      "id": "eb-t34-s07",
+      "kazanim": "Kurt Lewin'in değişim yönetimi modelinin aşamalarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Kurt Lewin'in üç aşamalı değişim yönetimi modeline göre;\n\nI. Çözme (unfreezing) aşamasında mevcut alışkanlıkların sorgulanması ve değişim ihtiyacının fark edilmesi sağlanır.\nII. Değiştirme (changing) aşamasında yeni uygulamalar, yöntemler ve davranış kalıpları devreye sokulur.\nIII. Yeniden dondurma (refreezing) aşamasında yeni düzenin kurumsal kültüre yerleşmesi ve kalıcılaşması desteklenir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kurt Lewin'in klasik değişim modeli üç ardışık aşamadan oluşur: mevcut dengeyi ve direnci esneten çözme (I), yeni davranış ve yapıları hayata geçiren değiştirme (II) ve kazanımları pekiştirerek kalıcılaştıran yeniden dondurma (III). Bu nedenle üç öncülün üçü de doğrudur.",
+      "ilgili_kavramlar": [
+        "Değişim Yönetimi",
+        "Kurt Lewin",
+        "Çözme-Değiştirme-Yeniden Dondurma"
+      ]
+    },
+    {
+      "id": "eb-t34-s08",
+      "kazanim": "Okullarda değişime direncin nedenlerini ve yönetim yollarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Bir eğitim kurumunda değişime karşı oluşan direnci azaltmak isteyen bir okul yöneticisinin aşağıdaki yaklaşımlarından hangisi doğru **değildir**?",
+      "siklar": {
+        "A": "Değişimin gerekçelerini ve okula sağlayacağı yararları açık iletişimle paylaşmak",
+        "B": "Çalışanları dışlayarak kararları gizlice yürürlüğe koymak",
+        "C": "Etkilenen öğretmenlere planlama ve uygulama aşamalarında katılım fırsatı sunmak",
+        "D": "Yeni uygulamalar için gerekli hizmet içi eğitim ve rehberlik desteğini sağlamak",
+        "E": "Küçük pilot uygulamalarla çalışanların belirsizlik kaynaklı kaygılarını azaltmak"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Değişime direncin başlıca nedenleri belirsizlik, bilgi eksikliği, alışkanlık kaybı ve dışlanmışlık hissidir. Kararları gizli tutup çalışanları süreçten dışlamak güven kaybını ve direnci daha da büyütür. Diğer seçeneklerdeki açık iletişim, katılım, eğitim desteği ve pilot uygulama ise alanyazında önerilen etkili direnç yönetimi stratejileridir.",
+      "ilgili_kavramlar": [
+        "Değişime Direnç",
+        "Değişim Yönetimi",
+        "Örgütsel İletişim"
+      ]
+    },
+    {
+      "id": "eb-t34-s09",
+      "kazanim": "TKY kapsamında iç ve dış müşteri kavramlarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Toplam Kalite Yönetimi (TKY) yaklaşımının eğitim kurumlarına uyarlanmasıyla ilgili;\n\nI. Okul yöneticisi ve öğretmenler gibi hizmet sürecinin içinde yer alan çalışanlar iç müşteri sayılır.\nII. Öğrenciler, veliler ve mezunları kabul eden üst öğretim kurumları dış paydaş/müşteri kapsamında değerlendirilir.\nIII. Kalite sorumluluğu yalnızca okul müdürü ve müfettişlere aittir; diğer çalışanlar bu süreçten muaftır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "TKY'de eğitim hizmetini üreten ve birbirinin çıktısını kullanan çalışanlar iç müşteri (I), bu hizmetten yararlanan öğrenci, veli, toplum ve üst kurumlar ise dış müşteri/paydaş (II) olarak görülür. Üçüncü öncül yanlıştır; çünkü 'toplam' kalite anlayışında kalite güvencesi sadece yöneticinin değil, kurumdaki tüm bireylerin ortak sorumluluğudur.",
+      "ilgili_kavramlar": [
+        "Toplam Kalite Yönetimi",
+        "İç Müşteri",
+        "Dış Paydaş"
+      ]
+    },
+    {
+      "id": "eb-t34-s10",
+      "kazanim": "Misyon ve vizyon kavramları arasındaki temel farkı çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okulun stratejik planı hazırlanırken kullanılan misyon ve vizyon ifadeleriyle ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Misyon, okulun varoluş nedenini ve kime hangi hizmeti sunduğunu açıklar.",
+        "B": "Vizyon, okulun gelecekte ulaşmayı hedeflediği arzu edilen resmi tanımlar.",
+        "C": "Misyon her yıl değişir; vizyon ise geçmiş başarıları özetleyen rapordur.",
+        "D": "İyi bir vizyon ifadesi paydaşlara ilham vermeli ve ortak yönelim oluşturmalıdır.",
+        "E": "Stratejik amaç ve hedefler, okulun misyon ve vizyonuyla tutarlı biçimde belirlenir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Misyon kurumun bugünkü varoluş amacını ifade eder ve oldukça kalıcıdır; her yıl değiştirilmez. Vizyon ise geçmişi raporlayan bir belge değil, kurumun gelecekte ulaşmak istediği ideal noktayı gösteren yönlendirici bir hedeftir. En güçlü çeldirici olan E seçeneği, stratejik amaçlarla misyon-vizyon arasındaki zorunlu uyumu doğru belirtmektedir.",
+      "ilgili_kavramlar": [
+        "Misyon",
+        "Vizyon",
+        "Stratejik Planlama"
+      ]
+    },
+    {
+      "id": "eb-t34-s11",
+      "kazanim": "SWOT analizini gerçek bir okul durumuna uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesi stratejik plan komisyonu şu tespiti kaydetmiştir: 'Okulumuzun deneyimli bir yabancı dil zümresi vardır; ancak ilçe nüfusundaki hızlı artış nedeniyle önümüzdeki üç yıl içinde çevredeki diğer okullardan yoğun nakil talebi gelmesi beklenmektedir.' SWOT (GZFT) analizine göre bu iki ifade sırasıyla hangi boyutlarda yer almalıdır?",
+      "siklar": {
+        "A": "Fırsatlar — Zayıf yönler",
+        "B": "Güçlü yönler — Tehditler",
+        "C": "Güçlü yönler — Zayıf yönler",
+        "D": "Zayıf yönler — Fırsatlar",
+        "E": "Fırsatlar — Tehditler"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Deneyimli bir yabancı dil zümresine sahip olmak okulun kendi bünyesindeki olumlu bir iç özelliktir (güçlü yön). Çevredeki nüfus artışı ve bunun yaratacağı yoğun nakil baskısı ise okulun kontrolü dışında oluşan ve sınıf mevcutları/kalite açısından risk doğurabilecek bir dış çevre etkenidir (tehdit). En güçlü çeldirici olan E seçeneği, iç kaynak niteliğindeki deneyimli zümreyi hatalı biçimde dış fırsat olarak sınıflandırmaktadır.",
+      "ilgili_kavramlar": [
+        "SWOT Analizi",
+        "Güçlü Yönler",
+        "Tehditler"
+      ]
+    },
+    {
+      "id": "eb-t34-s12",
+      "kazanim": "TKY kapsamında balık kılçığı (Ishikawa) ve PUKÖ araçlarını okul sorununa uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda son iki dönemdir 8. sınıfların devamsızlık oranlarında belirgin artış gözlemlenmiştir. Okul kalite ekibi; sorunu ortaya koyduktan sonra devamsızlığa yol açabilecek nedenleri 'öğrenci-aile', 'öğretim yöntemleri', 'okul iklimi' ve 'fiziksel koşullar' ana başlıkları altında dallandırarak bir diyagramda göstermiştir. Kalite ekibinin kullandığı bu TKY aracı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Dış çevre eğilimlerini ölçmeye yarayan stratejik PEST matrisi",
+        "B": "Alternatif yatırım kararlarının riskini ölçen karar ağacı modeli",
+        "C": "Proje faaliyetlerinin zamanlamasını gösteren Gantt çizelgesi",
+        "D": "Çalışanların yıllık performanslarını sıralayan kıyaslama tablosu",
+        "E": "Neden-sonuç (balık kılçığı / Ishikawa) diyagramı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Belirli bir kalite sorununu (devamsızlık artışı) ana kategoriler altında alt nedenlere ayırarak kök nedenleri görselleştiren araç neden-sonuç diyagramı, yani balık kılçığı (Ishikawa) diyagramıdır. En güçlü çeldirici olan karar ağacı ise geçmiş bir sorunun kök nedenlerini değil, gelecekteki seçeneklerin olasılık ve beklenen sonuçlarını analiz eder.",
+      "ilgili_kavramlar": [
+        "Balık Kılçığı Diyagramı",
+        "Ishikawa",
+        "Toplam Kalite Araçları"
+      ]
+    },
+    {
+      "id": "eb-t34-s13",
+      "kazanim": "Karar ağacı mantığını okul bütçesi ve proje seçimi senaryosunda kullanma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir meslek lisesi müdürü, okul atölyesi için iki farklı makine yatırımından birini seçmek istemektedir. Birinci seçenek daha ucuz ancak bakım arızası olasılığı yüksektir; ikinci seçenek pahalı ancak uzun ömürlü ve arıza riski düşüktür. Müdür, her seçeneğin arıza yapma ve sorunsuz çalışma olasılıklarını, ortaya çıkacak toplam maliyetleri ve beklenen verim puanlarını dallanan bir şema üzerinde hesaplayarak karşılaştırmıştır. Müdürün bu yaklaşımına göre en doğru değerlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Karar ağacı ile olasılık ve sonuçları karşılaştırmıştır.",
+        "B": "Sadece sezgisel deneyime dayanarak risk analizinden tamamen kaçınmıştır.",
+        "C": "SWOT analizinin iç çevre güçlü yönler boyutunu tek başına tamamlamıştır.",
+        "D": "Kurumsal kaliteyi yalnızca çıkış denetimiyle sağlama yoluna gitmiştir.",
+        "E": "Mevzuattaki hiyerarşik onay sürecini kısaltmak için klasik bürokrasi seçmiştir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Müdür, her iki seçeneğe bağlı belirsiz durumları (arızalanma/sorunsuz çalışma olasılıkları) ve bu durumların maliyet/verim sonuçlarını şema üzerinde ağırlıklandırarak rasyonel bir seçim yapmaktadır; bu doğrudan karar ağacı yöntemidir. En güçlü çeldirici olan C seçeneği ise olasılık ve beklenen değer hesabıyla ilgisi olmayan genel durum analizini ifade etmektedir.",
+      "ilgili_kavramlar": [
+        "Karar Ağacı",
+        "Beklenen Değer",
+        "Rasyonel Karar Verme"
+      ]
+    },
+    {
+      "id": "eb-t34-s14",
+      "kazanim": "Kurt Lewin modelini okuldaki teknolojik değişim senaryosuna uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okulunda kâğıt ağırlıklı yoklama ve duyuru süreçlerini dijital sisteme taşımak isteyen müdür Deniz Hanım, öncelikle mevcut sistemin neden olduğu zaman kayıplarını öğretmenlerle paylaşıp istatistiklerle ortaya koymuş ve herkesin yeni sisteme duyulan ihtiyacı görmesini sağlamıştır. Henüz yazılımı zorunlu kılmadan yapılan bu ilk adım, Kurt Lewin'in değişim yönetimi modelindeki hangi aşamaya karşılık gelir?",
+      "siklar": {
+        "A": "Yeni alışkanlıkların ödüllerle pekiştirildiği yeniden dondurma aşaması",
+        "B": "Eski ve yeni sistemin tüm kurallarının aynı anda silindiği kriz aşaması",
+        "C": "Yazılımın tüm sınıflarda doğrudan uygulamaya konduğu değiştirme aşaması",
+        "D": "Çözme (unfreezing) aşaması",
+        "E": "Sonuçların yıl sonunda denetlendiği dış değerlendirme aşaması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Mevcut durumun yetersizliklerini verilerle görünür kılarak statükoya bağlılığı azaltmak ve değişim ihtiyacını hissettirmek, Kurt Lewin'in modelindeki ilk aşama olan 'çözme (unfreezing)' sürecidir. En güçlü çeldirici olan değiştirme aşaması ise yeni dijital sistemin fiilen kullanılmaya ve yeni davranışların denenmeye başlandığı ikinci adımdır.",
+      "ilgili_kavramlar": [
+        "Kurt Lewin",
+        "Çözme Aşaması",
+        "Değişim Yönetimi"
+      ]
+    },
+    {
+      "id": "eb-t34-s15",
+      "kazanim": "PEST analizi boyutlarını okul dışı gelişmelerle eşleştirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilköğretim kurumunun stratejik planlama çalıştayında; bölgedeki tarım ve sanayi istihdamının daralması sonucu veli gelirlerinin düşmesi ile yapay zekâ destekli eğitim platformlarının hızla yaygınlaşması iki ayrı dış etken olarak raporlanmıştır. PEST analizine göre bu iki dış etken sırasıyla hangi boyutların kapsamındadır?",
+      "siklar": {
+        "A": "Politik — Sosyokültürel",
+        "B": "Sosyokültürel — Ekonomik",
+        "C": "Ekonomik — Teknolojik",
+        "D": "Teknolojik — Politik",
+        "E": "Ekonomik — Sosyokültürel"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "İstihdamın daralması ve veli gelirlerinin düşmesi makro çevredeki 'ekonomik' boyutu; yapay zekâ destekli eğitim platformlarının yaygınlaşması ise 'teknolojik' boyutu ifade eder. En güçlü çeldirici olan E seçeneği, eğitim platformlarındaki hızlı dijital dönüşümü sosyokültürel bir eğilim olarak hatalı sınıflandırmaktadır.",
+      "ilgili_kavramlar": [
+        "PEST Analizi",
+        "Ekonomik Boyut",
+        "Teknolojik Boyut"
+      ]
+    }
+  ]
+}

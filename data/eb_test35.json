@@ -1,0 +1,326 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-insan-kaynaklari",
+  "modul_adi": "Eğitimde İnsan Kaynakları Yönetimi",
+  "test_no": 35,
+  "test_adi": "Öğretim, Program, Rehberlik ve Ölçme — Seri 10 (Yöntem-Teknikler, Posner Program Türleri, Rehberlik ve Ölçme)",
+  "sorular": [
+    {
+      "id": "eb-t35-s01",
+      "kazanim": "Posner'e göre program türlerinden örtük programı ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Posner'in program sınıflandırmasına göre; resmî öğretim programında yazılı olarak yer almayan ancak okul iklimi, öğretmen tutumları, kurallar, ödül-ceza düzeni ve okul içi ilişkiler aracılığıyla öğrencilere kazandırılan değer ve alışkanlıkları kapsayan program türü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Bakanlıkça yayımlanıp standartlaştırılan resmî (açık) program",
+        "B": "Örtük (gizli) program",
+        "C": "Öğretmenin sınıf içinde fiilen işlediği uygulanan program",
+        "D": "Ders dışı kulüp ve etkinlikleri kapsayan ekstra program",
+        "E": "Bilinçli veya bilinçsiz atlanan konuları içeren ihmal edilen program"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Örtük (gizli/informel) program, yazılı kılavuzlarda bulunmamasına rağmen okulun günlük yaşamından, sosyal ilişkilerinden, kurallarından ve öğretmenlerin model davranışlarından öğrencilerin edindiği tutum, değer ve normlardır. En güçlü çeldirici olan ekstra program ise planlı fakat zorunlu ders dışı gönüllü etkinlikleri (spor kulübü, tiyatro vb.) ifade eder.",
+      "ilgili_kavramlar": [
+        "Posner Program Türleri",
+        "Örtük Program",
+        "Okul İklimi"
+      ]
+    },
+    {
+      "id": "eb-t35-s02",
+      "kazanim": "Ölçme aracının geçerlik kavramını güvenirlikten ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ölçme ve değerlendirme temel kavramlarına göre; bir ölçme aracının ölçmeyi amaçladığı özelliği başka özelliklerle karıştırmadan, tam ve doğru biçimde ölçebilme derecesini ifade eden kavram aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Farklı uygulamalarda tutarlı sonuçlar vermeyi anlatan güvenirlik",
+        "B": "Zaman ve maliyet açısından ekonomik olmayı anlatan kullanışlılık",
+        "C": "Ölçme sonuçlarını belirli bir ölçütle kıyaslayan değerlendirme",
+        "D": "Geçerlik",
+        "E": "Puanların ortalamadan uzaklığını gösteren standart sapma"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Geçerlik, bir testin ölçülmek istenen özelliği başka değişkenlere (örneğin matematik sınavında aşırı karmaşık dil kullanılması gibi) bulaştırmadan ne ölçüde amacına uygun ölçtüğünü gösterir. En güçlü çeldirici olan güvenirlik ise tesadüfi hatalardan arınıklık ve kararlılıkla ilgilidir; bir test güvenilir olduğu hâlde amacına hizmet etmiyorsa geçerli olmayabilir.",
+      "ilgili_kavramlar": [
+        "Geçerlik",
+        "Güvenirlik",
+        "Ölçme ve Değerlendirme"
+      ]
+    },
+    {
+      "id": "eb-t35-s03",
+      "kazanim": "Gelişimsel rehberlik modelinin temel odağını tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Öğrencilerin yalnızca sorun yaşadıkları anlarda değil; kişisel, sosyal, eğitsel ve kariyer gelişimlerinin tüm dönemlerinde yaşam becerileri kazanmalarını ve potansiyellerini gerçekleştirmelerini hedefleyen çağdaş rehberlik modeli aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sorun ortaya çıktıktan sonra müdahaleye odaklı kriz merkezli model",
+        "B": "Teşhis ve yönlendirmeyi uzman merkeze alan klinik rehberlik modeli",
+        "C": "Gelişimsel rehberlik modeli",
+        "D": "Yalnızca meslek seçimine odaklanan klasik mesleki rehberlik modeli",
+        "E": "Öğrencilerin disiplin cezalarını takip eden yönetsel kontrol modeli"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Gelişimsel rehberlik modeli; öğretimle bütünleşik, süreklilik gösteren, tüm öğrencileri kapsayan ve gelişim görevleri doğrultusunda önleyici-geliştirici yaşam becerileri kazandırmayı hedefleyen çağdaş yaklaşımdır. En güçlü çeldirici olan klinik model ise ağırlıklı olarak bireysel tanı, test etme ve problem çözme odaklı geleneksel bir yaklaşımdır.",
+      "ilgili_kavramlar": [
+        "Gelişimsel Rehberlik",
+        "Önleyici Rehberlik",
+        "Yaşam Becerileri"
+      ]
+    },
+    {
+      "id": "eb-t35-s04",
+      "kazanim": "Öğretim tekniklerinden altı şapkalı düşünme tekniğini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Edward de Bono tarafından geliştirilen ve öğrencilerin bir problem durumuna aynı anda değil, belirli bir sırayla nesnel bilgi, duygu, eleştirel risk, olumlu fırsat, yaratıcı öneri ve süreç kontrolü açılarından bakmalarını sağlayan öğretim tekniği aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Altı şapkalı düşünme tekniği",
+        "B": "Uzmanların izleyici önünde görüş paylaştığı panel tekniği",
+        "C": "İki zıt görüşün jüri önünde savunulduğu münazara tekniği",
+        "D": "Öğrencilerin kısa sürede sınırsız fikir ürettiği beyin fırtınası",
+        "E": "Belirli bir rolün doğaçlama canlandırıldığı rol oynama tekniği"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Altı şapkalı düşünme tekniği; beyaz (nesnel veri), kırmızı (duygu), siyah (risk/eleştiri), sarı (olumlu/fayda), yeşil (yaratıcılık) ve mavi (yönetim/sentez) şapkalar aracılığıyla düşünce karmaşasını önler ve çok yönlü bakış açısı geliştirir. En güçlü çeldirici olan münazara ise iki zıt tezi kanıtlama ve rakibi ikna etme yarışına dayalıdır.",
+      "ilgili_kavramlar": [
+        "Altı Şapkalı Düşünme",
+        "Edward de Bono",
+        "Öğretim Teknikleri"
+      ]
+    },
+    {
+      "id": "eb-t35-s05",
+      "kazanim": "Posner'in beş program türünü karşılaştırmalı olarak çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Posner'in program türleri sınıflandırmasıyla ilgili;\n\nI. İhmal edilen (geçersiz/null) program, resmî programda yer almasına rağmen zaman yetersizliği veya önem verilmemesi nedeniyle işlenmeyen içerikleri kapsar.\nII. Uygulanan (öğretilen) program, resmî programdan öğretmenin yeterliği ve okul olanaklarına bağlı olarak farklılaşabilir.\nIII. Ekstra program, öğrencilerin ilgi alanlarına yönelik planlanmış fakat ders dışı yürütülen etkinlikleri içerir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Posner beş program türü tanımlar: resmî, uygulanan, örtük, ihmal edilen ve ekstra program. İhmal edilen program işlenmeyen veya kasıtlı/kasıtsız dışarıda bırakılan içerikleri (I), uygulanan program sınıftaki gerçek uygulamayı (II), ekstra program ise planlı ders dışı etkinlikleri (III) ifade eder. Bu nedenle üç öncülün tümü doğrudur.",
+      "ilgili_kavramlar": [
+        "Posner",
+        "İhmal Edilen Program",
+        "Uygulanan Program",
+        "Ekstra Program"
+      ]
+    },
+    {
+      "id": "eb-t35-s06",
+      "kazanim": "Gelişimsel rehberlik modelinin ilkelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Gelişimsel rehberlik modeliyle ilgili olarak aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Süreklilik esastır ve tüm öğrenim kademelerinde aşamalı olarak sürdürülür.",
+        "B": "Yalnızca sorunlu öğrencilere değil, okuldaki bütün öğrencilere yöneliktir.",
+        "C": "Öğretimden tamamen kopuk ve yalnızca psikolojik danışman tarafından yürütülür.",
+        "D": "Bireyin gelişim görevlerini başarmasına ve yaşam becerileri kazanmasına odaklanır.",
+        "E": "Yöneticiler, öğretmenler, aileler ve rehberlik uzmanlarının iş birliğini gerektirir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Gelişimsel rehberlik modelinin en ayırt edici özelliği öğretimle bütünleşik olmasıdır; sınıf rehber öğretmenleri, yöneticiler ve ailelerle ekip çalışması içinde yürütülür. Bu nedenle öğretimden tamamen kopuk olduğu iddiası yanlıştır. Diğer dört seçenek gelişimsel modelin temel ilkelerini doğru yansıtmaktadır.",
+      "ilgili_kavramlar": [
+        "Gelişimsel Rehberlik",
+        "İş Birliği",
+        "Süreklilik"
+      ]
+    },
+    {
+      "id": "eb-t35-s07",
+      "kazanim": "Ölçme ve değerlendirme temel kavramlarını (mutlak/bağıl, doğrudan/dolaylı) ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitimde ölçme ve değerlendirme süreçleriyle ilgili;\n\nI. Bir öğrencinin çoktan seçmeli testle fen bilimleri başarısının belirlenmesi dolaylı ölçmeye örnektir.\nII. Değerlendirmenin 'sınıf ortalamasının üzerinde kalanlar başarılı sayılır' kuralıyla yapılması mutlak değerlendirmedir.\nIII. Ölçme hatasının sabit, sistematik veya tesadüfi olması aracın geçerlik ve güvenirliğini farklı düzeylerde etkiler.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve III",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Zekâ, tutum ve akademik başarı doğrudan gözlenemediği için testler aracılığıyla dolaylı ölçülür (I). Sabit ve sistematik hatalar geçerliği, tesadüfi hatalar ise hem güvenirliği hem geçerliği düşürür (III). İkinci öncül yanlıştır; çünkü sınıf ortalamasını ölçüt almak mutlak değil, gruba bağlı 'bağıl (norm referanslı)' değerlendirmedir.",
+      "ilgili_kavramlar": [
+        "Dolaylı Ölçme",
+        "Bağıl Değerlendirme",
+        "Ölçme Hatası"
+      ]
+    },
+    {
+      "id": "eb-t35-s08",
+      "kazanim": "İş birlikli öğrenme ile bireysel/yarışmacı öğrenme arasındaki farkları belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "İş birlikli öğrenme (kubaşık öğrenme) yönteminin etkili biçimde uygulanabilmesi için;\n\nI. Grup üyelerinin 'hepimiz birimiz, birimiz hepimiz için' anlayışıyla olumlu bağlılık geliştirmesi.\nII. Her öğrencinin kendi görevinden sorumlu tutulmasıyla bireysel değerlendirilebilirliğin sağlanması.\nIII. Grup içindeki tüm iş yükünün tek bir başarılı öğrenciye bırakılıp diğerlerinin pasif kalması.\n\nyargılarından hangileri gerekli temel ilkelerdendir?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Johnson ve Johnson'ın tanımladığı iş birlikli öğrenme ilkeleri arasında olumlu bağlılık (I) ve bireysel değerlendirilebilirlik/hesap verebilirlik (II) temel koşullardır. Üçüncü öncül ise grup çalışmasının en sık görülen olumsuz yan etkisini (kaytarma/sosyal aylaklık) anlatır ve iş birlikli öğrenmenin doğasına aykırıdır.",
+      "ilgili_kavramlar": [
+        "İş Birlikli Öğrenme",
+        "Olumlu Bağlılık",
+        "Bireysel Değerlendirilebilirlik"
+      ]
+    },
+    {
+      "id": "eb-t35-s09",
+      "kazanim": "Bireyi tanıma ve rehberlik temel ilkelerini yorumlama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul rehberlik ve psikolojik danışma hizmetlerinin temel ilkeleriyle ilgili olarak aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Rehberlik sürecinde gizlilik, gönüllülük ve bireye koşulsuz saygı esastır.",
+        "B": "Karar verme ve seçme hakkı öğrenciden alınarak tamamen okul danışmanına devredilir.",
+        "C": "Her öğrencinin bireysel farklılıklarına ve gelişim hızına saygı duyulur.",
+        "D": "Rehberlik hizmetleri bireyin kendini tanımasına ve özerkleşmesine yardımcı olur.",
+        "E": "Hizmetler tek seferlik değil, okulun tüm birimlerinin katıldığı sürekli bir süreçtir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Rehberlik hizmetlerinin temel amaçlarından biri bireyin özerklik kazanarak kendi kararlarını verebilmesidir; bu nedenle seçme ve karar verme hakkı kesinlikle öğrencinin kendisine aittir. En güçlü çeldirici olan D seçeneği ise danışmanın yönlendirme değil, farkındalık ve özerklik kazandırma rolünü doğru ifade etmektedir.",
+      "ilgili_kavramlar": [
+        "Rehberlik İlkeleri",
+        "Özerklik",
+        "Gönüllülük ve Gizlilik"
+      ]
+    },
+    {
+      "id": "eb-t35-s10",
+      "kazanim": "Biçimlendirici, tanıyıcı ve düzey belirleyici değerlendirme türlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Amaçlarına göre değerlendirme türleriyle ilgili;\n\nI. Tanıma ve yerleştirmeye dönük değerlendirme, öğretim başlamadan önce öğrencilerin hazırbulunuşluk düzeyini belirler.\nII. Biçimlendirici (izleme amaçlı) değerlendirme, öğretim sürecinde öğrenme eksiklerini tespit edip dönüt vermeye yarar.\nIII. Düzey belirleyici (summatif) değerlendirme, yalnızca derse başlamadan önceki ön bilgileri ölçmek için uygulanır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Tanıma-yerleştirme değerlendirmesi öğretim öncesinde hazırbulunuşluğu (I), biçimlendirici değerlendirme süreç içinde öğrenme eksiklerini ve dönütü (II) hedefler. Üçüncü öncül yanlıştır; çünkü düzey belirleyici (summatif) değerlendirme öğretim sonunda erişilen başarıyı ve not/belge kararını belirlemek için yapılır.",
+      "ilgili_kavramlar": [
+        "Tanıyıcı Değerlendirme",
+        "Biçimlendirici Değerlendirme",
+        "Düzey Belirleyici Değerlendirme"
+      ]
+    },
+    {
+      "id": "eb-t35-s11",
+      "kazanim": "Posner'in ihmal edilen program kavramını okul içi senaryoda tanılama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede görev yapan tarih öğretmeni, merkezî sınavda nadiren soru çıktığı gerekçesiyle yıllık planda yer alan 'yerel tarih ve sözlü tarih' ünitelerini her yıl işlemeyip atlamaktadır; ayrıca öğrencilerde eleştirel belge analizi becerisine zaman ayırmamaktadır. Posner'in program sınıflandırmasına göre öğretmenin bilinçli olarak atladığı bu içerik ve beceriler aşağıdaki program türlerinden hangisine girer?",
+      "siklar": {
+        "A": "Okul ikliminin kendiliğinden ürettiği örtük program",
+        "B": "Gönüllü kulüp etkinliklerini kapsayan ekstra program",
+        "C": "Merkezden gönderilen standart resmî (açık) program",
+        "D": "İhmal edilen (geçersiz/null) program",
+        "E": "Sınıf içinde fiilen yürütülen uygulanan program"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Resmî programda bulunmasına rağmen zaman darlığı, sınav kaygısı veya öğretmenin tercihi nedeniyle derslerde bilinçli ya da bilinçsiz olarak atlanan konular ve beceriler Posner'in sınıflandırmasında 'ihmal edilen (null) program' olarak adlandırılır. En güçlü çeldirici olan uygulanan program ise öğretmenin sınıfta gerçekten işlediği kısma karşılık gelir.",
+      "ilgili_kavramlar": [
+        "İhmal Edilen Program",
+        "Posner",
+        "Öğretim Programı"
+      ]
+    },
+    {
+      "id": "eb-t35-s12",
+      "kazanim": "Ölçme hatası türlerini (sabit, sistematik, tesadüfi) sınıf içi senaryoda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir matematik öğretmeni, yazılı sınav kâğıtlarını puanladıktan sonra öğrencilerin genel olarak zorlandığını düşünerek tüm öğrencilerin puanına istisnasız +10 puan eklemiştir. Öğretmenin bu uygulamasının ölçme sonuçlarına karıştırdığı hata türü ve ölçme aracının temel niteliklerine etkisi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sabit hata karışmıştır; güvenirliği doğrudan etkilemez ancak geçerliği düşürür.",
+        "B": "Tesadüfi hata karışmıştır; yalnızca testin kullanışlılığını olumsuz etkiler.",
+        "C": "Sistematik hata karışmıştır; öğrencilerin başarı sıralamasını rastgele değiştirir.",
+        "D": "Tesadüfi hata karışmıştır; hem güvenirliği hem de geçerliği aynı anda yükseltir.",
+        "E": "Sabit hata karışmıştır; tüm puanları rastgele yönde değiştirerek güvenirliği yok eder."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Tüm öğrencilerin puanlarına aynı miktarda (+10) ekleme yapılması ölçümden ölçüme değişmeyen 'sabit hata'dır. Sabit hata puanların kararlılığını ve sıralamasını bozmadığı için güvenirliği doğrudan etkilemez; ancak ölçülen gerçek değerden sapma yarattığı için geçerliği düşürür. En güçlü çeldirici olan sistematik hata ise herkese aynı miktar değil, puanla veya başka bir özellikle orantılı değişen hatadır.",
+      "ilgili_kavramlar": [
+        "Sabit Hata",
+        "Geçerlik",
+        "Güvenirlik"
+      ]
+    },
+    {
+      "id": "eb-t35-s13",
+      "kazanim": "Önleyici ve kriz odaklı rehberlik yaklaşımlarını okul yönetiminde ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul rehberlik servisi, okulda henüz herhangi bir siber zorbalık vakası bildirilmeden önce; 6. sınıflara yönelik dijital güvenlik atölyeleri düzenlemiş, velilere güvenli internet kullanımı broşürleri ulaştırmış ve sınıf rehber öğretmenleriyle empati etkinlikleri planlamıştır. Rehberlik servisinin bu çalışması aşağıdaki rehberlik işlevlerinden hangisine en uygun örnektir?",
+      "siklar": {
+        "A": "Olay sonrası acil müdahaleyi içeren kriz odaklı işlev",
+        "B": "Yetersizliklerin tedavisine odaklanan iyileştirici işlev",
+        "C": "Önleyici işlev",
+        "D": "Öğrenciyi uygun üst kuruma aktaran yöneltici işlev",
+        "E": "Okul içi uyum sorunlarını çözen ayarlayıcı işlev"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Henüz olumsuz bir problem ortaya çıkmadan önce risk faktörlerini azaltmak ve öğrenci/veli farkındalığını artırmak amacıyla yürütülen eğitim ve bilgilendirme çalışmaları rehberliğin 'önleyici' işlevidir. En güçlü çeldirici olan kriz odaklı işlev ise ancak ani ve ağır bir sorun yaşandıktan sonra devreye sokulan acil müdahaleyi kapsar.",
+      "ilgili_kavramlar": [
+        "Önleyici Rehberlik",
+        "Siber Zorbalık",
+        "Rehberlik İşlevleri"
+      ]
+    },
+    {
+      "id": "eb-t35-s14",
+      "kazanim": "Öğretim tekniği seçimini sınıf içi senaryoya uygun yapma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen bilimleri öğretmeni, sınıfında 'enerji tasarrufu' konusunu işlerken öğrencilerden birbirlerinin fikirlerini hiç eleştirmeden beş dakika boyunca akıllarına gelen tüm özgün ve sıra dışı çözüm önerilerini hızla tahtaya yazdırmış; değerlendirme ve eleme işlemini ise süre dolduktan sonra sınıfça yapmıştır. Öğretmenin kullandığı bu öğretim tekniği aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İki grubun karşıt savunmalar yaptığı klasik münazara tekniği",
+        "B": "İç ve dış çemberde tartışmanın sürdüğü akvaryum tekniği",
+        "C": "Her öğrencinin tek bir istasyona katkı verdiği istasyon tekniği",
+        "D": "Karşıt görüşlerin aynı anda tartışıldığı zıt panel tekniği",
+        "E": "Beyin fırtınası tekniği"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kısa sürede çok sayıda ve sıradışı fikir üretmeyi amaçlayan, fikir üretimi sırasında eleştiri yasağı uygulayıp değerlendirmeyi daha sonraki aşamaya bırakan teknik beyin fırtınasıdır. En güçlü çeldirici olan istasyon tekniği ise öğrencilerin gruplar hâlinde farklı görev masalarını dolaşarak yarım bırakılmış çalışmaları tamamlamasına dayanır.",
+      "ilgili_kavramlar": [
+        "Beyin Fırtınası",
+        "Yaratıcı Düşünme",
+        "Öğretim Teknikleri"
+      ]
+    },
+    {
+      "id": "eb-t35-s15",
+      "kazanim": "Okul yönetimi ve öğretimde biçimlendirici değerlendirmeyi uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "İngilizce öğretmeni Zeynep Hanım, üç haftalık bir ünitenin ikinci haftasında öğrencilere not vermeyeceği kısa bir çıkış kartı (exit ticket) dağıtarak hangi dilbilgisi yapılarında kavram yanılgısı bulunduğunu tespit etmiştir. Ertesi dersini doğrudan bu eksikleri giderici ek etkinliklerle planlamıştır. Zeynep Hanım'ın bu uygulaması aşağıdaki değerlendirme türlerinden hangisine örnektir?",
+      "siklar": {
+        "A": "Dönem sonunda başarı belgesi vermeye yarayan düzey belirleyici değerlendirme",
+        "B": "Biçimlendirici (izleme amaçlı) değerlendirme",
+        "C": "Eğitim öncesinde hazırbulunuşluğu ölçen tanıma ve yerleştirme değerlendirmesi",
+        "D": "Öğrenciyi sınıf ortalamasına göre sıralayan norm referanslı değerlendirme",
+        "E": "Tüm sınıfa istisnasız puan eklenmesine dayalı sabit hatalı ölçme"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Öğretim devam ederken not verme amacı taşımadan öğrenme eksiklerini ve kavram yanılgılarını belirlemek ve öğretimi bu dönütlere göre yeniden düzenlemek biçimlendirici (formatif/izleme amaçlı) değerlendirmedir. En güçlü çeldirici olan düzey belirleyici değerlendirme ise öğretim süreci tamamlandıktan sonra not verme ve geçme-kalma kararı alma amacıyla uygulanır.",
+      "ilgili_kavramlar": [
+        "Biçimlendirici Değerlendirme",
+        "Dönüt",
+        "Öğretim Uyarlaması"
+      ]
+    }
+  ]
+}

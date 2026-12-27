@@ -1,0 +1,340 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-tarih",
+  "modul_adi": "Tarih (Kültür ve Medeniyet)",
+  "test_no": 31,
+  "test_adi": "Tarih — Seri 11 (Osmanlı XVII–XIX. yy Islahatları: Lale Devri, Nizam-ı Cedid, Tanzimat, Islahat, I–II. Meşrutiyet ve Fikir Akımları)",
+  "sorular": [
+    {
+      "id": "gk-t31-s01",
+      "kazanim": "Lale Devri'nin temel özelliklerini ve yeniliklerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1718 Pasarofça Antlaşması ile başlayıp 1730 Patrona Halil İsyanı ile sona eren Lale Devri, Osmanlı tarihinde Batı'nın üstünlüğünün ilk kez kabul edilerek Avrupa tarzı yeniliklere yönelindiği dönemdir. Aşağıdakilerden hangisi Lale Devri'nde gerçekleştirilen yeniliklerden biri **değildir**?",
+      "siklar": {
+        "A": "İbrahim Müteferrika ve Sait Efendi tarafından ilk özel Türk matbaasının kurulması",
+        "B": "Avrupa tarzında düzenli ordu olarak Nizam-ı Cedid birliklerinin kurulması",
+        "C": "İstanbul'da yangınlara müdahale etmek amacıyla Tulumbacılar Ocağının kurulması",
+        "D": "Viyana ve Paris gibi Avrupa başkentlerine ilk kez geçici elçiliklerin gönderilmesi",
+        "E": "Tıp ve bilim alanında çiçek aşısının uygulanmasına ve tercüme kurullarına geçilmesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Nizam-ı Cedid ordusu Lale Devri'nde (III. Ahmet) değil, XVIII. yüzyıl sonunda III. Selim döneminde kurulmuştur; Lale Devri'nde askerî alanda köklü bir ıslahat yapılmamıştır. En güçlü çeldirici olan geçici elçiliklerin gönderilmesi ise Paris'e gönderilen Yirmisekiz Çelebi Mehmet Efendi ile Lale Devri'nin önemli yeniliklerindendir.",
+      "ilgili_kavramlar": [
+        "Lale Devri",
+        "Nizam-ı Cedid",
+        "Pasarofça Antlaşması",
+        "Patrona Halil İsyanı"
+      ]
+    },
+    {
+      "id": "gk-t31-s02",
+      "kazanim": "III. Selim dönemi Nizam-ı Cedid ıslahatlarının mali kaynağını ve kurumlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "III. Selim döneminde devletin askerî, idari ve mali alanlarda kapsamlı biçimde yenilenmesini ifade eden Nizam-ı Cedid hareketi başlatılmıştır. Kurulan yeni ordunun masraflarını karşılamak amacıyla oluşturulan özel hazine aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Divan-ı Hümayun kararlarının mali kaydını tutan Hazine-i Amire",
+        "B": "Osmanlı dış borçlarını yönetmek için kurulan Düyun-u Umumiye",
+        "C": "Savaş dönemlerinde olağanüstü vergi toplayan Avarız Sandığı",
+        "D": "Yeni ordunun gelirlerini sağlamak üzere kurulan İrad-ı Cedid",
+        "E": "Devletin merkezî gelir ve giderlerini toplayan Maliye Hazinesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "III. Selim döneminde Nizam-ı Cedid ordusunun giderlerini karşılamak için özel olarak İrad-ı Cedid Hazinesi kurulmuştur. En güçlü çeldirici olan Düyun-u Umumiye ise çok daha sonra, 1881 yılında II. Abdülhamit döneminde Muharrem Kararnamesi ile dış borçları denetlemek üzere kurulmuştur.",
+      "ilgili_kavramlar": [
+        "Nizam-ı Cedid",
+        "İrad-ı Cedid",
+        "III. Selim",
+        "Düyun-u Umumiye"
+      ]
+    },
+    {
+      "id": "gk-t31-s03",
+      "kazanim": "Tanzimat Fermanı'nın temel ilkelerini ve anayasallaşma sürecindeki yerini kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1839 yılında Sultan Abdülmecit döneminde Gülhane Parkı'nda Mustafa Reşit Paşa tarafından okunan Tanzimat Fermanı (Gülhane Hatt-ı Hümayunu) ile Osmanlı tarihinde ilk kez hangi temel ilke padişahın iradesiyle kabul edilmiştir?",
+      "siklar": {
+        "A": "Padişahın gücünün üstünde kanun üstünlüğünün benimsenmesi",
+        "B": "Halkın oyuyla seçilen çok partili meclis yönetimine geçilmesi",
+        "C": "Gayrimüslimlere devlet memurluğu ve askerlikte ayrıcalık tanınması",
+        "D": "Şer'i mahkemelerin kaldırılarak yalnızca laik hukukun uygulanması",
+        "E": "Ayanların yetkilerinin padişahın fermanıyla güvenceye alınması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Tanzimat Fermanı (1839), Osmanlı tarihinde ilk kez padişahın kendi yetkilerini kanunlarla sınırlandırdığı ve kanun üstünlüğünü kabul ettiği belgedir. En güçlü çeldirici olan ayanların yetkilerinin güvenceye alınması ise Tanzimat'tan daha önce, 1808 yılında imzalanan Sened-i İttifak'ın temel özelliğidir.",
+      "ilgili_kavramlar": [
+        "Tanzimat Fermanı",
+        "Kanun Üstünlüğü",
+        "Mustafa Reşit Paşa",
+        "Sened-i İttifak"
+      ]
+    },
+    {
+      "id": "gk-t31-s04",
+      "kazanim": "Osmanlı'da dağılmayı önlemeye yönelik fikir akımlarını ve temsilcilerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Osmanlı Devleti'nde din, dil ve ırk ayrımı gözetmeksizin devlet sınırları içinde yaşayan herkesi eşit 'Osmanlı vatandaşı' kabul ederek devleti dağılmaktan kurtarmayı amaçlayan, Genç Osmanlıların (Jön Türkler) öncülük ettiği fikir akımı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Halifelik makamını merkeze alan İslamcılık (Ümmetçilik)",
+        "B": "Avrupa'nın bilim ve kurumlarını benimseyen Batıcılık",
+        "C": "Devlet yetkilerini yerelde toplayan Adem-i Merkeziyetçilik",
+        "D": "Türk birliğini hedefleyen Türkçülük (Milliyetçilik)",
+        "E": "Eşit vatandaşlık esaslı Osmanlıcılık (İttihad-ı Anasır)"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Osmanlıcılık (İttihad-ı Anasır), Tanzimat ve I. Meşrutiyet dönemlerinde din ve köken ayrımı olmaksızın herkesi eşit vatandaş sayarak imparatorluğun bütünlüğünü korumayı hedeflemiştir. En güçlü çeldirici olan İslamcılık (Ümmetçilik) ise özellikle II. Abdülhamit döneminde Müslüman toplumları halifelik çatısı altında birleştirmeye odaklanmıştır.",
+      "ilgili_kavramlar": [
+        "Osmanlıcılık",
+        "İttihad-ı Anasır",
+        "Genç Osmanlılar",
+        "İslamcılık"
+      ]
+    },
+    {
+      "id": "gk-t31-s05",
+      "kazanim": "XVII. yüzyıl ıslahatlarının genel karakteristik özelliklerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Osmanlı Devleti'nde XVII. yüzyıl (Duraklama Dönemi) ıslahatlarının genel özellikleri değerlendirildiğinde:\n\nI. Islahatlar çoğunlukla baskı, şiddet ve kişilere bağlı yöntemlerle uygulanmaya çalışılmıştır.\nII. Avrupa'daki gelişmeler yakından izlenerek Batı tarzı hukuk ve eğitim kurumları açılmıştır.\nIII. Sorunların kök nedenlerine inmek yerine daha çok askerî ve mali alanlarda günübirlik tedbirler alınmıştır.\n\nYukarıdaki ifadelerden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "XVII. yüzyıl ıslahatları (IV. Murat, Tarhuncu Ahmet Paşa, Köprülüler vb.) kişilere bağlı kalmış, baskı ve şiddet yöntemiyle yürütülmüş ve köklü nedenler yerine yüzeysel askerî-mali tedbirlerle sınırlı kalmıştır (I ve III doğru). II. öncül yanlıştır; çünkü Batı'nın örnek alınması XVIII. yüzyılda (Lale Devri) başlamıştır.",
+      "ilgili_kavramlar": [
+        "XVII. Yüzyıl Islahatları",
+        "Köprülüler",
+        "IV. Murat",
+        "Lale Devri"
+      ]
+    },
+    {
+      "id": "gk-t31-s06",
+      "kazanim": "II. Mahmut dönemi idari ve askerî ıslahatlarının sonuçlarını yorumlama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "II. Mahmut, Osmanlı Devleti'nde merkezî otoriteyi yeniden kurmak için köklü yenilikler gerçekleştirmiştir.\n\nI. Yeniçeri Ocağı'nın kaldırılmasıyla (Vaka-i Hayriye) ıslahatların önündeki en büyük engel ortadan kaldırılmıştır.\nII. Divan-ı Hümayun kaldırılarak yerine Batı tarzında nazırlıklar (bakanlıklar) kurulmuştur.\nIII. Halkın padişahın yanında yönetime katılmasını sağlayan ilk anayasa olan Kanun-ı Esasi ilan edilmiştir.\n\nYukarıdaki yargılardan hangileri II. Mahmut dönemine aittir?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1826'da Yeniçeri Ocağı'nın kaldırılması (Vaka-i Hayriye) ve Divan-ı Hümayun yerine nazırlıkların kurulması II. Mahmut döneminin temel merkezîleşme adımlarıdır (I ve II doğru). III. öncül yanlıştır; çünkü ilk Osmanlı anayasası olan Kanun-ı Esasi 1876 yılında II. Abdülhamit döneminde ilan edilmiştir.",
+      "ilgili_kavramlar": [
+        "II. Mahmut",
+        "Vaka-i Hayriye",
+        "Nazırlıklar",
+        "Kanun-ı Esasi"
+      ]
+    },
+    {
+      "id": "gk-t31-s07",
+      "kazanim": "Tanzimat Fermanı ile Islahat Fermanı arasındaki temel farkları karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1839 Tanzimat Fermanı ile 1856 Islahat Fermanı Osmanlı'da modernleşme sürecinin iki önemli halkasıdır.\n\nI. Tanzimat Fermanı tüm Osmanlı tebaasını kapsarken Islahat Fermanı ağırlıklı olarak gayrimüslimlere yönelik düzenlemeler getirmiştir.\nII. Islahat Fermanı'nda gayrimüslimlere küçük düşürücü ifadelerin yasaklanması ve il genel meclislerine üye olabilme hakkı tanınmıştır.\nIII. Her iki ferman da doğrudan doğruya halkın ayaklanması sonucu hazırlanmış ve meşruti yönetimi başlatmıştır.\n\nYukarıdaki değerlendirmelerden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Tanzimat Fermanı Müslüman ve gayrimüslim tüm tebaaya haklar tanırken, 1856 Islahat Fermanı daha çok gayrimüslimlere yönelik düzenlemeler ve il genel meclislerine katılma hakkı getirmiştir (I ve II doğru). III. öncül yanlıştır; her iki ferman da halk ayaklanmasıyla değil, devletin iç-dış baskılarla aldığı kararla ilan edilmiş ve meşruti yönetimi başlatmamıştır.",
+      "ilgili_kavramlar": [
+        "Tanzimat Fermanı",
+        "Islahat Fermanı",
+        "Gayrimüslim Hakları",
+        "1856"
+      ]
+    },
+    {
+      "id": "gk-t31-s08",
+      "kazanim": "I. Meşrutiyet ve Kanun-ı Esasi'nin yapısal özelliklerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1876 yılında ilan edilen I. Meşrutiyet ve Kanun-ı Esasi ile Osmanlı tarihinde ilk kez anayasal düzene geçilmiştir.\n\nI. Meclis-i Umumi; üyelerini padişahın atadığı Ayan Meclisi ve halkın seçtiği Mebusan Meclisi'nden oluşmuştur.\nII. 1876 Kanun-ı Esasi'de hükümet doğrudan meclise karşı değil, padişaha karşı sorumlu tutulmuştur.\nIII. Padişahın meclisi açma, kapama ve sürgün yetkisi tamamen kaldırılarak parlamenter sistem tam olarak kurulmuştur.\n\nYukarıdaki bilgilerden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "I. Meşrutiyet'te Meclis-i Umumi iki kanatlı (Ayan ve Mebusan) yapıda kurulmuş ve hükümet meclise değil padişaha karşı sorumlu olmuştur (I ve II doğru). III. öncül yanlıştır; 1876 anayasasında padişahın meclisi kapatma ve sürgün yetkileri vardı; bu yetkiler 1909 anayasa değişiklikleriyle (II. Meşrutiyet döneminde) sınırlandırılmıştır.",
+      "ilgili_kavramlar": [
+        "I. Meşrutiyet",
+        "Kanun-ı Esasi",
+        "Ayan Meclisi",
+        "Mebusan Meclisi"
+      ]
+    },
+    {
+      "id": "gk-t31-s09",
+      "kazanim": "II. Meşrutiyet dönemi ve 1909 anayasa değişikliklerinin demokratikleşme etkisini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1908 yılında II. Meşrutiyet'in yeniden ilanının ardından 1909'da Kanun-ı Esasi'de önemli değişiklikler yapılmıştır.\n\nI. Hükümetin padişaha karşı değil, Mebusan Meclisi'ne karşı sorumlu olması kabul edilmiştir.\nII. Padişahın meclisi tek başına feshetme yetkisi zorlaştırılmış ve mutlak veto yetkisi sınırlandırılmıştır.\nIII. Türk tarihinin ilk çok partili siyasal yaşamı ve dernek kurma özgürlüğü bu dönemde ortaya çıkmıştır.\n\nYukarıdaki yargılardan hangileri doğrudur?",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "Yalnız I"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1909 anayasa değişiklikleriyle hükümet meclise karşı sorumlu hâle getirilmiş, padişahın meclisi fesih ve veto yetkisi ciddi biçimde sınırlandırılmıştır (I ve II doğru). Ayrıca II. Meşrutiyet döneminde İttihat ve Terakki, Ahrar Fırkası, Hürriyet ve İtilaf gibi fırkaların kurulmasıyla ilk çok partili siyasal yaşam başlamıştır (III doğru).",
+      "ilgili_kavramlar": [
+        "II. Meşrutiyet",
+        "1909 Değişiklikleri",
+        "Çok Partili Hayat",
+        "İttihat ve Terakki"
+      ]
+    },
+    {
+      "id": "gk-t31-s10",
+      "kazanim": "Osmanlı fikir akımlarının tarihsel süreçteki geçerliliklerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Osmanlı aydınları XIX. yüzyıl sonu ve XX. yüzyıl başında devletin yıkılışını önlemek için çeşitli fikir akımları geliştirmiştir.\n\nI. Balkan Savaşları sonunda Balkan milletlerinin Osmanlı'dan ayrılması, Osmanlıcılık düşüncesine büyük darbe vurmuştur.\nII. I. Dünya Savaşı'nda Arapların bir bölümünün Osmanlı'ya karşı İngiltere ile hareket etmesi İslamcılık akımını zayıflatmıştır.\nIII. Türkçülük akımı, Millî Mücadele'nin ideolojik zemini ile Türkiye Cumhuriyeti'nin ulus devlet anlayışına katkı sağlamıştır.\n\nYukarıdaki ifadelerden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Balkan Savaşları'yla Osmanlıcılık (I), I. Dünya Savaşı'ndaki Arap isyanlarıyla İslamcılık (II) geçerliliğini büyük ölçüde yitirmiştir. Bu gelişmeler sonucunda Ziya Gökalp ve Yusuf Akçura gibi isimlerin savunduğu Türkçülük güç kazanmış ve Millî Mücadele ile Cumhuriyet'in ulus devlet yapısına zemin hazırlamıştır (III doğru).",
+      "ilgili_kavramlar": [
+        "Osmanlıcılık",
+        "İslamcılık",
+        "Türkçülük",
+        "Balkan Savaşları"
+      ]
+    },
+    {
+      "id": "gk-t31-s11",
+      "kazanim": "Sened-i İttifak'ın tarihsel önemini okul yönetimi/tarih dersi senaryosunda yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Tarih zümresi toplantısında bir okul müdürü, Türk anayasacılık tarihinin kronolojik sırasını panoda göstermek isterken öğrencilerin ilk belgeyi sıklıkla Tanzimat Fermanı ile karıştırdığını belirtmiştir. Oysa 1808 yılında II. Mahmut ile Rumeli ve Anadolu ayanları arasında imzalanan bir sözleşmenin, padişahın mutlak yetkilerini ilk kez sınırlayan belge olarak İngiltere'deki Magna Carta'ya benzetildiğini hatırlatmıştır.\n\nMüdürün sözünü ettiği bu tarihsel belge aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Avrupa devletlerinin baskısıyla 1856'da ilan edilen Islahat Fermanı",
+        "B": "Osmanlı'nın ilk yazılı anayasası kabul edilen 1876 Kanun-ı Esasi",
+        "C": "Gülhane Parkı'nda okunan 1839 tarihli Tanzimat Fermanı",
+        "D": "Padişah ile ayanlar arasında 1808'de imzalanan Sened-i İttifak",
+        "E": "Reval Görüşmeleri sonrası yeniden yürürlüğe giren II. Meşrutiyet"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Sened-i İttifak (1808), II. Mahmut ile ayanlar arasında imzalanmış olup Türk tarihinde padişahın yetkilerinin ilk kez sınırlandırıldığı belge olarak Magna Carta'ya benzetilir. En güçlü çeldirici olan Tanzimat Fermanı (1839) ise bir sözleşme değil, padişahın tek taraflı iradesiyle kanun üstünlüğünü kabul ettiği fermandır.",
+      "ilgili_kavramlar": [
+        "Sened-i İttifak",
+        "Magna Carta",
+        "II. Mahmut",
+        "Ayanlar"
+      ]
+    },
+    {
+      "id": "gk-t31-s12",
+      "kazanim": "III. Selim ve Nizam-ı Cedid dönemindeki diplomasi anlayışını senaryo üzerinden ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir sosyal bilimler lisesinde tarih öğretmeni, öğrencilerine şu bilgiyi verir: 'Lale Devri'nde Avrupa'yı yakından tanımak için geçici elçilikler açılmıştı. Ancak XVIII. yüzyıl sonunda tahta çıkan bu padişah, Avrupa devletlerinin siyasetini ve teknolojisini sürekli takip edebilmek amacıyla Londra, Paris, Berlin ve Viyana'da ilk kez daimî (sürekli) elçilikler açtırmıştır.'\n\nÖğretmenin anlattığı bu ıslahatçı Osmanlı padişahı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Nizam-ı Cedid reformlarını başlatan Sultan III. Selim",
+        "B": "Lale Devri'nin öncü padişahlarından Sultan III. Ahmet",
+        "C": "İlk kez yurt dışına seyahat gerçekleştiren Sultan Abdülaziz",
+        "D": "Tanzimat Fermanı'nı ilan ettiren Sultan Abdülmecit",
+        "E": "Yeniçeri Ocağı'nı ortadan kaldıran Sultan II. Mahmut"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "İlk daimî (sürekli) elçilikler 1793 yılında III. Selim döneminde Londra'dan (Yusuf Agâh Efendi) başlayarak açılmıştır. En güçlü çeldirici olan III. Ahmet döneminde (Lale Devri) ise daimî değil, yalnızca geçici elçilikler (Paris'te Yirmisekiz Çelebi Mehmet Efendi) gönderilmiştir.",
+      "ilgili_kavramlar": [
+        "III. Selim",
+        "Daimî Elçilik",
+        "Yusuf Agâh Efendi",
+        "Lale Devri"
+      ]
+    },
+    {
+      "id": "gk-t31-s13",
+      "kazanim": "Osmanlı fikir akımlarını temsilci ve savunulan düşünce üzerinden çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir kültür haftası panelinde okul müdürü, II. Meşrutiyet döneminde yayınlanan 'İçtihad' dergisinden örnekler okuyarak, Osmanlı'nın çağdaş dünyaya uyum sağlayabilmesi için bilim, teknoloji, hukuk ve eğitim alanında Avrupa'nın yöntemlerinin benimsenmesi gerektiğini savunan aydınlardan söz etmiştir. Panelde Tevfik Fikret ve Abdullah Cevdet gibi isimlerin bu görüşün önde gelen temsilcileri olduğu belirtilmiştir.\n\nPanelde tanıtılan bu fikir akımı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yalnızca din birliğiyle devletin kurtulacağını savunan İslamcılık",
+        "B": "Yerel yönetimlere geniş yetki tanınmasını isteyen Adem-i Merkeziyetçilik",
+        "C": "Tüm etnik unsurları eşit vatandaşlıkta birleştiren Osmanlıcılık",
+        "D": "Orta Asya Türkleriyle ortak kültürel birlik hedefleyen Turancılık",
+        "E": "Avrupa'nın bilim ve kurumlarının alınmasını savunan Batıcılık"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Batıcılık (Garpçılık), Osmanlı Devleti'nin ancak Avrupa'nın bilim, teknik, eğitim ve düşünce sistemini benimseyerek kurtulabileceğini savunan akımdır; Abdullah Cevdet'in İçtihad dergisi ve Tevfik Fikret'in eserleri bu akımın önemli örnekleridir. En güçlü çeldirici olan Adem-i Merkeziyetçilik ise Prens Sabahattin'in savunduğu bireyci ve yerinden yönetimci yaklaşımdır.",
+      "ilgili_kavramlar": [
+        "Batıcılık",
+        "Abdullah Cevdet",
+        "Tevfik Fikret",
+        "İçtihad Dergisi"
+      ]
+    },
+    {
+      "id": "gk-t31-s14",
+      "kazanim": "Tanzimat dönemi eğitim ve hukuk ikiliklerinin nedenini analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdür yardımcısı, Tanzimat Dönemi'ni anlatırken şu tespitte bulunur: 'Bu dönemde bir yandan geleneksel medreseler ve şer'i mahkemeler varlığını sürdürürken diğer yandan Avrupa tarzında Rüştiye, İdadi gibi modern okullar ile Nizamiye mahkemeleri açılmıştır.'\n\nMüdür yardımcısının vurguladığı bu durumun Osmanlı toplum yapısındaki temel sonucu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Eğitim ve yargı alanında tüm geleneksel kurumların aynı anda kapatılması",
+        "B": "Eğitimde ve hukukta ikiliklerin oluşması ve farklı dünya görüşlü kuşakların yetişmesi",
+        "C": "Yabancı ve azınlık okullarının tümünün tek bir merkezî bakanlığa bağlanması",
+        "D": "Osmanlı tebaasının bütününde kısa sürede ortak ve homojen bir ulusal bilincin doğması",
+        "E": "Şer'i hukukun tamamen terk edilerek Medeni Kanun'un doğrudan yürürlüğe girmesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Tanzimat Dönemi'nde eski kurumlar (medrese, şer'i mahkeme) kapatılmadan yenilerinin (Batı tarzı okullar, Nizamiye mahkemeleri) açılması, eğitim ve hukukta derin bir ikiliğe ve kültürel çatışmaya yol açmıştır. En güçlü çeldirici olan tüm geleneksel kurumların kapatılması ve eğitimde birliğin sağlanması ise Cumhuriyet döneminde 1924 Tevhid-i Tedrisat Kanunu ile gerçekleşmiştir.",
+      "ilgili_kavramlar": [
+        "Tanzimat Dönemi",
+        "Eğitimde İkilik",
+        "Nizamiye Mahkemeleri",
+        "Tevhid-i Tedrisat"
+      ]
+    },
+    {
+      "id": "gk-t31-s15",
+      "kazanim": "31 Mart Olayı'nın siyasal sonucunu ve önemini senaryo üzerinden değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir tarih öğretmeninin hazırladığı etkinlik kartında şu bilgiler yer alır: '1909 yılında İstanbul'da II. Meşrutiyet rejimine karşı çıkarılan gerici bir ayaklanma sonrasında Selanik'ten gelen Hareket Ordusu duruma müdahale etmiştir. Bu olayın bastırılmasında Kurmay Başkanı olarak Mustafa Kemal de görev almıştır.'\n\nEtkinlik kartında anlatılan 31 Mart Olayı'nın Türk siyasal tarihindeki en belirgin sonucu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "I. Meşrutiyet'in ilk kez ilan edilerek Kanun-ı Esasi'nin yürürlüğe konulması",
+        "B": "Osmanlı Devleti'nin Balkan Savaşları sonunda Edirne'yi geri alarak sınırı düzeltmesi",
+        "C": "II. Abdülhamit'in tahttan indirilerek yerine V. Mehmet Reşat'ın çıkarılması",
+        "D": "Millî Mücadele döneminde Saltanat'ın TBMM kararıyla resmen sona erdirilmesi",
+        "E": "İngiltere ile yapılan görüşmeler sonucunda Kırım'ın Osmanlı'dan ayrılması"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "13 Nisan 1909'da (Rumi takvime göre 31 Mart) çıkan ayaklanma Hareket Ordusu tarafından bastırılmış ve bu gelişmenin ardından II. Abdülhamit tahttan indirilerek yerine V. Mehmet Reşat çıkarılmıştır. En güçlü çeldirici olan Saltanat'ın kaldırılması ise çok daha sonra, 1 Kasım 1922'de TBMM kararıyla gerçekleştirilmiştir.",
+      "ilgili_kavramlar": [
+        "31 Mart Olayı",
+        "Hareket Ordusu",
+        "II. Abdülhamit",
+        "V. Mehmet Reşat"
+      ]
+    }
+  ]
+}
