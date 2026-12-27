@@ -158,7 +158,7 @@ export const QuestionDrawToolbar: React.FC<DrawToolbarProps> = ({
 
       {tool !== 'off' && (
         <span className="ml-auto text-[10px] font-semibold text-amber-800 bg-amber-50 border border-amber-200 rounded-md px-2 py-0.5">
-          Çizim Aktif
+          1 Parmak: Çiz • 2 Parmak: Kaydır
         </span>
       )}
     </div>
@@ -172,6 +172,22 @@ interface QuestionDrawCanvasProps {
   onAddStroke: (stroke: DrawStroke) => void;
 }
 
+function findScrollParent(el: HTMLElement | null): HTMLElement | null {
+  let node = el?.parentElement ?? null;
+  while (node) {
+    const style = window.getComputedStyle(node);
+    const overflowY = style.overflowY;
+    if (
+      (overflowY === 'auto' || overflowY === 'scroll') &&
+      node.scrollHeight > node.clientHeight + 2
+    ) {
+      return node;
+    }
+    node = node.parentElement;
+  }
+  return null;
+}
+
 export const QuestionDrawCanvas: React.FC<QuestionDrawCanvasProps> = ({
   tool,
   color,
@@ -180,6 +196,16 @@ export const QuestionDrawCanvas: React.FC<QuestionDrawCanvasProps> = ({
 }) => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const drawingRef = useRef<DrawStroke | null>(null);
+  const isTwoFingerScrollRef = useRef<boolean>(false);
+  const lastMidYRef = useRef<number>(0);
+  const lastMidXRef = useRef<number>(0);
+  const toolRef = useRef<DrawTool>(tool);
+  const colorRef = useRef<string>(color);
+  const onAddStrokeRef = useRef(onAddStroke);
+
+  toolRef.current = tool;
+  colorRef.current = color;
+  onAddStrokeRef.current = onAddStroke;
 
   const renderAll = useCallback(
     (extra?: DrawStroke | null) => {
@@ -250,6 +276,124 @@ export const QuestionDrawCanvas: React.FC<QuestionDrawCanvasProps> = ({
     renderAll();
   }, [renderAll]);
 
+  // Native touch events: 1 finger draws, 2 fingers scroll smoothly without stray marks!
+  useEffect(() => {
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+
+    const getNormFromClient = (clientX: number, clientY: number) => {
+      const rect = canvas.getBoundingClientRect();
+      return {
+        x: Math.min(1, Math.max(0, (clientX - rect.left) / Math.max(1, rect.width))),
+        y: Math.min(1, Math.max(0, (clientY - rect.top) / Math.max(1, rect.height))),
+      };
+    };
+
+    const getMid = (touches: TouchList) => ({
+      x: (touches[0].clientX + touches[1].clientX) / 2,
+      y: (touches[0].clientY + touches[1].clientY) / 2,
+    });
+
+    const onTouchStart = (e: TouchEvent) => {
+      if (toolRef.current === 'off') return;
+
+      if (e.touches.length >= 2) {
+        // Switch immediately to two-finger scrolling and cancel any partial stroke
+        isTwoFingerScrollRef.current = true;
+        if (drawingRef.current) {
+          drawingRef.current = null;
+          renderAll();
+        }
+        const mid = getMid(e.touches);
+        lastMidXRef.current = mid.x;
+        lastMidYRef.current = mid.y;
+        e.preventDefault();
+        return;
+      }
+
+      if (e.touches.length === 1 && !isTwoFingerScrollRef.current) {
+        e.preventDefault();
+        const t = e.touches[0];
+        const activeTool = toolRef.current;
+        drawingRef.current = {
+          tool: activeTool,
+          color: colorRef.current,
+          width: activeTool === 'highlighter' ? 18 : activeTool === 'eraser' ? 22 : 2.6,
+          points: [getNormFromClient(t.clientX, t.clientY)],
+        };
+      }
+    };
+
+    const onTouchMove = (e: TouchEvent) => {
+      if (toolRef.current === 'off') return;
+
+      if (e.touches.length >= 2) {
+        e.preventDefault();
+        if (!isTwoFingerScrollRef.current) {
+          isTwoFingerScrollRef.current = true;
+          drawingRef.current = null;
+          renderAll();
+          const midInit = getMid(e.touches);
+          lastMidXRef.current = midInit.x;
+          lastMidYRef.current = midInit.y;
+          return;
+        }
+        const mid = getMid(e.touches);
+        const dx = lastMidXRef.current - mid.x;
+        const dy = lastMidYRef.current - mid.y;
+        lastMidXRef.current = mid.x;
+        lastMidYRef.current = mid.y;
+
+        const scrollParent = findScrollParent(canvas);
+        if (scrollParent) {
+          scrollParent.scrollTop += dy;
+          scrollParent.scrollLeft += dx;
+        } else {
+          window.scrollBy(dx, dy);
+        }
+        return;
+      }
+
+      if (e.touches.length === 1 && drawingRef.current && !isTwoFingerScrollRef.current) {
+        e.preventDefault();
+        const t = e.touches[0];
+        drawingRef.current.points.push(getNormFromClient(t.clientX, t.clientY));
+        renderAll(drawingRef.current);
+      }
+    };
+
+    const onTouchEnd = (e: TouchEvent) => {
+      if (e.touches.length === 0) {
+        if (isTwoFingerScrollRef.current) {
+          isTwoFingerScrollRef.current = false;
+          drawingRef.current = null;
+          renderAll();
+          return;
+        }
+        const s = drawingRef.current;
+        drawingRef.current = null;
+        if (s && s.points.length >= 2) {
+          onAddStrokeRef.current(s);
+        } else {
+          renderAll();
+        }
+      }
+    };
+
+    canvas.addEventListener('touchstart', onTouchStart, { passive: false });
+    canvas.addEventListener('touchmove', onTouchMove, { passive: false });
+    canvas.addEventListener('touchend', onTouchEnd, { passive: false });
+    canvas.addEventListener('touchcancel', onTouchEnd, { passive: false });
+
+    return () => {
+      canvas.removeEventListener('touchstart', onTouchStart);
+      canvas.removeEventListener('touchmove', onTouchMove);
+      canvas.removeEventListener('touchend', onTouchEnd);
+      canvas.removeEventListener('touchcancel', onTouchEnd);
+    };
+  }, [renderAll]);
+
+  // Desktop mouse / stylus support
   const getNormPoint = (e: React.PointerEvent<HTMLCanvasElement>) => {
     const rect = e.currentTarget.getBoundingClientRect();
     return {
@@ -259,7 +403,7 @@ export const QuestionDrawCanvas: React.FC<QuestionDrawCanvasProps> = ({
   };
 
   const handlePointerDown = (e: React.PointerEvent<HTMLCanvasElement>) => {
-    if (tool === 'off') return;
+    if (e.pointerType === 'touch' || tool === 'off') return;
     e.preventDefault();
     e.currentTarget.setPointerCapture(e.pointerId);
     const pt = getNormPoint(e);
@@ -272,14 +416,14 @@ export const QuestionDrawCanvas: React.FC<QuestionDrawCanvasProps> = ({
   };
 
   const handlePointerMove = (e: React.PointerEvent<HTMLCanvasElement>) => {
-    if (!drawingRef.current) return;
+    if (e.pointerType === 'touch' || !drawingRef.current) return;
     e.preventDefault();
-    const pt = getNormPoint(e);
-    drawingRef.current.points.push(pt);
+    drawingRef.current.points.push(getNormPoint(e));
     renderAll(drawingRef.current);
   };
 
-  const finishStroke = () => {
+  const finishPointerStroke = (e: React.PointerEvent<HTMLCanvasElement>) => {
+    if (e.pointerType === 'touch') return;
     const s = drawingRef.current;
     drawingRef.current = null;
     if (s && s.points.length >= 2) {
@@ -294,9 +438,9 @@ export const QuestionDrawCanvas: React.FC<QuestionDrawCanvasProps> = ({
       ref={canvasRef}
       onPointerDown={handlePointerDown}
       onPointerMove={handlePointerMove}
-      onPointerUp={finishStroke}
-      onPointerCancel={finishStroke}
-      onPointerLeave={finishStroke}
+      onPointerUp={finishPointerStroke}
+      onPointerCancel={finishPointerStroke}
+      onPointerLeave={finishPointerStroke}
       className={`absolute inset-0 h-full w-full rounded-xl z-20 ${
         tool === 'off'
           ? 'pointer-events-none'
