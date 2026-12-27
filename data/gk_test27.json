@@ -1,0 +1,339 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-cografya",
+  "modul_adi": "Türkiye Coğrafyası",
+  "test_no": 27,
+  "test_adi": "Coğrafya — Seri 10 (Türkiye'de Nüfus, Yerleşme, Göç, Tarım, Hayvancılık, Madenler, Enerji, Sanayi ve Ulaşım)",
+  "sorular": [
+    {
+      "id": "gk-t27-s01",
+      "kazanim": "Türkiye'de kırsal yerleşme türlerini ve geçici yerleşme kavramlarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Doğu ve Güneydoğu Anadolu bölgelerinde daha yaygın görülen, tarım ve hayvancılık faaliyetlerinin birlikte yürütüldüğü, bir veya birkaç ev ile ahır ve tarım alanlarından oluşan, köy idaresine bağlı kalıcı kırsal yerleşme türü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Karadeniz'in dağlık yamaçlarında yaygın olan divan yerleşmesi",
+        "B": "Doğu ve Güneydoğu'da görülen mezra yerleşmesi",
+        "C": "İç Anadolu'da küçükbaş hayvancılıkla yapılan ağıl yerleşmesi",
+        "D": "Toroslarda yaz aylarında çıkılan yayla yerleşmesi",
+        "E": "Kuzey Anadolu'da kurulan ve mevsimlik kullanılan oba yerleşmesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Mezra; özellikle Doğu ve Güneydoğu Anadolu'da yaygın olan, tarım ve hayvancılığın birlikte sürdürüldüğü, köye bağlı ve zamanla kalıcı hâle gelmiş kırsal yerleşme türüdür. En güçlü çeldirici olan divan yerleşmesi ise Batı Karadeniz'de birkaç mahallenin bir araya gelmesiyle oluşan kırsal yerleşme şeklidir; ağıl, yayla ve oba ise geçici yerleşmelerdir.",
+      "ilgili_kavramlar": [
+        "Mezra",
+        "Kırsal Yerleşme",
+        "Kalıcı Yerleşmeler",
+        "Divan"
+      ]
+    },
+    {
+      "id": "gk-t27-s02",
+      "kazanim": "Türkiye'de madenlerin çıkarıldığı önemli merkezleri ve kullanım alanlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye'nin dünya rezervlerinde ilk sırada yer aldığı; cam, seramik, deterjan, ısıya dayanıklı malzeme, uzay ve savunma sanayisi ile ilaç üretiminde kullanılan stratejik maden aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Seydişehir ve Akseki çevresinde çıkarılan boksit madeni",
+        "B": "Divriği ve Hekimhan havzasından elde edilen demir cevheri",
+        "C": "Murgul ve Küre yataklarından çıkarılan bakır madeni",
+        "D": "Susurluk, Kırka ve Emet'te çıkarılan bor mineralleri",
+        "E": "Mazıdağı bölgesinde yoğun olarak çıkarılan fosfat madeni"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Türkiye, dünya bor mineralleri rezervlerinin yaklaşık yüzde yetmişinden fazlasına sahiptir; Balıkesir (Bigadiç-Susurluk), Bursa (Kestelek), Kütahya (Emet) ve Eskişehir (Kırka) başlıca çıkarım alanlarıdır. En güçlü çeldirici olan boksit (alüminyum hammaddesi) Konya-Seydişehir çevresinde çıkarılmakla birlikte dünya rezerv liderliği Türkiye'de değildir.",
+      "ilgili_kavramlar": [
+        "Bor Mineralleri",
+        "Madenler",
+        "Kırka",
+        "Emet"
+      ]
+    },
+    {
+      "id": "gk-t27-s03",
+      "kazanim": "Türkiye'deki hayvancılık türlerini ve yaygın olduğu bölgeleri tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Yaz yağışlarına bağlı olarak gelişen gür alpin çayırların geniş yer kapladığı Erzurum-Kars ve Ardahan platolarında en yaygın olarak yapılan hayvancılık faaliyeti aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Çayır bitki örtüsüne dayalı mera büyükbaş hayvancılığı",
+        "B": "Bozkır bitki örtüsüne bağlı yapılan tiftik keçisi yetiştiriciliği",
+        "C": "Maki örtüsü ve engebeli arazide yoğunlaşan kıl keçisi besiciliği",
+        "D": "Büyük kentlerin tüketim pazarlarına yakın yapılan kümes hayvancılığı",
+        "E": "Dut ağaçlarının yaygınlığına dayalı olarak yapılan ipek böcekçiliği"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Erzurum-Kars ve Ardahan bölümlerinde sert karasal iklimin yol açtığı yaz yağışları gür çayırların oluşmasını sağlar; bu durum bölgede mera tipi büyükbaş (sığır) hayvancılığını öne çıkarır. Çeldirici olan kıl keçisi yetiştiriciliği ise Akdeniz Bölgesi'ndeki Toros Dağları ve maki örtüsüyle örtüşen bir faaliyettir.",
+      "ilgili_kavramlar": [
+        "Büyükbaş Hayvancılık",
+        "Alpin Çayırlar",
+        "Erzurum-Kars",
+        "Mera Hayvancılığı"
+      ]
+    },
+    {
+      "id": "gk-t27-s04",
+      "kazanim": "Türkiye'nin yenilenebilir enerji kaynaklarını ve santral merkezlerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Fay hatlarının ve yer altı sıcak su kaynaklarının yoğun olduğu Ege Bölgesi'nde özellikle Denizli (Sarayköy) ile Aydın (Germencik) çevrelerinde elektrik üretimi amacıyla yararlanılan enerji kaynağı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Çayırhan ve Soma havzalarında işletilen taş kömürü ve linyit enerjisi",
+        "B": "Karadeniz'in yağışlı akarsu vadilerinde kurulan hidroelektrik enerjisi",
+        "C": "Çanakkale ve Balıkesir kıyılarında yoğunlaşan rüzgâr türbini enerjisi",
+        "D": "Güney illerinde güneşlenme süresine dayanan fotovoltaik güneş enerjisi",
+        "E": "Kırıklı yer yapısına bağlı olarak gelişen jeotermal enerji kaynağı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Jeotermal enerji, kırıklı (faylı) arazi yapısında yer altındaki sıcak su buharından elektrik üretimi sağlayan yenilenebilir bir kaynaktır; Denizli (Sarayköy) ve Aydın (Germencik) Türkiye'nin en önemli jeotermal santral merkezleridir. Rüzgâr enerjisi de Ege ve Güney Marmara'da yaygın olmakla birlikte Sarayköy ve Germencik doğrudan jeotermal enerjiyle özdeşleşmiştir.",
+      "ilgili_kavramlar": [
+        "Jeotermal Enerji",
+        "Sarayköy",
+        "Germencik",
+        "Yenilenebilir Enerji"
+      ]
+    },
+    {
+      "id": "gk-t27-s05",
+      "kazanim": "Türkiye'de nüfus dağılışını ve aritmetik/tarımsal yoğunluk kavramlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'nin nüfus dağılışı ve yoğunluk türleri ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Doğu Karadeniz'de dağlık arazi nedeniyle tarım alanları dar olduğundan tarımsal nüfus yoğunluğu fazladır.\nII. Tuz Gölü çevresi ile Teke ve Taşeli platoları Türkiye'nin seyrek nüfuslu alanları arasında yer alır.\nIII. İstanbul, Türkiye'nin yüz ölçümü en küçük illerinden biri olmasa da aritmetik nüfus yoğunluğunun en düşük olduğu ildir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Doğu Karadeniz'de engebeli arazi tarım alanlarını daralttığı için tarımsal nüfus yoğunluğu yüksektir (I doğru). Kurak iklim nedeniyle Tuz Gölü çevresi, karstik ve engebeli yapı nedeniyle Teke ve Taşeli platoları seyrek nüfusludur (II doğru). III. öncül ise yanlıştır; çünkü İstanbul, Türkiye'de aritmetik nüfus yoğunluğunun en düşük değil, en yüksek olduğu ildir.",
+      "ilgili_kavramlar": [
+        "Tarımsal Nüfus Yoğunluğu",
+        "Aritmetik Nüfus Yoğunluğu",
+        "Seyrek Nüfuslu Alanlar"
+      ]
+    },
+    {
+      "id": "gk-t27-s06",
+      "kazanim": "Türkiye'de iç göç türlerini ve bölgesel etkilerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de yaşanan göç hareketleriyle ilgili olarak;\n\nI. Tarım işçilerinin hasat dönemlerinde Çukurova veya Karadeniz'e gitmesi mevsimlik göçe örnektir.\nII. Kırsaldan kentlere yapılan kalıcı göçler sonucunda büyükşehirlerde altyapı ve konut sorunları artmaktadır.\nIII. Eğitim ve sağlık olanaklarının yetersizliği göç veren yerlerdeki itici faktörler arasında sayılmaktadır.\n\nyargılarından hangilerine ulaşılabilir?",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "Yalnız I",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Tarım, turizm ve inşaat amaçlı dönemlik yer değiştirmeler mevsimlik göç kapsamındadır (I doğru). Kırdan kente yoğun göçler gecekondulaşma, trafik, altyapı ve konut yetersizliği gibi sorunlara yol açar (II doğru). Göç veren kırsal alanlarda işsizlik, eğitim ve sağlık hizmetlerinin yetersizliği başlıca itici nedenlerdir (III doğru).",
+      "ilgili_kavramlar": [
+        "Mevsimlik Göç",
+        "İç Göç",
+        "İtici Faktörler",
+        "Kentleşme"
+      ]
+    },
+    {
+      "id": "gk-t27-s07",
+      "kazanim": "Türkiye'deki tarım ürünlerinin iklim ve bölge uyumunu değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Aşağıda verilen tarım ürünü ve yetişme koşulu eşleştirmelerinden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Çay — Her mevsim yağışlı, ılıman ve asitli toprak yapısına sahip Doğu Karadeniz kıyıları",
+        "B": "Zeytin — Yazları sıcak ve kurak, kışları ılık geçen Akdeniz ikliminin hâkim olduğu kıyı kuşakları",
+        "C": "Buğday — İlkbaharda yağış, yaz başında kuraklık isteyen karasal iklimin egemen olduğu iç bölgeler",
+        "D": "Fındık — Yıl boyu yüksek sıcaklık, aşırı kuraklık ve kireçli bozkır toprakları isteyen İç Anadolu",
+        "E": "Muz — Kış ılıklığının yüksek olduğu Anamur, Alanya ve Gazipaşa çevresindeki mikro klima alanları"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Fındık, bol yağışlı ve nemli iklim koşullarını seven bir tarım ürünü olup Türkiye'de üretimi Ordu, Giresun, Sakarya ve Düzce başta olmak üzere Karadeniz kıyılarında yoğunlaşır; kurak İç Anadolu koşullarına uygun değildir. Diğer seçeneklerde çay, zeytin, buğday ve muzun yetişme koşulları doğru biçimde eşleştirilmiştir; en güçlü çeldirici olan çay ve muz özel iklim istekleriyle sıklıkla karıştırılmaktadır.",
+      "ilgili_kavramlar": [
+        "Fındık",
+        "Çay",
+        "Zeytin",
+        "Tarım ve İklim"
+      ]
+    },
+    {
+      "id": "gk-t27-s08",
+      "kazanim": "Türkiye'deki stratejik ulaşım projelerini ve işlevlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'nin son yıllarda hayata geçirdiği stratejik ulaşım projeleriyle ilgili olarak;\n\nI. Marmaray ve Avrasya Tüneli, İstanbul Boğazı'nın altından geçerek Asya ile Avrupa yakalarını birbirine bağlar.\nII. 1915 Çanakkale Köprüsü, Lapseki ile Gelibolu arasında yer alarak Çanakkale Boğazı'ndaki karayolu geçişini sağlar.\nIII. Bakü-Tiflis-Kars demiryolu hattı yalnızca Ege kıyılarındaki limanları birbirine bağlamak amacıyla inşa edilmiştir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Marmaray (raylı sistem) ve Avrasya Tüneli (karayolu) İstanbul Boğazı'nın altından geçer (I doğru). 1915 Çanakkale Köprüsü, Çanakkale Boğazı üzerinde Lapseki ve Gelibolu'yu birbirine bağlar (II doğru). III. öncül yanlıştır; çünkü Bakü-Tiflis-Kars hattı Ege limanlarını değil, Azerbaycan, Gürcistan ve Türkiye üzerinden Demir İpek Yolu'nu birbirine bağlayan uluslararası demiryolu koridorudur.",
+      "ilgili_kavramlar": [
+        "Marmaray",
+        "1915 Çanakkale Köprüsü",
+        "Bakü-Tiflis-Kars",
+        "Ulaşım Projeleri"
+      ]
+    },
+    {
+      "id": "gk-t27-s09",
+      "kazanim": "Türkiye'de doğal gaz ve petrol boru hatlarının enerji koridoru işlevini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Aşağıdakilerden hangisi Türkiye üzerinden geçen veya Türkiye'yi uluslararası enerji koridoru hâline getiren petrol ve doğal gaz boru hatlarından biri **değildir**?",
+      "siklar": {
+        "A": "Hazar petrolünü Ceyhan Limanı'na taşıyan Bakü-Tiflis-Ceyhan (BTC) hattı",
+        "B": "Azerbaycan doğal gazını Avrupa'ya ulaştıran TANAP projesi",
+        "C": "Rus doğal gazını Karadeniz altından Trakya'ya taşıyan TürkAkım hattı",
+        "D": "Kuzey Irak petrolünü Yumurtalık Limanı'na taşıyan Kerkük-Yumurtalık hattı",
+        "E": "Çin'deki kömür yataklarını Hindistan limanlarına bağlayan Bengal hattı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Bakü-Tiflis-Ceyhan (BTC), TANAP, TürkAkım ve Kerkük-Yumurtalık hatları Türkiye'nin uluslararası enerji koridoru konumunu güçlendiren başlıca petrol ve doğal gaz boru hatlarıdır. Bengal hattı ise Türkiye ile hiçbir coğrafi ya da enerji bağlantısı olmayan kurgusal bir çeldiricidir; en güçlü gerçek çeldirici ise petrol taşıyan Kerkük-Yumurtalık ile doğal gaz taşıyan TANAP'ın birbiriyle karıştırılmasıdır.",
+      "ilgili_kavramlar": [
+        "TANAP",
+        "TürkAkım",
+        "BTC",
+        "Enerji Koridoru"
+      ]
+    },
+    {
+      "id": "gk-t27-s10",
+      "kazanim": "Türkiye'de demir-çelik ve ağır sanayi kuruluşlarının kuruluş yeri faktörlerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'deki sanayi tesislerinin kuruluş yerlerinin belirlenmesinde enerji kaynağı, ham maddeye yakınlık ve ulaşım imkânları belirleyici olmaktadır.\n\nBuna göre aşağıdaki tesislerden hangisinin kuruluş yerini belirleyen temel faktör diğerlerinden farklıdır?",
+      "siklar": {
+        "A": "İskenderun Demir-Çelik Fabrikası'nın liman ve deniz ulaşımına sahip kıyıya kurulması",
+        "B": "Samsun Bakır İzabe Tesisleri'nin ham madde çıkarım alanından uzak kıyıya kurulması",
+        "C": "Karabük ve Ereğli Demir-Çelik tesislerinin Zonguldak taş kömürü havzasına yakın kurulması",
+        "D": "İzmir Aliağa ve Mersin (eski Ataş) petrol rafinerilerinin uluslararası limanlara kurulması",
+        "E": "İzmit İPRAŞ (Tüpraş) Rafinerisi'nin yoğun pazar ve deniz taşımacılığı olan Körfez'de yer alması"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Karabük ve Ereğli Demir-Çelik fabrikalarının kuruluşunda temel etken demir cevherini eritmek için gereken enerji kaynağına (Zonguldak taş kömürü) yakınlıktır. Diğer seçeneklerdeki İskenderun, Samsun, Aliağa ve İzmit tesislerinin kuruluş yerini belirleyen ana faktör ise deniz ulaşımı (liman) ve pazar avantajıdır; bu nedenle doğru cevap C seçeneğidir.",
+      "ilgili_kavramlar": [
+        "Sanayi Kuruluş Faktörleri",
+        "Enerjiye Yakınlık",
+        "Ulaşım Avantajı",
+        "Demir-Çelik"
+      ]
+    },
+    {
+      "id": "gk-t27-s11",
+      "kazanim": "Türkiye'nin nüfus piramitleri ve demografik dönüşümünü eğitim planlaması senaryosunda yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğünde hazırlanan 2025-2035 Eğitim Yatırım Raporu'nda, il genelinde doğurganlık hızının son yirmi yılda kademeli olarak azaldığı, ortanca yaşın yükseldiği ve 0-14 yaş grubunun toplam nüfus içindeki payının düştüğü tespit edilmiştir.\n\nBu demografik verilere göre raporda aşağıdaki çıkarımlardan hangisinin yer alması **beklenmez**?",
+      "siklar": {
+        "A": "İlkokul çağındaki yeni kayıt sayılarında geçmiş yıllara kıyasla durağanlaşma yaşanacağı",
+        "B": "Yetişkin eğitimi ve hayat boyu öğrenme kurslarına yönelik talebin giderek artacağı",
+        "C": "Yaşlı bakım ve sağlık hizmetleriyle ilgili mesleki eğitim alanlarına ihtiyacın büyüyeceği",
+        "D": "Kırsalda ve kentte bağımlı çocuk nüfus oranının önümüzdeki yıllarda hızla yükseleceği",
+        "E": "Derslik planlamalarında yalnızca nicelik artışının değil nitelik dönüşümünün de önem kazanacağı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Doğurganlık hızının azalması ve ortanca yaşın yükselmesi, nüfusun yaşlanma sürecine girdiğini gösterir; bu nedenle bağımlı çocuk nüfus (0-14 yaş) oranının hızla yükselmesi değil, tam tersine düşmesi beklenir. En güçlü çeldirici olan E seçeneğinde belirtildiği gibi çocuk sayısı sabitlenirken eğitimde nitelik dönüşümü ile yetişkin/mesleki eğitim ihtiyacı önem kazanır.",
+      "ilgili_kavramlar": [
+        "Ortanca Yaş",
+        "Demografik Dönüşüm",
+        "Çocuk Bağımlılık Oranı",
+        "Eğitim Planlaması"
+      ]
+    },
+    {
+      "id": "gk-t27-s12",
+      "kazanim": "Türkiye'de kırsal yerleşme dokusunu etkileyen fiziki faktörleri okul projesi senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Coğrafya öğretmeni Selin Hanım, öğrencileriyle birlikte 'Türkiye'de Kırsal Yerleşmelerin Dokusu' konulu bir proje çalışması yürütmektedir. Bir öğrenci grubu, su kaynaklarının sınırlı, yer şekillerinin sade ve tarım alanlarının geniş olduğu yerlerde evlerin birbirine yakın inşa edildiğini gözlemlemiştir.\n\nSelin Hanım'ın bu bulguyu doğru bir harita eşleştirmesiyle tamamlamak için öğrencilerine aşağıdaki bölgelerden hangisini toplu yerleşme örneği olarak göstermesi en uygundur?",
+      "siklar": {
+        "A": "Bol yağışlı ve çok engebeli yamaçlara sahip Doğu Karadeniz Bölümü",
+        "B": "Su kaynaklarının sınırlı ve arazinin düz olduğu İç Anadolu Bölgesi",
+        "C": "Dağınık tarım parsellerinin bulunduğu Orta Karadeniz kıyı kuşağı",
+        "D": "Sarp dağlık alanların yoğunlaştığı Batı Karadeniz'in kıyı kesimleri",
+        "E": "Dere yataklarının her yerde suya erişim sağladığı Rize ve Artvin kırsalı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Su kaynaklarının sınırlı, arazinin düz ve tarım alanlarının geniş olduğu İç Anadolu ve Güneydoğu Anadolu bölgelerinde evler su kaynağının etrafında toplanır; bu durum toplu yerleşme dokusunu oluşturur. En güçlü çeldiriciler olan Doğu Karadeniz ve Rize-Artvin kırsalı ise bol yağış ve engebeli arazi nedeniyle dağınık yerleşmenin en belirgin örnekleridir.",
+      "ilgili_kavramlar": [
+        "Toplu Yerleşme",
+        "Dağınık Yerleşme",
+        "Su Kaynakları",
+        "İç Anadolu"
+      ]
+    },
+    {
+      "id": "gk-t27-s13",
+      "kazanim": "Türkiye'deki tarım ve hayvancılık verimlilik sorunlarını yönetim senaryosunda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir tarım meslek lisesinin okul müdürü, yerel üreticilerle düzenlediği çalıştayda 'iklim koşullarına bağımlılığın azaltılması ve birim alandan alınan verimin artırılması' başlığını gündeme getirmiştir. Çalıştayda gelen önerilerden biri 'ekstansif (ilkel) tarım yöntemlerinin yaygınlaştırılması' olarak kaydedilmiştir.\n\nOkul müdürünün bu öneriye itiraz etmesinin temel coğrafi gerekçesi aşağıdakilerden hangisi olmalıdır?",
+      "siklar": {
+        "A": "Modern sulama ve gübreleme uygulamalarının toprak tuzlanmasını her durumda sıfırlaması",
+        "B": "Nadas uygulamasının toprağın nem oranını artırarak yıllık hasat sayısını iki katına çıkarması",
+        "C": "Seracılık faaliyetlerinin yalnızca yüksek dağlık ve sert karasal platolarda verimli olması",
+        "D": "Organik tarımın yalnızca büyükbaş mera hayvancılığı yapılan bölgelerde uygulanabilmesi",
+        "E": "Ekstansif tarımın doğa koşullarına bağımlı olması ve birim alandaki verimi düşük tutması"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ekstansif (ilkel) tarım; sulama, gübreleme, makineleşme ve kaliteli tohum kullanımının yetersiz olduğu, üretimde doğa koşullarına bağımlılığın yüksek ve birim alandan alınan verimin düşük olduğu yöntemdir. Çalıştayda amaç verimi artırmak ve iklime bağımlılığı azaltmak olduğu için ekstansif değil, intansif (modern) tarım yöntemleri önerilmelidir; B şıkkındaki nadas da üretim kaybına yol açtığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Ekstansif Tarım",
+        "İntansif Tarım",
+        "Tarımsal Verim",
+        "Nadas"
+      ]
+    },
+    {
+      "id": "gk-t27-s14",
+      "kazanim": "Türkiye'nin enerji üretim kaynaklarını çevre dostu okul bilinci senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda düzenlenen 'Sürdürülebilir Enerji ve Türkiye' seminerinde öğrencilerden, fosil yakıt kullanımını azaltarak karbon salımını düşüren ve kaynağı tükenmeyen enerji santrali örneklerini sunmaları istenmiştir.\n\nBuna göre aşağıdaki öğrenci sunumlarından hangisi seminerin amacına tamamen uygundur?",
+      "siklar": {
+        "A": "Karapınar güneş enerjisi ve İzmir rüzgâr santrallerinin tanıtılması",
+        "B": "Afşin-Elbistan ve Yatağan linyit termik santrallerinin incelenmesi",
+        "C": "Zonguldak Çatalağzı taş kömürü termik santralinin öne çıkarılması",
+        "D": "Hamitabat ve Ovakça doğal gaz çevrim santrallerinin örneklenmesi",
+        "E": "Batman ve Kırıkkale petrol rafinerilerinin üretim sürecinin anlatılması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Güneş (Konya Karapınar) ve rüzgâr (İzmir, Çanakkale, Balıkesir) enerjileri tükenmeyen, karbon salımı düşük ve yenilenebilir enerji kaynaklarıdır. Çeldiricilerden Afşin-Elbistan ve Yatağan linyit, Çatalağzı taş kömürü, Hamitabat ve Ovakça doğal gaz gibi fosil yakıt kullanan ve sera gazı salımı yaratan termik santrallerdir.",
+      "ilgili_kavramlar": [
+        "Yenilenebilir Enerji",
+        "Karapınar GES",
+        "Rüzgâr Enerjisi",
+        "Termik Santraller"
+      ]
+    },
+    {
+      "id": "gk-t27-s15",
+      "kazanim": "Türkiye'deki ulaşım ağlarının ticaret ve turizm üzerindeki etkilerini senaryo içinde yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Anadolu'nun iç kesimlerindeki bir ilçede görev yapan müdür yardımcısı, 'Türkiye'nin Ulaşım Ağları' konulu gezi planı hazırlarken karayolu ve demiryolu ulaşımında dağların uzanış yönünün maliyet ve güzergâh üzerindeki etkisini öğrencilerine açıklamak istemektedir.\n\nBuna göre müdür yardımcısının aşağıdaki ifadelerden hangisini kullanması coğrafi gerçeklere uygundur?",
+      "siklar": {
+        "A": "Karadeniz ve Akdeniz kıyılarında dağlar kıyıya dik uzandığından iç kesimlere ulaşım oldukça kolaylaşır",
+        "B": "Ege kıyılarında dağların kıyıya paralel uzanması nedeniyle doğal geçit sayısı oldukça yetersizdir",
+        "C": "Karadeniz ve Akdeniz'de dağlar paralel uzandığından iç kesimlere ulaşım geçit ve tünellerle sağlanır",
+        "D": "Marmara Bölgesi'nde yükseltinin çok fazla olması nedeniyle karayolu ağları gelişim gösterememiştir",
+        "E": "Türkiye'de Doğu-Batı yönlü ulaşım koridorları Kuzey-Güney yönlü koridorlara göre daha zorludur"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Karadeniz ve Akdeniz'de dağlar kıyıya paralel uzandığı için kıyı ile iç kesimler arasındaki ulaşım Zigana, Kop, Ovit, Sertavul, Gülek ve Belen gibi geçitler ile tüneller üzerinden sağlanır; bu da yapım maliyetlerini artırır. Ege'de ise dağlar kıyıya dik uzandığından graben ovaları boyunca iç kesimlere ulaşım kolaydır; dolayısıyla A ve B seçenekleri tamamen ters bilgi içermektedir.",
+      "ilgili_kavramlar": [
+        "Geçitler",
+        "Dağların Uzanışı",
+        "Karayolu Ulaşımı",
+        "Tüneller"
+      ]
+    }
+  ]
+}

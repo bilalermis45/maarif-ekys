@@ -1,0 +1,325 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-insan-kaynaklari",
+  "modul_adi": "Eğitimde İnsan Kaynakları Yönetimi",
+  "test_no": 32,
+  "test_adi": "İletişim, Örgütsel Adalet ve Denetim — Seri 9 (Bağlılık, Tükenmişlik, Öğretimsel ve Klinik Denetim)",
+  "sorular": [
+    {
+      "id": "eb-t32-s01",
+      "kazanim": "Örgütsel adaletin üç temel boyutunu ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Örgütsel adalet alanyazınına göre; bir okulda ders programlarının hazırlanmasında veya ödül kararlarının alınmasında kullanılan kuralların ve süreçlerin tarafsız, tutarlı ve şeffaf olup olmadığına ilişkin çalışan algısını ifade eden boyut aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Elde edilen nihai çıktı ve ödüllerin hakkaniyetine dair dağıtım adaleti",
+        "B": "Kararların çalışanlara saygılı ve nazikçe aktarılması etkileşim adaleti",
+        "C": "Çalışanın kuruma duygusal bağlılık duymasını anlatan örgütsel aidiyet",
+        "D": "İşlemsel (prosedürel) adalet",
+        "E": "Kişisel girdi-çıktı oranının meslektaşlarla kıyaslandığı eşitlik algısı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "İşlemsel (prosedürel) adalet, kazanımların ya da görevlerin belirlenmesinde izlenen süreçlerin, ölçütlerin ve karar mekanizmalarının adil, tutarlı ve önyargısız algılanmasıdır. En güçlü çeldirici olan dağıtım adaleti ise karar sürecinden çok elde edilen nihai sonucun (ek ders, ödül, nöbet yükü gibi) adil paylaşılıp paylaşılmadığına odaklanır.",
+      "ilgili_kavramlar": [
+        "Örgütsel Adalet",
+        "İşlemsel Adalet",
+        "Dağıtım Adaleti"
+      ]
+    },
+    {
+      "id": "eb-t32-s02",
+      "kazanim": "Allen ve Meyer'in örgütsel bağlılık türlerini tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Allen ve Meyer'in üç boyutlu örgütsel bağlılık modelinde; bir öğretmenin başka bir kuruma geçmesi hâlinde kıdemini, alışık olduğu düzeni ve ekonomik/sosyal avantajlarını kaybedeceğini düşündüğü için okulda kalmayı tercih etmesi aşağıdaki bağlılık türlerinden hangisidir?",
+      "siklar": {
+        "A": "Okulu gönülden benimseme ve özdeşleşmeye dayalı duygusal bağlılık",
+        "B": "Devam bağlılığı",
+        "C": "Ahlaki bir görev ve sadakat bilincine dayanan normatif bağlılık",
+        "D": "Okul yönetimine karşı duyulan pasif direnç ve yabancılaşma algısı",
+        "E": "Kurum hedeflerini kendi amaçlarından üstün tutan içsel özdeşim"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Allen ve Meyer'in modelinde devam bağlılığı, çalışanın örgütten ayrılmasının getireceği maliyetleri (maddi kayıp, kıdem, sosyal çevre, alternatif iş azlığı) göze alamadığı için kurumda kalma zorunluluğu hissetmesidir. En güçlü çeldirici olan normatif bağlılık ise ayrılma maliyetinden çok 'kalmalıyım' biçimindeki ahlaki yükümlülük ve sadakat duygusuna dayanır.",
+      "ilgili_kavramlar": [
+        "Örgütsel Bağlılık",
+        "Allen ve Meyer",
+        "Devam Bağlılığı"
+      ]
+    },
+    {
+      "id": "eb-t32-s03",
+      "kazanim": "Maslach Tükenmişlik Modelinin üç temel boyutunu ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Christina Maslach'ın tükenmişlik modelinde; uzun süreli iş stresi yaşayan bir öğretmenin öğrencilere, velilere ve meslektaşlarına karşı soğuk, alaycı, mesafeli ve duygusuz bir tutum geliştirmeye başlaması aşağıdaki boyutlardan hangisiyle tanımlanır?",
+      "siklar": {
+        "A": "Enerji kaybı ve kendini aşırı yorgun hissetme duygusal tükenme",
+        "B": "Yetersizlik ve verimsizlik inancına dayalı düşük kişisel başarı",
+        "C": "Kariyer hedeflerinden kopmayı anlatan mesleki doyumsuzluk algısı",
+        "D": "Çalışma ortamındaki belirsizliği yansıtan örgütsel rol çatışması",
+        "E": "Duyarsızlaşma (depersonalizasyon)"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Maslach tükenmişliği üç boyutta tanımlar: duygusal tükenme (enerji ve duygusal kaynakların bitmesi), duyarsızlaşma (hizmet verilen bireylere karşı katı, alaycı ve mesafeli tutum) ve kişisel başarıda düşme. En güçlü çeldirici olan duygusal tükenme bireyin kendi içsel enerji tükenişine işaret ederken, öğrencilere ve velilere karşı soğukluk ve mesafe doğrudan duyarsızlaşmadır.",
+      "ilgili_kavramlar": [
+        "Maslach Tükenmişlik",
+        "Duyarsızlaşma",
+        "Öğretmen Sağlığı"
+      ]
+    },
+    {
+      "id": "eb-t32-s04",
+      "kazanim": "Klinik denetimin temel amacını ve ayırt edici özelliğini tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Cogan ve Goldhammer tarafından geliştirilen; sınıf içi öğretme-öğrenme süreçlerine ilişkin verilerin doğrudan gözlem yoluyla birinci elden toplanmasını ve öğretmene yüz yüze iş birlikli dönüt verilerek mesleki gelişiminin desteklenmesini amaçlayan denetim modeli aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kliniksel denetim",
+        "B": "Öğretmene farklı denetim seçenekleri sunan farklılaştırılmış denetim",
+        "C": "Müfettişin sezgisel ve yorumlayıcı bakışını kullanan sanatsal denetim",
+        "D": "Katı kurallarla eksikleri raporlamaya odaklı geleneksel denetim",
+        "E": "Yalnızca yazılı evrak ve yıllık planları kontrol eden bürokratik denetim"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Klinik denetim, öğretmeni yargılamaktan çok sınıf içi uygulamayı iyileştirmeyi hedefler; gözlem öncesi görüşme, doğrudan sınıf gözlemi, veri analizi, gözlem sonrası yüz yüze dönüt görüşmesi ve süreci değerlendirme aşamalarından oluşur. En güçlü çeldirici olan farklılaştırılmış denetim ise öğretmenin deneyim ve ihtiyacına göre klinik, akran veya öz değerlendirme gibi seçenekler sunan şemsiye bir modeldir.",
+      "ilgili_kavramlar": [
+        "Klinik Denetim",
+        "Sınıf Gözlemi",
+        "Öğretimsel Denetim"
+      ]
+    },
+    {
+      "id": "eb-t32-s05",
+      "kazanim": "Eğitim örgütlerinde etkili iletişimin unsurlarını ve engellerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul yönetiminde örgütsel iletişim süreciyle ilgili;\n\nI. Kaynak tarafından kodlanan mesajın alıcıya ulaştıktan sonra dönüt (geribildirim) ile doğrulanması iletişimi tek yönlü olmaktan çıkarır.\nII. Göndericinin kullandığı aşırı teknik jargon, önyargılar ve fiziksel gürültü iletişimin etkililiğini azaltan engellerdir.\nIII. İnformel (biçimsel olmayan) iletişim kanalları okullarda hiçbir zaman bilgi akışı sağlamaz.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Etkili örgütsel iletişim çift yönlü olup dönütle tamamlanır; semantik (jargon), psikolojik (önyargı) ve fiziksel (gürültü) engeller mesajın doğru anlaşılmasını bozar. Üçüncü öncül yanlıştır; çünkü okul içindeki dedikodu ağı ve informal sohbet kanalları çoğu zaman resmî kanallardan daha hızlı bilgi akışı sağlar, ancak doğrulukları yönetici tarafından gözetilmelidir.",
+      "ilgili_kavramlar": [
+        "Örgütsel İletişim",
+        "İletişim Engelleri",
+        "Dönüt"
+      ]
+    },
+    {
+      "id": "eb-t32-s06",
+      "kazanim": "Klinik denetimin temel aşamalarının sırasını ve işlevini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Klinik denetim döngüsünde yer alan;\n\nI. Gözlem öncesi görüşmede öğretim hedefleri ve gözlemde kullanılacak ölçütler üzerinde uzlaşı sağlanır.\nII. Sınıf gözlemi sırasında denetmen, kişisel yargılardan uzak nesnel davranışsal veriler kaydeder.\nIII. Gözlem sonrası görüşme, öğretmenin savunmaya itildiği ve yalnızca eksiklerinin sıralandığı tek yönlü bir hesap verme oturumudur.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Klinik denetimde gözlem öncesi görüşme güven inşa edip odak alanını belirlemeye, sınıf gözlemi ise somut ve nesnel veri toplamaya dayanır. Üçüncü öncül yanlıştır; çünkü gözlem sonrası görüşme tek yönlü hesap sorma değil, toplanan verilerin birlikte yorumlandığı ve mesleki gelişim adımlarının iş birliğiyle planlandığı yapıcı bir diyalogdur.",
+      "ilgili_kavramlar": [
+        "Klinik Denetim Aşamaları",
+        "Gözlem Sonrası Görüşme",
+        "Mesleki Gelişim"
+      ]
+    },
+    {
+      "id": "eb-t32-s07",
+      "kazanim": "Etkileşim adaletinin kişilerarası ve bilgisel boyutlarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Örgütsel adalet kapsamında ele alınan 'etkileşim adaleti' ile ilgili olarak;\n\nI. Yöneticinin kararları öğretmenlere aktarırken nazik, saygılı ve içten bir dil kullanmasını kapsar.\nII. Alınan kararların gerekçeleri hakkında çalışanlara zamanında, dürüst ve yeterli açıklama yapılmasını içerir.\nIII. Yalnızca yönetmelikte yer alan maaş ve ek ders katsayılarının matematiksel eşitliğiyle ilgilidir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Etkileşim adaleti iki alt boyutta incelenir: kişilerarası adalet (saygı ve nezaket) ve bilgisel adalet (karar gerekçelerinin açık, zamanında ve dürüst paylaşılması). Üçüncü öncül yanlıştır; çünkü maaş ve ek ders katsayılarının paylaşımı etkileşim adaletinden çok dağıtım adaletinin kapsamına girer.",
+      "ilgili_kavramlar": [
+        "Etkileşim Adaleti",
+        "Bilgisel Adalet",
+        "Kişilerarası Adalet"
+      ]
+    },
+    {
+      "id": "eb-t32-s08",
+      "kazanim": "Gelişimsel denetimde öğretmenin olgunluk düzeyine göre seçilen yaklaşımları ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Glickman'ın Gelişimsel Denetim yaklaşımında denetmenin kullanacağı yaklaşım, öğretmenin mesleki gelişim ve soyutlama düzeyine göre belirlenir. Buna göre aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Deneyimsiz ve bilgi eksiği olan öğretmen → Yönlendirici yaklaşım",
+        "B": "Orta düzeyde deneyimli, gelişime açık öğretmen → İş birlikçi yaklaşım",
+        "C": "Yüksek uzmanlık ve öz denetim sahibi öğretmen → Yönlendirici olmayan yaklaşım",
+        "D": "Kendi sorununu analiz edip çözüm üreten öğretmen → Öz yönelimli destek",
+        "E": "Kafası karışık ve desteğe muhtaç stajyer → Tamamen serbest bırakma"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Gelişimsel denetim; öğretmenin olgunluğu ve deneyimi arttıkça denetmenin yönlendirici rolden iş birlikçi ve yönlendirici olmayan (destekleyici) role geçmesini öngörür. Deneyimsiz, kafası karışık ve desteğe ihtiyaç duyan bir stajyer öğretmeni tamamen serbest bırakmak bu modele tamamen aykırıdır; en güçlü çeldirici olan A seçeneği ise yönlendirici yaklaşımın doğru kullanımını gösterir.",
+      "ilgili_kavramlar": [
+        "Gelişimsel Denetim",
+        "Glickman",
+        "Yönlendirici Yaklaşım"
+      ]
+    },
+    {
+      "id": "eb-t32-s09",
+      "kazanim": "Öğretmenlerde tükenmişliği artıran örgütsel nedenleri çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okullarda öğretmen tükenmişliğine yol açabilen örgütsel etkenler arasında;\n\nI. Görev ve sorumlulukların belirsiz olması (rol belirsizliği) ile aşırı iş yükü\nII. Karar süreçlerinden dışlanma ve yönetimden yeterli sosyal destek görememe\nIII. Öğretmenler arasında güçlü meslektaş dayanışması ve adil takdir kültürü\n\nyargılarından hangileri yer alır?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Rol belirsizliği, aşırı bürokratik yük, kararlara katılamama ve örgütsel destek eksikliği öğretmenlerde kronik stres ve tükenmişliği tetikleyen başlıca örgütsel risk faktörleridir. Üçüncü öncül yanlıştır; çünkü güçlü meslektaş dayanışması ve adil takdir kültürü tükenmişliği artırmaz, aksine tükenmişliğe karşı koruyucu bir kalkan işlevi görür.",
+      "ilgili_kavramlar": [
+        "Tükenmişlik Nedenleri",
+        "Rol Belirsizliği",
+        "Sosyal Destek"
+      ]
+    },
+    {
+      "id": "eb-t32-s10",
+      "kazanim": "Yönetsel iletişimde yukarıdan aşağıya, aşağıdan yukarıya ve yatay iletişimi karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okullarda iletişim yönlerine ilişkin aşağıdaki açıklamalardan hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Aşağıdan yukarıya iletişim, öğretmenlerin talep, öneri ve saha geri bildirimlerini yönetime taşır.",
+        "B": "Yatay iletişim, aynı statüdeki zümre öğretmenleri arasında koordinasyon ve bilgi paylaşımını artırır.",
+        "C": "Yukarıdan aşağıya iletişim yalnızca gayriresmî dedikodu kanalları aracılığıyla yürütülür.",
+        "D": "Çapraz iletişim, farklı hiyerarşik düzey ve birimlerin hızlı bilgi alışverişi yapmasını sağlar.",
+        "E": "Dönüt mekanizmasının bulunmaması aşağıdan yukarıya iletişim kanallarını zayıflatarak tıkar."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Yukarıdan aşağıya iletişim; okul müdüründen öğretmen ve personele yönelik yönerge, genelge, görev dağılımı ve geri bildirimleri içeren resmî iletişim yönüdür. Dolayısıyla yalnızca gayriresmî dedikodu kanallarıyla yürütüldüğü söylenemez; en güçlü çeldirici olan D seçeneği ise çapraz iletişimin farklı düzeyler arasındaki işlevini doğru tanımlar.",
+      "ilgili_kavramlar": [
+        "İletişim Yönleri",
+        "Yatay İletişim",
+        "Örgütsel İletişim"
+      ]
+    },
+    {
+      "id": "eb-t32-s11",
+      "kazanim": "Okul yönetiminde örgütsel adalet algısını onaran liderlik davranışını seçme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda yeni açılan destekleme ve yetiştirme kursu görevlendirmelerinin ardından bazı öğretmenler, ders saatlerinin kimseye açıklama yapılmadan belirli kişilere verildiğini öne sürerek yönetime tepki gösteriyor. Okul müdürünün öğretmenlerdeki örgütsel adalet algısını yeniden güçlendirmek için atması gereken en doğru adım aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Görevlendirme listesinin kesinleştiğini bildirip konuyu toplantılarda tartışmayı yasaklamak",
+        "B": "Görevlendirme ölçütlerini şeffaf paylaşıp süreci eşitlik ilkesiyle yeniden işletmek",
+        "C": "Tepki gösteren öğretmenlere gelecek dönem hiçbir kurul ve komisyon görevi vermemek",
+        "D": "Sadece itiraz eden öğretmenleri odasına çağırıp bireysel sözlü telkinlerde bulunmak",
+        "E": "İtirazları görmezden gelerek yıl sonunda başarı belgesi dağıtarak tepkileri dindirmek"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Senaryoda hem işlemsel adalet (ölçütlerin belirsizliği) hem de bilgisel/etkileşim adaleti (açıklama yapılmaması) zedelenmiştir. Okul müdürünün açık, yazılı ve nesnel ölçütleri tüm öğretmenlerle paylaşarak karar sürecini şeffaf ve eşit biçimde yeniden işletmesi örgütsel adaleti ve güveni onarır. En güçlü çeldirici olan D seçeneğindeki kapalı bireysel telkin ise adalet algısını şeffaf biçimde güçlendirmez.",
+      "ilgili_kavramlar": [
+        "Örgütsel Adalet",
+        "Şeffaflık",
+        "Görevlendirme"
+      ]
+    },
+    {
+      "id": "eb-t32-s12",
+      "kazanim": "Okul müdürünün klinik denetim sürecini yapıcı biçimde uygulamasını değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okul müdürü, yeni göreve başlayan bir fen bilimleri öğretmeninin dersine önceden haber vermeden girip arka sırada sadece eksikleri not alıyor. Ders sonunda koridorda öğretmene 'Sınıf hâkimiyetin yetersiz, etkinlikleri toparlayamadın' diyerek uzaklaşıyor. Klinik denetim ilkeleri açısından müdürün bu uygulamasını düzeltmek için aşağıdakilerden hangisini yapması gerekir?",
+      "siklar": {
+        "A": "Eksikleri daha belirgin göstermek için ertesi gün tüm öğrencilerin önünde eleştirmek",
+        "B": "Öğretmeni uyarmadan gizli kamera kaydı alıp zümre başkanıyla birlikte izlemek",
+        "C": "Herhangi bir gözlem ve görüşme yapmadan doğrudan olumsuz performans puanı vermek",
+        "D": "Dönütleri yalnızca yazılı resmî uyarı yazısıyla öğretmene tebliğ etmekle yetinmek",
+        "E": "Gözlem öncesi planlama yapıp ders sonrası veriye dayalı yapıcı dönüt vermek"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Klinik denetim güven ve mesleki gelişim odaklıdır; habersiz baskın gözlem ve koridorda yargılayıcı eleştiri öğretmende savunma ve kaygı üretir. Doğru uygulama; gözlem öncesi hedef ve ölçütleri birlikte belirlemek, nesnel sınıf verisi toplamak ve gözlem sonrası uygun bir ortamda yüz yüze, yapıcı ve çözüm odaklı geri bildirim vermektir. En güçlü çeldirici olan D seçeneğindeki resmî uyarı yazısı ise rehberlik yerine bürokratik ceza algısı yaratır.",
+      "ilgili_kavramlar": [
+        "Klinik Denetim",
+        "Yapıcı Dönüt",
+        "Okul Müdürü"
+      ]
+    },
+    {
+      "id": "eb-t32-s13",
+      "kazanim": "Öğretmenin duygusal tükenmişlik belirtilerine yönelik yönetici desteğini planlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "On yıldır aynı okulda çalışan ve normalde oldukça özverili olan bir sınıf öğretmeni son aylarda sabahları okula gelmekte zorlandığını, öğrencilere karşı sabrının tükendiğini ve yaptığı işin artık hiçbir anlamı kalmadığını ifade ediyor. Okul müdürünün bu durum karşısında sergilemesi gereken en uygun liderlik yaklaşımı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğretmeni dinleyip iş yükünü dengeleyerek sosyal ve mesleki destek kanallarını açmak",
+        "B": "Öğretmenin isteksizliğini disiplin sorunu sayıp haftalık ek ders görevi vererek zorlamak",
+        "C": "Sorumluluklarını daha da artırarak yoğun tempoyla eski motivasyonuna dönmesini beklemek",
+        "D": "Durumu diğer öğretmenlerle paylaşıp okulda örnek olmaması için uyarılarda bulunmak",
+        "E": "Öğretmenin kendi sorununu tek başına çözmesini söyleyerek idari görüşmeyi ertelemek"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Öğretmenin ifade ettiği belirtiler duygusal tükenme, duyarsızlaşma ve kişisel başarıda düşme ekseninde açık bir mesleki tükenmişlik tablosudur. Etkili okul yöneticisi empatiyle dinler, aşırı iş yükü ve rol stresini azaltır, takdir ve meslektaş desteğini artırır ve gerekirse profesyonel destek kanallarına yönlendirir. En güçlü çeldirici olan C seçeneğinde iş yükünü artırmak tükenmişliği hızla derinleştirir.",
+      "ilgili_kavramlar": [
+        "Tükenmişlik",
+        "Yönetici Desteği",
+        "İnsan Kaynakları"
+      ]
+    },
+    {
+      "id": "eb-t32-s14",
+      "kazanim": "Duygusal bağlılık ve örgütsel sinizm ayrımını okul senaryosunda yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede görev yapan öğretmenler, okulun düzenlediği yeni projelerle ilgili toplantılarda 'Ne söylesek boş, yönetim zaten bildiğini okur, bu toplantılar göstermelik' şeklinde konuşmakta ve gönüllü görevlerden uzak durmaktadır. Müdürün bu öğretmenlerde güçlenen örgütsel sinizm eğilimini azaltmak için öncelikle hangi uygulamayı hayata geçirmesi beklenir?",
+      "siklar": {
+        "A": "Katılımı zorunlu tutup toplantı süresince söz almadan yalnızca dinlemelerini sağlamak",
+        "B": "Proje fikirlerini öğretmenlere sormadan yalnızca üst yönetimden gelen emirle yürütmek",
+        "C": "Öğretmen önerilerini gerçekten kararlara yansıtıp sonuçları şeffaf biçimde paylaşmak",
+        "D": "Olumsuz konuşan öğretmenlerin adlarını not alarak yıllık toplantı raporuna eklemek",
+        "E": "Gönüllü görevlerden kaçınan öğretmenlere ek cezai nöbet listeleri düzenlemek"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Örgütsel sinizm, çalışanların kurum yönetiminin dürüstlüğüne, tutarlılığına ve samimiyetine duyduğu inancın zayıflamasıdır. Bu olumsuz tutumu kırmanın en etkili yolu, sözde değil gerçek katılım kanalları açmak, öğretmenlerin önerilerinin kararlara yansıdığını somut biçimde göstermek ve süreçleri şeffaf yürütmektir. En güçlü çeldirici olan A seçeneğindeki zorunlu ama sözsüz katılım ise sinizmi azaltmaz, daha da pekiştirir.",
+      "ilgili_kavramlar": [
+        "Örgütsel Sinizm",
+        "Duygusal Bağlılık",
+        "Katılımcı Yönetim"
+      ]
+    },
+    {
+      "id": "eb-t32-s15",
+      "kazanim": "Okulda etkili dinleme ve çift yönlü iletişimi engelleyen hataları çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulda müdür yardımcısı, yeni uygulama hakkında bilgi verirken hem yoğun telefon bildirimlerine bakmakta hem de öğretmenlerin sorularını bitirmelerini beklemeden kendi cümleleriyle sözlerini kesmektedir. Bu durum sonucunda uygulamada çok sayıda hata yapılmıştır. İletişim sürecindeki bu sorunu gidermek için müdür yardımcısının öncelikle aşağıdakilerden hangisini yapması gerekir?",
+      "siklar": {
+        "A": "Aynı talimatları daha yüksek ses tonuyla ve daha uzun metinlerle tekrarlamak",
+        "B": "Yüz yüze bilgilendirme yerine yalnızca kısa mesajla genel emir yayımlamak",
+        "C": "Hata yapan öğretmenlerden yazılı savunma isteyerek iletişim sürecini sonlandırmak",
+        "D": "Dikkat dağıtıcıları kapatıp etkin dinleme ve dönütle çift yönlü iletişim kurmak",
+        "E": "Soru sormayı yasaklayarak bilgilendirmeyi yalnızca beş dakikalık monologla bitirmek"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Yaşanan iletişim kazası fiziksel/teknolojik dikkat dağıtıcılar (telefon bildirimleri), etkin dinleme eksikliği ve dönüt mekanizmasının işletilmemesinden kaynaklanmıştır. Çözüm; odaklanılmış ve dikkat dağıtıcılardan arındırılmış bir ortamda öğretmenlerin sorularını sonuna kadar dinlemek ve mesajın doğru anlaşıldığını dönüt alarak teyit etmektir. En güçlü çeldirici olan B seçeneğindeki tek yönlü kısa mesaj ise belirsizlik ve yanlış anlaşılma riskini daha da artırır.",
+      "ilgili_kavramlar": [
+        "Etkin Dinleme",
+        "Çift Yönlü İletişim",
+        "Dönüt"
+      ]
+    }
+  ]
+}

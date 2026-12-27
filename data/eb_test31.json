@@ -1,0 +1,325 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-yonetim-denetim",
+  "modul_adi": "Eğitim Yönetimi ve Denetimi",
+  "test_no": 31,
+  "test_adi": "Örgüt Kuramları ve Karar Verme — Seri 8 (Klasik, Neoklasik, Sistem, Durumsallık, Bürokrasi, Güç Kaynakları)",
+  "sorular": [
+    {
+      "id": "eb-t31-s01",
+      "kazanim": "Klasik yönetim kuramının üç temel temsilcisini ve odak noktalarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Klasik (Geleneksel) Yönetim Kuramları kapsamında; çalışanı yalnızca ekonomik çıkarlarla güdülenen bir 'homo economicus' olarak gören, işleri en küçük parçalara ayırıp zaman ve hareket etütleriyle standartlaştırmayı savunan yaklaşım aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Henri Fayol'un planlama ve eşgüdüme odaklanan Yönetim Süreci",
+        "B": "Frederick Taylor'ın Bilimsel Yönetim Yaklaşımı",
+        "C": "Max Weber'in yasal-ussal yetkiye dayanan Bürokrasi Yaklaşımı",
+        "D": "Elton Mayo'nun sosyal grupları inceleyen İnsan İlişkileri",
+        "E": "Ludwig von Bertalanffy'nin bütünleştirici Genel Sistem Kuramı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Frederick Taylor'ın Bilimsel Yönetim Yaklaşımı işlerin bilimsel yöntemlerle analiz edilip standartlaştırılmasını, zaman-hareket etütlerini ve çalışanların maddi özendiricilerle güdülenmesini esas alır. En güçlü çeldirici olan Fayol'un Yönetim Süreci Yaklaşımı ise atölye düzeyindeki iş parçalama yerine örgütün üst yönetim işlevlerine (planlama, örgütleme, emir, koordinasyon, kontrol) odaklanır.",
+      "ilgili_kavramlar": [
+        "Bilimsel Yönetim",
+        "Taylor",
+        "Klasik Yönetim Kuramları"
+      ]
+    },
+    {
+      "id": "eb-t31-s02",
+      "kazanim": "Sistem yaklaşımında entropi ve negatif entropi kavramlarını tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Açık sistem yaklaşımında bir okul örgütünün çevreyle enerji, bilgi ve kaynak alışverişini sürdürerek düzensizleşme, yıpranma ve yok olma eğilimine karşı direnç göstermesi aşağıdaki kavramlardan hangisiyle ifade edilir?",
+      "siklar": {
+        "A": "Alt sistemlerin aynı sonucu üretmesini açıklayan eş-sonuçluluk",
+        "B": "Örgütün dış ortamdan tamamen koparak durgunlaşması entropi",
+        "C": "Çıktıların yeniden sisteme veri olarak aktarılması dönüt süreci",
+        "D": "Alt birimlerin toplamdan daha büyük değer üretmesi sinerji",
+        "E": "Negatif entropi (negentropi)"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Sistem kuramında entropi tüm sistemlerin bozulma ve dağılma eğilimini ifade ederken, açık sistemlerin çevreden yeni kaynak, bilgi ve enerji alarak bu bozulma eğilimini tersine çevirmesi negatif entropi (negentropi) olarak adlandırılır. En güçlü çeldirici olan sinerji ise bütünün parçalarının toplamından daha fazla verim ve değer üretmesini tanımlar.",
+      "ilgili_kavramlar": [
+        "Sistem Yaklaşımı",
+        "Negatif Entropi",
+        "Açık Sistem"
+      ]
+    },
+    {
+      "id": "eb-t31-s03",
+      "kazanim": "French ve Raven'ın beş temel güç kaynağını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "French ve Raven'ın güç kaynakları sınıflandırmasına göre; bir okul müdürünün sahip olduğu derin mevzuat bilgisi, pedagojik donanımı ve öğretim sorunlarına çözüm üretme becerisi sayesinde öğretmenleri etkilemesi aşağıdaki güç türlerinden hangisine örnektir?",
+      "siklar": {
+        "A": "Uzmanlık gücü",
+        "B": "Resmî makam ve hiyerarşik yetkiden kaynaklanan yasal güç",
+        "C": "Takdir, terfi ve imkân sağlama temelli ödüllendirme gücü",
+        "D": "Yaptırım ve ceza uygulama olasılığına dayanan zorlayıcı güç",
+        "E": "Kişisel çekicilik ve özdeşim kurmaya dayalı karizmatik güç"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "French ve Raven'a göre yasal, ödüllendirme ve zorlayıcı güçler örgütsel (makam temelli) güç kaynaklarıyken; uzmanlık ve karizmatik (referans) güçler bireysel kaynaklıdır. Müdürün alan bilgisi ve problem çözme yetkinliğiyle etki oluşturması uzmanlık gücüdür; en güçlü çeldirici olan karizmatik güç ise bilgi ve beceriden çok kişisel hayranlık ve özdeşim kurmaya dayanır.",
+      "ilgili_kavramlar": [
+        "French ve Raven",
+        "Uzmanlık Gücü",
+        "Örgütsel Güç Kaynakları"
+      ]
+    },
+    {
+      "id": "eb-t31-s04",
+      "kazanim": "Herbert Simon'ın sınırlı rasyonellik karar verme modelini tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Karar vericilerin zaman, bilgi ve bilişsel kapasite kısıtları nedeniyle her zaman matematiksel olarak 'en iyi' (optimal) seçeneği bulamadıklarını, bunun yerine kabul edilebilir düzeyde 'yeterince iyi' olan seçeneği benimsediklerini öne süren karar verme modeli aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Eksiksiz bilgiyle en kârlı seçeneği arayan klasik rasyonel model",
+        "B": "Sorun, çözüm ve katılımcıların rastlantısal buluştuğu çöp kutusu",
+        "C": "Mevcut politikadan küçük adımlarla sapmayı öneren artımlı model",
+        "D": "Sınırlı rasyonellik (doyurucu / tatmin edici) modeli",
+        "E": "Örgüt içi çıkar gruplarının pazarlığına dayanan politik model"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Herbert Simon tarafından geliştirilen sınırlı rasyonellik modeli, yöneticilerin gerçek yaşamda sınırsız bilgi ve zamana sahip olmadığını vurgular; bu nedenle en mükemmel değil, 'tatmin edici' (satisficing) düzeyde iyi olan ilk uygun çözüm seçilir. En güçlü çeldirici olan klasik rasyonel model ise tüm alternatiflerin eksiksiz bilindiği ve optimal kararın verildiği ideal varsayıma dayanır.",
+      "ilgili_kavramlar": [
+        "Sınırlı Rasyonellik",
+        "Herbert Simon",
+        "Karar Verme Modelleri"
+      ]
+    },
+    {
+      "id": "eb-t31-s05",
+      "kazanim": "Max Weber'in ideal bürokrasi modelinin özelliklerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Max Weber'in ideal bürokrasi modeliyle ilgili;\n\nI. Görev ve yetkiler yazılı, soyut ve genel kurallarla önceden belirlenmiştir.\nII. Yükselme ve atamalar kişisel yakınlıktan bağımsız olarak teknik yeterliliğe ve kıdeme göre yapılır.\nIII. Yöneticinin özel yaşamındaki kişisel serveti ile kuruma ait resmî kaynaklar birleştirilir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Weber'in ideal bürokrasisi; yazılı kurallar, açık hiyerarşi, iş bölümü, gayrişahsilik ve teknik uzmanlığa dayalı kariyer düzeni ilkelerine dayanır. Üçüncü öncül yanlıştır; çünkü bürokrasinin temel ilkelerinden biri memurun kişisel mülkiyeti ile makamın/örgütün kaynaklarının birbirinden kesin olarak ayrılmasıdır.",
+      "ilgili_kavramlar": [
+        "Max Weber",
+        "Bürokrasi Modeli",
+        "Klasik Yönetim"
+      ]
+    },
+    {
+      "id": "eb-t31-s06",
+      "kazanim": "Durumsallık (koşul-bağımlılık) yaklaşımının varsayımlarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Yönetimde Durumsallık (Koşul-Bağımlılık) Yaklaşımı için aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Her örgüt ve her koşul için geçerli tek bir en iyi yönetim biçimi bulunmaz.",
+        "B": "Yöneticinin izleyeceği liderlik stili, örgütün büyüklüğüne ve çevrenin belirsizlik düzeyine göre değişir.",
+        "C": "Klasik ve neoklasik kuramların araçlarını duruma göre esnek biçimde bütünleştirir.",
+        "D": "Örgüt yapısı ile teknoloji ve çevre koşulları arasında uyum kurulması etkililiği artırır.",
+        "E": "Tüm okullarda merkezî, değişmez ve katı bir standart yönetim kalıbı uygulanmalıdır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Durumsallık yaklaşımı 'tek en iyi yol' anlayışını reddederek örgüt yapısının ve yönetim davranışının içinde bulunulan koşullara (büyüklük, teknoloji, çevre, personel olgunluğu) göre uyarlanması gerektiğini savunur. Bu nedenle tüm okullara değişmez tek bir kalıp dayatılması bu yaklaşıma tamamen terstir; en güçlü çeldirici olan C seçeneği ise yaklaşımın sentezleyici yönünü doğru yansıtır.",
+      "ilgili_kavramlar": [
+        "Durumsallık Yaklaşımı",
+        "Koşul-Bağımlılık",
+        "Örgüt Kuramları"
+      ]
+    },
+    {
+      "id": "eb-t31-s07",
+      "kazanim": "Neoklasik yönetim yaklaşımı ve Hawthorne araştırmalarının sonuçlarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Neoklasik (İnsan İlişkileri) yönetim yaklaşımı ve Hawthorne araştırmalarının bulgularıyla ilgili;\n\nI. Örgütler yalnızca resmî kurallardan oluşan teknik yapılar değil, aynı zamanda sosyal sistemlerdir.\nII. Çalışanların iş verimliliği üzerinde fiziksel koşullardan çok grup normları, sosyal kabul ve yönetici ilgisi belirleyici olabilir.\nIII. İnformel (biçimsel olmayan) grupların örgüt içindeki varlığı yönetim tarafından tamamen yok edilmelidir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Elton Mayo ve ekibinin yürüttüğü Hawthorne araştırmaları, çalışan davranışlarının yalnızca ekonomik teşviklerle ve fiziksel şartlarla açıklanamayacağını; örgütün sosyal yönünün, grup dinamiklerinin ve yönetici ilgisinin verimlilikte kritik rol oynadığını göstermiştir. Üçüncü öncül yanlıştır; çünkü informel gruplar doğal ve kaçınılmaz olup yok edilmesi değil, örgütsel amaçlarla uyumlu hâle getirilmesi hedeflenir.",
+      "ilgili_kavramlar": [
+        "Neoklasik Yaklaşım",
+        "Hawthorne Araştırmaları",
+        "İnformel Örgüt"
+      ]
+    },
+    {
+      "id": "eb-t31-s08",
+      "kazanim": "McGregor'un X ve Y Kuramları arasındaki varsayım farklarını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Douglas McGregor'un insan doğasına ilişkin X ve Y Kuramları karşılaştırıldığında;\n\nI. X Kuramı, ortalama insanın işten kaçma eğiliminde olduğunu ve yönlendirilip sıkı denetlenmesi gerektiğini varsayar.\nII. Y Kuramı, uygun koşullar sağlandığında çalışanın sorumluluk üstleneceğini ve öz denetim geliştirebileceğini kabul eder.\nIII. Y Kuramı'nı benimseyen bir yönetici tüm kararları tek başına alıp katılımı engellemelidir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "McGregor'un X Kuramı insanı güvensiz, tembel ve dıştan kontrole muhtaç görürken; Y Kuramı çalışmayı doğal bir etkinlik sayar ve uygun ortamda bireyin yaratıcı, sorumlu ve öz denetimli olacağını savunur. Üçüncü öncül yanlıştır; çünkü tek elden otoriter karar alma ve katılımı engelleme Y değil X Kuramı'nın yönetim tarzını yansıtır.",
+      "ilgili_kavramlar": [
+        "McGregor",
+        "X ve Y Kuramı",
+        "Neoklasik Yönetim"
+      ]
+    },
+    {
+      "id": "eb-t31-s09",
+      "kazanim": "Çöp kutusu karar verme modelinin temel ögelerini belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Cohen, March ve Olsen'ın geliştirdiği ve 'örgütlü anarşiler' olarak tanımlanan okullar ve üniversiteler gibi yapılarda sıkça gözlenen Çöp Kutusu Karar Verme Modeli'ne göre kararlar aşağıdaki bağımsız akışların rastlantısal buluşmasıyla ortaya çıkar:\n\nI. Sorunlar\nII. Çözümler\nIII. Katılımcılar ve seçim fırsatları\n\nYukarıdakilerden hangileri bu modelin temel bileşenleri arasındadır?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Çöp Kutusu Modeli; amaçları belirsiz, teknolojisi net olmayan ve katılımın değişken olduğu örgütlerde kararların dört bağımsız akışın (sorunlar, çözümler, katılımcılar ve seçim fırsatları) çöp kutusu benzetmesiyle bir araya gelmesi sonucu oluştuğunu ileri sürer. Bu nedenle I, II ve III'ün tümü doğrudur; I ve II seçeneği katılımcı ve seçim fırsatı boyutunu dışladığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "Çöp Kutusu Modeli",
+        "Örgütlü Anarşi",
+        "Karar Verme"
+      ]
+    },
+    {
+      "id": "eb-t31-s10",
+      "kazanim": "Modern yönetim sonrası örgütsel yaklaşımları ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Modern ve çağdaş örgüt kuramları incelendiğinde aşağıdakilerden hangisinin 'Örgütsel Ekoloji Kuramı'nın temel varsayımlarından biri olduğu **söylenemez**?",
+      "siklar": {
+        "A": "Çevresel koşullara en iyi uyum gösteren örgütler ayakta kalır ve varlığını sürdürür.",
+        "B": "Çevresel güçler ve yapısal eylemsizlik, yöneticinin serbest hareket alanını kısıtlayabilir.",
+        "C": "Yönetici her türlü çevresel kısıttan bağımsız olarak örgütü dilediği biçimde dönüştürür.",
+        "D": "Doğal seçilim benzeri bir süreçte uyum sağlayamayan örgütler elenme riskiyle karşılaşır.",
+        "E": "Tek tek örgütlerden çok örgüt topluluklarının (popülasyonlarının) dönüşümü incelenir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Örgütsel Ekoloji Kuramı çevre belirleyiciliğini ve yapısal eylemsizliği vurgulayarak yöneticinin örgütü çevresel kısıtlardan bağımsız ve sınırsız biçimde değiştirebileceği görüşünü reddeder; bu nedenle C seçeneği yanlıştır. En güçlü çeldirici olan B seçeneği ise tam aksine yöneticinin çevresel güçlerce sınırlandığını ifade ederek kuramın özünü doğru yansıtır.",
+      "ilgili_kavramlar": [
+        "Örgütsel Ekoloji",
+        "Yapısal Eylemsizlik",
+        "Modern Kuramlar"
+      ]
+    },
+    {
+      "id": "eb-t31-s11",
+      "kazanim": "Okul müdürünün güç kaynaklarını senaryo üzerinden doğru teşhis etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü, disiplin kurulu toplantısında üyelerle tartışmaya girmek yerine; 'Bu okulun müdürü benim ve yönetmelik gereği son imza yetkisi bana aittir, kararım kesindir' diyerek süreci sonlandırıyor. Ertesi gün ise başka bir öğretmeni kendisine uymadığı için en yoğun nöbet gününe veriyor. Müdürün sergilediği bu iki davranış sırasıyla French ve Raven'ın hangi güç kaynaklarına dayanmaktadır?",
+      "siklar": {
+        "A": "Yasal güç — Zorlayıcı güç",
+        "B": "Uzmanlık gücü — Karizmatik (referans) güç",
+        "C": "Ödüllendirme gücü — Yasal güç kaynağının kullanımı",
+        "D": "Karizmatik güç — Bireysel etkileme ve uzmanlık gücü",
+        "E": "Uzmanlık gücü — Örgütsel ödüllendirme ve teşvik gücü"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Müdürün 'makam ve imza yetkisi bende' vurgusu resmî pozisyondan doğan yasal gücü; kendisine karşı çıkan öğretmene olumsuz nöbet görevi vermesi ise ceza ve yaptırım tehdidine dayanan zorlayıcı gücü ifade eder. En güçlü çeldirici olan C seçeneğindeki ödüllendirme gücü olumlu teşvik sağlamaya dayandığından ikinci davranışla uyuşmaz.",
+      "ilgili_kavramlar": [
+        "Yasal Güç",
+        "Zorlayıcı Güç",
+        "French ve Raven"
+      ]
+    },
+    {
+      "id": "eb-t31-s12",
+      "kazanim": "Durumsallık yaklaşımını okul yönetimi sorununa uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Aynı ilçede görev yapan iki okul müdüründen biri, yeni mezun ve deneyimsiz öğretmenlerin ağırlıkta olduğu okulda yapılandırılmış görev listeleri ve yakın rehberlik kullanırken; diğeri kıdemli ve öz denetimli öğretmenlerin çoğunlukta olduğu okulda yetki devrine ve ekip kararlarına ağırlık veriyor. Bu iki müdürün farklı ama bulundukları okulda etkili yönetim tarzlarını açıklamaya en uygun yaklaşım aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Her işte tek en standart yöntemi savunan bilimsel yönetim yaklaşımı",
+        "B": "Gayrişahsi kuralları her koşulda aynı tutan ideal bürokrasi modeli",
+        "C": "İnsanı yalnızca dışsal maddi çıkarla güdülenen gören klasik yaklaşım",
+        "D": "Durumsallık (koşul-bağımlılık) yaklaşımı",
+        "E": "Bireysel farklılıkları dışarıda bırakan katı merkeziyetçi yaklaşım"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Her iki okul müdürü de personel olgunluğu, deneyim düzeyi ve okul bağlamına göre farklı yönetim stilleri benimseyerek etkililik sağlamıştır; bu durum doğrudan durumsallık (koşul-bağımlılık) yaklaşımının 'tek en iyi yol yoktur, en uygun yol duruma göre değişir' ilkesini yansıtır. En güçlü çeldirici olan B seçeneğindeki bürokrasi modeli ise kuralların herkese standart uygulanmasını öne çıkarır.",
+      "ilgili_kavramlar": [
+        "Durumsallık",
+        "Yönetim Tarzı",
+        "Okul Liderliği"
+      ]
+    },
+    {
+      "id": "eb-t31-s13",
+      "kazanim": "Açık sistem yaklaşımında dönüt (geribildirim) mekanizmasını yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir meslek lisesi yönetimi, mezunların iş bulma oranlarının son iki yılda düştüğünü ve sektör temsilcilerinin yeni yazılım becerilerinde eksiklik bildirdiğini tespit ediyor. Bunun üzerine okul yönetimi, atölye donanımını ve seçmeli ders içeriklerini güncelleyerek eğitim sürecini yeniden düzenliyor. Sistem yaklaşımı açısından okulun bu tepkisi en doğru şekilde hangi mekanizmayla açıklanır?",
+      "siklar": {
+        "A": "Sistemin çevreden koparak kendi içine kapanması ve durgunlaşması",
+        "B": "Çıktılardan gelen dönüt yoluyla dinamik denge sağlama",
+        "C": "Bölümler arası iş bölümü olmaksızın katı hiyerarşi oluşturma",
+        "D": "Okul kaynaklarının tükenip örgütün dağılma sürecine girmesi",
+        "E": "Örgüt içi çatışmaların çözülmeden bastırılarak ertelenmesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Açık sistemlerde çıktıların (mezun performansı) çevredeki yansımaları dönüt (geribildirim) olarak sisteme geri döner; okulun bu verilerle girdi ve süreçlerini güncellemesi dinamik dengeyi koruma ve negatif entropi üretme örneğidir. En güçlü çeldirici olan D seçeneği ise çevresel uyarlamayı değil, sistemin bozulma ve çökme eğilimini (entropi) tanımlar.",
+      "ilgili_kavramlar": [
+        "Dönüt",
+        "Dinamik Denge",
+        "Açık Sistem Yaklaşımı"
+      ]
+    },
+    {
+      "id": "eb-t31-s14",
+      "kazanim": "Bürokrasinin katılaşması ve amaç sapması sorununu okul örneğinde çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulda müdür yardımcısı, öğrencilerin laboratuvar deneyleri yapabilmesi için acil gereken basit bir malzeme talebini dört farklı dilekçe formatına uygun yazılmadığı gerekçesiyle üç kez geri çevirmiş ve dönem boyunca laboratuvar kullanılamamıştır. Kuralların eğitimin asıl amacının önüne geçmesine yol açan bu örgütsel sorun alanyazında aşağıdakilerden hangisiyle adlandırılır?",
+      "siklar": {
+        "A": "Katılımcı yönetimin yarattığı karar alma yavaşlığı ve uzlaşma",
+        "B": "Öğretmenlerin profesyonel özerklik alanının genişletilmesi",
+        "C": "Açık sistemlerde çevresel uyum sağlayan negatif entropi",
+        "D": "Örgütsel sinerji ve birimlerin birbirini tamamlama etkisi",
+        "E": "Amaçların yer değiştirmesi (kırtasiyecilik / şekilcilik)"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Robert Merton'ın bürokrasi eleştirisinde tanımladığı 'amaçların yer değiştirmesi' (goal displacement), başlangıçta sadece birer araç olan kural ve prosedürlerin asıl örgütsel amacın (öğretimin gerçekleşmesinin) önüne geçerek başlı başına amaç hâline gelmesidir. En güçlü çeldirici olan A seçeneği demokratik katılım süreçlerine atıf yapar; oysa senaryoda katı şekilcilik ve kırtasiyecilik söz konusudur.",
+      "ilgili_kavramlar": [
+        "Bürokrasi Eleştirisi",
+        "Amaçların Yer Değiştirmesi",
+        "Kırtasiyecilik"
+      ]
+    },
+    {
+      "id": "eb-t31-s15",
+      "kazanim": "Katılımcı karar verme ile Vroom-Yetton karar modelini okul senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okul müdürü, öğretim yılı başında nöbet ve ders programı düzenlemesi yapılırken öğretmenlerin kabulünün kritik olduğunu, ancak kendisinde henüz tüm zümrelerin özel kısıtlarına dair eksiksiz bilgi bulunmadığını fark ediyor. Bu durumda kararın niteliğini ve öğretmenlerin uygulamaya bağlılığını artırmak için müdürün izleyeceği en etkili karar verme stratejisi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Zaman kazanmak için zümrelerle hiç görüşmeden taslağı doğrudan tebliğ etmek",
+        "B": "Yalnızca kendi yakın çevresindeki iki öğretmenin fikrini alarak karar vermek",
+        "C": "İlgili zümre ve öğretmenleri sürece katarak istişare ve katılımcı karar almak",
+        "D": "Kararı tamamen erteleyerek dönem ortasında ortaya çıkan sorunlara göre düzenlemek",
+        "E": "Her öğretmene tek başına birbirinden bağımsız program hazırlama yetkisi vermek"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Karar verme kuramlarına göre yöneticinin yeterli bilgiye sahip olmadığı ve kararın çalışanlar tarafından benimsenmesinin uygulama başarısı için hayati olduğu durumlarda katılımcı ve istişareye dayalı karar alma en yüksek kaliteyi ve sahiplenmeyi sağlar. En güçlü çeldirici olan B seçeneğinde yalnızca küçük bir gruba danışmak örgütsel adalet algısını zedeler ve direnç yaratır.",
+      "ilgili_kavramlar": [
+        "Katılımcı Karar Verme",
+        "Vroom-Yetton",
+        "Okul Yönetimi"
+      ]
+    }
+  ]
+}

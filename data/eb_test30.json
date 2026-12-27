@@ -1,0 +1,325 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-yeterlilik",
+  "modul_adi": "Eğitim Yöneticilerinin Yeterlilik Alanları",
+  "test_no": 30,
+  "test_adi": "Okul Güvenliği ve İklim — Seri 7 (Kriz Yönetimi, Afet Hazırlığı, Zorbalıkla Mücadele ve Güvenli Okul İklimi)",
+  "sorular": [
+    {
+      "id": "eb-t30-s01",
+      "kazanim": "Welsh, Greene ve Jenkins'in okul güvenliği teorilerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Welsh, Greene ve Jenkins tarafından ortaya konan okul güvenliği teorilerinden; okulu içinde bulunduğu toplumun ve ailenin bir aynası olarak kabul eden ve okul güvenliğinin toplumsal güvenlikten ayrı düşünülemeyeceğini savunan yaklaşım aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Toplumsal değer aktarımının zayıflamasına odaklanan Kontrol Teorisi",
+        "B": "Okul içi açık ve sağlıklı ilişkileri temel alan Okul İklimi Teorisi",
+        "C": "Toplumsal Çözülme Teorisi",
+        "D": "Akran grupları arası hiyerarşiyi inceleyen Sosyal Statü Kuramı",
+        "E": "Kriz sonrası psikolojik toparlanmayı vurgulayan Dayanıklılık Teorisi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Welsh, Greene ve Jenkins'in Toplumsal Çözülme Teorisi'ne göre okul, toplumun ve ailenin bir yansımasıdır; dolayısıyla okul içi şiddet ve güvensizlik sorunları çevredeki sosyoekonomik yapıdan ve toplumsal güvenlikten bağımsız ele alınamaz. En güçlü çeldirici olan Kontrol Teorisi ise şiddet ve uyumsuzluğu toplumsal değerlerin ve kuralların bireye yeterince aktarılamamasına bağlar.",
+      "ilgili_kavramlar": [
+        "Toplumsal Çözülme Teorisi",
+        "Okul Güvenliği Teorileri",
+        "Welsh Greene Jenkins"
+      ]
+    },
+    {
+      "id": "eb-t30-s02",
+      "kazanim": "Okul zorbalığının üç temel ölçütünü tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir öğrenci davranışının sıradan bir anlaşmazlık veya şakalaşma yerine 'okul zorbalığı' olarak nitelendirilebilmesi için aşağıdaki üç ölçütün birlikte bulunması gerekmektedir:",
+      "siklar": {
+        "A": "Kasıtlı zarar amacı, süreklilik ve güç dengesizliği",
+        "B": "Fiziksel temas, sınıf ortamında yaşanma ve tanık varlığı",
+        "C": "Kasıtlı zarar amacı, tek seferlik oluş ve eşit güç düzeyi",
+        "D": "Sözel incitme, okul dışında gerçekleşme ve aile haberdarlığı",
+        "E": "Ani öfke patlaması, karşılıklı tartışma ve özür dilenmemesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Alanyazında bir davranışın okul zorbalığı sayılabilmesi için üç zorunlu ölçüt aranır: kasıtlı olarak zarar verme amacı, davranışın tekrarlanarak süreklilik göstermesi ve taraflar arasında fiziksel veya psikolojik açıdan eşit olmayan güç dengesi bulunması. En güçlü çeldirici olan C seçeneğinde süreklilik yerine tek seferlik oluş ve güç dengesizliği yerine eşit güç düzeyi verildiği için zorbalık tanımını karşılamaz.",
+      "ilgili_kavramlar": [
+        "Okul Zorbalığı",
+        "Güç Dengesizliği",
+        "Süreklilik"
+      ]
+    },
+    {
+      "id": "eb-t30-s03",
+      "kazanim": "Kriz yönetiminde önleyici aşamaları ve temel müdahaleyi ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Okullarda kriz yönetimi sürecinde kriz henüz meydana gelmeden önce risklerin azaltılması, kriz ekibinin kurulması, eylem planlarının hazırlanması ve tatbikatların yapılması gibi önleyici hazırlık çalışmalarını ifade eden kavram aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kriz anında acil ilk yardım ve tahliye sağlayan ikincil müdahale",
+        "B": "Kriz sonrasında psikolojik iyileşmeyi hedefleyen üçüncül müdahale",
+        "C": "Olayın etkilerini sınırlamaya dönük kriz anı müdahale protokolü",
+        "D": "Kriz sonrası kurumsal öğrenme ve yeniden yapılanma değerlendirmesi",
+        "E": "Temel (birincil) müdahale"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Okul kriz yönetiminde Temel (birincil) müdahale, kriz henüz gerçekleşmeden önce alınan önleyici tedbirleri, risk haritalamayı, planlamayı ve düzenli tatbikatları kapsar. En güçlü çeldirici olan ikincil müdahale ise kriz anında doğrudan güvenliği sağlamaya, tahliye ve acil yardım uygulamalarına yönelik çalışmaları ifade eder.",
+      "ilgili_kavramlar": [
+        "Kriz Yönetimi",
+        "Temel Müdahale",
+        "Afet Hazırlığı"
+      ]
+    },
+    {
+      "id": "eb-t30-s04",
+      "kazanim": "Okul ikliminin temel türlerini ve özelliklerini kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Halpin ve Croft'un okul iklimi sınıflandırmasına göre; yönetici davranışlarının katı ve baskıcı olduğu, öğretmenlerin kurumsal kurallardan çok kendi kişisel gündemlerine ve rutinlere odaklandığı, moralin ve samimi iş birliğinin oldukça düşük seyrettiği okul iklimi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Örgüt üyelerinin yüksek güven ve aidiyet sergilediği açık iklim",
+        "B": "Kapalı okul iklimi",
+        "C": "Öğretmenlerin bağımsız ancak uyumlu çalıştığı özerk okul iklimi",
+        "D": "Yüksek görev vurgusu ve sıcak ilişkili kontrollü okul iklimi",
+        "E": "Samimi ilişkilerin baskın fakat başarının düşük olduğu samimi iklim"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Kapalı okul ikliminde müdür resmi, katı ve anlayışsız bir tutum sergiler; öğretmenler ise moral düşüklüğü, yüksek yabancılaşma ve düşük iş doyumu yaşar, görevler sadece zorunluluktan yürütülür. En güçlü çeldirici olan kontrollü iklimde de görev vurgusu yüksektir ancak öğretmenlerin moral ve iş birliği kapalı iklime kıyasla daha dengelidir.",
+      "ilgili_kavramlar": [
+        "Okul İklimi",
+        "Halpin ve Croft",
+        "Kapalı İklim"
+      ]
+    },
+    {
+      "id": "eb-t30-s05",
+      "kazanim": "2018/10 sayılı MEB Genelgesi ve Güvenli Okul Projesi unsurlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul güvenliği kapsamında yürütülen uygulamalar ve ilgili mevzuat çerçevesiyle ilgili;\n\nI. Güvenli Çevre-Güvenli Okul Projesi; Okul İrtibat Görevlisi, Okul Polisi, Acil Müdahale Ekipleri, Güvenli Okul Çevresi ve Okul-Trafik Güvenliği alt projelerini içerir.\nII. Acil Durum Planı'nda yapılan değişikliklerin en geç 3 iş günü içinde MEBBİS İSGB modülüne işlenmesi gerekmektedir.\nIII. Okulda acil durum ve tahliye tatbikatları yalnızca beş yılda bir il millî eğitim müdürlüğünün talebi üzerine yapılır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "2018/10 sayılı MEB Genelgesi ve Güvenli Çevre-Güvenli Okul Projesi kapsamında ilk iki öncülde yer alan beş alt proje ve 3 iş günü içinde MEBBİS İSGB modülüne veri girişi bilgileri doğrudur. Üçüncü öncül yanlıştır; çünkü okullarda acil durum ve tahliye tatbikatları beş yılda bir değil, yılda en az bir kez düzenli olarak yapılmak zorundadır.",
+      "ilgili_kavramlar": [
+        "2018/10 Genelgesi",
+        "Güvenli Okul Projesi",
+        "Acil Durum Planı"
+      ]
+    },
+    {
+      "id": "eb-t30-s06",
+      "kazanim": "Okul sağlığında davranış ve duygusal bozuklukları ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul sağlığı ve öğrenci uyum sorunlarıyla ilgili aşağıdaki değerlendirmelerden;\n\nI. Davranış bozuklukları (saldırganlık, aşırı sinirlilik, huzursuzluk) öncelikle öğrencinin yakın çevresini ve sınıf düzenini olumsuz etkiler.\nII. Duygusal bozukluklar (kekemelik, tik, tırnak yeme, gece işemesi) daha çok doğrudan çocuğun kendisini etkileyen içsel belirtiler olarak ortaya çıkar.\nIII. Öğrencide görülen her tekil uyumsuzluk davranışı, öğretmen tarafından doğrudan psikiyatrik tanı konularak raporlanmalıdır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Okul sağlığı alanyazınında davranış bozuklukları dışa dönük olup çevreyi etkileyen tepkileri, duygusal bozukluklar ise içe dönük olup öncelikle çocuğun kendisini etkileyen belirtileri kapsar. Üçüncü öncül yanlıştır; öğretmen ve okul yöneticisi tıbbi veya psikiyatrik tanı koyamaz, yalnızca gözlem yaparak rehberlik servisi ve aile iş birliğiyle uzman yönlendirmesi yapar.",
+      "ilgili_kavramlar": [
+        "Okul Sağlığı",
+        "Davranış Bozuklukları",
+        "Duygusal Bozukluklar"
+      ]
+    },
+    {
+      "id": "eb-t30-s07",
+      "kazanim": "Siber zorbalık ve geleneksel zorbalık arasındaki farkları değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Dijital ortamlarda gerçekleşen siber zorbalıkla ilgili;\n\nI. Mağdur üzerindeki etkisi okul saatleri ve okul bahçesiyle sınırlı kalmayıp yedi gün yirmi dört saat sürebilir.\nII. Zorba, kimliğini gizleyebildiği için mağdurun yaşadığı kaygı ve belirsizlik düzeyi daha yüksek olabilir.\nIII. İçeriklerin hızlı yayılması ve kalıcı olması nedeniyle tek bir paylaşım dahi mağdura uzun süreli zarar verebilir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Siber zorbalık, geleneksel yüz yüze zorbalıktan farklı olarak mekân ve zaman sınırlarını aşar, anonimlik imkânı tanıdığı için failin tespitini zorlaştırır ve dijital izin silinememesi nedeniyle tek bir paylaşım bile kalıcı ve yaygın bir etki doğurabilir. Dolayısıyla verilen üç öncülün tümü doğrudur; I ve II seçeneği dijital kalıcılık boyutunu dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "Siber Zorbalık",
+        "Okul Güvenliği",
+        "Dijital Vatandaşlık"
+      ]
+    },
+    {
+      "id": "eb-t30-s08",
+      "kazanim": "Okullarda afet ve acil durum ekiplerinin işlevlerini sorgulama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu ve ilgili yönetmelikler çerçevesinde okullarda oluşturulması gereken acil durum ekipleri arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Acil durumlarda öğrencileri güvenle tahliye eden kurtarma ekibi",
+        "B": "Yangın başlangıcına müdahale etmekle görevli söndürme ekibi",
+        "C": "Yaralılara olay yerinde ilk müdahaleyi yapan ilk yardım ekibi",
+        "D": "Okul binası ve belgelerin güvenliğini gözeten koruma ekibi",
+        "E": "Afet anında hasar tespiti yürüten satın alma ekibi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Acil Durumlar Hakkında Yönetmelik uyarınca okullarda söndürme, kurtarma, koruma ve ilk yardım ekipleri oluşturulur. En güçlü çeldirici olan koruma ekibi afet sırasında can ve mal güvenliğini ile önemli evrakların muhafazasını sağlarken, 'satın alma ekibi' acil durum ekipleri kapsamında yer almaz.",
+      "ilgili_kavramlar": [
+        "Acil Durum Ekipleri",
+        "İSG",
+        "Afet Yönetimi"
+      ]
+    },
+    {
+      "id": "eb-t30-s09",
+      "kazanim": "Kriz anında ve sonrasında okul yönetiminin doğru iletişim ilkelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Bir okulda kriz yaşandığında kriz iletişim ekibinin yürüteceği süreçlere ilişkin;\n\nI. Bilgi kirliliğini ve söylentileri önlemek amacıyla açıklamaların tek elden, yetkili ve doğru kaynakça yapılması esastır.\nII. Kriz sonrası psikososyal destek çalışmalarında olaydan etkilenen öğrencilerin yanı sıra öğretmenler ve veliler de gözetilmelidir.\nIII. Kaygıyı artırmamak gerekçesiyle acil durum prosedürleri ve toplanma alanları okul toplumundan gizli tutulmalıdır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Etkili kriz iletişimi şeffaf, hızlı, doğru ve tek merkezden yürütülür; kriz sonrasında ise psikososyal destek ağı öğrenci, öğretmen ve veli olmak üzere tüm okul bileşenlerini kapsar. Üçüncü öncül yanlıştır; çünkü toplanma alanları ve tahliye prosedürleri gizli tutulmaz, aksine kriz öncesi herkes tarafından açıkça öğrenilir ve tatbikatlarla pekiştirilir.",
+      "ilgili_kavramlar": [
+        "Kriz İletişimi",
+        "Psikososyal Destek",
+        "Okul Güvenliği"
+      ]
+    },
+    {
+      "id": "eb-t30-s10",
+      "kazanim": "Güvenli ve sağlıklı okul ikliminin göstergelerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Bir okulda pozitif ve güvenli bir okul ikliminin yerleştiğini gösteren göstergeler arasında aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Öğretmenler ve öğrenciler arasında karşılıklı saygı ve güvene dayalı ilişkilerin gelişmesi",
+        "B": "Okul kurallarının tüm öğrenciler için tutarlı, adil ve öngörülebilir biçimde uygulanması",
+        "C": "Öğrencilerin kendilerini ilgilendiren karar süreçlerine ve kulüp etkinliklerine aktif katılımı",
+        "D": "Disiplin sorunlarının velilerle paylaşılmadan yalnızca sınıf içinde örtbas edilerek çözülmesi",
+        "E": "Farklılıkların zenginlik olarak görüldüğü kapsayıcı ve şiddetten arındırılmış öğrenme ortamı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Güvenli ve sağlıklı okul iklimi şeffaflık, tutarlı kurallar, karşılıklı güven, kapsayıcılık ve okul-aile iş birliğine dayanır. Sorunların örtbas edilmesi ve velilerden gizlenmesi kurumsal güveni zedeler ve şiddetin/zorbalığın kronikleşmesine yol açar; en güçlü çeldirici olan B seçeneğindeki tutarlı kural uygulaması ise güvenli iklimin temel şartıdır.",
+      "ilgili_kavramlar": [
+        "Güvenli Okul İklimi",
+        "Şeffaflık",
+        "Okul-Aile İş Birliği"
+      ]
+    },
+    {
+      "id": "eb-t30-s11",
+      "kazanim": "Okulda akran zorbalığı vakasını müdür/rehberlik iş birliğiyle doğru yönetme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda 7. sınıf öğrencisi Mert'in son bir aydır teneffüslerde aynı sınıf arkadaşları tarafından alay edildiği, çantasının saklandığı ve kantin sırasından itildiği okul müdürüne bildiriliyor. Olayın tekrarlandığı ve Mert'in okula gelmek istemediği anlaşılıyor. Okul müdürünün bu durumda sergilemesi gereken en uygun yönetim davranışı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Zorbalık yapan öğrencileri tüm sınıfın önünde azarlayıp Mert'ten zorla özür diletmek",
+        "B": "Çocukların arasındaki bu tür çatışmaların normal olduğunu söyleyip veliyi geri göndermek",
+        "C": "Mert'in kendini savunmayı öğrenmesi gerektiğini belirterek sınıfını hemen değiştirmek",
+        "D": "Soruşturma yapmadan tüm sınıfın rehberlik ve beden eğitimi derslerini cezalı olarak iptal etmek",
+        "E": "Mert'in güvenliğini sağlayıp rehberlik servisiyle mağdur ve fail görüşmelerini ayrı yürütmek"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Tekrarlanan, kasıtlı ve güç dengesizliği içeren bu durum açık bir okul zorbalığı vakasıdır. Etkili okul liderliği öncelikle mağdurun güvenliğini sağlar, suçlayıcı veya küçük düşürücü toplu müdahalelerden kaçınır ve rehberlik servisi eşliğinde taraflarla ayrı görüşmeler yaparak aile iş birliği içinde destek ve davranış değiştirme planı oluşturur. En güçlü çeldirici olan A seçeneğindeki herkesin önünde zorla özür diletme, zorbalığı gizli ve daha ağır biçimlere dönüştürebilir.",
+      "ilgili_kavramlar": [
+        "Zorbalığa Müdahale",
+        "Okul Müdürü",
+        "Rehberlik İş Birliği"
+      ]
+    },
+    {
+      "id": "eb-t30-s12",
+      "kazanim": "Okulda deprem tahliye ve kriz anı karar verme senaryosunu çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Ders saatleri içinde meydana gelen şiddetli bir deprem sonrasında sarsıntı sona eriyor. Okul müdürü ve acil durum ekipleri öğrencileri önceden belirlenmiş güvenli toplanma alanına yönlendiriyor. Sarsıntı bittikten sonra okul müdürünün öncelikli olarak gerçekleştirmesi gereken işlem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yoklama alınmasını beklemeden öğrencilerin kendi imkânlarıyla evlerine dağılmasına izin vermek",
+        "B": "Sınıf yoklamalarını alarak kayıp veya yaralı olup olmadığını tespit edip gerekli bildirimi yapmak",
+        "C": "Tüm öğretmenleri sınıflara geri göndererek hasarlı olabilecek sıraları dışarı çıkarmalarını istemek",
+        "D": "Okulun sosyal medya hesaplarından kesinleşmemiş hasar bilgilerini anında kamuoyuyla paylaşmak",
+        "E": "Velilerin okul bahçesine araçlarıyla girmesini sağlayarak çıkış koridorlarını kullanıma açmak"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Deprem sonrası toplanma alanında ilk ve en kritik adım, her sınıfın yoklamasının eksiksiz alınarak tüm öğrenci ve personelin güvende olup olmadığının belirlenmesi, varsa yaralı ve kayıplar için 112 ve üst birimlere ivedilikle bilgi verilmesidir. En güçlü çeldirici olan E seçeneğinde veli araçlarının bahçeye alınması ise ambulans ve itfaiye erişimini engelleyerek tahliye güvenliğini tehlikeye atar.",
+      "ilgili_kavramlar": [
+        "Deprem Hazırlığı",
+        "Tahliye Yönetimi",
+        "Kriz Anı Kararları"
+      ]
+    },
+    {
+      "id": "eb-t30-s13",
+      "kazanim": "Okul güvenliğinde ziyaretçi kontrolü ve giriş-çıkış prosedürlerini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulda öğle arasında kimlik göstermeden bahçeye giren bir yetişkinin doğrudan koridora yönelerek bir öğrencinin sınıfını sorduğu nöbetçi öğretmen tarafından fark ediliyor. Bu olayın tekrarlanmaması ve güvenli okul standardının korunması için okul yönetiminin alması gereken en kapsamlı önlem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Okulun tüm koridorlarını ders saatlerinde tamamen kilitleyip velilerle yüz yüze görüşmeyi yasaklamak",
+        "B": "Nöbetçi öğrencilere kapıda durma ve yabancılara müdahale etme sorumluluğu yüklemek",
+        "C": "Ziyaretçilerin yalnızca okul müdürüyle doğrudan telefonda konuşarak içeri girmesine izin vermek",
+        "D": "Giriş kapısını tek noktada kontrollü tutup ziyaretçileri kayıt ve yaka kartı ile yönlendirmek",
+        "E": "Güvenlik görevlisinin olmadığı günlerde okul bahçe kapısını tamamen açık bırakarak gözlem yapmak"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "2018/10 sayılı MEB Genelgesi doğrultusunda okullarda ziyaretçiler tek ve kontrollü giriş noktasından kimlik tespiti, ziyaretçi defteri kaydı ve görünür ziyaretçi giriş kartı verilerek içeri alınır, ilgili personel tarafından yönlendirilir. En güçlü çeldirici olan B seçeneği ise güvenlik sorumluluğunu yasal ve pedagojik açıdan uygun olmayan biçimde öğrencilere yüklediği için hatalıdır.",
+      "ilgili_kavramlar": [
+        "Ziyaretçi Kontrolü",
+        "Fiziksel Güvenlik",
+        "2018/10 Genelgesi"
+      ]
+    },
+    {
+      "id": "eb-t30-s14",
+      "kazanim": "Kriz sonrası psikososyal destek ve normalleşme sürecini planlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bölgede yaşanan sel felaketi nedeniyle bir lisenin eğitim öğretime bir hafta ara verilmesinin ardından okul yeniden açılıyor. Öğrencilerin bir kısmında dalgınlık, yoğun kaygı ve derslere odaklanamama gözlemleniyor. Okul müdürünün psikososyal destek ekibiyle birlikte atması gereken en doğru adım aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Günlük rutinlere kademeli dönüp duygu paylaşımı ve psikososyal destek etkinlikleri planlamak",
+        "B": "Kaygıyı unutturmak amacıyla ilk günden itibaren yoğun telafi sınavları ve denemeler uygulamak",
+        "C": "Olaydan söz etmeyi kesinlikle yasaklayıp müfredatın geri kalanını hızlandırılmış biçimde bitirmek",
+        "D": "Kaygı belirtileri gösteren tüm öğrencileri okuldan uzaklaştırarak bir ay raporlu saymak",
+        "E": "Yalnızca velilerle tek yönlü yazılı bilgilendirme yapıp öğretmenleri sürece hiç dâhil etmemek"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Kriz sonrası iyileşme (üçüncül müdahale) sürecinde öğrencilerin güven duygusunun yeniden inşası için okul rutinlerine kademeli dönüş, duyguların sağlıklı biçimde ifade edildiği destek oturumları ve rehberlik servisi koordinasyonunda psikososyal müdahale uygulanması gerekir. En güçlü çeldirici olan B seçeneğindeki yoğun sınav baskısı, kriz sonrası travmatik stresi ve kaygıyı daha da tırmandırır.",
+      "ilgili_kavramlar": [
+        "Kriz Sonrası İyileşme",
+        "Psikososyal Destek",
+        "Üçüncül Müdahale"
+      ]
+    },
+    {
+      "id": "eb-t30-s15",
+      "kazanim": "Kapsayıcı ve güvenli okul iklimi oluşturmaya yönelik liderlik stratejisini belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Göreve yeni atanan bir okul müdürü; okulda öğretmenlerin birbirleriyle iletişim kurmadığını, öğrencilerin teneffüslerde sürekli tartıştığını ve velilerin okula yalnızca şikâyet için geldiğini tespit ediyor. Okul iklimini sağlıklı ve güvenli hâle getirmek için okul müdürünün izlemesi gereken en etkili strateji aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İlk günden disiplin yönetmeliğini sertleştirip her küçük kural ihlalini tutanakla cezalandırmak",
+        "B": "Sorunların kendi kendine çözülmesini bekleyerek yalnızca resmî yazışma işlerine odaklanmak",
+        "C": "Ortak değer ve kuralları paydaşlarla belirleyip iş birliği ve açık iletişim kültürünü güçlendirmek",
+        "D": "Öğretmenleri birbirine rakip hâle getirecek bireysel sıralama listelerini panoda yayımlamak",
+        "E": "Velilerin okula gelişini sınırlandırarak iletişim sürecini yalnızca dönem sonu karneleriyle tutmak"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kapalı ve çatışmacı bir okul iklimini açık, güvenli ve destekleyici bir yapıya dönüştürmenin temel yolu; öğretmen, öğrenci ve velilerin sürece katıldığı ortak kurallar belirlemek, açık iletişim kanallarını işletmek ve iş birliği kültürünü inşa etmektir. En güçlü çeldirici olan A seçeneğindeki katı ve cezalandırıcı yaklaşım ise okul iklimini daha da kapatarak güven ve aidiyet duygusunu zedeler.",
+      "ilgili_kavramlar": [
+        "Okul İklimi Dönüşümü",
+        "Katılımcı Liderlik",
+        "Güvenli Okul"
+      ]
+    }
+  ]
+}

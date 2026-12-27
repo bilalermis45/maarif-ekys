@@ -1,0 +1,2825 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<title>MEB-EKYS Mevzuat — 16 Görsel Kavram Haritası Kitapçığı</title>
+<style>
+  @page { size: A4 landscape; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+  body { font-family: 'Segoe UI', Inter, Arial, sans-serif; color: #0F172A; background: #FFFFFF; }
+
+  .cover {
+    width: 297mm; height: 210mm; page-break-after: always; position: relative; overflow: hidden;
+    background: linear-gradient(135deg, #102033 0%, #1E3A5F 55%, #162C49 100%);
+    color: #FFFFFF; padding: 14mm 16mm; display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .cover::before { content: ""; position: absolute; inset: 6mm; border: 1.5px solid rgba(201,162,39,0.45); border-radius: 14px; pointer-events: none; }
+  .cover-top { display: flex; justify-content: space-between; align-items: center; }
+  .cover-badge { background: rgba(201,162,39,0.18); border: 1px solid #C9A227; color: #F3DE9A; padding: 5px 14px; border-radius: 999px; font-size: 11px; font-weight: 700; letter-spacing: 1px; }
+  .cover-weight { font-size: 11px; color: #CBD5E1; font-weight: 600; }
+  .cover-hero { margin-top: 6mm; }
+  .cover-hero h1 { font-family: Georgia, 'Times New Roman', serif; font-size: 32px; line-height: 1.15; }
+  .cover-hero h1 span { color: #F3DE9A; }
+  .cover-hero p { margin-top: 6px; font-size: 13px; color: #CBD5E1; max-width: 225mm; }
+  .cover-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; margin-top: 10mm; }
+  .cov-item { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14); border-radius: 8px; padding: 7px 9px; display: flex; align-items: center; justify-content: space-between; gap: 6px; font-size: 10.2px; }
+  .cov-left { display: flex; align-items: center; gap: 6px; min-width: 0; }
+  .cov-code { background: #C9A227; color: #12243B; font-weight: 800; font-size: 9.2px; padding: 2px 6px; border-radius: 5px; flex-shrink: 0; }
+  .cov-star { color: #F3DE9A; font-size: 10px; margin-left: 2px; }
+  .cov-dots { color: rgba(255,255,255,0.45); font-size: 9px; letter-spacing: 1px; flex-shrink: 0; }
+  .cover-foot { display: flex; justify-content: space-between; font-size: 10.5px; color: #94A3B8; border-top: 1px solid rgba(255,255,255,0.15); padding-top: 8px; }
+
+  .page {
+    width: 297mm; height: 210mm; page-break-after: always; overflow: hidden;
+    padding: 9mm 11mm 8mm; display: flex; flex-direction: column; justify-content: space-between;
+    background-color: #FFFFFF;
+    background-image: radial-gradient(circle, rgba(30,58,95,0.07) 1px, transparent 1px);
+    background-size: 16px 16px;
+  }
+  .page:last-child { page-break-after: auto; }
+  .top-bar { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #1E3A5F; padding-bottom: 6px; background: rgba(255,255,255,0.92); }
+  .top-left { display: flex; align-items: center; gap: 9px; }
+  .code-pill { background: #1E3A5F; color: #F3DE9A; font-weight: 800; font-size: 13px; padding: 5px 10px; border-radius: 8px; }
+  .sec-pill { background: #FDF8E8; border: 1px solid #C9A227; color: #7D610C; font-weight: 700; font-size: 10px; padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
+  .titles h1 { font-family: Georgia, serif; font-size: 16.5px; color: #1E3A5F; line-height: 1.15; }
+  .titles p { font-size: 10.5px; color: #475569; margin-top: 2px; }
+  .top-right { text-align: right; flex-shrink: 0; }
+  .page-num { font-size: 12px; font-weight: 800; color: #1E3A5F; }
+  .brand-mini { font-size: 9px; font-weight: 700; color: #8E6F10; letter-spacing: 0.5px; }
+
+  .memory-box { margin-top: 6px; border: 1.5px solid #C9A227; border-radius: 9px; overflow: hidden; background: #FFF; }
+  .mem-row { display: flex; align-items: center; gap: 9px; padding: 5px 11px; }
+  .mem-code { background: #FDF8E8; border-bottom: 1px dashed #C9A22788; font-size: 10.8px; }
+  .mem-scene { background: #F0F6FF; font-size: 10.4px; }
+  .m-icon { background: #1E3A5F; color: #F3DE9A; font-weight: 800; font-size: 9px; padding: 2.5px 8px; border-radius: 5px; white-space: nowrap; flex-shrink: 0; }
+  .m-text { color: #1E293B; font-weight: 700; line-height: 1.28; }
+  .s-icon { background: #0D9488; color: #FFF; font-weight: 800; font-size: 9px; padding: 2.5px 8px; border-radius: 5px; white-space: nowrap; flex-shrink: 0; }
+  .s-text { color: #1E3A5F; font-style: italic; font-weight: 500; line-height: 1.3; }
+  .hl { font-weight: 800; font-style: normal; color: #0F172A; }
+  .mem-scene .hl { color: #12243B; text-decoration: underline; text-decoration-color: #C9A22788; text-underline-offset: 2px; }
+
+  .canvas { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 7px 0; }
+  .hub-wrap { display: flex; justify-content: center; }
+  .hub { background: linear-gradient(135deg, #1E3A5F, #284E7D); color: #FFF; border: 2px solid #C9A227; border-radius: 12px; padding: 9px 24px; text-align: center; }
+  .hub-title { font-family: Georgia, serif; font-size: 14.5px; font-weight: 700; color: #F3DE9A; }
+  .hub-sub { font-size: 10.8px; color: #E2E8F0; margin-top: 2px; }
+  .conn-svg { width: 100%; height: 26px; display: block; }
+
+  .grid { display: grid; gap: 10px; }
+  .g2 { grid-template-columns: repeat(2, 1fr); }
+  .g3 { grid-template-columns: repeat(3, 1fr); }
+  .g4 { grid-template-columns: repeat(4, 1fr); }
+
+  .card { border: 1.8px solid #1E3A5F; border-radius: 11px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 2px 6px rgba(15,23,42,0.05); }
+  .card-head { padding: 8px 11px; font-size: 12px; font-weight: 800; display: flex; align-items: center; gap: 7px; }
+  .c-num { background: rgba(255,255,255,0.22); border-radius: 999px; padding: 1px 6.5px; font-size: 10px; }
+  .card-body { padding: 10px 11px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 7px; }
+  .tree { list-style: none; border-left: 2px solid #CBD5E1; padding-left: 10px; display: flex; flex-direction: column; gap: 7px; }
+  .tree li { position: relative; font-size: 11px; line-height: 1.35; }
+  .dot { position: absolute; left: -14.8px; top: 4.5px; width: 7px; height: 7px; border-radius: 50%; border: 1.5px solid #FFF; }
+  .li-top { display: flex; align-items: center; flex-wrap: wrap; gap: 5px; }
+  .li-top strong { color: #0F172A; font-size: 11.4px; }
+  .badge { font-size: 8.6px; font-weight: 800; padding: 1px 5.5px; border-radius: 4px; }
+  .li-desc { color: #475569; margin-top: 1.5px; font-size: 10.4px; }
+  .card-note { padding: 6px 9px; border-radius: 6px; font-size: 10px; font-weight: 600; }
+
+  .stat-row5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 9px; }
+  .big-num { background: #FFF; border: 1px solid #CBD5E1; border-radius: 10px; padding: 10px; text-align: center; }
+  .big-num strong { display: block; font-size: 24px; font-weight: 900; }
+  .big-num span { font-size: 9.8px; color: #475569; font-weight: 700; }
+
+  .flow-3 { display: grid; grid-template-columns: 1fr 22px 1fr 22px 1fr; align-items: center; gap: 5px; }
+  .flow-4 { display: grid; grid-template-columns: 1fr 18px 1fr 18px 1fr 18px 1fr; align-items: center; gap: 4px; }
+  .flow-5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+  .flow-step { border: 1.8px solid #1E3A5F; border-radius: 10px; padding: 9px 11px; text-align: center; display: flex; flex-direction: column; gap: 2px; }
+  .flow-step strong { font-size: 11.5px; color: #1E3A5F; }
+  .flow-step span { font-size: 10px; color: #475569; }
+  .flow-arrow { text-align: center; font-size: 17px; font-weight: 800; color: #C9A227; }
+
+  .mini-card { border: 1px solid #E2E8F0; border-radius: 10px; padding: 10px 11px; display: flex; flex-direction: column; gap: 4px; }
+  .mc-title { font-size: 12px; font-weight: 800; }
+  .mc-badge { align-self: flex-start; font-size: 9px; font-weight: 700; padding: 1.5px 7px; border-radius: 4px; }
+  .mc-desc { font-size: 10.2px; color: #475569; line-height: 1.3; }
+
+  .stat-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .poster-card { background: #FFF; border: 1.5px solid #CBD5E1; border-radius: 10px; padding: 12px 13px; display: flex; flex-direction: column; gap: 4px; box-shadow: 0 2px 5px rgba(15,23,42,0.04); }
+  .poster-card strong { font-size: 19px; font-weight: 900; }
+  .poster-card span { font-size: 10.5px; color: #334155; font-weight: 600; line-height: 1.3; }
+
+  .bottom-strip { background: #F8FAFC; border: 1px solid #CBD5E1; border-radius: 9px; padding: 8px 12px; font-size: 10.8px; color: #334155; }
+
+  .back-bottom { flex: 1; display: grid; grid-template-columns: 1.1fr 1fr; gap: 10px; margin: 8px 0; align-items: stretch; }
+  .back-panel { background: #FFF; border: 1.6px solid #1E3A5F; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; }
+  .bp-head { color: #FFF; font-size: 10.8px; font-weight: 800; padding: 7px 12px; letter-spacing: 0.4px; }
+  .cheat-grid { padding: 10px 11px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px 9px; flex: 1; align-content: space-between; }
+  .ch-item { display: flex; align-items: center; gap: 6px; font-size: 10px; border-bottom: 1px dashed #E2E8F0; padding-bottom: 4px; }
+  .ch-item span { background: #1E3A5F; color: #F3DE9A; font-weight: 800; font-size: 8.6px; padding: 1.5px 5.5px; border-radius: 4px; flex-shrink: 0; }
+  .ch-item strong { color: #1E293B; font-weight: 700; }
+  .pair-list { padding: 11px 12px; display: flex; flex-direction: column; justify-content: space-between; gap: 7px; flex: 1; }
+  .pair-item { font-size: 10.5px; line-height: 1.38; color: #334155; background: #FFF8F8; border-left: 3px solid #BE123C; padding: 6px 9px; border-radius: 0 6px 6px 0; }
+  .pair-item strong { color: #9F1239; }
+
+  .trap-bar { background: #FFF1F2; border: 1.5px solid #FDA4AF; border-radius: 8px; padding: 6.5px 12px; display: flex; align-items: center; gap: 9px; font-size: 10.8px; }
+  .trap-badge { background: #BE123C; color: #FFF; font-weight: 800; font-size: 9.2px; padding: 2.5px 8px; border-radius: 5px; white-space: nowrap; }
+  .trap-text { color: #881337; font-weight: 600; }
+</style>
+</head>
+<body>
+  <section class="cover">
+    <div class="cover-top">
+      <span class="cover-badge">2027 MEB-EKYS • MEVZUAT KAVRAM HARİTALARI KİTAPÇIĞI</span>
+      <span class="cover-weight">Sınav Ağırlığı: %20 • 16 Soru</span>
+    </div>
+    <div class="cover-hero">
+      <h1>10 Kanun &amp; CBK <span>Mevzuat</span><br/>16 Tek Bakışta Kavram Haritası</h1>
+      <p>Güncel yürürlükteki resmî mevzuata %100 sadık; mülga uyarıları, akılda kalıcı şifreler, senaryolar ve dev ezber posteriyle hazırlanmıştır.</p>
+    </div>
+    <div class="cover-grid">
+      <div class="cov-item"><div class="cov-left"><span class="cov-code">M-01</span><span>Anayasa: İlkeler &amp; Temel Haklar<span class="cov-star">★</span></span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">M-02</span><span>Anayasa: Yasama (151–400)<span class="cov-star">★</span></span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">M-03</span><span>Anayasa: Yürütme, CBK &amp; OHAL<span class="cov-star">★</span></span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">M-04</span><span>Anayasa: 6 Yüksek Yargı Organı<span class="cov-star">★</span></span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">M-05</span><span>657 DMK: Sınıflar &amp; Çekilme<span class="cov-star">★</span></span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">M-06</span><span>657 DMK: Tüm İzin Süreleri<span class="cov-star">★</span></span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">M-07</span><span>657 DMK: 5 Disiplin Cezası</span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">M-08</span><span>222 İlköğretim Kanunu</span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">M-09</span><span>1739 MEB Temel (14 İlke)<span class="cov-star">★</span></span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">M-10</span><span>3071 Dilekçe Hakkı (30/60)</span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">M-11</span><span>4483 Memurların Yargılanması</span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">M-12</span><span>4688 Sendikalar &amp; Toplu Söz.</span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">M-13</span><span>5018 Kamu Mali Yönetimi</span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">M-14</span><span>5442 Vali vs. Kaymakam</span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">M-15</span><span>1 Sayılı CBK (MEB &amp; TTKB)<span class="cov-star">★</span></span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">M-16</span><span>DEV Süre, Oran &amp; Sayı Posteri<span class="cov-star">★</span></span></div><span class="cov-dots">○○○</span></div>
+    </div>
+    <div class="cover-foot">
+      <span>MEB EKYS Yapay Zekâ Çalışma Portalı  •  ★ Yüksek ÖSYM Ağırlığı  •  ○○○ 3 Tekrar Takibi</span>
+      <span>18 Sayfa (Kapak + 16 Harita + Özet) • A4 Yatay Çift Taraflı Baskı (9 Yaprak)</span>
+    </div>
+  </section>
+  
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">M-01</span>
+        <span class="sec-pill">1982 Anayasası m.1–74</span>
+        <div class="titles">
+          <h1>1982 Anayasası: Temel İlkeler &amp; Temel Hak ve Ödevler</h1>
+          <p>Değiştirilemez hükümler, devletin temel nitelikleri ve 3 kategorili haklar ağacı</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">1 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • MEVZUAT</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">K-S-S</strong> (3 Hak Grubu: <strong class="hl">K</strong>işi Hakları [Negatif] • <strong class="hl">S</strong>osyal-Ekonomik [Pozitif] • <strong class="hl">S</strong>iyasi [Aktif])  |  <strong class="hl">4 Değiştirilemez Madde:</strong> m.1–3 (m.4 korur)</span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Devlet senin evine izinsiz girmez (<strong class="hl">Kişi/Negatif</strong>), okul ve hastane açar (<strong class="hl">Sosyal/Pozitif</strong>), seçimde oy hakkı vererek yönetime katar (<strong class="hl">Siyasi/Aktif</strong>).</span></div>
+    </div>
+    <div class="canvas">
+      <div class="hub-wrap"><div class="hub"><div class="hub-title">1982 T.C. ANAYASASI • İLK 4 MADDE &amp; TEMEL HAKLAR</div><div class="hub-sub">m.1 Cumhuriyet • m.2 Demokratik, Laik, Sosyal Hukuk Devleti • m.3 Bayrak, Dil, Başkent, İstiklal Marşı • m.4 Değiştirilemez</div></div></div>
+      <svg class="conn-svg" viewBox="0 0 1000 32" preserveAspectRatio="none"><circle cx="500" cy="4" r="4.2" fill="#C9A227"/><path d="M 500 2 C 500 18, 166.66666666666666 14, 166.66666666666666 30" fill="none" stroke="#1E3A5F" stroke-width="2.5" /><circle cx="166.66666666666666" cy="29" r="3.8" fill="#1E3A5F" /><path d="M 500 2 C 500 18, 500 14, 500 30" fill="none" stroke="#059669" stroke-width="2.5" /><circle cx="500" cy="29" r="3.8" fill="#059669" /><path d="M 500 2 C 500 18, 833.3333333333334 14, 833.3333333333334 30" fill="none" stroke="#C9A227" stroke-width="2.5" /><circle cx="833.3333333333334" cy="29" r="3.8" fill="#C9A227" /></svg>
+      <div class="grid g3">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Kişi Hakları ve Ödevleri (Negatif Statü)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Koruyucu Haklar</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">DOKUNMA</span>
+              </div>
+              <div class="li-desc">Yaşama, kişi dokunulmazlığı, özel hayatın gizliliği.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Hürriyetler</strong>
+                
+              </div>
+              <div class="li-desc">Konut dokunulmazlığı, din-vicdan, düşünce, bilim-sanat, basın.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Mülkiyet &amp; Adalet</strong>
+                
+              </div>
+              <div class="li-desc">Mülkiyet hakkı, hak arama hürriyeti, kanuni hâkim güvencesi.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Dernek / Toplantı</strong>
+                
+              </div>
+              <div class="li-desc">Dernek kurma, toplantı ve gösteri yürüyüşü (izinsiz).</div>
+            </div>
+          </li>
+      </ul>
+      <div class="card-note" style="background:#EEF3F9; color:#1E3A5F; border-left:3px solid #1E3A5F;">Devletin müdahale ETMEYEREK koruduğu alandır.</div>
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Sosyal ve Ekonomik Haklar (Pozitif)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Eğitim ve Öğrenim</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">m.42</span>
+              </div>
+              <div class="li-desc">Kimse eğitim hakkından yoksun bırakılamaz; ilköğretim parasız.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Çalışma &amp; Sendika</strong>
+                
+              </div>
+              <div class="li-desc">Çalışma, dinlenme, sendika kurma, toplu iş sözleşmesi, grev.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Sosyal Güvenlik</strong>
+                
+              </div>
+              <div class="li-desc">Sağlık, çevre, konut, sosyal güvenlik, ailenin korunması.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Ekonomi &amp; Kültür</strong>
+                
+              </div>
+              <div class="li-desc">Tarih-kültür-tabiat varlıkları, kıyılar, toprak mülkiyeti.</div>
+            </div>
+          </li>
+      </ul>
+      <div class="card-note" style="background:#ECFDF5; color:#065F46; border-left:3px solid #059669;">Devletten HİZMET ve ödev beklenen haklardır.</div>
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>Siyasi Haklar ve Ödevler (Aktif)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Vatandaşlık &amp; Seçim</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">m.66–67</span>
+              </div>
+              <div class="li-desc">Türk vatandaşlığı, seçme-seçilme (18 yaş), siyasi parti.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kamu Hizmeti</strong>
+                
+              </div>
+              <div class="li-desc">Kamu hizmetlerine girme, mal bildirimi.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Ödevler</strong>
+                
+              </div>
+              <div class="li-desc">Vatan hizmeti (askerlik), vergi ödevi.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Dilekçe &amp; Bilgi</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">m.74</span>
+              </div>
+              <div class="li-desc">Dilekçe, bilgi edinme ve Kamu Denetçisine başvurma.</div>
+            </div>
+          </li>
+      </ul>
+      <div class="card-note" style="background:#FDF8E8; color:#7D610C; border-left:3px solid #C9A227;">OHAL'de dahi yaşama ve din-vicdan çekirdek haklarına dokunulamaz!</div>
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">Eğitim ve öğrenim hakkı <strong class="hl">Sosyal ve Ekonomik Haklar</strong>dadır; Dilekçe hakkı (m.74) ve Kamu hizmetine girme ise <strong class="hl">Siyasi Haklar ve Ödevler</strong>dedir!</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">M-02</span>
+        <span class="sec-pill">Anayasa — Yasama (m.75–100)</span>
+        <div class="titles">
+          <h1>TBMM: Sayılar, Görevler, Kanun Yapımı &amp; Denetim</h1>
+          <p>600 milletvekili, kritik toplantı/karar yeter sayıları ve bilgi edinme-denetim yolları</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">2 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • MEVZUAT</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">151 • 200 • 301 • 360 • 400</strong> (Salt Çoğunluk: <strong class="hl">301</strong> | Erken Seçim &amp; Anayasa Referandum: <strong class="hl">360</strong> | Doğrudan Kabul: <strong class="hl">400</strong>)</span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">TBMM salonu <strong class="hl">600 koltuk</strong>: Toplantıyı açmak için <strong class="hl">200</strong>, kanun geçirmek için oturanların yarısı+1 (<strong class="hl">en az 151</strong>), Cumhurbaşkanı vetosunu aşmak için <strong class="hl">301</strong>, Anayasayı değiştirmek için <strong class="hl">360/400</strong> gerekir!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="stat-row5" style="margin-bottom:10px;">
+        <div class="big-num" style="border-top:4px solid #1E3A5F;"><strong style="color:#1E3A5F;">151</strong><span>En Az Karar Yeter Sayısı</span></div><div class="big-num" style="border-top:4px solid #0D9488;"><strong style="color:#115E59;">200</strong><span>TBMM Toplantı Yeter Sayısı</span></div><div class="big-num" style="border-top:4px solid #C9A227;"><strong style="color:#7D610C;">301</strong><span>Salt Çoğunluk (Veto Aşma)</span></div><div class="big-num" style="border-top:4px solid #4F46E5;"><strong style="color:#3730A3;">360</strong><span>3/5 (Seçim Yenileme / Ref.)</span></div><div class="big-num" style="border-top:4px solid #E11D48;"><strong style="color:#9F1239;">400</strong><span>2/3 (Anayasa Doğrudan / Yüce Divan)</span></div>
+      </div>
+      <div class="grid g3">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>TBMM Yapısı &amp; Seçim</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Üye &amp; Yaş</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">600 / 18</span>
+              </div>
+              <div class="li-desc">Genel oyla 5 yılda bir, Cumhurbaşkanı seçimiyle birlikte.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Ara Seçim</strong>
+                
+              </div>
+              <div class="li-desc">30 ay geçmeden ve genel seçime 1 yıl kala yapılmaz (boşalma %5 istisnası).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Yasama Dokunulmazlığı</strong>
+                
+              </div>
+              <div class="li-desc">Meclis kararıyla kaldırılabilir; 7 gün içinde AYM'ye itiraz, 15 günde karar.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Kanun Yapımı &amp; Veto</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Teklif &amp; Kabul</strong>
+                
+              </div>
+              <div class="li-desc">Milletvekilleri teklif eder; basit çoğunluk (≥151) ile kabul.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Cumhurbaşkanı Süresi</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">15 GÜN</span>
+              </div>
+              <div class="li-desc">15 gün içinde yayımlar veya geri gönderir (Bütçe geri gönderilemez).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Veto Aşma</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">301</span>
+              </div>
+              <div class="li-desc">TBMM aynen kabul etmek için üye tam sayısının salt çoğunluğu (301) gerekir.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>4 Denetim Aracı (2017 Sonrası)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Yazılı Soru</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">15 GÜN</span>
+              </div>
+              <div class="li-desc">CB Yardımcıları ve Bakanlara sorulur; en geç 15 günde yazılı cevap.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Meclis Araştırması</strong>
+                
+              </div>
+              <div class="li-desc">Belirli konuda bilgi edinmek için inceleme.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Genel Görüşme</strong>
+                
+              </div>
+              <div class="li-desc">Toplumu ilgilendiren konunun Genel Kurulda görüşülmesi.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Meclis Soruşturması</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">301 / 360 / 400</span>
+              </div>
+              <div class="li-desc">Önerge: 301 • Kurul: 360 • Yüce Divan: 400 (CB, CBY, Bakanlar).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">2017 değişikliğiyle <strong class="hl">Gensoru ve Sözlü Soru KALDIRILDI!</strong> TBMM denetim yolları: Yazılı soru, Meclis araştırması, Genel görüşme, Meclis soruşturması.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">M-03</span>
+        <span class="sec-pill">Anayasa — Yürütme (m.101–127)</span>
+        <div class="titles">
+          <h1>Cumhurbaşkanı, CBK, Yönetmelik, DDK, MGK &amp; OHAL</h1>
+          <p>Tek başlı yürütme, normlar hiyerarşisi ve olağanüstü hâl yönetimi</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">3 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • MEVZUAT</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">CBK = Sadece Yürütme!</strong> (<strong class="hl">S</strong>osyal haklar hariç Kişi/Siyasi haklarda CBK <strong class="hl">ÇIKMAZ</strong>, <strong class="hl">K</strong>anunla çatışırsa <strong class="hl">K</strong>anun üstündür!)</span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Kanun ile <strong class="hl">CBK</strong> aynı konuda çelişirse <strong class="hl">Kanun</strong> kazanır; <strong class="hl">Meclis</strong> aynı konuda kanun çıkarırsa CBK hükümsüz olur. <strong class="hl">OHAL</strong>'de ise her ikisi de tek elde: en çok <strong class="hl">6 ay</strong> ilan, <strong class="hl">4 ay</strong> uzatma!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="hub-wrap"><div class="hub"><div class="hub-title">CUMHURBAŞKANI (DEVLETİN VE YÜRÜTMENİN BAŞI)</div><div class="hub-sub">40 yaş • Yükseköğrenim • 5 yıl • En fazla 2 dönem (TBMM 360 ile yenilerse 3. kez aday)</div></div></div>
+      <svg class="conn-svg" viewBox="0 0 1000 32" preserveAspectRatio="none"><circle cx="500" cy="4" r="4.2" fill="#C9A227"/><path d="M 500 2 C 500 18, 125 14, 125 30" fill="none" stroke="#1E3A5F" stroke-width="2.5" /><circle cx="125" cy="29" r="3.8" fill="#1E3A5F" /><path d="M 500 2 C 500 18, 375 14, 375 30" fill="none" stroke="#C9A227" stroke-width="2.5" /><circle cx="375" cy="29" r="3.8" fill="#C9A227" /><path d="M 500 2 C 500 18, 625 14, 625 30" fill="none" stroke="#059669" stroke-width="2.5" /><circle cx="625" cy="29" r="3.8" fill="#059669" /><path d="M 500 2 C 500 18, 875 14, 875 30" fill="none" stroke="#BE123C" stroke-width="2.5" /><circle cx="875" cy="29" r="3.8" fill="#BE123C" /></svg>
+      <div class="grid g4">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Cumhurbaşkanlığı Kararnamesi</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Konu Sınırı</strong>
+                
+              </div>
+              <div class="li-desc">Yürütme yetkisine ilişkin konularda çıkarılabilir.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Yasak Alanlar</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">ÇIKMAZ</span>
+              </div>
+              <div class="li-desc">Kişi hakları (m.12–40) ve siyasi haklar (m.66–74) ile kanunla açıkça düzenlenen alanlar.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Üstünlük</strong>
+                
+              </div>
+              <div class="li-desc">Kanunla farklı hükümde kanun uygulanır; TBMM kanun çıkarırsa CBK hükümsüzleşir.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Adaylık &amp; Vekâlet</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Aday Gösterme</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">100.000</span>
+              </div>
+              <div class="li-desc">Siyasi parti grupları, %5 oy alan partiler veya en az 100.000 seçmen.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Seçim Yeterlilik</strong>
+                
+              </div>
+              <div class="li-desc">İlk tur salt çoğunluk (%50+1); yoksa 2. pazar en çok oy alan 2 aday.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Vekâlet</strong>
+                
+              </div>
+              <div class="li-desc">Hastalık/yurt dışı/boşalmada Cumhurbaşkanı Yardımcısı vekâlet eder (45 günde seçim).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>DDK &amp; MGK</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>DDK (Bağlı)</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">YARGI HARİÇ</span>
+              </div>
+              <div class="li-desc">CB'ye bağlı; idari soruşturma, inceleme, araştırma yapar (TSK dâhil; yargı hariç).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>MGK (Danışma)</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">2 AYDA 1</span>
+              </div>
+              <div class="li-desc">Başkan: CB • Gündem: CB (CBY + Genelkurmay önerisiyle) • Kararlar tavsiye niteliğinde.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Yönetmelik</strong>
+                
+              </div>
+              <div class="li-desc">CB, Bakanlıklar ve kamu tüzel kişileri çıkarır.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#E11D48; background:#FFFFFF;">
+    <div class="card-head" style="background:#BE123C; color:#FFFFFF;">
+      <span class="c-num">4</span>
+      <span>OHAL (m.119)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#E11D4844;">
+        
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İlan &amp; Süre</strong>
+                <span class="badge" style="background:#FFF1F2; color:#9F1239; border:1px solid #E11D4855;">6 AY</span>
+              </div>
+              <div class="li-desc">CB en fazla 6 ay ilan eder; aynı gün Resmî Gazete + TBMM onayı.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Uzatma</strong>
+                <span class="badge" style="background:#FFF1F2; color:#9F1239; border:1px solid #E11D4855;">4 AY</span>
+              </div>
+              <div class="li-desc">TBMM her defasında en fazla 4 ay uzatır (savaşta süre aranmaz).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>OHAL CBK</strong>
+                
+              </div>
+              <div class="li-desc">Kanun hükmündedir; 3 ayda TBMM'de görüşülür, yoksa yürürlükten kalkar.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">Sınavda sık sorulur: <strong class="hl">DDK</strong> (Devlet Denetleme Kurulu) <strong class="hl">yargı organlarını</strong> denetleyemez! <strong class="hl">Sıkıyönetim</strong> 2017 değişikliğiyle Anayasadan <strong class="hl">KALDIRILMIŞTIR</strong>.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">M-04</span>
+        <span class="sec-pill">Anayasa — Yargı (m.138–160)</span>
+        <div class="titles">
+          <h1>6 Yüksek Yargı / Anayasal Organ Tek Bakışta</h1>
+          <p>AYM • Danıştay • Yargıtay • Sayıştay • HSK • YSK üye sayısı ve görev karşılaştırması</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">4 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • MEVZUAT</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">A-15 • H-13 • Y-11 • D-3/4</strong> (AYM: <strong class="hl">15</strong> üye / 12 yıl • HSK: <strong class="hl">13</strong> üye / 4 yıl • YSK: <strong class="hl">11</strong> üye • Danıştay: <strong class="hl">3/4</strong> HSK, <strong class="hl">1/4</strong> CB)</span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Kanun iptali için <strong class="hl">AYM (15)</strong>, idari dava için <strong class="hl">Danıştay</strong>, adli dava için <strong class="hl">Yargıtay</strong>, bütçe/mali denetim için <strong class="hl">Sayıştay</strong>, hâkim ataması için <strong class="hl">HSK (13)</strong>, seçim için <strong class="hl">YSK (11)</strong> kapısını çal!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g3">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Anayasa Mahkemesi (AYM)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Üye &amp; Görev</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">15 ÜYE / 12 YIL</span>
+              </div>
+              <div class="li-desc">3 üye TBMM + 12 üye CB seçer (yeniden seçilemez; 65 yaş).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Norm Denetimi</strong>
+                
+              </div>
+              <div class="li-desc">Şekilden 10 gün • Esastan 60 gün • Anayasa değ. sadece şekilden.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Bireysel &amp; Parti</strong>
+                
+              </div>
+              <div class="li-desc">Bireysel başvuru: 30 gün • Yüce Divan • Parti kapatma (2/3).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Danıştay (İdari Yargı)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Üye Seçimi</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">3/4 + 1/4</span>
+              </div>
+              <div class="li-desc">Üyelerin 3/4'ünü HSK, 1/4'ünü Cumhurbaşkanı seçer.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Başkan &amp; Başsavcı</strong>
+                
+              </div>
+              <div class="li-desc">Genel Kurul kendi içinden 4 yıllığına seçer.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Görev</strong>
+                
+              </div>
+              <div class="li-desc">İdari yargının son inceleme mercii; kamu hizmeti imtiyaz şartlaşmaları.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>Yargıtay (Adli Yargı)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Üye Seçimi</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">TAMAMI HSK</span>
+              </div>
+              <div class="li-desc">Üyelerin tamamını HSK seçer (adli yargı son mercii).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Cumhuriyet Başsavcısı</strong>
+                
+              </div>
+              <div class="li-desc">Yargıtay'ın 5 adayından Cumhurbaşkanı 4 yıllığına seçer.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Görev</strong>
+                
+              </div>
+              <div class="li-desc">Adli mahkeme kararlarının temyiz incelemesi ve parti kapatma davası.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#4F46E5; background:#FFFFFF;">
+    <div class="card-head" style="background:#4338CA; color:#FFFFFF;">
+      <span class="c-num">4</span>
+      <span>Sayıştay (Malî Denetim)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#4F46E544;">
+        
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Seçim</strong>
+                <span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #4F46E555;">TBMM</span>
+              </div>
+              <div class="li-desc">Başkan ve üyelerini TBMM seçer; TBMM adına denetim.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kapsam</strong>
+                
+              </div>
+              <div class="li-desc">Merkezî yönetim + sosyal güvenlik kurumlarının gelir-gider-malları.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kararlar</strong>
+                <span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #4F46E555;">KESİN</span>
+              </div>
+              <div class="li-desc">Kararlarına karşı yargı yolu kapalı; 15 günde bir kez düzeltme.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#0D9488; background:#FFFFFF;">
+    <div class="card-head" style="background:#0F766E; color:#FFFFFF;">
+      <span class="c-num">5</span>
+      <span>HSK (Hâkimler ve Savcılar Kurulu)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#0D948844;">
+        
+          <li>
+            <span class="dot" style="background:#0D9488;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Üye Yapısı</strong>
+                <span class="badge" style="background:#F0FDFA; color:#115E59; border:1px solid #0D948855;">13 ÜYE / 4 YIL</span>
+              </div>
+              <div class="li-desc">Başkan: Adalet Bakanı + Bakan Yrd. (2) + 4 üye CB + 7 üye TBMM.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#0D9488;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Daireler</strong>
+                
+              </div>
+              <div class="li-desc">2 daire hâlinde çalışır.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#0D9488;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Yargı Yolu</strong>
+                
+              </div>
+              <div class="li-desc">Meslekten çıkarma dışındaki kararlara yargı yolu kapalı.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#E11D48; background:#FFFFFF;">
+    <div class="card-head" style="background:#BE123C; color:#FFFFFF;">
+      <span class="c-num">6</span>
+      <span>YSK (Yüksek Seçim Kurulu)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#E11D4844;">
+        
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Üye Yapısı</strong>
+                <span class="badge" style="background:#FFF1F2; color:#9F1239; border:1px solid #E11D4855;">11 ÜYE</span>
+              </div>
+              <div class="li-desc">7 asıl + 4 yedek • 6'sı Yargıtay, 5'i Danıştay'dan seçilir.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Görev</strong>
+                
+              </div>
+              <div class="li-desc">Seçimlerin yönetimi, denetimi ve tutanakların kabulü.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kararlar</strong>
+                <span class="badge" style="background:#FFF1F2; color:#9F1239; border:1px solid #E11D4855;">KESİN</span>
+              </div>
+              <div class="li-desc">YSK kararlarına karşı hiçbir yargı merciine başvurulamaz.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text"><strong class="hl">Sayıştay</strong> ve <strong class="hl">YSK</strong> yüksek mahkeme olarak sayılmasa da <strong class="hl">kararları kesindir</strong>! <strong class="hl">AYM</strong>'ye bireysel başvuruda süre kesinleşmeden itibaren <strong class="hl">30 gün</strong>dür.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">M-05</span>
+        <span class="sec-pill">657 DMK m.1–98</span>
+        <div class="titles">
+          <h1>657 DMK: İstihdam, Sınıflar, Adaylık &amp; Çekilme</h1>
+          <p>3 temel ilke, 3 istihdam şekli, 12 hizmet sınıfı, adaylık (1–2 yıl) ve yeniden atanma</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">5 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • MEVZUAT</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">K-L-S</strong> (3 Temel İlke: <strong class="hl">K</strong>ariyer • <strong class="hl">L</strong>iyakat • <strong class="hl">S</strong>ınıflandırma)  |  <strong class="hl">Çekilme Bekleme:</strong> Usullü <strong class="hl">6 ay</strong> • Usulsüz <strong class="hl">1 yıl</strong> • Devir-teslimsiz <strong class="hl">3 yıl</strong> • Olağanüstü <strong class="hl">Asla!</strong></span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Aynı yerdeki göreve <strong class="hl">ertesi iş günü</strong>, başka yerdeki göreve <strong class="hl">15 gün</strong> içinde başlamazsan ataman iptal olur; istifa ederken haber verirsen <strong class="hl">6 ay</strong>, bırakıp gidersen <strong class="hl">1 yıl</strong>, zimmet devretmezsen <strong class="hl">3 yıl</strong> beklersin.</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g4">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Temel İlkeler &amp; İstihdam</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>3 Temel İlke</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">K-L-S</span>
+              </div>
+              <div class="li-desc">Sınıflandırma, Kariyer, Liyakat.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>3 İstihdam Şekli</strong>
+                
+              </div>
+              <div class="li-desc">Memur (4/A) • Sözleşmeli (4/B) • İşçiler (4/D). (4/C mülga!)</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>12 Hizmet Sınıfı</strong>
+                
+              </div>
+              <div class="li-desc">GİH, THS, SHS, EÖHS, AH, EHS, JHS, SGHS, DH, YH, MİAH, MİT.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Ödevler &amp; Yasaklar</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Mal Bildirimi</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">0 ve 5</span>
+              </div>
+              <div class="li-desc">Sonu 0 ve 5 ile biten yıllarda (en geç Şubat sonu).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Toplu Eylem / Greve Katılma</strong>
+                
+              </div>
+              <div class="li-desc">Yasaktır; ticaret ve siyasi parti üyeliği yasak.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Hediye Alma &amp; Çıkar</strong>
+                
+              </div>
+              <div class="li-desc">Göreviyle ilgili hediye alma ve menfaat sağlama yasak.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>Adaylık &amp; Göreve Başlama</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Adaylık Süresi</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">1 – 2 YIL</span>
+              </div>
+              <div class="li-desc">En az 1 yıl, en çok 2 yıl (bu sürede başka kuruma nakil yok).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Adaylık İlişik Kesme</strong>
+                
+              </div>
+              <div class="li-desc">3 yıl süreyle tekrar Devlet memurluğuna alınmazlar.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Göreve Başlama</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">ERTESİ / 15 GÜN</span>
+              </div>
+              <div class="li-desc">Aynı yerde ertesi iş günü; başka yerde 15 gün (mehil müddeti).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#E11D48; background:#FFFFFF;">
+    <div class="card-head" style="background:#BE123C; color:#FFFFFF;">
+      <span class="c-num">4</span>
+      <span>Çekilme &amp; Bekleme Süreleri</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#E11D4844;">
+        
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Usullü Çekilme</strong>
+                <span class="badge" style="background:#FFF1F2; color:#9F1239; border:1px solid #E11D4855;">6 AY</span>
+              </div>
+              <div class="li-desc">Yerine gelen beklenir veya 1 ay bekleyip amire haber vererek ayrılır.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Usulsüz Çekilme</strong>
+                <span class="badge" style="background:#FFF1F2; color:#9F1239; border:1px solid #E11D4855;">1 YIL</span>
+              </div>
+              <div class="li-desc">Haber vermeden ayrılma (çekilmiş sayılma: 10 gün izinsiz devamsızlık).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Devir-Teslimsiz</strong>
+                <span class="badge" style="background:#FFF1F2; color:#9F1239; border:1px solid #E11D4855;">3 YIL</span>
+              </div>
+              <div class="li-desc">Devir-teslim yükümlülüğüne uymayanlar.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Olağanüstü Hâl</strong>
+                <span class="badge" style="background:#FFF1F2; color:#9F1239; border:1px solid #E11D4855;">ASLA</span>
+              </div>
+              <div class="li-desc">OHAL/seferberlik/savaşta izinsiz çekilen bir daha alınmaz.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text"><strong class="hl">4/C Geçici Personel</strong> 657'den <strong class="hl">kaldırılmıştır (mülga)</strong>! Güncel istihdam şekilleri <strong class="hl">Memur (4/A)</strong>, <strong class="hl">Sözleşmeli Personel (4/B)</strong> ve <strong class="hl">İşçiler (4/D)</strong> olmak üzere <strong class="hl">3 tanedir</strong>.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">M-06</span>
+        <span class="sec-pill">657 DMK m.99–108</span>
+        <div class="titles">
+          <h1>657 DMK: Tüm İzin Türleri &amp; Süreleri Tek Tablo</h1>
+          <p>Yıllık, mazeret, süt, hastalık, refakat ve aylıksız izinlerin kesin süreleri</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">6 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • MEVZUAT</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">Yıllık: 20/30</strong> • <strong class="hl">Evlilik/Ölüm: 7</strong> • <strong class="hl">Babalık: 10</strong> • <strong class="hl">Analık: 8+8 (16)</strong> • <strong class="hl">Refakat: 3+3 Ay</strong> • <strong class="hl">Aylıksız: 24 Ay (Doğum)</strong></span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Çocuk doğduğunda anne <strong class="hl">8+8=16 hafta</strong> (+ çoğul gebelikte 2 hafta), baba <strong class="hl">10 gün</strong>, süt izni ilk 6 ay <strong class="hl">3 saat</strong> / ikinci 6 ay <strong class="hl">1,5 saat</strong>; isterse <strong class="hl">24 ay</strong> aylıksız izin alabilir!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g3">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Yıllık &amp; Mazeret İzinleri</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Yıllık İzin</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">20 / 30 GÜN</span>
+              </div>
+              <div class="li-desc">1–10 yıl arası 20 gün • 10 yıldan fazla 30 gün (+ gidiş-dönüş 2'şer gün).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Babalık İzni</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">10 GÜN</span>
+              </div>
+              <div class="li-desc">Eşinin doğum yapması hâlinde istek üzerine.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Evlilik &amp; Ölüm İzni</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">7 GÜN</span>
+              </div>
+              <div class="li-desc">Kendisinin/çocuğunun evlenmesi veya yakınlarının ölümü.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Amir Mazeret İzni</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">10 + 10 GÜN</span>
+              </div>
+              <div class="li-desc">10 gün verilebilir; zarurette 10 gün daha (yıllık izinden düşülür; öğretmen hariç).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Analık, Süt &amp; Engelli Çocuk İzni</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Analık İzni</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">8 + 8 HAFTA</span>
+              </div>
+              <div class="li-desc">Doğumdan önce 8 + sonra 8 hafta (çoğul gebelikte +2 hafta).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Süt İzni</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">3 / 1,5 SAAT</span>
+              </div>
+              <div class="li-desc">İlk 6 ayda günde 3 saat • İkinci 6 ayda günde 1,5 saat.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Engelli Çocuk İzni</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">10 GÜN</span>
+              </div>
+              <div class="li-desc">En az %70 engelli/süreğen hastalıklı çocuk için yılda 10 gün.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Evlat Edinme</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">8 HAFTA</span>
+              </div>
+              <div class="li-desc">3 yaşını doldurmamış çocuğu evlat edinenlere 8 hafta.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>Hastalık, Refakat &amp; Aylıksız İzin</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Ağır Hastalık (Kanser/Verem)</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">18+18 AY</span>
+              </div>
+              <div class="li-desc">18 aya kadar; iyileşmezse 1 kat uzatılır → hâlâ iyileşmezse emeklilik.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Diğer Hastalıklar</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">12+12 AY</span>
+              </div>
+              <div class="li-desc">12 aya kadar; iyileşmezse 1 kat uzatılır.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Refakat İzni</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">3 + 3 AY</span>
+              </div>
+              <div class="li-desc">Aylık/özlük hakları korunarak 3 ay (+ 1 kat uzatma).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Aylıksız İzin (Doğum)</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">24 AY</span>
+              </div>
+              <div class="li-desc">İsteğe bağlı 5 yıl hizmet sonrası toplam 1 yıl (en çok 2 defada).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">Mazeret izinleri: <strong class="hl">Babalık 10 gün</strong>, <strong class="hl">Evlilik 7 gün</strong>, <strong class="hl">Ölüm 7 gün</strong> (karıştırılır!). Refakat izni <strong class="hl">3 ay</strong> + gerekirse <strong class="hl">1 kat (3 ay daha) = en çok 6 ay</strong>dır.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">M-07</span>
+        <span class="sec-pill">657 DMK m.124–145</span>
+        <div class="titles">
+          <h1>657 DMK: 5 Disiplin Cezası, Zamanaşımı &amp; Uzaklaştırma</h1>
+          <p>Uyarma → Kınama → Aylıktan Kesme → Kademe Durdurma → İhraç merdiveni</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">7 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • MEVZUAT</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">U-K-A-K-İ</strong> (5 Ceza)  |  <strong class="hl">Silinme: 5 – 5 – 10 – 10 – Silinmez!</strong>  |  <strong class="hl">Savunma: En az 7 gün • İtiraz: 7 gün • Soruşturma Başlama: 1 ay (ihraçta 6 ay)</strong></span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Hafif iki ceza (<strong class="hl">Uyarma/Kınama</strong>) <strong class="hl">5 yılda</strong>, orta iki ceza (<strong class="hl">Aylıktan Kesme/Kademe</strong>) <strong class="hl">10 yılda</strong> özlükten silinir; <strong class="hl">Memurluktan Çıkarma</strong> ise hiç silinmez! Karardan önce en az <strong class="hl">7 gün savunma</strong> şarttır.</span></div>
+    </div>
+    <div class="canvas">
+      <div class="flow-5" style="margin-bottom:10px;">
+        <div class="mini-card" style="border-top:4px solid #059669; background:#FFF;"><div class="mc-title" style="color:#065F46;">1. Uyarma</div><div class="mc-badge" style="background:#ECFDF5; color:#065F46;">5 Yılda Silinir</div><div class="mc-desc"><strong>Yetkili:</strong> Disiplin Amiri</div></div><div class="mini-card" style="border-top:4px solid #0D9488; background:#FFF;"><div class="mc-title" style="color:#115E59;">2. Kınama</div><div class="mc-badge" style="background:#F0FDFA; color:#115E59;">5 Yılda Silinir</div><div class="mc-desc"><strong>Yetkili:</strong> Disiplin Amiri</div></div><div class="mini-card" style="border-top:4px solid #C9A227; background:#FFF;"><div class="mc-title" style="color:#7D610C;">3. Aylıktan Kesme</div><div class="mc-badge" style="background:#FDF8E8; color:#7D610C;">10 Yılda • 1/30–1/8</div><div class="mc-desc"><strong>Yetkili:</strong> Disiplin Amiri</div></div><div class="mini-card" style="border-top:4px solid #4F46E5; background:#FFF;"><div class="mc-title" style="color:#3730A3;">4. Kademe Durdurma</div><div class="mc-badge" style="background:#EEF2FF; color:#3730A3;">10 Yılda • 1–3 Yıl</div><div class="mc-desc"><strong>Yetkili:</strong> Disiplin Kurulu + Atamaya Yetkili</div></div><div class="mini-card" style="border-top:4px solid #E11D48; background:#FFF;"><div class="mc-title" style="color:#9F1239;">5. İhraç (Çıkarma)</div><div class="mc-badge" style="background:#FFF1F2; color:#9F1239;">ASLA Silinmez</div><div class="mc-desc"><strong>Yetkili:</strong> Yüksek Disiplin Kurulu</div></div>
+      </div>
+      <div class="grid g2">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Süreler, Savunma &amp; Zamanaşımı</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Soruşturmaya Başlama</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">1 AY / 6 AY</span>
+              </div>
+              <div class="li-desc">Fiilin öğrenilmesinden itibaren 1 ay (ihraçta 6 ay).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Ceza Verme Zamanaşımı</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">2 YIL</span>
+              </div>
+              <div class="li-desc">Fiilin işlendiği tarihten itibaren 2 yıl içinde ceza verilmezse düşer.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Savunma &amp; İtiraz</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">7 GÜN</span>
+              </div>
+              <div class="li-desc">Savunma süresi en az 7 gün; itiraz süresi tebliğden 7 gün (30 günde karar).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#E11D48; background:#FFFFFF;">
+    <div class="card-head" style="background:#BE123C; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Görevden Uzaklaştırma (m.137–145)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#E11D4844;">
+        
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Hukuki Niteliği</strong>
+                <span class="badge" style="background:#FFF1F2; color:#9F1239; border:1px solid #E11D4855;">TEDBİR</span>
+              </div>
+              <div class="li-desc">Ceza değil, kamu hizmetinin gerektirdiği ihtiyati tedbirdir.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Süre &amp; Maaş</strong>
+                <span class="badge" style="background:#FFF1F2; color:#9F1239; border:1px solid #E11D4855;">3 AY / 2/3</span>
+              </div>
+              <div class="li-desc">Disiplin soruşturmasında en fazla 3 ay; aylığın 2/3'ü ödenir.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İade Hâli</strong>
+                
+              </div>
+              <div class="li-desc">Aklanma/soruşturma düşerse kesilen 1/3 maaş geri ödenir.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">Sınavda en sık çıkan detay: <strong class="hl">Görevden uzaklaştırma</strong> bir <strong class="hl">disiplin cezası değil</strong>, ihtiyati tedbirdir! Süresi disiplin soruşturmasında en çok <strong class="hl">3 ay</strong> (maaşının <strong class="hl">2/3'ü</strong> ödenir).</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">M-08</span>
+        <span class="sec-pill">222 Sayılı Kanun m.1–84</span>
+        <div class="titles">
+          <h1>222 Sayılı İlköğretim ve Eğitim Kanunu</h1>
+          <p>Mecburi öğrenim çağı (6–14), kayıt-devam, idari para cezaları, 100 m kuralı ve %70/%30 ödenek</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">8 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • MEVZUAT</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">m.77 Ödenek = %70 Yapım / %30 Küçük Onarım</strong>  |  <strong class="hl">Cezalar: 15 TL/gün (Devamsızlık) • 500 TL (Göndermeme) • 100 TL (İzinsiz)</strong>  |  <strong class="hl">100 m Yasağı</strong></span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Çocuk <strong class="hl">72 ayını</strong> 31 Aralık'ta bitirince okula başlar. <strong class="hl">100 m</strong> yakınında meyhane açılamaz. Okula ayrılan özel fasıl ödeneğinin <strong class="hl">%70'i büyük yapıma</strong>, <strong class="hl">%30'u küçük onarım ve genel giderlere</strong> gider.</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g4">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Çağ &amp; Kurum Türleri</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Mecburi Çağ</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">6–14 YAŞ</span>
+              </div>
+              <div class="li-desc">Kayıt yılı 31 Aralık'ta 72 ayını dolduranlar (14 bitirilen yıl sonu).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Mecburi Kurumlar</strong>
+                
+              </div>
+              <div class="li-desc">Gündüzlü, pansiyonlu, YİBO, gezici okullar, yetiştirici sınıflar.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İsteğe Bağlı</strong>
+                
+              </div>
+              <div class="li-desc">Okul öncesi eğitim kurumları ve tamamlayıcı sınıflar.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Kayıt &amp; Devam (m.46–59)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Ders Yılı &amp; Tatil</strong>
+                
+              </div>
+              <div class="li-desc">Ders yılı en az 180 iş günü; öğretmen izni yaz tatilinde.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Veliye İzin</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">15 GÜN</span>
+              </div>
+              <div class="li-desc">Zorunlu hâlde yılda 15 günü geçmeyen izin verilebilir.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İlköğretim Haftası</strong>
+                
+              </div>
+              <div class="li-desc">Eylül ayının 3. haftası kutlanır; okul mevcudu en fazla 40 öğrenci.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#E11D48; background:#FFFFFF;">
+    <div class="card-head" style="background:#BE123C; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>İdari Para Cezaları</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#E11D4844;">
+        
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Her Devamsız Gün</strong>
+                <span class="badge" style="background:#FFF1F2; color:#9F1239; border:1px solid #E11D4855;">15 TL</span>
+              </div>
+              <div class="li-desc">Bildirime rağmen göndermeyene her gün için 15 TL.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Hâlâ Göndermeme</strong>
+                <span class="badge" style="background:#FFF1F2; color:#9F1239; border:1px solid #E11D4855;">500 TL</span>
+              </div>
+              <div class="li-desc">Cezaya rağmen göndermeyen veya sebep bildirmeyen veliye.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Bilgi Vermeme</strong>
+                <span class="badge" style="background:#FFF1F2; color:#9F1239; border:1px solid #E11D4855;">100 TL</span>
+              </div>
+              <div class="li-desc">Okula geç kayıt / bilgi vermeyen veliye 100 TL; çalıştıranlara 400–1000 TL.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">4</span>
+      <span>Arsa &amp; Ödenek (m.60–83)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>100 Metre Kuralı</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">100 m</span>
+              </div>
+              <div class="li-desc">Meyhane, kahvehane, elektronik oyun yeri vb. en az 100 m uzakta.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Uygulama &amp; Gelir</strong>
+                
+              </div>
+              <div class="li-desc">Uygulama bahçesi 2–10 dekar • Gelir arazisi en çok 50 dekar.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>m.77 Dağılımı</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">%70 / %30</span>
+              </div>
+              <div class="li-desc">%70 yapım-donatım-istimlak • %30 küçük onarım ve genel gider.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text"><strong class="hl">%70 / %30 oranını ters çevirmeyin!</strong> %70 → m.78(a) yapım, tadil, esaslı onarım, donatım, istimlak; %30 → m.78(b) küçük onarım ve genel giderlerdir.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">M-09</span>
+        <span class="sec-pill">1739 Sayılı Kanun m.1–58</span>
+        <div class="titles">
+          <h1>1739 Sayılı Millî Eğitim Temel Kanunu (14 İlke &amp; Kademeler)</h1>
+          <p>Türk Millî Eğitiminin 14 temel ilkesi, örgün/yaygın eğitim yapısı ve güncel m.50/A – m.58</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">9 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • MEVZUAT</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">G-F-Y-E-S-F-B-K-H-A-D-B-P-O</strong> → Öne Çıkan: <strong class="hl">Genellik &amp; Eşitlik (m.4)</strong> • <strong class="hl">Yöneltme (m.6)</strong> • <strong class="hl">Laiklik (m.12)</strong> • <strong class="hl">Karma Eğitim (m.15)</strong></span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Örgün eğitim 4 basamaklı bir merdivendir: <strong class="hl">Okul Öncesi → İlköğretim → Ortaöğretim → Yükseköğretim</strong>. Yaygın eğitim (Halk Eğitimi, çıraklık) ise bu merdivenin yanında/dışında ömür boyu sürer.</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g2">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">14</span>
+      <span>Türk Millî Eğitiminin 14 Temel İlkesi (m.4–17)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>m.4–7</strong>
+                
+              </div>
+              <div class="li-desc">Genellik ve Eşitlik • Ferdin ve Toplumun İhtiyaçları • Yöneltme • Eğitim Hakkı.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>m.8–11</strong>
+                
+              </div>
+              <div class="li-desc">Fırsat ve İmkân Eşitliği • Süreklilik • Atatürk İnkılap ve İlkeleri/Milliyetçiliği • Demokrasi Eğitimi.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>m.12–14</strong>
+                
+              </div>
+              <div class="li-desc">Laiklik • Bilimsellik • Planlılık.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>m.15–17</strong>
+                
+              </div>
+              <div class="li-desc">Karma Eğitim • Okul ile Ailenin İş Birliği • Her Yerde Eğitim.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Örgün vs. Yaygın + Güncel Maddeler</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>4 Örgün Kademe</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">m.18–39</span>
+              </div>
+              <div class="li-desc">Okul Öncesi (isteğe bağlı) • İlköğretim (mecburi) • Ortaöğretim • Yükseköğretim.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Yaygın Eğitim</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">m.40–42</span>
+              </div>
+              <div class="li-desc">Örgün eğitim yanında veya dışında (Halk Eğitimi Merkezi vb.).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Öğretmen İzinleri</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">m.50/A</span>
+              </div>
+              <div class="li-desc">2 hafta+ kesinti/rehberlik görevinde izin kısaltılabilir; en az 1 ay.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Diğer Bakanlık Okulları</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">m.58</span>
+              </div>
+              <div class="li-desc">MEB gözetim-denetiminde; uygun olmayanların denkliğini MEB iptal eder.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">1739'da <strong class="hl">m.43 ve m.45 (öğretmen nitelikleri) 7354 sayılı Kanunla MÜLGA</strong>dır! Öğretmen izinleri <strong class="hl">m.50/A</strong>'da, diğer bakanlık okullarının <strong class="hl">denkliğini iptal</strong> yetkisi <strong class="hl">m.58</strong>'dedir.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">M-10</span>
+        <span class="sec-pill">3071 Sayılı Kanun m.1–8</span>
+        <div class="titles">
+          <h1>3071 Dilekçe Hakkı Kanunu (Şartlar &amp; 30 vs. 60 Gün)</h1>
+          <p>Zorunlu unsurlar, incelenemeyecek dilekçeler, idari makamlar (30 gün) ve TBMM (60 gün)</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">10 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • MEVZUAT</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">İdare = 30 GÜN</strong> • <strong class="hl">TBMM Dilekçe Komisyonu = 60 GÜN</strong>  |  <strong class="hl">3 Zorunlu Unsur: Ad-Soyad + İmza + İş/İkametgâh Adresi</strong></span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Veli okula imzasız ve adressiz şikâyet bırakırsa incelenmez (<strong class="hl">m.6</strong>). Eksiksiz dilekçe yanlış makama geldiyse yetkili makama gönderilir ve <strong class="hl">en geç 30 gün</strong> içinde gerekçeli cevap verilir!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="flow-3" style="margin-bottom:10px;">
+        <div class="flow-step" style="background:#EEF3F9; border-color:#1E3A5F;"><strong>1. ZORUNLU ŞARTLAR (m.4)</strong><span>Ad-soyad • İmza • İş/ikametgâh adresi</span></div>
+        <div class="flow-arrow">➜</div>
+        <div class="flow-step" style="background:#FDF8E8; border-color:#C9A227;"><strong>2. İDARİ MAKAM (m.7)</strong><span>En geç 30 gün içinde gerekçeli cevap</span></div>
+        <div class="flow-arrow">➜</div>
+        <div class="flow-step" style="background:#ECFDF5; border-color:#059669;"><strong>3. TBMM KOMİSYONU (m.8)</strong><span>60 günde karar • Kurumlar 30 günde bilgi verir</span></div>
+      </div>
+      <div class="grid g2">
+        
+  <div class="card" style="border-color:#E11D48; background:#FFFFFF;">
+    <div class="card-head" style="background:#BE123C; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>İncelenemeyecek Dilekçeler (m.6)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#E11D4844;">
+        
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Konusuz / Soyut</strong>
+                
+              </div>
+              <div class="li-desc">Belli bir konuyu ihtiva etmeyen dilekçeler.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Yargı Görevi</strong>
+                
+              </div>
+              <div class="li-desc">Yargı mercilerinin görevine giren konular.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Eksik Unsur</strong>
+                
+              </div>
+              <div class="li-desc">m.4'teki şartlardan (ad-soyad, imza, adres) herhangi birini taşımayanlar.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#4F46E5; background:#FFFFFF;">
+    <div class="card-head" style="background:#4338CA; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Yabancılar &amp; Yanlış Makam (m.3, m.5)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#4F46E544;">
+        
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Yabancı Uyruklular</strong>
+                <span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #4F46E555;">2 ŞART</span>
+              </div>
+              <div class="li-desc">Türkiye'de ikamet + <strong class="hl">Karşılıklılık (mütekabiliyet)</strong> + <strong class="hl">Türkçe</strong> yazılması.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Yanlış Makama Başvuru</strong>
+                
+              </div>
+              <div class="li-desc">İdari makam dilekçeyi derhâl yetkili makama gönderir ve dilekçe sahibine bildirir.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">4982 <strong class="hl">Bilgi Edinme</strong> süresi <strong class="hl">15 iş günü</strong> (başka kurumda 30 iş günü); 3071 <strong class="hl">Dilekçe Hakkı</strong> süresi ise <strong class="hl">30 gün</strong> (TBMM'de <strong class="hl">60 gün</strong>)dür!</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">M-11</span>
+        <span class="sec-pill">4483 Sayılı Kanun m.1–16</span>
+        <div class="titles">
+          <h1>4483 Memurların Yargılanması (İzin Mercileri &amp; Süreler)</h1>
+          <p>Görev sebebiyle işlenen suçlarda ön inceleme, 30+15 gün karar ve 10 gün itiraz zinciri</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">11 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • MEVZUAT</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">30 + 15 = 45 GÜN</strong> (Karar Süresi)  •  <strong class="hl">10 GÜN</strong> (İtiraz Süresi)  •  <strong class="hl">3 AY</strong> (Danıştay/BİM Kesin Karar)</span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">İlçedeki okul müdürü görevinden dolayı suçlanırsa <strong class="hl">Kaymakam</strong> izin verir (en çok <strong class="hl">30+15 gün</strong>); karara <strong class="hl">10 gün</strong> içinde <strong class="hl">Bölge İdare Mahkemesi</strong>'ne itiraz edilir, <strong class="hl">3 ayda</strong> kesin karar çıkar!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="flow-4" style="margin-bottom:10px;">
+        <div class="flow-step" style="background:#EEF3F9; border-color:#1E3A5F;"><strong>1. İHBAR / ŞİKÂYET</strong><span>Savcı sadece kaybolacak delilleri toplar</span></div>
+        <div class="flow-arrow">➜</div>
+        <div class="flow-step" style="background:#FDF8E8; border-color:#C9A227;"><strong>2. ÖN İNCELEME</strong><span>Yetkili merci karar: 30 gün (+15 gün)</span></div>
+        <div class="flow-arrow">➜</div>
+        <div class="flow-step" style="background:#FFF1F2; border-color:#BE123C;"><strong>3. İTİRAZ (10 GÜN)</strong><span>Bölge İdare Mah. / Danıştay 2. Daire</span></div>
+        <div class="flow-arrow">➜</div>
+        <div class="flow-step" style="background:#ECFDF5; border-color:#059669;"><strong>4. KESİN KARAR</strong><span>En geç 3 ayda kesin (dava/soruşturma)</span></div>
+      </div>
+      <div class="grid g2">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Soruşturma İzni Vermeye Yetkili Merciler (m.3)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İlçe Memurları</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">KAYMAKAM</span>
+              </div>
+              <div class="li-desc">İlçede görevli memur ve kamu görevlileri (okul müdürü/öğretmen dâhil).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İl &amp; Merkez İlçe</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">VALİ</span>
+              </div>
+              <div class="li-desc">İlde ve merkez ilçede görevli memur ve diğer kamu görevlileri.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Büyükşehir / Belediye</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">İÇİŞLERİ BAK.</span>
+              </div>
+              <div class="li-desc">Büyükşehir, il ve ilçe belediye başkanları ve meclis üyeleri.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>CB / Bakanlık Merkez</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">CB / BAKAN</span>
+              </div>
+              <div class="li-desc">Cumhurbaşkanına bağlı üst düzey ve bakanlık merkez görevlileri.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>İtiraz Mercileri &amp; Ast-Üst (m.9–10)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Üst Düzey Kararlar</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">DANIŞTAY 2.</span>
+              </div>
+              <div class="li-desc">CB, TBMM Başkanı, Bakan, İçişleri Bakanı izin kararlarına itiraz.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Vali / Kaymakam Kararı</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">BİM</span>
+              </div>
+              <div class="li-desc">İl/ilçe kararlarına yargı çevresindeki Bölge İdare Mahkemesi bakar.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Ast-Üst Birlikte Suç</strong>
+                
+              </div>
+              <div class="li-desc">İzin yetkisi üstün bağlı olduğu mercie aittir.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text"><strong class="hl">Ağır cezayı gerektiren suçüstü hâli</strong> ve <strong class="hl">4483 dışı özel kanun suçları</strong> (ör. 3628 sayılı Mal Bildirimi/Rüşvet) 4483'e <strong class="hl">tabi DEĞİLDİR</strong>, savcı doğrudan soruşturur!</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">M-12</span>
+        <span class="sec-pill">4688 Sayılı Kanun m.1–42</span>
+        <div class="titles">
+          <h1>4688 Sendikalar ve Toplu Sözleşme Kanunu</h1>
+          <p>11 hizmet kolu, şube açma (400 üye), üyelik güvenceleri ve Hakem Kurulu</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">12 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • MEVZUAT</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">11 Hizmet Kolu</strong> • <strong class="hl">Şube: 400 Üye</strong> • <strong class="hl">Çekilme: 30 Gün</strong> • <strong class="hl">Üye Tespiti: 15 Mayıs</strong> • <strong class="hl">Görüşme: Ağustos İlk İş Günü</strong> • <strong class="hl">Hakem: 11 Üye / 5 Gün</strong></span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Sendikalar <strong class="hl">15 Mayıs</strong>'ta üye sayılarını sayar; <strong class="hl">Ağustos'un ilk iş günü</strong> masaya oturur; uzlaşmazlarsa <strong class="hl">11 üyeli Kamu Görevlileri Hakem Kurulu</strong> <strong class="hl">5 gün</strong> içinde <strong class="hl">kesin</strong> karar verir!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g4">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Kuruluş &amp; Hizmet Kolu</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>11 Hizmet Kolu</strong>
+                
+              </div>
+              <div class="li-desc">Eğitim, öğretim ve bilim hizmetleri 1 numaralı hizmet koludur.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Konfederasyon</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">5 SENDİKA</span>
+              </div>
+              <div class="li-desc">En az 5 değişik hizmet kolundaki sendika bir araya gelerek kurar.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Şube Açma</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">400 ÜYE</span>
+              </div>
+              <div class="li-desc">Şube kurulabilmesi için en az 400 üye gerekir.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#E11D48; background:#FFFFFF;">
+    <div class="card-head" style="background:#BE123C; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Üye Olamayacaklar (m.15)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#E11D4844;">
+        
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Yönetici &amp; Denetim</strong>
+                
+              </div>
+              <div class="li-desc">Bakan yrd., genel müdür, daire başkanı, teftiş/denetim elemanları.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Güvenlik &amp; Yargı</strong>
+                
+              </div>
+              <div class="li-desc">TSK, emniyet, jandarma, hâkim-savcılar, MİT, ceza infaz.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#E11D48;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Çekilme Süresi</strong>
+                <span class="badge" style="background:#FFF1F2; color:#9F1239; border:1px solid #E11D4855;">30 GÜN</span>
+              </div>
+              <div class="li-desc">Başvurudan 30 gün sonra geçerli olur (yeni üyeliğe eski sona erince).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>Temsilci &amp; Kurul (m.21–23)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kurum İdari Kurulu</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">NİSAN–EKİM</span>
+              </div>
+              <div class="li-desc">Yılda 2 kez (Nisan ve Ekim aylarında) toplanır.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İşyeri Temsilcisi</strong>
+                
+              </div>
+              <div class="li-desc">Yetkili sendikaca atanır; haftalık 4 saat izinli sayılır.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Gelir &amp; Yasak</strong>
+                
+              </div>
+              <div class="li-desc">Siyasi parti faaliyeti, ticaret ve grev yasaktır.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">4</span>
+      <span>Toplu Sözleşme &amp; Hakem</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Süre &amp; Tarih</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">2 YIL</span>
+              </div>
+              <div class="li-desc">15 Mayıs üye tespiti → Ağustos ilk iş günü görüşme başlar.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Hakem Kurulu</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">11 ÜYE</span>
+              </div>
+              <div class="li-desc">Uzlaşmazlıkta 3 iş gününde başvuru → 5 günde KESİN karar.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kapsam</strong>
+                
+              </div>
+              <div class="li-desc">Mali ve sosyal haklar (aylık, ek ders, tazminat, ikramiye).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">4688'de sendikalara <strong class="hl">grev hakkı YOKTUR</strong>! Ayrıca <strong class="hl">okul müdürleri</strong> dâhil 100'den fazla personeli olan kurumların en üst amirleri ve <strong class="hl">müfettişler</strong> üye olamaz.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">M-13</span>
+        <span class="sec-pill">5018 Sayılı Kanun m.1–74</span>
+        <div class="titles">
+          <h1>5018 Kamu Malî Yönetimi: Bütçe &amp; Görevler Ayrılığı</h1>
+          <p>4 cetvel, bütçe takvimi, Harcama Yetkilisi–Gerçekleştirme–Muhasebe üçgeni ve kamu zararı</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">13 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • MEVZUAT</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">3 KİŞİLİK AYRILIK: Harcama (Müdür) • Gerçekleştirme (Müdür Yrd.) • Muhasebe (Sayman)</strong>  |  <strong class="hl">Kamu Zararı Zamanaşımı: 10 YIL</strong></span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Okulda alım emrini <strong class="hl">Harcama Yetkilisi (Müdür)</strong> verir, faturayı ve muayeneyi <strong class="hl">Gerçekleştirme Görevlisi</strong> düzenler, ödemeyi <strong class="hl">Muhasebe Yetkilisi</strong> yapar — <strong class="hl">Harcama ile Muhasebe aynı kişide birleşemez!</strong></span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g3">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Görevler Ayrılığı Üçgeni</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Harcama Yetkilisi</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">TALİMAT</span>
+              </div>
+              <div class="li-desc">Bütçeyle ödenek tahsis edilen her birimin en üst yöneticisi (Okul/İlçe Müdürü).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Gerçekleştirme Görevlisi</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">BELGE</span>
+              </div>
+              <div class="li-desc">İşin yaptırılması, mal/hizmet teslimi ve ödeme emri belgesini düzenleme.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Muhasebe Yetkilisi</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">ÖDEME</span>
+              </div>
+              <div class="li-desc">Gelir tahsili, ödeme, kayıt ve raporlama (sertifikalı görevli).</div>
+            </div>
+          </li>
+      </ul>
+      <div class="card-note" style="background:#EEF3F9; color:#1E3A5F; border-left:3px solid #1E3A5F;">Harcama yetkilisi ile muhasebe yetkilisi görevi aynı kişide birleşemez!</div>
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>4 Cetvel &amp; Bütçe Takvimi</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>I – IV Sayılı Cetveller</strong>
+                
+              </div>
+              <div class="li-desc">I Genel (MEB) • II Özel (Ünv.) • III Düzenleyici (RTÜK) • IV Sosyal Güv.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>TBMM'ye Sunuş</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">75 GÜN ÖNCE</span>
+              </div>
+              <div class="li-desc">Mali yılbaşından 75 gün önce (17 Ekim) sunulur.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kesin Hesap</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">6 AY</span>
+              </div>
+              <div class="li-desc">Mali yıl sonundan itibaren 6 ay içinde (Haziran sonu) sunulur.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>Denetim &amp; Kamu Zararı</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İç Kontrol / İç Denetim</strong>
+                
+              </div>
+              <div class="li-desc">Üst yöneticiye bağlı iç denetçiler; ön mali kontrol ise mali hizmetler biriminde.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Dış Denetim</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">SAYIŞTAY</span>
+              </div>
+              <div class="li-desc">TBMM adına düzenlilik ve performans denetimi.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kamu Zararı</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">10 YIL</span>
+              </div>
+              <div class="li-desc">Tespit edildiği mali yılı izleyen yılın başından itibaren 10 yılda zamanaşımı.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">Merkezî Yönetim Bütçe Kanunu teklifi, mali yılbaşından en az <strong class="hl">75 gün önce</strong> (en geç <strong class="hl">17 Ekim</strong>) TBMM'ye sunulur; <strong class="hl">Sayıştay</strong> dış denetim, <strong class="hl">İç Denetçi</strong> iç denetim yapar.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">M-14</span>
+        <span class="sec-pill">5442 Sayılı Kanun m.1–66</span>
+        <div class="titles">
+          <h1>5442 İl İdaresi Kanunu (Vali vs. Kaymakam)</h1>
+          <p>Mülki idare kuruluş usulleri, yetki genişliği, genel emir ve İl/İlçe İdare Kurulları</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">14 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • MEVZUAT</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">Yetki Genişliği + Genel Emir = SADECE VALİ!</strong>  |  <strong class="hl">İl/İlçe Kurma = KANUN</strong> • <strong class="hl">Ad Değiştirme = CB / Bakan</strong></span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Devletin ildeki temsilcisi ve idari yürütme vasıtası <strong class="hl">Vali</strong> (*yetki genişliği var*); ilçedeki idari yürütme vasıtası <strong class="hl">Kaymakam</strong> (*yetki genişliği yok, genel emir çıkaramaz!*).</span></div>
+    </div>
+    <div class="canvas">
+      <div class="grid g2">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>VALİ (İl İdaresi — Yetki Genişliği Var)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Hukuki Durumu</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">TEMSİLCİ</span>
+              </div>
+              <div class="li-desc">İlde <strong class="hl">Cumhurbaşkanının temsilcisi</strong> ve idari yürütme vasıtası.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Atama &amp; Yetki</strong>
+                
+              </div>
+              <div class="li-desc">Cumhurbaşkanı kararıyla atanır; <strong class="hl">yetki genişliği</strong> ilkesinden yararlanır.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Genel Emir</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">VAR</span>
+              </div>
+              <div class="li-desc">Kamu düzeni ve güvenliği için genel emir çıkarabilir; m.66 uyarınca idari ceza.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İstisnalar</strong>
+                
+              </div>
+              <div class="li-desc">Hâkim-savcılar, adli ve askerî birlikler emrinde değildir.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>KAYMAKAM (İlçe İdaresi — Yetki Genişliği Yok)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Hukuki Durumu</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">YÜRÜTME</span>
+              </div>
+              <div class="li-desc">İlçede <strong class="hl">Cumhurbaşkanının idari yürütme vasıtası</strong> (temsilcisi DEĞİL!).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Atama &amp; Yetki</strong>
+                
+              </div>
+              <div class="li-desc">Cumhurbaşkanı onayıyla atanır; <strong class="hl">yetki genişliği YOKTUR</strong>.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Genel Emir</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">YOK</span>
+              </div>
+              <div class="li-desc">Genel emir çıkaramaz; kanun ve yönetmeliklerin ilanı ve uygulanmasını sağlar.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İş Bölümü</strong>
+                
+              </div>
+              <div class="li-desc">Okul müdürü ve ilçe memurlarının hiyerarşik amiridir (adli/askeri hariç).</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+      <div class="bottom-strip" style="margin-top:10px; background:#FDF8E8; border-color:#C9A22788;">
+        <div class="strip-item"><strong>Mülki İdare Kuruluş:</strong> İl/İlçe kurma-kaldırma: <strong>Kanun</strong> • İlçenin başka ile bağlanması: <strong>Kanun</strong> • Köy kurma / yer-ad değiştirme: <strong>İçişleri Bakanlığı Onayı</strong> • Bucak (mülga yapı).</div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text"><strong class="hl">İl ve ilçe kurma/kaldırma/merkez değiştirme → KANUN</strong> ile; <strong class="hl">Köy kurma/ad değiştirme → İçişleri Bakanlığı</strong> onayı ile yapılır! <strong class="hl">Adli ve askerî teşkilat</strong> Vali/Kaymakam emrinde <strong class="hl">DEĞİLDİR</strong>.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">M-15</span>
+        <span class="sec-pill">1 Sayılı CBK m.301–331</span>
+        <div class="titles">
+          <h1>1 Sayılı CBK: MEB Teşkilatı &amp; Talim ve Terbiye Kurulu</h1>
+          <p>Merkez-taşra-yurt dışı teşkilat, hizmet birimleri, TTKB (m.319) ve Teftiş Kurulu (m.320)</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">15 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • MEVZUAT</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">TTKB = m.319 (1 Başkan + 10 Üye, 4 Yıl)</strong> • <strong class="hl">Teftiş = m.320</strong> • <strong class="hl">Taşra = m.327</strong> • <strong class="hl">7528: ÖYGM → Millî Eğitim Akademisi!</strong></span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Öğretim programlarını ve ders kitaplarını <strong class="hl">Talim ve Terbiye Kurulu (m.319)</strong> inceler; sınavları <strong class="hl">ÖDSGM</strong>, dijital/EBA projelerini <strong class="hl">YEĞİTEK</strong>, teftişi <strong class="hl">Teftiş Kurulu (m.320)</strong> yürütür!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="hub-wrap"><div class="hub"><div class="hub-title">MİLLÎ EĞİTİM BAKANLIĞI (1 SAYILI CBK m.301–331)</div><div class="hub-sub">Bakan • Bakan Yardımcıları • Merkez Teşkilatı • Taşra Teşkilatı (m.327) • Yurt Dışı Teşkilatı (m.328)</div></div></div>
+      <svg class="conn-svg" viewBox="0 0 1000 32" preserveAspectRatio="none"><circle cx="500" cy="4" r="4.2" fill="#C9A227"/><path d="M 500 2 C 500 18, 166.66666666666666 14, 166.66666666666666 30" fill="none" stroke="#1E3A5F" stroke-width="2.5" /><circle cx="166.66666666666666" cy="29" r="3.8" fill="#1E3A5F" /><path d="M 500 2 C 500 18, 500 14, 500 30" fill="none" stroke="#C9A227" stroke-width="2.5" /><circle cx="500" cy="29" r="3.8" fill="#C9A227" /><path d="M 500 2 C 500 18, 833.3333333333334 14, 833.3333333333334 30" fill="none" stroke="#059669" stroke-width="2.5" /><circle cx="833.3333333333334" cy="29" r="3.8" fill="#059669" /></svg>
+      <div class="grid g3">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Eğitim Genel Müdürlükleri</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Temel / Ortaöğretim</strong>
+                
+              </div>
+              <div class="li-desc">Okul öncesi-ilköğretim-ortaokul (Temel) • Lise (Ortaöğretim).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Mesleki &amp; Din Öğr.</strong>
+                
+              </div>
+              <div class="li-desc">MTEM (mesleki-teknik) • DÖGM (imam hatip ve din kültürü).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Özel Eğt. / HBÖ / ÖÖK</strong>
+                
+              </div>
+              <div class="li-desc">Özel Eğitim ve Rehberlik • Hayat Boyu Öğrenme • Özel Öğretim Kurumları.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Destek, Teknoloji &amp; Sınav</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>YEĞİTEK / ÖDSGM</strong>
+                
+              </div>
+              <div class="li-desc">Eğitim teknolojileri ve EBA (YEĞİTEK) • Merkezî sınavlar (ÖDSGM).</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Personel / Hukuk / SGB</strong>
+                
+              </div>
+              <div class="li-desc">Personel GM (atama-özlük) • Hukuk Hiz. • Strateji Geliştirme.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İnşaat / Bilgi İşlem</strong>
+                
+              </div>
+              <div class="li-desc">Daire başkanlıkları genel müdürlüğe dönüştürülmüştür.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>Danışma &amp; Denetim Kurulları</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>TTKB (m.319)</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">1+10 / 4 YIL</span>
+              </div>
+              <div class="li-desc">Bilimsel danışma ve inceleme organı; program, kitap ve denklik.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Teftiş Kurulu (m.320)</strong>
+                
+              </div>
+              <div class="li-desc">Eğitim müfettişi/yardımcısı; rehberlik, denetim ve soruşturma.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Millî Eğitim Şûrası</strong>
+                
+              </div>
+              <div class="li-desc">En yüksek danışma kurulu; kararları tavsiye niteliğindedir.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text"><strong class="hl">Öğretmen Yetiştirme ve Geliştirme GM</strong> güncel düzenlemede (<strong class="hl">7528 sayılı Kanun</strong>) mülga olup görevleri <strong class="hl">Millî Eğitim Akademisi / Personel GM</strong>'ye devredilmiştir!</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">M-16</span>
+        <span class="sec-pill">10 Kanun Tek Bakışta Poster</span>
+        <div class="titles">
+          <h1>DEV EZBER POSTERİ: Tüm Mevzuat Süre, Oran &amp; Sayılar</h1>
+          <p>EKYS'de en çok sorulan tüm gün, ay, yıl, oran ve yeter sayılar tek sayfada</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">16 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • MEVZUAT</div>
+      </div>
+    </div>
+    <div class="memory-box">
+      <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">7–10–15–30–45–60–75</strong> Gün Merdiveni  |  <strong class="hl">6–12–18–24–36</strong> Ay Merdiveni  |  <strong class="hl">%70 / %30</strong> (222) • <strong class="hl">301 / 360 / 400</strong> (TBMM)</span></div>
+      <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Sınav günü gözünü kapatıp bu merdiveni say: <strong class="hl">7</strong> (savunma/evlilik/ölüm) → <strong class="hl">10</strong> (4483 itiraz/babalık) → <strong class="hl">15</strong> (nakil/kanun) → <strong class="hl">30</strong> (3071 idare/4688) → <strong class="hl">45</strong> (4483 karar) → <strong class="hl">60</strong> (TBMM dilekçe) → <strong class="hl">75</strong> (bütçe)!</span></div>
+    </div>
+    <div class="canvas">
+      <div class="stat-grid-4">
+        <div class="poster-card" style="border-top:4px solid #1E3A5F;"><strong style="color:#1E3A5F;">7 GÜN</strong><span>657 Savunma &amp; İtiraz • Evlilik &amp; Ölüm İzni</span></div><div class="poster-card" style="border-top:4px solid #E11D48;"><strong style="color:#9F1239;">10 GÜN</strong><span>4483 İtiraz • 657 Babalık • AYM Şekil İptal</span></div><div class="poster-card" style="border-top:4px solid #C9A227;"><strong style="color:#7D610C;">15 GÜN</strong><span>657 Nakil Mehil • CB Kanun Yayımlama • 222 İzin</span></div><div class="poster-card" style="border-top:4px solid #059669;"><strong style="color:#065F46;">30 GÜN</strong><span>3071 İdare Cevap • 4688 Çekilme • AYM Bireysel</span></div><div class="poster-card" style="border-top:4px solid #4F46E5;"><strong style="color:#3730A3;">45 GÜN</strong><span>4483 En Çok Karar (30+15) • CB Boşalma Seçimi</span></div><div class="poster-card" style="border-top:4px solid #0D9488;"><strong style="color:#115E59;">60 GÜN</strong><span>3071 TBMM Karar • AYM Esas İptal</span></div><div class="poster-card" style="border-top:4px solid #1E3A5F;"><strong style="color:#1E3A5F;">75 GÜN</strong><span>5018 Bütçe Sunuş Süresi (17 Ekim)</span></div><div class="poster-card" style="border-top:4px solid #E11D48;"><strong style="color:#9F1239;">3 AY</strong><span>4483 İtiraz Kesin Karar • 657 Uzaklaştırma • Refakat</span></div><div class="poster-card" style="border-top:4px solid #C9A227;"><strong style="color:#7D610C;">6 AY</strong><span>OHAL İlk İlan • 657 Usullü Çekilme • İhraç Başlama</span></div><div class="poster-card" style="border-top:4px solid #059669;"><strong style="color:#065F46;">1 YIL</strong><span>657 Usulsüz Çekilme • Adaylık Min • Aylıksız (5 Yıl)</span></div><div class="poster-card" style="border-top:4px solid #4F46E5;"><strong style="color:#3730A3;">5 / 10 YIL</strong><span>657 Ceza Silinme (U-K: 5 • A-K: 10) • 5018 Zarar: 10</span></div><div class="poster-card" style="border-top:4px solid #0D9488;"><strong style="color:#115E59;">%70 / %30</strong><span>222 m.77 (%70 Yapım • %30 Küçük Onarım)</span></div>
+      </div>
+    </div>
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">Sınav günü en çok şaşırılan 3 sayı: <strong class="hl">3071 = 30/60 gün</strong> (Bilgi edinme 15 iş günü) • <strong class="hl">4483 = 30+15 gün karar / 10 gün itiraz</strong> • <strong class="hl">5018 = 75 gün önce bütçe!</strong></span>
+    </div>
+  </section>
+  
+  <section class="page back-page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill" style="background:#C9A227; color:#12243B;">ÖZET</span>
+        <span class="sec-pill">Sınav Sabahı 5 Dakikalık Tekrar</span>
+        <div class="titles">
+          <h1>Tek Bakışta Mevzuat: 16 Hafıza Şifresi &amp; 5 Kritik ÖSYM Tuzağı</h1>
+          <p>10 kanun ve CBK'nın en sık karıştırılan süreleri, yetkili mercileri ve mülga madde uyarıları tek sayfada</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">18 / 18</div>
+        <div class="brand-mini">ARKA KAPAK • ÖZET KARTI</div>
+      </div>
+    </div>
+
+    <div class="back-bottom" style="margin-top:12px;">
+      <div class="back-panel" style="border-color:#1E3A5F;">
+        <div class="bp-head" style="background:#1E3A5F;">1. 16 MEVZUAT HAFIZA ŞİFRESİ TEK LİSTEDE</div>
+        <div class="cheat-grid">
+          <div class="ch-item"><span>M-01</span><strong>K-S-S (Kişi / Sosyal / Siyasi)</strong></div><div class="ch-item"><span>M-02</span><strong>151 • 200 • 301 • 360 • 400</strong></div><div class="ch-item"><span>M-03</span><strong>CBK = Sosyal hariç, Kanun üstün</strong></div><div class="ch-item"><span>M-04</span><strong>A-15 • H-13 • Y-11 • D-3/4</strong></div><div class="ch-item"><span>M-05</span><strong>K-L-S | Çekilme: 6 ay / 1 / 3 yıl</strong></div><div class="ch-item"><span>M-06</span><strong>20/30 • Babalık 10 • Evl/Ölüm 7</strong></div><div class="ch-item"><span>M-07</span><strong>U-K-A-K-İ | Silinme: 5-5-10-10-Ø</strong></div><div class="ch-item"><span>M-08</span><strong>222: 100 m • %70/%30 • 15/100/500</strong></div><div class="ch-item"><span>M-09</span><strong>1739: 14 İlke • m.50/A • m.58</strong></div><div class="ch-item"><span>M-10</span><strong>3071: İdare 30 • TBMM 60 gün</strong></div><div class="ch-item"><span>M-11</span><strong>4483: 30+15 • 10 gün • 3 ay</strong></div><div class="ch-item"><span>M-12</span><strong>4688: 11 kol • 400 üye • 15 Mayıs</strong></div><div class="ch-item"><span>M-13</span><strong>5018: 3'lü Ayrılık • 75 gün • 10 yıl</strong></div><div class="ch-item"><span>M-14</span><strong>5442: Yetki Genişliği = Sadece Vali</strong></div><div class="ch-item"><span>M-15</span><strong>CBK-1: TTKB m.319 • Teftiş m.320</strong></div><div class="ch-item"><span>M-16</span><strong>7-10-15-30-45-60-75 Gün Zinciri</strong></div>
+        </div>
+      </div>
+
+      <div class="back-panel" style="border-color:#BE123C;">
+        <div class="bp-head" style="background:#BE123C;">2. EN ÇOK KARIŞTIRILAN 5 MEVZUAT TUZAĞI</div>
+        <div class="pair-list">
+          <div class="pair-item"><strong>1. Mülga Maddeler:</strong> 657'de 4/C, 1739'da m.43/45, Anayasada Sıkıyönetim/Gensoru ve CBK-1'de ÖYGM <strong>KALDIRILMIŞTIR</strong>!</div>
+          <div class="pair-item"><strong>2. 222 m.77 (%70 / %30):</strong> %70 yapım-tadil-donatım-istimlak; %30 küçük onarım ve genel giderlerdir (ters verilmesine dikkat!).</div>
+          <div class="pair-item"><strong>3. 3071 vs. 4982 Süreleri:</strong> Dilekçe Hakkı (3071) <strong>30 / 60 gün</strong>; Bilgi Edinme (4982) <strong>15 / 30 iş günü</strong>dür.</div>
+          <div class="pair-item"><strong>4. Vali vs. Kaymakam (5442):</strong> <em>Yetki genişliği</em> ve <em>genel emir</em> yalnızca <strong>Vali</strong>dedir; ikisi de adli/askeri makama emir veremez.</div>
+          <div class="pair-item"><strong>5. 5018 Görevler Ayrılığı:</strong> <em>Harcama Yetkilisi</em> (talimat) ile <em>Muhasebe Yetkilisi</em> (ödeme) aynı kişide birleşemez!</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="trap-bar" style="background:#EEF3F9; border-color:#1E3A5F55;">
+      <span class="trap-badge" style="background:#1E3A5F; color:#F3DE9A;">★ ÇALIŞMA İPUCU</span>
+      <span class="trap-text" style="color:#1E3A5F;">Mevzuat sınavın <strong>%20'sini (16 soru)</strong> oluşturur! Bu kitapçığı <strong>Mevzuat 150 Test</strong> ile paralel tekrar edersen 16/16 çok gerçekçidir.</span>
+    </div>
+  </section>
+</body>
+</html>

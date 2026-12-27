@@ -1,0 +1,341 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-tarih",
+  "modul_adi": "Tarih (Kültür ve Medeniyet)",
+  "test_no": 28,
+  "test_adi": "Tarih — Seri 10 (İslamiyet Öncesi Türk Devletleri ve İlk Türk-İslam Devletleri Kültür-Medeniyeti)",
+  "sorular": [
+    {
+      "id": "gk-t28-s01",
+      "kazanim": "İslamiyet öncesi Türklerde ölümden sonraki yaşam ve cenaze geleneklerine ait kavramları tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "İslamiyet öncesi Türk devletlerinde ölen savaşçının hayattayken öldürdüğü düşman sayısı kadar mezarının (kurganın) başına dikilen, öteki dünyada kendisine hizmet edeceğine inanılan taş heykellere ne ad verilirdi?",
+      "siklar": {
+        "A": "Ölen kişinin ardından yakılan ağıt anlamındaki sagu",
+        "B": "Cenaze sonrasında düzenlenen tören anlamındaki yuğ",
+        "C": "Mezar başına dikilen taş heykel anlamındaki balbal",
+        "D": "Devlet işlerinin görüşüldüğü meclis anlamındaki toy",
+        "E": "Kötü ruhları uzaklaştırmaya çalışan din adamı kam"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Balbal, İslamiyet öncesi Türklerde ölen yiğitlerin öldürdüğü düşman sayısınca kurgan başına dikilen ve ahiret inancını kanıtlayan taş heykellerdir. En güçlü çeldirici olan yuğ ise ölen kişinin ardından düzenlenen cenaze törenine verilen addır; sagu bu törende söylenen ağıtlardır.",
+      "ilgili_kavramlar": [
+        "Balbal",
+        "Kurgan",
+        "Yuğ",
+        "Ahiret İnancı"
+      ]
+    },
+    {
+      "id": "gk-t28-s02",
+      "kazanim": "İlk Türk-İslam devletlerinde yazılan temel eserleri ve yazarlarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Karahanlılar döneminde Yusuf Has Hacip tarafından 1069-1070 yıllarında kaleme alınan, 'Mutluluk Veren Bilgi' anlamına gelen ve Türk-İslam tarihinin ilk siyasetnamesi kabul edilen eser aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yusuf Has Hacip'in yazdığı Kutadgu Bilig",
+        "B": "Kaşgarlı Mahmut'un yazdığı Dîvânu Lugâti't-Türk",
+        "C": "Edip Ahmet Yükneki'nin yazdığı Atabetü'l-Hakayık",
+        "D": "Ahmet Yesevi'nin kaleme aldığı Divan-ı Hikmet",
+        "E": "Nizamülmülk'ün kaleme aldığı Siyasetname"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Kutadgu Bilig, Yusuf Has Hacip tarafından Tabgaç Buğra Han'a sunulmuş olup adalet, akıl, devlet ve kanaati temsil eden dört sembolik karakter üzerinden ideal devlet yönetimini anlatan ilk Türk-İslam siyasetnamesidir. En güçlü çeldirici olan Siyasetname ise Büyük Selçuklu veziri Nizamülmülk tarafından Farsça yazılmıştır.",
+      "ilgili_kavramlar": [
+        "Kutadgu Bilig",
+        "Yusuf Has Hacip",
+        "Karahanlılar",
+        "Siyasetname"
+      ]
+    },
+    {
+      "id": "gk-t28-s03",
+      "kazanim": "Büyük Selçuklu Devleti'nde merkezî divanların görev alanlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Büyük Selçuklu Devleti'nde ülkenin bütün mali ve idari işlerini denetleyen, gelir-gider kayıtlarını ve vergi işlemlerini inceleyerek devleti teftiş eden divan aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Askerlerin kayıt ve maaş işlerini yürüten Divan-ı Arz",
+        "B": "İç ve dış resmî yazışmaları yapan Divan-ı Tuğrai",
+        "C": "Devletin genel mali işlerini yöneten Divan-ı İstifa",
+        "D": "Ağır siyasi davaların görüldüğü Divan-ı Mezalim",
+        "E": "Mali ve idari teftişi gerçekleştiren Divan-ı İşraf"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Divan-ı İşraf, Büyük Selçuklu Devleti'nde askeri ve hukuki konular dışında kalan tüm mali ve idari işleri teftiş ve kontrol eden yüksek denetim kuruludur; başında Müşrif-i Memalik bulunur. En güçlü çeldirici olan Divan-ı İstifa ise teftişi değil, doğrudan devletin bütçe ve vergi tahsilatı gibi mali işlerini yürütür.",
+      "ilgili_kavramlar": [
+        "Divan-ı İşraf",
+        "Divan-ı İstifa",
+        "Büyük Selçuklu",
+        "Müşrif-i Memalik"
+      ]
+    },
+    {
+      "id": "gk-t28-s04",
+      "kazanim": "İlk Türk-İslam devletlerinde esnaf ve piyasa denetim görevlisini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "İlk Türk-İslam devletlerinde çarşı ve pazarlarda esnafı denetleyen, ölçü-tartı aletlerini kontrol eden ve belirlenen fiyat tarifelerine (narh) uyulmasını sağlayan görevli aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Örfi hukuk davalarına başkanlık eden Emir-i Dad",
+        "B": "Çarşı ve pazar denetimini yürüten Muhtesip",
+        "C": "Meliklerin eğitiminden sorumlu olan Atabey",
+        "D": "Şeri hukukun başında yer alan Kadiü'l-Kudat",
+        "E": "Hükümdarın saray işlerini düzenleyen Hâcip"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Muhtesip, ilk Türk-İslam devletlerinde ve Osmanlı'da belediye hizmetlerini yürüten, esnafın mal kalitesini, ölçü-tartı aletlerini ve fiyat kurallarını (narh) denetleyen görevlidir. En güçlü çeldirici olan Emir-i Dad ise ticari denetimden değil, örfi hukuk alanındaki yargı işlerinden sorumludur.",
+      "ilgili_kavramlar": [
+        "Muhtesip",
+        "Narh",
+        "İlk Türk-İslam Devletleri",
+        "Emir-i Dad"
+      ]
+    },
+    {
+      "id": "gk-t28-s05",
+      "kazanim": "İslamiyet öncesi Türk ordu teşkilatının özelliklerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "İslamiyet öncesi Türk devletlerinde ordu teşkilatı ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Savaş zamanında eli silah tutan herkesin asker sayılması 'ordu-millet' anlayışının sonucudur.\nII. Onlu sistem ilk kez Asya Hun hükümdarı Mete Han döneminde oluşturulmuştur.\nIII. Ordunun temel gücünü yerleşik tarım toplumlarından alınan ücretli piyade birlikleri oluşturmuştur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Eski Türklerde askerlik özel bir meslek olmayıp herkesin doğal görevi sayıldığı için ordu-millet anlayışı geçerliydi (I doğru). Mete Han'ın MÖ 209'da kurduğu onlu sistem, Türk kara ordusunun da temelini oluşturmuştur (II doğru). III. öncül yanlıştır; çünkü ordunun ana gücünü ücretli piyadeler değil, hafif silahlı ve hareket kabiliyeti yüksek atlı birlikler oluşturmuştur.",
+      "ilgili_kavramlar": [
+        "Ordu-Millet",
+        "Onlu Sistem",
+        "Mete Han",
+        "Atlı Birlikler"
+      ]
+    },
+    {
+      "id": "gk-t28-s06",
+      "kazanim": "Orhun Abideleri'nin tarihsel, dilsel ve siyasi niteliklerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Orhun Abideleri (Göktürk Yazıtları) ile ilgili aşağıda verilen bilgilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "II. Göktürk (Kutluk) Devleti döneminde dikilen bu taşlar 'Bengü Taş' adıyla da anılır",
+        "B": "Vezir Tonyukuk, Kül Tigin ve Bilge Kağan adına dikilmiş Türkçe yazılı belgelerdir",
+        "C": "Hükümdarın halka karşı sorumluluklarını ve sosyal devlet anlayışını dile getirir",
+        "D": "Günümüzde Moğolistan sınırları içerisinde yer alan Orhun Vadisi'nde bulunmaktadır",
+        "E": "Büyük Selçuklu Veziri Nizamülmülk'ün Farsça öğütlerini içeren siyaset kitabıdır"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Orhun Abideleri, VIII. yüzyılda II. Göktürk Devleti tarafından Vezir Tonyukuk, Kül Tigin ve Bilge Kağan adına dikilmiş ilk Türkçe yazılı belgelerdir. E seçeneğindeki bilgi ise XI. yüzyılda Büyük Selçuklu veziri Nizamülmülk'ün kaleme aldığı Siyasetname'ye aittir ve Orhun Abideleri ile ilgisi yoktur.",
+      "ilgili_kavramlar": [
+        "Orhun Abideleri",
+        "Bilge Kağan",
+        "Kül Tigin",
+        "Vezir Tonyukuk"
+      ]
+    },
+    {
+      "id": "gk-t28-s07",
+      "kazanim": "İlk Türk-İslam devletlerindeki hükümdarlık sembollerini İslamiyet öncesi gelenekle karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Aşağıdakilerden hangisi Türklerin İslamiyet'i kabul etmesiyle birlikte hükümdarlık sembolleri arasına yeni eklenen alametlerden biridir?",
+      "siklar": {
+        "A": "Hükümdarın çadırı olarak kullanılan ve egemenliği temsil eden otağ",
+        "B": "Cuma namazlarında okunan ve egemenlik gösteren hutbe",
+        "C": "Savaşta ve şölenlerde çalınan askerî bando nevbet",
+        "D": "Ülke yönetiminde bağımsızlık sembolü olan sancak",
+        "E": "Yönetme hakkının işareti olarak kullanılan taht"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Hutbe okutmak, İslamiyet'in kabulünden sonra Türk hükümdarlarının bağımsızlık alameti olarak benimsediği dinî-siyasi sembollerden biridir; benzer şekilde halifeden alınan menşur, tıraz ve çetr de İslami dönemle gelmiştir. Otağ, nevbet (davul/kös), sancak ve taht ise İslamiyet öncesi Türk devletlerinde de var olan geleneksel sembollerdir.",
+      "ilgili_kavramlar": [
+        "Hutbe",
+        "Menşur",
+        "Otağ",
+        "Hükümdarlık Sembolleri"
+      ]
+    },
+    {
+      "id": "gk-t28-s08",
+      "kazanim": "Büyük Selçuklu iktâ sisteminin idari, askerî ve ekonomik işlevlerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "İlk Türk-İslam devletlerinde uygulanan iktâ sistemiyle ilgili olarak;\n\nI. Toprakların mülkiyeti devlete ait olup kullanım hakkı iktâ sahibine bırakılmıştır.\nII. Hazineden nakit para çıkmadan devletin taşra güvenliği ve asker ihtiyacı karşılanmıştır.\nIII. İktâ sahipleri bulundukları bölgelerde şeri ve örfi davalara bakarak yargı görevi yürütmüştür.\n\nyargılarından hangilerine ulaşılabilir?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "İktâ sisteminde mülkiyet devlete aittir; gelirleri karşılığında görevliler maaş almış, vergi toplanmış ve devlete atlı asker (sipahi) yetiştirilmiştir (I ve II doğru). III. öncül yanlıştır; çünkü iktâ sahiplerinin yargılama yetkisi yoktur, davalara bağımsız kadılar ve örfi hukuk görevlisi emir-i dad bakmıştır.",
+      "ilgili_kavramlar": [
+        "İktâ Sistemi",
+        "Kadı",
+        "Büyük Selçuklu",
+        "Toprak Yönetimi"
+      ]
+    },
+    {
+      "id": "gk-t28-s09",
+      "kazanim": "Türk-İslam bilim ve kültür dünyasındaki öncü eser ve müellifleri ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Aşağıdaki Türk-İslam dönemi yazılı eser ve yazar eşleştirmelerinden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Atabetü'l-Hakayık — Karahanlı veziri Yusuf Has Hacip",
+        "B": "Dîvânu Lugâti't-Türk — Ünlü dil bilimci Kaşgarlı Mahmut",
+        "C": "Divan-ı Hikmet — Mutasavvıf Hoca Ahmet Yesevi",
+        "D": "Muhakemetü'l-Lugateyn — Şair Ali Şîr Nevâî",
+        "E": "Tarih-i Yemînî — Gazneli tarihçi Utbî"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Atabetü'l-Hakayık (Hakikatlerin Eşiği) adlı ahlaki-didaktik eserin yazarı Yusuf Has Hacip değil, Edip Ahmet Yükneki'dir. Yusuf Has Hacip ise Kutadgu Bilig'in yazarıdır. Diğer seçeneklerdeki Dîvânu Lugâti't-Türk, Divan-ı Hikmet, Muhakemetü'l-Lugateyn ve Tarih-i Yemînî eşleştirmeleri tamamen doğrudur.",
+      "ilgili_kavramlar": [
+        "Atabetü'l-Hakayık",
+        "Edip Ahmet Yükneki",
+        "Kaşgarlı Mahmut",
+        "Ahmet Yesevi"
+      ]
+    },
+    {
+      "id": "gk-t28-s10",
+      "kazanim": "İslamiyet öncesi Türk devletlerinde kut ve ikili teşkilat anlayışının sonuçlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Orta Asya Türk devletlerinde görülen 'ülkenin doğu ve batı şeklinde ikiye ayrılarak yönetilmesi' (ikili teşkilat) uygulamasıyla ilgili olarak;\n\nI. Doğu kanadı kutsal sayıldığından asıl hükümdar (Kağan) burada oturmuştur.\nII. Batı kanadını yöneten Yabgu, iç işlerinde serbest ancak dış işlerinde doğuya bağlıydı.\nIII. Bu yönetim biçimi taht kavgalarını tamamen ortadan kaldırarak devletlerin ömrünü uzatmıştır.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Türklerde güneşin doğduğu yön olan doğu kutsal sayıldığı için asıl kağan doğuda oturur (I doğru), hanedandan gelen yabgu ise batıyı yönetirdi (II doğru). Ancak III. öncül yanlıştır; çünkü ikili teşkilat ve kut anlayışı, hanedanın tüm erkek üyelerine yönetme hakkı tanıdığı için taht kavgalarını önlememiş, aksine devletlerin çabuk bölünüp yıkılmasına yol açmıştır.",
+      "ilgili_kavramlar": [
+        "İkili Teşkilat",
+        "Yabgu",
+        "Kut Anlayışı",
+        "Taht Kavgaları"
+      ]
+    },
+    {
+      "id": "gk-t28-s11",
+      "kazanim": "Uygurların yerleşik yaşama geçişinin kültür ve sanat üzerindeki etkilerini müze senaryosunda yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir tarih öğretmeni, öğrencilerini 'Orta Asya'dan Anadolu'ya Türk Kültürü' temalı sergiye götürmüştür. Sergideki bir panoda; 'Türk tarihinde ilk kez şehirler kuran, kâğıt ve hareketli harf matbaasını kullanan, fresko (duvar resmi) ve minyatür sanatında öncü eserler veren devlet' tanıtılmaktadır.\n\nÖğretmenin bu panodaki özellikleri aşağıdaki Türk devletlerinden hangisiyle ilişkilendirmesi gerekir?",
+      "siklar": {
+        "A": "Göçebe yaşamı ve demircilik sanatıyla öne çıkan Asya Hunları",
+        "B": "Manihaizm etkisiyle yerleşik hayata geçen Uygur Devleti",
+        "C": "İstanbul'u kuşatan ilk Türk devleti olarak bilinen Avarlar",
+        "D": "Türk adını siyasi olarak ilk kez kullanan Göktürk Devleti",
+        "E": "Museviliği kabul eden tek Türk devleti olarak bilinen Hazarlar"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Uygurlar, Bögü Kağan döneminde Manihaizm dinini benimseyerek yerleşik hayata geçen ilk Türk devletidir. Bu dönüşümle birlikte mimaride kalıcı şehir ve tapınaklar inşa etmiş, kâğıt ve matbaa kullanarak yazılı edebiyatı geliştirmiş, fresko ve minyatür sanatında öncü olmuşlardır. En güçlü çeldirici olan Göktürkler ise Türk alfabesini kullanmış ancak yerleşik hayata geçmemiştir.",
+      "ilgili_kavramlar": [
+        "Uygurlar",
+        "Manihaizm",
+        "Yerleşik Yaşam",
+        "Fresko ve Minyatür"
+      ]
+    },
+    {
+      "id": "gk-t28-s12",
+      "kazanim": "İlk Türk-İslam devletlerinde atabeylik kurumunun işlev ve risklerini eğitim yönetimi senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul yöneticiliği seminerinde konuşmacı, 'geçmişte Büyük Selçuklu Devleti'nde şehzadelerin (meliklerin) küçük yaşta eyaletlere gönderildiğini ve yanlarına deneyimli devlet adamlarının rehber olarak verildiğini' vurgulamış; ancak bu sistemin zamanla merkezî otoriteyi zayıflatan yönüne dikkat çekmiştir.\n\nKonuşmacının söz ettiği görevli ve bu sistemin doğurduğu başlıca siyasi risk aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Hâcip — Saray mutfağı ve tören giderlerinin hazineye ağır yük oluşturması",
+        "B": "Muhtesip — Çarşı ve pazarlarda narh fiyatlarının esnafça protesto edilmesi",
+        "C": "Kadı — Şeri hukuk kurallarının taşradaki köylüler tarafından reddedilmesi",
+        "D": "Müşrif — Mali denetim kayıtlarının merkezî divana geç ulaştırılması",
+        "E": "Atabey — Merkezî otorite zayıflayınca bağımsız atabeyliklerin kurulması"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Büyük Selçuklularda meliklerin devlet yönetimini öğrenmesi için yanlarına atanan deneyimli devlet adamlarına atabey denir; bu kurum Osmanlı'daki lala sisteminin öncüsüdür. Merkezî otoritenin zayıfladığı dönemlerde Musul (Zengiler), Şam (Böriler) ve Azerbaycan (İldenizliler) gibi güçlü atabeylikler bağımsız hareket ederek devletin parçalanmasına yol açmıştır.",
+      "ilgili_kavramlar": [
+        "Atabeylik",
+        "Melik",
+        "Büyük Selçuklu",
+        "Merkezî Otorite"
+      ]
+    },
+    {
+      "id": "gk-t28-s13",
+      "kazanim": "Dîvânu Lugâti't-Türk'ün dil ve kültür tarihindeki yerini kütüphane etkinliği senaryosunda yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede düzenlenen Türkçe Haftası etkinliğinde okul müdürü, öğrencilere 'XI. yüzyılda Bağdat'ta Abbasi Halifesi'ne sunulan, 7500'den fazla Türkçe kelimenin Arapça karşılığını veren ve sonunda Türk dünyasını gösteren ilk yuvarlak haritayı barındıran eşsiz bir sözlük'ten söz etmiştir.\n\nOkul müdürünün tanıttığı bu eserin yazılış amacı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Arapçanın Türkçeden çok daha üstün bir edebiyat dili olduğunu kanıtlamak",
+        "B": "Selçuklu sultanlarına saray teşrifatı ve vergi toplama usullerini öğretmek",
+        "C": "Araplara Türkçeyi öğretmek ve Türkçenin zengin bir dil olduğunu göstermek",
+        "D": "Uygur alfabesini bırakarak Latin harflerine geçişin gerekliliğini anlatmak",
+        "E": "İslamiyet öncesi tüm Türk destanlarını Farsça manzumeler hâlinde derlemek"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kaşgarlı Mahmut'un 1072-1074 yılları arasında yazdığı Dîvânu Lugâti't-Türk, ilk Türkçe ansiklopedik sözlük ve dil bilgisi kitabıdır. Eser, Araplara Türkçeyi öğretmek ve Türkçenin de Arapça kadar zengin bir kültür ve bilim dili olduğunu ortaya koymak amacıyla kaleme alınmıştır. A seçeneği eserin amacının tam tersini ifade ettiği için en belirgin çeldiricidir.",
+      "ilgili_kavramlar": [
+        "Dîvânu Lugâti't-Türk",
+        "Kaşgarlı Mahmut",
+        "Türk Dünyası Haritası",
+        "Karahanlılar"
+      ]
+    },
+    {
+      "id": "gk-t28-s14",
+      "kazanim": "İlk Türk-İslam sosyal ve ticari mimari kurumlarını işlevlerine göre ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Sosyal bilgiler zümresi, öğrencileriyle yaptığı kültür gezisinde şu dört yapının görevlerini not ettirmiştir:\n- Değerli kumaş ve mücevherlerin satıldığı kapalı çarşı\n- Hastaların ücretsiz tedavi edildiği sağlık kuruluşu\n- Ticaret yolları üzerinde kervanların konakladığı güvenli yapı\n- Yoksul ve yolculara ücretsiz yemek dağıtılan aşevi\n\nAşağıdaki kavramlardan hangisi bu dört tanımdan herhangi biriyle **eşleştirilemez**?",
+      "siklar": {
+        "A": "Kapalı çarşı anlamında kullanılan bedesten",
+        "B": "Hastaların tedavi edildiği şifahane ve darüşşifa",
+        "C": "Kervanların konakladığı kervansaray ve ribat",
+        "D": "Dinî ve yükseköğretim verilen medrese kurumu",
+        "E": "Ücretsiz yemek dağıtılan aşevi imarethane"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Soruda verilen tanımlar sırasıyla bedesten (kapalı çarşı), darüşşifa/şifahane (hastane), kervansaray/ribat (ticaret ve konaklama yapısı) ve imarethane (aşevi) kavramlarına karşılık gelmektedir. Medrese ise dinî ve pozitif bilimlerin okutulduğu yükseköğretim kurumu olduğundan listedeki dört işlevin hiçbiriyle eşleştirilemez.",
+      "ilgili_kavramlar": [
+        "Bedesten",
+        "Darüşşifa",
+        "Kervansaray",
+        "İmarethane",
+        "Medrese"
+      ]
+    },
+    {
+      "id": "gk-t28-s15",
+      "kazanim": "İslamiyet öncesi Türk toplumunda töre ve hukuk ilkelerinin bağlayıcılığını yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okul meclisi seçimlerinde adalet ve eşitlik ilkelerini tartışan bir müdür yardımcısı, 'Eski Türklerde yazılı olmayan töre kuralları yalnızca halkı değil, bizzat kağanın kendisini de bağlardı; hatta töreye uymayan hükümdarın kutunun geri alınabileceğine inanılırdı.' açıklamasını yapmıştır.\n\nBu tarihsel açıklama, İslamiyet öncesi Türk devlet geleneğindeki aşağıdaki özelliklerden hangisini doğrudan destekler?",
+      "siklar": {
+        "A": "Kağanın yetkilerinin sınırsız olmayıp hukukun üstünlüğü ilkesinin geçerli olduğunu",
+        "B": "Devlet yönetiminde mutlak teokratik bir ruhban sınıfının bütün kararları belirlediğini",
+        "C": "Halkın yönetime ve adalet işlerine hiçbir dönem ve şartta ilgi göstermediğini",
+        "D": "Törenin çağın koşullarına göre değişmeyen, katı ve donmuş kurallardan oluştuğunu",
+        "E": "Yargı bağımsızlığının yalnızca yerleşik hayata geçen Uygurlarda görüldüğünü"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "İslamiyet öncesi Türklerde töre; köni̇lik (adalet), uzluk (iyilik/faydalılık), tüzlük (eşitlik) ve kişilik (insanlık) gibi değişmez ilkelere dayanırdı ve kağan dâhil herkes töreye uymak zorundaydı. Bu durum, hükümdarın yetkilerinin sınırsız olmadığını ve günümüzdeki hukukun üstünlüğü anlayışına benzer bir denetimin varlığını gösterir; D seçeneğindeki 'değişmeyen' ifadesi yanlıştır çünkü töre zamana göre kurultay kararıyla güncellenebilirdi.",
+      "ilgili_kavramlar": [
+        "Töre",
+        "Hukukun Üstünlüğü",
+        "Könilik",
+        "Kut Anlayışı"
+      ]
+    }
+  ]
+}
