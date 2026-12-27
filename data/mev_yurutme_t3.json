@@ -1,0 +1,340 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-anayasa",
+  "modul_adi": "T.C. Anayasası",
+  "test_no": 28,
+  "test_adi": "Yürütme — Seri 3 (Kamu Hizmeti, Memurlar, YÖK, RTÜK, KİT ve Olağanüstü Yönetim)",
+  "sorular": [
+    {
+      "id": "mev-yurutme-t3-s01",
+      "kazanim": "Üniversite rektör ve dekanlarının anayasal atanma mercilerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'nın yükseköğretim kurumlarına ilişkin hükmüne göre, üniversite rektörleri ve fakülte dekanları sırasıyla hangi makamlar tarafından seçilir ve atanır?",
+      "siklar": {
+        "A": "Türkiye Büyük Millet Meclisi — Millî Eğitim Bakanlığı",
+        "B": "Cumhurbaşkanı — Yükseköğretim Kurulu",
+        "C": "Yükseköğretim Kurulu — Üniversite Senatosu",
+        "D": "Millî Eğitim Bakanlığı — Cumhurbaşkanlığı",
+        "E": "Cumhurbaşkanlığı Genel Sekreteri — Üniversite Rektörlüğü"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 130. maddesine göre kanunun belirlediği usul ve esaslar çerçevesinde üniversite rektörleri Cumhurbaşkanınca, fakülte dekanları ise Yükseköğretim Kurulunca seçilir ve atanır. En güçlü çeldirici olan Yükseköğretim Kurulu — Üniversite Senatosu eşleştirmesi, rektör atamasındaki doğrudan Cumhurbaşkanlığı yetkisini göz ardı ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Rektör Ataması",
+        "Dekan Ataması",
+        "Yükseköğretim Kurulu",
+        "Anayasa m. 130"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t3-s02",
+      "kazanim": "Merkezî idarenin mahallî idareler üzerindeki denetim yetkisinin adını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre merkezî idarenin mahallî idareler üzerinde kamu görevlerinde birliği sağlamak ve toplum yararını korumak amacıyla sahip olduğu denetim yetkisi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Hiyerarşik emir yetkisi",
+        "B": "Yasama denetimi yetkisi",
+        "C": "Disiplin yargılaması yetkisi",
+        "D": "İdari vesayet yetkisi",
+        "E": "Siyasi sorumluluk yetkisi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'nın 127. maddesine göre merkezî idare, mahallî idareler üzerinde idarenin bütünlüğü ilkesine uygun şekilde hizmet yürütülmesi ve toplum yararının korunması amacıyla kanunda belirtilen esaslar dairesinde idari vesayet yetkisine sahiptir. En güçlü çeldirici olan hiyerarşik emir yetkisi ise aynı tüzelkişilik içindeki ast-üst birimleri arasındaki iç denetim ilişkisini ifade eder.",
+      "ilgili_kavramlar": [
+        "İdari Vesayet",
+        "Mahallî İdareler",
+        "İdarenin Bütünlüğü",
+        "Merkezî İdare"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t3-s03",
+      "kazanim": "Kanunsuz emir ilkesinde hiçbir suretle yerine getirilemeyecek emir türünü bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'nın 137. maddesindeki kanunsuz emir düzenlemesine göre, kamu hizmetinde çalışan bir görevli aşağıdaki emirlerden hangisini yazı ile yenilense bile **hiçbir suretle** yerine getiremez?",
+      "siklar": {
+        "A": "Konusu ceza kanunu kapsamında suç teşkil eden emri",
+        "B": "Yönetmelik hükmüne şekil yönünden aykırı olan emri",
+        "C": "Kurum içi genelgeye uygun bulunmayan yazılı emri",
+        "D": "Üst amirin takdir yetkisini geniş yorumlayan emri",
+        "E": "Cumhurbaşkanlığı kararnamesine aykırı görülen emri"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 137. maddesine göre konusu suç teşkil eden emir hiçbir suretle yerine getirilmez ve yerine getiren kimse sorumluluktan kurtulamaz. En güçlü çeldirici olan yönetmelik veya Cumhurbaşkanlığı kararnamesine aykırı emirler ise, üstün emrini yazı ile yenilemesi hâlinde yerine getirilir ve sorumluluk emri verene ait olur.",
+      "ilgili_kavramlar": [
+        "Kanunsuz Emir",
+        "Suç Teşkil Eden Emir",
+        "Yazılı Emir",
+        "Anayasa m. 137"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t3-s04",
+      "kazanim": "Mahallî idare organlarını geçici olarak görevden uzaklaştırma yetkisine sahip makamı bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre görevleri ile ilgili bir suç sebebiyle hakkında soruşturma veya kovuşturma açılan mahallî idare organlarını veya üyelerini, kesin hükme kadar geçici bir tedbir olarak görevden uzaklaştırmaya yetkili makam aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Adalet Bakan Yardımcısı makamı",
+        "B": "Yüksek Seçim Kurulu Başkanı",
+        "C": "Hazine ve Maliye Bakanlığı",
+        "D": "Cumhurbaşkanlığı Genel Sekreteri",
+        "E": "İçişleri Bakanı makamı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'nın 127. maddesine göre görevleri ile ilgili bir suç sebebiyle hakkında soruşturma veya kovuşturma açılan mahallî idare organlarını veya üyelerini geçici bir tedbir olarak kesin hükme kadar İçişleri Bakanı görevden uzaklaştırabilir. En güçlü çeldirici olan Yüksek Seçim Kurulu Başkanı seçim süreçlerini yönetmekle görevli olup idari tedbir niteliğindeki uzaklaştırma yetkisine sahip değildir.",
+      "ilgili_kavramlar": [
+        "Mahallî İdare Organları",
+        "İçişleri Bakanı",
+        "Geçici Uzaklaştırma",
+        "Anayasa m. 127"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t3-s05",
+      "kazanim": "İdarenin bütünlüğü ve kamu tüzelkişiliğinin kuruluş usulünü analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın idarenin esaslarını düzenleyen 123. maddesine göre;\nI. İdare, kuruluş ve görevleriyle bir bütündür ve kanunla düzenlenir.\nII. Kamu tüzelkişiliği, kanunla veya Cumhurbaşkanlığı kararnamesiyle kurulur.\nIII. İdarenin kuruluş ve görevleri yalnızca merkezden yönetim esasına dayanır.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anayasa'nın 123. maddesine göre idare kuruluş ve görevleriyle bir bütündür, kanunla düzenlenir ve kamu tüzelkişiliği kanunla veya Cumhurbaşkanlığı kararnamesiyle kurulur. III. öncül yanlıştır çünkü idarenin kuruluş ve görevleri yalnızca merkezden yönetim değil, merkezden yönetim ve yerinden yönetim esaslarına dayanır.",
+      "ilgili_kavramlar": [
+        "İdarenin Bütünlüğü",
+        "Kamu Tüzelkişiliği",
+        "Merkezden Yönetim",
+        "Yerinden Yönetim"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t3-s06",
+      "kazanim": "Kamu hizmeti görevlileri ve disiplin hukuku güvencelerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın memurlar ve diğer kamu görevlilerine ilişkin 128 ve 129. maddelerine göre;\nI. Devletin genel idare esaslarına göre yürütmekle yükümlü olduğu kamu hizmetlerinin gerektirdiği asli ve sürekli görevler, memurlar ve diğer kamu görevlileri eliyle görülür.\nII. Memurlar ve diğer kamu görevlilerine savunma hakkı tanınmadıkça disiplin cezası verilemez.\nIII. Memurlar hakkında verilen uyarma ve kınama cezaları dışındaki bütün disiplin kararları yargı denetimi dışındadır.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 128 ve 129. maddelerine göre asli ve sürekli kamu görevleri memurlar ve diğer kamu görevlileri eliyle görülür ve savunma hakkı tanınmadıkça disiplin cezası verilemez. III. öncül yanlıştır çünkü 2010 değişikliği sonrasında disiplin kararları yargı denetimi dışında bırakılamaz.",
+      "ilgili_kavramlar": [
+        "Asli ve Sürekli Görev",
+        "Savunma Hakkı",
+        "Disiplin Cezası",
+        "Yargı Denetimi"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t3-s07",
+      "kazanim": "Yükseköğretim kurumlarının kuruluşu ve özerkliğini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın yükseköğretim kurumlarına ilişkin 130. maddesine göre;\nI. Kamu tüzelkişiliğine ve bilimsel özerkliğe sahip Devlet üniversiteleri kanunla kurulur.\nII. Kazanç amacına yönelik olmamak şartıyla vakıflar tarafından Devletin gözetim ve denetimine tabi yükseköğretim kurumları kurulabilir.\nIII. Üniversitelerin hazırladığı bütçeler Yükseköğretim Kurulunca onaylandıktan sonra doğrudan Anayasa Mahkemesine gönderilir.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'nın 130. maddesine göre Devlet üniversiteleri kanunla kurulur, kamu tüzelkişiliğine ve bilimsel özerkliğe sahiptir; vakıflar da kazanç amacı gütmemek şartıyla yükseköğretim kurumu kurabilir. III. öncül yanlıştır çünkü üniversite bütçeleri YÖK'çe tetkik ve onaylandıktan sonra Anayasa Mahkemesine değil Millî Eğitim Bakanlığına sunulur.",
+      "ilgili_kavramlar": [
+        "Bilimsel Özerklik",
+        "Vakıf Üniversitesi",
+        "Üniversite Bütçesi",
+        "Millî Eğitim Bakanlığı"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t3-s08",
+      "kazanim": "Radyo ve Televizyon Üst Kurulunun (RTÜK) anayasal yapısını ve seçim usulünü değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 133. maddesinde düzenlenen Radyo ve Televizyon Üst Kurulu (RTÜK) ile ilgili;\nI. Radyo ve televizyon faaliyetlerini düzenlemek ve denetlemek amacıyla kurulur.\nII. Dokuz üyeden oluşur ve üyeleri Türkiye Büyük Millet Meclisi Genel Kurulunca seçilir.\nIII. Üyeleri doğrudan Cumhurbaşkanı tarafından dört yıllığına atanır.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 133. maddesine göre radyo ve televizyon faaliyetlerini düzenlemek ve denetlemek amacıyla kurulan RTÜK dokuz üyeden oluşur ve üyeleri siyasi parti gruplarının üye sayısı oranında TBMM Genel Kurulunca seçilir. III. öncül yanlıştır çünkü RTÜK üyelerini atama yetkisi Cumhurbaşkanına değil TBMM Genel Kuruluna aittir.",
+      "ilgili_kavramlar": [
+        "RTÜK",
+        "TBMM Genel Kurulu",
+        "Dokuz Üye",
+        "Anayasa m. 133"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t3-s09",
+      "kazanim": "Kamu iktisadî teşebbüslerinin (KİT) mali ve yasama denetimi esaslarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın malî hükümlerine göre kamu iktisadî teşebbüsleri (KİT) ile ilgili;\nI. Kamu idarelerinin ve KİT dışındaki kamu tüzel kişilerinin harcamaları yıllık bütçelerle yapılır.\nII. Sermayesinin yarısından fazlası doğrudan doğruya veya dolaylı olarak Devlete ait olan kamu kuruluş ve ortaklıklarının TBMM'ce denetlenmesi esasları kanunla düzenlenir.\nIII. KİT'ler, bütçe dışındaki bütün harcamalarını yıllık merkezî yönetim bütçe kanunu ekinde Meclise onaylatmak zorundadır.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'nın 161. maddesine göre kamu idarelerinin ve KİT dışındaki kamu tüzel kişilerinin harcamaları yıllık bütçelerle yapılır; 165. maddesine göre ise sermayesinin yarısından fazlası Devlete ait olan kuruluşların TBMM'ce denetlenmesi kanunla düzenlenir. III. öncül yanlıştır çünkü KİT'ler yıllık merkezî yönetim bütçesi kapsamı dışında bırakılmıştır.",
+      "ilgili_kavramlar": [
+        "KİT Denetimi",
+        "Yıllık Bütçe",
+        "Anayasa m. 165",
+        "TBMM Denetimi"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t3-s10",
+      "kazanim": "2017 sonrası olağanüstü hâl (OHAL) yönetimi sebeplerini ve kurallarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "2017 Anayasa değişikliği sonrası olağanüstü yönetim usullerine ilişkin;\nI. Savaş, seferberlik, tabii afet, ağır ekonomik bunalım ve tehlikeli salgın hastalık hâllerinde OHAL ilan edilebilir.\nII. OHAL ilan kararı verildiği gün Resmî Gazete'de yayımlanır ve aynı gün TBMM'nin onayına sunulur.\nIII. Sıkıyönetim uygulaması 2017 değişikliği sonrasında da olağanüstü hâlden ayrı bir yönetim usulü olarak yürürlüktedir.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anayasa'nın 119. maddesine göre savaş, seferberlik, tabii afet, ağır ekonomik bunalım ve tehlikeli salgın hastalık gibi hâllerde Cumhurbaşkanı OHAL ilan edebilir; karar aynı gün Resmî Gazete'de yayımlanır ve TBMM onayına sunulur. III. öncül yanlıştır çünkü sıkıyönetim kurumu 2017 Anayasa değişikliği ile yürürlükten kaldırılmıştır.",
+      "ilgili_kavramlar": [
+        "Olağanüstü Hâl",
+        "Sıkıyönetimin Kaldırılması",
+        "Resmî Gazete",
+        "TBMM Onayı"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t3-s11",
+      "kazanim": "Okul yönetiminde kanunsuz emir sürecini ve sorumluluk paylaşımını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, mevzuata aykırı olduğunu düşündüğü ancak konusu suç teşkil etmeyen bir idari işlemi gerçekleştirmesi için müdür yardımcısına sözlü emir vermiştir. Müdür yardımcısı aykırılığı müdüre bildirmiş, bunun üzerine müdür emrinde ısrar ederek emrini yazı ile yenilemiştir. Anayasa'nın 137. maddesine göre bu durumda aşağıdaki sonuçlardan hangisi doğar?",
+      "siklar": {
+        "A": "Emir yerine getirilir ve doğan hukuki sorumluluk emri verene ait olur",
+        "B": "Emir yerine getirilir ancak sorumluluk yalnızca müdür yardımcısına yüklenir",
+        "C": "Emir yerine getirilmez ve dosya doğrudan ceza mahkemesine gönderilir",
+        "D": "Emir ertelenir ve valilik yazılı izin verene kadar işlem durdurulur",
+        "E": "Emir reddedilir ve müdür yardımcısı hakkında disiplin soruşturması açılır"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 137. maddesine göre konusu suç teşkil etmeyen ancak yönetmelik, Cumhurbaşkanlığı kararnamesi, kanun veya Anayasa'ya aykırı görülen bir emir yazılı olarak yenilendiğinde yerine getirilir ve bu hâlde emri yerine getiren sorumlu olmaz. En güçlü çeldirici olan sorumluluğun müdür yardımcısına yüklenmesi ifadesi, anayasal sorumluluk aktarım kuralına aykırıdır.",
+      "ilgili_kavramlar": [
+        "Kanunsuz Emir",
+        "Yazılı Yenileme",
+        "Sorumluluk Aktarımı",
+        "Okul Yönetimi"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t3-s12",
+      "kazanim": "Üniversite öğretim elemanlarının görevden uzaklaştırılma güvencesini uygulamalı olayda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Devlet üniversitesinde görev yapan bir öğretim elemanı hakkında idari bir şikâyet üzerine il valiliği tarafından doğrudan görevden uzaklaştırma kararı alınmıştır. Üniversite yönetimi, bu kararın Anayasa'nın 130. maddesindeki özerklik güvencesine aykırı olduğunu belirtmektedir. Bu olayla ilgili doğru anayasal değerlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Valilik ildeki bütün kamu görevlileri gibi öğretim elemanını uzaklaştırabilir",
+        "B": "Karar Hazine ve Maliye Bakanlığının onayı alındığında yürürlüğe girebilir",
+        "C": "Yalnızca YÖK veya üniversitenin yetkili organlarınca uzaklaştırılabilir",
+        "D": "Uzaklaştırma yetkisi şikâyet tarihinden sonra il millî eğitim müdürlüğüne geçer",
+        "E": "Cumhurbaşkanlığı Genel Sekreteri uygun görürse karar kesinlik kazanır"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anayasa'nın 130. maddesine göre üniversite yönetim ve denetim organları ile öğretim elemanları, Yükseköğretim Kurulunun veya üniversitelerin yetkili organlarının dışında kalan makamlarca her ne suretle olursa olsun görevlerinden uzaklaştırılamazlar. En güçlü çeldirici olan valilik yetkisi, genel idare birimleri için geçerli olup bilimsel ve idari özerkliğe sahip üniversiteleri kapsamaz.",
+      "ilgili_kavramlar": [
+        "Öğretim Elemanı Güvencesi",
+        "YÖK",
+        "Üniversite Özerkliği",
+        "Görevden Uzaklaştırma"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t3-s13",
+      "kazanim": "Mahallî idarelerin kendi aralarında birlik kurma şartını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Aynı bölgede bulunan üç belediye, katı atık yönetimi ve temiz içme suyu hizmetlerini daha verimli yürütmek amacıyla kendi aralarında bir mahallî idare birliği kurmaya karar vermiştir. Belediye meclisleri kararlarını alarak gerekli başvuruyu hazırlamıştır. Anayasa'nın 127. maddesine göre bu birliğin kurulabilmesi hangi makamın iznine bağlıdır?",
+      "siklar": {
+        "A": "Bölge idare mahkemesinin",
+        "B": "Yükseköğretim Kurulunun",
+        "C": "İl özel idaresi meclisinin",
+        "D": "Sayıştay Genel Kurulunun",
+        "E": "Cumhurbaşkanının iznine"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'nın 127. maddesine göre mahallî idarelerin belirli kamu hizmetlerinin görülmesi amacıyla kendi aralarında birlik kurmaları Cumhurbaşkanının iznine bağlıdır ve görevleri, yetkileri ile maliye ve kolluk işleri kanunla düzenlenir. En güçlü çeldirici olan il özel idaresi meclisi ise yalnızca kendi yerel görev alanıyla sınırlı bir organ olup belediyeler arası birlik kurma izni veremez.",
+      "ilgili_kavramlar": [
+        "Mahallî İdare Birliği",
+        "Cumhurbaşkanı İzni",
+        "Anayasa m. 127",
+        "Kamu Hizmeti"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t3-s14",
+      "kazanim": "Kamu görevlilerinin disiplin cezalarında savunma hakkı ve yargı yolu güvencesini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir kamu kurumunda çalışan memura, hakkında yürütülen inceleme sonucunda herhangi bir yazılı veya sözlü savunma hakkı tanınmadan kınama cezası verilmiştir. Kurum yönetimi, cezanın hafif nitelikte olduğunu ve bu nedenle savunma almaya ya da yargı yolunu açmaya gerek bulunmadığını savunmaktadır. Anayasa'nın 129. maddesine göre bu işlem nasıl değerlendirilir?",
+      "siklar": {
+        "A": "Kınama cezası hafif olduğu için savunma hakkı aranmadan uygulanabilir",
+        "B": "Savunma hakkı zorunlu olup disiplin kararlarına karşı yargı yolu açıktır",
+        "C": "Yalnızca memurluktan çıkarma cezasında savunma alınması anayasal şarttır",
+        "D": "Uyarma ve kınama cezaları idari vesayet kapsamına girdiğinden kesinleşir",
+        "E": "Savunma hakkı yerine disiplin amirinin gerekçeli tutanağı yeterli sayılır"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 129. maddesine göre memurlar ve diğer kamu görevlilerine savunma hakkı tanınmadıkça disiplin cezası verilemez ve hiçbir disiplin kararı yargı denetimi dışında bırakılamaz. En güçlü çeldirici olan hafif cezalarda savunma aranmayacağı görüşü, Anayasa'nın bütün disiplin cezalarını kapsayan mutlak güvencesine açıkça aykırıdır.",
+      "ilgili_kavramlar": [
+        "Savunma Hakkı",
+        "Disiplin Kararları",
+        "Yargı Denetimi",
+        "Anayasa m. 129"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t3-s15",
+      "kazanim": "Üniversite bütçelerinin hazırlanma, onaylanma ve sunulma sürecini uygulamalı olayda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Devlet üniversitesi tarafından hazırlanan yeni yıl bütçe teklifi, Yükseköğretim Kurulunca tetkik edilip onaylandıktan sonra merkezî yönetim bütçesi sürecine dâhil edilmek üzere ilgili bakanlığa gönderilecektir. Anayasa'nın 130. maddesine göre Yükseköğretim Kurulunca onaylanan üniversite bütçeleri hangi bakanlığa sunulur?",
+      "siklar": {
+        "A": "İçişleri Bakanlığına sunulmaktadır",
+        "B": "Adalet Bakanlığına sunulmaktadır",
+        "C": "Çalışma ve Sosyal Güvenlik Bakanlığına",
+        "D": "Millî Eğitim Bakanlığına sunulur",
+        "E": "Sanayi ve Teknoloji Bakanlığına sunulur"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'nın 130. maddesine göre üniversitelerin hazırladığı bütçeler Yükseköğretim Kurulunca tetkik ve onaylandıktan sonra Millî Eğitim Bakanlığına sunulur ve merkezî yönetim bütçesinin bağlı olduğu esaslara uygun olarak işleme tabi tutularak yürürlüğe konulur ve denetlenir. En güçlü çeldirici olan Çalışma ve Sosyal Güvenlik Bakanlığı, yükseköğretim bütçelerinin anayasal sunum mercii değildir.",
+      "ilgili_kavramlar": [
+        "Üniversite Bütçesi",
+        "Yükseköğretim Kurulu",
+        "Millî Eğitim Bakanlığı",
+        "Merkezî Yönetim Bütçesi"
+      ]
+    }
+  ]
+}

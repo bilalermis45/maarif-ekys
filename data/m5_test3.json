@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-5",
+  "modul_adi": "Farklılaştırma ve Kapsayıcılık (Zenginleştirme, Destekleme, Okul Temelli Planlama)",
+  "test_no": 3,
+  "test_adi": "Zenginleştirme Yaklaşımı I — İçerik Boyutu",
+  "sorular": [
+    {
+      "id": "m5-t3-s01",
+      "kazanim": "Zenginleştirme stratejisinin hedef kitlesini ve temel amacını kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre zenginleştirme stratejisi öncelikle hangi öğrenciler için tasarlanmıştır ve temel amacı nedir?",
+      "siklar": {
+        "A": "Akranlarından ileri düzeydeki öğrencilere programın ötesinde genişletilmiş ve derinlemesine öğrenme fırsatları sunmak",
+        "B": "Öğrenme sürecinde daha fazla zaman ve tekrara ihtiyaç duyan öğrencilerin temel becerilerle sınıftaki akranlarına yetişmelerini sağlamak",
+        "C": "Tüm sınıf düzeyindeki öğrencilerin müfredat içeriğini daha kısa sürede bitirerek bir üst sınıf programına erken geçmesini sağlamak",
+        "D": "Sadece ulusal yarışmalara katılacak öğrencileri normal sınıf ortamından ayırarak ayrı müfredatla sınava hazırlamak",
+        "E": "Öğretim programındaki temel bilgi ve değerlere henüz ulaşamamış öğrencilere basitleştirilmiş okuma metinleri sunmak"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de zenginleştirme, akranlarına göre daha ileri düzeyde olan öğrenciler için tasarlanan; öğretim programının ötesinde genişletilmiş ve derinlemesine öğrenme fırsatları sağlayarak öğrencilerin bilgi ve becerilerini mümkün olan en üst düzeyde geliştirmeyi amaçlayan strateji olarak tanımlanır. Daha fazla zaman ve tekrara ihtiyaç duyan öğrencilerin akranlarına yetişmesini hedefleyen yaklaşım ise desteklemedir.",
+      "ilgili_kavramlar": ["Zenginleştirme", "Derinlemesine Öğrenme", "Destekleme Farkı"]
+    },
+    {
+      "id": "m5-t3-s02",
+      "kazanim": "Zenginleştirmenin İçerik boyutundaki yedi alt bölümü ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ndeki zenginleştirme tablosuna göre aşağıdakilerden hangisi **İçerik** boyutunun alt bölümleri arasında **yer almaz**?",
+      "siklar": {
+        "A": "Soyutluk",
+        "B": "Karmaşıklık",
+        "C": "Seçkin Kişiler",
+        "D": "Açık Uçluluk",
+        "E": "Ekonomiklik"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'deki zenginleştirme tablosunda İçerik boyutunun yedi alt bölümü Soyutluk, Karmaşıklık, Çeşitlilik, Organizasyon, Seçkin Kişiler, Yöntemler ve Ekonomiklik olarak sıralanır. Açık Uçluluk ise İçerik boyutunda değil, 'Birden fazla çözüm yolu sunan problemlere odaklanılmalı' açıklamasıyla Süreç boyutunda yer alır.",
+      "ilgili_kavramlar": ["Zenginleştirme İçerik Boyutu", "Açık Uçluluk", "Süreç Boyutu"]
+    },
+    {
+      "id": "m5-t3-s03",
+      "kazanim": "Zenginleştirme İçerik boyutundaki Soyutluk alt bölümünü tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'deki zenginleştirme tablosunun İçerik boyutunda 'Bilgi seviyeleri (veri, kavram, genelleme, teori) arasında denge kurarak daha az veriye, daha çok soyut kavram ve genellemeye odaklanılmalı' biçiminde açıklanan alt bölüm aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ekonomiklik",
+        "B": "Soyutluk",
+        "C": "Çeşitlilik",
+        "D": "Seçkin Kişiler",
+        "E": "Yöntemler"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Zenginleştirme tablosunda veri, kavram, genelleme ve teori bilgi seviyeleri arasında denge kurarak daha az veriye, daha çok soyut kavram ve genellemeye odaklanmayı ifade eden İçerik alt bölümü Soyutluk'tur. Çeşitlilik öğretim programı dışındaki konu ve disiplinlere yer vermeyi, Ekonomiklik ise zaman ve kaynakların etkin kullanımını ifade eder.",
+      "ilgili_kavramlar": ["Soyutluk", "Bilgi Seviyeleri", "Zenginleştirme İçerik Boyutu"]
+    },
+    {
+      "id": "m5-t3-s04",
+      "kazanim": "Öğrenmeyi zenginleştirmede kullanılan uygulama ve ortamların özelliklerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre öğrenmeyi zenginleştirmede kullanılan uygulama ve ortamlarla ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Öğrencilerin dikkatini çekme, bilgilerin kalıcı olmasını sağlama ve birden fazla duyuya hitap etme amacıyla tasarlanır.\nII. Görsel materyaller ve çeşitli etkinliklerle desteklenerek öğrencilerin olumlu tutum geliştirmelerini teşvik eder.\nIII. Öğrenme yaşantıları günlük hayat bağlamından soyutlanarak yalnızca teorik metin incelemesiyle yürütülür.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de zenginleştirme uygulama ve ortamlarının dikkat çekme, kalıcılık sağlama ve birden fazla duyuya hitap etme amacıyla tasarlandığı; görsel materyaller ve çeşitli etkinliklerle olumlu tutumu teşvik ettiği belirtilir. III. öncül yanlıştır çünkü metinde bu ortamlarda öğrenme yaşantılarının günlük hayatla ilişkilendirilerek gerçekleştirildiği özellikle vurgulanır.",
+      "ilgili_kavramlar": ["Zenginleştirme Ortamları", "Çoklu Duyu", "Günlük Hayatla İlişkilendirme"]
+    },
+    {
+      "id": "m5-t3-s05",
+      "kazanim": "Zenginleştirme İçerik boyutunda Çeşitlilik alt bölümünü diğerlerinden ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Zenginleştirmenin İçerik boyutunda 'Öğretim programının dışındaki konu, ders ve disiplinlere yer verilmeli' açıklamasıyla tanımlanan alt bölüm aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Organizasyon",
+        "B": "Karmaşıklık",
+        "C": "Ekonomiklik",
+        "D": "Soyutluk",
+        "E": "Çeşitlilik"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'deki zenginleştirme İçerik tablosunda Çeşitlilik alt bölümü, öğretim programının dışındaki konu, ders ve disiplinlere yer verilmesi olarak açıklanır. Güçlü çeldirici olan Organizasyon içeriğin temel kavramlar ve disiplinler arası bağlantılar etrafında düzenlenmesini, Karmaşıklık ise teori ve genellemelerin soyut kavramları, ilişkileri ve disiplinler arası bağlantıları kapsamasını ifade eder.",
+      "ilgili_kavramlar": ["Çeşitlilik", "Organizasyon", "Karmaşıklık", "Zenginleştirme İçerik Boyutu"]
+    },
+    {
+      "id": "m5-t3-s06",
+      "kazanim": "Seçkin Kişiler, Yöntemler ve Ekonomiklik alt bölümlerini birlikte analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Zenginleştirme tablosunun İçerik boyutundaki alt bölümler ve açıklamalarına ilişkin aşağıdaki eşleştirmelerden hangileri doğrudur?\n\nI. Seçkin Kişiler: Önemli kişilikler ve dehâlar üzerine yoğunlaşılarak öğrencilere bu kişilerle ilgili çalışma fırsatları sunulması\nII. Yöntemler: Araştırma yöntemlerinin öğretilmesi ve bu yöntemlerin pratik uygulamalarla desteklenmesi\nIII. Ekonomiklik: Program içeriğinde zaman ve kaynakların etkin bir şekilde kullanılması",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'deki İçerik tablosunda Seçkin Kişiler önemli kişilikler ve dehâlar üzerine çalışma fırsatlarını, Yöntemler araştırma yöntemlerinin öğretilip pratik uygulamalarla desteklenmesini, Ekonomiklik ise program içeriğinde zaman ve kaynakların etkin kullanımını tanımlar. Üç eşleştirme de birebir doğru olduğundan kısmi seçenekler yanlıştır.",
+      "ilgili_kavramlar": ["Seçkin Kişiler", "Yöntemler", "Ekonomiklik", "Zenginleştirme İçerik Boyutu"]
+    },
+    {
+      "id": "m5-t3-s07",
+      "kazanim": "İçerik boyutundaki Karmaşıklık ve Organizasyon alt bölümleri arasındaki farkı kavrama",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'deki zenginleştirme İçerik tablosunda 'Teori ve genellemeler; soyut kavramları, ilişkileri ve disiplinler arası bağlantıları kapsamalı' ilkesiyle açıklanan alt bölüm ile 'İçerik, temel kavramlar ve disiplinler arası bağlantılar etrafında düzenlenmeli' ilkesiyle açıklanan alt bölüm sırasıyla aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Karmaşıklık — Organizasyon",
+        "B": "Soyutluk — Çeşitlilik",
+        "C": "Organizasyon — Karmaşıklık",
+        "D": "Çeşitlilik — Soyutluk",
+        "E": "Karmaşıklık — Ekonomiklik"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Zenginleştirme tablosunda teori ve genellemelerin soyut kavramları, ilişkileri ve disiplinler arası bağlantıları kapsaması 'Karmaşıklık' alt bölümünün; içeriğin temel kavramlar ve disiplinler arası bağlantılar etrafında düzenlenmesi ise 'Organizasyon' alt bölümünün açıklamasıdır. Sıralamanın ters çevrildiği seçenek en güçlü çeldiricidir; karmaşıklık teori/genellemelerin derinliğine, organizasyon ise içeriğin düzenleniş biçimine odaklanır.",
+      "ilgili_kavramlar": ["Karmaşıklık", "Organizasyon", "Disiplinler Arası Bağlantılar"]
+    },
+    {
+      "id": "m5-t3-s08",
+      "kazanim": "Seçkin Kişiler alt bölümünü sınıf içi zenginleştirme senaryosunda tanıma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise fizik öğretmeni, öğretim programının temel öğrenme çıktılarına hâkim olan ileri düzey öğrenciler için ek bir modül tasarlamıştır. Bu modülde öğrenciler, bilim tarihinde çığır açmış Ali Kuşçu ve Aziz Sancar gibi önemli bilim insanlarının araştırma yaklaşımlarını, karşılaştıkları problemleri ve bilime katkılarını inceleyerek karşılaştırmalı çalışmalar yürütmektedir.\n\nBu uygulama zenginleştirmenin İçerik boyutundaki hangi alt bölümle doğrudan ilişkilidir?",
+      "siklar": {
+        "A": "Zaman ve kaynak kullanımına odaklanan Ekonomiklik alt bölümüyle",
+        "B": "Program dışındaki farklı ders alanlarına açılan Çeşitlilik alt bölümüyle",
+        "C": "İçeriğin temel kavramlar ve disiplinler arası bağlarla kurulduğu Organizasyon alt bölümüyle",
+        "D": "Veri yerine soyut kavramlara ağırlık veren Soyutluk alt bölümüyle",
+        "E": "Önemli kişilikler ve dehâlar üzerine çalışma sunan Seçkin Kişiler alt bölümüyle"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Öğretmenin bilim tarihindeki önemli kişilikler ve bilim insanlarının çalışmaları üzerine yoğunlaşan inceleme fırsatları sunması, zenginleştirmenin İçerik boyutundaki 'Seçkin Kişiler' alt bölümüne birebir karşılık gelir. Çeşitlilik program dışındaki konu ve disiplinlere yer vermeyi, Organizasyon ise içeriğin temel kavramlar etrafında düzenlenmesini ifade eder.",
+      "ilgili_kavramlar": ["Seçkin Kişiler", "Zenginleştirme İçerik Boyutu", "İleri Düzey Öğrenciler"]
+    },
+    {
+      "id": "m5-t3-s09",
+      "kazanim": "Soyutluk ve Organizasyon ilkelerinin disiplinler arası ders tasarımına yansımasını değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul sosyal bilgiler zümresi, ileri düzeydeki öğrenciler için hazırladığı zenginleştirme tasarımında tekil tarih ve olay listelerini azaltmış; bunun yerine 'medeniyet', 'göç' ve 'ekonomik dönüşüm' gibi soyut temel kavramlar ile genellemeler etrafında coğrafya, tarih ve sosyoloji bağlantıları kuran bir içerik düzeni oluşturmuştur.\n\nZümrenin bu içerik tasarımı zenginleştirme tablosundaki hangi iki alt bölümü öncelikli olarak yansıtmaktadır?",
+      "siklar": {
+        "A": "Öğretim Hızı ve Grup Etkileşimi",
+        "B": "Gerçek Alıcı Kitle ve Sentez Ürün",
+        "C": "Soyutluk ve Organizasyon",
+        "D": "Seçkin Kişiler ve Ekonomiklik",
+        "E": "Tercihler ve Öğrenen Merkezli Ortamlar"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Tekil verileri azaltıp soyut kavram ve genellemelere ağırlık verilmesi 'Soyutluk' alt bölümünü, içeriğin temel kavramlar ve disiplinler arası bağlantılar etrafında düzenlenmesi ise 'Organizasyon' alt bölümünü yansıtır. Öğretim Hızı ve Grup Etkileşimi Süreç boyutuna, Gerçek Alıcı Kitle ve Sentez Ürün ise Ürün boyutuna aittir.",
+      "ilgili_kavramlar": ["Soyutluk", "Organizasyon", "Zenginleştirme İçerik Boyutu"]
+    },
+    {
+      "id": "m5-t3-s10",
+      "kazanim": "Ekonomiklik ve Yöntemler alt bölümlerini okul içi zenginleştirme planlamasında analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul yöneticisi ve fen bilimleri zümresi, ileri düzey öğrencilerin katıldığı zenginleştirme atölyesinde gereksiz içerik tekrarlarını çıkararak zaman ve laboratuvar kaynaklarını verimli biçimde planlamış; ayrıca bilimsel araştırma yöntemlerini kuramsal olarak anlatmakla yetinmeyip öğrencilerin bu yöntemleri küçük saha incelemelerinde pratik olarak uygulamalarını sağlamıştır.\n\nBu planda zenginleştirmenin İçerik boyutuna ait hangi iki alt bölüm birlikte hayata geçirilmiştir?",
+      "siklar": {
+        "A": "Keşifçi Öğrenme ve Seçimde Özgürlük",
+        "B": "Dönüşümler ve Ürün Değerlendirmesi",
+        "C": "Karmaşıklık ve Seçkin Kişiler",
+        "D": "Ekonomiklik ve Yöntemler",
+        "E": "Çeşitlilik ve Süreç Çeşitlendirmesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Program içeriğinde zaman ve kaynakların etkin biçimde kullanılması İçerik boyutundaki 'Ekonomiklik', araştırma yöntemlerinin öğretilip pratik uygulamalarla desteklenmesi ise 'Yöntemler' alt bölümüne karşılık gelir. Keşifçi Öğrenme ve Süreç Çeşitlendirmesi Süreç boyutunda yer aldığı için İçerik boyutuna ait bu ikiliyi karşılamaz.",
+      "ilgili_kavramlar": ["Ekonomiklik", "Yöntemler", "Araştırma Yöntemleri", "Zenginleştirme İçerik Boyutu"]
+    }
+  ]
+}

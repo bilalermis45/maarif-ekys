@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-1",
+  "modul_adi": "Temel Yaklaşım ve Öğrenci Profili",
+  "test_no": 6,
+  "test_adi": "Medeniyet Mirası, Dil/Türkçe Politikası, Mefkûre ve Fırsat Eşitliği Derin Analiz",
+  "sorular": [
+    {
+      "id": "m1-t6-s01",
+      "kazanim": "Medeniyet mirasımızın üzerine yükseldiği temel değerleri tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nin 'Öğretim Programlarının Temel Yaklaşımı' bölümünde milletimizin sahip olduğu medeniyet mirasının üzerinde yükseldiği belirtilen değerler arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Adalet ve hikmet",
+        "B": "Merhamet ve iyilik",
+        "C": "Doğruluk ve çalışkanlık",
+        "D": "Faydalı olmak ve güzellik",
+        "E": "Rekabetçilik ve katılık"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'in 4. sayfasında medeniyet mirasımızın adalet, hikmet, merhamet, iyilik, doğruluk, çalışkanlık, faydalı olmak ve güzellik gibi değerler üzerinde yükseldiği açıkça belirtilir. Rekabetçilik ve katılık ise modelin yarıştırıcı anlayışlardan uzak, esnek ve bireysel farklılıkları gözeten maarif yaklaşımıyla bağdaşmaz.",
+      "ilgili_kavramlar": ["Medeniyet Mirası", "Hikmet", "Temel Yaklaşım"]
+    },
+    {
+      "id": "m1-t6-s02",
+      "kazanim": "Maarif yaklaşımının somut tezahürlerinin öğretim programları olduğunu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'de bilgi, beceri, eğilim ve değerlere sahip yetkin ve erdemli insanı hedefleyen 'maarif yaklaşımımızın' somut tezahürleri olarak nitelendirilen temel eğitim ögesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğretim programları",
+        "B": "Merkezi eleme sınavları",
+        "C": "Okul aile birliği tüzükleri",
+        "D": "Yalnızca ders dışı sosyal kulüpler",
+        "E": "Standartlaştırılmış seviye grupları"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'in 4. sayfasında yetkin ve erdemli insanı hedefleyen eğitim yaklaşımı olarak kavramsallaştırılan 'maarif yaklaşımımızın' somut tezahürlerinin insanın bütün yönleriyle gelişimini esas alan öğretim programları olduğu ifade edilir. Diğer seçenekler maarif yaklaşımının doğrudan somut tezahürü olarak tanımlanmamıştır.",
+      "ilgili_kavramlar": ["Maarif Yaklaşımı", "Öğretim Programları", "Yetkin ve Erdemli İnsan"]
+    },
+    {
+      "id": "m1-t6-s03",
+      "kazanim": "Mefkûre ile toplumu ve ülkesini imar eden şahsiyetler yetiştirme sorumluluğunu kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre sahip olduğu mefkûre ile toplumu ve ülkesini imar eden şahsiyetler yetiştirmek nasıl bir sorumluluk olarak ele alınmaktadır?",
+      "siklar": {
+        "A": "Yalnızca idari ve bürokratik bir görev",
+        "B": "Ahlaki bir sorumluluk",
+        "C": "Sadece teknik ve ekonomik bir yükümlülük",
+        "D": "İsteğe bağlı bireysel bir tercih",
+        "E": "Yalnızca ortaöğretime özgü bir hedef"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 4. sayfasında 'Türkiye Yüzyılı Maarif Modeli, sahip olduğu mefkûre ile toplumu ve ülkesini imar eden şahsiyetler yetiştirmeyi ahlaki bir sorumluluk olarak ele alır' ifadesi yer alır. Bu görevi yalnızca idari, teknik ya da belirli bir kademeye özgü bir yükümlülüğe indirgemek metindeki ahlaki vizyonla örtüşmez.",
+      "ilgili_kavramlar": ["Mefkûre", "Ahlaki Sorumluluk", "Millî Şahsiyet"]
+    },
+    {
+      "id": "m1-t6-s04",
+      "kazanim": "Dilin ve Türkçenin Ortak Metin'deki varoluşsal, düşünsel ve kültürel işlevlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ortak Metin'de dilin ve Türkçemizin eğitim sistemindeki konumuna ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Dil; insanın varlık dünyasına erişiminin, düşünceyi oluşturmasının ve değer üretmesinin temel aracıdır.\nII. Türkçe; bütün zenginliği, derinliği ve estetiği ile kültür unsurlarımızın nesilden nesile aktarılmasına öncülük ve eşlik eder.\nIII. Türkçemizin öğretimi, doğru kullanımı ve etkili kullanım becerilerinin kazandırılması yalnızca dil ve edebiyat dersleriyle sınırlandırılmıştır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'in 4. sayfasında dilin insanın varlık dünyasına erişiminin, düşünceyi oluşturmasının, değer üretmesinin ve kendini-başkalarını anlamlandırmasının temel aracı olduğu; Türkçenin de kültür unsurlarının nesilden nesile aktarılmasına öncülük ve eşlik ettiği belirtilir. III. öncül yanlıştır çünkü Türkçenin öğretimi temel bir politika olup eğitimin her aşamasında titizlikle gözetilir.",
+      "ilgili_kavramlar": ["Dil ve Düşünce", "Türkçemiz", "Kültürel Aktarım"]
+    },
+    {
+      "id": "m1-t6-s05",
+      "kazanim": "Bilme-sorumluluk bütünlüğünde sorumluluğun kapsadığı dört alanı çözümleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nin temel yaklaşımında bilme kavramını bütünleyen 'sorumluluk'; kişinin kendi varlığını dengeli biçimde geliştirme azminin yanında hangi alanlara yönelik eylemlerle desteklenmiş bir bütün olarak değerlendirilir?",
+      "siklar": {
+        "A": "Yalnızca aile bireylerine ve yakın akraba çevresine yönelik eylemlerle",
+        "B": "Sadece mesleki kariyer basamaklarına ve ekonomik kazanca yönelik eylemlerle",
+        "C": "Çevreye, topluma, insanlığa ve tüm kâinata yönelik eylemlerle",
+        "D": "Yalnızca okul kurallarına ve sınıf içi akademik ödevlere yönelik eylemlerle",
+        "E": "Sadece yerel yönetimlere ve okul içi sosyal kulüplere yönelik eylemlerle"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'in 4. sayfasında sorumluluğun; kişinin kendi varlığını dengeli biçimde geliştirme azminin yanında çevreye, topluma, insanlığa ve tüm kâinata yönelik eylemlerle desteklenmiş bir bütün olarak değerlendirildiği yazılıdır. Aile veya okul ödevleriyle sınırlı dar tanımlar modelin evrensel ve varoluşsal sorumluluk ufkunu karşılamaz.",
+      "ilgili_kavramlar": ["Bilme ve Sorumluluk", "Kâinat Bilinci", "Temel Yaklaşım"]
+    },
+    {
+      "id": "m1-t6-s06",
+      "kazanim": "Öğretim programlarında bilgi, beceri, eğilim ve değerleri güçlendiren unsurları ve program esnekliğini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ortak Metin'in 1.1 bölümünde öğretim programlarının tasarım ilkelerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Programlarda bilgi, beceri, eğilim ve değerler; yetenek, ilgi, ihtiyaç ve bireysel farklılıklarla güçlendirilerek ele alınır.\nII. Programların teknik açıdan gerektiğinde yenilenen, güncellenen ve sadeleşen bir esnekliğe sahip olması amaçlanır.\nIII. Programların millî, manevi ve insani değerlerimiz istikametinde hayata geçirilmesi hedeflenir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'in 4. sayfasının son paragrafında öğretim programlarında bilgi, beceri, eğilim ve değerlerin yetenek, ilgi, ihtiyaç ve bireysel farklılıklarla güçlendirildiği; programların teknik açıdan yenilenen, güncellenen, sadeleşen esnekliğe sahip olup millî, manevi ve insani değerlerimiz istikametinde hayata geçirileceği belirtilir. Her üç öncül de metinle birebir örtüşmektedir.",
+      "ilgili_kavramlar": ["Bireysel Farklılıklar", "Program Esnekliği", "Millî ve İnsani Değerler"]
+    },
+    {
+      "id": "m1-t6-s07",
+      "kazanim": "Türk eğitim sisteminin ideolojiler üstü niteliği ile ideal nesil vasıflarını ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'in 1.1 bölümünde ifade edilen Türk eğitim sisteminin temel yaklaşım ve ilkelerine ilişkin aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Bütün ideolojilerin üstünde millî bir şahsiyetin oluşumuna katkı sağlamayı amaçlar.",
+        "B": "Eleştirel düşünen, problem çözen, karar veren, mesuliyet ve ülkü sahibi nesiller yetiştirir.",
+        "C": "Milleti ve insanlık için iyi, doğru, faydalı ve güzel olanı yapmayı ideal edinir.",
+        "D": "Eğitim alma ve öğrenmeyi toplumsal güvenlik ve birliktelik bağlamında bir ödev sayar.",
+        "E": "Değerleri değişen teknik koşullara göre programın ruhundan bağımsız ek modüllerde tutar."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de değerlerin geniş bir temel yaklaşımla sistemi bütünleyen anlamlı bir olgu biçiminde programların ruhunda tabii bir şekilde yer aldığı vurgulanır; teknik koşullara göre programdan ayrılan ek modüller olarak ele alınmaz. A, B, C ve D seçeneklerindeki millî şahsiyet, mesuliyet-ülkü, iyi-doğru-faydalı-güzel ve toplumsal ödev ifadeleri metnin temel ilkeleridir.",
+      "ilgili_kavramlar": ["Millî Şahsiyet", "Mesuliyet ve Ülkü", "Değerlerin Doğal Konumu"]
+    },
+    {
+      "id": "m1-t6-s08",
+      "kazanim": "Okul yönetiminde inanç, kimlik ve sosyoekonomik farklılıklara karşı kapsayıcı tedbirler geliştirmeyi değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Kültürel ve sosyoekonomik çeşitliliğin yoğun olduğu bir ortaokulda okul müdürü; öğrencilerin inanç, kimlik veya ekonomik durumları nedeniyle herhangi bir öğrenme kaybı ya da dışlanma yaşamaması için rehberlik, beslenme, materyal ve katılım desteklerini içeren önleyici bir okul eylem planı hazırlamıştır. Müdürün bu uygulaması Ortak Metin'deki hangi temel yaklaşımla doğrudan örtüşür?",
+      "siklar": {
+        "A": "Öğrencilerin farklılıklarını dikkate alarak olası dezavantajları giderici tedbirlerle adil eğitimi tahkim etme",
+        "B": "Öğrencilerin sosyoekonomik ve kültürel farklılıklarını eğitim süreçlerinin dışında tutarak tek tip uygulama yapma",
+        "C": "Fırsat eşitliğini yalnızca merkezi sınavlara hazırlık kurslarının açılmasıyla sınırlandırarak başarıyı sıralama",
+        "D": "İnanç ve kimlik farklılıklarına sahip öğrencileri ayrı şubelerde toplayarak homojen öğrenme grupları oluşturma",
+        "E": "Eğitim hakkının kapsamını yalnızca zorunlu temel eğitim kademesiyle daraltıp hayat boyu erişimi erteleme"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'in 4. sayfasında TYMM'nin öğrencilerin inanç, kimlik ya da sosyoekonomik durumları nedeniyle dezavantajlı olmadığı bir öğrenme süreci tasarladığı ve bu farklılıkları dikkate alarak olası dezavantajları giderici tedbirlerle herkes için adil bir eğitim sürecini tahkim ettiği belirtilir. Farklılıkları yok sayan tek tip uygulamalar veya ayrıştırıcı gruplamalar modelin temel yaklaşımına aykırıdır.",
+      "ilgili_kavramlar": ["Fırsat Eşitliği", "Adil Eğitim Süreci", "Kapsayıcılık"]
+    },
+    {
+      "id": "m1-t6-s09",
+      "kazanim": "Dilin düşünce oluşturma, değer üretme ve kendini anlamlandırma işlevini sınıf içi senaryoda tanıma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesinde coğrafya, felsefe ve biyoloji öğretmenleri ortak bir çalışma yürüterek öğrencilerin bilimsel kavramları yalnızca ezberlemek yerine Türkçenin anlam derinliği ve estetiği içinde kavramsallaştırmalarını, düşüncelerini özgün cümlelerle inşa etmelerini ve yerel kültür unsurlarını gelecek kuşaklara aktaracak metinler üretmelerini sağlamıştır. Bu uygulama Ortak Metin'de dilin hangi temel işlevini doğrudan yansıtır?",
+      "siklar": {
+        "A": "Dilin yalnızca sözel derslerde gramer kurallarını ölçen teknik bir araç olmasını",
+        "B": "İnsanın varlık dünyasına erişiminin, düşünce oluşturmasının ve değer üretmesinin aracı olmasını",
+        "C": "Disiplinler arası iş birliğinin yalnızca yabancı dil dersleriyle sınırlı tutulması gerekliliğini",
+        "D": "Kültür unsurlarının yalnızca program dışı etkinliklerde ve okul dışında aktarılması gerektiğini",
+        "E": "Öğretim programlarının teknik esnekliğinin dil öğretiminde standartları kaldırdığı anlayışını"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de dilin insanın varlık dünyasına erişiminin, düşünceyi oluşturmasının, değer üretmesinin ve kendini-başkalarını anlamlandırmasının temel aracı olduğu; Türkçenin de estetiği ve derinliğiyle kültür unsurlarının nesilden nesile aktarılmasına öncülük ettiği vurgulanır. Dili yalnızca dil bilgisi ölçen teknik bir araç olarak görmek bu bütüncül yaklaşımı daraltır.",
+      "ilgili_kavramlar": ["Türkçemiz", "Varlık Dünyasına Erişim", "Değer Üretme"]
+    },
+    {
+      "id": "m1-t6-s10",
+      "kazanim": "Okul yönetiminde medeniyet kurucusu, mesuliyet ve ülkü sahibi nesil vizyonunu hayata geçirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen ve teknoloji lisesi müdürü, öğrencilerin yalnızca var olan teknolojik ve toplumsal düzene uyum sağlayan pasif uygulayıcılar olarak kalmamasını hedeflemekte; bunun için öğrencilerin eleştirel düşünerek toplumsal sorunlara kararlı çözümler ürettiği, ülkesini ve insanlığı imar etme idealiyle proje geliştirdiği bir okul kültürü kurmaktadır. Müdürün benimsediği bu vizyon Ortak Metin'deki hangi temel ilkeyi en doğrudan karşılar?",
+      "siklar": {
+        "A": "Öğrenme süreçlerinin yalnızca bireysel akademik sınav rekabeti üzerine inşa edilmesi ilkesini",
+        "B": "İdeolojik yaklaşımlar çerçevesinde tek yönlü bir öğrenci kimliği oluşturulması anlayışını",
+        "C": "Eğitimin geçmiş medeniyet birikimini dışlayarak yalnızca güncel teknik becerilere odaklanmasını",
+        "D": "Mesuliyet ve ülkü sahibi, etkin medeniyet kurucusu ve geliştiricisi nesiller yetiştirmeyi",
+        "E": "Okul içi bilimsel projelerin toplumsal sorumluluk ve değer boyutundan tamamen ayrıştırılmasını"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'in 4. sayfasında eleştirel düşünen, problem çözen, karar veren, mesuliyet ve ülkü sahibi; yalnızca medeniyete uyum sağlamakla yetinmeyip etkin olarak medeniyet kurucusu ve geliştiricisi nesiller yetiştirmenin eğitim sistemimizin temel ilkeleri arasında olduğu vurgulanır. Rekabetçi sınav odaklılık veya değerden arındırılmış teknik eğitim bu mefkûreyle çelişmektedir.",
+      "ilgili_kavramlar": ["Medeniyet Kurucusu Nesil", "Mesuliyet ve Ülkü", "Mefkûre"]
+    }
+  ]
+}

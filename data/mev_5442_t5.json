@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5442",
+  "modul_adi": "5442 Sayılı İl İdaresi Kanunu",
+  "test_no": 5,
+  "test_adi": "5442 Valinin Genel Emir, Kolluk Yetkisi, Kamu Düzeni ve Askeri Yardım İsteme (m.11)",
+  "sorular": [
+    {
+      "id": "mev-5442-t5-s01",
+      "kazanim": "Valinin ildeki genel ve özel kolluk kuvvetleri üzerindeki amirlik konumunu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 11. maddesinin (A) fıkrasına göre il sınırları içinde bulunan genel ve özel bütün kolluk kuvvet ve teşkilatının amiri aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İlde görev yapan Cumhuriyet başsavcısı",
+        "B": "İl garnizon ve jandarma bölge komutanı",
+        "C": "İlin en büyük mülki amiri olan vali",
+        "D": "İl emniyet müdürlüğü asayiş şube müdürü",
+        "E": "Büyükşehir veya il belediye encümeni başkanı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı Kanun'un 11/A maddesine göre vali, il sınırları içinde bulunan genel ve özel bütün kolluk kuvvet ve teşkilatının amiridir; suç işlenmesini önlemek, kamu düzen ve güvenini korumak için gereken tedbirleri alır ve bu teşkilat amir ve memurları valinin emirlerini derhâl yerine getirmekle yükümlüdür. En güçlü çeldirici olan A şıkkındaki Cumhuriyet başsavcısı ise yalnızca adli kolluk faaliyetleri bakımından görev yapar.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 11/A",
+        "Kolluk Amirliği"
+      ]
+    },
+    {
+      "id": "mev-5442-t5-s02",
+      "kazanim": "Valinin ildeki belirli yerlere giriş ve çıkışı sınırlayabileceği azami süreyi bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 11/C maddesine göre vali, kamu düzeni veya güvenliğinin olağan hayatı durduracak şekilde bozulduğu ya da bozulacağına ilişkin ciddi belirtilerin bulunduğu hâllerde, kamu düzenini bozabileceği şüphesi bulunan kişiler için ildeki belirli yerlere girişi ve çıkışı en fazla kaç gün süreyle sınırlayabilir?",
+      "siklar": {
+        "A": "Yedi günü geçmemek üzere",
+        "B": "On günü geçmemek üzere",
+        "C": "Yirmi beş günü geçmemek üzere",
+        "D": "On beş günü geçmemek üzere",
+        "E": "Otuz günü geçmemek üzere"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı Kanun'un 11/C maddesine göre vali, kamu düzeni veya güvenliğinin olağan hayatı durduracak veya kesintiye uğratacak şekilde bozulduğu ya da bozulacağına ilişkin ciddi belirtilerin bulunduğu hâllerde on beş günü geçmemek üzere ildeki belirli yerlere girişi ve çıkışı kamu düzeni ya da kamu güvenliğini bozabileceği şüphesi bulunan kişiler için sınırlayabilir. En güçlü çeldirici olan E şıkkındaki otuz gün süresi bu yetki için öngörülmemiştir.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 11/C",
+        "On Beş Gün Sınırı"
+      ]
+    },
+    {
+      "id": "mev-5442-t5-s03",
+      "kazanim": "Valinin 11/C kapsamında ilan ettiği genel emir ve kararlara uymamanın yaptırımını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 11/C ve 66. maddelerine göre valinin kamu düzeni ve güvenliğini sağlamak amacıyla aldığı ve usulüne uygun olarak ilan ettiği karar ve tedbirlere uymayanlar hakkında aşağıdakilerden hangisi uygulanır?",
+      "siklar": {
+        "A": "Doğrudan vali tarafından hapis cezasına hükmedilir.",
+        "B": "İl idare kurulu kararıyla kamu haklarından men uygulanır.",
+        "C": "Yalnızca yazılı uyarma belgesi düzenlenmekle yetinilir.",
+        "D": "Belediye encümenince süresiz ticaret yasağı kararı verilir.",
+        "E": "Kabahatler Kanunu'nun 32. maddesi hükmü uygulanır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı Kanun'un 11/C maddesi, il genel kurulunca veya idare kurullarınca yahut en büyük mülkiye amirleri tarafından kanunların verdiği yetkiye istinaden ittihaz ve usulen tebliğ veya ilan olunan karar ve tedbirlerin tatbik ve icrasına muhalefet edenler hakkında 66. madde hükmünün uygulanacağını düzenler. 66. maddeye göre ise bu fiiller hakkında 5326 sayılı Kabahatler Kanunu'nun 32. maddesi (emre aykırı davranış) uyarınca idari para cezası uygulanır. A şıkkı idarenin hapis cezası verememesi ilkesine aykırıdır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 66",
+        "Genel Emir Yaptırımı"
+      ]
+    },
+    {
+      "id": "mev-5442-t5-s04",
+      "kazanim": "Valinin 11/C maddesi kapsamındaki olağan hayatı kesintiye uğratan durum tedbirlerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 11/C maddesine göre kamu düzeninin olağan hayatı durduracak şekilde bozulması veya ciddi belirtilerin bulunması hâlinde vali aşağıdaki tedbirlerden hangilerini alabilir?\n\nI. Belli yerlerde veya saatlerde kişilerin dolaşmalarını, toplanmalarını ve araçların seyirlerini düzenleme veya kısıtlama\nII. Ruhsatlı da olsa her çeşit silah ve merminin taşınması ile naklini yasaklama\nIII. İl sınırları içindeki tüm mahkemelerin yargılama faaliyetlerini otuz gün süreyle tatil etme",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı Kanun'un 11/C maddesine göre vali, kamu düzeni veya güvenliğinin olağan hayatı durduracak şekilde bozulduğu ya da bozulacağına dair ciddi belirtilerin bulunduğu hâllerde belli yerlerde veya saatlerde kişilerin dolaşmalarını, toplanmalarını, araçların seyirlerini düzenleyebilir veya kısıtlayabilir (I) ve ruhsatlı da olsa her çeşit silah ve merminin taşınması ve naklini yasaklayabilir (II). Buna karşılık yargı bağımsızlığı gereği valinin mahkemelerin faaliyetlerini tatil etme yetkisi bulunmadığından III yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Önleyici Kolluk",
+        "Silah Taşıma Yasağı"
+      ]
+    },
+    {
+      "id": "mev-5442-t5-s05",
+      "kazanim": "Valinin il içi kolluk personelinin yerini değiştirme yetkisinin sınırlarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 11/Ç maddesine göre valinin kolluk mensuplarının yerini değiştirme yetkisiyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Vali, kolluk personelini komşu illere de sürekli olarak nakledebilir.",
+        "B": "Vali, il içine münhasır olarak geçici veya sürekli yer değiştirebilir.",
+        "C": "Vali, yalnızca polis memurlarının yerini değiştirebilir; jandarmaya karışamaz.",
+        "D": "Vali, yer değişikliği yapmadan önce mutlaka il idare kurulundan onay alır.",
+        "E": "Vali, yer değişikliği yaptıktan sonra ilgili bakanlıklara bilgi vermek zorunda değildir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı Kanun'un 11/Ç maddesine göre vali; jandarma, polis, gümrük muhafaza ve diğer özel kolluk kuvvetlerinin bütün ast ve üstlerinin il içine münhasır olmak üzere geçici veya sürekli olarak yerlerini değiştirebilir ve hemen ilgili bakanlıklara bilgi verir. En güçlü çeldirici olan C şıkkı jandarma ve özel kolluğu dışarıda bıraktığı için, E şıkkı ise ilgili bakanlıklara derhâl bilgi verme yükümlülüğünü reddettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 11/Ç",
+        "Kolluk Yer Değişikliği"
+      ]
+    },
+    {
+      "id": "mev-5442-t5-s06",
+      "kazanim": "Valinin askeri birliklerden yardım isteme usulü ve emir-komuta ilişkisini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 11/D maddesine göre valinin askeri birliklerden yardım istemesi süreciyle ilgili aşağıdakilerden hangileri doğrudur?\n\nI. İhtiyaç duyulan kuvvetlerin İçişleri Bakanlığından mı, askeri birliklerden mi yoksa her iki makamdan mı talep edileceği yardım isteyen vali tarafından takdir edilir.\nII. Acil durumlarda yardım isteği, sonradan yazılı şekle dönüştürülmek kaydıyla sözlü olarak da yapılabilir.\nIII. Yardıma gelen askeri kuvvet, il emniyet müdürünün emir-komuta zinciri altına girerek görev yapar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı Kanun'un 11/D maddesine göre ihtiyaç duyulan kuvvetlerin İçişleri Bakanlığından veya askeri birliklerden yahut her iki makamdan talep edilmesi yardım talebinde bulunan vali tarafından takdir edilir (I). Acil durumlarda istek sonradan yazılı şekle dönüştürülmek kaydıyla sözlü yapılabilir (II). Ancak yardıma gelen askeri kuvvet kendi komutanının sorumluluğu altında ve askeri emir-komuta zinciri içinde hareket eder; il emniyet müdürünün emrine girmez. Bu nedenle III yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 11/D",
+        "Askeri Birliklerden Yardım"
+      ]
+    },
+    {
+      "id": "mev-5442-t5-s07",
+      "kazanim": "Valinin sınır ve kıyı emniyeti ile kolluk kuvvetleri üzerindeki yetkilerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 11. maddesi hükümlerine göre valinin kolluk ve kamu düzenine ilişkin yetkileri hakkında aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Memleketin sınır ve kıyı emniyetine ilişkin işleri yürürlükteki hükümlere göre yürütür.",
+        "B": "İl sınırları içinde önleyici kolluk yetkisini kullanarak gerekli tedbirleri alır.",
+        "C": "İlde çıkan olayları kendi kuvvetleriyle önleyemezse diğer illerin kolluklarından yardım isteyebilir.",
+        "D": "Valinin askeri birliklerden yaptığı yardım istemi komutanlığın takdirine göre bekletilebilir.",
+        "E": "Genel ve özel kolluk teşkilatının amirleri valinin verdiği emirleri derhâl yerine getirir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı Kanun'un 11/D maddesine göre valinin yaptığı yardım istemi geciktirilmeksizin yerine getirilir; dolayısıyla askeri komutanlığın bu istemi takdirine göre bekletmesi söz konusu olamaz. A şıkkı 11/B'ye, B şıkkı 11/C'ye, C şıkkı 11/D'ye ve E şıkkı 11/A'ya tam olarak uygundur. En güçlü çeldirici olan C şıkkı, diğer illerin kolluk kuvvetlerinden İçişleri Bakanlığı aracılığıyla yararlanılabilmesini doğru yansıtmaktadır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Yardım İstemi",
+        "Sınır ve Kıyı Emniyeti"
+      ]
+    },
+    {
+      "id": "mev-5442-t5-s08",
+      "kazanim": "Acil kamu düzeni olayında valinin sözlü askeri yardım talebi ve koordinasyon usulünü senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde aniden büyüyen geniş çaplı bir kamu düzeni olayının mevcut polis ve jandarma kuvvetleriyle kontrol altına alınamayacağı anlaşılmıştır. Vali, zaman kaybını önlemek için en yakın kara birliği komutanlığına telefonla ulaşarak acil yardım istemiştir. 5442 sayılı Kanun'un 11/D maddesine göre bu sürecin hukuka uygun yürütülmesi için aşağıdakilerden hangisi gereklidir?",
+      "siklar": {
+        "A": "Sözlü yardım talebi hiçbir hâlde geçerli olmadığından yazılı evrak ulaşana kadar birlik beklemelidir.",
+        "B": "Yardıma gelen askeri birliğin tüm komuta yetkisi doğrudan il jandarma komutanına devredilmelidir.",
+        "C": "Sözlü yardım istemi yeterli olduğundan olay sonrasında herhangi bir yazılı teyit düzenlenmez.",
+        "D": "Askeri birlik, görevin kapsamını valiye danışmadan tamamen tek taraflı biçimde belirlemelidir.",
+        "E": "Sözlü istek sonradan yazılıya dönüştürülmeli, görev kapsamı vali ile koordine edilmelidir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı Kanun'un 11/D maddesine göre acil durumlarda valinin yardım isteği sonradan yazılı şekle dönüştürülmek kaydıyla sözlü olarak yapılabilir ve valinin yaptığı yardım istemi geciktirilmeksizin yerine getirilir. Yardıma gelen askeri kuvvetin görevinin kapsamı vali ile koordine edilerek ilgili komutan tarafından belirlenir ve birlik kendi emir-komuta zinciri içinde hareket eder. En güçlü çeldirici olan A şıkkı acil hâl istisnasını göz ardı ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Sözlü Yardım Talebi",
+        "Vali-Komutan Koordinasyonu"
+      ]
+    },
+    {
+      "id": "mev-5442-t5-s09",
+      "kazanim": "Valinin 11/C kapsamındaki silah taşıma yasağı ve giriş-çıkış sınırlamasını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde yaklaşan kritik bir süreçte kamu güvenliğinin olağan hayatı durduracak şekilde bozulacağına dair ciddi istihbarat ve belirtiler ortaya çıkmıştır. Vali, 10 gün süreyle ildeki belirli bölgelere şüpheli kişilerin giriş-çıkışını sınırlamış ve ruhsatlı da olsa her çeşit silah ile merminin taşınmasını yasaklamıştır. 5442 sayılı Kanun'un 11/C maddesine göre bu kararın hukuki durumu nedir?",
+      "siklar": {
+        "A": "On beş günlük azami süre aşılmadığından ve kanuni şartlar oluştuğundan hukuka uygundur.",
+        "B": "Ruhsatlı silahların taşınması hiçbir olağan durumda vali kararıyla yasaklanamayacağından hukuksuzdur.",
+        "C": "Giriş-çıkış sınırlaması yalnızca Cumhurbaşkanlığı olağanüstü hâl ilanı sonrasında alınabilir.",
+        "D": "Süre yedi günü aştığı için kararın yürürlüğe girmesi il genel meclisi onayına bağlıdır.",
+        "E": "Vali yalnızca araç trafiğini kısıtlayabilir; kişilerin giriş-çıkışını sınırlama yetkisi yoktur."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı Kanun'un 11/C maddesi valiye, kamu düzeni veya güvenliğinin olağan hayatı durduracak veya kesintiye uğratacak şekilde bozulduğu ya da bozulacağına ilişkin ciddi belirtilerin bulunduğu hâllerde 15 günü geçmemek üzere belirli yerlere giriş-çıkışı şüpheli kişiler için sınırlama ve ruhsatlı da olsa her çeşit silah ile merminin taşınması ve naklini yasaklama yetkisi verir. 10 günlük süre kanuni sınırın içindedir. En güçlü çeldirici olan B şıkkı maddenin 'ruhsatlı da olsa' ibaresiyle çeliştiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Giriş-Çıkış Sınırlaması",
+        "Ruhsatlı Silah Yasağı"
+      ]
+    },
+    {
+      "id": "mev-5442-t5-s10",
+      "kazanim": "Valinin il içi kolluk görevlisinin yerini değiştirme ve bakanlığa bildirim kuralını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde okul çevrelerinin güvenliğinden sorumlu kolluk birimlerinde koordinasyon sorunu yaşanması üzerine vali, merkez ilçedeki bir emniyet amiri ile bir gümrük muhafaza görevlisinin yerini il sınırları içinde kalmak kaydıyla sürekli olarak değiştirmiştir. 5442 sayılı Kanun'un 11/Ç maddesine göre valinin bu işlemden sonra yapması gereken zorunlu işlem nedir?",
+      "siklar": {
+        "A": "Yer değişikliğinin kesinleşmesi için il idare kurulundan geriye dönük onay kararı almak",
+        "B": "Yaptığı il içi yer değişikliğini gecikmeksizin ilgili bakanlıklara derhâl bildirmek",
+        "C": "Gümrük muhafaza personeli özel kolluk olduğu için onun hakkındaki kararı iptal etmek",
+        "D": "Değişiklik kararını Resmî Gazete'de yayımlatmak üzere Cumhurbaşkanlığına göndermek",
+        "E": "Emniyet amirinin yer değişikliği için Cumhuriyet başsavcısının yazılı muvafakatini istemek"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı Kanun'un 11/Ç maddesine göre vali; jandarma, polis, gümrük muhafaza ve diğer özel kolluk kuvvetlerinin bütün ast ve üstlerinin il içine münhasır olmak üzere geçici veya sürekli olarak yerlerini değiştirebilir ve hemen ilgili bakanlıklara (İçişleri ve ilgili ticaret/gümrük bakanlığına) bilgi verir. En güçlü çeldirici olan C şıkkı, 11/Ç maddesinin gümrük muhafaza ve özel kolluk kuvvetlerini açıkça kapsadığını gözden kaçırdığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Özel Kolluk",
+        "Bakanlığa Bildirim"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-tarih",
+  "modul_adi": "Tarih (Kültür ve Medeniyet)",
+  "test_no": 22,
+  "test_adi": "Tarih — Seri 8 (Türk-İslam Devletleri, Anadolu Selçuklu ve Kültür)",
+  "sorular": [
+    {
+      "id": "gk-t22-s01",
+      "kazanim": "İlk Türk-İslam devletlerinde vezirlik ve üst düzey saray unvanlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "İlk Türk-İslam devletlerinde saray teşkilatının başında yer alıp divan başkanlığına vekâlet eden vezir görevlisi, Karahanlılar Devleti'nde aşağıdaki unvanlardan hangisiyle anılmıştır?",
+      "siklar": {
+        "A": "Gaznelilerde kullanılan Hace-i Buzurg unvanı",
+        "B": "Karahanlılarda kullanılan Yuğruş unvanı",
+        "C": "Saray muhafızı olan Emir-i Candar görevi",
+        "D": "Yazışmaları yürüten Tamgacı görevi",
+        "E": "Hükümdar ailesinden gelen Melik unvanı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Karahanlılarda vezire Yuğruş, Gaznelilerde ise Hace-i Buzurg adı verilmiştir. Emir-i Candar saray muhafazasından, Tamgacı ise hükümdar ve divan yazışmalarından sorumlu saray görevlileridir.",
+      "ilgili_kavramlar": [
+        "Karahanlılar",
+        "Yuğruş",
+        "Hace-i Buzurg",
+        "Vezir"
+      ]
+    },
+    {
+      "id": "gk-t22-s02",
+      "kazanim": "Türk-İslam devletlerindeki hükümdarlık alametlerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türk-İslam devletlerinde hükümdarın egemenlik sembolleri arasında yer alan ve törenler ile seferlerde hükümdarın başı üzerinde taşınan saltanat şemsiyesine verilen ad aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Halifenin gönderdiği onay belgesi Menşur",
+        "B": "Mızrağa bağlanan at kuyruğu olan Tuğ",
+        "C": "Belirli vakitlerde çalınan Nevbet davulu",
+        "D": "Saltanat şemsiyesi olarak bilinen Çetr",
+        "E": "Kaftanın üstüne takılan püskül Sorguç"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Çetr, Türk-İslam devletlerinde hükümdarlık sembollerinden biri olan saltanat şemsiyesidir. Menşur halifenin hükümdarlığı onayladığı belge, sorguç ise kaftana veya başlığa takılan süs püskülüdür.",
+      "ilgili_kavramlar": [
+        "Çetr",
+        "Hükümdarlık Alametleri",
+        "Menşur",
+        "Sorguç"
+      ]
+    },
+    {
+      "id": "gk-t22-s03",
+      "kazanim": "Selçuklu dönemi ihtisas medreselerinin uzmanlık alanlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Selçuklular döneminde Nizamiye Medreseleri yanında açılan ihtisas medreselerinden, Kur'an-ı Kerim ile ilgili ilimlerin öğretildiği ve hafız yetiştirilen kurum aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Hafız yetiştiren Dârü'l-kurra medresesi",
+        "B": "Hadis ilmi okutan Dârü'l-hadis medresesi",
+        "C": "Tıp eğitimi verilen Dârü't-tıp kurumu",
+        "D": "Şehzadeleri eğiten Atabeylik kurumu",
+        "E": "Halkı eğiten yaygın Ahilik teşkilatı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Selçuklularda ihtisas medreseleri üçe ayrılır; Dârü'l-kurra Kur'an ilimleri öğretilip hafız yetiştirilen medresedir. Dârü'l-hadis hadis ilimlerine, Dârü't-tıp (Dârü'ş-şifa) ise tıp eğitimi ve tedaviye ayrılmıştır.",
+      "ilgili_kavramlar": [
+        "Dârü'l-kurra",
+        "İhtisas Medreseleri",
+        "Selçuklu Eğitimi"
+      ]
+    },
+    {
+      "id": "gk-t22-s04",
+      "kazanim": "Medrese teşkilatındaki görevli ve öğrenci terimlerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türk-İslam medrese teşkilatında vakfın idaresinden sorumlu yöneticiye mütevelli, ders veren hocalara müderris denilirken, müderrislerin yardımcılığını üstlenen asistanlara aşağıdaki adlardan hangisi verilmiştir?",
+      "siklar": {
+        "A": "Medrese vakfını yöneten Mütevelli",
+        "B": "Lisans düzeyi öğrencisi Danişment",
+        "C": "İcazet belgesini alan kişi Mülâzım",
+        "D": "İleri seviyedeki öğrenci olan Fakih",
+        "E": "Müderris yardımcısı asistanı Muid"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Medreselerde hocalara müderris, onların ders tekrarı ve eğitim süreçlerinde görev alan asistanlarına muid adı verilirdi. Danişment üst düzey medrese öğrencisini, mülâzım ise öğrenimini bitirip icazet alanları ifade eder.",
+      "ilgili_kavramlar": [
+        "Muid",
+        "Müderris",
+        "Danişment",
+        "Medrese Teşkilatı"
+      ]
+    },
+    {
+      "id": "gk-t22-s05",
+      "kazanim": "İlk Türk-İslam devletlerinde hükümdar unvanlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "İlk Türk-İslam devletleri ve hükümdarların kullandıkları unvanlara ilişkin;\nI. İhşidiler hükümdarları beyaz güneş anlamına gelen Akşit unvanını kullanmıştır.\nII. Tarihte Sultan unvanını kullanan ilk Türk hükümdarı Gazneli Mahmut'tur.\nIII. Büyük Selçuklu Sultanı Tuğrul Bey'e Ebu'l Feth (Fetihler Babası) unvanı verilmiştir.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "İhşidiler Akşit (Beyaz Güneş) unvanını, Gazneli Mahmut ise tarihte ilk kez Sultan unvanını kullanmıştır. Ebu'l Feth (Fetihler Babası) unvanı Tuğrul Bey'e değil, Sultan Alparslan'a verilmiştir; Tuğrul Bey'in unvanı Doğu'nun ve Batı'nın Sultanı'dır.",
+      "ilgili_kavramlar": [
+        "Akşit",
+        "Sultan",
+        "Ebu'l Feth",
+        "Alparslan",
+        "Tuğrul Bey"
+      ]
+    },
+    {
+      "id": "gk-t22-s06",
+      "kazanim": "Büyük Selçuklu saray teşkilatındaki görevlilerin sorumluluklarını eşleştirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Büyük Selçuklu Devleti saray teşkilatında görev yapan memurlar ve görevlerine ilişkin;\nI. Emir-i Alem, bayrak ve sancakları korumak ve taşımakla görevlidir.\nII. Emir-i Ahur, hükümdar ve saray atlarının bakımından sorumludur.\nIII. Serhenk, hükümdarın giyim-kuşam işlerini ve kıyafet hazırlığını yürütür.\neşleştirmelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Emir-i Alem bayrak ve sancaklardan, Emir-i Ahur ise saray atlarının bakımından sorumlu görevlidir. Hükümdarın giyim-kuşamından sorumlu görevli Serhenk değil Camedar'dır; Serhenk tören ve seyahatlerde yol düzenini sağlar.",
+      "ilgili_kavramlar": [
+        "Emir-i Alem",
+        "Emir-i Ahur",
+        "Camedar",
+        "Serhenk"
+      ]
+    },
+    {
+      "id": "gk-t22-s07",
+      "kazanim": "İlk Türk-İslam devletlerinde resmî dil, bilim dili ve konuşma dili tercihlerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "İlk Müslüman-Türk devletlerinde kullanılan dillerle ilgili olarak;\nI. Büyük Selçuklularda resmî yazı dili Farsça, bilim dili Arapça olup halk Türkçe konuşmuştur.\nII. Harzemşahlarda resmî dil Farsça, bilim dili Arapça ve halk dili Türkçe olarak benimsenmiştir.\nIII. Memlüklerde sarayda ve orduda Türkçe konuşulmuş, resmî dil olarak da Türkçe kullanılmıştır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Hem Büyük Selçuklularda hem Harzemşahlarda resmî yazı dili Farsça, bilim dili Arapça olmuş; halk ise Türkçeyi sürdürmüştür. Memlükler ise kuruldukları Arap coğrafyasında kimliklerini korumak amacıyla sarayda, orduda ve resmî alanda Türkçeyi kullanmışlardır.",
+      "ilgili_kavramlar": [
+        "Selçuklular",
+        "Harzemşahlar",
+        "Memlükler",
+        "Resmî Dil"
+      ]
+    },
+    {
+      "id": "gk-t22-s08",
+      "kazanim": "Türk-İslam döneminde kaleme alınan temel bilim ve edebiyat eserlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türk-İslam kültür ve bilim tarihinde kaleme alınan önemli eserler hakkında;\nI. Tarih-i Yemin adlı eser Utbi tarafından yazılmıştır.\nII. Asar-ı Bakiye adlı eser ünlü bilgin El-Biruni'ye aittir.\nIII. Mukaddimetü'l-Edeb adlı gramer eseri Kaşgarlı Mahmud tarafından yazılmıştır.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız II",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Tarih-i Yemin Utbi'nin, Asar-ı Bakiye ise El-Biruni'nin eseridir. Mukaddimetü'l-Edeb ise Harzemşahlar döneminde yaşamış Zemahşeri'nin gramer kitabıdır; Kaşgarlı Mahmud'un eseri 1072-1074 yılları arasında tamamlanan Divanü Lügati't-Türk'tür.",
+      "ilgili_kavramlar": [
+        "Utbi",
+        "El-Biruni",
+        "Zemahşeri",
+        "Mukaddimetü'l-Edeb"
+      ]
+    },
+    {
+      "id": "gk-t22-s09",
+      "kazanim": "Büyük Selçuklu maliye ve vergi kaynakları ile toprak türlerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Büyük Selçuklu Devleti'nin toprak yönetimi ve vergi gelirlerine ilişkin;\nI. Gayrimüslim erkeklerden askere gitmemeleri karşılığında alınan vergi cizyedir.\nII. Vergi gelirleri hükümdara ve hanedan üyelerine ayrılan topraklara has arazi denir.\nIII. Devletin gelir elde etmek amacıyla şahıslara miras bıraktığı topraklara vakıf arazi denir.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Cizye gayrimüslim erkeklerden askerlik muafiyeti karşılığı alınan vergi, has arazi ise gelirleri hükümdar ve hanedan üyelerine ayrılan topraktır. Üçüncü öncülde tanımlanan özel mülkiyete konu toprak vakıf değil mülk arazidir; vakıf arazi geliri hayır kurumlarına bırakılan arazidir.",
+      "ilgili_kavramlar": [
+        "Cizye",
+        "Has Arazi",
+        "Mülk Arazi",
+        "Vakıf Arazi"
+      ]
+    },
+    {
+      "id": "gk-t22-s10",
+      "kazanim": "Anadolu Selçukluları döneminde eğitime ve kültüre katkı sağlayan düşünürleri bilme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Anadolu Selçukluları ve beylikler döneminde eğitime katkı sağlayan düşünürlerle ilgili;\nI. Yunus Emre'nin doğumunun 750. yılı nedeniyle 1991 yılı UNESCO tarafından Yunus Emre Sevgi Yılı ilan edilmiştir.\nII. 1996-1997 yılı UNESCO tarafından uluslararası Nasrettin Hoca Yılı ilan edilmiştir.\nIII. Ahilik teşkilatının kurucusu Ahi Evran'ın temel eğitim felsefesi kâmil insan yetiştirmektir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1991 yılı UNESCO tarafından Yunus Emre Sevgi Yılı, 1996-1997 yılı ise uluslararası Nasrettin Hoca Yılı ilan edilmiştir. Ahi Evran'ın kurduğu Ahilik teşkilatının temel hedefi de hem mesleki hem ahlaki açıdan kâmil insan yetiştirmektir.",
+      "ilgili_kavramlar": [
+        "Yunus Emre",
+        "Nasrettin Hoca",
+        "Ahi Evran",
+        "UNESCO"
+      ]
+    },
+    {
+      "id": "gk-t22-s11",
+      "kazanim": "İbn-i Sina'nın altı öğretim türünü sınıf içi eğitim uygulamalarıyla ilişkilendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesinde eğitim felsefesi semineri veren tarih öğretmeni, İbn-i Sina'nın altı öğretim türünü örneklerle açıklamıştır. Bir öğrencinin karşılaştığı tarihi olayları, bu olayların nedenlerini ve toplumsal etkilerini analiz ederek öğrenmesini sağladığını belirttiği etkinlik, İbn-i Sina'nın aşağıdaki öğretim türlerinden hangisiyle doğrudan örtüşmektedir?",
+      "siklar": {
+        "A": "Tenbihi öğretim olarak adlandırılan yaklaşım",
+        "B": "Örneklerle kavratmayı sağlayan Zihni öğretim",
+        "C": "Gösteriyle araç kullandıran Sınai öğretim",
+        "D": "Tekrarlara dayalı yürütülen Telkini öğretim",
+        "E": "Öğüt ve nasihat içeren Te'dibi öğretim türü"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "İbn-i Sina'nın altı öğretim türü arasında öğrenciye karşılaştığı olayları, nedenlerini ve etkilerini öğretmek tenbihi öğretim olarak tanımlanır. Zihni öğretim konuları örneklerle açıklamayı, sınai öğretim araç-gereç kullanımını, telkini öğretim ise tekrarları esas alır.",
+      "ilgili_kavramlar": [
+        "İbn-i Sina",
+        "Tenbihi Öğretim",
+        "Zihni Öğretim",
+        "Eğitim Tarihi"
+      ]
+    },
+    {
+      "id": "gk-t22-s12",
+      "kazanim": "Anadolu Selçuklu ve Büyük Selçuklu dönemi eğitim kurumlarının işlevlerini değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdür yardımcısı, 'Türk-İslam Devletlerinde Eğitim Kurumları' panosunda aşağıdaki bilgilere yer vermiştir:\n1. İlk medreseler Karahanlılar döneminde açılmış ve dünya tarihinde ilk kez burslu öğrencilik sistemi uygulanmıştır.\n2. Büyük Selçuklu Devleti'nde ilk medrese Tuğrul Bey tarafından Nişabur'da açılmıştır.\n3. Selçuklularda kurulan Bimaristanlar yalnızca hasta tedavisi yapılan, tıp eğitimiyle ilgisi olmayan yapılardır.\n4. Nizamiye Medreseleri, maddi durumu yetersiz öğrencilere de fırsat eşitliği sunan özerk kurumlardır.\nBuna göre panodaki numaralandırılmış bilgilerden hangisi tarihsel açıdan **yanlıştır**?",
+      "siklar": {
+        "A": "Karahanlılara ilişkin 1. maddede yer alan bilgi",
+        "B": "Tuğrul Bey'e ilişkin 2. maddede yer alan bilgi",
+        "C": "Nizamiye Medreselerine ait 4. maddedeki bilgi",
+        "D": "Panodaki 1. ve 2. maddelerin ikisi birlikte",
+        "E": "Bimaristanlara ait 3. maddede yer alan bilgi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Selçuklular döneminde kurulan Bimaristanlar (Bimarhane) hem hastaların tedavi edildiği şifahane hem de tıp fakültesi görevi üstlenen eğitim kurumlarıdır. Diğer üç maddede Karahanlıların burslu sistemi, Tuğrul Bey'in Nişabur medresesi ve Nizamiye Medreselerinin fırsat eşitliği doğru aktarılmıştır.",
+      "ilgili_kavramlar": [
+        "Bimaristan",
+        "Karahanlı Medreseleri",
+        "Nizamiye Medreseleri",
+        "Nişabur"
+      ]
+    },
+    {
+      "id": "gk-t22-s13",
+      "kazanim": "Ahilik teşkilatının yaygın eğitim, meslek ve değer eğitimi işlevlerini yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir mesleki ve teknik Anadolu lisesinde Ahilik haftası etkinliğinde konuşan okul müdürü, Ahilik teşkilatının hem mesleki beceri kazandıran hem de topluma ahlaki değerler aşılayan bir yapı olduğunu vurgulamıştır. Bu açıklamadan ve Ahilik geleneğinin temel özelliklerinden hareketle aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Usta, kalfa ve çırak ilişkisine dayalı bir eğitim vardır",
+        "B": "Ticaretin ve zanaatın kuşaklara aktarımını desteklemiştir",
+        "C": "Yalnızca askerî sınıfın eğitimine odaklanan bir yapıdır",
+        "D": "Halk arasında dinî ve ahlaki değerlerin yayılmasını sağlar",
+        "E": "Varlığını Cumhuriyet dönemine kadar devam ettirmiştir"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ahilik teşkilatı esnaf ve zanaatkârların kurduğu yaygın eğitim ve meslek kuruluşu olup yalnızca askerî sınıfa yönelik değildir. Usta-kalfa-çırak ilişkisi, değer eğitimi ve ticaret/sanatın aktarımı Ahiliğin temel unsurları arasındadır.",
+      "ilgili_kavramlar": [
+        "Ahilik",
+        "Yaygın Eğitim",
+        "Fütüvvet",
+        "Meslek Eğitimi"
+      ]
+    },
+    {
+      "id": "gk-t22-s14",
+      "kazanim": "Türk-İslam devletlerinde veraset anlayışı ve din-devlet ilişkisini karşılaştırma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Tarih zümresi toplantısında bir öğretmen, 'İlk Türk-İslam devletlerinde kut anlayışı ve veraset geleneği taht kavgalarına yol açmış; ancak bir devlet bu gelenekte istisna oluşturarak hanedan esasına bağlı kalmamıştır.' ifadesini kullanmıştır. Öğretmenin söz ettiği bu istisna devlet ile Gazneli ve Selçuklu sultanlarının Abbasi halifesiyle kurduğu ilişkiyi en doğru özetleyen seçenek aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Karahanlılar ve halifeye siyasi yetki devri",
+        "B": "Memlükler ve dinî-siyasi otoritenin ayrımı",
+        "C": "Büyük Selçuklular ve ikili sistemin terk edilişi",
+        "D": "Harzemşahlar ve verasetin yasayla kaldırması",
+        "E": "Gazneliler ve halifelikle bağların koparılması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Türk-İslam devletlerinde Memlükler hariç devletin başında hanedana mensup bir hükümdar bulunurdu. Gazneli ve Selçuklu hükümdarları halifeden menşur almış, ancak siyasi hâkimiyetlerini Abbasi halifesiyle paylaşmayarak dinî ve siyasi otoriteyi ayrı tutmuşlardır.",
+      "ilgili_kavramlar": [
+        "Memlükler",
+        "Veraset Sistemi",
+        "Kut Anlayışı",
+        "Menşur"
+      ]
+    },
+    {
+      "id": "gk-t22-s15",
+      "kazanim": "Türk-İslam devletlerinin ekonomik hayatını ve ticaret politikalarını analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okul müdürü Serkan Bey, sosyal bilgiler projesinde öğrencilerine 'Selçukluların dış ticarette hangi malları sattığını ve hangi malları dışarıdan aldığını, ayrıca ekonomik hayatın hangi koşullarda geliştiğini' araştırmalarını istemiştir. Öğrencilerin güvenilir kaynaklara dayanarak hazırlayacağı raporda aşağıdaki tespitlerden hangisinin yer alması **beklenmez**?",
+      "siklar": {
+        "A": "İpek ve madenin ihraç malları arasında yer alması",
+        "B": "Siyasi istikrarın ticareti olumlu etkilemiş olması",
+        "C": "Ticaret yollarının korunmasının ekonomiyi büyütmesi",
+        "D": "At ve halının dışarıdan ithal edilen mal sayılması",
+        "E": "Şekerin dışarıdan alınan ithal mallardan olması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Selçuklular dış ticarette ihraç malı olarak at, halı, ipek ve maden satmış; ithal mal olarak ise şeker ve çeşitli eşyalar almışlardır. Siyasi istikrarın ve ticaret yolu güvenliğinin sağlanması ekonomik gelişimin temel şartlarındandır.",
+      "ilgili_kavramlar": [
+        "Selçuklu Ekonomisi",
+        "İhraç Malları",
+        "İthal Mallar",
+        "Ticaret Yolları"
+      ]
+    }
+  ]
+}

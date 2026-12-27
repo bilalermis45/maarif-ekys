@@ -1,0 +1,338 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-222",
+  "modul_adi": "222 Sayılı İlköğretim ve Eğitim Kanunu",
+  "test_no": 41,
+  "test_adi": "222 İlköğretim — Derinlik Testi 2 (Okul Öncesi, Özel Eğitim, Arsa ve İdari Para Cezaları)",
+  "sorular": [
+    {
+      "id": "mev-222-t2-s01",
+      "kazanim": "222 sayılı Kanun'da ilköğretim kurumlarının bağımsız kurulma esasını ve istisnasını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre ilköğretim kurumlarının kuruluş şekline ilişkin aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Bağımsız kurulması esas olup şartlara göre lise veya ilkokulla da birleşebilir",
+        "B": "İlkokul ve ortaokul her koşulda tek bina ve tek müdürlük altında kurulmalıdır",
+        "C": "Ortaokullar yalnızca bağımsız mesleki eğitim merkezleri bünyesinde açılabilir",
+        "D": "İlkokullar sadece köy tüzel kişiliklerine devredilerek bağımsız işletilmelidir",
+        "E": "Tüm ilköğretim kurumları zorunlu olarak yatılı ve pansiyonlu kurulmalıdır"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı Kanun'a göre ilköğretim kurumlarının ilkokul ve ortaokul olarak bağımsız okullar hâlinde kurulması esastır; ancak imkân ve şartlara göre ortaokullar, ilkokullarla veya liselerle birlikte de kurulabilir. Her koşulda tek bina zorunluluğu veya tamamının yatılı olması gibi ifadeler kanun metniyle örtüşmez.",
+      "ilgili_kavramlar": [
+        "İlkokul ve Ortaokul",
+        "Bağımsız Kuruluş",
+        "Kuruluş İstisnası",
+        "222 Sayılı Kanun"
+      ]
+    },
+    {
+      "id": "mev-222-t2-s02",
+      "kazanim": "222 sayılı Kanun'un özel eğitime muhtaç çocukların eğitimi hakkındaki temel ilkesini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre mecburi ilköğrenim çağında bulunan özel eğitime muhtaç çocuklara ilişkin kapsam aşağıdakilerden hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Yalnızca bedenen ve zihnen engelli çocuklara temel eğitim verilir",
+        "B": "Zihnen, bedenen, ruhen ve sosyal bakımdan engelli çocuklara özel eğitim verilir",
+        "C": "Özel eğitim yalnızca ilköğretim çağını bitirmiş olanlara isteğe bağlı açılmaktadır",
+        "D": "Zihnen ve ruhen engelli çocukların bütünü evde özel derse yönlendirilir",
+        "E": "Sosyal bakımdan uyum güçlüğü yaşayanlar kapsam dışında bırakılır"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı Kanun uyarınca mecburi ilköğrenim çağında bulundukları hâlde zihnen, bedenen, ruhen ve sosyal bakımdan engelli olan çocukların özel eğitim ve öğretim görmeleri sağlanır. Bu dört boyuttan herhangi birini dışarıda bırakan veya eğitimi çağ sonrasına erteleyen seçenekler kanun hükmüne aykırıdır.",
+      "ilgili_kavramlar": [
+        "Özel Eğitim",
+        "Engelli Çocuklar",
+        "Mecburi İlköğrenim",
+        "222 Sayılı Kanun"
+      ]
+    },
+    {
+      "id": "mev-222-t2-s03",
+      "kazanim": "Mecburi ilköğretim çağının yaş sınırını ve başlangıç tarihini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre mecburi ilköğretim çağı hangi yaş grubunu kapsar ve hangi tarihte kaç ayını dolduran çocuklar için başlar?",
+      "siklar": {
+        "A": "5-13 yaş grubu; o yılın 30 Eylül tarihinde 60 ayını dolduranlar",
+        "B": "6-13 yaş grubu; o yılın 30 Eylül tarihinde 66 ayını dolduranlar",
+        "C": "6-14 yaş grubu; o yılın 31 Aralık tarihinde 72 ayını dolduranlar",
+        "D": "7-15 yaş grubu; o yılın 31 Aralık tarihinde 80 ayını dolduranlar",
+        "E": "6-14 yaş grubu; o yılın 1 Eylül tarihinde 70 ayını dolduranlar"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı Kanun'a göre mecburi ilköğretim çağı 6-14 yaş gruplarını kapsar ve o yılın 31 Aralık tarihinde 72 ayını dolduran çocuklar için başlar. E şıkkındaki 1 Eylül tarihi ile B şıkkındaki 30 Eylül / 66 ay ifadeleri kanunun belirlediği resmî başlangıç ölçütüyle örtüşmediği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "6-14 Yaş",
+        "31 Aralık",
+        "72 Ay",
+        "Mecburi Çağ"
+      ]
+    },
+    {
+      "id": "mev-222-t2-s04",
+      "kazanim": "İlköğretim Haftasının kutlandığı zaman dilimini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre her yıl yurt genelinde kutlanan 'İlköğretim Haftası' aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Eylül ayının birinci haftası",
+        "B": "Ekim ayının birinci haftası",
+        "C": "Eylül ayının ikinci haftası",
+        "D": "Eylül ayının üçüncü haftası",
+        "E": "Ekim ayının üçüncü haftası"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu uyarınca İlköğretim Haftası her yıl Eylül ayının üçüncü haftasıdır. Aynı aydaki birinci veya ikinci hafta ile Ekim ayı seçenekleri sık karıştırılan çeldiricilerdir.",
+      "ilgili_kavramlar": [
+        "İlköğretim Haftası",
+        "Eylül Ayının 3. Haftası",
+        "222 Sayılı Kanun"
+      ]
+    },
+    {
+      "id": "mev-222-t2-s05",
+      "kazanim": "Okul öncesi kurumlar ve isteğe bağlı tamamlayıcı kursların kapsamını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre okul öncesi kurumlar ile isteğe bağlı tamamlayıcı sınıflar ve kurslar hakkında:\n\nI. Okul öncesi eğitim kurumlarında mecburi öğrenim çağına gelmemiş olan çocuklar eğitilir.\nII. İsteğe bağlı tamamlayıcı sınıflar ve kurslar, ilköğrenim çağı dışına çıkmış olup üst dereceli öğrenim kurumlarına gidememiş yurttaşlar için açılır.\nIII. Yetiştirici ve tamamlayıcı sınıf ve kurslar; gerçek kişiler, tüzel kişiler, belediyeler, özel idareler ve Devlet tarafından açılabilir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı Kanun'a göre okul öncesi kurumlar mecburi çağ öncesi çocuklara yöneliktir; isteğe bağlı tamamlayıcı kurslar çağ dışına çıkmış ve üst öğrenime gidememiş yurttaşların genel bilgi ve üretim becerilerini artırır. Ayrıca yetiştirici ve tamamlayıcı sınıf ve kurslar gerçek ve tüzel kişiler, belediyeler, özel idareler ve Devletçe açılabildiğinden üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "Okul Öncesi",
+        "Tamamlayıcı Sınıflar",
+        "Kurs Açma Yetkisi",
+        "Gerçek ve Tüzel Kişiler"
+      ]
+    },
+    {
+      "id": "mev-222-t2-s06",
+      "kazanim": "Yetiştirici ve tamamlayıcı sınıflar ile kursların kuruluş amaçlarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre yetiştirici ve tamamlayıcı sınıflar ve kurslar;\n\nI. Mecburi ilköğrenim çağında olup öğrenimlerini yaşıtlarıyla zamanında yapamamış çocuklara kısa yoldan ilköğrenim vermek,\nII. Yetişmelerine lüzum görülen çocukları ilköğretim okuluna hazırlamak,\nIII. İlköğretim okulunu bitirmiş ancak hâlen mecburi çağda olup üst öğrenime gidemeyecek olanlara iş ve üretim hayatında faydalı bilgi ve maharet kazandırmak\n\namaçlarından hangileriyle açılır?",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "Yalnız I"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı Kanun yetiştirici ve tamamlayıcı sınıflar ve kursların açılma amaçlarını üç başlıkta saymıştır: kısa yoldan ilköğrenim verme, ilköğretim okuluna hazırlama ve ilköğretimi bitirip üst öğrenime gidemeyecek çağ içi çocuklara iş ve üretim hayatında yararlı bilgi ve beceri kazandırma. Dolayısıyla her üç öncül de kanunun metniyle birebir uyumludur.",
+      "ilgili_kavramlar": [
+        "Yetiştirici Sınıflar",
+        "Kısa Yoldan İlköğrenim",
+        "İş ve Üretim Becerisi"
+      ]
+    },
+    {
+      "id": "mev-222-t2-s07",
+      "kazanim": "Okula devamı sağlamakla görevli mercileri ve okul açma/kapama takvimi yetkisini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre:\n\nI. Mülki amirler, ilköğretim müfettişleri ve zabıta teşkilatı ilköğrenim çağındaki çocukların okula devamını sağlamada veli ve okul idarelerine yardım etmekle görevlidir.\nII. İlköğretim kurumlarının açılma, kapanma ve öğretime ara verme zamanları Millî Eğitim Bakanlığınca çıkarılacak yönetmelikle düzenlenir.\nIII. Okul binalarının yer seçiminde yalnızca arazi maliyetinin düşüklüğü ölçütü dikkate alınır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Kanun'a göre mülki amirler, ilköğretim müfettişleri ve zabıta teşkilatı devamı sağlamada her türlü tedbiri almakla görevlidir; okulların açılma, kapanma ve ara verme zamanları ise MEB yönetmeliğiyle düzenlenir. III. öncül yanlıştır çünkü okul binalarının yapımında sağlık, eğitim-öğretim ve ulaşım bakımından elverişli bir mahal olması esas alınır.",
+      "ilgili_kavramlar": [
+        "Devam Tedbirleri",
+        "Zabıta ve Müfettiş",
+        "Okul Takvimi",
+        "Okul Yeri Seçimi"
+      ]
+    },
+    {
+      "id": "mev-222-t2-s08",
+      "kazanim": "İlköğretim kurumlarına tahsis edilen arazilerin tescili, kiralanması ve komisyon üyelerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun arsa ve toprak hükümlerine göre:\n\nI. Okullar için tahsis, satın alma veya kamulaştırma yoluyla sağlanan topraklar ve üzerindeki tesisler bulundukları yere göre köy veya özel idareler adına tapuya tescil edilir.\nII. Köy okullarına tahsis edilen topraklar köy ihtiyar heyetinin kararı ve illerde valinin, ilçelerde kaymakamın tasdikiyle işletilir veya kiraya verilir.\nIII. Uygulama bahçeleri için toprakların belirlenmesinde oluşturulan komisyonda tapu, tarım, maliye temsilcileri ile bölge ilköğretim müfettişleri yer alır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "I ve III",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "Yalnız II"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı Kanun'a göre okul toprakları ve tesisleri köy veya özel idareler adına tapuya tescil edilir; köy okulu toprakları ihtiyar heyeti kararı ve mülki amirin (vali/kaymakam) tasdikiyle işletilir veya kiraya verilir. Uygulama bahçesi toprak tespit komisyonunun tapu, tarım, Hazine ve Maliye temsilcileri ile bölge ilköğretim müfettişlerinden oluşması da kanun hükmüdür.",
+      "ilgili_kavramlar": [
+        "Tapu Tescili",
+        "Köy İhtiyar Heyeti",
+        "Uygulama Bahçesi Komisyonu",
+        "Mülki Amir Tasdiki"
+      ]
+    },
+    {
+      "id": "mev-222-t2-s09",
+      "kazanim": "Okul ve öğretmen lojmanı yapımındaki kereste temini ve resim muafiyetlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nda ilköğretim kurumları ve öğretmen lojmanlarının yapımıyla ilgili olarak;\n\nI. Gerekli kereste ihtiyacı ilgili orman idaresince en iyi şartlarla ve öncelikle karşılanır.\nII. Bu yapılarda kullanılacak keresteler için %10 temeddü hissesi alınmaz.\nIII. Yapım ve onarım için gerekli tuğla yapmak, kireç yakmak, taş çıkarmak ve iskele kurmak gibi işler hiçbir resme tabi olmaksızın yapılır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı Kanun okul ve lojman yapımını kolaylaştırmak için kereste ihtiyacının öncelikle karşılanmasını ve %10 temeddü hissesi alınmamasını hükme bağlamıştır. Ayrıca tuğla yapımı, kireç yakma, taş çıkarma, iskele kurma ve kaldırım işgali gibi işlerin serbest ve hiçbir resme tabi olmadan yapılacağı belirtildiğinden üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "Okul Yapımı",
+        "Temeddü Hissesi",
+        "Resim Muafiyeti",
+        "Öğretmen Lojmanı"
+      ]
+    },
+    {
+      "id": "mev-222-t2-s10",
+      "kazanim": "Üç yıllık okul yapım planı ve ilköğretim ödeneklerinin harcama sınırlarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun planlama ve bütçe hükümlerine göre;\n\nI. Millî Eğitim Bakanlığı, her yıl bütçe kanununa ilköğretim okulları yapımı hakkında 3 yıllık tafsilatlı bir plan ekler.\nII. Valiliklerce hazırlanan 3 yıllık okul yapım planları il genel meclisinde onanır ve il bütçesine bağlanır.\nIII. İlgili genel gider hizmetleri için ayrılacak ödeneklerin en fazla %50'si personel giderlerine ayrılabilir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "Yalnız II",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kanun uyarınca Bakanlık her yıl bütçe kanununa 3 yıllık tafsilatlı plan ekler ve valilikler de buna paralel 3 yıllık plan hazırlayıp il genel meclisinde onaylatarak il bütçesine bağlarlar. III. öncül yanlıştır çünkü gösterilen hizmetlere ayrılacak ödeneklerin %50'si değil, en fazla %30'u ilgili personel giderlerine ayrılabilir.",
+      "ilgili_kavramlar": [
+        "3 Yıllık Plan",
+        "İl Genel Meclisi",
+        "Personel Gideri %30",
+        "İlköğretim Bütçesi"
+      ]
+    },
+    {
+      "id": "mev-222-t2-s11",
+      "kazanim": "Zorunlu çağda olup yurtdışında/evde özel öğretim gören çocukların sınıf tespitini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Ailesiyle uzun süre yurt dışında bulunduğu için Türkiye'deki bir ilköğretim okuluna devam edemeyen ancak bu süreçte özel olarak öğretim gören 11 yaşındaki bir öğrenci ülkeye dönmüştür. 222 sayılı Kanun'a göre bu öğrencinin öğrenim kademesine yerleştirilmesinde izlenecek yol aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İmtihanla yaşlarına göre uygun sınıf veya mezuniyet sınavlarına alınırlar",
+        "B": "Doğrudan ilköğretimin birinci sınıfına kayıt edilerek eğitime sıfırdan başlanır",
+        "C": "Yaşına bakılmaksızın yalnızca özel yetiştirici kurslara devam ettirilir",
+        "D": "Ailesinin yazılı beyanına göre herhangi bir sınav yapılmadan mezun sayılır",
+        "E": "Okul müdürünün takdirine göre mutlaka bir önceki sınıf kademesine atanır"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı Kanun'a göre memleket dışında olmak, oturduğu yerde okul bulunmamak veya sağlık durumu nedeniyle okula devam edemeyip özel olarak öğretim görenler imtihanla ve yaşlarına göre layık oldukları ilköğretim okulu sınıflarına veya mezuniyet imtihanlarına alınırlar. Doğrudan birinci sınıfa başlatma veya sınavsız mezuniyet kanuna aykırıdır.",
+      "ilgili_kavramlar": [
+        "Özel Öğretim",
+        "İmtihanla Yerleştirme",
+        "Yurt Dışından Dönüş",
+        "Mezuniyet Sınavı"
+      ]
+    },
+    {
+      "id": "mev-222-t2-s12",
+      "kazanim": "Nüfus cüzdanı bulunmayan çocukların öğrenim çağı çizelgesine kayıt usulünü senaryoda çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yeni eğitim-öğretim yılı öncesinde künye çizelgelerini hazırlayan köy muhtarı, köyde yaşayan ancak henüz nüfus kaydı yaptırılmamış ve nüfus cüzdanı bulunmayan yedi yaş civarında bir çocuk tespit etmiştir. 222 sayılı Kanun'a göre bu çocukla ilgili yapılması gereken işlem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Nüfus kaydı tamamlanıncaya kadar okul çizelgesinden kesinlikle hariç tutulur",
+        "B": "Görülmek suretiyle ihtiyar kurulunca tayin edilerek çizelgeye dâhil edilir",
+        "C": "Yalnızca ilçe millî eğitim müdürünün kişisel takdiriyle geçici kaydedilir",
+        "D": "Çocuğun yaşı köydeki sağlık ocağı hekiminin raporuyla resmen iptal edilir",
+        "E": "Ailesine önce ağır idari para cezası kesilerek okula alınması ertelenir"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı Kanun uyarınca nüfus hüviyet cüzdanı bulunmayan veya henüz nüfus kaydı yaptırılmamış bulunan çocuklar görülmek suretiyle ihtiyar kurullarınca tayin ve tespit olunarak mecburi öğrenim çağında olanlar çizelgesine yazılırlar. Bu çocukları nüfus kaydı yok diye çizelge dışı bırakmak zorunlu eğitim hakkına aykırıdır.",
+      "ilgili_kavramlar": [
+        "Nüfus Cüzdanı Olmayan Çocuk",
+        "İhtiyar Kurulu",
+        "Künye Çizelgesi",
+        "Kayıt Yükümlülüğü"
+      ]
+    },
+    {
+      "id": "mev-222-t2-s13",
+      "kazanim": "Köy okulu uygulama bahçesinin gelir ve gider esaslarını senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir köy ilköğretim okulunun bitişiğindeki 6 dekarlık uygulama bahçesinde tarım dersleri kapsamında yetiştirilen ürünlerin satışından gelir elde edilmiştir. 222 sayılı Kanun'a göre bu gelirin kayıt ve harcama esaslarına ilişkin aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "İl özel idaresine aktarılarak yalnızca şehir merkezindeki okullarda kullanılır",
+        "B": "Okul aile birliği hesabına yatırılarak öğretmenlerin ek dersine paylaştırılır",
+        "C": "Okul ihtiyaçları ve öğrenci beslenmesi için köy bütçesine gelir kaydedilir",
+        "D": "Köyün genel yol ve altyapı giderlerinde kullanılmak üzere muhtarlığa bırakılır",
+        "E": "Hazine ve Maliye Bakanlığı genel bütçesine doğrudan gelir olarak devredilir"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı Kanun'a göre uygulama bahçelerinden elde edilen gelir veya ürünler, okul ihtiyaçlarına ve öğrenci beslenmesine sarf edilmek üzere köy bütçelerine gelir kaydedilir. Bahçenin işletilmesi için gerekli tohum, fidan ve tarım araçları ise köy bütçesinden ve okul arazisi gelirinden karşılanır.",
+      "ilgili_kavramlar": [
+        "Uygulama Bahçesi",
+        "Köy Bütçesi",
+        "Öğrenci Beslenmesi",
+        "Tarım Dersleri"
+      ]
+    },
+    {
+      "id": "mev-222-t2-s14",
+      "kazanim": "İzinsiz özel kurs/dershaneye ilköğretim öğrencisi kabulünün cezasını ve yetkili makamı uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede Millî Eğitim Bakanlığınca açılmasına izin verilmemiş bir özel etüt ve dershane işletmesinin, mecburi ilköğretim kurumlarına devam eden öğrencileri ücretli olarak bünyesine kabul ettiği tespit edilmiştir. 222 sayılı Kanun'daki baz tutarlar ve yetki hükmüne göre uygulanacak yaptırım aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Okul müdürü tarafından her öğrenci için 100 TL idari para cezası kesilir",
+        "B": "İl millî eğitim müdürü tarafından 500 TL sabit idari para cezası verilir",
+        "C": "Belediye encümeni tarafından 15 TL günlük idari para cezası uygulanır",
+        "D": "Mahallî mülkî amirce 400 TL'den 1.000 TL'ye kadar idari para cezası verilir",
+        "E": "İhtiyar kurulu tarafından işletmeye yalnızca sözlü uyarı tebliği gönderilir"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı Kanun'a göre MEB izni olmaksızın açılan özel kurs ve dershanelere ilköğretim çağındaki öğrencilerin kabulü yasaktır; bu hükme aykırı davrananlara 400 TL'den 1.000 TL'ye kadar idari para cezası (yeniden değerleme oranlarıyla güncellenen baz tutar) mahallî mülkî amir tarafından verilir. Diğer şıklardaki makamlar bu kanun kapsamında ceza vermeye yetkili değildir.",
+      "ilgili_kavramlar": [
+        "İzinsiz Dershane Yasağı",
+        "400-1000 TL",
+        "Mahallî Mülkî Amir",
+        "Yeniden Değerleme"
+      ]
+    },
+    {
+      "id": "mev-222-t2-s15",
+      "kazanim": "Göçer topluluklarda ilköğretim hizmetinin sürekliliğini sağlayan okul türünü senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bulunduğu yerleşim yerinin halkı, iş ve üretim hayatının gereği olarak yılın belirli dönemlerinde topluca yayla ve otlaklara taşınan bir köyde ilköğretim çağındaki çocukların eğitimlerinin kesintiye uğramaması istenmektedir. 222 sayılı Kanun'a göre bu durumda uygulanması gereken okul modeli ve esas aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Eğitime yayla dönemi boyunca tamamen ara verilip telafi dersi yapılır",
+        "B": "Çocukların zorunlu olarak il merkezindeki gündüzlü okula taşınması istenir",
+        "C": "Öğrencilere yalnızca uzaktan mektupla öğretim materyalleri gönderilir",
+        "D": "Eğitim sorumluluğu muhtara devredilerek köydeki bina yazın kapatılır",
+        "E": "Gezici okul halkla birlikte göçecek şekilde kurulup eğitimini sürdürür"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı Kanun'a göre köy okulunun bulunduğu yerleşim yerinin halkı iş ve üretim hayatı gereği veya olağanüstü sebeplerle yayla, otlak ve bağ gibi yerlere taşındığında gezici okul da halkıyla birlikte göçecek şekilde düzenlenmeli ve gidilen yerde hemen günlük çalışmasını ve görevini sürdürmelidir. Eğitime ara vermek zorunlu öğretim ilkesiyle bağdaşmaz.",
+      "ilgili_kavramlar": [
+        "Gezici Okullar",
+        "Yayla ve Otlak",
+        "Eğitimin Sürekliliği",
+        "222 Sayılı Kanun"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5442",
+  "modul_adi": "5442 Sayılı İl İdaresi Kanunu",
+  "test_no": 3,
+  "test_adi": "5442 Mülki İdare Bölümlerinin Kurulması, Kaldırılması, Bağlanması ve Ad Değişikliği (m.1-3)",
+  "sorular": [
+    {
+      "id": "mev-5442-t3-s01",
+      "kazanim": "Türkiye'nin merkezi idare kuruluşu bakımından illere bölünmesinde esas alınan ölçütleri bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 1. maddesine göre Türkiye, merkezi idare kuruluşu bakımından aşağıdakilerden hangilerine göre illere bölünmüştür?",
+      "siklar": {
+        "A": "Coğrafya durumuna, iktisadi şartlara ve kamu hizmetlerinin gereklerine",
+        "B": "Yalnızca nüfus yoğunluğuna, yüzölçümüne ve yerel meclis taleplerine",
+        "C": "Tarihî sınır geleneklerine, seçim çevrelerine ve bölgesel kalkınma planlarına",
+        "D": "Belediye gelirlerine, iklim özelliklerine ve ulaşım ağlarının yoğunluğuna",
+        "E": "Sosyal yapıya, tarımsal üretim hacmine ve idari yargı çevrelerinin dağılımına"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 1. maddesi uyarınca Türkiye, merkezi idare kuruluşu bakımından coğrafya durumuna, iktisadi şartlara ve kamu hizmetlerinin gereklerine göre illere; iller ilçelere ve ilçeler de bucaklara bölünmüştür. En güçlü çeldirici olan C şıkkındaki seçim çevreleri ve kalkınma planları kanun metninde mülki taksimat ölçütü olarak sayılmamıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 1",
+        "Mülki İdare Taksimatı"
+      ]
+    },
+    {
+      "id": "mev-5442-t3-s02",
+      "kazanim": "Kanun ile yapılan mülki idare işlemlerini diğer usullerden ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 2. maddesine göre aşağıda verilen mülki idare işlemlerinden hangisi kanun ile gerçekleştirilir?",
+      "siklar": {
+        "A": "Bir köyün aynı ilçe içindeki başka bir bucağa bağlanması işlemi",
+        "B": "Bir ilçenin bağlı olduğu ilden ayrılıp başka bir ile bağlanması",
+        "C": "Mühim mevki ve tabii arazi adlarının değiştirilmesi süreci",
+        "D": "İki il arasındaki idari sınır hattının yeniden düzenlenmesi",
+        "E": "Köylerin birleştirilmesi veya mevcut köylerden yeni köy ayrılması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı Kanun'un 2. maddesinin (A) fıkrasına göre il ve ilçe kurulması, kaldırılması, merkezlerinin belirtilmesi, adlarının değiştirilmesi ve bir ilçenin başka bir ile bağlanması kanun ile yapılır. En güçlü çeldirici olan D şıkkındaki il sınırlarının değiştirilmesi ile C şıkkındaki tabii arazi adlarının değiştirilmesi Cumhurbaşkanı onayı ile; A ve E şıkları ise İçişleri Bakanlığının tasvibiyle gerçekleştirilir.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 2",
+        "Kanunla Yapılan İşlemler"
+      ]
+    },
+    {
+      "id": "mev-5442-t3-s03",
+      "kazanim": "İllere, ilçelere ve bucaklara ad verilmesine ilişkin temel kuralı bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 3. maddesine göre illere, ilçelere ve bucaklara kural olarak hangi ad verilir?",
+      "siklar": {
+        "A": "Bölgede en yüksek nüfusa sahip olan yerleşim yerinin adı",
+        "B": "İçişleri Bakanlığınca belirlenen coğrafi bölgenin genel adı",
+        "C": "Merkez yapılan şehir, kasaba veya köyün kendi adı",
+        "D": "İl genel meclisinin üçte iki çoğunlukla önerdiği tarihî ad",
+        "E": "Mülki sınırlar içindeki en büyük akarsu veya dağın resmî adı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı Kanun'un 3. maddesine göre illere, ilçelere ve bucaklara merkez yapılan şehir, kasaba veya köyün adı verilir. Ancak bu mülki bölümlerin coğrafi veya tarihî bir adı varsa o ad da verilebilir. En güçlü çeldirici olan A şıkkındaki en yüksek nüfuslu yerleşim yeri ölçütü kanunda esas alınan kural değildir.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 3",
+        "Mülki Bölüm Adları"
+      ]
+    },
+    {
+      "id": "mev-5442-t3-s04",
+      "kazanim": "İçişleri Bakanlığının tasvibiyle yapılan köy ve kasaba işlemlerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 2. maddesine göre aşağıda belirtilen işlemlerden hangileri İçişleri Bakanlığının tasvibiyle yapılır?\n\nI. Köy adlarının değiştirilmesi\nII. Köylerin birleştirilmesi ve ayrılması\nIII. Bir köyün başka bir il veya ilçeye bağlanması",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı Kanun'un 2. maddesinin (Ç) fıkrasına göre köy ve kasabaların aynı ilçe içinde bir bucaktan başka bir bucağa bağlanması, köy adlarının değiştirilmesi (I), köylerin birleştirilmesi ve ayrılması (II) ile bir mahalle veya semtin bir köyden ayrılıp başka bir köy ile birleştirilmesi İçişleri Bakanlığının tasvibiyle yapılır. III numaralı öncüldeki bir köyün başka bir il veya ilçeye bağlanması ise 2/B uyarınca Cumhurbaşkanı onayı ile gerçekleştirildiğinden E şıkkı yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "İçişleri Bakanlığı Tasvibi",
+        "Köy İşlemleri"
+      ]
+    },
+    {
+      "id": "mev-5442-t3-s05",
+      "kazanim": "Cumhurbaşkanı onayı ile yapılan mülki idare işlemlerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 2. maddesine göre aşağıdaki işlemlerden hangileri Cumhurbaşkanı onayı ile gerçekleştirilir?\n\nI. Bucak kurulması, kaldırılması ve merkezinin belirtilmesi\nII. Bucak adlarının ve ilçe sınırlarının değiştirilmesi\nIII. Bir kasabanın başka bir ilçeye bağlanması",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı Kanun'un 2. maddesinin (B) fıkrasına göre bucak kurulması, kaldırılması, merkezinin belirtilmesi (I), il, ilçe ve bucak sınırlarının ve bucak adlarının değiştirilmesi (II), bir köyün, kasabanın veya bucağın başka bir il ve ilçeye bağlanması (III) ile mühim mevki ve tabii arazi adlarının değiştirilmesi Cumhurbaşkanı onayı ile yapılır. C şıkkındaki gibi III numaralı öncülü dışarıda bırakmak, kasabanın başka ilçeye bağlanmasını İçişleri Bakanlığı tasvibiyle karıştırmaktan kaynaklanan bir hatadır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Cumhurbaşkanı Onayı",
+        "Bucak ve Sınır İşlemleri"
+      ]
+    },
+    {
+      "id": "mev-5442-t3-s06",
+      "kazanim": "Yeniden köy kurulması ve köy yerinin değiştirilmesindeki mütalaa şartını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 2. maddesine göre yeniden köy kurulması veya bir köyün yerinin değiştirilmesi sürecine ilişkin aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "İlgili bakanlıkların mütalaası alınarak İçişleri Bakanlığı tasvibiyle yapılır.",
+        "B": "Yalnızca ilgili il genel meclisinin salt çoğunluk kararıyla kesinleşir.",
+        "C": "TBMM tarafından kabul edilen özel bir kuruluş kanunu çıkarılması zorunludur.",
+        "D": "İlgili köy derneğinin referandum sonucu doğrultusunda kaymakam onayıyla tamamlanır.",
+        "E": "Bakanlık mütalaasına gerek olmaksızın doğrudan vali kararıyla resmen yürürlüğe girer."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı Kanun'un 2. maddesinin (C) fıkrasına göre yeniden köy kurulması veya yerinin değiştirilmesi Bayındırlık (güncel teşkilatta Çevre, Şehircilik ve İklim Değişikliği) ve Sağlık (ve Sosyal Yardım) Bakanlıklarının mütalaası alınmak suretiyle İçişleri Bakanlığının tasvibiyle yapılır. En güçlü çeldirici olan C şıkkındaki kanun şartı yalnızca il ve ilçe kurulması için geçerlidir.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Yeniden Köy Kurulması",
+        "Bakanlık Mütalaası"
+      ]
+    },
+    {
+      "id": "mev-5442-t3-s07",
+      "kazanim": "Mülki idare değişikliklerinde yetkili merciler arasındaki farkları ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 2. maddesi hükümleri dikkate alındığında, aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Bir ilin merkezinin değiştirilmesi veya belirlenmesi kanunla yapılır.",
+        "B": "İlçelerin sınırlarının değiştirilmesi ancak TBMM kanunu ile mümkündür.",
+        "C": "Türkçe olmayan köy adları İçişleri Bakanlığınca değiştirilebilir.",
+        "D": "Bir mahallenin bir köyden ayrılıp başka köye katılması İçişleri tasvibiyle olur.",
+        "E": "Bir bucağın başka bir ilçeye bağlanması Cumhurbaşkanı onayıyla gerçekleştirilir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı Kanun'un 2/B maddesine göre il, ilçe ve bucak sınırlarının değiştirilmesi kanun ile değil, Cumhurbaşkanı onayı ile yapılır. Kanunla yapılan işlemler il ve ilçe kurulması, kaldırılması, merkezlerinin belirtilmesi, adlarının değiştirilmesi ve bir ilçenin başka bir ile bağlanmasıdır. En güçlü çeldirici olan C şıkkı ise 2. maddenin (D) fıkrası gereği Türkçe olmayan ve iltibasa meydan veren köy adlarının İçişleri Bakanlığınca değiştirilebilmesine paralel olarak doğrudur.",
+      "ilgili_kavramlar": [
+        "5442",
+        "İlçe Sınır Değişikliği",
+        "Yetki Ayrımı"
+      ]
+    },
+    {
+      "id": "mev-5442-t3-s08",
+      "kazanim": "Aynı ilçe içinde köy bağlılığı değişikliği ile başka ilçeye bağlanma arasındaki usul farkını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde görev yapan il millî eğitim müdür yardımcısı, taşımalı eğitim planlaması yaparken iki idari değişiklikle karşılaşmıştır: Birinci işlemde A köyü aynı ilçe içindeki başka bir bucağa bağlanmış, ikinci işlemde ise B köyü komşu bir ilçeye bağlanmıştır. 5442 sayılı Kanun'un 2. maddesine göre bu iki işlemin yetkili mercileri sırasıyla hangileridir?",
+      "siklar": {
+        "A": "Her iki işlem de ilgili ilin valilik oluru ile tamamlanır.",
+        "B": "Birinci işlem kanun ile, ikinci işlem Cumhurbaşkanı onayı ile yapılır.",
+        "C": "Birinci işlem İçişleri Bakanlığı tasvibi, ikinci işlem Cumhurbaşkanı onayı ile yapılır.",
+        "D": "Birinci işlem Cumhurbaşkanı onayı, ikinci işlem İçişleri Bakanlığı tasvibi ile yapılır.",
+        "E": "Birinci işlem kaymakam onayı, ikinci işlem Türkiye Büyük Millet Meclisi kanunu ile yapılır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı Kanun'un 2. maddesinin (Ç) fıkrasına göre köy ve kasabaların aynı ilçe içinde bir bucaktan başka bir bucağa bağlanması İçişleri Bakanlığının tasvibiyle yapılır. Buna karşılık 2/B fıkrasına göre bir köyün, kasabanın veya bucağın başka bir il veya ilçeye bağlanması Cumhurbaşkanı onayı gerektirir. En güçlü çeldirici olan D şıkkı bu iki mercii ters sırada verdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Köy Bağlılığı",
+        "Merci Farkı"
+      ]
+    },
+    {
+      "id": "mev-5442-t3-s09",
+      "kazanim": "İlçe adının değiştirilmesi ile ilçe sınırının değiştirilmesi usullerini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Tarihî bir geçmişe sahip olan X ilçesinin adının değiştirilmesi ve aynı zamanda X ilçesi ile komşu Y ilçesi arasındaki idari sınırın yeniden çizilmesi gündeme gelmiştir. 5442 sayılı İl İdaresi Kanunu'nun 2. maddesi uyarınca bu iki düzenleme hangi işlemlerle yapılmalıdır?",
+      "siklar": {
+        "A": "Her ikisi de İçişleri Bakanlığının tasvibi ve valilik ilanı ile yürürlüğe girer.",
+        "B": "Her ikisi de il idare kurulunun gerekçeli kararı ve Cumhurbaşkanı onayı ile yapılır.",
+        "C": "Ad değişikliği Cumhurbaşkanı onayıyla, sınır değişikliği ise TBMM kanunu ile yapılır.",
+        "D": "Ad değişikliği kanunla, ilçe sınırlarının değiştirilmesi Cumhurbaşkanı onayıyla yapılır.",
+        "E": "Her ikisi de il genel meclisi teklifi üzerine yalnızca TBMM kanunu ile gerçekleştirilir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı Kanun'un 2/A fıkrası gereği il ve ilçelerin adlarının değiştirilmesi mutlaka kanun ile yapılır. Buna karşılık 2/B fıkrası gereği il, ilçe ve bucak sınırlarının değiştirilmesi Cumhurbaşkanı onayı ile gerçekleştirilir. En güçlü çeldirici olan E şıkkı, ilçe sınırlarının değiştirilmesinin de kanun gerektirdiğini ileri sürdüğü için mevzuata aykırıdır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "İlçe Adı Değişikliği",
+        "Sınır Düzenlemesi"
+      ]
+    },
+    {
+      "id": "mev-5442-t3-s10",
+      "kazanim": "Köy adının değiştirilmesi ve yeni kurulan ilçeye ad verilmesi kurallarını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede iki köyün adının benzerliği nedeniyle resmi yazışmalarda karışıklık yaşanmakta ve ayrıca bölgede tarihî adı bulunan bir kasabanın yeni ilçe merkezi yapılması planlanmaktadır. 5442 sayılı Kanun'un 2 ve 3. maddelerine göre bu duruma ilişkin aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Köy adının değiştirilmesi için TBMM'den kanun çıkarılması yasal bir zorunluluktur.",
+        "B": "Yeni kurulan ilçeye tarihî adı varsa dahi yalnızca merkez kasabanın adı verilebilir.",
+        "C": "İltibasa yol açan köy adları yalnızca ilgili köy ihtiyar meclisinin kesin kararıyla değişir.",
+        "D": "Yeni ilçenin kurulması ve adının belirlenmesi Cumhurbaşkanı onayı ile sonuçlandırılır.",
+        "E": "Köy adı İçişleri Bakanlığınca değiştirilir; ilçeye tarihî adı verilebilir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı Kanun'un 2. maddesine göre köy adlarının değiştirilmesi (ve iltibasa meydan veren köy adlarının değiştirilmesi) İçişleri Bakanlığının tasvibiyle/işlemiyle yapılır. 3. maddeye göre ise illere, ilçelere ve bucaklara kural olarak merkez yapılan şehir, kasaba veya köyün adı verilmekle birlikte, bunların coğrafi veya tarihî bir adı varsa o ad da verilebilir. En güçlü çeldirici olan B şıkkı 3. maddedeki tarihî/coğrafi ad istisnasını yok saydığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "İltibasa Meydan Veren Adlar",
+        "Tarihî Ad İstisnası"
+      ]
+    }
+  ]
+}

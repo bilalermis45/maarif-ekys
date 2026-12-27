@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-5",
+  "modul_adi": "Farklılaştırma ve Kapsayıcılık (Zenginleştirme, Destekleme, Okul Temelli Planlama)",
+  "test_no": 10,
+  "test_adi": "Zenginleştirme, Destekleme, Kapsayıcılık ve Okul Temelli Planlama Karma EKYS Denemesi",
+  "sorular": [
+    {
+      "id": "m5-t10-s01",
+      "kazanim": "TYMM bütüncül modelinde farklılaştırılmış öğretimin iki ana uygulamasını kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde 'yarıştıran ve ayrıştıran değil, bireysel farklılıklara duyarlı, nitelikli bir çeşitliliğin sağlanması' anlayışıyla farklılaştırılmış öğretim başlığı altında yer alan iki temel uygulama aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Temel kabuller ve köprü kurma",
+        "B": "Sosyal sorumluluk ve hayat boyu öğrenme",
+        "C": "Zenginleştirme ve destekleme",
+        "D": "Süreç değerlendirme ve norm raporlama",
+        "E": "Öğretmen yansıtmaları ve yerel çalışmalar"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de farklılaştırılmış öğretim, yarıştıran ve ayrıştıran anlayışlardan uzak, bireysel farklılıklara duyarlı nitelikli bir çeşitliliğin sağlanması olarak konumlandırılır ve Zenginleştirme ile Destekleme olmak üzere iki temel uygulamayı kapsar. Sosyal sorumluluk ve hayat boyu öğrenme Program Dışı Etkinlikler'in iki boyutudur.",
+      "ilgili_kavramlar": ["Farklılaştırılmış Öğretim", "Zenginleştirme", "Destekleme", "Nitelikli Çeşitlilik"]
+    },
+    {
+      "id": "m5-t10-s02",
+      "kazanim": "Zenginleştirme tablosunda İçerik ve Süreç boyutlarının ortak araştırma odağını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'deki zenginleştirme tablosunda hem **İçerik** boyutundaki 'Yöntemler' hem de **Süreç** boyutundaki 'Araştırma Yöntemleri' alt bölümlerinin ortak vurgusu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğrencilerin yalnızca öğretmen anlatımını dinleyerek ayrıntılı not alması",
+        "B": "Önemli kişilikler ve dehâların yaşam öykülerinin ezberlenmesi",
+        "C": "Mevcut ürünlerin yeni bağlamlara uyarlanarak değiştirilmesi",
+        "D": "Değerlendirmelerin yalnızca uzatılmış zamanla yazılı yapılması",
+        "E": "Araştırma yöntem ve becerilerinin öğretilip uygulamayla desteklenmesi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Zenginleştirme tablosunda İçerik boyutundaki 'Yöntemler' araştırma yöntemlerinin öğretilip pratik uygulamalarla desteklenmesini, Süreç boyutundaki 'Araştırma Yöntemleri' ise araştırma becerilerinin öğretilip uygulamalı olarak sunulmasını ifade eder. Önemli kişilikler ve dehâlar ise Seçkin Kişiler alt bölümünün konusudur.",
+      "ilgili_kavramlar": ["Yöntemler", "Araştırma Yöntemleri", "Zenginleştirme"]
+    },
+    {
+      "id": "m5-t10-s03",
+      "kazanim": "Okul temelli planlamanın program uygulamasına sağladığı esneklik unsurlarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde 'yerel ve bölgesel eğitim ihtiyaçlarının dikkate alınması', 'öğretmenlerin ihtiyaca yönelik iş birliğine dayalı karar verebilmesi' ve 'her ders özelinde ihtiyaca göre kullanılabilecek ders saatleri' unsurlarını kapsayan bileşen aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Okul Temelli Planlama",
+        "B": "Ön Değerlendirme Süreci",
+        "C": "Kapsamlı Gelişimsel Rehberlik Programı",
+        "D": "Öğrenme Çıktıları Çerçevesi",
+        "E": "Erdem-Değer-Eylem Çerçevesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'deki bütüncül model yapısında öğretim programlarının uygulanmasında esneklik sağlanması, yerel ve bölgesel eğitim ihtiyaçlarının dikkate alınması, öğretmenlerin iş birliğine dayalı karar verebilmesi ve her ders özelinde ihtiyaca göre kullanılabilecek ders saatleri 'Okul Temelli Planlama' bileşeninin temel unsurlarıdır. Ön Değerlendirme Süreci ise öğrenme-öğretme yaşantılarında temel kabullerin yoklanmasıyla ilgilidir.",
+      "ilgili_kavramlar": ["Okul Temelli Planlama", "Yerel ve Bölgesel İhtiyaçlar", "İş Birliğine Dayalı Karar"]
+    },
+    {
+      "id": "m5-t10-s04",
+      "kazanim": "Zenginleştirme, Destekleme ve Okul Temelli Planlama arasındaki işlevsel sınırları analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki farklılaştırma ve okul temelli planlama bileşenlerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Zenginleştirme programın temel bileşenlerine hâkim ileri düzey öğrencileri, destekleme ise daha fazla zaman ve tekrara ihtiyaç duyan öğrencileri hedefler.\nII. Okul temelli planlama, zümre öğretmenler kurulu kararıyla yıllık planlarda ifade edilerek öğretim programlarının tamamlayıcısı ve destekleyicisi olur.\nIII. Farklılaştırma ve okul temelli planlamanın ortak paydası, öğretim programlarının uygulanmasında katı tekdüzelik yerine ihtiyaca duyarlı esneklik sağlamaktır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'e göre zenginleştirme ileri düzey öğrencilere derinleştirilmiş fırsatlar, destekleme ise daha fazla zaman ve tekrara ihtiyaç duyan öğrencilere akranlarına yetişme desteği sunar; okul temelli planlama da zümre kararı ve yıllık planla öğretim programını tamamlayan esnek bir alan oluşturur. Her üç öncül de modelin esneklik ve kapsayıcılık bütünlüğüyle uyumludur.",
+      "ilgili_kavramlar": ["Zenginleştirme", "Destekleme", "Okul Temelli Planlama", "Esneklik"]
+    },
+    {
+      "id": "m5-t10-s05",
+      "kazanim": "Zenginleştirme ve Destekleme tablolarındaki boyut ve kavram eşleştirmelerini denetleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'deki Zenginleştirme ve Destekleme tablolarına göre aşağıdaki kavram — yaklaşım/boyut eşleştirmelerinden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Profesyonel ürün kriterlerine göre değerlendirme — Zenginleştirme / Ürün",
+        "B": "Anlatımın kısa tutulması ve tekrarlardan kaçınılması — Zenginleştirme / Süreç",
+        "C": "Basamaklandırılmış talimatlar ve kontrol listeleri — Destekleme / Süreç",
+        "D": "Yapılandırılmış günlük bir rutin oluşturma — Zenginleştirme / Öğrenme Ortamı",
+        "E": "Sesli kitaplar ve alt yazılı videolarla çeşitli formatlarda sunum — Destekleme / İçerik"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'e göre 'Yapılandırılmış günlük bir rutin oluşturun' önerisi Zenginleştirme Öğrenme Ortamı boyutunda değil, Destekleme Öğrenme Ortamı tablosunun Bireyselleştirme Ögeleri sütununda yer alır. Zenginleştirme Öğrenme Ortamı boyutu ise Ortamın Tanımı ve Önemi, Tercihler ve Öğrenen Merkezli Ortamlar alt bölümlerinden oluşur.",
+      "ilgili_kavramlar": ["Yapılandırılmış Günlük Rutin", "Zenginleştirme Tablosu", "Destekleme Tablosu"]
+    },
+    {
+      "id": "m5-t10-s06",
+      "kazanim": "TYMM'nin kapsayıcılık, hak-gelişim temelli öğrenme ve disiplinler arası yaklaşım ilkelerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nin kapsayıcı eğitim ve program esnekliği yaklaşımına ilişkin aşağıdaki ifadelerden hangileri Ortak Metin'le örtüşür?\n\nI. Her öğrencinin kendini tanıması ve keşfetmesine imkân tanıyan, esnek ve özgür öğrenme ortamlarının yaygınlaştırıldığı hak ve gelişim temelli bir öğrenme süreci inşa edilir.\nII. Eğitim süreçlerini zenginleştirmek üzere disiplinler arası yaklaşımlar esas alınır; gerektiğinde disiplinler üstü ve disiplinler ötesi yaklaşımlardan da yararlanılır.\nIII. Öğretim programları teknik açıdan gerektiğinde yenilenen, güncellenen ve sadeleşen bir esnekliğe sahiptir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'in Temel Yaklaşım bölümünde hak ve gelişim temelli esnek ve özgür öğrenme ortamlarının inşası, disiplinler arası yaklaşım esas olmakla birlikte gerektiğinde disiplinler üstü ve disiplinler ötesi yaklaşımlardan yararlanılması ve programların teknik açıdan yenilenen, güncellenen, sadeleşen esnekliğe sahip olması açıkça vurgulanır. Üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["Hak ve Gelişim Temelli Öğrenme", "Disiplinler Arası Yaklaşım", "Program Esnekliği"]
+    },
+    {
+      "id": "m5-t10-s07",
+      "kazanim": "Destekleme tablolarındaki dört boyutta Evrensel Tasarım ve Bireyselleştirme sütun ayrımını yapma",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'deki destekleme tablolarının dört boyutu birlikte düşünüldüğünde aşağıdakilerden hangisi **Bireyselleştirme Ögeleri** sütununda **yer almaz**?",
+      "siklar": {
+        "A": "Sessiz çalışma alanları ve bireysel çalışma seçenekleri sunmak",
+        "B": "İçeriği küçük parçalara bölerek her bir kavramı adım adım açıklamak",
+        "C": "Öğrenme sürecini oyunlaştırarak öğrencilerin motivasyonunu artırmak",
+        "D": "Öğrenme sürecinde kendi ilerlemelerini görselleştirebilecekleri portfolyolar oluşturmalarına yardımcı olmak",
+        "E": "Grup çalışmaları ve akran öğrenimi için alanlar oluşturarak sosyal etkileşimi teşvik etmek"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Sessiz çalışma alanları ve bireysel çalışma seçenekleri sunmak, Destekleme Öğrenme Ortamı tablosunun Bireyselleştirme Ögeleri sütununda değil Öğrenme İçin Evrensel Tasarım İlkeleri sütununda yer alır. İçeriği küçük parçalara bölme (İçerik), oyunlaştırma (Süreç), portfolyo oluşturma (Ürün) ve akran öğrenimi alanları (Öğrenme Ortamı) ise Bireyselleştirme Ögeleri sütunundadır.",
+      "ilgili_kavramlar": ["Öğrenme İçin Evrensel Tasarım İlkeleri", "Bireyselleştirme Ögeleri", "Sessiz Çalışma Alanları"]
+    },
+    {
+      "id": "m5-t10-s08",
+      "kazanim": "Aynı sınıfta zenginleştirme ve destekleme uygulamalarını eş zamanlı analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul fen bilimleri öğretmeni, aynı sınıfta yürüttüğü ünitede aşağıdaki dört uygulamayı eş zamanlı hayata geçirmiştir:\n1. İleri düzey öğrencileri veri ezberinden uzaklaştırıp soyut kavram ve genellemelere odaklamıştır.\n2. Daha fazla tekrara ihtiyaç duyan öğrencilere görev adımlarını gösteren kontrol listeleri ve basamaklandırılmış talimatlar vermiştir.\n3. İleri düzey öğrencilerin ürettiği projelerin belediye çevre birimi uzmanlarına sunulmasını sağlamıştır.\n4. Süre yetiştirmekte zorlanan öğrencilere değerlendirmede uzatılmış zaman ve sözlü sunum seçeneği tanımıştır.\n\nBu dört uygulama sırasıyla Ortak Metin'deki hangi yaklaşım ve boyutlara karşılık gelmektedir?",
+      "siklar": {
+        "A": "Destekleme İçerik — Zenginleştirme Süreç — Destekleme Ürün — Zenginleştirme Ürün",
+        "B": "Zenginleştirme Süreç — Destekleme İçerik — Zenginleştirme Ortam — Destekleme Süreç",
+        "C": "Zenginleştirme Ürün — Destekleme Ortam — Okul Temelli Planlama — Destekleme İçerik",
+        "D": "Zenginleştirme İçerik — Destekleme Süreç — Zenginleştirme Ürün — Destekleme Ürün",
+        "E": "Zenginleştirme İçerik — Destekleme Ortam — Zenginleştirme Süreç — Destekleme Süreç"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1. uygulama Soyutluk (Zenginleştirme/İçerik), 2. uygulama basamaklandırılmış talimatlar ve kontrol listeleri (Destekleme/Süreç), 3. uygulama Gerçek Alıcı Kitle (Zenginleştirme/Ürün), 4. uygulama ise uzatılmış zaman ve farklı görev tamamlama seçeneği (Destekleme/Ürün) kapsamındadır. Diğer seçenekler boyutları veya yaklaşımları hatalı eşleştirmektedir.",
+      "ilgili_kavramlar": ["Soyutluk", "Basamaklandırılmış Talimatlar", "Gerçek Alıcı Kitle", "Uzatılmış Zaman"]
+    },
+    {
+      "id": "m5-t10-s09",
+      "kazanim": "Okul içi izleme raporundaki çok boyutlu uygulamaları Ortak Metin kavramlarıyla eşleştirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, dönem ortası izleme ziyaretlerinde üç farklı uygulamayı örnek uygulama olarak raporlamıştır:\n• Sosyal bilgiler zümresi, yıllık planda belirtilen ders saatlerinde yerel müze araştırması yürütmüş ve çalışma sonunda etki değerlendirmesi yapmıştır.\n• Türkçe öğretmeni, ileri düzey öğrencilerin önceki ünitede yazdıkları denemeleri yeni bir bağlamda senaryo metnine dönüştürmelerini istemiştir.\n• Matematik öğretmeni, destekleme grubundaki öğrencilerin kendi öğrenmelerini izleyip uyarlayabilmeleri için SDB benlik becerilerini destekleyen portfolyolar oluşturmuştur.\n\nBu üç uygulama sırasıyla hangi kavramları en doğru biçimde örneklendirmektedir?",
+      "siklar": {
+        "A": "Program Dışı Etkinlikler — Sentez Ürün — Evrensel Tasarım İlkeleri",
+        "B": "Okul Temelli Planlama — Dönüşümler — Destekleme Ürün Bireyselleştirme",
+        "C": "Okul Temelli Planlama — Üründe Çeşitlilik — Zenginleştirme Öğrenme Ortamı",
+        "D": "Esnek Gruplama — Seçkin Kişiler — Destekleme İçerik Evrensel Tasarım",
+        "E": "Öğretmen Yansıtmaları — Gerçek Hayat Problemleri — Öğretim Hızı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Yıllık planda ayrılan ders saatlerinde zümre kararıyla yürütülen yerel araştırma ve etki değerlendirmesi 'Okul Temelli Planlama'; mevcut ürünün yeni bağlamda değiştirilip kullanılması Zenginleştirme Ürün boyutundaki 'Dönüşümler'; ilerlemeyi görselleştiren portfolyolar ise 'Destekleme Ürün Bireyselleştirme Ögeleri' kapsamındadır. Program Dışı Etkinlikler ve Sentez Ürün ise bu senaryodaki spesifik karşılıkları vermez.",
+      "ilgili_kavramlar": ["Okul Temelli Planlama", "Dönüşümler", "Portfolyo", "SDB Benlik Becerileri"]
+    },
+    {
+      "id": "m5-t10-s10",
+      "kazanim": "Okul yöneticilerinin farklılaştırma, destekleme ve okul temelli planlama görüşlerini eleştirel biçimde değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "İlçe millî eğitim müdürlüğünün düzenlediği değerlendirme toplantısında beş okul müdürü Türkiye Yüzyılı Maarif Modeli uygulamalarına ilişkin görüşlerini paylaşmıştır. Aşağıdaki yönetici görüşlerinden hangisi Ortak Metin'in farklılaştırma ve okul temelli planlama ilkeleriyle **çelişmektedir**?",
+      "siklar": {
+        "A": "Farklılaştırılmış öğretim, her öğrenciye ayrı yıllık plan yapmak yerine esnek gruplama ve sürekli tanılama ile yürütülür.",
+        "B": "Destekleme sürecindeki öğrencilerin öğrenme becerisi düşük sayılmaz; güçlü yönleri ve öz güvenleri desteklenerek akranlarına yetişmeleri hedeflenir.",
+        "C": "Okul temelli planlama saatleri zümre kararı aranmadan öğretmenlerin yalnızca ulusal sınav denemesi uygulaması için ayrılmıştır.",
+        "D": "Zenginleştirme uygulamaları programın temel bileşenlerine hâkim öğrencilere genişletilmiş ve derinlemesine öğrenme fırsatları sunar.",
+        "E": "Fırsat eşitliği, öğrencilerin inanç, kimlik veya sosyoekonomik farklılıklarından doğabilecek olası dezavantajları giderici tedbirlerle tahkim edilir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de okul temelli planlamanın zümre öğretmenler kurulu tarafından kararlaştırılan araştırma-gözlem, sosyal etkinlikler, proje, yerel çalışmalar ve okuma etkinliklerini kapsadığı; öğrenci katılımı, yaparak-yaşayarak öğrenme ve bütüncül gelişime hizmet ettiği açıkça belirtilir. Zümre kararı aranmadan yalnızca ulusal sınav denemesine indirgenmesi modelle tamamen çelişir.",
+      "ilgili_kavramlar": ["Okul Temelli Planlama", "Farklılaştırılmış Öğretim", "Destekleme", "Fırsat Eşitliği"]
+    }
+  ]
+}

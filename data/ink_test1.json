@@ -1,0 +1,180 @@
+{
+  "ders_id": "inkilap-tarihi",
+  "ders_adi": "Atatürk İlkeleri ve İnkılap Tarihi",
+  "modul_id": "ink-milli-mucadele",
+  "modul_adi": "Millî Mücadele Hazırlık ve Cepheler",
+  "test_no": 1,
+  "test_adi": "Mondros'tan Kongrelere, TBMM, Kurtuluş Savaşı Cepheleri ve Lozan",
+  "sorular": [
+    {
+      "id": "ink-t1-s01",
+      "kazanim": "İzmir'in işgali sonrasında Türk Millî Mücadelesinin haklılığını belgeleyen uluslararası raporu tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "İzmir'in Yunanlılar tarafından işgali üzerine bölgeye gönderilen ve Batı Anadolu'da Türklerin çoğunlukta olduğunu, Yunan işgalinin ilhaka yönelik haksız bir hareket olduğunu ortaya koyan ilk uluslararası belge aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "General Harbord Raporu",
+        "B": "Amiral Bristol Raporu",
+        "C": "Milne Hattı Düzenlemesi",
+        "D": "Wilson Prensipleri Bildirisi",
+        "E": "Petrograd Gizli Protokolü"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Amiral Bristol Raporu, İzmir'in işgali sonrası olayların sorumlusunun Rumlar olduğunu, bölgede Türklerin çoğunlukta bulunduğunu ve Yunan işgalinin haksızlığını belgeleyerek Türk Millî Mücadelesinin haklılığını gösteren ilk uluslararası rapor olmuştur. General Harbord Raporu ise Doğu Anadolu'da Ermeni iddialarını inceleyip ABD mandaterliğine karşı çıkan rapordur.",
+      "ilgili_kavramlar": ["Amiral Bristol Raporu", "İzmir'in İşgali", "Millî Mücadele"]
+    },
+    {
+      "id": "ink-t1-s02",
+      "kazanim": "Millî Mücadele cephelerinde TBMM'nin ilk askerî ve siyasi başarısını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Kâzım Karabekir komutasındaki XV. Kolordunun Doğu Cephesi'ndeki başarısı sonucunda imzalanan ve TBMM'nin ilk askerî-siyasi zaferi olarak Sevr Antlaşması'na ilk darbeyi vuran antlaşma aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Gümrü Antlaşması",
+        "B": "Moskova Antlaşması",
+        "C": "Kars Antlaşması",
+        "D": "Ankara Antlaşması",
+        "E": "Mudanya Mütarekesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "3 Aralık 1920'de Ermenistan ile imzalanan Gümrü Antlaşması, TBMM'nin uluslararası alanda kazandığı ilk askerî ve siyasi başarıdır; Ermenistan TBMM'yi tanıyan ilk devlet olmuş ve Sevr'e ilk darbe vurulmuştur. Kars Antlaşması ise Sakarya Zaferi sonrası imzalanıp doğu sınırını kesinleştiren antlaşmadır.",
+      "ilgili_kavramlar": ["Doğu Cephesi", "Gümrü Antlaşması", "Kâzım Karabekir"]
+    },
+    {
+      "id": "ink-t1-s03",
+      "kazanim": "Mondros Mütarekesi sonrası kurulan Millî Cemiyetlerin özelliklerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Mondros Mütarekesi sonrasında İstanbul'da kurulan, basın-yayın yoluyla propagandayı ilke edinen ve 'Kuva-yı Millîye' tabirini ilk kez kullanan cemiyet aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Trakya Paşaeli Cemiyeti",
+        "B": "Kilikyalılar Cemiyeti",
+        "C": "Redd-i İlhak Cemiyeti",
+        "D": "Millî Kongre Cemiyeti",
+        "E": "Mavri Mira Cemiyeti"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "İstanbul'da kurulan Millî Kongre Cemiyeti, diğer bölgesel cemiyetlerden farklı olarak ulusal birleşmeyi savunmuş, basın-yayın yolunu öne çıkarmış ve 'Kuva-yı Millîye' kavramını ilk kez kullanmıştır. Redd-i İlhak Cemiyeti ise İzmir'in işgaline tepki olarak Ege'de Balıkesir ve Alaşehir kongrelerini düzenleyen cemiyettir.",
+      "ilgili_kavramlar": ["Millî Kongre Cemiyeti", "Millî Cemiyetler", "Kuva-yı Millîye"]
+    },
+    {
+      "id": "ink-t1-s04",
+      "kazanim": "Amasya Genelgesi'nin ihtilalci niteliğini ve maddelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "22 Haziran 1919 tarihinde yayımlanan Amasya Genelgesi ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Kurtuluş Savaşı'nın gerekçesi, amacı ve yöntemi ilk kez bu belgeyle ortaya konulmuştur.\nII. 'Milletin istiklalini yine milletin azim ve kararı kurtaracaktır' maddesiyle millî egemenlik fikri üstü kapalı biçimde vurgulanmıştır.\nIII. İstanbul Hükûmeti bu genelgeyle Temsil Heyetinin hukuki varlığını resmen tanımıştır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Amasya Genelgesi Millî Mücadelenin programını (gerekçe, amaç ve yöntem) belirlemiş ve milletin azim ve kararına atıfla üstü kapalı şekilde millî egemenlik mesajı vermiştir. III. öncül yanlıştır; çünkü İstanbul Hükûmetinin Temsil Heyetini hukuken tanıması Amasya Genelgesi'nde değil, Ekim 1919'daki Amasya Görüşmeleri'nde gerçekleşmiştir.",
+      "ilgili_kavramlar": ["Amasya Genelgesi", "Amasya Görüşmeleri", "Millî Egemenlik"]
+    },
+    {
+      "id": "ink-t1-s05",
+      "kazanim": "Erzurum ve Sivas Kongreleri arasındaki benzerlik ve farkları ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Erzurum ve Sivas Kongreleri karşılaştırıldığında aşağıdaki yargılardan hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Erzurum Kongresi toplanış bakımından bölgesel, aldığı kararlar bakımından ulusal niteliktedir.",
+        "B": "Manda ve himaye fikri ilk kez Erzurum Kongresi'nde reddedilmiş, Sivas Kongresi'nde kesin olarak kapatılmıştır.",
+        "C": "Sivas Kongresi'nde bütün millî cemiyetler Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti çatısında birleştirilmiştir.",
+        "D": "Sivas Kongresi'nde Ali Fuat Cebesoy'un Batı Cephesi'ne atanmasıyla Temsil Heyeti ilk kez yürütme yetkisi kullanmıştır.",
+        "E": "Erzurum Kongresi'nde tüm yurdu temsil eden 15 kişilik Temsil Heyeti kurulup İrade-i Millîye gazetesi çıkarılmıştır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Erzurum Kongresi'nde kurulan Temsil Heyeti 9 kişiden oluşuyordu ve yalnızca Doğu illerini temsil ediyordu; tüm yurdu temsil eden 15 kişilik Temsil Heyetinin oluşturulması ve İrade-i Millîye gazetesinin çıkarılması Sivas Kongresi'nin kararlarıdır. Ali Fuat Paşa'nın atanması ise Sivas'ta yürütme yetkisinin kullanıldığını gösterir.",
+      "ilgili_kavramlar": ["Erzurum Kongresi", "Sivas Kongresi", "Temsil Heyeti"]
+    },
+    {
+      "id": "ink-t1-s06",
+      "kazanim": "I. İnönü Zaferi'nin iç ve dış siyasi sonuçlarını çözümleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Düzenli ordunun ilk zaferi olan I. İnönü Muharebesi'nin (6–10 Ocak 1921) ardından gerçekleşen gelişmeler arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "TBMM tarafından 1921 Teşkilat-ı Esasiye Kanunu'nun kabul edilmesi",
+        "B": "İtilaf Devletlerinin TBMM ve İstanbul Hükûmetini Londra Konferansı'na çağırması",
+        "C": "Sovyet Rusya ile Moskova Antlaşması'nın ve Afganistan ile Dostluk Antlaşması'nın imzalanması",
+        "D": "Fransa ile Ankara Antlaşması imzalanarak Güney Cephesi'nin resmen kapanması",
+        "E": "İstiklal Marşı'nın TBMM tarafından millî marş olarak kabul edilmesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Fransa ile imzalanan ve Güney Cephesi'ni kapatan Ankara Antlaşması (20 Ekim 1921), I. İnönü Zaferi'nin değil Sakarya Meydan Savaşı'nın sonucudur. I. İnönü Zaferi sonrasında ise Teşkilat-ı Esasiye, İstiklal Marşı, Londra Konferansı, Afganistan Dostluk Antlaşması ve Moskova Antlaşması gerçekleşmiştir.",
+      "ilgili_kavramlar": ["I. İnönü Zaferi", "Sakarya Meydan Savaşı", "Ankara Antlaşması"]
+    },
+    {
+      "id": "ink-t1-s07",
+      "kazanim": "I. TBMM'nin yapısal özelliklerini ve çalışma sistemini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "23 Nisan 1920'de açılan I. Türkiye Büyük Millet Meclisinin yapısal özellikleri ve çalışma ilkeleri hakkında aşağıdaki yargılardan hangileri doğrudur?\n\nI. Olağanüstü savaş koşullarında hızlı karar alabilmek amacıyla yasama, yürütme ve yargı güçlerini bünyesinde toplayan güçler birliği ilkesini benimsemiştir.\nII. Bakanların Meclis içinden tek tek oylanarak seçildiği Meclis Hükûmeti sistemi uygulanmıştır.\nIII. I. TBMM, kuruluşundan itibaren tüm inkılapları gerçekleştirmek amacıyla çok partili kabine sistemiyle çalışmıştır.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "I. TBMM, olağanüstü koşullar gereği hızlı karar alıp uygulayabilmek için güçler birliği ilkesini (İstiklal Mahkemeleri dâhil) ve bakanların Meclisten tek tek seçildiği Meclis Hükûmeti sistemini benimsemiştir. III. öncül yanlıştır çünkü I. TBMM'de siyasi partiler yoktu, tek ortak payda Misak-ı Millî idi ve kabine sistemine Cumhuriyetin ilanıyla (II. TBMM döneminde) geçildi.",
+      "ilgili_kavramlar": ["I. TBMM", "Güçler Birliği", "Meclis Hükûmeti Sistemi"]
+    },
+    {
+      "id": "ink-t1-s08",
+      "kazanim": "Sevr Antlaşması'nın hukuki geçersizliğini ve Misak-ı Millî'yi sınıf içi tartışma senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "İnkılap Tarihi dersinde bir öğrenci, 'Hocam, Osmanlı Saltanat Şurası 10 Ağustos 1920'de Sevr Antlaşması'nı imzaladığına göre bu antlaşma hukuken geçerli sayılmaz mı?' diye sormuştur. Tarih öğretmeni ise Kanun-ı Esasi hükümlerini ve 16 Mart 1920 olayını hatırlatarak antlaşmanın hukuken ölü doğduğunu açıklamıştır.\n\nÖğretmenin Sevr Antlaşması'nın hukuken geçersizliğini kanıtlamak için dayandığı anayasal gerekçe aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Antlaşma metninin İngiltere ve Fransa dışında İtalya tarafından henüz imzalanmamış olması",
+        "B": "Osmanlı ordusunun mevcudunu 50.700 kişiyle sınırlandıran maddenin teknik hata içermesi",
+        "C": "Kanun-ı Esasi gereği uluslararası antlaşmaların geçerliliği için Meclis-i Mebusan onayının gerekmesi",
+        "D": "Antlaşma görüşmelerinin İsviçre gibi tarafsız bir ülke yerine doğrudan Fransa'nın Sevr kasabasında yürütülmesi",
+        "E": "Saltanat Şurasında görev yapan üyelerin yalnızca asker kökenli paşalardan seçilmiş olması"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kanun-ı Esasi'ye göre bir uluslararası antlaşmanın yürürlüğe girebilmesi için Meclis-i Mebusan tarafından onaylanması gerekiyordu; ancak Meclis-i Mebusan 16 Mart 1920 işgalinden sonra dağıtıldığı için Sevr Antlaşması meclis onayından geçmemiş ve hukuken geçersiz kalmıştır. Ayrıca Misak-ı Millî'ye aykırı olması da millî irade yönünden reddini doğurmuştur.",
+      "ilgili_kavramlar": ["Sevr Antlaşması", "Kanun-ı Esasi", "Meclis-i Mebusan"]
+    },
+    {
+      "id": "ink-t1-s09",
+      "kazanim": "Kütahya-Eskişehir sonrası alınan kriz yönetimi kararlarını okul yöneticiliği perspektifiyle yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede 30 Ağustos Zafer Bayramı öncesinde düzenlenen panelde konuşan Okul Müdürü Kemal Bey, Kurtuluş Savaşı'nın en kritik kriz anını şöyle özetlemiştir: 'Düzenli ordunun tek yenilgisi olan Eskişehir-Kütahya Muharebeleri sonrası ordumuz Sakarya doğusuna çekilmiş, Meclis hızlı karar alabilmek için 3 aylığına tüm yetkilerini Mustafa Kemal'e devretmiş ve hemen ardından halkın topyekûn fedakârlıkla orduyu donattığı emirler yayımlanmıştır.'\n\nKemal Bey'in panelde sözünü ettiği bu iki kritik tarihî adım aşağıdakilerin hangisinde doğru sırayla verilmiştir?",
+      "siklar": {
+        "A": "Hıyanet-i Vataniye Kanunu – Gümrü Antlaşması",
+        "B": "Teşkilat-ı Esasiye Kanunu – Moskova Antlaşması",
+        "C": "Takrir-i Sükûn Kanunu – Mudanya Mütarekesi",
+        "D": "Başkomutanlık Kanunu – Tekâlif-i Millîye Emirleri",
+        "E": "İstiklal Mahkemeleri Kanunu – Londra Barış Konferansı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Eskişehir-Kütahya Muharebeleri'nden hemen sonra 5 Ağustos 1921'de Başkomutanlık Kanunu çıkarılarak Meclis yetkileri 3 aylığına Mustafa Kemal'e verilmiş, 7–8 Ağustos 1921'de ise milletin topyekûn seferberliğini sağlayan Tekâlif-i Millîye Emirleri yayımlanmıştır. Takrir-i Sükûn Kanunu ise çok daha sonra, 1925 Şeyh Sait İsyanı sırasında çıkarılmıştır.",
+      "ilgili_kavramlar": ["Başkomutanlık Kanunu", "Tekâlif-i Millîye Emirleri", "Eskişehir-Kütahya Muharebeleri"]
+    },
+    {
+      "id": "ink-t1-s10",
+      "kazanim": "Lozan Barış Antlaşması'nın temel kazanımlarını ve sınırlılıklarını eğitim materyali incelemesinde ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Tarih ders materyalini inceleyen bir eğitim müfettişi, 'Lozan Barış Antlaşması'nın Temel Hükümleri' tablosunda şu beş satırdan birinde tarihî bilgi hatası bulunduğunu fark etmiştir:\n1. Kapitülasyonlar ve Düyun-ı Umumiye İdaresi tamamen kaldırılmıştır.\n2. Yunanistan savaş tazminatı olarak Karaağaç bölgesini Türkiye'ye bırakmıştır.\n3. Ülkedeki bütün azınlıklar Türk vatandaşı kabul edilerek yabancı müdahalesi önlenmiştir.\n4. Irak sınırı (Musul Meselesi) çözülemediği için Türkiye-İngiltere ikili görüşmelerine bırakılmıştır.\n5. Boğazlar Komisyonu kaldırılarak Boğazlarda Türk askerinin tam denetimi sağlanmıştır.\n\nMüfettişin düzeltilmesini istemesi gereken hatalı madde aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "1. madde — Kapitülasyonlar ve Düyun-ı Umumiye hükmü",
+        "B": "2. madde — Savaş tazminatı ve Karaağaç hükmü",
+        "C": "3. madde — Azınlıkların Türk vatandaşı sayılması hükmü",
+        "D": "4. madde — Irak sınırının (Musul Meselesi) ikili görüşmelere bırakılması hükmü",
+        "E": "5. madde — Boğazlar Komisyonunun kaldırılması ve Türk askerî denetimi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Lozan Barış Antlaşması'nda Boğazlar Komisyonu kaldırılmamıştır; aksine başkanı Türk olan uluslararası bir komisyon kurulmuş ve Boğazların her iki yakası askerden arındırılmıştır (bu durum Türkiye'nin egemenliğini kısıtlayan en problemli maddeydi). Boğazlar Komisyonunun kaldırılıp Türk askerinin Boğazlara girmesi 1936 Montrö Boğazlar Sözleşmesi ile sağlanmıştır.",
+      "ilgili_kavramlar": ["Lozan Barış Antlaşması", "Boğazlar Komisyonu", "Montrö Boğazlar Sözleşmesi"]
+    }
+  ]
+}

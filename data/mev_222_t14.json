@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-222",
+  "modul_adi": "222 Sayılı İlköğretim ve Eğitim Kanunu",
+  "test_no": 14,
+  "test_adi": "222 İlköğretim Gelirleri, %70/%30 Ödenek Sarfı (m.77-78), Vergi Muafiyeti ve 3 Yıllık Plan Karma",
+  "sorular": [
+    {
+      "id": "mev-222-t14-s01",
+      "kazanim": "222 sayılı Kanun m.83 uyarınca ilköğretim gelirleri, bağışları ve yapım-kamulaştırma işlemlerindeki mali muafiyeti bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 83'üncü maddesine göre ilköğretimin bütün gelirleri ile 78'inci maddede belirtilen giderler dolayısıyla yapılacak işler, bağışlar, tahsisler, ihaleler, kamulaştırma ve tapu işlemleri hangi mali kolaylıktan yararlanır?",
+      "siklar": {
+        "A": "Yalnızca damga vergisinden yüzde elli oranında indirimden yararlanır.",
+        "B": "Yalnızca tapu harçlarından geçici olarak beş yıl süreyle muaf tutulur.",
+        "C": "Her türlü vergi, resim ve harçtan muaftır.",
+        "D": "Yalnızca gelir vergisinden muaf olup belediye harçlarına tabidir.",
+        "E": "Yalnızca Hazine ve Maliye Bakanlığının her işlem için ayrı onayıyla muaf tutulur."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 83'üncü maddesine göre ilköğretimin bütün gelirleri ve 78'inci maddede belirtilen giderler (personel masrafları hariç) dolayısıyla yapılacak işler, bağışlar, tahsisler, alım-satım, ihale, kamulaştırma ve tapu işlemleri her türlü vergi, resim ve harçtan muaftır. En güçlü çeldirici olan E şıkkı, Kanun'un doğrudan tanıdığı mutlak muafiyeti her işlem için ayrı bakanlık onayına bağlayarak madde metnine aykırı düşmektedir.",
+      "ilgili_kavramlar": [
+        "Vergi, Resim ve Harç Muafiyeti",
+        "Tapu ve Kamulaştırma İşlemleri",
+        "İlköğretim Gelirleri",
+        "222 Madde 83"
+      ]
+    },
+    {
+      "id": "mev-222-t14-s02",
+      "kazanim": "222 sayılı Kanun m.76 uyarınca ilköğretime ait gelir kaynaklarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 76'ncı maddesine göre aşağıdakilerden hangisi ilköğretime ait gelir kaynakları arasında **yer almaz**?",
+      "siklar": {
+        "A": "Özel idare bütçelerine yıllık gelirlerinin en az yüzde yirmisi oranında konulacak ödenekler",
+        "B": "Köy bütçelerine genel gelirlerinin en az yüzde onu oranında konulacak ödenekler",
+        "C": "222 sayılı Kanun'un 56 ve 59'uncu maddeleri gereğince hükmolunacak para cezaları",
+        "D": "Hurdaya çıkan okul eşyası ve okul binalarının yıkılmasından elde edilecek enkaz satış bedelleri",
+        "E": "Devlet ilköğretim okullarındaki her öğrenciden alınan zorunlu yıllık öğrenim harçları"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 2'nci maddesine göre ilköğretim Devlet okullarında parasızdır; dolayısıyla öğrencilerden zorunlu yıllık öğrenim harcı alınması söz konusu değildir ve 76'ncı maddede böyle bir gelir kaynağı bulunmaz. 76'ncı madde özel idare (%20), köy bütçesi (%10), para cezaları, hurda-enkaz satışları, bağışlar ve MEB özel faslını gelir kaynağı olarak sayar. En güçlü çeldirici olan D şıkkındaki hurda ve enkaz satış bedelleri 76'ncı maddede açıkça yer almaktadır.",
+      "ilgili_kavramlar": [
+        "İlköğretim Gelir Kaynakları",
+        "Devlet Okullarında Parasızlık",
+        "Hurda ve Enkaz Satışı",
+        "222 Madde 2 ve 76"
+      ]
+    },
+    {
+      "id": "mev-222-t14-s03",
+      "kazanim": "222 sayılı Kanun m.77 uyarınca yıl içinde harcanmayan ilköğretim ödeneklerinin akıbetini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 77'nci maddesine göre ilköğretim hizmetlerine tahsis edilen ödeneklerden mali yıl sonunda sarf olunamayan kısımlar hakkında nasıl bir işlem yapılır?",
+      "siklar": {
+        "A": "Genel bütçeye iade edilerek bir sonraki yılın savunma harcamalarına aktarılır.",
+        "B": "Ertesi yıl bütçesine devrolunur ve yine aynı amaçla kullanılır.",
+        "C": "İl özel idaresinin yol ve köprü yapım fonuna gelir olarak kaydedilir.",
+        "D": "Köy muhtarlıklarının genel temsil ve ağırlama giderlerine paylaştırılır.",
+        "E": "Hazinece iptal edilerek gelecek yıl ilin ödeneğinden aynı tutarda kesinti yapılır."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 77'nci maddesi (ve 82'nci maddesi) gereğince ilköğretime tahsis edilen gelirler ve ödenekler başka amaçlarla kullanılamaz; mali yıl içinde harcanamayan kısımlar iptal edilmez, ertesi yıl bütçesine devrolunarak yine ilköğretim hizmetlerinde kullanılır. En güçlü çeldirici olan A şıkkı, genel bütçedeki yıl sonu ödenek iptali kuralını 222 sayılı Kanun'daki özel devir hükmüne genellediği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Ödenek Devri",
+        "Ertesi Yıla Aktarım",
+        "Tahsis Amacı",
+        "222 Madde 77 ve 82"
+      ]
+    },
+    {
+      "id": "mev-222-t14-s04",
+      "kazanim": "222 sayılı Kanun m.77-78 kapsamındaki %70 ve %30 harcama kalemlerini öncüllü yapıda çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 77 ve 78'inci maddelerine göre ilköğretime ayrılan ödeneklerin %70'lik (m.78/a) dilimi aşağıdakilerden hangilerini kapsar?\nI. Köy, kasaba ve şehir ilköğretim kurumlarının ve öğretmen lojmanlarının yapımı, tadili ve esaslı onarımları\nII. Okul arsaları ile uygulama bahçelerinin kamulaştırma (istimlak) ve donatım giderleri\nIII. Yoksul öğrencilerin esaslı hastalıklarının tedavisi ile okul kitapları ve ders levazımı giderleri",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 77 ve 78'inci maddelerine göre ödeneklerin %70'i 78(a) kapsamındaki köy, kasaba ve şehir ilköğretim kurumları ile öğretmen lojmanlarının yapımı, tadili, esaslı onarımları, her türlü tesisat, donatım ve istimlak işlerine ayrılır. III. öncüldeki yoksul öğrencilerin tedavi, kitap ve ders levazımı giderleri ise %30'luk 78(b) dilimi kapsamında yer alır.",
+      "ilgili_kavramlar": [
+        "Yüzde 70 Dilimi (m.78/a)",
+        "Yapım ve Esaslı Onarım",
+        "İstimlak ve Donatım",
+        "222 Madde 77–78"
+      ]
+    },
+    {
+      "id": "mev-222-t14-s05",
+      "kazanim": "222 sayılı Kanun m.79-81 kapsamında 3 yıllık planlar ve gelecek yıllara geçici yüklenme şartlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 79, 80 ve 81'inci maddelerine göre:\nI. Millî Eğitim Bakanlığı her yıl bütçe kanununa 3 yıllık tafsilatlı bir okul yapım planı ekler.\nII. Valiliklerin Bakanlık planına paralel olarak hazırladığı 3 yıllık planlar il genel meclisinde onanarak il bütçesine bağlanır.\nIII. Millî Eğitim veya Bayındırlık Bakanlıkları, 3 yıllık planların uygulanmasını kolaylaştırmak için asgari ödenekler çerçevesinde en fazla üç yıla kadar gelecek yıllara geçici yüklenmelere girişebilirler.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 79'uncu maddesi MEB'in her yıl bütçe kanununa 3 yıllık tafsilatlı plan eklemesini; 80'inci madde valiliklerin buna paralel 3 yıllık plan hazırlayıp il genel meclisinde onaylatarak il bütçesine bağlamasını; 81'inci madde ise MEB veya Bayındırlık Bakanlıklarının asgari ödenekler çerçevesinde üç yıla kadar gelecek yıllara geçici yüklenmelere girişebilmesini düzenler. En güçlü çeldirici olan B şıkkı, 81'inci maddedeki 3 yıllık geçici yüklenme yetkisini dışarıda bırakmaktadır.",
+      "ilgili_kavramlar": [
+        "3 Yıllık Tafsilatlı Plan",
+        "İl Genel Meclisi Onayı",
+        "Gelecek Yıllara Geçici Yüklenme",
+        "222 Madde 79–81"
+      ]
+    },
+    {
+      "id": "mev-222-t14-s06",
+      "kazanim": "222 sayılı Kanun m.76 ve m.83 kapsamında bağışlar, vakıflar ve vergi muafiyeti sınırlarını öncüllü yapıda çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 76 ve 83'üncü maddelerine göre:\nI. Gerçek ve tüzel kişiler tarafından ilköğretim kurumlarına yapılan nakdî ve aynî bağışlar ile vakıf ve vasiyetler ilköğretimin gelir kaynakları arasındadır.\nII. İlköğretim yararına yapılan bağışlar ve okul yapımı için gerçekleştirilen kamulaştırma ve tapu işlemleri her türlü vergi, resim ve harçtan muaftır.\nIII. 78'inci maddenin (b) fıkrası kapsamında ödenen personel ücretleri de 83'üncü maddedeki gelir vergisi muafiyeti kapsamına dâhildir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 76'ncı maddesi bağış, vakıf ve vasiyetleri ilköğretim gelirleri arasında sayar; 83'üncü madde ise ilköğretim gelirleri ile 78'inci maddede belirtilen giderler dolayısıyla yapılacak işlerin her türlü vergi, resim ve harçtan muaf olduğunu düzenler. Ancak 83'üncü maddede parantez içi hükümle 'personel masrafları hariç' denildiği için III. öncül yanlıştır.",
+      "ilgili_kavramlar": [
+        "Bağış ve Vasiyetler",
+        "Vergi Muafiyeti İstisnası",
+        "Personel Masrafları Hariç",
+        "222 Madde 76 ve 83"
+      ]
+    },
+    {
+      "id": "mev-222-t14-s07",
+      "kazanim": "222 sayılı Kanun m.76-84 arasındaki bütçe oranları ve yetkili mercileri ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun mali hükümlerine (m.76-84) göre aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "İlköğretim ödeneklerinin %70'i küçük onarımlara ve genel giderlere, %30'u yeni okul yapımına ayrılır.",
+        "B": "Millî Eğitim Bakanlığı bütçesindeki özel fasla 1971 sonrası yıllarda Devlet gelirlerinin en az %2'si oranında ödenek konulur.",
+        "C": "Madde 78/b kapsamındaki hizmetler için ayrılan ödeneğin %30'undan fazlası personel giderine ayrılamaz.",
+        "D": "Köy bütçelerinden ilköğretime ayrılacak ödenek, genel gelirlerin en az %10'u oranındadır.",
+        "E": "Özel idare bütçelerinden ilköğretime ayrılacak ödenek, yıllık gelirlerin en az %20'si oranındadır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 77'nci maddesine göre ilköğretim ödeneklerinin %70'i 78(a) kapsamındaki yapım, tadil, esaslı onarım, donatım ve istimlak işlerine; %30'u ise 78(b) kapsamındaki küçük onarımlar, okul genel giderleri ve yoksul öğrenci yardımlarına ayrılır. A şıkkı bu iki oranı tersine çevirdiği için yanlıştır. En güçlü çeldirici olan B şıkkı, 76'ncı maddedeki ilk 10 yıl %3, sonraki yıllarda en az %2 kuralını doğru yansıtmaktadır.",
+      "ilgili_kavramlar": [
+        "Yüzde 70 / Yüzde 30 Kuralı",
+        "Özel Fasıl (%2)",
+        "Özel İdare (%20) ve Köy (%10)",
+        "222 Madde 76–78"
+      ]
+    },
+    {
+      "id": "mev-222-t14-s08",
+      "kazanim": "222 m.76 ve m.77-78 kapsamındaki özel idare/köy bütçesi katkısı ve %70/%30 sarf kuralını senaryoda hesaplama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilin özel idaresi yıllık 500 milyon TL genel gelire sahip olup 222 sayılı Kanun gereğince ilköğretime ayırabileceği en az tutarı bütçeye koymuştur. Bu ödeneğin m.78/a (yapım, esaslı onarım, istimlak) ve m.78/b (küçük onarım, genel giderler) arasındaki dağılımı yapılacaktır. 222 sayılı İlköğretim ve Eğitim Kanunu'nun 76 ve 77'nci maddelerine göre özel idarenin ayıracağı asgari ödenek ile %70/%30 dağılımı hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Asgari 50 milyon TL ayrılır; 35 milyon TL yapım işlerine, 15 milyon TL küçük onarım ve genel giderlere harcanır.",
+        "B": "Asgari 100 milyon TL ayrılır; 50 milyon TL yapım işlerine, 50 milyon TL küçük onarım ve genel giderlere harcanır.",
+        "C": "Asgari 100 milyon TL ayrılır; 70 milyon TL yapım işlerine, 30 milyon TL küçük onarım ve genel giderlere harcanır.",
+        "D": "Asgari 150 milyon TL ayrılır; 105 milyon TL yapım işlerine, 45 milyon TL küçük onarım ve genel giderlere harcanır.",
+        "E": "Asgari 100 milyon TL ayrılır; 30 milyon TL yapım işlerine, 70 milyon TL küçük onarım ve genel giderlere harcanır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 76'ncı maddesine göre özel idare bütçelerine yıllık gelirlerinin en az %20'si oranında ödenek konulur; 500 milyon TL'nin %20'si 100 milyon TL'dir. 77'nci maddeye göre bu ödeneğin %70'i (70 milyon TL) 78(a) kapsamındaki yapım, tadil, esaslı onarım ve istimlak işlerine; %30'u (30 milyon TL) ise 78(b) kapsamındaki küçük onarım ve genel giderlere ayrılır. En güçlü çeldirici olan A şıkkı, özel idare için %20 yerine köy bütçesi oranı olan %10'u uyguladığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Özel İdare Yüzde 20",
+        "Yüzde 70 / Yüzde 30 Hesabı",
+        "İlköğretim Bütçesi",
+        "222 Madde 76–77"
+      ]
+    },
+    {
+      "id": "mev-222-t14-s09",
+      "kazanim": "222 m.83 kapsamındaki vergi, resim ve harç muafiyeti ile personel masrafları istisnasını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir hayırsever, köy ilkokulu yaptırmak üzere 222 sayılı Kanun kapsamında bir arsayı bağışlamış ve arsanın tapu devri ile kamulaştırma-ihale işlemleri başlatılmıştır. Tapu müdürlüğü bağış ve tescil işlemlerinden tapu harcı, maliye birimi ise ihale sözleşmesinden damga vergisi talep etmiştir. 222 sayılı İlköğretim ve Eğitim Kanunu'nun 83'üncü maddesine göre bu talepler hakkında doğru hukuki değerlendirme hangisidir?",
+      "siklar": {
+        "A": "Tapu harcı alınmaz; ancak okul yapımı ihale sözleşmesinden damga vergisi tahsil edilmesi zorunludur.",
+        "B": "Kanun'a aykırıdır; bağış, kamulaştırma, ihale ve tapu işlemleri vergi, resim ve harçtan muaftır.",
+        "C": "Talepler Kanun'a uygundur; muafiyet yalnızca Devletin doğrudan kendi kaynaklarıyla yaptığı alımlarda geçerlidir.",
+        "D": "Bağışçı gerçek kişi olduğu için muafiyet uygulanmaz; yalnızca belediye bağışları harçtan muaftır.",
+        "E": "Tapu harcı ve damga vergisi önce ödenir; okul inşaatı tamamlandıktan sonra iki yıl içinde iade edilir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 83'üncü maddesi gereğince ilköğretimin bütün gelirleri ile 78'inci maddede belirtilen giderler (personel masrafları hariç) dolayısıyla yapılacak bağışlar, tahsisler, alım-satım, ihale, kamulaştırma ve tapu işlemleri her türlü vergi, resim ve harçtan muaftır. Dolayısıyla hem tapu harcı hem de damga vergisi talebi Kanun'a aykırıdır. En güçlü çeldirici olan A şıkkı, ihale sözleşmesini muafiyetin dışında bırakarak maddenin kapsamını daraltmaktadır.",
+      "ilgili_kavramlar": [
+        "Tapu Harcı Muafiyeti",
+        "Damga Vergisi Muafiyeti",
+        "Hayırsever Bağışı",
+        "222 Madde 83"
+      ]
+    },
+    {
+      "id": "mev-222-t14-s10",
+      "kazanim": "222 m.77 ve m.81 uyarınca artan ödeneklerin devri ile gelecek yıllara geçici yüklenme sınırını senaryoda çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde 222 sayılı Kanun kapsamında ayrılan ilköğretim ödeneğinin 12 milyon TL'si mali yıl sonunda harcanamamış; öte yandan Bakanlık, okul donatım malzemelerinin toplu alımı için gelecek yıllara geçici yüklenmeye girişerek 5 yıllık bir sözleşme yapmak istemiştir. 222 sayılı İlköğretim ve Eğitim Kanunu'nun 77 ve 81'inci maddelerine göre bu iki durum hakkında doğru hukuki değerlendirme hangisidir?",
+      "siklar": {
+        "A": "Artan 12 milyon TL genel bütçeye iade edilir; gelecek yıllara geçici yüklenme ise 5 yıla kadar yapılabilir.",
+        "B": "Artan 12 milyon TL ertesi yıla devrolunur; gelecek yıllara geçici yüklenme de 5 yıla kadar yapılabilir.",
+        "C": "Artan 12 milyon TL il özel idaresi genel gelirine aktarılır; gelecek yıllara yüklenme ise yalnızca 1 yıl olabilir.",
+        "D": "Artan 12 milyon TL ertesi yıl bütçesine devrolunur; geçici yüklenme ise en fazla 3 yıl olabilir.",
+        "E": "Her iki işlem de yalnızca valilik genelgesiyle yapılabilir; 222 sayılı Kanun'da süre veya devir sınırı yoktur."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 77'nci maddesine göre mali yıl sonunda harcanamayan ilköğretim ödenekleri iptal edilmez, ertesi yıl bütçesine devrolunarak aynı amaçla kullanılır. 81'inci maddeye göre ise 3 yıllık planların uygulanmasını kolaylaştırmak için Millî Eğitim veya Bayındırlık Bakanlıkları gelecek yıllara geçici yüklenmelere en fazla 3 yıla kadar girişebilirler; 5 yıllık sözleşme Kanun'a aykırıdır. En güçlü çeldirici olan B şıkkı, 3 yıllık yüklenme sınırını 5 yıl olarak kabul ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Ödenek Devri",
+        "Üç Yıllık Yüklenme Sınırı",
+        "Donatım Alımı",
+        "222 Madde 77 ve 81"
+      ]
+    }
+  ]
+}

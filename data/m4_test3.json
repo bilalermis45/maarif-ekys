@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-4",
+  "modul_adi": "Öğrenme-Öğretme Yaşantıları",
+  "test_no": 3,
+  "test_adi": "Disiplinler Arası İlişkiler ve Beceriler Arası İlişkiler Karşılaştırması",
+  "sorular": [
+    {
+      "id": "m4-t3-s01",
+      "kazanim": "Disiplinler arası ilişkilerin öğretim programlarındaki temel işlevini kavrar.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde öğretim programlarında disiplinler arası ilişkilere yer verilmesinin temel amacı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Programları disiplin odaklı bilgi aktarımının ötesine geçirerek öğrencilere bütüncül bir bakış açısı kazandırmak ve kalıcı öğrenmeleri desteklemek",
+        "B": "Farklı derslere ait haftalık ders saatlerini azaltarak tüm konu alanlarını tek bir ders kitabı içerisinde birleştirmek ve sınav sayısını düşürmek",
+        "C": "Öğrencilerin yalnızca kendi ilgi duydukları tek bir akademik disiplinde erken yaşta uzmanlaşmasını sağlayarak diğer alanlardan muaf tutulmasını desteklemek",
+        "D": "Öğretmenlerin branş sınırlarını kaldırarak her öğretmenin kendi alanı dışındaki tüm derslere dönüşümlü olarak girmesini zorunlu hâle getirmek",
+        "E": "Öğrenme çıktılarında yer alan alan becerilerini devreden çıkararak yalnızca program dışı etkinliklerde kullanılacak kültürel temalar oluşturmak"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'e göre disiplinler arası ilişkiler, öğretim programlarını disiplin odaklı bilgi aktarımının ötesine geçirerek öğrencilere bütüncül bir bakış açısı kazandırmada ve kalıcı öğrenmelerin gerçekleşmesinde önemli bir yere sahiptir. Disiplinleri ortadan kaldırmak veya branş sınırlarını kaldırmak değil, anlamlı bir bütünlük içinde bir arada kullanmak amaçlanır.",
+      "ilgili_kavramlar": ["disiplinler arası ilişkiler", "bütüncül bakış açısı", "kalıcı öğrenme"]
+    },
+    {
+      "id": "m4-t3-s02",
+      "kazanim": "Beceriler arası ilişkilerin tanımını bilir.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde 'beceriler arası ilişkiler' kavramı aşağıdakilerden hangisini ifade etmektedir?",
+      "siklar": {
+        "A": "Yalnızca okul rehberlik servisinin yürüttüğü sosyal-duygusal etkinliklerde öğrencilerin akranlarıyla kurduğu iletişim kurallarını",
+        "B": "Öğrenme çıktılarında yer almayan ancak uygulamalarda odağa alınan becerilerle ilişkilendirilen kavramsal ve alan becerilerini",
+        "C": "Sadece farklı derslerin ünite başlıkları arasında kurulan ve öğrenci karnelerinde ayrı bir not olarak değerlendirilen disiplinler arası konu eşleştirmelerini",
+        "D": "Öğrencilerin bir önceki sınıf düzeyinde öğrenmiş olduğu temel kabullerin dönem başında yazılı sınavla yeniden test edilmesi sürecini",
+        "E": "Öğretmenlerin ders sonunda kendi performanslarını değerlendirmek amacıyla zümre öğretmenleriyle paylaştığı yansıtma raporlarını"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'e göre beceriler arası ilişkiler, öğrenme çıktılarında kullanılmayan (doğrudan yer verilmeyen) ancak öğrenme-öğretme uygulamalarında, öğrenme çıktılarında odağa alınan becerilerle ilişkilendirilerek kullanılan kavramsal becerileri ve alan becerilerini ifade eder. Farklı derslerin konu alanları arasında bağlantı kurmak ise disiplinler arası ilişkilerin kapsamındadır.",
+      "ilgili_kavramlar": ["beceriler arası ilişkiler", "kavramsal beceriler", "alan becerileri", "öğrenme-öğretme uygulamaları"]
+    },
+    {
+      "id": "m4-t3-s03",
+      "kazanim": "Disiplinler arası ilişkilerin somut yaşantılara dönüştürüldüğü program bölümlerini bilir.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli öğretim programlarında önceden karşılaşılan ya da ileride karşılaşılabilecek içerikler ile öğrenci seviyesine uygun farklı disiplinlerin ilişkilendirilmesi, özellikle hangi bölümlerde somut yaşantılara dönüştürülür?",
+      "siklar": {
+        "A": "Yalnızca temel kabuller ve öğretmen yansıtmaları bölümlerinde",
+        "B": "Yalnızca dersin genel amaçları ve içerik çerçevesi başlıklarında",
+        "C": "Öğrenme-öğretme uygulamaları ve/veya farklılaştırma bölümlerinde",
+        "D": "Yalnızca Kapsamlı Gelişimsel Rehberlik Programı ve kulüp tüzüklerinde",
+        "E": "Yalnızca ön değerlendirme formları ve dönem sonu karne görüşlerinde"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de öğretim programlarında önceden karşılaşılan ya da ileride karşılaşılabilecek içerikler ile öğrenci seviyesine uygun farklı disiplinlerin ilişkilendirilmesinin öğrenme-öğretme uygulamaları ve/veya farklılaştırma bölümlerinde somut yaşantılara dönüştürüldüğü belirtilir. Temel kabuller ön öğrenmeleri, öğretmen yansıtmaları ise öğretimin değerlendirilmesini kapsar.",
+      "ilgili_kavramlar": ["disiplinler arası ilişkiler", "öğrenme-öğretme uygulamaları", "farklılaştırma"]
+    },
+    {
+      "id": "m4-t3-s04",
+      "kazanim": "Disiplinler arası ilişkilerin öğrencilere kazandırdığı yeterlikleri analiz eder.",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde disiplinler arası ilişkilerin öğrencilere kazandırmaya katkı sağladığı özellikler arasında,\nI. Farklı disiplinlerin konu alanları arasında bağlantılar kurma\nII. Çoklu bakış açıları geliştirme\nIII. Karmaşık problemlere çözümler bulma\nIV. Farklı disiplinleri yapay eşleştirmelerle tek bir ders altında toplama\nhangileri yer alır?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "II ve III",
+        "C": "I, II ve III",
+        "D": "I, III ve IV",
+        "E": "II, III ve IV"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'e göre disiplinler arası ilişkiler öğrencilere farklı disiplinlerin konu alanları arasında bağlantılar kurma, çoklu bakış açıları geliştirme ve karmaşık problemlere çözümler bulma becerileri kazandırmaya katkı sağlar. Yapay bir ilişkilendirme yapmak yerine farklı disiplinlerin anlamlı bir bütünlük içinde kullanılması amaçlandığı için IV. öncül yanlıştır.",
+      "ilgili_kavramlar": ["disiplinler arası ilişkiler", "çoklu bakış açısı", "karmaşık problem çözme"]
+    },
+    {
+      "id": "m4-t3-s05",
+      "kazanim": "Beceriler arası ilişkilerin üst düzey düşünme becerilerine katkısını çözümler.",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde beceriler arası ilişkilendirmelerin öğrenme sürecine sağladığı katkılarla ilgili aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Beceri geliştirme sürecinin dinamik bir yapıya kavuşmasına ve dolayısıyla sürecin niteliğinin artmasına katkı sağlar.",
+        "B": "Öğrenme çıktılarında doğrudan yer verilmeyen kavramsal becerilerin ve alan becerilerinin uygulamalara dâhil edilmesini mümkün kılar.",
+        "C": "Bütünleşik becerilerden en az ikisini içeren ve çok boyutlu zihinsel süreçler gerektiren üst düzey düşünme becerilerinin gelişimini destekler.",
+        "D": "Öğrenme çıktılarında odağa alınan becerilerin başka becerilerle etkileşimli biçimde hayat bulmasına zemin hazırlar.",
+        "E": "Öğrenme çıktılarında yer alan ana becerilerin öğretim sürecinden çıkarılarak yerlerine sadece temel becerilerin konulmasını zorunlu kılar."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'e göre beceriler arası ilişkiler, öğrenme çıktılarında odağa alınan becerilerin yanı sıra bunlarla ilişkilendirilen diğer becerilere yer verilerek sürecin dinamikleşmesini, niteliğinin artmasını ve en az iki bütünleşik beceriyi içeren üst düzey düşünme becerilerinin gelişimini destekler. Öğrenme çıktısındaki ana becerilerin süreçten çıkarılması kesinlikle söz konusu değildir.",
+      "ilgili_kavramlar": ["beceriler arası ilişkiler", "üst düzey düşünme becerileri", "bütünleşik beceriler"]
+    },
+    {
+      "id": "m4-t3-s06",
+      "kazanim": "Disiplinler arası ilişkiler ile beceriler arası ilişkileri karşılaştırır.",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde yer alan 'disiplinler arası ilişkiler' ve 'beceriler arası ilişkiler' bileşenlerinin karşılaştırılmasına yönelik aşağıdaki ifadelerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Disiplinler arası ilişkiler yalnızca ortaöğretim programlarında, beceriler arası ilişkiler ise yalnızca okul öncesi ve ilkokul düzeyinde kullanılan program bileşenleridir.",
+        "B": "Beceriler arası ilişkiler farklı derslerin ünite konularını birbirine bağlarken, disiplinler arası ilişkiler yalnızca aynı dersin kendi içindeki temel becerilerini sıralar.",
+        "C": "Disiplinler arası ilişkiler farklı disiplinlerin konularını bütünleştirir; beceriler arası ilişkiler çıktıda olmayan becerileri uygulamalara katar.",
+        "D": "Her iki bileşen de yalnızca ölçme değerlendirme sınavlarında kullanılacak ek soru tiplerini belirlemek üzere hazırlanmış olup öğrenme-öğretme uygulamalarında yer almaz.",
+        "E": "Disiplinler arası ilişkiler yalnızca farklılaştırma bölümünde geçerken, beceriler arası ilişkiler sadece temel kabuller ve ön değerlendirme bölümünde yer alır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de disiplinler arası ilişkiler farklı disiplinlerin konu alanları arasında anlamlı bir bütünlük kurma ve transfer sağlamaya odaklanırken; beceriler arası ilişkiler öğrenme çıktılarında kullanılmayan kavramsal ve alan becerilerinin öğrenme-öğretme uygulamalarında odağa alınan becerilerle ilişkilendirilmesini ifade eder. Her ikisinin yalnızca belli kademelere veya sınavlara indirgenmesi yanlıştır.",
+      "ilgili_kavramlar": ["disiplinler arası ilişkiler", "beceriler arası ilişkiler", "karşılaştırma"]
+    },
+    {
+      "id": "m4-t3-s07",
+      "kazanim": "Disiplinler arası ilişki kurmada yapaylıktan kaçınma ve zaman-seviye uyumu ilkelerini analiz eder.",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde disiplinler arası ilişki kurulurken gözetilmesi gereken ilkelerle ilgili,\nI. Yapay bir ilişkilendirme yapmak yerine farklı disiplinlerin anlamlı bir bütünlük içerisinde ve bir arada kullanılması amaçlanır.\nII. Yalnızca öğrencilerin geçmiş yıllarda öğrendiği konularla değil, ileride karşılaşabilecekleri içeriklerle de öğrenci seviyesine uygun ilişkilendirmeler yapılabilir.\nIII. Öğrenme-öğretme uygulamaları ve/veya farklılaştırma bölümlerinde somut yaşantılara dönüştürülür.\nIV. Beceriler arası ilişkilerle aynı anlama geldiği için ikisinden yalnızca birinin programa eklenmesi yeterlidir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "II ve III",
+        "C": "I, III ve IV",
+        "D": "I, II ve III",
+        "E": "I, II, III ve IV"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de disiplinler arası ilişkilerde yapaylıktan kaçınılıp anlamlı bütünlük kurulması, önceden karşılaşılan ya da ileride karşılaşılabilecek içeriklerle öğrenci seviyesine uygun bağlantıların öğrenme-öğretme uygulamaları ve/veya farklılaştırma bölümlerinde somut yaşantıya dönüştürülmesi gerektiği belirtilir. Disiplinler arası ilişkiler ile beceriler arası ilişkiler birbirinden farklı iki ayrı program bileşenidir (IV yanlıştır).",
+      "ilgili_kavramlar": ["anlamlı bütünlük", "öğrenci seviyesi", "somut yaşantı", "farklılaştırma"]
+    },
+    {
+      "id": "m4-t3-s08",
+      "kazanim": "Öğretmen uygulamasında beceriler arası ilişkilendirmeyi senaryo üzerinden tanır.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Türkçe öğretmeni, işlediği temada öğrenme çıktısının doğrudan odağında yer alan 'metni çözümleme' alan becerisini geliştirirken, sınıf içi tartışma ve metin değerlendirme uygulamasında öğrenme çıktısında doğrudan yazılı olmayan 'eleştirel düşünme' ve 'karşılaştırma' kavramsal becerilerini de bu beceriyle etkileşimli biçimde işe koşmaktadır. Öğretmenin bu uygulaması Türkiye Yüzyılı Maarif Modeli'nin hangi bileşenine doğrudan örnek oluşturur?",
+      "siklar": {
+        "A": "Çıktıda yer almayan becerilerin uygulamalarda odağa alınan beceriyle bütünleştirildiği beceriler arası ilişkiler",
+        "B": "Farklı derslere ait konu alanlarının öğrenci seviyesine uygun biçimde birleştirilmesine dayanan disiplinler arası ilişkiler",
+        "C": "Öğrencilerin derse başlamadan önce sahip olduğu ön öğrenmelerin yoklanmasını hedefleyen temel kabuller ve ön değerlendirme süreci",
+        "D": "Öğrencilerin okul dışındaki toplumsal sorunlara çözüm üretmek üzere yürüttüğü sosyal sorumluluk ve hayat boyu öğrenme etkinlikleri",
+        "E": "Öğretmenlerin sınıf içi uygulamalarını veliler ve okul yöneticilerinin geri bildirimleriyle gözden geçirdiği öğretmen yansıtmaları"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Senaryoda öğretmen, öğrenme çıktısında doğrudan yer almayan kavramsal becerileri öğrenme-öğretme uygulamalarında odağa alınan alan becerisiyle ilişkilendirerek sürece dâhil etmiştir; Ortak Metin'de bu durum 'beceriler arası ilişkiler' olarak tanımlanır. Farklı bir disiplinin konusuyla bağlantı kurulmadığı için disiplinler arası ilişkiler doğru yanıt değildir.",
+      "ilgili_kavramlar": ["beceriler arası ilişkiler", "kavramsal beceriler", "alan becerileri", "üst düzey düşünme"]
+    },
+    {
+      "id": "m4-t3-s09",
+      "kazanim": "Yapay disiplinler arası ilişkilendirmeyi okul yöneticisi gözüyle eleştirir ve düzeltir.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda zümre toplantısı sırasında bir öğretmen, 'Programda disiplinler arası ilişki istendiği için, matematik dersinde kesirler konusunu anlatırken her problemin içine mutlaka rastgele bir tarih olayı ya da müzik terimi ekliyorum.' demiştir. Okul müdürünün Türkiye Yüzyılı Maarif Modeli'nin disiplinler arası ilişkiler anlayışına göre bu öğretmenle paylaşması gereken en uygun değerlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Her dersin içine mümkün olduğunca çok sayıda farklı disiplinden terim serpiştirmek, öğrencilerin bütüncül bakış açısı kazanması için en etkili yöntemdir.",
+        "B": "Disiplinler arası ilişkiler yalnızca farklılaştırma bölümündeki zenginleştirme etkinliklerinde kullanılabileceğinden normal ders saatlerinde yer verilmemelidir.",
+        "C": "Kesirler konusu yalnızca işlemsel bilgi içerdiği için matematik dersinde hiçbir şekilde disiplinler arası ilişkilendirme yapılmaması gerekir.",
+        "D": "Yapay eşleştirmeler yerine farklı disiplinlerin anlamlı bir bütünlük içinde, öğrenci seviyesine uygun biçimde kullanılması amaçlanmalıdır.",
+        "E": "Disiplinler arası ilişkilendirmeyi öğretmenlerin değil, yalnızca Kapsamlı Gelişimsel Rehberlik Programı çerçevesinde rehber öğretmenlerin planlaması beklenir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de disiplinler arası ilişki kurulurken yapay bir ilişkilendirme yapmak yerine farklı disiplinlerin anlamlı bir bütünlük içerisinde ve bir arada kullanılması, öğrenci seviyesine uygun somut yaşantılara dönüştürülmesi gerektiği vurgulanır. Rastgele terim eklemek yapay ilişkilendirmedir ve anlamlı bütüncül öğrenmeye hizmet etmez.",
+      "ilgili_kavramlar": ["disiplinler arası ilişkiler", "yapay ilişkilendirme", "anlamlı bütünlük"]
+    },
+    {
+      "id": "m4-t3-s10",
+      "kazanim": "Disiplinler arası ve beceriler arası ilişkilerin birlikte işletildiği karma okul senaryosunu çözümler.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede coğrafya ve biyoloji öğretmenleri ortak bir su kaynakları projesi tasarlamıştır. Bu uygulamada öğrenciler, coğrafya ve biyolojinin ilgili konularını anlamlı bir bütünlük içinde birleştirerek bölgesel kuraklık sorununa çoklu bakış açısıyla çözüm üretmektedir. Aynı zamanda öğrenciler, ünitenin öğrenme çıktısında doğrudan yer almayan ancak uygulamalarda odağa alınan beceriyle ilişkilendirilen 'sistem analizi' ve 'karar verme' becerilerini de etkin biçimde kullanmaktadır. Bu proje tasarımı için aşağıdakilerden hangisi en kapsamlı ve doğru değerlendirmedir?",
+      "siklar": {
+        "A": "Yalnızca temel kabullerin yoklanması ve ön değerlendirme sürecinin yürütülmesi açısından örnek bir çalışmadır.",
+        "B": "Farklı ders konularını bütünleştirerek disiplinler arası ilişkileri, ek becerileri uygulamalara katarak da beceriler arası ilişkileri işe koşmaktadır.",
+        "C": "Beceriler arası ilişkiler yalnızca tek bir dersin kendi içinde ve sadece temel becerilerle yapılabileceğinden projenin ikinci aşaması modele aykırıdır.",
+        "D": "Öğrencilerin karmaşık bir probleme çözüm araması yalnızca program dışı hayat boyu öğrenme etkinliklerinin kapsamına girdiği için ders programıyla ilişkisizdir.",
+        "E": "Öğrenme çıktısında doğrudan yazılı olmayan becerilerin etkinlikte kullanılması, süreç bileşenlerine ekleme yapma yasağını ihlal etmektedir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Senaryoda coğrafya ve biyoloji konularının anlamlı bir bütünlük içinde karmaşık bir soruna çözüm üretmek için kullanılması disiplinler arası ilişkileri; öğrenme çıktısında doğrudan yer almayan becerilerin uygulamalarda odağa alınan beceriyle ilişkilendirilerek çok boyutlu zihinsel süreçleri desteklemesi ise beceriler arası ilişkileri örnekler. Öğrenme-öğretme uygulamalarında beceriler arası ilişkilendirme yapılması, kavramsal becerinin süreç bileşenine ekleme yapmakla karıştırılmamalıdır.",
+      "ilgili_kavramlar": ["disiplinler arası ilişkiler", "beceriler arası ilişkiler", "üst düzey düşünme becerileri", "karmaşık problem çözme"]
+    }
+  ]
+}

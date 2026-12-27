@@ -1,0 +1,391 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "konular": [
+    {
+      "id": "konu-eb-01",
+      "ders_id": "egitim-bilimleri",
+      "unit_id": "eb-yonetim-denetim",
+      "baslik": "Eğitim Yönetimi ve Denetiminin Kuramsal Temelleri ve Süreçleri",
+      "alt_baslik": "Klasik, Neo-Klasik ve Modern Kuramlar, Yönetim Süreçleri ve Çağdaş Denetim",
+      "sure_dk": 15,
+      "ozet": "Okul ve eğitim yönetimi, kamu yönetiminin alt dallarıdır. Bu ünite; Klasik (Taylor, Fayol, Weber), Neo-Klasik (Hawthorne, McGregor X-Y, Ouchi Z, Likert Sistem 4) ve Modern (Sistem, Durumsallık) yönetim kuramlarını, temel yönetim süreçlerini ve Geleneksel ile Çağdaş eğitim denetimi modellerini sistematik biçimde ele alır.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Klasik (Geleneksel) Yönetim Kuramları",
+          "icerik": "Bilimsel Yönetim (Taylor) işleri parçalayıp standartlaştırmaya ve 'homo economicus' varsayımına; Yönetim Süreci (Fayol) planlama-örgütleme-emir-koordinasyon-kontrol işlevlerine (Gulick'te POSDCoRB); Bürokrasi (Weber) ise soyut kurallar, açık hiyerarşi, teknik yeteneğe dayalı terfi ve memur ile görevinin ayrılmasına dayanır.",
+          "kodlama": {
+            "kod": "Taylor İş, Fayol Süreç, Weber Kural",
+            "acilim": "Klasik Kuramın 3 Sütunu: Taylor = Bilimsel Yönetim (işi parçalama, homo economicus) • Fayol = Yönetim Süreci (planlama-örgütleme-emir-koordinasyon-kontrol) • Weber = Bürokrasi (yazılı kurallar, hiyerarşi, teknik uzmanlık)."
+          }
+        },
+        {
+          "baslik": "Neo-Klasik (Davranışsal) Kuramlar",
+          "icerik": "Hawthorne araştırmalarıyla doğan bu akım örgütü sosyal bir yapı olarak görür ve informel örgüt ile grup dinamiklerini öne çıkarır. McGregor'un X teorisi insanı tembel ve sıkı kontrole muhtaç sayarken Y teorisi çalışmayı doğal ve çalışanı öz-denetimli görür; Likert'in Sistem 4 modeli istismarcı-otokratikten demokratik sisteme geçişi, Ouchi'nin Z kuramı ise uzun süreli istihdam ve uzlaşmaya dayalı takım çalışmasını savunur.",
+          "kodlama": {
+            "kod": "X Kontrol Eder, Y Güvenir, Z Takım Kurar",
+            "acilim": "Neo-Klasik İnsan Bakışı: McGregor X = Tembel insan/sıkı kontrol • McGregor Y = Öz-denetimli çalışan • Ouchi Z = Uzun süreli istihdam ve uzlaşmacı takım • Likert Sistem 4 = Demokratik katılım."
+          }
+        },
+        {
+          "baslik": "Modern Yaklaşımlar: Sistem ve Durumsallık",
+          "icerik": "Sistem yaklaşımı örgütü çevresiyle etkileşimli açık bir bütün ve birbirine bağımlı alt sistemler olarak ele alır. Durumsallık yaklaşımı ise her yerde geçerli tek bir en iyi yönetim biçimi olmadığını, koşullara, teknolojiye ve dış etmenlere göre en uygun uygulamanın seçilmesi gerektiğini vurgular."
+        },
+        {
+          "baslik": "Yönetim Süreçleri ve İletişim",
+          "icerik": "Planlama (amaca yöneliklik, bütünlük, ölçülebilirlik, geliştirilebilirlik, güvenirlik, tutumluluk, yalınlık), Örgütleme (yapıyı kurma, kadrolama, donatım; dikey/yatay modeller), İletişim (verici-mesaj-kanal-alıcı-geri bildirim ve iletişim engelleri), Koordinasyon (dikey, yatay, çapraz) ve Değerlendirme/Denetleme (ölçüt koyma, ölçme, karşılaştırma, düzeltme) süreçleri birbirini bütünler.",
+          "kodlama": {
+            "kod": "Planla, Örgütle, İletiş, Koordine Et, Değerlendir",
+            "acilim": "Birbirini bütünleyen 5 temel yönetim süreci: Planlama → Örgütleme → İletişim → Koordinasyon (dikey-yatay-çapraz) → Değerlendirme/Denetleme (ölçüt-ölçme-karşılaştırma-düzeltme)."
+          }
+        },
+        {
+          "baslik": "Eğitim Denetimi İlkeleri ve Çağdaş Modeller",
+          "icerik": "Denetim; durum saptama, değerlendirme ve düzeltme-geliştirme öğelerinden oluşan çembersel bir süreçtir ve amaçlılık, planlılık, süreklilik, nesnellik, bütünlük, durumsallık, açıklık ile demokratiklik ilkelerine dayanır. Geleneksel denetim kontrol ve evrak odaklıyken; Çağdaş modeller (Sanatsal, Öğretimsel, Klinik, Gelişimsel, Farklılaştırılmış) rehberlik, eşitlik ve mesleki gelişim odaklıdır.",
+          "kodlama": {
+            "kod": "Sanatçı Öğretmen Klinikte Gelişir, Fark Yaratır",
+            "acilim": "5 Çağdaş Denetim Modeli: Sanatsal • Öğretimsel • Klinik (sınıf içi doğrudan gözlem) • Gelişimsel • Farklılaştırılmış (öğretmene seçenek sunma)."
+          }
+        }
+      ],
+      "sinav_tuzagi": "Adaylar sıklıkla Max Weber'in 'Bürokrasi' kavramını günlük dildeki kırtasiyecilik ve gecikme anlamıyla karıştırır; oysa Weber bürokrasiyi yasal yetkiye, uzmanlaşmaya ve tarafsız kurallara dayalı ideal örgüt düzeni olarak tanımlar. Ayrıca 'Klinik Denetim' (yüz yüze iletişim ve verilerin doğrudan sınıf gözlemiyle birinci elden toplanması) ile 'Farklılaştırılmış Denetim' (öğretmene denetim türünde seçenekler sunulması) sınavda sıkça birbirinin yerine çeldirici olarak kullanılır.",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Ders Ziyaretinde Klinik ve Öğretimsel Denetim Uygulayan Okul Müdürü",
+        "senaryo": "Okul müdürü Hakan Bey, ders yılı boyunca her öğretmenin dersine en az iki kez girme sorumluluğunu yerine getirirken öğretmenleri habersiz basıp yalnızca evrak eksikliği aramak yerine, önce öğretmenle 'gözlem öncesi görüşme' yapar. Sınıfta doğrudan gözlemle nesnel veriler toplar; ardından yaptığı 'gözlem sonrası görüşme'de yargılayıcı değil betimleyici bir dille geri bildirim vererek öğretmenin mesleki gelişim planını birlikte oluşturur."
+      },
+      "hafiza_sifresi": {
+        "kod": "Sanatçı Öğretmen Klinikte Gelişir, Fark Yaratır",
+        "acilim": "5 Çağdaş Denetim Modeli: Sanatsal • Öğretimsel • Klinik • Gelişimsel • Farklılaştırılmış. (Klasik Kuram Özeti: Taylor = Bilimsel İş, Fayol = Yönetim Süreci, Weber = Kural/Bürokrasi).",
+        "sembol": "🧭"
+      },
+      "basit_anlatim": {
+        "ozet": "Yönetim kuramlarının evrimi 'önce iş ve kural (Klasik), sonra insan ve grup (Neo-Klasik), en sonunda çevreyle uyumlu esnek bütün (Modern)' mantığıyla ilerler; denetim ise 'hata avcılığından mesleki rehberliğe' dönüşür.",
+        "adimlar": [
+          "Klasik dönemde verimlilik için iş bölümü (Taylor), yönetim işlevleri (Fayol) ve yazılı kurallar (Weber) merkeze alındı.",
+          "Neo-Klasik dönemde insanın duyguları, grup bağları ve katılımı keşfedildi (McGregor Y, Likert Sistem 4, Ouchi Z).",
+          "Modern dönemde okulun çevreyle etkileşen açık bir sistem olduğu ve her durumun kendi çözümünü gerektirdiği benimsendi.",
+          "Denetim süreçlerinde durum saptama, değerlendirme ve düzeltme-geliştirme döngüsüyle öğretmenin etkililiğini artırmak esas alındı."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "Rensis Likert'in Sistem 4 Modeli'ne göre, biçimsel örgüt ile biçimsel olmayan örgütün birbiriyle örtüştüğü ve haberleşmenin hem dikey hem yatay işlediği yönetim sistemi aşağıdakilerden hangisidir?",
+        "secenekler": [
+          "Sistem 1 (İstismarcı-Otokratik)",
+          "Sistem 2 (İyiliksever-Otokratik)",
+          "Sistem 3 (Katılımcı)",
+          "Sistem 4 (Demokratik)"
+        ],
+        "dogru_index": 3,
+        "aciklama": "Likert'in Sistem 4 (Demokratik Sistem) basamağında yönetici astlarına tam güvenir, kararlar birlikte alınır, haberleşme hem dikey hem yataydır ve biçimsel örgüt ile biçimsel olmayan örgüt birbirinin aynıdır."
+      }
+    },
+    {
+      "id": "konu-eb-02",
+      "ders_id": "egitim-bilimleri",
+      "unit_id": "eb-insan-kaynaklari",
+      "baslik": "Eğitimde İnsan Kaynakları Yönetimi",
+      "alt_baslik": "İKY İşlevleri, Amaçları, Temel İlkeleri, Örgüt Kültürü ve İş Başı Eğitim Yöntemleri",
+      "sure_dk": 13,
+      "ozet": "Eğitim örgütlerinin en değerli kaynağı öğretmenler, yöneticiler, uzmanlar, müfettişler ve destek personelinden oluşan insan gücüdür. Bu ünite; eğitimde İKY'nin altı temel işlevini, beş amacını, beş temel ilkesini, iç ve dış çevresel etmenleri, örgüt kültürünü, çağdaş İKY yaklaşımlarını ve personel yetiştirmede kullanılan iş başı ile oryantasyon eğitim yöntemlerini kapsar.",
+      "kilit_maddeler": [
+        {
+          "baslik": "İKY'nin Altı Ana İşlevi ve Beş Amacı",
+          "icerik": "Çağdaş İKY; 1) İK planlaması, 2) işgören bulma-seçimi, 3) İK geliştirme, 4) değerleme-ödüllendirme, 5) endüstriyel ilişkiler ve 6) güvenlik-sağlık işlevlerini yürütür. Temel amaçları ise verimlilik (öğrencilerin hedeflere ulaşma düzeyi), iş hayatının kalitesi, hukuksal uyum, rekabet avantajı kazanma (yeni-kamu yönetimi) ve işgücünün uyum yeteneğidir.",
+          "kodlama": {
+            "kod": "Planla → Seç → Geliştir → Ödüllendir → Koru",
+            "acilim": "İKY'nin 6 Ana İşlevi: 1) İK Planlaması • 2) İşgören Bulma-Seçimi • 3) İK Geliştirme • 4) Değerleme-Ödüllendirme • 5) Endüstriyel İlişkiler • 6) Güvenlik ve Sağlık."
+          }
+        },
+        {
+          "baslik": "İnsan Kaynakları Yönetiminin Beş Temel İlkesi",
+          "icerik": "Liyakat (göreve en uygun ve yeterli kişinin getirilmesi), Kariyer (işe yönelik pozisyon/kadro sistemi veya kişiye yönelik rütbe sistemi; öğretmen-uzman-başöğretmen basamakları), Eşitlik (ayrımcılık yapmama, eşit işe eşit ücret), Güvence (ağır kusur olmadıkça işini yitirmeme) ve Tarafsızlık (siyasal amaçlı atamalardan kaçınma ve yansızlık) ilkeleri adil yönetimi güvence altına alır.",
+          "kodlama": {
+            "kod": "Liyakatli Kariyer, Eşit Güvenceyle Tarafsızdır",
+            "acilim": "5 Temel İlke: Liyakat (en uygun kişi) • Kariyer (Pozisyon=işe yönelik, Rütbe=kişiye yönelik) • Eşitlik • Güvence • Tarafsızlık."
+          }
+        },
+        {
+          "baslik": "İç-Dış Çevresel Etmenler ve Örgüt Kültürü",
+          "icerik": "İç çevresel etmenler kontrol edilebilir (bireysel nitelikler, iş yükü, ilişkiler, hiyerarşik yapı, örgüt kültürü); dış çevresel etmenler ise kontrol edilemez (dış işgücü kaynakları, rakipler, halk, sendikalar, teknoloji, yasalar). Demokratik örgüt kültürü katılım ve sorumluluk yaratırken, kapalı ve otoriter kültür kaygı, düşük iş doyumu ve mesleki tükenmişliğe yol açar.",
+          "kodlama": {
+            "kod": "İç Çevre Yönetilir, Dış Çevre İzlenir",
+            "acilim": "İç etmenler kontrol edilebilir (iş yükü, ilişkiler, hiyerarşi, örgüt kültürü); dış etmenler kontrol edilemez (yasalar, sendikalar, teknoloji, dış işgücü, halk)."
+          }
+        },
+        {
+          "baslik": "Çağdaş İKY Yaklaşımları",
+          "icerik": "Geleneksel personel yaklaşımının ötesinde; İşveren İlişkileri (sendika ve toplu sözleşme), İK İş Ortağı (iş liderleriyle iş birliği), Stratejik İK (örgüt stratejisiyle bütünleşme), Çeşitlilik ve Dahil Etme, Performans Yönetimi (sürekli ölçme-iyileştirme) ve Yetenek Yönetimi (yetenekli çalışanları çekme, geliştirme ve elde tutma) yaklaşımları benimsenir."
+        },
+        {
+          "baslik": "İş Başı ve Oryantasyon Eğitim Yöntemleri",
+          "icerik": "Çalışanı işinden uzaklaştırmadan yapılan iş başı yöntemleri; gözetimci nezaretinde eğitim (en eski ve düşük maliyetli), coaching (sistemli yönlendirme), monitör/kılavuz (pedagojik ve teknik donanımlı eğitici), staj ve rotasyon (iş değiştirme) şeklindedir. Oryantasyon teknikleri arasında ise anlatım, örnek olay, işletme oyunları (benzetim), rol oynama ve İn Basket (ayrılan yöneticinin yerine geçip işleri yönetme) bulunur.",
+          "kodlama": {
+            "kod": "Gözet, Koçluk Et, Kılavuz Ol, Staj ve Rotasyon",
+            "acilim": "5 İş Başı Yöntem: Gözetimci nezaretinde • Coaching (sistemli yönlendirme) • Monitör/Kılavuz (pedagojik-teknik donanımlı) • Staj • Rotasyon (iş değiştirme)."
+          }
+        }
+      ],
+      "sinav_tuzagi": "Kariyer ilkesindeki 'Pozisyon (Kadro) Sistemi' ile 'Rütbe Sistemi' sık karıştırılır: Pozisyon sistemi işe yöneliktir ve adayın görevin tüm niteliklerini hizmete girmeden önce kazanması gerekir; Rütbe sistemi ise kişiye yöneliktir, kişi belli bir özel görev için değil genel bir meslek alanı için işe alınır. İş başı eğitimde de 'Monitör (kılavuz)' yönteminin ayırt edici özelliği, eğitici olarak seçilen kişinin pedagojik ve teknik bilgilerle özel olarak donatılmış olmasıdır.",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Yeni Atanan Öğretmenlere Oryantasyon ve Rotasyon Desteği",
+        "senaryo": "Okul müdürü Zeynep Hanım, okula yeni atanan aday öğretmenlerin hızla uyum sağlaması için ilk hafta okulun kurallarını, zümre işleyişini ve nöbet süreçlerini tanıtan bir oryantasyon programı uygular. Ardından yeni öğretmenleri deneyimli bir danışman öğretmenin rehberliğine (gözetimci nezaretinde eğitim) verir; müdür yardımcısı adaylarına ise yıl içinde öğrenci işleri, personel ve mali işler birimlerinde dönüşümlü çalışma (rotasyon) imkânı tanır."
+      },
+      "hafiza_sifresi": {
+        "kod": "Liyakatli Kariyer, Eşit Güvenceyle Tarafsızdır",
+        "acilim": "İKY'nin 5 Temel İlkesi: Liyakat • Kariyer (Pozisyon/Rütbe) • Eşitlik • Güvence • Tarafsızlık. (İş Başı 5 Yöntem: Gözetimci, Coaching, Monitör/Kılavuz, Staj, Rotasyon).",
+        "sembol": "👥"
+      },
+      "basit_anlatim": {
+        "ozet": "Eğitimde İKY, doğru kişiyi liyakatle seçip adil ve demokratik bir okul kültürü içinde sürekli geliştirerek okulun amaçlarıyla çalışanın beklentilerini buluşturma sanatıdır.",
+        "adimlar": [
+          "Önce iş analizi ve insan gücü planlamasıyla okulun hangi nitelikte personele ihtiyacı olduğunu belirle.",
+          "Seçim, terfi ve ödüllendirmede Liyakat, Kariyer, Eşitlik, Güvence ve Tarafsızlık ilkelerinden taviz verme.",
+          "İç çevrede demokratik bir örgüt kültürü kurarak tükenmişliği önle; dış çevredeki yasa, sendika ve teknoloji değişimlerini izle.",
+          "Personeli işten koparmadan koçluk, rotasyon, staj ve oryantasyon teknikleriyle sürekli geliştir."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "Eğitilecek personelin hayali bir kuruluşta işten ayrılan bir yöneticinin yerine geçerek birikmiş yazışma ve sorunları çözmeye çalıştığı eğitim tekniği aşağıdakilerden hangisidir?",
+        "secenekler": [
+          "İş değiştirme (rotasyon) eğitimi",
+          "Monitör (kılavuz) aracılığıyla eğitim",
+          "İn basket (gelen kutusu) yöntemi",
+          "Gözetimci nezaretinde eğitim"
+        ],
+        "dogru_index": 2,
+        "aciklama": "İn basket yöntemi, personelin işiyle ilgili problemlere çözüm üretme becerisini geliştirmek için hayali bir kuruluşta ayrılan yöneticiden boşalan görevleri ve sorunları yönetmesini istemeye dayanan bir eğitim tekniğidir."
+      }
+    },
+    {
+      "id": "konu-eb-03",
+      "ders_id": "egitim-bilimleri",
+      "unit_id": "eb-yeterlilik",
+      "baslik": "Eğitim Yöneticilerinin Yeterlilik Alanları ve Liderlik Stilleri",
+      "alt_baslik": "Katz'ın Üçlü Yeterliği, Drucker'ın Alışkanlıkları, Olmak-Bilmek-Yapmak ve Çağdaş Okul Liderliği",
+      "sure_dk": 12,
+      "ozet": "Yeterlik, bir rolü yerine getirebilmek için gereken bilgi ve beceriye sahip olmaktır. Okul yöneticisinin rolü 1960'larda program yöneticiliğinden, 1980'lerde eğitimsel liderliğe, 1990'larda dönüşümcü liderliğe ve günümüzde öğrenen okul ile sinerjik yönetim liderliğine evrilmiştir. Bu ünite; Katz'ın teknik-insancıl-kavramsal yeterliklerini, Drucker ile Clark-Palmer modellerini ve çağdaş liderlik davranışlarını inceler.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Katz'ın (1956) Üçlü Yönetici Yeterlik Modeli",
+          "icerik": "Teknik yeterlikler; bütçe, muhasebe, satın alma, bina bakımı-planlaması ve öğretim prosedürleri gibi somut uzmanlık alanlarını kapsar. İnsancıl yeterlikler; birey ve grupları anlama, güdüleme, uzlaşma ve iş birliği kurma becerisidir. Kavramsal yeterlikler ise okulu bir bütün olarak toplum, eğitim sistemi ve evrensel ölçüler içinde görebilme ve kuramsal gelişmeleri değerlendirebilme gücüdür.",
+          "kodlama": {
+            "kod": "El (Teknik) + Kalp (İnsancıl) + Zihin (Kavramsal)",
+            "acilim": "Katz'ın 3 Yeterliği: Teknik = İş-bütçe-bina-prosedür (El) • İnsancıl = Ekip, güdüleme, uzlaşma (Kalp) • Kavramsal = Okulu toplum, sistem ve kuram içinde bütün olarak görme (Zihin)."
+          }
+        },
+        {
+          "baslik": "Statü Liderliğinden Gerçek Liderliğe Geçiş ve 6 Rol",
+          "icerik": "Okul yöneticisi başlangıçta formal yetkiye dayalı bir statü lideridir; gerçek lider olabilmesi için bu yetkiyi çevreden gelen sosyal yetki ve bilgi birikimine dayalı teknik yetki ile desteklemesi gerekir. Literatürde okul yöneticisinin 6 temel rolü; yöneticilik, öğretimsel lider, disiplin koyucu, insan ilişkilerini kolaylaştırıcı, değerlendirici ve çatışma uzlaştırıcı olarak sıralanır.",
+          "kodlama": {
+            "kod": "Koltuk (Formal) + Gönül (Sosyal) + Bilgi (Teknik)",
+            "acilim": "Yönetici yalnızca atamayla gelen formal yetkiyle statü lideri kalır; gerçek liderlik için bunu çevreden gelen sosyal yetki ve uzmanlığa dayalı teknik yetkiyle birleştirmelidir."
+          }
+        },
+        {
+          "baslik": "Drucker'ın Etkin Yöneticilik İçin Beş Zihin Alışkanlığı",
+          "icerik": "Peter Drucker'a göre etkin yöneticiler; 1) zamanlarını sistematik kullanır, 2) çalışmaktan çok somut sonuç ve hedeflere odaklanır ('benden ne yapmam bekleniyor?'), 3) güçlü yönlerine dayanarak çalışır, 4) yüksek performans getirecek birkaç kritik alanda öncelik belirler ve 5) etkili karar almayı çelişen düşüncelere dayalı bir sistem işi olarak görür.",
+          "kodlama": {
+            "kod": "Zamanı Yönet, Sonuca Bak, Gücünü Kullan, Öncelik Seç, Karar Al",
+            "acilim": "Drucker'ın 5 Alışkanlığı: 1) Sistematik zaman • 2) Somut sonuç/hedef • 3) Güçlü yönler • 4) Kritik öncelik • 5) Çelişen düşüncelere dayalı etkili karar."
+          }
+        },
+        {
+          "baslik": "Clark ve Palmer'ın Olmak–Bilmek–Yapmak Çerçevesi",
+          "icerik": "Etkili okul lideri üç boyutta gelişir: Olmak (profesyonel sorumluluk, tarafsızlık, dürüstlük, cesaret), Bilmek (liderlik etkenlerini, kendini, mesleğini, insan doğasını ve örgüt kültürünü bilmek) ve Yapmak (amaç oluşturup yönlendirmek, iletişim-eşgüdüm-denetimle uygulamak, moral verip güdülemek).",
+          "kodlama": {
+            "kod": "Olmak → Bilmek → Yapmak",
+            "acilim": "Olmak = Karakter ve sorumluluk (tarafsızlık, dürüstlük, cesaret) • Bilmek = Kendini, mesleğini, insanı ve örgüt kültürünü tanıma • Yapmak = Amaç koyma, uygulama, eşgüdüm ve güdüleme."
+          }
+        },
+        {
+          "baslik": "Öğrenen Okul, Süper Liderlik ve Sinerjik Yönetim",
+          "icerik": "Günümüz okul yöneticisinin vizyon-misyon geliştirmesi, önce kendini sonra personelini geliştiren 'süper lider' özellikleri taşıması, okulunu 'öğrenen organizasyon'a dönüştürmesi, ekip ruhuyla 'sinerjik yönetim' sergilemesi, gerektiğinde yetki devretmesi ve yeni teknolojileri okula kazandırarak katılımcı-demokratik bir yapı kurması beklenir."
+        }
+      ],
+      "sinav_tuzagi": "Katz'ın üçlü yeterlik sınıflamasında 'okulun politikalarını ve bütçe-bina prosedürlerini yürütmek' teknik yeterlik iken, 'okulu toplum ve eğitim sistemi içinde bütünlüklü olarak görüp kuramsal gelişmeleri yorumlamak' kavramsal yeterliktir. Ayrıca Drucker'ın karar alma ilkesinde etkili kararın 'olgular üzerinde kolay uzlaşmadan değil, birbiriyle çelişen düşüncelere dayanan bir yargıdan' kaynaklandığı vurgusu sınavda tuzak öncül olarak sorulabilir.",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Üç Yeterlik Alanını Dengede Tutan Okul Müdürü",
+        "senaryo": "Yeni göreve başlayan müdür Elif Hanım, okulun bakım-onarım ve bütçe kalemlerini mevzuata uygun planlarken teknik yeterliğini; öğretmenler odasındaki zümre anlaşmazlığını empati ve iş birliğiyle çözerken insancıl yeterliğini; okulun beş yıllık stratejik vizyonunu ilçenin sosyoekonomik dönüşümü ve ulusal eğitim politikalarıyla ilişkilendirirken de kavramsal yeterliğini ortaya koyar."
+      },
+      "hafiza_sifresi": {
+        "kod": "El (Teknik) + Kalp (İnsancıl) + Zihin (Kavramsal)",
+        "acilim": "Katz'ın 3 Yeterliği: Teknik (bütçe, bina, prosedür — El) • İnsancıl (ekip, güdüleme, uzlaşma — Kalp) • Kavramsal (bütünü ve kuramı görme — Zihin) | Clark-Palmer Çerçevesi: Olmak → Bilmek → Yapmak.",
+        "sembol": "🎯"
+      },
+      "basit_anlatim": {
+        "ozet": "İyi bir okul müdürü yalnızca koltuğun verdiği resmî yetkiyle emir veren kişi değildir; hem işin tekniğini bilen, hem insanı kazanan, hem de okulun büyük resmini görebilen bir liderdir.",
+        "adimlar": [
+          "Resmî statü yetkini mesleki bilgi (teknik yetki) ve ekip güveniyle (sosyal yetki) pekiştir.",
+          "Teknik (bütçe/bina/prosedür), İnsancıl (güdüleme/iletişim) ve Kavramsal (bütüncül vizyon) yeterliklerini birlikte geliştir.",
+          "Zamanı planla, somut sonuçlara ve kritik önceliklere odaklan, farklı görüşleri dinleyerek karar al (Drucker).",
+          "Önce kendin öğrenip gelişerek öğretmenlere model ol (süper lider) ve okulunu öğrenen bir takıma dönüştür."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "Bir okul yöneticisinin okulunu içinde bulunduğu toplum, eğitim sistemi ve evrensel ölçüler içinde bir bütün olarak görebilmesi ve eğitimdeki kuramsal gelişmeleri özgün durumlara uygulayabilmesi Katz'ın hangi yeterlik alanına girer?",
+        "secenekler": [
+          "Teknik yeterlik",
+          "İnsancıl yeterlik",
+          "Kavramsal yeterlik",
+          "Mali yeterlik"
+        ],
+        "dogru_index": 2,
+        "aciklama": "Katz'a göre kavramsal (örgütsel) yeterlik; örgütü bir bütün olarak, alt parçaların karşılıklı etkileşimi, toplum, eğitim sistemi ve evrensel ölçüler içinde görebilme ve kuramsal bakış açısıyla değerlendirebilme yeteneğidir."
+      }
+    },
+    {
+      "id": "konu-eb-04",
+      "ders_id": "egitim-bilimleri",
+      "unit_id": "eb-uygulamalar",
+      "baslik": "Eğitim ve Öğretim Uygulamaları",
+      "alt_baslik": "Program Türleri, Öğretim İlkeleri, Strateji-Model-Yöntemler, Bilgi İşleme, Materyal Tasarımı ve Kuantum Öğrenme",
+      "sure_dk": 16,
+      "ozet": "Eğitim-öğretim uygulamalarının etkililiği, program türlerinin doğru anlaşılmasına, öğretim ilke ve stratejilerinin kazanımla uyumlu seçilmesine ve modern öğrenme modelleriyle desteklenmesine bağlıdır. Bu ünite; formal-informal eğitim, Posner'in beş programı, öğretim ilkeleri ve stratejileri, öğrenme modelleri, tartışma teknikleri, bilgi işleme kuramı, materyal tasarım ilkeleri ve kuantum öğrenmeyi bütünleştirir.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Eğitim Türleri ve Posner'in Beş Programı",
+          "icerik": "Formal eğitim planlı olup diploma veren kademeli 'örgün eğitim' ile sertifika veren ve yaş/ön koşul sınırı olmayan 'yaygın eğitim'den oluşur; informal eğitim ise plansız yaşantılarla gerçekleşir. Posner programları 5'e ayırır: Resmi (yazılı/standart), Uygulanan (öğretmenin hayata geçirdiği), İhmal Edilen (atlanan/geçiştirilen), Örtük (yazılı olmayan, okul kültüründen doğan) ve Extra/Fazladan (planlı ve gönüllü kulüp/sanat/spor etkinlikleri).",
+          "kodlama": {
+            "kod": "Resmî Yazılır, Uygulanan İşlenir, İhmal Atlanır, Örtük Yaşanır, Extra Gönüllüdür",
+            "acilim": "Posner'in 5 Programı: Resmî (yazılı) • Uygulanan (öğretmenin işlediği) • İhmal Edilen (atlanan) • Örtük (plansız okul iklimi) • Extra/Fazladan (planlı, gönüllü kulüp/sanat/spor)."
+          }
+        },
+        {
+          "baslik": "Öğretim İlkeleri ve Üç Temel Strateji",
+          "icerik": "Öğretimde hedefe görelik, öğrenciye görelik, hayatilik, somuttan soyuta, bilinenden bilinmeyene, kolaydan zora, yakından uzağa, açıklık, etkin katılım, güncellik (aktüalite), ekonomiklik, bütünlük ve sosyallik (otoriteye itaat + özgürlük) ilkeleri esastır. Stratejilerde Sunuş (Ausubel, bilgi düzeyi, tümdengelim), Buluş (Bruner, kavrama ve üstü, tümevarım) ve Araştırma-İnceleme (Dewey, uygulama ve üstü, tümdengelim+tümevarım) kullanılır.",
+          "kodlama": {
+            "kod": "Sunuş Anlatır, Buluş Keşfettirir, Araştırma Çözer",
+            "acilim": "3 Temel Strateji: Sunuş (Ausubel, bilgi düzeyi, tümdengelim) • Buluş (Bruner, kavrama ve üstü, tümevarım) • Araştırma-İnceleme (Dewey, uygulama ve üstü, tümdengelim+tümevarım)."
+          }
+        },
+        {
+          "baslik": "Öğrenme Modelleri ve Gagne'nin Hiyerarşisi",
+          "icerik": "Carroll'ın Okulda Öğrenme modelinde belirleyici değişken zaman iken Bloom'un Tam Öğrenme modelinde öğretim niteliği (ipucu, pekiştirme, dönüt-düzeltme) esastır ve bir ünite öğrenilmeden diğerine geçilmez. Skinner'in Programlı Öğrenmesi küçük adımlar, etkin katılım, anında düzeltme, bireysel hız ve başarı ilkelerine dayanır. Gagne 5 öğrenme ürünü ve İşaret Öğrenme'den Problem Çözme'ye uzanan 8 basamaklı hiyerarşi tanımlar; İşbirlikli, Proje Tabanlı ve Probleme Dayalı öğrenme ise öğrenciyi merkeze alır.",
+          "kodlama": {
+            "kod": "Küçük Adım, Etkin Katılım, Anında Düzelt, Bireysel Hızla Başar",
+            "acilim": "Skinner Programlı Öğrenmenin 5 İlkesi: Küçük adımlar • Etkin katılım • Anında düzeltme • Bireysel hız • Başarı (Carroll'da belirleyici = Zaman; Bloom Tam Öğrenme'de = Öğretim niteliği)."
+          }
+        },
+        {
+          "baslik": "Öğretim Yöntemleri, Tartışma Teknikleri ve Bilgi İşleme",
+          "icerik": "Yöntem seçiminde en az etkili faktör öğretmenin beceri ve tutumlarıdır. Tartışma türlerinden Münazara jüri önünde iki karşı tezi savunmayı; Panel samimi tartışmayı; Zıt Panel soru-cevap gruplarıyla tekrarı; Sempozyum 3-6 kişilik seri sunumları; Kollegyum ise önce öğrenci/dinleyici sonra uzman grubun konuşmasını içerir. Bilgi İşleme Kuramı'nda düşünmek biliş, nasıl düşündüğünün farkında olmak üst biliştir; KSB'den USB'ye geçişte kodlama, örgütleme ve eklemleme (analoji) kullanılır."
+        },
+        {
+          "baslik": "Materyal Tasarım İlkeleri ve Kuantum Öğrenme",
+          "icerik": "Eğitim aracı mekanik/elektronik donanım, eğitim gereci ise daha basit/basılı ve geçici ortamlardır. Tasarımda yapısal öğeler (alan, çizgi, şekil-form, doku, renk) ve yerleşim ilkeleri (oran-ölçek, ritim, vurgu, hizalama, formal/informal denge, bütünlük) uygulanır. Kuantum Öğrenme (De Porter & Lozanov) yakalama, ilişkilendirme, etiketleme, gösterme, tekrarlama ve kutlama olmak üzere 6 aşama ile Mükemmelliğin 8 Anahtarı üzerine kuruludur.",
+          "kodlama": {
+            "kod": "Yakala, İlişkilendir, Etiketle, Göster, Tekrarla, Kutla",
+            "acilim": "Kuantum Öğrenmenin 6 Aşaması (De Porter & Lozanov): Yakalama → İlişkilendirme → Etiketleme → Gösterme → Tekrarlama → Kutlama."
+          }
+        }
+      ],
+      "sinav_tuzagi": "Posner'in 'Örtük Program'ı ile 'Extra (Fazladan) Program'ı sık karıştırılır: Örtük program plansız ve kendiliğinden okul iklimiyle oluşurken, Extra program okul korosu veya satranç kulübü gibi planlı, öğretmen rehberliğinde ve gönüllü etkinliklerdir. Tartışma tekniklerinde ise 'Kollegyum'da önce uzmanların değil, önce konuya ilgi duyan öğrenci/dinleyici grubunun konuşması kritik ayırt edici bilgidir.",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Zümre Toplantısında Öğretim Stratejisi ve Materyal Kararı",
+        "senaryo": "Fen Bilimleri zümresinde öğretmenler, yeni üniteyi işlerken öğrencilerin hücre yapısını daha kolay kavraması için nar benzetmesi (eklemleme/analoji) kullanmaya ve üç boyutlu maketler getirmeye karar verir. Ayrıca öğrencilerin yalnızca teorik bilgiyi ezberlemesi yerine laboratuvarda hipotez kurup test ederek gerçek yaşam sorunlarına çözüm üretmesini sağlayacak 'Araştırma-İnceleme' stratejisi ile 'Proje Tabanlı Öğrenme' çalışma takvimi hazırlanır."
+      },
+      "hafiza_sifresi": {
+        "kod": "Yakala, İlişkilendir, Etiketle, Göster, Tekrarla, Kutla",
+        "acilim": "Kuantum Öğrenme 6 Aşaması: Yakalama → İlişkilendirme → Etiketleme → Gösterme → Tekrarlama → Kutlama | 3 Strateji: Sunuş (Ausubel/Bilgi), Buluş (Bruner/Kavrama), Araştırma-İnceleme (Dewey/Uygulama+).",
+        "sembol": "📚"
+      },
+      "basit_anlatim": {
+        "ozet": "Etkili öğretim, doğru programı seçmekle başlar; öğrencinin düzeyine uygun ilke ve stratejiyle bilgiyi zihninde anlamlandırmasını sağlayıp görsel materyallerle kalıcı hâle getirir.",
+        "adimlar": [
+          "Önce kazanımın düzeyine bak: Bilgi için Sunuş, Kavrama için Buluş, Uygulama ve üstü için Araştırma-İnceleme seç.",
+          "Öğrenmeyi kolaylaştırmak için somuttan soyuta, bilinenden bilinmeyene ve hayatilik ilkelerini derse taşı.",
+          "Bilginin uzun süreli belleğe yerleşmesi için ezber yerine anlamlandırma, örgütleme ve analoji (eklemleme) kullan.",
+          "Ders materyallerinde vurgu, hizalama, oran-ölçek ve bütünlük ilkelerini gözeterek öğrenmeyi kalıcılaştır."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "Resmî programın dışında kalmakla birlikte plansız oluşan örtük programdan farklı olarak planlı yürütülen, öğretmen rehberliğinde ve gönüllülük esasına dayanan okul korosu, öğrenci toplulukları ve konferanslar Posner'in hangi program türüne örnektir?",
+        "secenekler": [
+          "Resmî (açık) program",
+          "İhmal edilen program",
+          "Örtük program",
+          "Extra (fazladan) program"
+        ],
+        "dogru_index": 3,
+        "aciklama": "Posner'e göre Extra (fazladan) program; resmî program dışı olup örtük programdan farklı olarak planlı, öğretmen gözetim ve rehberliğinde, gönüllülük esasına dayalı yürütülen sportif, sanatsal ve kültürel etkinlikleri kapsar."
+      }
+    },
+    {
+      "id": "konu-eb-05",
+      "ders_id": "egitim-bilimleri",
+      "unit_id": "eb-okul-guvenligi",
+      "baslik": "Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+      "alt_baslik": "Okul Güvenliği Teorileri, 2018/10 Genelgesi, Zorbalık, Okul Sağlığı ve Kriz Müdahale Düzeyleri",
+      "sure_dk": 14,
+      "ozet": "Okul güvenliği, öğrencilerin ve çalışanların kendilerini fiziksel, psikolojik ve duygusal bakımdan özgür ve güvende hissetmeleridir. Bu ünite; okul güvenliği teorilerini, zorbalığın üç ölçütünü, Güvenli Okul Projesi ile 2018/10 Genelgesini, MEB-Sağlık Bakanlığı okul sağlığı uygulamalarını ve kriz öncesi, kriz anı ile kriz sonrası müdahale adımlarını kapsar.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Okul Güvenliği Teorileri ve Zorbalığın Üç Ölçütü",
+          "icerik": "Welsh, Greene ve Jenkins'in üç teorisi vardır: Kontrol Teorisi (toplumsal değerlerin aktarımı zayıflığı), Okul İklimi Teorisi (açık ve sağlıklı iklim = güvenli okul) ve Toplumsal Çözülme Teorisi (okul toplumun aynasıdır; okul güvenliği = toplum + aile güvenliği). Bir davranışın 'okul zorbalığı' sayılması için üç ölçüt şarttır: kasıtlı zarar verme amacı, süreklilik ve taraflar arasında eşit olmayan güç dengesi.",
+          "kodlama": {
+            "kod": "Kasıt + Süreklilik + Güç Dengesizliği = Zorbalık",
+            "acilim": "Zorbalığın 3 şartı: Kasıtlı zarar amacı • Süreklilik • Eşit olmayan güç dengesi. (3 Güvenlik Teorisi: Kontrol = değer aktarımı, Okul İklimi = açık iklim, Toplumsal Çözülme = toplum + aile aynası)."
+          }
+        },
+        {
+          "baslik": "Güvenli Okul Projesi ve 2018/10 Sayılı MEB Genelgesi",
+          "icerik": "Güvenli Çevre-Güvenli Okul Projesi 5 alt projeden oluşur: Okul İrtibat Görevlisi, Okul Polisi, Acil Müdahale Ekipleri, Güvenli Okul Çevresi ve Okul-Trafik Güvenliği. 2018/10 Genelgesi'ne göre ziyaretçiler kayıt ve giriş kartıyla alınır, Acil Durum Planı değişiklikleri 3 iş günü içinde MEBBİS İSGB modülüne işlenir, yılda en az bir tatbikat yapılır ve ilk yardım dolabında doktor reçetesi/tavsiyesi gerektiren ilaç bulundurulmaz.",
+          "kodlama": {
+            "kod": "3 İş Günü • Yılda 1 Tatbikat • Dolapta Reçeteli İlaç Yok",
+            "acilim": "2018/10 Genelgesi Kritik Kurallar: Acil Durum Planı değişiklikleri 3 iş günü içinde MEBBİS İSGB'ye işlenir • Yılda en az 1 tatbikat yapılır • İlk yardım dolabında doktor reçetesi/tavsiyesi gerektiren ilaç bulundurulmaz."
+          }
+        },
+        {
+          "baslik": "Okul Sağlığı Hizmetleri ve 2017/10 Genelgesi",
+          "icerik": "MEB ve Sağlık Bakanlığı iş birliğiyle yürütülen okul sağlığı; bedensel, ruhsal ve sosyal tam iyilik hâlini hedefler. Beyaz Bayrak, Beslenme Dostu Okullar, Diyabet Eğitimi ve yılda iki kez e-Okul'a girilen Fiziksel Aktivite Uygunluk Karnesi temel uygulamalardır. Görme, işitme (en sık neden kronik otitis media), diş ve büyüme taramaları yapılır; ruh sağlığında çevreyi etkileyen davranış bozuklukları ile çocuğu etkileyen duygusal bozukluklar izlenir."
+        },
+        {
+          "baslik": "Krizin Özellikleri ve Üç Müdahale Düzeyi",
+          "icerik": "Kriz; normal işleyişi bozan, ani, zamanla sınırlı, sıradan deneyim dışı ve psikolojik travma yaratan bir durumdur. Müdahale üç düzeyde yapılır: 1) Temel Müdahale (kriz öncesi önleme, baş etme becerileri, kriz ekibi ve planı oluşturma), 2) İkinci Derece Müdahale (kriz anında eylem planını devreye alıp olumsuz etkileri en aza indirme), 3) Üçüncü Derece Müdahale (kriz sonrası haftalar/aylar süren destek, izleme ve hizmet içi eğitim).",
+          "kodlama": {
+            "kod": "Önce Temel, Anında İkinci, Sonra Üçüncü",
+            "acilim": "Temel Müdahale = Kriz öncesi önleme/ekip/plan • İkinci Derece = Kriz anında eylem planını uygulama • Üçüncü Derece = Kriz sonrası haftalar/aylar süren destek ve izleme."
+          }
+        },
+        {
+          "baslik": "Kriz Ekibinde Rol Dağılımı, Duyuru ve Medya Yönetimi",
+          "icerik": "Okul müdürü kriz ekibini toplar, İl/İlçe MEM'i bilgilendirir ve yalnızca MEM onayıyla basın açıklaması yapar. Rehber öğretmen etkilenen sınıfları ziyaret eder, ailelerle iletişim kurar ve öğretmenleri destekler. Öğretmen söylentileri önler, duygu ifadesine izin verir ve 'öğretilebilir an'ı kullanır. Ölüm ve intihar olayları asla genel mikrofonla anons edilmez; medyaya 'yorum yok' denmez ve velisi olmadan hiçbir öğrenci medyayla görüştürülmez.",
+          "kodlama": {
+            "kod": "Anons Yok • 'Yorum Yok' Yok • Velisiz Medya Yok",
+            "acilim": "Kriz İletişimi 3 Kırmızı Çizgi: Ölüm/intihar genel mikrofondan anons edilmez • Medyaya 'yorum yok' denmez (MEM onaylı açıklama yapılır) • Velisi olmadan hiçbir öğrenci medyayla görüştürülmez."
+          }
+        }
+      ],
+      "sinav_tuzagi": "Okul sağlığında 'davranış bozuklukları' (huzursuzluk, sinirlilik, saldırganlık — çocuğun çevresini etkiler) ile 'duygusal bozukluklar' (kekemelik, tik, gece işemesi, tırnak yeme — doğrudan çocuğu etkiler) birbirinden ayrılır. Kriz yönetiminde ise 'Temel Müdahale'nin kriz anındaki ilk yardım sanılması büyük bir tuzaktır; oysa Temel Müdahale kriz OLMADAN ÖNCE yapılan önleyici hazırlıklardır, kriz anındaki uygulama İkinci Derece Müdahaledir.",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Okulda Beklenmedik Bir Kayıp Sonrası Kriz İletişimi",
+        "senaryo": "Bir öğrencinin hafta sonu trafik kazasında hayatını kaybetmesi üzerine okul müdürü Kemal Bey, pazartesi sabahı genel ses sisteminden anons yapmak yerine pazar akşamı telefon zinciriyle öğretmenleri bilgilendirir. Sabah ilk derste öğretmenlerin tüm sınıflara eş zamanlı ve doğru bilgi vermesini sağlar, rehber öğretmenle birlikte etkilenen sınıfa destek ziyareti düzenler ve okul kapısına gelen gazetecileri bina dışında tutarak İlçe MEM onaylı kısa yazılı bülten paylaşır."
+      },
+      "hafiza_sifresi": {
+        "kod": "Önce Temel, Anında İkinci, Sonra Üçüncü",
+        "acilim": "Krizin 3 Müdahale Düzeyi: 1) Temel Müdahale = Kriz ÖNCESİ önleme ve plan • 2) İkinci Derece = Kriz ANINDA eylem planı • 3) Üçüncü Derece = Kriz SONRASI uzun süreli destek ve izleme | Zorbalık 3 Ölçütü: Kasıt + Süreklilik + Güç Dengesizliği.",
+        "sembol": "🛡️"
+      },
+      "basit_anlatim": {
+        "ozet": "Güvenli okul sadece yüksek duvar ve kamera demek değildir; önleyici sağlık, sağlıklı okul iklimi, net kurallar ve kriz öncesi-anı-sonrası hazır bir ekip işidir.",
+        "adimlar": [
+          "Riskleri önceden gör: MEBBİS İSGB risk değerlendirmesi ve acil durum planını güncel tut, yılda en az bir tatbikat yap.",
+          "Zorbalığı sıradan kavgalardan ayır: Kasıt + Süreklilik + Güç dengesizliği varsa derhâl önleyici müdahaleyi başlat.",
+          "Krizi üç aşamada yönet: Olmadan önce planla (Temel), anında eylem planını uygula (İkinci), sonrasında uzun süre izle (Üçüncü).",
+          "İletişimde şeffaf ve koruyucu ol: Ölüm/intiharı mikrofondan anons etme, söylentileri önle, öğrenciyi medyadan koru."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "Okul güvenliğinin okulun içinde bulunduğu çevrenin bir yansıması olduğunu, bu nedenle okul güvenliğinin toplum güvenliği ile aile güvenliğinin toplamına eşit sayılması gerektiğini savunan teori aşağıdakilerden hangisidir?",
+        "secenekler": [
+          "Kontrol Teorisi",
+          "Okul İklimi Teorisi",
+          "Toplumsal Çözülme Teorisi",
+          "Sistem 4 Teorisi"
+        ],
+        "dogru_index": 2,
+        "aciklama": "Toplumsal Çözülme Teorisi'ne göre okul toplumun aynasıdır ve okul güvenliği içinde bulunduğu toplumun ve ailenin güvenliğinden bağımsız ele alınamaz (okul güvenliği = toplum güvenliği + aile güvenliği)."
+      }
+    }
+  ]
+}

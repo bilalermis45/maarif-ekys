@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-222",
+  "modul_adi": "222 Sayılı İlköğretim ve Eğitim Kanunu",
+  "test_no": 9,
+  "test_adi": "222 İlköğretim Okullarının Arsa, Arazi, Uygulama Bahçesi, Öğretmen Lojmanları ve Kamulaştırma (m.60–75)",
+  "sorular": [
+    {
+      "id": "mev-222-t9-s01",
+      "kazanim": "Köy okullarının bitişiğinde veya yakınında ayrılacak uygulama bahçesinin yüzölçümü sınırlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre her köy okulunun bitişiğinde veya yakınında ayrılacak uygulama bahçesinin yüzölçümü hangi sınırlar içinde olmalıdır?",
+      "siklar": {
+        "A": "1 dekardan az ve 5 dekardan çok olmamak üzere",
+        "B": "5 dekardan az ve 20 dekardan çok olmamak üzere",
+        "C": "10 dekardan az ve 50 dekardan çok olmamak üzere",
+        "D": "500 metrekareden az ve 1.000 metrekareden çok olmamak üzere",
+        "E": "2 dekardan az ve 10 dekardan çok olmamak üzere"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 64'üncü maddesine göre her köy okulunun bitişiğinde veya yakınında 2 dekardan az ve 10 dekardan çok olmamak üzere bir uygulama bahçesi bulunur. En güçlü çeldirici olan D şıkkındaki 500 ila 1.000 metrekarelik sınır ise uygulama bahçesine değil, Kanun'un 68'inci maddesinde düzenlenen öğretmen bahçesine aittir; C şıkkındaki 50 dekar ise okula gelir sağlamak maksadıyla seçilen toprakların üst sınırıdır.",
+      "ilgili_kavramlar": [
+        "Uygulama Bahçesi",
+        "2-10 Dekar",
+        "Köy Okulu Arazisi",
+        "Madde 64"
+      ]
+    },
+    {
+      "id": "mev-222-t9-s02",
+      "kazanim": "Okula gelir sağlamak maksadıyla seçilecek toprakların azami büyüklüğünü bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre bir okula gelir sağlamak maksadıyla seçilen topraklar en fazla kaç dekar olabilir?",
+      "siklar": {
+        "A": "10 dekardan fazla olamaz.",
+        "B": "25 dekardan fazla olamaz.",
+        "C": "50 dekardan fazla olamaz.",
+        "D": "75 dekardan fazla olamaz.",
+        "E": "100 dekardan fazla olamaz."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 62'nci maddesine göre okula gelir sağlamak maksadıyla seçilen topraklar 50 dekardan fazla olamaz. En güçlü çeldirici olan A şıkkındaki 10 dekar sınırı, okulun bitişiğinde veya yakınında ayrılacak uygulama bahçesinin üst sınırı ile karıştırıldığı için sıkça hatalı işaretlenmektedir.",
+      "ilgili_kavramlar": [
+        "Okula Gelir Sağlayan Toprak",
+        "50 Dekar Sınırı",
+        "Köy Okulu Gelirleri",
+        "Madde 62"
+      ]
+    },
+    {
+      "id": "mev-222-t9-s03",
+      "kazanim": "Öğretmen bahçesi olarak ayrılacak arazinin yüzölçümü sınırlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre öğretmen bahçesi olarak ayrılacak arazinin yüzölçümü hangi aralıkta olmalıdır?",
+      "siklar": {
+        "A": "200 ila 500 metrekare arasında",
+        "B": "500 ila 1.000 metrekare arasında",
+        "C": "1.000 ila 2.000 metrekare arasında",
+        "D": "2.000 ila 10.000 metrekare arasında",
+        "E": "1.000 ila 5.000 metrekare arasında"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 68'inci maddesine göre öğretmen bahçesi olarak ayrılacak arazinin yüzölçümü 500 ila 1.000 metrekare arasındadır. En güçlü çeldirici olan D şıkkındaki 2.000 ila 10.000 metrekare (2 ila 10 dekar) aralığı öğretmen bahçesine değil, köy okullarının uygulama bahçesine ilişkin yasal sınırdır.",
+      "ilgili_kavramlar": [
+        "Öğretmen Bahçesi",
+        "500-1000 Metrekare",
+        "Öğretmen Lojmanı",
+        "Madde 68"
+      ]
+    },
+    {
+      "id": "mev-222-t9-s04",
+      "kazanim": "Umuma açık yerlerin okul binalarına uzaklık şartını ve turizm yörelerindeki istisnayı analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 61'inci maddesine göre okul binalarının yer seçimi ve çevresindeki iş yerleri hakkında:\nI. Meyhane, kahvehane, kıraathane, bar ve elektronik oyun merkezleri gibi umuma açık yerler ile açık alkollü içki satılan yerlerin okul binalarından kapıdan kapıya en az 100 metre uzaklıkta bulunması zorunludur.\nII. Turizmin yoğun olduğu yörelerdeki okulların tatil olduğu dönemlerde 100 metre uzaklık şartı aranmaz.\nIII. Okul binalarının uzaklık ölçümleri yalnızca belediye başkanlığı tarafından tek başına çıkarılacak yönergeyle belirlenir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 61'inci maddesi gereğince umuma açık yerler ile açık alkollü içki satılan yerlerin okul binalarından kapıdan kapıya en az 100 metre uzaklıkta bulunması zorunludur; ancak turizmin yoğun olduğu yörelerdeki okulların tatil olduğu dönemlerde 100 metre şartı aranmaz. III. öncül yanlıştır; çünkü bu yerlerin okul binalarına uzaklıklarına dair esaslar İçişleri, Millî Eğitim, Sağlık ile Kültür ve Turizm Bakanlıklarının müştereken hazırlayacakları yönetmelikle belirlenir.",
+      "ilgili_kavramlar": [
+        "100 Metre Şartı",
+        "Kapıdan Kapıya Ölçüm",
+        "Turizm Yöreleri İstisnası",
+        "Madde 61"
+      ]
+    },
+    {
+      "id": "mev-222-t9-s05",
+      "kazanim": "Okul arazilerinin satın alma, kamulaştırma ve tapu tescil mercileri ile vergi muafiyetini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 63, 65 ve 67'nci maddelerine göre:\nI. Okul arazileri için satın alma ve kamulaştırma görevi köy okulları için köy tüzel kişiliğine, şehir ve kasaba okulları için özel idareye aittir.\nII. Okullar için tahsis, satın alma veya kamulaştırma yoluyla sağlanan topraklar ile üzerlerindeki bina ve tesisler bulundukları yerlere göre köy veya özel idareler adına tapuya tescil edilir.\nIII. Paralı veya parasız olarak ilköğretim hizmetlerine tahsis, temlik ve tescil edilen bütün gayrimenkullerin ferağ ve intikal işlemleri vergiden muaftır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 63, 65 ve 67'nci maddeleri uyarınca okul arazilerinin satın alınması ve kamulaştırılması köylerde köy tüzel kişiliğine, şehir ve kasabalarda özel idareye aittir; bu taşınmazlar bulundukları yere göre köy veya özel idare adına tapuya tescil edilir ve paralı veya parasız bütün ferağ ve intikal işlemleri ile bunlara dair belge ve senetler vergiden muaftır. En güçlü çeldirici olan B şıkkı, paralı kamulaştırmalarda vergi muafiyetinin geçerli olmayacağını sanarak III. öncülü dışlamaktadır.",
+      "ilgili_kavramlar": [
+        "Satın Alma ve Kamulaştırma",
+        "Köy Tüzel Kişiliği",
+        "Tapu Tescili",
+        "Vergi Muafiyeti"
+      ]
+    },
+    {
+      "id": "mev-222-t9-s06",
+      "kazanim": "Köy okullarına tahsis edilen toprakların işletilmesi ve kiraya verilmesi usulünü analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 66'ncı maddesine göre köy okullarına tahsis edilmiş olan Devlete veya köye ait nizasız ve ihtilafsız topraklar ile bu Kanun'a göre sağlanacak toprakların değerlendirilmesine ilişkin:\nI. Bu topraklar köy ihtiyar heyetinin kararıyla işletilir veya kiraya verilir.\nII. Köy ihtiyar heyetinin bu konudaki kararı illerde valinin, ilçelerde kaymakamın tasdikine tabidir.\nIII. Bu toprakların işletilmesinde köy ihtiyar heyetince imece usulüne başvurulması Kanun'la yasaklanmıştır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 66'ncı maddesine göre 4274 ve 5129 sayılı kanunlarla köy okullarına tahsis edilmiş nizasız ve ihtilafsız topraklarla bu Kanun'a göre sağlanacak topraklar, köy ihtiyar heyetinin kararı ve illerde valinin, ilçelerde kaymakamın tasdiki ile köy ihtiyar heyetince imece vesaire suretlerle işletilir veya kiraya verilir. III. öncül imece usulünün yasak olduğunu iddia ettiği için açıkça yanlıştır.",
+      "ilgili_kavramlar": [
+        "Köy İhtiyar Heyeti",
+        "Vali ve Kaymakam Tasdiki",
+        "İmece ile İşletme",
+        "Madde 66"
+      ]
+    },
+    {
+      "id": "mev-222-t9-s07",
+      "kazanim": "Okul ve öğretmen lojmanı yapımında kereste temini ve yapım işleri muafiyetlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 72 ve 73'üncü maddelerine göre okul binaları ile öğretmen lojmanlarının yapım ve onarım işlerinde:\nI. Gerekli kereste ihtiyacı Tarım Bakanlığı Orman Umum Müdürlüğünce en iyi şartlarla ve öncelikle karşılanır.\nII. Okul ve lojman yapımında kullanılan kereste için yüzde 10 temeddü hissesi alınmaz.\nIII. Tuğla yapmak, kireç yakmak ve söndürmek, taş çıkarmak, iskele kurmak ve kaldırımları işgal etmek gibi işler serbest ve hiçbir resme tabi olmaksızın yapılır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 72'nci maddesi okul ve lojman yapımı için gerekli kerestenin Tarım Bakanlığı Orman Umum Müdürlüğünce en iyi şartlarla ve öncelikle karşılanacağını ve yüzde 10 temeddü hissesi alınmayacağını hükme bağlar. 73'üncü madde ise tuğla yapmak, kireç yakmak ve söndürmek, taş çıkarmak, iskele kurmak ve kaldırımları işgal etmek gibi hususların serbest ve hiçbir resme tabi olmaksızın yapılacağını düzenler. En güçlü çeldirici olan B şıkkı 73'üncü maddedeki resim muafiyetini gözden kaçırmaktadır.",
+      "ilgili_kavramlar": [
+        "Orman Umum Müdürlüğü",
+        "Yüzde 10 Temeddü Hissesi",
+        "Resim Muafiyeti",
+        "Madde 72-73"
+      ]
+    },
+    {
+      "id": "mev-222-t9-s08",
+      "kazanim": "Turizmin yoğun olduğu bir beldede okul yakınına açılacak işletme için 100 metre kuralını senaryoda çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Turizmin yoğun olduğu bir sahil beldesinde, bir ilkokul binasına kapıdan kapıya 75 metre mesafede yer alan bir işletme, yalnızca okulların yaz tatilinde bulunduğu dönemlerde açık alkollü içki satışı yapabilmek için ruhsat başvurusunda bulunmuştur. 222 sayılı İlköğretim ve Eğitim Kanunu'na göre bu başvurunun hukuki değerlendirmesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "100 metre uzaklık şartı hiçbir istisnaya tabi olmadığından yaz tatilinde dahi kesinlikle ruhsat verilemez.",
+        "B": "Turizm beldelerinde okulun açık olduğu dönemlerde de 100 metre uzaklık şartı tamamen kaldırılmıştır.",
+        "C": "Turizmin yoğun olduğu yörelerdeki okulların tatil olduğu dönemlerde 100 metre şartı aranmaz.",
+        "D": "Okul müdürünün ve okul-aile birliğinin yazılı muvafakati alınırsa tüm yıl boyunca faaliyet gösterebilir.",
+        "E": "Kapıdan kapıya mesafe 50 metrenin üzerinde olduğu için okullar açıkken de ruhsat verilmesinde engel yoktur."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 61'inci maddesine göre meyhane, kahvehane, kıraathane, bar, elektronik oyun merkezleri gibi umuma açık yerler ile açık alkollü içki satılan yerlerin okul binalarından kapıdan kapıya en az 100 metre uzaklıkta bulunması zorunludur; ancak turizmin yoğun olduğu yörelerdeki okulların tatil olduğu dönemlerde 100 metre şartı aranmaz. En güçlü çeldirici olan A şıkkı Kanun'da açıkça öngörülen bu turizm yöresi ve tatil dönemi istisnasını yok saydığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Turizm Yöresi İstisnası",
+        "Tatil Dönemi",
+        "100 Metre Kuralı",
+        "Madde 61"
+      ]
+    },
+    {
+      "id": "mev-222-t9-s09",
+      "kazanim": "Köy okuluna tahsisli tarım arazisinin kiraya verilmesinde yetkili organ ve tasdik merciini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçeye bağlı köyde, ilköğretim okuluna gelir sağlamak amacıyla tahsis edilmiş 35 dekarlık ihtilafsız bir tarım arazisi bulunmaktadır. Köy muhtarı, bu arazinin gelecek yıl kiraya verilerek gelirinin okul ihtiyaçlarında kullanılmasını planlamakta ve izlenecek resmi onay sürecini araştırmaktadır. 222 sayılı İlköğretim ve Eğitim Kanunu'na göre bu arazinin kiraya verilmesinde karar organı ve tasdik mercii aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Köy ihtiyar heyetinin kararı ve ilçede kaymakamın tasdiki ile kiraya verilir.",
+        "B": "Okul müdürünün kararı ve ilçe millî eğitim müdürünün tasdiki ile kiraya verilir.",
+        "C": "Köy derneğinin kararı ve il genel meclisinin tasdiki ile kiraya verilir.",
+        "D": "Muhtarın tek başına kararı ve mal müdürlüğünün tasdiki ile kiraya verilir.",
+        "E": "İl özel idaresinin kararı ve Millî Eğitim Bakanlığının tasdiki ile kiraya verilir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 66'ncı maddesine göre köy okullarına tahsis edilmiş nizasız ve ihtilafsız topraklarla bu Kanun'a göre sağlanacak topraklar, köy ihtiyar heyetinin kararı ve illerde valinin, ilçelerde kaymakamın tasdiki ile köy ihtiyar heyetince imece vesaire suretlerle işletilir veya kiraya verilir. Senaryodaki köy bir ilçeye bağlı olduğundan tasdik mercii kaymakamdır. En güçlü çeldirici olan B şıkkı okul müdürü ve ilçe millî eğitim müdürünü yetkili gösterdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Köy İhtiyar Heyeti Kararı",
+        "Kaymakam Tasdiki",
+        "Okul Arazisinin Kiraya Verilmesi",
+        "Madde 66"
+      ]
+    },
+    {
+      "id": "mev-222-t9-s10",
+      "kazanim": "Yeni köy ve kasaba okulu kamulaştırmalarında yetkili tüzel kişiliği senaryoda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede iki yeni ilkokul binası yapılacaktır: Birincisi bir köyde, ikincisi ise ilçe merkezindeki bir mahallede inşa edilecek olup her iki okul için de tahsis yoluyla arazi sağlanamadığından kamulaştırma yapılmasına karar verilmiştir. 222 sayılı İlköğretim ve Eğitim Kanunu'na göre bu iki okulun arazilerini kamulaştırma görevi hangi tüzel kişiliklere aittir?",
+      "siklar": {
+        "A": "Her iki okul için de kamulaştırma görevi doğrudan Millî Eğitim Bakanlığına aittir.",
+        "B": "Köy okulu için kaymakamlığa, ilçe merkezindeki okul için belediyeye aittir.",
+        "C": "Her iki okul için de kamulaştırma görevi yalnızca il özel idaresine aittir.",
+        "D": "Köy okulu için köy tüzel kişiliğine, şehir ve kasaba okulu için özel idareye aittir.",
+        "E": "Köy okulu için köy muhtarlığına, ilçe merkezindeki okul için doğrudan Hazineye aittir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 63'üncü maddesine göre okul arazileri için satın alma ve kamulaştırma görevi köy okulları için köy tüzel kişiliğine, şehir ve kasaba okulları için özel idareye aittir. En güçlü çeldirici olan C şıkkı, hem köy hem de şehir okullarında kamulaştırma görevini yalnızca il özel idaresine yüklediği için Kanun'daki köy tüzel kişiliği ayrımını gözden kaçırmaktadır.",
+      "ilgili_kavramlar": [
+        "Kamulaştırma Görevi",
+        "Köy Tüzel Kişiliği",
+        "Özel İdare",
+        "Madde 63"
+      ]
+    }
+  ]
+}

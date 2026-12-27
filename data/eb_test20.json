@@ -1,0 +1,265 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-okul-guvenligi",
+  "modul_adi": "Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+  "test_no": 20,
+  "test_adi": "Okul Güvenliği — Seri 4 (İSG Mevzuatı, Ergonomi, Dijital Güvenlik ve Akran Zorbalığı)",
+  "sorular": [
+    {
+      "id": "eb-t20-s01",
+      "kazanim": "Okulda akran zorbalığının üç temel ölçütünü tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Okul ortamında yaşanan bir saldırgan davranışın akran zorbalığı olarak tanımlanabilmesi için aşağıdakilerden hangisi temel ölçütlerden biri **değildir**?",
+      "siklar": {
+        "A": "Kasıtlı biçimde zarar verme amacı taşıması",
+        "B": "Zaman içinde sürekli tekrarlanması",
+        "C": "Taraflar arasında güç dengesizliği bulunması",
+        "D": "Eşit güçteki öğrencilerin tek seferlik şakalaşması",
+        "E": "Mağdurda olumsuz psikolojik veya fiziksel etki bırakması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Bir eylemin okul zorbalığı sayılabilmesi için kasıtlı zarar verme amacı, süreklilik ve taraflar arasında eşit olmayan güç dengesi ölçütlerinin birlikte bulunması gerekir. Eşit güçteki öğrenciler arasında tek seferlik şakalaşma veya anlık anlaşmazlık zorbalık kapsamında değerlendirilmez.",
+      "ilgili_kavramlar": ["Akran Zorbalığı", "Güç Dengesizliği", "Süreklilik"]
+    },
+    {
+      "id": "eb-t20-s02",
+      "kazanim": "Eğitim ortamlarında ergonomi kavramını tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Sınıf ve okul ortamındaki sıra, masa, aydınlatma, havalandırma, ısı ve gürültü gibi fiziksel koşulların öğrenci ile çalışanların beden yapısına, sağlığına ve verimliliğine uygun biçimde düzenlenmesini inceleyen alan aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Eğitim ortamı ergonomisi",
+        "B": "Bürokratik denetim yaklaşımı",
+        "C": "Geleneksel sınıf disiplin modeli",
+        "D": "Örgütsel vatandaşlık davranışı",
+        "E": "Yalnızca afet tahliye planlaması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ergonomi, çalışma ve öğrenme ortamlarındaki fiziksel araç-gereçlerin ve çevre koşullarının insanın anatomik, fizyolojik ve psikolojik özelliklerine göre uyarlanmasını amaçlar. En güçlü çeldirici olan afet tahliye planlaması ise fiziksel konfor ve uyumdan ziyade olağanüstü durumlarda güvenli çıkışı konu alır.",
+      "ilgili_kavramlar": ["Ergonomi", "Okul Sağlığı", "Fiziksel Çevre"]
+    },
+    {
+      "id": "eb-t20-s03",
+      "kazanim": "28681 sayılı Yönetmelik kapsamında acil durum tatbikat sıklığını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "28681 sayılı İşyerlerinde Acil Durumlar Hakkında Yönetmelik hükümleri doğrultusunda hazırlanan okul acil durum planının uygulanabilirliğinden emin olmak için tatbikatların en az ne sıklıkla yapılması gerekir?",
+      "siklar": {
+        "A": "Beş yılda en az bir defa",
+        "B": "Üç yılda en az bir defa",
+        "C": "Yılda en az bir defa",
+        "D": "İki yılda en az bir defa",
+        "E": "Dört yılda en az bir defa"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "28681 sayılı İşyerlerinde Acil Durumlar Hakkında Yönetmelik uyarınca okullarda acil durum planı uygulama adımlarının izlenebilmesi için yılda en az bir kez tatbikat yapılması zorunludur. Diğer seçeneklerde verilen çok yıllık süreler mevzuattaki asgari yıllık periyodun gerisinde kalmaktadır.",
+      "ilgili_kavramlar": ["İSG Mevzuatı", "Acil Durum Tatbikatı", "28681 Sayılı Yönetmelik"]
+    },
+    {
+      "id": "eb-t20-s04",
+      "kazanim": "Dijital güvenlik bağlamında siber zorbalığı ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir öğrencinin bilişim araçları ve sosyal medya platformlarını kullanarak başka bir öğrenciyi sürekli olarak alaya alması, tehdit etmesi veya izinsiz görsellerini yayarak incitmesi aşağıdaki güvenlik risklerinden hangisine doğrudan örnektir?",
+      "siklar": {
+        "A": "Fiziksel mekân vandalizmi",
+        "B": "Beslenme ve hijyen yetersizliği",
+        "C": "Okul çevresi trafik ihlali",
+        "D": "Ergonomik oturuş bozukluğu",
+        "E": "Dijital ortamda siber zorbalık"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Siber zorbalık, dijital iletişim teknolojileri ve sosyal medya aracılığıyla kasıtlı, tekrarlayıcı ve zarar verici davranışlar sergilenmesidir. En güçlü çeldirici olan fiziksel mekân vandalizmi ise okul binasına, eşyalarına veya donanımına yönelik kasıtlı zarar verme eylemidir.",
+      "ilgili_kavramlar": ["Dijital Güvenlik", "Siber Zorbalık", "Sosyal Medya"]
+    },
+    {
+      "id": "eb-t20-s05",
+      "kazanim": "2018/10 sayılı Genelge kapsamında okul giriş-çıkış ve özel güvenlik önlemlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "MEB'in 2018/10 sayılı Okullarda Güvenlik Önlemlerinin Alınması Genelgesi'ne göre;\n\nI. Okul ziyaretçileri kayıt altında tutulmalı, giriş kartı verilerek kontrolden geçirilmelidir.\nII. Özel güvenlik görevlilerinin güvenlik tahkikatları yalnızca ilk işe girişte bir kez yapılır, tekrarlanmaz.\nIII. Öğrencilerin okul bahçesinden caddeye kontrolsüz çıkışlarını önlemek için kapılarda gerekli tedbirler alınır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "Yalnız II",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "2018/10 sayılı Genelge ziyaretçilerin kayıt ve giriş kartı ile kontrollü alınmasını ve öğrencilerin okul bahçesinden sokağa ani çıkışlarının önlenmesini zorunlu kılar. İkinci öncül yanlıştır; genelgeye göre özel güvenlik görevlilerinin her eğitim-öğretim dönemi başında mutlaka güvenlik tahkikatları yaptırılmalıdır.",
+      "ilgili_kavramlar": ["2018/10 Genelgesi", "Ziyaretçi Kontrolü", "Özel Güvenlik"]
+    },
+    {
+      "id": "eb-t20-s06",
+      "kazanim": "Okul acil durum planlarının MEBBİS İSGB modülü ve fiziki asım kurallarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okullarda iş sağlığı ve güvenliği kapsamında yürütülen acil durum planlamasına ilişkin;\n\nI. Her kat için hazırlanan tahliye ve acil çıkış planları blok başlarında kolayca görülebilecek noktalara asılır.\nII. Hazırlanan acil durum planları elektronik ortamda MEBBİS İSGB modülüne yüklenir.\nIII. Acil durum planında yapılan her değişiklik en geç üç iş günü içinde sisteme yansıtılır.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Mevzuat gereği tahliye ve acil çıkış planlarının her katta görünür blok başlarına asılması, MEBBİS İSGB modülündeki Acil Durum Planı menüsüne yüklenmesi ve her değişikliğin üç iş günü içinde güncellenmesi esastır. Bu nedenle üç öncül de resmî İSG uygulaması açısından doğrudur.",
+      "ilgili_kavramlar": ["MEBBİS İSGB", "Tahliye Planı", "Acil Çıkış"]
+    },
+    {
+      "id": "eb-t20-s07",
+      "kazanim": "Akran zorbalığına ilişkin yanlış algıları ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okulda akran zorbalığı ve önleme çalışmalarıyla ilgili olarak;\n\nI. Zorbalık yalnızca fiziksel saldırıdan ibaret olmayıp sözel, ilişkisel ve siber biçimlerde de görülebilir.\nII. Risk faktörlerinin akran ilişkileri ve çevre özellikleri dikkate alınarak belirlenmesi önleyici bir yaklaşımdır.\nIII. Akran zorbalığı sadece sorun çıkaran öğrencinin sınıfının değiştirilmesiyle kesin ve kalıcı olarak çözülür.\n\nyargılarından hangileri **yanlıştır**?",
+      "siklar": {
+        "A": "Yalnız III",
+        "B": "Yalnız I",
+        "C": "I ve II",
+        "D": "Yalnız II",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Akran zorbalığı fiziksel, sözel, ilişkisel ve siber boyutlar taşıdığı için okul iklimi, rehberlik ve aile iş birliğiyle çok yönlü önlenmelidir. Üçüncü öncülde ileri sürülen tek başına sınıf değiştirme yaklaşımı kök nedenleri ortadan kaldırmadığı için yanlıştır.",
+      "ilgili_kavramlar": ["Akran Zorbalığı", "Önleyici Rehberlik", "Okul İklimi"]
+    },
+    {
+      "id": "eb-t20-s08",
+      "kazanim": "Sınıf ortamında temel ergonomi ilkelerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Sağlıklı ve ergonomik bir derslik ortamının oluşturulabilmesi için;\n\nI. Öğrenci sıra ve masalarının yaş ve boy özelliklerine uygun olması duruş bozukluklarını önler.\nII. Sınıf içi doğal ve yapay aydınlatmanın kamaşma yapmadan yeterli düzeyde olması göz sağlığını korur.\nIII. Dışarıdan gelen trafik ve oyun gürültüsünün sınıf içine doğrudan yansıması dikkat toplamayı güçlendirir.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ergonomik derslik düzeni, yaşa uygun sıra-masa seçimi ile yeterli ve dengeli aydınlatma sağlayarak kas-iskelet ve göz sağlığını destekler. Üçüncü öncül tam tersine akustik yetersizlik nedeniyle odaklanmayı zorlaştıran olumsuz bir fiziksel koşulu ifade ettiği için yanlıştır.",
+      "ilgili_kavramlar": ["Sınıf Ergonomisi", "Aydınlatma", "Akustik Konfor"]
+    },
+    {
+      "id": "eb-t20-s09",
+      "kazanim": "2018/10 sayılı Genelge kapsamında bilişim araçları ve sosyal medya kurallarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "2018/10 sayılı Genelge'ye göre okullarda bilişim araçları ve sosyal medya kullanımıyla ilgili;\n\nI. Zararlı, bölücü, yıkıcı ve şiddet içerikli amaçlarla kullanılmamasına yönelik tedbirler alınır.\nII. Eğitim-öğretim faaliyetlerine ve bireylere maddi veya manevi zarar vermemeleri için gözetim sürdürülür.\nIII. Ahlak dışı ve şiddeti özendiren sesli, yazılı ve görüntülü içeriklere eğitim ortamlarında izin verilmez.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "2018/10 sayılı Genelge'nin bilişim araçları ve sosyal medya maddeleri zararlı içeriklerin engellenmesini, bireylere maddi-manevi zarar verilmemesini ve şiddeti özendiren paylaşımlara eğitim ortamlarında izin verilmemesini açıkça hükme bağlar. Dolayısıyla üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["Dijital Güvenlik", "Sosyal Medya Denetimi", "2018/10 Genelgesi"]
+    },
+    {
+      "id": "eb-t20-s10",
+      "kazanim": "Okul sağlığı hizmetlerinde kantin denetimi ve fiziksel uygunluk karnesini yorumlama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul sağlığı ve hijyen uygulamalarına ilişkin;\n\nI. Kantin, yemekhane ve büfeler okul denetim ekibi tarafından satılacak gıdalar ve hijyen yönünden denetlenir.\nII. Beden Eğitimi ve Spor dersi öğretmenleri, Sağlıkla İlgili Fiziksel Aktivite Uygunluk Karne ölçümlerini yılda iki kez e-Okul'a girer.\nIII. Okul çevresinde gıda satışı yapan işletmelerin kontrolü okul yönetiminin hiçbir iş birliği alanına girmez.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Okul denetim ekibi kantin ve yemekhanelerde gıda-hijyen denetimi yapar; Beden Eğitimi öğretmenleri de yılda iki kez fiziksel uygunluk karne ölçümlerini e-Okul modülüne işler. Üçüncü öncül yanlıştır; okul çevresindeki gıda işletmelerinin denetimi için ilgili kurumlarla rutin iş birliği yapılması gerekir.",
+      "ilgili_kavramlar": ["Kantin Denetimi", "Hijyen", "Fiziksel Uygunluk Karnesi"]
+    },
+    {
+      "id": "eb-t20-s11",
+      "kazanim": "Akran zorbalığı vakasında okul yöneticisi ve rehberlik iş birliğini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda fiziksel olarak daha iri olan bir öğrenci, haftalardır aynı sınıf arkadaşının beslenmesini zorla almakta ve koridorda onu iterek alay etmektedir. Durumu fark eden okul müdürünün izlemesi gereken en uygun ilk adım bütünü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Olayı kaydedip rehberlik ve ailelerle çok yönlü müdahale başlatmak",
+        "B": "Durumu büyümemesi için gizleyip yalnızca öğrencilerden barışmalarını istemek",
+        "C": "Mağdur öğrencinin başka bir okula nakil olmasını tek çözüm olarak önermek",
+        "D": "Sözlü uyarı yapmadan tüm sınıfın sosyal etkinlik haklarını topluca iptal etmek",
+        "E": "Süreklilik içeren bu durumu olağan çocuk şakalaşması sayıp göz ardı etmek"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Kasıt, süreklilik ve güç dengesizliği taşıyan bu olay tipik bir akran zorbalığıdır; yönetimin olayı kayıt altına alması, mağduru koruması ve rehberlik servisi ile aileleri sürece dahil etmesi gerekir. B seçeneği olan gizleme yaklaşımı zorbalığın derinleşmesine ve okul ikliminin bozulmasına yol açar.",
+      "ilgili_kavramlar": ["Akran Zorbalığı", "Rehberlik Müdahalesi", "Aile İş Birliği"]
+    },
+    {
+      "id": "eb-t20-s12",
+      "kazanim": "Siber zorbalık durumunda okul yönetiminin doğru prosedürü seçmesi",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise öğrencisinin sınıf içi görüntüsünün izinsiz biçimde çekilip okul dışındaki bir sosyal medya grubunda alaycı yorumlarla paylaşıldığı tespit edilmiştir. Okul müdürünün bu dijital güvenlik ihlaline karşı aşağıdaki yaklaşımlardan hangisini benimsemesi en doğrudur?",
+      "siklar": {
+        "A": "Olayın okul saatleri dışında paylaşıldığını söyleyerek müdahaleden kaçınmak",
+        "B": "Görüntüsü yayılan öğrenciyi sınıf önünde azarlayarak sessiz kalmasını istemek",
+        "C": "Olayın unutulması için herhangi bir kayıt veya rehberlik görüşmesi yapmamak",
+        "D": "Okuldaki tüm öğrencilerin velilerini bilgilendirmeden telefonlarına süresiz el koymak",
+        "E": "Kanıtları koruyup rehberlik ve aile iş birliğiyle süreci yürütmek"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Siber zorbalıkta okul yönetiminin ilk olarak dijital kanıtların korunmasını sağlaması, mağdur öğrenciye psikososyal destek sunması ve ilgili ailelerle iş birliği içinde eğitsel ve yasal süreci işletmesi gerekir. A seçeneği ise paylaşımın etkisinin sınıf iklimine ve öğrenci sağlığına doğrudan yansımasını göz ardı ettiği için yanlıştır.",
+      "ilgili_kavramlar": ["Siber Zorbalık", "Dijital Güvenlik", "Psikososyal Destek"]
+    },
+    {
+      "id": "eb-t20-s13",
+      "kazanim": "Sınıf içi ergonomik riskleri belirleyip iyileştirme kararı alma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulun güney cepheli sınıfında öğleden sonra tahtaya doğrudan güneş vurduğu için öğrenciler yazıları görmekte zorlanmakta, ayrıca birinci sınıf öğrencilerinin bir kısmı kendilerine büyük gelen sıralarda ayakları yere değmeden oturmaktadır. Okul müdürünün yapması gereken iyileştirme öncelikle hangi alanı kapsar?",
+      "siklar": {
+        "A": "Sadece haftalık ders çizelgesindeki teneffüs sürelerini kısaltmak",
+        "B": "Öğrencilerin tahtayı görme sorununu disiplin cezasıyla bastırmak",
+        "C": "Perdeleme ve uygun sıra teminiyle ergonomik düzenleme yapmak",
+        "D": "Mevcut fiziki yapıyı koruyup tüm sınıfları tek bir koridorda birleştirmek",
+        "E": "Yalnızca okulun dış cephe boyasını yenilemekle yetinmek"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Tahtadaki parlama ve boya uygun olmayan sıra kullanımı doğrudan sınıf ergonomisi ile ilgili sağlık ve öğrenme riskleridir; perdeleme ve uygun mobilya seçimiyle giderilmelidir. A seçeneği olan teneffüs sürelerini kısaltmak ise fiziksel sorunu çözmediği gibi öğrencilerin yorgunluğunu artırır.",
+      "ilgili_kavramlar": ["Sınıf Ergonomisi", "Aydınlatma", "Okul Fiziki Düzeni"]
+    },
+    {
+      "id": "eb-t20-s14",
+      "kazanim": "İSG acil durum planı güncelleme süresini uygulamalı senaryoda kullanma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okulda yapılan tadilat sonucunda ikinci kattaki acil çıkış kapısının yeri değiştirilmiş ve yeni bir toplanma noktası belirlenmiştir. Okul müdürünün İSG mevzuatına göre kat tahliye planlarını yeniledikten sonra bu değişikliği MEBBİS İSGB modülüne en geç kaç iş günü içinde yansıtması gerekir?",
+      "siklar": {
+        "A": "En geç bir ay içinde",
+        "B": "En geç on iş günü içinde",
+        "C": "Eğitim-öğretim yılı sonuna dek",
+        "D": "En geç üç iş günü içinde",
+        "E": "En geç iki hafta içinde"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Acil durum planındaki her değişikliğin güncelliğini koruması amacıyla en geç üç iş günü içinde MEBBİS İSGB modülü Acil Durum Planı menüsüne işlenmesi gerekir. Diğer seçeneklerdeki uzun süreler acil durum anında güncel olmayan planların kullanılması riskini doğurur.",
+      "ilgili_kavramlar": ["MEBBİS İSGB", "Üç İş Günü", "Tahliye Planı"]
+    },
+    {
+      "id": "eb-t20-s15",
+      "kazanim": "2018/10 sayılı Genelgeye göre ziyaretçi ve güvenlik kontrolünü senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulda görevli özel güvenlik personeli, kimliğini beyan etmek istemeyen ve randevusu bulunmayan bir ziyaretçinin \"Sadece sınıfı ziyaret edip çıkacağım.\" demesi üzerine kendisine ziyaretçi kartı vermeden bina içine giriş izni vermiştir. Bu durumda aşağıdaki değerlendirmelerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Misafirperverlik gereği her ziyaretçinin kayıtsız girmesi uygundur.",
+        "B": "2018/10 Genelgesi'ndeki ziyaretçi kayıt, kart ve kontrol kuralı ihlal edilmiştir.",
+        "C": "Özel güvenlik görevlisi yalnızca ders bitiş saatlerinde kimlik kontrolü yapabilir.",
+        "D": "Ziyaretçi giriş kartı uygulaması yalnızca ortaöğretim kurumları için geçerlidir.",
+        "E": "Randevusuz kişilerin doğrudan sınıf koridorlarına yönlendirilmesi tavsiye edilir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "2018/10 sayılı Genelge uyarınca okullara gelen ziyaretçilerin kayıt altına alınması, gerekli kontrolden geçirilmesi ve giriş kartı verilerek binaya alınması zorunludur. D seçeneği yanlıştır çünkü bu güvenlik kuralı tüm okul ve kurum kademeleri için geçerlidir.",
+      "ilgili_kavramlar": ["2018/10 Genelgesi", "Ziyaretçi Kartı", "Okul Güvenliği"]
+    }
+  ]
+}

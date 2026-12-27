@@ -1,0 +1,265 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-cografya",
+  "modul_adi": "Türkiye Coğrafyası",
+  "test_no": 12,
+  "test_adi": "Coğrafya — Seri 4 (Toprak Tipleri, Bitki Örtüsü, Göller, Madenler ve Bölgesel Kalkınma)",
+  "sorular": [
+    {
+      "id": "gk-t12-s01",
+      "kazanim": "Türkiye'de iklim ve ana kaya etkileşimiyle oluşan toprak tiplerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Akdeniz iklim bölgesinde kalker (kireç taşı) ana kayasının çözünmesi sonucu ortaya çıkan, içerdiği demir oksit nedeniyle kırmızımsı renk alan toprak tipi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Akdeniz kırmızı toprağı terra rossa",
+        "B": "Karadeniz yıkanmış kahverengi orman",
+        "C": "Erzurum-Kars kara toprağı çernezyom",
+        "D": "İç Anadolu bozkır toprağı kestane",
+        "E": "Delta ovası taşınmış alüvyal toprak"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Terra rossa (kırmızı Akdeniz toprağı), Akdeniz ikliminin etkili olduğu kireç taşı (kalker) araziler üzerinde demir oksitlenmesine bağlı olarak oluşan zonal bir topraktır. En güçlü çeldirici olan çernezyom ise yaz yağışlarının görüldüğü Erzurum-Kars Platosu'ndaki çayır bitki örtüsü altında gelişen humusça zengin kara topraktır.",
+      "ilgili_kavramlar": ["Terra Rossa", "Zonal Topraklar", "Akdeniz İklimi"]
+    },
+    {
+      "id": "gk-t12-s02",
+      "kazanim": "Türkiye'deki çalı formasyonlarını oluşum nedenlerine göre ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Akdeniz iklim kuşağındaki kızılçam ormanlarının tahribiyle maki, makilerin de yoğun biçimde tahrip edilmesiyle ortaya çıkan kısa boylu ve seyrek çalı topluluğuna ne ad verilir?",
+      "siklar": {
+        "A": "Yalancı maki psödomaki",
+        "B": "Kısa boylu çalı garig",
+        "C": "Yüksek dağ çayırı alpin",
+        "D": "Kurak ot topluluğu step",
+        "E": "İğne yapraklı tayga ormanı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Akdeniz kıyılarında makilerin insan etkisiyle tahrip edilmesi sonucu lavanta, kekik, süpürge çalısı ve abdestbozan gibi türlerden oluşan garig (frijana) bitki topluluğu gelişir. En güçlü çeldirici olan psödomaki (yalancı maki) ise Karadeniz kıyı kuşağındaki geniş yapraklı ormanların tahribiyle oluşan nemcil çalı formasyonudur.",
+      "ilgili_kavramlar": ["Garig", "Maki Tahribatı", "Bitki Örtüsü"]
+    },
+    {
+      "id": "gk-t12-s03",
+      "kazanim": "Türkiye'deki alüvyal set göllerini oluşum kökenine göre sınıflandırma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Akarsuların taşıdığı alüvyonların vadi önlerini veya koy ağızlarını kapatmasıyla oluşan; Bafa (Çamiçi), Mogan, Eymir, Uzungöl ve Köyceğiz gibi göller oluşum türlerine göre aşağıdakilerden hangisine örnektir?",
+      "siklar": {
+        "A": "Buzul aşınımlı sirk gölleri",
+        "B": "Kireç taşlı karstik göller",
+        "C": "Akarsu dolgulu alüvyal set",
+        "D": "Lav tıkanmalı volkanik set",
+        "E": "Fay çöküntülü tektonik göl"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Bafa (Çamiçi), Mogan, Eymir, Marmara, Uzungöl ve Köyceğiz gölleri, akarsuların getirdiği alüvyonların bir vadiyi veya akarsu kolunu tıkamasıyla meydana gelen alüvyal set gölleridir. En güçlü çeldirici olan volkanik set gölleri ise lav akıntılarının çukurları kapatmasıyla oluşan Van, Nazik, Haçlı ve Çıldır gölleridir.",
+      "ilgili_kavramlar": ["Alüvyal Set Gölleri", "Bafa Gölü", "Mogan ve Eymir"]
+    },
+    {
+      "id": "gk-t12-s04",
+      "kazanim": "Türkiye'nin dünya çapında öne çıkan madenlerini ve havzalarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye'nin dünya rezervlerinin büyük bölümüne sahip olduğu; Eskişehir-Kırka, Balıkesir-Bigadiç ve Susurluk, Kütahya-Emet ile Bursa-Mustafakemalpaşa çevresinde çıkarılan stratejik maden aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Elazığ ve Muğla kromu",
+        "B": "Artvin ve Kastamonu bakırı",
+        "C": "Sivas ve Malatya demiri",
+        "D": "Cam ve kimya bor minerali",
+        "E": "Seydişehir alüminyum boksiti"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Bor mineralleri dünya rezervleri bakımından Türkiye'nin lider olduğu madendir ve başlıca çıkarım alanları Kırka, Bigadiç, Susurluk, Emet ile Mustafakemalpaşa'dır. En güçlü çeldirici olan krom ise Türkiye'nin dünya ticaretinde önemli olduğu bir diğer maden olmakla birlikte ağırlıkla Elazığ (Guleman) ve Muğla (Fethiye-Köyceğiz) çevresinden çıkarılır.",
+      "ilgili_kavramlar": ["Bor Mineralleri", "Kırka ve Emet", "Stratejik Madenler"]
+    },
+    {
+      "id": "gk-t12-s05",
+      "kazanim": "Türkiye'deki zonal ve intrazonal toprakların bölgesel dağılışını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de görülen başlıca toprak tipleri ve ayırt edici özellikleriyle ilgili olarak,\nI. Çernezyom toprakların Erzurum-Kars Platosu'nda çayır bitki örtüsü altında oluşup organik maddece zengin olması,\nII. Vertisol (dönen toprak) türünün killi ve kireçli yapısıyla Trakya'da Ergene Havzası ve Bursa çevresinde yaygın görülmesi,\nIII. Doğu Karadeniz'in bol yağışlı kesimlerinde yıkanma nedeniyle kireç ve tuz oranının düşük, asitlik derecesinin yüksek olması\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Çernezyomlar yaz yağışlı yüksek platolarda humusça zenginleşir; vertisoller killi yapılarıyla kurak dönemde çatlayıp yağışlı dönemde şişer (Trakya/Bursa); Doğu Karadeniz toprakları ise aşırı yıkanma nedeniyle kireçsiz ve asitli özellik gösterir. En güçlü çeldirici olan I ve II seçeneği, yağış ve yıkanma ilişkisini yansıtan III. öncülü dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": ["Çernezyom", "Vertisol", "Toprak Yıkanması"]
+    },
+    {
+      "id": "gk-t12-s06",
+      "kazanim": "Türkiye bitki örtüsü formasyonları arasındaki farkları çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'nin doğal bitki örtüsü topluluklarıyla ilgili,\nI. Makinin Akdeniz iklim bölgesinde kızılçam ormanlarının tahrip edilmesiyle ortaya çıkması,\nII. Psödomakinin Karadeniz kıyı kuşağındaki nemli ormanların tahribiyle gelişen çalı topluluğu olması,\nIII. Garigin Doğu Anadolu'nun 2000 metre üzerindeki platolarında görülen yaz yeşili dağ çayırı olması\nbilgilerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Maki Akdeniz'de kızılçamların, psödomaki ise Karadeniz'de geniş yapraklı ormanların tahribatıyla oluşur. Garig ise yüksek dağ çayırı (alpin) değil, Akdeniz ikliminde makilerin tahribi sonucu oluşan kısa boylu çalı topluluğu olduğundan III. öncül yanlıştır ve I, II ve III çeldiricisi elenir.",
+      "ilgili_kavramlar": ["Maki", "Psödomaki", "Garig"]
+    },
+    {
+      "id": "gk-t12-s07",
+      "kazanim": "Türkiye göllerini oluşum kökenlerine göre doğru gruplandırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'deki göller ve oluşum türlerine ilişkin,\nI. Tortum, Sera, Abant, Yedigöller ve Sülük göllerinin heyelan set gölü özelliği taşıması,\nII. Bafa, Marmara, Mogan, Eymir ve Köyceğiz göllerinin alüvyal set gölü sınıfında yer alması,\nIII. Van Gölü ile Nemrut Krater Gölü'nün kireç taşı erimesiyle oluşan karstik göller olması\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Tortum, Sera, Abant, Yedigöller ve Sülük Karadeniz'de yaygın heyelan set gölleridir; Bafa, Marmara, Mogan, Eymir ve Köyceğiz ise alüvyal set gölleridir. Van Gölü volkanik-tektonik set, Nemrut ise volkanik krater/kaldera gölü olduğundan III. öncül yanlıştır ve I, II ve III güçlü çeldiricisi elenir.",
+      "ilgili_kavramlar": ["Heyelan Set Gölleri", "Alüvyal Set Gölleri", "Volkanik Göller"]
+    },
+    {
+      "id": "gk-t12-s08",
+      "kazanim": "Türkiye'nin hidrokarbon arama filosu ve petrol terminal altyapısındaki güncel durumu değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'nin enerji altyapısı ve hidrokarbon arama çalışmaları hakkında,\nI. Mersin'deki ATAŞ tesisinin 2004 yılında rafineri faaliyetini sonlandırıp depolama ve terminal olarak hizmet vermeye devam etmesi,\nII. Türkiye'nin açık deniz enerji arama filosundaki sondaj gemisi sayısının 6'ya ulaşması,\nIII. Türkiye'de ham petrol işleyen tüm rafinerilerin yalnızca Doğu Anadolu Bölgesi'nde toplanmış olması\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Mersin ATAŞ tesisi 2004 sonrasında rafineri üretimini durdurarak akaryakıt depolama ve terminal hizmeti vermektedir; Türkiye'nin sondaj gemisi sayısı ise 6'dır. Aliağa, İzmit, Kırıkkale ve Batman rafinerileri farklı bölgelerde yer aldığı için III. öncül yanlıştır ve I, II ve III seçeneği elenir.",
+      "ilgili_kavramlar": ["Mersin ATAŞ", "Sondaj Gemileri", "Enerji Altyapısı"]
+    },
+    {
+      "id": "gk-t12-s09",
+      "kazanim": "Türkiye'deki bölgesel kalkınma projelerinin temel hedeflerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de bölgesel gelişmişlik farklarını azaltmak amacıyla yürütülen kalkınma projeleriyle ilgili,\nI. Konya Ovası Projesi (KOP), bölgede modern sulama ağlarını genişletip yer altı suyu kullanımını dengelemeyi hedefler.\nII. Doğu Karadeniz Projesi (DOKAP), yayla turizmini geliştirme, ulaşım altyapısını güçlendirme ve ürün çeşitliliğini artırmaya odaklanır.\nIII. Zonguldak-Bartın-Karabük Projesi (ZBK), yalnızca pamuk ve turunçgil tarımını teşvik etmek üzere hazırlanmıştır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "KOP kurak İç Anadolu havzasında sürdürülebilir sulama ve tarımsal verimliliği, DOKAP ise Doğu Karadeniz'de turizm, ulaşım ve kırsal kalkınmayı amaçlar. ZBK ise taş kömürü, demir-çelik sanayii ve liman-ulaşım odaklı bir sanayi dönüşüm projesi olduğundan III. öncül yanlıştır ve I, II ve III çeldiricisi elenir.",
+      "ilgili_kavramlar": ["KOP", "DOKAP", "ZBK"]
+    },
+    {
+      "id": "gk-t12-s10",
+      "kazanim": "Göllerin tuzlu, tatlı veya sodalı olmasını belirleyen coğrafi etkenleri yorumlama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'deki göllerin su özelliklerinin (tatlı, tuzlu, acı, sodalı) belirlenmesinde,\nI. Gölün bir gideğen aracılığıyla sularını dışarı boşaltması durumunda sularının tatlı olma eğilimi göstermesi,\nII. Gölün yüzey büyüklüğü ve derinliği arttıkça buharlaşma etkisinin göreceli azalıp tuzluluğun düşmesi,\nIII. Kurak iklim ve kapalı havza koşullarının bulunduğu göl çanaklarında tuz veya soda birikiminin artması\ndurumlarından hangileri etkilidir?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Bir gölün su kimyası; gideğeninin olup olmaması (su sirkülasyonu), büyüklük ve derinlik, iklim (nemlilik-buharlaşma) ve göl çanağındaki kayaç yapısının birlikte etkisiyle şekillenir. En güçlü çeldirici olan I ve II seçeneği, kapalı havza ve kuraklık koşullarının tuzluluk-sodalılık üzerindeki belirleyici etkisini dışarıda bırakmaktadır.",
+      "ilgili_kavramlar": ["Göl Suları", "Gideğen", "Kapalı Havza"]
+    },
+    {
+      "id": "gk-t12-s11",
+      "kazanim": "Taşınmış (azonal) toprakların oluşum özelliklerini okul sergisi senaryosunda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda açılan 'Türkiye'nin Toprak Mirası' sergisinde öğretmen, 'Bulunduğu bölgenin iklim ve ana kaya özelliklerini doğrudan yansıtmayan, dış kuvvetlerce taşınarak biriktirildiği için belirgin katmanları (horizonları) bulunmayan topraklar hangileridir?' diye sormuştur. Öğrencilerin vereceği doğru cevap aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Delta ovalarındaki alüvyal topraklar",
+        "B": "Akdeniz kıyısındaki terra rossa",
+        "C": "Erzurum-Kars'taki kara çernezyomlar",
+        "D": "İç Anadolu'daki kahverengi bozkır",
+        "E": "Trakya'daki killi vertisol topraklar"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Akarsuların taşıyıp delta ve taban seviyesi ovalarında biriktirdiği alüvyal topraklar azonal (taşınmış) toprak grubundadır; horizonlaşma göstermezler ve mineral bakımından oldukça verimlidirler. En güçlü çeldirici olan vertisol intrazonal bir toprakken, terra rossa, çernezyom ve bozkır toprakları iklimi yansıtan zonal topraklardır.",
+      "ilgili_kavramlar": ["Alüvyal Topraklar", "Azonal Toprak", "Horizon"]
+    },
+    {
+      "id": "gk-t12-s12",
+      "kazanim": "Buzul (sirk) göllerinin Türkiye'deki dağılışını saha gezisi senaryosunda yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Coğrafya öğretmeni, öğrencileriyle yaz tatilinde Türkiye'deki buzul (sirk) göllerini incelemek üzere saha gezisi planlamaktadır. Aşağıdaki bölgelerden hangilerinin bu gezi rotasına dâhil edilmesi yükselti ve buzul izleri bakımından uygun **değildir**?",
+      "siklar": {
+        "A": "Doğu Karadeniz Kaçkar Dağları",
+        "B": "Ege ve Güneydoğu Anadolu kırsalı",
+        "C": "Doğu Anadolu'daki Ağrı Dağı",
+        "D": "Van çevresindeki Süphan Dağı",
+        "E": "Hakkâri'deki yüksek Cilo Dağları"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Türkiye'de buzul (sirk) gölleri yüksek dağlık alanlarda, özellikle Doğu Anadolu (Ağrı, Süphan, Cilo) ve Doğu Karadeniz'de (Kaçkarlar) görülür; Ege ve Güneydoğu Anadolu bölgelerinde ise buzul gölü bulunmaz. En güçlü çeldirici olan Kaçkar Dağları, Karadeniz'in en yüksek dorukları arasında yer aldığından çok sayıda sirk gölüne sahiptir.",
+      "ilgili_kavramlar": ["Sirk Gölleri", "Buzul Şekilleri", "Bölgesel Dağılış"]
+    },
+    {
+      "id": "gk-t12-s13",
+      "kazanim": "Türkiye'nin sanayi madenlerini çıkarım merkezleriyle senaryoda eşleştirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede düzenlenen 'Madenler ve Endüstri' bilgi yarışmasında moderatör, 'Alüminyum sanayiinin temel ham maddesidir; Türkiye'de başlıca Konya-Seydişehir ve Antalya-Akseki havzalarında çıkarılır.' ipucunu vermiştir. Yarışmacıların doğru cevap olarak seçmesi gereken maden aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Çelik sertleştirici krom madeni",
+        "B": "Elektrik iletkeni bakır madeni",
+        "C": "Alüminyum ham maddesi boksit",
+        "D": "Demir alaşımlı manganez madeni",
+        "E": "Nükleer yakıt toryum madeni"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Boksit, hafifliği nedeniyle uçak, otomotiv ve ambalaj sanayiinde kullanılan alüminyumun ana ham maddesidir ve Türkiye'de özellikle Seydişehir ile Akseki çevresinden çıkarılır. En güçlü çeldirici olan bakır ise elektrik-elektronik sanayiinde kullanılır ve başlıca Artvin-Murgul, Kastamonu-Küre ile Elazığ-Maden'den elde edilir.",
+      "ilgili_kavramlar": ["Boksit", "Seydişehir", "Alüminyum Sanayii"]
+    },
+    {
+      "id": "gk-t12-s14",
+      "kazanim": "Bölgesel kalkınma projelerinin kapsamını yönetici semineri senaryosunda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğünün kalkınma temalı toplantısında müdür yardımcısı, 'Türkiye'de uygulanan bölgesel kalkınma projeleri arasında enerji üretimi ve sulamanın yanı sıra eğitim, sağlık, ulaşım ve kırsal altyapıyı bütünleştiren en kapsamlı çok sektörlü proje hangisidir?' sorusunu yöneltmiştir. Bu sorunun doğru cevabı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Zonguldak-Bartın-Karabük Projesi ZBK",
+        "B": "Yeşilırmak Havzası Projesi YHGP",
+        "C": "Doğu Karadeniz Projesi DOKAP",
+        "D": "Güneydoğu Anadolu Projesi GAP",
+        "E": "Doğu Anadolu Projesi DAP"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Güneydoğu Anadolu Projesi (GAP), yalnızca baraj ve sulama yatırımlarını değil; sanayi, ulaştırma, eğitim, sağlık ve kentsel altyapıyı da kapsayan Türkiye'nin en büyük çok sektörlü bölgesel kalkınma projesidir. En güçlü çeldirici olan DOKAP ise daha çok yayla turizmi, çevre yönetimi ve ulaşım bağlantılarını güçlendirmeye odaklanır.",
+      "ilgili_kavramlar": ["GAP", "Çok Sektörlü Kalkınma", "Bölgesel Projeler"]
+    },
+    {
+      "id": "gk-t12-s15",
+      "kazanim": "Türkiye'nin endemik bitki türlerini ve yetişme ortamlarını senaryoda ilişkilendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okulun doğa kulübü öğrencileri, yalnızca Türkiye'ye özgü veya çok dar alanlarda yetişen endemik bitkiler için bir tanıtım broşürü hazırlamaktadır. Aşağıdaki endemik bitki türü ve yayılış alanı eşleştirmelerinden hangisi doğru **değildir**?",
+      "siklar": {
+        "A": "Sığla ağacı — Muğla ve Köyceğiz",
+        "B": "Kazdağı göknarı — Balıkesir çevresi",
+        "C": "Kasnak meşesi — Göller Yöresi",
+        "D": "Datça hurması — Muğla yarımadası",
+        "E": "Istranca meşesi — Tuz Gölü havzası"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Istranca (Yıldız Dağları) meşesi nemli iklim koşullarının hâkim olduğu Trakya'nın Karadeniz kıyısına yakın Yıldız Dağları'nda yetişir; kurak Tuz Gölü havzasında bulunmaz. En güçlü çeldirici olan Sığla ağacı ve Kasnak meşesi ise kendi bölgelerine özgü doğru endemik eşleştirmelerdir.",
+      "ilgili_kavramlar": ["Endemik Bitkiler", "Sığla Ağacı", "Biyoçeşitlilik"]
+    }
+  ]
+}

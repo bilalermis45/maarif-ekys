@@ -1,0 +1,471 @@
+{
+  "ders_id": "tymm",
+  "konular": [
+    {
+      "id": "konu-tymm-01",
+      "ders_id": "tymm",
+      "unit_id": "modul-1",
+      "baslik": "Temel Yaklaşım, Dört Bütünlük-Olgunluk Boyutu ve 10 Öğrenci Profili",
+      "alt_baslik": "\"Köklerden Geleceğe\" vizyonu, beş temel denge, dört felsefi boyut ve Yetkin-Erdemli İnsan profili",
+      "sure_dk": 8,
+      "ozet": "Türkiye Yüzyılı Maarif Modeli (TYMM), bir ayağı millî-manevi köklerde duran, diğer ayağıyla insanlığın geleceğine ufuk açan sistematik ve bütüncül bir eğitim modelidir. 1739 sayılı Millî Eğitim Temel Kanunu ile Türkiye Yeterlilikler Çerçevesi'ni (TYÇ) esas alan model; aklıselim, kalbiselim ve zevkiselim nesiller yetiştirerek medeniyet kurucusu ve geliştiricisi \"Yetkin ve Erdemli İnsan\" profiline ulaşmayı hedefler.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Temel Yaklaşım, Üç Selim ve Beş Temel Denge",
+          "icerik": "TYMM, eğitimi herkesin hayat boyu erişebileceği temel bir hak ve toplumsal bir ödev olarak tanımlar. Aklıselim (dengeli zihin), kalbiselim (temiz vicdan) ve zevkiselim (estetik duyarlılık) nesiller için beş temel denge gözetilir: madde-mana, akıl-duygu, nefis-vicdan, insan-toplum ve zaman-mekân dengesi. Türkçemiz ise tüm programların birleştirici ve bütünleştirici ana unsurudur.",
+          "kodlama": {
+            "kod": "NİZAM",
+            "acilim": "5 Temel Denge: N = Nefis–Vicdan • İ = İnsan–Toplum • Z = Zaman–Mekân • A = Akıl–Duygu • M = Madde–Mana (Üç Selim: Aklıselim, Kalbiselim, Zevkiselim)."
+          }
+        },
+        {
+          "baslik": "Ontolojik Bütünlük (İnsana Bakış: Ruh ve Beden)",
+          "icerik": "İnsanı ruhsal, bedensel, zihinsel ve sosyal yönleriyle bölünmez bir bütün olarak ele alır. Modelde 'ruh' yalnızca duygusal alanı değil, benliği oluşturan entelektüel, ahlaki ve duygusal yetilerin tümünü kapsar. Kişinin kendini yönetmesi akıl ve vicdanın birlikte hareketine bağlıdır; beden sağlığı (beslenme, uyku, egzersiz, bağımlılıktan kaçınma) ve ruh sağlığı (irade, inanç, merhamet, vatanseverlik, sorumluluk) birlikte korunur."
+        },
+        {
+          "baslik": "Epistemolojik Bütünlük (Bilgiye Bakış: Bilgi ve Bilgelik)",
+          "icerik": "Öğrencinin nasıl düşündüğü, bilgiye nasıl eriştiği ve bilgiyi gerçek yaşam problemlerini çözme ile ahlaki karar almada nasıl kullandığıyla ilgilenir. Bilgi yalnızca sınav için ezberlenen yığınlar değildir; bilgi ile erdem birleştiğinde olgun insanın temel özelliği olan 'bilgelik' ortaya çıkar.",
+          "kodlama": {
+            "kod": "Bilgi + Erdem = Bilgelik",
+            "acilim": "Epistemolojik Bütünlükte bilgi yalnızca sınav ezberi değildir; bilgi ahlaki karar ve erdemle birleştiğinde olgun insanın temel özelliği olan bilgelik doğar."
+          }
+        },
+        {
+          "baslik": "Zamansal Bütünlük ve Aksiyolojik Olgunluk",
+          "icerik": "Zamansal bütünlük, eğitim sürecine bakıştır; geçmiş, bugün ve geleceği birleştiren, toplumun tarihsel ve kültürel mirasıyla bağ kuran sürekliliği ifade eder. Aksiyolojik olgunluk ise değerlere bakıştır; ahlaki bilinç ile estetik bakış açısının olgunlaşmasını kapsar ve Erdem-Değer-Eylem Çerçevesi'nin felsefi temelini oluşturur.",
+          "kodlama": {
+            "kod": "O Evde Zaman Altın",
+            "acilim": "4 Felsefi Boyut: O = Ontolojik (Ruh-Beden) • E = Epistemolojik (Bilgi-Bilgelik) • Z = Zamansal (Geçmiş-Bugün-Gelecek) • A = Aksiyolojik (Ahlak ve Estetik Değerler)."
+          }
+        },
+        {
+          "baslik": "Öğrenci Profili: Yetkin ve Erdemli İnsan (10 Özellik)",
+          "icerik": "Yetkinlik (gerekli bilgi ve beceri donanımı) ile erdem (ahlaki ve ruhsal olgunluk) birbirini tamamlar. Bu iki merkez etrafında 10 öğrenci profili özelliği tanımlanmıştır: Ahlaklı, Bilge, Cesaretli, Estetik, İradeli, Merhametli, Sağlıklı, Sorgulayıcı, Üretken ve Vatansever.",
+          "kodlama": {
+            "kod": "Bilge Ana, Cesur Evladına İyi Masal Söyler; Sağlam Ülke Var",
+            "acilim": "10 Öğrenci Profili: Bilge • Ahlaklı • Cesaretli • Estetik • İradeli • Merhametli • Sorgulayıcı • Sağlıklı • Üretken • Vatansever."
+          }
+        }
+      ],
+      "sinav_tuzagi": "EKYS'de dört boyutun felsefi karşılıkları sıklıkla yer değiştirilerek sorulur: İnsana bakış (ruh-beden, akıl-vicdan) 'Ontolojik Bütünlük' iken, değerlere bakış (ahlaki bilinç + estetik duyarlılık) 'Aksiyolojik Olgunluk'tur. Ayrıca 'Sağlıklı' profili yalnızca fiziksel sağlığı değil manevi sağlığı korumayı da kapsar; 'öfkesini kontrol eden' göstergesi hem İradeli hem Cesaretli profilinde ortak yer alır. Beş temel denge listesinde 'birey-ekonomi' gibi piyasa kavramları kesinlikle yoktur!",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Sadece Deneme Netine Odaklanan Okuldan Bütüncül Okula Geçiş",
+        "senaryo": "Bir ortaokul müdürü, yıl başı öğretmenler kurulunda yalnızca LGS puan ortalamasını hedefleyen tek boyutlu plan yerine yeni bir çerçeve sunar: Öğrencilerin uyku ve beslenme alışkanlıkları ile manevi iyilik hâlleri (Ontolojik Bütünlük), fen-sosyal projelerinde bilgiyi ahlaki kararlarla birleştirmeleri (Epistemolojik Bütünlük), şehrin tarihî mirasını tanımaları (Zamansal Bütünlük) ve okul koridorlarında sanat-nezaket kültürü geliştirmeleri (Aksiyolojik Olgunluk) birlikte planlanır. Böylece okul, yalnızca test çözen değil 'Yetkin ve Erdemli İnsan' yetiştiren bir ekosisteme dönüşür."
+      },
+      "hafiza_sifresi": {
+        "kod": "O Evde Zaman Altın",
+        "acilim": "4 Felsefi Boyut: O = Ontolojik Bütünlük (İnsan / Ruh-Beden) • E = Epistemolojik Bütünlük (Bilgi + Erdem = Bilgelik) • Z = Zamansal Bütünlük (Geçmiş-Bugün-Gelecek) • A = Aksiyolojik Olgunluk (Ahlak ve Estetik Değerler). 5 Denge (NİZAM): Nefis-Vicdan, İnsan-Toplum, Zaman-Mekân, Akıl-Duygu, Madde-Mana.",
+        "sembol": "🌳"
+      },
+      "basit_anlatim": {
+        "ozet": "TYMM'yi büyük bir çınar ağacı gibi düşün: Kökleri geçmişte (millî-manevi değerler), gövdesi sağlam ruh-beden dengesinde, dalları bilgelik ve estetikte, meyvesi ise hem bilgili (yetkin) hem iyi karakterli (erdemli) insandır.",
+        "adimlar": [
+          "1. Adım — Neden 'Yetkin ve Erdemli'?: Çok zeki ama merhametsiz biri eksik; çok iyi niyetli ama bilgisiz biri de eksiktir. TYMM akıl ile vicdanı aynı anda büyütür.",
+          "2. Adım — 4 Boyutu Kolayca Ayır: 'Varlık/ruh-beden' görürsen Ontolojik; 'bilgi+erdem=bilgelik' görürsen Epistemolojik; 'geçmiş-gelecek/tarih' görürsen Zamansal; 'ahlak+estetik/değer' görürsen Aksiyolojik de.",
+          "3. Adım — 5 Dengeyi Zihninde Tartı Gibi Tut: Madde-mana, akıl-duygu, nefis-vicdan, insan-toplum, zaman-mekân. Aşırılık değil, orta yol ve denge esastır.",
+          "4. Adım — 10 Profili Kontrol Et: BACEİM SÜV şifresindeki 10 özellik, öğrencinin hem sınıf içindeki hem hayattaki karakter pusulasıdır."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "Türkiye Yüzyılı Maarif Modeli'nde öğrencinin ahlaki değerleri anlaması, estetik duyarlılık geliştirmesi ve Erdem-Değer-Eylem Çerçevesi'nin dayanağını oluşturan boyut aşağıdakilerden hangisidir?",
+        "secenekler": [
+          "Ontolojik Bütünlük",
+          "Aksiyolojik Olgunluk",
+          "Epistemolojik Bütünlük",
+          "Zamansal Bütünlük"
+        ],
+        "dogru_index": 1,
+        "aciklama": "Aksiyolojik olgunluk, modelin değerlere bakış boyutudur; ahlaki bilinç ile estetik duyarlılığın olgunlaşmasını kapsar ve Erdem-Değer-Eylem Çerçevesi'ne zemin oluşturur. Ontolojik bütünlük ruh-beden bütünlüğünü, epistemolojik bütünlük bilgi-bilgelik ilişkisini, zamansal bütünlük ise geçmiş-gelecek sürekliliğini ifade eder."
+      }
+    },
+    {
+      "id": "konu-tymm-02",
+      "ders_id": "tymm",
+      "unit_id": "modul-2",
+      "baslik": "Erdem-Değer-Eylem Çerçevesi (3 Çatı Değer + 17 Değer Alanı Şifreli Kodlama)",
+      "alt_baslik": "Ahlaki pusula olarak millî ve manevi değerler, eylemden erdeme uzanan yapı ve 20 değerin tam haritası",
+      "sure_dk": 8,
+      "ozet": "Erdem-Değer-Eylem Çerçevesi, Türkiye Yüzyılı Maarif Modeli'nin ahlaki merkezidir ve üç programlar arası bileşenden biridir. Model; öğrencileri gözlenebilir eylemlerden değerlere, değerlerden erdemli insana ve nihayetinde 'Huzurlu Aile ve Toplum' ile 'Yaşanabilir Çevrede Huzurlu İnsan' hedefine ulaştırmak üzere 3 çatı değer ve 3 yaşam alanına dağılmış 17 değerden oluşan toplam 20 değerlik bir sistem kurar.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Eylem → Değer → Erdem Zinciri ve Nihai Hedef",
+          "icerik": "Eylem, değerlerin yaşamdaki somut ve gözlenebilir yansımasıdır; Değer, duygu, düşünce ve davranışları biçimlendiren ahlaki pusuladır; Erdem ise eğitim-öğretimle kazandırılması hedeflenen güçlü kişilik özellikleridir. Nihai hedef: 'Huzurlu Aile ve Toplum' ile 'Yaşanabilir Çevrede Huzurlu İnsan'dır.",
+          "kodlama": {
+            "kod": "Eylem → Değer → Erdem",
+            "acilim": "Somut davranış (Eylem) ahlaki ölçütü (Değer) oluşturur; değerler kişilikleştiğinde Erdem doğar → Nihai hedef: Huzurlu Aile ve Toplum + Yaşanabilir Çevrede Huzurlu İnsan."
+          }
+        },
+        {
+          "baslik": "3 Çatı Değer (Kesişim Merkezi: Adalet, Saygı, Sorumluluk)",
+          "icerik": "Erdem-Değer-Eylem Çerçevesi, diğer tüm değerlerle yoğun kesişim noktalarına sahip üç çatı değer etrafında kümelenir: Adalet, Saygı ve Sorumluluk. Bu üç değer, kişisel hayattan toplumsal ve fiziksel çevreye kadar tüm alanların ortak taşıyıcı kolonudur.",
+          "kodlama": {
+            "kod": "Saygı + Sorumluluk + Adalet = Çatı",
+            "acilim": "Tüm değer alanlarının ortak taşıyıcı kolonu olan 3 Çatı Değer: Adalet, Saygı ve Sorumluluk."
+          }
+        },
+        {
+          "baslik": "Huzurlu Aile ve Toplum — Aile ve Sosyal Çevre Alanı (7 Değer)",
+          "icerik": "İnsanın ailesi, yakın çevresi, milleti ve toplumla kurduğu nitelikli ilişkileri kapsayan 7 değer: Aile Bütünlüğü, Dostluk, Dürüstlük, Özgürlük, Sevgi, Vatanseverlik ve Yardımseverlik.",
+          "kodlama": {
+            "kod": "Ailemizde Dostça, Dürüstçe Özgür Sevgi; Vatanımıza Yardım",
+            "acilim": "7 Aile ve Sosyal Çevre Değeri: Aile Bütünlüğü • Dostluk • Dürüstlük • Özgürlük • Sevgi • Vatanseverlik • Yardımseverlik."
+          }
+        },
+        {
+          "baslik": "Huzurlu İnsan — Kişisel Hayat Alanı (6 Değer)",
+          "icerik": "Bireyin kendi iç dengesini, öz disiplinini ve şahsiyet tekâmülünü besleyen 6 değer: Çalışkanlık, Mahremiyet, Mütevazılık, Sabır, Sağlıklı Yaşam ve Tasarruf.",
+          "kodlama": {
+            "kod": "Çalışan Mütevazı, Mahremiyetle Sabreder; Sağlıklı Tasarruf",
+            "acilim": "6 Kişisel Hayat Değeri: Çalışkanlık • Mütevazılık • Mahremiyet • Sabır • Sağlıklı Yaşam • Tasarruf."
+          }
+        },
+        {
+          "baslik": "Yaşanabilir Çevre — Fiziksel Çevre Alanı (4 Değer) ve İşleyiş",
+          "icerik": "İnsanın doğa, canlılar ve fiziksel mekânla kurduğu bağı düzenleyen 4 değer: Duyarlılık, Estetik, Merhamet ve Temizlik. Değerler ayrı bir ders ya da katı hiyerarşi hâlinde değil; millî-manevi köklere dayanıp evrensel boyutu koruyarak tüm derslerde yaşantı temelli, yatay-dikey bütünlük içinde işlenir.",
+          "kodlama": {
+            "kod": "DEMET (Doğa Demeti)",
+            "acilim": "4 Fiziksel Çevre Değeri: D = Duyarlılık • E = Estetik • M = Merhamet • T = Temizlik (Merhamet sosyal değil, fiziksel çevre değeridir!)."
+          }
+        }
+      ],
+      "sinav_tuzagi": "EKYS'de adayların en çok düştüğü iki değer tuzağı vardır: (1) 'Merhamet' değeri sezgisel olarak Aile ve Sosyal Çevre alanında sanılır, oysa 2025 TYMM Ortak Metni'nde kesinlikle 'Yaşanabilir Çevre (Fiziksel Çevre)' alanındaki 4 değerden biridir! (2) 'Tasarruf' değeri çevreyle ilişkilendirilip Fiziksel Çevre'ye yerleştirilmek istenir, ancak Ortak Metin'de 'Huzurlu İnsan (Kişisel Hayat)' alanındadır. Ayrıca 'Sorumluluk' hem 3 Çatı Değerden biri hem de E2 Sosyal Eğilimler (E2.2) içinde yer alan çift rol üstlenen bir kavramdır.",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Okul Bahçesinde Eylemden Erdeme Dönüşen Bir Hafta",
+        "senaryo": "Bir ilkokulda müdür yardımcısı, 'Değerler Haftası'nda yalnızca pano asmak yerine somut eylemler planlar: Öğrenciler bahçedeki kuşlar ve sokak kedileri için suluk yapıp çevreyi güzelleştirir (Merhamet, Duyarlılık, Estetik, Temizlik → Yaşanabilir Çevre); sınıf elektrik ve kâğıt tüketimini takip edip harçlık kumbarası oluşturur (Tasarruf, Çalışkanlık → Huzurlu İnsan); nöbetçi gruplar oyun kurallarında kimseyi dışlamadan adil paylaşım yapar (Dostluk, Yardımseverlik ve Çatı Değer: Adalet). Böylece değer ezberlenmez, eylemle görünür hâle gelir."
+      },
+      "hafiza_sifresi": {
+        "kod": "ÇATI & DEMET",
+        "acilim": "3 Çatı Değer (ÇATI): Adalet, Saygı, Sorumluluk • 4 Fiziksel Çevre Değeri (DEMET — doğa demeti): Duyarlılık, Estetik, Merhamet, Temizlik • 6 Kişisel Hayat (Huzurlu İnsan): Çalışkanlık, Mahremiyet, Mütevazılık, Sabır, Sağlıklı Yaşam, Tasarruf • 7 Sosyal Çevre (Huzurlu Aile ve Toplum): Aile Bütünlüğü, Dostluk, Dürüstlük, Özgürlük, Sevgi, Vatanseverlik, Yardımseverlik.",
+        "sembol": "🧭"
+      },
+      "basit_anlatim": {
+        "ozet": "Erdem-Değer-Eylem Çerçevesi'ni üç kolonlu bir çatı ve altındaki üç oda gibi düşün: Tepede 3 Çatı Değer (Adalet, Saygı, Sorumluluk) tüm binayı tutar; altında 'Kendin (6)', 'Ailen-Toplumun (7)' ve 'Çevren (4)' odaları vardır.",
+        "adimlar": [
+          "1. Adım — Sırayı Doğru Kur: Önce davranış (Eylem) yapılır → Bu davranışlar birikince ölçüt (Değer) olur → Değerler karakterleşince güçlü şahsiyet (Erdem) doğar.",
+          "2. Adım — Önce 3 Çatıyı ve 4 Çevreyi Ezberle: ASaS (Adalet, Saygı, Sorumluluk) çatıdır. DEMET (Duyarlılık, Estetik, Merhamet, Temizlik) Yaşanabilir Çevre'dir.",
+          "3. Adım — Kişisel Hayatı (6 Değer) Ayır: İnsanın tek başına odasında bile uygulayabileceği değerler (Çalışkanlık, Mahremiyet, Mütevazılık, Sabır, Sağlıklı Yaşam, Tasarruf) 'Huzurlu İnsan' alanındadır.",
+          "4. Adım — Geriye Kalan 7 Değer Sosyal Bağdır: Aile, dost, vatan, sevgi, dürüstlük, özgürlük, yardımseverlik başkalarıyla yaşanır → 'Huzurlu Aile ve Toplum'."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "Türkiye Yüzyılı Maarif Modeli Erdem-Değer-Eylem Çerçevesi'ne göre aşağıdakilerden hangisi 'Yaşanabilir Çevre (Fiziksel Çevre)' alanında yer alan değerlerden biridir?",
+        "secenekler": [
+          "Tasarruf",
+          "Yardımseverlik",
+          "Merhamet",
+          "Sorumluluk"
+        ],
+        "dogru_index": 2,
+        "aciklama": "Yaşanabilir Çevre (Fiziksel Çevre) alanındaki 4 değer Duyarlılık, Estetik, Merhamet ve Temizlik'tir (DEMET). Tasarruf 'Huzurlu İnsan (Kişisel Hayat)', Yardımseverlik 'Huzurlu Aile ve Toplum', Sorumluluk ise 3 Çatı Değer (Adalet, Saygı, Sorumluluk) arasında yer alır."
+      }
+    },
+    {
+      "id": "konu-tymm-03",
+      "ders_id": "tymm",
+      "unit_id": "modul-3",
+      "baslik": "Beceriler Çerçevesi (KB1–KB3, 21 Eğilim, SDB1–SDB3 ve 9 Sistem Okuryazarlığı)",
+      "alt_baslik": "Kavramsal ve alan becerileri, eğilimlerin tetikleyici rolü, özgün SDB yapısı ve 3 düzeyli sistem okuryazarlığı",
+      "sure_dk": 10,
+      "ozet": "Beceriler Çerçevesi; soyut zihinsel süreçleri görünür ve ölçülebilir eylemlere dönüştürmek amacıyla Kavramsal Beceriler, Fiziksel Beceriler, 10 disipline ait Alan Becerileri, 21 Eğilim, Sosyal-Duygusal Öğrenme Becerileri (SDB) ve Sistem Okuryazarlığı bileşenlerini örgüsel (ilişkisel ve döngüsel) bir yapıda bütünleştirir.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Kavramsal Beceriler (KB1–KB3) ve Fiziksel Beceriler",
+          "icerik": "KB1 Temel Beceriler, karmaşık süreç gerektirmeyen doğrudan gözlenebilir eylemlerdir (saymak, okumak, seçmek, ölçmek vb. — çıktı yazımında süreç bileşeni eklenmez). KB2 Bütünleşik Beceriler, 20 adet süreç modelli beceridir (gözlemleme, çözümleme, sınıflandırma, özetleme, sentezleme, muhakeme, değerlendirme vb.). KB3 Üst Düzey Düşünme Becerileri ise en az iki bütünleşik beceri içeren tam 3 beceridir: Karar Verme, Problem Çözme ve Eleştirel Düşünme. Aralarında katı 'önce-sonra' hiyerarşisi yoktur; fiziksel becerilerle birlikte bütüncül işlerler.",
+          "kodlama": {
+            "kod": "KEP (Mezuniyet Kepi = KB3)",
+            "acilim": "Yalnızca 3 Üst Düzey Düşünme Becerisi (KB3) vardır: K = Karar Verme • E = Eleştirel Düşünme • P = Problem Çözme (Sentezleme, değerlendirme ve muhakeme KB2 Bütünleşik Beceri'dir)."
+          }
+        },
+        {
+          "baslik": "10 Alan Becerisi ve Öğrenme Çıktısı Formülü",
+          "icerik": "TYMM'de 10 alan becerisi tanımlanmıştır: Türkçe (4), Matematik (5), Fen Bilimleri (13), Sosyal Bilimler (17), Sanat (13), Beden Eğitimi-Oyun-Spor (10), Bilişim Teknolojileri ve Yazılım (6), Tasarım (4), Din Eğitimi ve Öğretimi (8), Yabancı Dil (Alımlayıcı, Üretici ve Destekleyici). Öğrenme çıktıları, 'Bilgi Kümesi + Alan/Kavramsal Beceri' birleşimiyle oluşur ve süreç bileşenlerine keyfî ekleme-çıkarma yapılmaz."
+        },
+        {
+          "baslik": "21 Eğilim (6 Benlik + 5 Sosyal + 10 Entelektüel)",
+          "icerik": "Eğilimler; becerilerin eyleme dönüşmesini tetikler, niteliğini zenginleştirir ve değerleri besler. E1 Benlik Eğilimleri (6): Merak, Bağımsızlık, Azim ve Kararlılık, Kendine İnanma (Öz Yeterlilik), Kendine Güvenme (Öz Güven), Seçicilik. E2 Sosyal Eğilimler (5): Empati, Sorumluluk, Girişkenlik, Güven, Oyunseverlik. E3 Entelektüel Eğilimler (10): Muhakeme, Odaklanma, Yaratıcılık, Gerçeği Arama, Açık Fikirlilik, Analitiklik, Sistematiklik, Soru Sorma, Şüphe Duyma, Eleştirel Bakma.",
+          "kodlama": {
+            "kod": "6 Benlik + 5 Sosyal + 10 Entelektüel = 21 Kıvılcım",
+            "acilim": "Eğilimler beceriyi eyleme geçiren kıvılcımdır: E1 Benlik (6: Merak ve Seçicilik dâhil) • E2 Sosyal (5: Empati, Sorumluluk, Girişkenlik, Güven, Oyunseverlik) • E3 Entelektüel (10)."
+          }
+        },
+        {
+          "baslik": "Sosyal-Duygusal Öğrenme Becerileri (SDB1–SDB3 — 9 Beceri)",
+          "icerik": "Ayrı bir ders olmayıp tüm kademelerde sarmal işleyen 3×3'lük yapıdır. SDB1 Benlik Becerileri: Kendini tanıma (öz farkındalık), kendini düzenleme (öz düzenleme), kendine uyarlama (öz yansıtma). SDB2 Sosyal Yaşam Becerileri: İletişim, iş birliği, sosyal farkındalık. SDB3 Ortak/Birleşik Beceriler (TYMM'nin özgün kesişim seti): Uyum, esneklik ve sorumlu karar verme.",
+          "kodlama": {
+            "kod": "Uyumlu ve Esnek Ol, Sorumlu Karar Ver",
+            "acilim": "TYMM'nin özgün kesişim seti olan SDB3 (Ortak/Birleşik Beceriler): Uyum • Esneklik • Sorumlu Karar Verme (SDB1: 3 Benlik, SDB2: 3 Sosyal Yaşam = 3×3 toplam 9 beceri)."
+          }
+        },
+        {
+          "baslik": "Sistem Düşüncesi ve 9 Okuryazarlık (3 Sarmal Düzey)",
+          "icerik": "Modelde sistem düşüncesiyle bütünleşmiş 9 okuryazarlık (OB1–OB9) bulunur: Bilgi, Dijital, Finansal, Görsel, Kültür, Vatandaşlık, Veri, Sürdürülebilirlik ve Sanat Okuryazarlığı. Okuryazarlıklar üç sarmal düzeyde gelişir: Farkındalık → İşlevsellik → Eylemsellik. Süreç bazen eylemselliğe geçmeden işlevsellikte kalıp daha geniş bir farkındalığa dönüşebilir.",
+          "kodlama": {
+            "kod": "Fark Et → İşlet → Eyleme Geç",
+            "acilim": "9 Sistem Okuryazarlığının 3 sarmal gelişim düzeyi: Farkındalık (tanı) → İşlevsellik (ilişkilendirip kullan) → Eylemsellik (yaşama aktar)."
+          }
+        }
+      ],
+      "sinav_tuzagi": "Bu modülde ÖSYM'nin kurduğu üç klasik tuzak vardır: (1) KB3 Üst Düzey Düşünme Becerileri YALNIZCA 3 tanedir (Karar Verme, Problem Çözme, Eleştirel Düşünme); 'Sentezleme', 'Değerlendirme' ve 'Muhakeme' Bloom'dan alışkanlıkla üst düzey sanılsa da TYMM'de KB2 Bütünleşik Beceri'dir! (2) 'Merak' ve 'Seçicilik' zihinsel sanılıp E3 Entelektüel'e konulur, oysa ikisi de E1 Benlik Eğilimi'dir! (3) SDB3 Ortak/Birleşik Beceriler (Uyum, Esneklik, Sorumlu Karar Verme) TYMM'nin özgün kavramsallaştırmasıdır; 'Empati' ise SDB listesinde değil E2 Sosyal Eğilimler içindedir.",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Okul Kantininde İsrafı Azaltan Öğrenci Ekibi",
+        "senaryo": "Bir lisede öğrenciler kantindeki ambalaj atıklarını azaltmak için gözlem yapar, verileri sınıflandırır (KB2) ve uygulanabilir bir çözüm tasarlar (KB3: Problem Çözme). Projeyi başlatan kıvılcım öğrencilerin merakı (E1) ve soru sorma eğilimidir (E3). Ekip içinde fikir ayrılığı çıktığında grup üyeleri iletişim (SDB2), esneklik ve sorumlu karar verme (SDB3) becerileriyle uzlaşır; nihayetinde geri dönüşüm sistemini kurarak Sürdürülebilirlik Okuryazarlığı'nda Farkındalık → İşlevsellik → Eylemsellik döngüsünü tamamlar."
+      },
+      "hafiza_sifresi": {
+        "kod": "KEP • Fark Et, İşlet, Eyleme Geç",
+        "acilim": "3 Üst Düzey Beceri (KEP — mezuniyet kepi): Karar Verme, Eleştirel Düşünme, Problem Çözme • 3 Okuryazarlık Düzeyi (Fark Et → İşlet → Eyleme Geç): Farkındalık → İşlevsellik → Eylemsellik • 3 Ortak SDB: Uyum, Esneklik, Sorumlu Karar Verme • 21 Eğilim: 6 Benlik + 5 Sosyal + 10 Entelektüel.",
+        "sembol": "⚙️"
+      },
+      "basit_anlatim": {
+        "ozet": "Beceriler Çerçevesi'ni modern bir otomobil gibi düşün: Beceriler (KB ve Alan) motor ve direksiyondur; Eğilimler kontağı çeviren kıvılcımdır; SDB sürücünün soğukkanlılığı ve trafik uyumu, Sistem Okuryazarlığı ise yol haritasını okuyup doğru hamleyi yapmasıdır.",
+        "adimlar": [
+          "1. Adım — KB1, KB2, KB3 Farkını Netleştir: Tek hamlede yapılan basit eylem = KB1; adım adım zihinsel işlem (20 beceri) = KB2; sadece KaPE (Karar verme, Problem çözme, Eleştirel düşünme) = KB3.",
+          "2. Adım — Eğilim Nedir?: Bir beceriyi bilmek yetmez, onu kullanma isteği gerekir. İşte beceriyi harekete geçiren o içsel kıvılcım 'Eğilim'dir (6+5+10=21).",
+          "3. Adım — SDB'yi 3×3 Kutu Olarak Gör: Kendinle ilgili 3 beceri (SDB1), toplumla ilgili 3 beceri (SDB2) ve ikisinin kesişimindeki özgün 3 beceri (SDB3: Uyum, Esneklik, Sorumlu Karar Verme).",
+          "4. Adım — 9 Okuryazarlığın Merdiveni: Önce tanır/fark edersin (Farkındalık), sonra ilişkileri çözer kullanırsın (İşlevsellik), en sonunda hayatında uygularsın (Eylemsellik)."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "Türkiye Yüzyılı Maarif Modeli Kavramsal Beceriler sınıflamasına göre aşağıdakilerden hangisi Üst Düzey Düşünme Becerileri (KB3) arasında yer **almaz**?",
+        "secenekler": [
+          "Sentezleme",
+          "Karar verme",
+          "Problem çözme",
+          "Eleştirel düşünme"
+        ],
+        "dogru_index": 0,
+        "aciklama": "TYMM'de Üst Düzey Düşünme Becerileri (KB3) yalnızca üç tanedir: Karar verme, Problem çözme ve Eleştirel düşünme (KaPE). Sentezleme ise 20 adet Bütünleşik Beceri (KB2) içinde tanımlanmıştır."
+      }
+    },
+    {
+      "id": "konu-tymm-04",
+      "ders_id": "tymm",
+      "unit_id": "modul-4",
+      "baslik": "Öğrenme-Öğretme Yaşantıları, 5 Yaklaşım, Bilgi Kümeleri, Program Dışı & KGRP",
+      "alt_baslik": "İçerik çerçevesinin 4 bilgi kümesi, 4 aşamalı yaşantı akışı, 5 temel yaklaşım, KGRP, öğretmen yansıtmaları ve program yapıları",
+      "sure_dk": 9,
+      "ozet": "TYMM'de öğrenme-öğretme süreci; sağlam bilgi kümelerini öğrenci merkezli ve yaparak-yaşayarak öğrenmeye dayalı aktif yaşantılarla buluşturur. Sınıf içi dört aşamalı akış, beş temel öğrenme yaklaşımı, beş öğrenme ortamı türü, program dışı etkinlikler, Kapsamlı Gelişimsel Rehberlik Programı (KGRP) ve öğretmen yansıtmaları bu bütüncül ekosistemi tamamlar.",
+      "kilit_maddeler": [
+        {
+          "baslik": "İçerik Çerçevesi ve 4 Bilgi Kümesi",
+          "icerik": "İçerik çerçevesi bir bilgi kataloğu değil, dayanıklı ve geçerli bilgidir; yatay (konular arası) ve dikey (sınıf düzeyine göre derinlik) boyutta, doğrusal sıra yerine ön koşul ilişkisiyle örülür. Dört bilgi kümesi vardır: Disipline Özgü Bilgi (anahtar kavram, ilke, sembol), Disiplinler Arası Bilgi (farklı disiplinlere transfer), Epistemik Bilgi (alan uzmanlarının nasıl düşündüğü ve çalıştığı) ve İşlemsel Bilgi ('nasıl yapılır?' adımları).",
+          "kodlama": {
+            "kod": "Doğru Ders, Etkili İşlem",
+            "acilim": "4 Bilgi Kümesi: Doğru = Disipline Özgü (kavram/ilke/sembol) • Ders = Disiplinler Arası (transfer) • Etkili = Epistemik (uzman nasıl düşünür?) • İşlem = İşlemsel (nasıl yapılır adımları)."
+          }
+        },
+        {
+          "baslik": "Öğrenme-Öğretme Yaşantılarının 4 Aşaması ve Ortamları",
+          "icerik": "Ünite/tema akışı dört yapısal adımdan oluşur: (1) Temel Kabuller (önceden bilindiği varsayılan ön öğrenmeler), (2) Ön Değerlendirme Süreci (mevcut düzey, ilgi, zihinsel-sosyal hazırlık ve hedef belirleme), (3) Köprü Kurma (ön bilgi ile yeni bilgi ve günlük yaşam arasında metafor ve somut örneklerle bağ kurma), (4) Öğrenme-Öğretme Uygulamaları (aktif yöntemler, örgütsel düzenleyiciler, 5 ortam türü: geleneksel fiziksel, çevrim içi, sosyal, açık alan/sınıf dışı, VR/AR).",
+          "kodlama": {
+            "kod": "Temeli Önce Köprüyle Uygula",
+            "acilim": "Sınıf İçi 4 Yaşantı Akışı: Temel Kabuller → Ön Değerlendirme → Köprü Kurma (ön bilgi + günlük yaşam bağı) → Öğrenme-Öğretme Uygulamaları."
+          }
+        },
+        {
+          "baslik": "5 Temel Öğrenme Yaklaşımı",
+          "icerik": "Hepsi öğrenci özerkliğini ve öğretmenin rehber rolünü esas alır: Yaşantı Temelli Öğrenme (deneyimlerin kavramsallaştırılıp dönüştürüldüğü döngüsel süreç), Bağlam Temelli Öğrenme (gerçek yaşam senaryoları/örnek olaylar), Proje Temelli Öğrenme (ön bilgileri sentezleyip bilimsel basamaklarla ürün oluşturma), Sorgulamaya Dayalı Öğrenme (bir soruyla başlayıp araştırma-değerlendirme-sunum döngüsü) ve İş Birlikli Öğrenme (küçük takımlarda ortak amaçla karşılıklı öğrenme).",
+          "kodlama": {
+            "kod": "Yaşam Bağlamında Proje Sor, İş Birliği Yap",
+            "acilim": "5 Temel Öğrenme Yaklaşımı: Yaşantı Temelli • Bağlam Temelli • Proje Temelli • Sorgulamaya Dayalı • İş Birlikli Öğrenme."
+          }
+        },
+        {
+          "baslik": "Program Dışı Etkinlikler ve KGRP",
+          "icerik": "Program dışı etkinlikler eğitimi okul sınırlarının ötesine taşır; bireysel, zihinsel, sosyal-duygusal, fiziksel ve ahlaki gelişimi destekler ve 2 boyutta ele alınır: Sosyal Sorumluluk Programı (topluma hizmet, sosyal girişimcilik, çevre/afet projeleri) ve Hayat Boyu Öğrenme (içsel motivasyonla sürekli öğrenme; öğrenen birey → öğrenen toplum → bilgi toplumu). Kapsamlı Gelişimsel Rehberlik Programı (KGRP) ise hem programlı hem program dışı etkinliklerde yer alır; 10 öğrenci profilini esas alarak önleyici (bağımlılık, şiddet, zorbalık), problem çözücü ve sosyal-duygusal/eğitsel/mesleki geliştirici rehberlik sunar."
+        },
+        {
+          "baslik": "Öğretmen Yansıtmaları ve 3 Öğretim Programı Yapısı",
+          "icerik": "Öğretmen Yansıtmaları; öğretmenin hem kendi uygulamasını hem programı geliştirmesi için öz değerlendirme, anekdot kayıtları, zümre/ŞÖK raporları, mikro öğretim ve paydaş dönütleriyle yapılır. Modelde 3 program yapısı vardır: Süreç Detaylı (uygulama birliğinin kritik olduğu dersler), Esnek Tasarıma Dayalı (yaşantı ve ölçmede öğretmene hareket alanı tanıyan ancak eğilim ve programlar arası bileşenlerin zorunlu olduğu yapı) ve Çerçeve Öğretim Programları (mesleki-teknik eğitimde sektör iş birliği ve ders bilgi formları).",
+          "kodlama": {
+            "kod": "SEÇ (3 Program Yapısı)",
+            "acilim": "3 Öğretim Programı Yapısı: S = Süreç Detaylı • E = Esnek Tasarıma Dayalı • Ç = Çerçeve Öğretim Programları (mesleki-teknik eğitim)."
+          }
+        }
+      ],
+      "sinav_tuzagi": "ÖSYM bu modülde üç ince ayrımı yoklar: (1) 'Bir bilim insanının veya tarihçinin nasıl düşündüğünü ve kanıt ürettiğini bilmek' İşlemsel değil, EPİSTEMİK BİLGİ'dir; 'işlem basamaklarını sırayla uygulamak' ise İşlemsel Bilgi'dir. (2) KGRP (RPD hizmetleri) yalnızca program dışı etkinliklerde değil, HEM programlı HEM program dışı etkinlikler kapsamında yürütülür. (3) Esnek Tasarıma Dayalı öğretim programında öğretmen öğrenme yaşantılarını özgürce kurgulayabilir ama eğilimleri ve programlar arası bileşenleri dikkate almak ZORUNDADIR.",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Bir Ders Ünitesinin Sınıf İçinden Toplum Hizmetine Uzanan Yolculuğu",
+        "senaryo": "Sosyal Bilgiler öğretmeni üniteye başlarken öğrencilerin önceki yıl öğrendiklerini kontrol eder (Temel Kabuller ve Ön Değerlendirme), mahalledeki trafik levhalarıyla yeni konu arasında bağ kurar (Köprü Kurma) ve 'Mahallemizde güvenli yaya geçidi nasıl tasarlanır?' sorusuyla sorgulamaya dayalı grup projesi başlatır. Okul rehber öğretmeni KGRP kapsamında sorumluluk ve güvenli davranış çalışması yürütür; öğrenciler projeyi belediyeye sunarak Sosyal Sorumluluk Programı'na dönüştürür. Dönem sonunda zümre raporlarıyla Öğretmen Yansıtması yapılır."
+      },
+      "hafiza_sifresi": {
+        "kod": "Temeli Önce Köprüyle Uygula",
+        "acilim": "4 Yaşantı Akışı: Temel Kabuller → Ön Değerlendirme → Köprü Kurma → Öğrenme-Öğretme Uygulamaları • 5 Yaklaşım: Yaşantı, Bağlam, Proje, Sorgulama, İş Birlikli • 4 Bilgi Kümesi: Disipline Özgü, Disiplinler Arası, Epistemik, İşlemsel • 3 Program Yapısı (SEÇ): Süreç Detaylı, Esnek Tasarım, Çerçeve.",
+        "sembol": "🌉"
+      },
+      "basit_anlatim": {
+        "ozet": "Bu modülü bir köprü inşaatı ve ardından şehre açılan yollar gibi düşün: Önce eski zemini kontrol et (Temel Kabuller + Ön Değerlendirme), yeni konuya köprü at (Köprü Kurma), 5 aktif araçla karşıya geç (5 Yaklaşım) ve okulun dışına, gerçek hayata çık (Program Dışı + KGRP).",
+        "adimlar": [
+          "1. Adım — 4 Bilgi Kümesini Örneklerle Ayır: Konunun temel kavramı = Disipline Özgü; başka dersle bağ = Disiplinler Arası; 'uzman nasıl düşünür?' = Epistemik; 'nasıl yapılır?' = İşlemsel.",
+          "2. Adım — Derse Giriş Sırasını (TÖKU) Unutma: Temel Kabuller (ne bilmesi gerekir?) → Ön Değerlendirme (gerçekten biliyor mu?) → Köprü Kurma (eskiyle yeniyi bağla) → Uygulama.",
+          "3. Adım — Program Dışında 2 Kanat Var: Topluma fayda üretmek = Sosyal Sorumluluk; okul bitse de öğrenmeyi sevmek = Hayat Boyu Öğrenme.",
+          "4. Adım — Rehberlik ve Öz Eleştiri: KGRP, 10 öğrenci profilini koruyan önleyici rehberliktir; Öğretmen Yansıtması ise öğretmenin 'Ben ve program bu derste neyi daha iyi yapabiliriz?' sorusuna kanıtlı cevabıdır."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "Bir öğretmenin, öğrencilerine 'Bir tarihçi arşiv belgelerini nasıl sorgular ve tarihî bir olayı hangi yöntemlerle inşa eder?' sorusu üzerinden alan uzmanlarının düşünme biçimini kavratması aşağıdaki bilgi kümelerinden hangisine örnektir?",
+        "secenekler": [
+          "Disipline özgü bilgi",
+          "Disiplinler arası bilgi",
+          "İşlemsel bilgi",
+          "Epistemik bilgi"
+        ],
+        "dogru_index": 3,
+        "aciklama": "Epistemik bilgi, bir alandaki uzmanların nasıl çalıştığını, nasıl düşündüğünü ve o disiplinde bilginin doğasını kavramayı ifade eder. Disipline özgü bilgi temel kavram-ilke-sembolleri, disiplinler arası bilgi farklı alanlar arası transferi, işlemsel bilgi ise belirli bir işin 'nasıl yapılır?' uygulama adımlarını kapsar."
+      }
+    },
+    {
+      "id": "konu-tymm-05",
+      "ders_id": "tymm",
+      "unit_id": "modul-5",
+      "baslik": "Farklılaştırma, Zenginleştirme, Destekleme (Evrensel Tasarım) ve Okul Temelli Planlama",
+      "alt_baslik": "İçerik-süreç-ürün-ortam uyarlaması, zenginleştirme ilkeleri, Evrensel Tasarım destekleme tablosu ve zümre özerkliği",
+      "sure_dk": 8,
+      "ozet": "TYMM, öğrencileri yarıştıran ve ayrıştıran bir yaklaşım yerine bireysel farklılıklara duyarlı, kapsayıcı bir farklılaştırılmış öğretim anlayışı benimser. İleri düzey öğrenciler için Zenginleştirme, daha fazla zaman ve rehberliğe ihtiyaç duyanlar için Öğrenme İçin Evrensel Tasarım (UDL) temelli Destekleme, yerel esneklik ve öğretmen özerkliği için ise Okul Temelli Planlama (OTP) mekanizmaları tanımlanmıştır.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Farklılaştırılmış Öğretim (Çatı Kavram ve İlkeleri)",
+          "icerik": "Her öğrenciye tek tek ayrı müfredat yazmak değil; hazırbulunuşluk, ilgi ve öğrenme profillerine göre içerik (ne öğretilecek), süreç (nasıl öğretilecek), ürün (öğrenilen nasıl gösterilecek) ve öğrenme ortamı boyutlarında esnek gruplama ve sürekli tanısal değerlendirmeyle çeşitlendirilmiş öğrenme yolları sunmaktır. Temel ilkeleri esneklik, bireysel farklılıklara saygı, değişime açıklık ve her öğrencinin kendi hızında ilerlemesidir.",
+          "kodlama": {
+            "kod": "İçerikle Süreç, Ürünle Ortam",
+            "acilim": "Farklılaştırmanın 4 Boyutu: İçerik (ne öğretilecek), Süreç (nasıl öğretilecek), Ürün (öğrenilen nasıl gösterilecek) ve Öğrenme Ortamı."
+          }
+        },
+        {
+          "baslik": "Zenginleştirme (İleri Düzey Öğrenciler İçin Derinleştirme)",
+          "icerik": "Program bileşenlerine hâkim ve öğrenme potansiyeli yüksek öğrenciler için programın ötesine geçen derinleştirme ve genişletmedir. İçerikte soyutluk, karmaşıklık, çeşitlilik, organizasyon, seçkin kişiler/dehâlar, araştırma yöntemleri ve ekonomiklik; Süreçte üst düzey düşünme, açık uçluluk, keşifçi öğrenme, seçimde özgürlük, kısa anlatım (tekrarlardan kaçınma) ve grup etkileşimi; Üründe gerçek hayat problemleri, gerçek alıcı kitle, profesyonel kriterler, sentez ürün ve dönüşümler esas alınır.",
+          "kodlama": {
+            "kod": "Derinleş, Tekrardan Kaçın, Gerçek Kitleye Sun",
+            "acilim": "Zenginleştirmenin Altın İşaretleri: Soyutluk ve seçkin kişiler (İçerik) • Kısa anlatım ve tekrarlardan kaçınma (Süreç) • Gerçek alıcı kitle ve özgün sentez ürün (Ürün)."
+          }
+        },
+        {
+          "baslik": "Destekleme (Daha Fazla Zaman ve Rehberlik İhtiyacı)",
+          "icerik": "Öğrenme sürecinde daha fazla zaman, tekrar veya rehberliğe ihtiyaç duyan öğrencilerin akranlarına yetişmesini sağlayan kapsayıcı uyarlamalardır. Bu durum öğrencinin yetersiz olduğu anlamına gelmez; derin düşünmede güçlü bir öğrenci de daha fazla zamana ihtiyaç duyabilir. SDB1 (öz farkındalık, öz düzenleme, öz yansıtma) becerilerinin geliştirilmesi, içeriğin adım adım sunulması ve dikkat dağıtıcıların azaltılması esastır."
+        },
+        {
+          "baslik": "Desteklemede Öğrenme İçin Evrensel Tasarım (UDL) İlkeleri",
+          "icerik": "Ortak Metin'de destekleme 4 boyutta UDL ve bireyselleştirme ögeleriyle sunulur: İçerik (sesli kitap, alt yazılı video, küçük parçalara bölme, simge ve görsel ipuçları), Süreç (kendi hızında ilerleme, oyunlaştırma, akran dönütü, basamaklandırılmış talimatlar ve kontrol listeleri, bireyselleştirilmiş öğrenme planı), Ürün (proje/sunum/sözlü seçenekleri, uzatılmış zaman, ilerleme portfolyosu, çoklu ortam geri bildirimi), Ortam (ekran okuyucu/özel klavye gibi erişilebilir teknoloji, sessiz çalışma alanı, yapılandırılmış günlük rutin).",
+          "kodlama": {
+            "kod": "Böl, Görselleştir, Basamakla, Zaman Tanı",
+            "acilim": "Evrensel Tasarım (UDL) Destekleme: İçeriği küçük parçalara böl ve sesli/alt yazılı sun • Süreci kontrol listesiyle basamakla • Üründe çoklu seçenek ve uzatılmış zaman tanı • Ortamda erişilebilir teknoloji ve sessiz alan sağla."
+          }
+        },
+        {
+          "baslik": "Okul Temelli Planlama (OTP — Zümre Özerkliği)",
+          "icerik": "Zümre öğretmenler kurulu tarafından ders kapsamında kararlaştırılan araştırma-gözlem, proje, sosyal etkinlik, yerel çalışma ve okuma etkinlikleri için ayrılan ve süre tablolarında belirtilen esnek süredir. Yıllık planlara dâhil edilir; 1739 sayılı Kanun ve program amaçları doğrultusunda 'ihtiyaç belirleme → planlama → uygulama → etki değerlendirmesi' sistematiğiyle yürütülür ve öğretmenlere özerklik kazandırır.",
+          "kodlama": {
+            "kod": "İhtiyacı Planla, Uygula, Etkisini Ölç",
+            "acilim": "OTP Zümre Döngüsü (Yıllık Plana İşlenir): 1) İhtiyaç belirleme → 2) Planlama → 3) Uygulama → 4) Etki değerlendirmesi."
+          }
+        }
+      ],
+      "sinav_tuzagi": "Üç kritik tuzak doğrudan puan kazandırır: (1) Zenginleştirme sürecindeki 'Öğretim Hızı' ilkesi konuyu tekrar ettirmek değil, tam tersine ANLATIMI KISA TUTMAK VE TEKRARLARDAN KAÇINMAKTIR! (2) Destekleme 'yetersiz öğrenciler için ayrı sınıf/etiketleme' değildir; derin düşünmede güçlü olup yalnızca daha fazla zaman isteyen öğrencileri de kapsar ve UDL (sesli kitap, alt yazılı video, kontrol listesi, ekran okuyucu) ilkeleriyle uygulanır. (3) Okul Temelli Planlama kararını okul müdürü tek başına değil ZÜMRE ÖĞRETMENLER KURULU alır ve mutlaka YILLIK PLANLARA işler.",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Aynı Sınıfta Hem Zenginleştirme Hem Destekleme ve Yerel OTP",
+        "senaryo": "Bir 6. sınıf Fen Bilimleri zümresi, Okul Temelli Planlama (OTP) saatlerini ilçedeki güneş enerjisi santraline saha gözlemi için yıllık plana ekler. Ders işlenirken konuyu hızla kavrayan öğrencilere anlatım kısa tutulup ilçenin enerji tasarrufu için belediyeye (gerçek alıcı kitle) sunulacak özgün bir model tasarlama görevi verilir (Zenginleştirme). Daha fazla zamana ihtiyaç duyan öğrencilere ise alt yazılı kısa videolar, adım adım kontrol listeleri, sessiz çalışma köşesi ve sözlü/görsel sunum seçeneği sunulur (UDL Destekleme)."
+      },
+      "hafiza_sifresi": {
+        "kod": "İçerikle Süreç, Ürünle Ortam",
+        "acilim": "4 Farklılaştırma Boyutu: İçerik, Süreç, Ürün, Ortam • Zenginleştirme: Programın ötesi, kısa anlatım, gerçek alıcı kitle, sentez ürün • Destekleme (UDL): Küçük parça, sesli kitap/alt yazı, kontrol listesi, uzatılmış zaman • OTP: Zümre kararıyla İhtiyaç → Planlama → Uygulama → Etki.",
+        "sembol": "🧩"
+      },
+      "basit_anlatim": {
+        "ozet": "Farklılaştırmayı aynı dağ zirvesine çıkan farklı yürüyüş yolları gibi düşün: Kimse yarışmıyor ve kimse geride bırakılmıyor; hızlı tırmananlar için ek keşif rotaları (Zenginleştirme), daha sakin adımlarla çıkanlar için sağlam basamak ve tırabzanlar (UDL Destekleme) hazırlanıyor.",
+        "adimlar": [
+          "1. Adım — Farklılaştırma Ne Değildir?: 30 öğrenciye 30 ayrı ders planı yazmak değil; İçerik, Süreç, Ürün ve Ortamda akıllı çeşitlilik sunmaktır.",
+          "2. Adım — Zenginleştirme İpuçlarını Yakala: Soruda 'programın ötesi, soyutluk, seçkin kişiler/dehâlar, tekrardan kaçınma, gerçek alıcı kitle, orijinal sentez ürün' geçiyorsa cevap Zenginleştirme'dir.",
+          "3. Adım — Destekleme (UDL) İpuçlarını Yakala: Soruda 'küçük parçalara bölme, sesli kitap/alt yazılı video, basamaklandırılmış kontrol listesi, uzatılmış zaman, ekran okuyucu, günlük rutin' geçiyorsa cevap Destekleme'dir.",
+          "4. Adım — Okul Temelli Planlamayı Ayır: Anahtar kelimeleri 'Zümre öğretmenler kurulu + yerel/bölgesel ihtiyaç + yıllık plan + öğretmen özerkliği'dir."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "Türkiye Yüzyılı Maarif Modeli'nde yer alan 'Okul Temelli Planlama' uygulaması ile ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+        "secenekler": [
+          "Zümre öğretmenler kurulu tarafından ders kapsamında kararlaştırılan yerel çalışma, proje ve okuma gibi faaliyetlere ayrılan süreyi ifade eder.",
+          "Öğretmenlere öğretim programını uyarlama konusunda özerklik ve esneklik kazandırarak programın tamamlayıcısı olarak işlev görür.",
+          "Ayrılan süreler öğretim yılı içinde planlanıp yıllık planlarda ifade edilir ve 1739 sayılı Kanun'un amaçları dikkate alınır.",
+          "Öğretim programlarının genel amaçlarından ve öğrenme çıktılarından bağımsız olarak yalnızca ders dışı kulüp saatlerinde yürütülür."
+        ],
+        "dogru_index": 3,
+        "aciklama": "Okul temelli planlama, öğretim programlarından bağımsız bir ders dışı kulüp çalışması değildir; aksine 1739 sayılı Millî Eğitim Temel Kanunu'nun genel amaçları, öğretim programlarının amaçları ve öğrenme çıktıları dikkate alınarak derslerin süre tablolarında ayrılan zaman içinde zümre kararıyla yıllık planlara işlenir."
+      }
+    },
+    {
+      "id": "konu-tymm-06",
+      "ders_id": "tymm",
+      "unit_id": "modul-6",
+      "baslik": "Öğrenme Kanıtları (Ölçme ve Değerlendirme), Performans Görevleri ve Norm Referanslı Raporlama",
+      "alt_baslik": "Biçimlendirici ve süreç odaklı değerlendirme, çoklu öğrenme kanıtları, sınıf içi performans görevleri, dijital ölçme ve norm referanslı izleme",
+      "sure_dk": 8,
+      "ozet": "TYMM'de ölçme ve değerlendirme 'Öğrenme Kanıtları' başlığı altında öğretimin hem ayrılmaz bir parçası hem de tamamlayıcısı olarak konumlandırılır. Temel amaç yalnızca sonuçtan not üretmek değil; sürekli, geliştirici (biçimlendirici), çok kanıtlı, sınıf içi performans görevlerine ve dijital araçlara dayalı bir izleme sistemiyle öğrenmeyi derinleştirmektir.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Sürekli, Geliştirici (Biçimlendirici) ve Aşamalı Ölçme",
+          "icerik": "Modelde öğretim tasarımının birinci önceliği öğrenme sürecinde derinleşmedir. Ölçme araçları, öğrenme çıktılarının süreç bileşenlerini yoklayacak şekilde aşamalı tasarlanır. Süreç boyunca çift yönlü geri bildirim esastır: Öğretmen öğrenciye yargılayıcı olmayan, motive edici ve gelişim yönünü gösteren dönüt verirken; öğrenciden aldığı dönütlerle de kendi öğretim tasarımını sürekli günceller.",
+          "kodlama": {
+            "kod": "Önce Derinleşme, Çift Yönlü Dönüt",
+            "acilim": "Ölçmede birinci öncelik not değil öğrenmede derinleşmedir; öğretmen öğrenciyi geliştirirken öğrenciden gelen dönütle kendi tasarımını da günceller."
+          }
+        },
+        {
+          "baslik": "Çoklu Öğrenme Kanıtları ve 3 Kullanım Aşaması",
+          "icerik": "Öğrenci performansı tek bir sınavla değil birden fazla ölçme yönteminden elde edilen çoklu kanıtlarla belirlenir: portfolyo, performans görevi, proje, kontrol listesi, gözlem/görüşme formu, rol yapma, sınıf içi tartışma, ölçek, mezun anketi, öz/akran/grup değerlendirmesi ve yansıtma yazıları. Bu kanıtlar öğretimin planlama, tasarım ve uygulama aşamalarının tamamında kullanılır.",
+          "kodlama": {
+            "kod": "Planla → Tasarla → Uygula",
+            "acilim": "Çoklu öğrenme kanıtları (portfolyo, kontrol listesi, gözlem, öz/akran değerlendirme) yalnızca dönem sonunda değil; öğretimin Planlama, Tasarım ve Uygulama aşamalarının tamamında kullanılır."
+          }
+        },
+        {
+          "baslik": "Performans Görevleri (Her Ünitede En Az Bir + Sınıf Ortamı)",
+          "icerik": "Beceriye dayalı çıktıları ölçmek için her ünitede/temada/öğrenme alanında en az bir performans görevinin verilmesi ve uygulanması esastır. Performans görevleri gerçek hayatla ilişkili, bilginin transferine imkân veren, ilgi çekici, bireysel ihtiyaçlara göre esnek ve mümkün olduğunca sınıf ortamında yapılacak şekilde yapılandırılır.",
+          "kodlama": {
+            "kod": "Her Ünitede En Az Bir, Sınıf İçinde!",
+            "acilim": "Performans görevinin iki altın kuralı: 1) Her ünite/tema/öğrenme alanında en az 1 adet verilir • 2) Ev ödevi yerine mümkün olduğunca sınıf ortamında uygulanır."
+          }
+        },
+        {
+          "baslik": "Öz/Akran Değerlendirme ve Dijital Ölçme Teknolojileri",
+          "icerik": "Öz değerlendirmenin gerçekleşmesi için öğretmen, öğrencilerin öğrenme çıktısının amacını ve başarı ölçütlerini kavramasını sağlar. Dijital teknolojiler (çevrim içi platformlar, simülasyon, senaryo oluşturma, eğitsel oyun, interaktif grafikler ve mobil uygulamalar) performansa dayalı değerlendirmeyi zenginleştirir, öz düzenlemeyi güçlendirir ve raporlara erişimi kolaylaştırır."
+        },
+        {
+          "baslik": "Şeffaf Raporlama ve Norm Referanslı Raporlama Sistemi",
+          "icerik": "Raporlar adil, açık, şeffaf ve karmaşık terimlerden uzak olmalı; güçlü-zayıf yönlerle birlikte somut gelişim önerileri sunmalı ve ünite/tema bazlı paylaşılabilmelidir. Norm Referanslı Raporlama Sistemi ise öğrencinin durumunu yalnızca sınıf içinde görme sınırlılığını aşarak hem ülke çapında diğer öğrencilere göre durumunu hem de kişisel olarak yıllara göre gelişimini tüm paydaşlara objektif biçimde sunar.",
+          "kodlama": {
+            "kod": "Hem Ülke Çapı, Hem Yıllık Gelişim",
+            "acilim": "Norm Referanslı Raporlama Sistemi öğrencinin durumunu yalnızca kendi sınıfıyla sınırlı görmez; hem ülke çapındaki konumunu hem de yıllara göre kişisel gelişimini objektif sunar."
+          }
+        }
+      ],
+      "sinav_tuzagi": "Bu modülde EKYS adaylarını en çok zorlayan üç nokta vardır: (1) Performans görevlerinin 'ev ödevi olarak verilmesi' değil, MÜMKÜN OLDUĞUNCA SINIF ORTAMINDA yapılacak şekilde planlanması ve HER ÜNİTEDE/TEMADA EN AZ BİR tane uygulanması esastır! (2) Norm Referanslı Raporlama Sistemi sadece sıralama yapıp öğrenci yarıştırmak için değil; geniş ölçekli sınavı beklemeden öğrencinin hem ÜLKE ÇAPINDAKİ DURUMUNU hem de YILLARA GÖRE KİŞİSEL GELİŞİMİNİ objektif görmek için tasarlanmıştır. (3) Geri bildirim tek yönlü değil, öğrenciden öğretmene de dönüt akışıyla öğretimi güncelleyen çift yönlü bir mekanizmadır.",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Velilerin Yaptığı Ev Ödevlerinden Sınıf İçi Performans Kanıtlarına",
+        "senaryo": "Bir okul müdürü, geçmiş yıllarda eve verilen performans ödevlerinin çoğu kez velilerce hazırlandığını ve öğrencinin gerçek beceri sürecini yansıtmadığını tespit eder. Zümrelerle birlikte yeni bir karar alınır: Her ünitede en az bir performans görevi sınıf ortamında aşamalı kontrol listeleriyle uygulanacak, dijital simülasyon ve öz değerlendirme formlarıyla çoklu kanıt toplanacak, ünite sonunda ise velilere sadece rakamsal not değil öğrencinin hangi süreç bileşeninde zorlandığını ve nasıl gelişebileceğini açıklayan anlaşılır gelişim raporları paylaşılacaktır."
+      },
+      "hafiza_sifresi": {
+        "kod": "KANIT",
+        "acilim": "K = Çoklu Kanıt (portfolyo, gözlem, öz/akran) • A = Aşamalı ve sürekli biçimlendirici ölçme • N = Norm Referanslı Raporlama (ülke çapı + yıllara göre gelişim) • I = Işık tutan çift yönlü geri bildirim • T = Tema/ünite başına en az 1 sınıf içi performans görevi.",
+        "sembol": "📊"
+      },
+      "basit_anlatim": {
+        "ozet": "Geleneksel sınav, dönem sonunda çekilen tek bir fotoğraf karesidir; TYMM'deki 'Öğrenme Kanıtları' ise öğrenme yolculuğunun tamamını kaydeden video, anlık koçluk ve çocuğun boyunu hem geçen yılıyla hem ülke ortalamasıyla gösteren büyüme grafiğidir.",
+        "adimlar": [
+          "1. Adım — Öncelik Not Değil Gelişim: Biçimlendirici değerlendirme, 'Kaç aldın?' sorusundan önce 'Hangi adımda zorlandın, nasıl geliştirelim?' sorusunu sorar.",
+          "2. Adım — Performans Görevinin İki Altın Kuralı: (a) Her ünitede/temada en az 1 tane olacak, (b) Mümkün olduğunca sınıf ortamında yapılacak.",
+          "3. Adım — Rapor Nasıl Olmalı?: Karmaşık akademik jargon yok; öğrencinin güçlü yönleri, zorlandığı süreç bileşenleri ve veli/öğrenci için somut gelişim önerileri var.",
+          "4. Adım — Norm Referanslı Raporlama Neden Var?: Öğretmen ve veli çocuğun durumunu sadece kendi sınıfıyla sınırlı görmesin; hem ülke genelindeki konumunu hem de yıllar içindeki kendi ilerleyişini objektif izlesin diye."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "Türkiye Yüzyılı Maarif Modeli'nde önerilen 'Norm Referanslı Raporlama Sistemi'nin temel amacı aşağıdakilerden hangisidir?",
+        "secenekler": [
+          "Yalnızca geniş ölçekli merkezî sınav sonuçlarına dayanarak okullar ve sınıflar arasında rekabetçi bir başarı sıralaması oluşturmak",
+          "Öğrencinin ülke çapındaki durumunu ve kişisel olarak yıllara göre gelişimini objektif biçimde sunmak",
+          "Sınıf içi biçimlendirici değerlendirme ve performans görevlerinin yerine tüm derslerde tek tip standart yazılı testler uygulamak",
+          "Yalnızca sınıf içi dönem sonu not ortalamasını baz alarak velilere gelişim önerisi içermeyen tek bir sayısal karne puanı bildirmek"
+        ],
+        "dogru_index": 1,
+        "aciklama": "Ortak Metin'e göre mevcut durumda veli ve öğretmenler öğrenciyi yalnızca sınıf bazında görebilmekte, objektif durum tespiti ancak geniş ölçekli sınavlarda yapılabilmektedir. Norm Referanslı Raporlama Sistemi, öğrencinin hem ülke çapında diğer öğrencilere göre durumunu hem de kişisel olarak yıllara göre gelişimini tüm paydaşlara objektif biçimde sunmayı amaçlar."
+      }
+    }
+  ]
+}

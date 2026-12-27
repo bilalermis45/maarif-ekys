@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-657",
+  "modul_adi": "657 Sayılı Devlet Memurları Kanunu",
+  "test_no": 6,
+  "test_adi": "657 DMK — Sınıflandırma (12 Hizmet Sınıfı), Derece-Kademe İlerlemesi ve Aday Memurluk (m.36–68)",
+  "sorular": [
+    {
+      "id": "mev-657-t6-s01",
+      "kazanim": "657 sayılı DMK'nin 36. maddesindeki güncel hizmet sınıfı sayısını ve 2016'da eklenen sınıfları bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun güncel 36. maddesine göre Devlet memurları kaç hizmet sınıfına ayrılır?",
+      "siklar": {
+        "A": "On hizmet sınıfına ayrılır.",
+        "B": "Sekiz hizmet sınıfına ayrılır.",
+        "C": "Dokuz temel hizmet sınıfına ayrılır.",
+        "D": "On iki hizmet sınıfına ayrılır.",
+        "E": "On dört ayrı hizmet sınıfına ayrılır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 36. maddesinde daha önce 10 olan hizmet sınıfı sayısı, 2016 yılında 668 sayılı KHK ile Jandarma Hizmetleri Sınıfı ve Sahil Güvenlik Hizmetleri Sınıfının eklenmesiyle 12'ye çıkarılmıştır. Eski kaynaklarda yer alan 10 hizmet sınıfı bilgisi artık güncel değildir; yürürlükteki kanunda 12 hizmet sınıfı bulunmaktadır.",
+      "ilgili_kavramlar": [
+        "Hizmet Sınıfları",
+        "On İki Sınıf",
+        "Jandarma ve Sahil Güvenlik",
+        "Madde 36"
+      ]
+    },
+    {
+      "id": "mev-657-t6-s02",
+      "kazanim": "657 sayılı DMK'nin 54. maddesine göre adaylık süresinin alt ve üst sınırlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 54. maddesine göre aday olarak atanmış Devlet memurunun adaylık süresi en az ve en çok ne kadardır?",
+      "siklar": {
+        "A": "Altı aydan az, bir yıldan çok olamaz.",
+        "B": "Bir yıldan az, iki yıldan çok olamaz.",
+        "C": "Bir yıldan az, üç yıldan çok olamaz.",
+        "D": "İki yıldan az, üç yıldan çok olamaz.",
+        "E": "Dokuz aydan az, on sekiz aydan çok olamaz."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 54. maddesine göre aday olarak atanmış Devlet memurunun adaylık süresi bir yıldan az, iki yıldan çok olamaz ve bu süre içinde aday memurun başka kurumlara nakli yapılamaz. Altı ay veya üç yıl üst sınırı içeren seçenekler Kanun'un 54. maddesindeki kesin alt ve üst süre sınırlarıyla örtüşmemektedir.",
+      "ilgili_kavramlar": [
+        "Aday Memurluk",
+        "Adaylık Süresi",
+        "Nakil Yasağı",
+        "Madde 54"
+      ]
+    },
+    {
+      "id": "mev-657-t6-s03",
+      "kazanim": "657 sayılı DMK'nin 64. maddesine göre disiplin cezası almadan geçirilen hizmet yılı karşılığı ek kademe hakkını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 64. maddesine göre son kaç yıl içinde herhangi bir disiplin cezası almayan memurlara aylık derecelerinin yükseltilmesinde dikkate alınmak üzere bir kademe ilerlemesi uygulanır?",
+      "siklar": {
+        "A": "Son beş yıl içinde disiplin cezası almayanlara",
+        "B": "Son altı yıl içinde disiplin cezası almayanlara",
+        "C": "Son sekiz yıl içinde",
+        "D": "Son on yıl içinde disiplin cezası almayanlara",
+        "E": "Son üç yıl içinde disiplin cezası almayanlara"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 64. maddesinin 4. fıkrasına göre son sekiz yıl içinde herhangi bir disiplin cezası almayan memurlara, aylık derecelerinin yükseltilmesinde dikkate alınmak üzere bir kademe ilerlemesi uygulanır. Eski sicil sistemi döneminde uygulanan altı yıllık süre 6111 sayılı Kanun değişikliğiyle kaldırılarak sekiz yıl olarak düzenlenmiştir.",
+      "ilgili_kavramlar": [
+        "Kademe İlerlemesi",
+        "Sekiz Yıl",
+        "Disiplin Cezası Almama",
+        "Madde 64"
+      ]
+    },
+    {
+      "id": "mev-657-t6-s04",
+      "kazanim": "657 sayılı DMK'nin 36. maddesinde sayılan 12 hizmet sınıfını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 36. maddesinde düzenlenen 12 hizmet sınıfı arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Eğitim ve Öğretim Hizmetleri Sınıfı",
+        "B": "Mülki İdare Amirliği Hizmetleri Sınıfı",
+        "C": "Jandarma Hizmetleri Sınıfı ile Sahil Güvenlik Hizmetleri Sınıfı",
+        "D": "Millî İstihbarat Hizmetleri Sınıfı",
+        "E": "Yargı ve Adalet Hizmetleri Sınıfı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 36. maddesinde sayılan 12 hizmet sınıfı şunlardır: GİH, THS, SHS, EÖHS, Avukatlık, Din, Emniyet, Jandarma, Sahil Güvenlik, Yardımcı Hizmetler, Mülki İdare Amirliği ve Millî İstihbarat Hizmetleri Sınıfları. Hâkim ve savcılar 2802 sayılı özel kanuna tabi olduğundan 657 DMK içinde 'Yargı ve Adalet Hizmetleri Sınıfı' adında bir hizmet sınıfı yer almaz.",
+      "ilgili_kavramlar": [
+        "Hizmet Sınıfları",
+        "Madde 36",
+        "Avukatlık Hizmetleri",
+        "Mülki İdare Amirliği"
+      ]
+    },
+    {
+      "id": "mev-657-t6-s05",
+      "kazanim": "657 sayılı DMK'nin 48. maddesindeki memurluğa alınmada aranan genel şartları analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesine göre Devlet memurluğuna alınacaklarda aranan genel şartlara ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Türk vatandaşı olmak ve kamu haklarından mahrum bulunmamak\nII. Kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına mahkûm olmamak\nIII. 40. maddedeki yaş şartlarını taşımak ve 41. maddedeki öğrenim şartlarını taşımak",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "Yalnız I",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 48. maddesinin (A) bendinde genel şartlar arasında Türk vatandaşı olmak, 40. maddedeki yaş şartlarını ve 41. maddedeki öğrenim şartlarını taşımak, kamu haklarından mahrum bulunmamak, kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezasına ya da affa uğramış olsa bile katalog suçlardan mahkûm olmamak, askerlik durumu itibarıyla ilişiği bulunmamak ve görevini devamlı yapmasına engel olabilecek akıl hastalığı bulunmamak sayılmıştır. Üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "Genel Şartlar",
+        "Madde 48",
+        "Öğrenim ve Yaş Şartı",
+        "Mahkûmiyet Şartı"
+      ]
+    },
+    {
+      "id": "mev-657-t6-s06",
+      "kazanim": "657 sayılı DMK'nin 68/A maddesindeki olağan derece yükselmesi şartlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 68. maddesinin (A) bendine göre bir Devlet memurunun derece yükselmesi yapabilmesi için aşağıdaki şartlardan hangilerinin gerçekleşmesi gerekir?\n\nI. Üst derecelerden boş bir kadronun bulunması\nII. Derecesi içinde en az üç yıl ve bu derecenin üçüncü kademesinde bir yıl bulunmuş olmak\nIII. Kadronun tahsis edildiği görev için öngörülen nitelikleri elde etmiş olmak",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 68. maddesinin (A) bendine göre derece yükselmesi yapılabilmesi için üst derecelerden boş bir kadronun bulunması (I), derecesi içinde en az 3 yıl ve bu derecenin 3. kademesinde 1 yıl bulunmuş olması (II) ve kadronun tahsis edildiği görev için öngörülen nitelikleri elde etmiş olması (III) şarttır. Eski sicil notu şartı 6111 sayılı Kanunla kaldırılmıştır.",
+      "ilgili_kavramlar": [
+        "Derece Yükselmesi",
+        "Boş Kadro",
+        "Üç Yıl Şartı",
+        "Madde 68/A"
+      ]
+    },
+    {
+      "id": "mev-657-t6-s07",
+      "kazanim": "657 sayılı DMK'nin 68/B maddesindeki istisnai derece yükselmesi (torba kadro) kapsamı dışındaki hizmet sınıflarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 68. maddesinin (B) bendine göre yükseköğrenim görmüş olmak ve belirli hizmet süresini doldurmak kaydıyla 1, 2, 3 ve 4. derecelerdeki kadrolara atama yapılabilmesi uygulamasının **dışında tutulan** hizmet sınıfları aşağıdakilerden hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Genel İdare Hizmetleri Sınıfı ile Teknik Hizmetler Sınıfı",
+        "B": "Avukatlık Hizmetleri Sınıfı ile Din Hizmetleri Sınıfı",
+        "C": "Emniyet Hizmetleri Sınıfı ile Yardımcı Hizmetler Sınıfı",
+        "D": "Eğitim ve Öğretim ile Sağlık Hizmetleri Sınıfları",
+        "E": "Mülki İdare Amirliği ile Millî İstihbarat Hizmetleri Sınıfları"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 68. maddesinin (B) bendine göre 'Eğitim ve Öğretim Hizmetleri Sınıfı ile Sağlık Hizmetleri ve Yardımcı Sağlık Hizmetleri Sınıfı hariç', diğer sınıfların 1, 2, 3 ve 4. derecelerindeki kadrolarına yükseköğrenim görmüş olmak ve 8, 10 veya 12 yıl hizmet süresine sahip olmak şartıyla derece yükselmesindeki süre kaydı aranmaksızın atama yapılabilir. Öğretmenler bu nedenle 68/B kapsamı dışındadır.",
+      "ilgili_kavramlar": [
+        "Madde 68/B",
+        "Eğitim ve Öğretim Sınıfı",
+        "Sağlık Hizmetleri Sınıfı",
+        "İstisnai Derece Yükselmesi"
+      ]
+    },
+    {
+      "id": "mev-657-t6-s08",
+      "kazanim": "657 sayılı DMK'nin 57. maddesine göre adaylık süresi içinde disiplin cezası alarak ilişiği kesilenlerin yeniden memurluğa alınma yasağını vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir kamu kurumuna aday memur olarak atanan Kerem Bey, adaylık süresi içinde aylıktan kesme disiplin cezası almış ve disiplin amirinin teklifi ile atamaya yetkili amirin onayı sonucunda memuriyetle ilişiği kesilmiştir.\n\n657 sayılı Devlet Memurları Kanunu'nun 57. maddesine göre Kerem Bey'in yeniden Devlet memurluğuna alınmasına ilişkin hukuki durum aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Altı ay bekleme süresini doldurduktan sonra tekrar memurluğa başvurabilir.",
+        "B": "Bir yıl geçtikten sonra aynı kurum dışındaki başka bir kuruma atanabilir.",
+        "C": "Disiplin cezası nedeniyle ilişiği kesildiği için hiçbir surette memur olamaz.",
+        "D": "İki yıl süreyle Devlet memurluğuna alınamaz, sonrasında sınava girebilir.",
+        "E": "Üç yıl süreyle Devlet memurluğuna alınamaz."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 57. maddesine göre adaylık süresi içinde aylıktan kesme veya kademe ilerlemesinin durdurulması cezası almış olanların disiplin amirlerinin teklifi ve atamaya yetkili amirin onayı ile ilişikleri kesilir. Adaylık devresi içinde veya sonunda 56. ve 57. madde hükümlerine göre ilişikleri kesilenler (sağlık nedenleri hariç) 3 yıl süre ile Devlet memurluğuna alınmazlar. Altı ay ve bir yıl süreleri çekilme (m.97) hâlleri için geçerlidir.",
+      "ilgili_kavramlar": [
+        "Adaylıkta İlişik Kesme",
+        "Aylıktan Kesme",
+        "Üç Yıl Yasak",
+        "Madde 57"
+      ]
+    },
+    {
+      "id": "mev-657-t6-s09",
+      "kazanim": "657 sayılı DMK'nin 36. maddesindeki öğrenim durumuna göre giriş derece-kademe ve yüksek lisans ilave kademe kuralını vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Dört yıllık eğitim fakültesinden mezun olduktan sonra alanında yüksek lisans (master) öğrenimini tamamlayan bir öğretmen adayı, 657 sayılı Devlet Memurları Kanunu kapsamında ilk defa Devlet memurluğuna atanmıştır.\n\n657 sayılı Kanun'un 36. maddesine göre bu öğretmenin memuriyete giriş derece ve kademesi ile yüksek lisans nedeniyle kazanacağı ek ilerleme aşağıdakilerden hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "8. derecenin 1. kademesinden başlar, yüksek lisans için bir derece ilerlemesi alır.",
+        "B": "9. derecenin 2. kademesinden başlar, yüksek lisans için ek kademe verilmez.",
+        "C": "9. derecenin 1. kademesinden başlar, yüksek lisans için bir kademe ilerlemesi alır.",
+        "D": "10. derecenin 2. kademesinden başlar, yüksek lisans için iki kademe ilerlemesi alır.",
+        "E": "9. derecenin 1. kademesinden başlar, yüksek lisans için doğrudan bir derece yükselir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 36. maddesine göre 4 yıl süreli yükseköğrenimi bitirenler memuriyete 9. derecenin 1. kademesinden başlarlar. Aynı maddenin (A/9) bendi uyarınca memurluğa girmeden önce veya memuriyetleri sırasında yükseköğrenim üstü master derecesi almış olanlara bir kademe ilerlemesi, doktora yapanlara ise bir derece yükselmesi uygulanır. Dolayısıyla yüksek lisans bir derece değil bir kademe ilerlemesi sağlar.",
+      "ilgili_kavramlar": [
+        "Giriş Derece ve Kademesi",
+        "Yüksek Lisans",
+        "Bir Kademe İlerlemesi",
+        "Madde 36"
+      ]
+    },
+    {
+      "id": "mev-657-t6-s10",
+      "kazanim": "657 sayılı DMK'nin 54. ve 55. maddelerindeki aday memurun başka kuruma nakil yasağı ve eğitim aşamalarını vaka üzerinde değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Millî Eğitim Bakanlığına bağlı bir okulda 10 aydır aday memur olarak görev yapan bir büro personeli, aile birliği gerekçesiyle Tarım ve Orman Bakanlığına kurumlar arası nakil yoluyla geçiş yapmak için dilekçe vermiştir.\n\n657 sayılı Devlet Memurları Kanunu'nun 54. maddesine göre idarenin bu talebe ilişkin vermesi gereken hukuka uygun karar aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Adaylık süresi içinde başka kurumlara nakil yapılamayacağından talep reddedilir.",
+        "B": "Aday memur dokuz ayı doldurduğu için atamaya yetkili amir onayıyla nakil yapılabilir.",
+        "C": "Temel eğitim sınavında başarılı olunması hâlinde başka bakanlığa geçişe izin verilir.",
+        "D": "Aile birliği mazereti adaylık kısıtlamasını kaldırdığından kurumlar arası nakil onaylanır.",
+        "E": "Yalnızca valilik oluru ve her iki bakanlığın protokolü ile adaylık süresinde nakil yapılır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 54. maddesinin 2. fıkrası açıkça 'Aday olarak atanmış Devlet memurunun adaylık süresi bir yıldan az iki yıldan çok olamaz ve bu süre içinde aday memurun başka kurumlara nakli yapılamaz' hükmünü taşımaktadır. Bu yasak kesin olup temel eğitim başarısı, valilik oluru veya aile birliği mazereti kurumlar arası nakil yasağını ortadan kaldırmaz.",
+      "ilgili_kavramlar": [
+        "Aday Memur",
+        "Kurumlar Arası Nakil Yasağı",
+        "Adaylık Süresi",
+        "Madde 54"
+      ]
+    }
+  ]
+}

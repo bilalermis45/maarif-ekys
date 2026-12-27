@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4483",
+  "modul_adi": "4483 Sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+  "test_no": 3,
+  "test_adi": "4483 Sayılı Kanun — Amaç, Kapsam ve Kapsam Dışı Hâller (m.1–2)",
+  "sorular": [
+    {
+      "id": "mev-4483-t3-s01",
+      "kazanim": "4483 sayılı Kanun'un temel amacını tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'un 1. maddesine göre Kanun'un temel amacı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kamu görevlilerinin tüm kişisel ve idari disiplin ihlallerinde uygulanacak disiplin cezalarını belirlemek",
+        "B": "Memurların yalnızca mali sorumluluk doğuran idari eylemlerinde tazminat yargılamasını düzenlemek",
+        "C": "Görevleri sebebiyle işledikleri suçlarda izin vermeye yetkili mercileri ve usulü belirlemek",
+        "D": "Kamu kurumlarındaki sözleşmeli ve geçici personelin işe alım ve görevden alma usullerini düzenlemek",
+        "E": "Memurlar hakkında ağır ceza mahkemelerinde yürütülecek kovuşturma ve infaz kurallarını saptamak"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'un 1. maddesine göre Kanun'un amacı, memurlar ve diğer kamu görevlilerinin görevleri sebebiyle işledikleri suçlardan dolayı yargılanabilmeleri için izin vermeye yetkili mercileri belirtmek ve izlenecek usulü düzenlemektir. En güçlü çeldirici olan A şıkkı, 657 sayılı Kanun kapsamındaki disiplin cezalarını ve kişisel suçları 4483'ün amacı gibi sunduğu için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.1",
+        "Kanunun Amacı",
+        "Soruşturma İzni Usulü"
+      ]
+    },
+    {
+      "id": "mev-4483-t3-s02",
+      "kazanim": "4483 sayılı Kanun'un kişi ve görev yönünden kapsamını belirleme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 2. maddesine göre bu Kanun hükümleri, hangi nitelikteki görevleri ifa eden memurlar ve diğer kamu görevlilerinin görevleri sebebiyle işledikleri suçlar hakkında uygulanır?",
+      "siklar": {
+        "A": "Genel idare esaslarına göre yürütülen asli ve sürekli görevleri",
+        "B": "Özel hukuk sözleşmesiyle yürütülen geçici ve kısmi zamanlı görevleri",
+        "C": "Yalnızca bakanlık merkez teşkilatında yürütülen üst düzey yöneticilik görevleri",
+        "D": "Kamu iktisadi teşebbüslerinde iş kanunu kapsamında yürütülen bedeni görevleri",
+        "E": "Belediye iştirak şirketlerinde özel sektör statüsüyle yürütülen ticari görevleri"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 2. maddesinin birinci fıkrası uyarınca Kanun, devletin ve diğer kamu tüzel kişilerinin genel idare esaslarına göre yürüttükleri kamu hizmetlerinin gerektirdiği asli ve sürekli görevleri ifa eden memurlar ve diğer kamu görevlilerinin görevleri sebebiyle işledikleri suçlar hakkında uygulanır. En güçlü çeldirici olan C şıkkı, kapsamı yalnızca merkez teşkilatı yöneticileriyle daralttığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.2",
+        "Genel İdare Esasları",
+        "Asli ve Sürekli Görev"
+      ]
+    },
+    {
+      "id": "mev-4483-t3-s03",
+      "kazanim": "4483 sayılı Kanun kapsamı dışında bırakılan hâlleri ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 2. maddesi uyarınca aşağıdakilerden hangisi bu Kanun'un öngördüğü soruşturma izni usulüne tabi **değildir**?",
+      "siklar": {
+        "A": "Bir okul müdürünün resmî ihale sürecinde görevi kötüye kullanma iddiası",
+        "B": "Bir ilçe millî eğitim şube müdürünün görev sebebiyle görevi ihmal fiili",
+        "C": "Bir köy muhtarının görevinden kaynaklanan resmî belge düzenleme hatası",
+        "D": "Bir belde belediye başkanının görev sınırları içinde işlediği görev suçu",
+        "E": "Ağır cezayı gerektiren suçüstü hâlinde yakalanan memurun fiili"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'un 2. maddesinin üçüncü fıkrasında açıkça 'Ağır cezayı gerektiren suçüstü hâli genel hükümlere tabidir.' denilmektedir; bu durumda yetkili merciden soruşturma izni alınmadan doğrudan genel ceza muhakemesi hükümleri uygulanır. En güçlü çeldirici olan C şıkkındaki köy muhtarları ise Kanun'un 3/j maddesi gereğince görev suçlarında 4483 kapsamındadır.",
+      "ilgili_kavramlar": [
+        "4483 m.2/3",
+        "Ağır Cezayı Gerektiren Suçüstü",
+        "Genel Hükümler"
+      ]
+    },
+    {
+      "id": "mev-4483-t3-s04",
+      "kazanim": "4483 sayılı Kanun'un kapsam ve saklı tutulan hükümlerini öncüllerle analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 2. maddesi hükümlerine göre;\nI. Memurların görevleriyle hiçbir ilgisi bulunmayan kişisel suçları da bu Kanun kapsamındadır.\nII. Disiplin hükümleri bu Kanun uygulaması karşısında saklıdır.\nIII. Görevleri ve sıfatları sebebiyle özel soruşturma usullerine tabi olanlara ilişkin kanun hükümleri saklıdır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'un 2. maddesine göre disiplin hükümleri ile görevleri ve sıfatları sebebiyle özel soruşturma ve kovuşturma usullerine tabi olanlara ilişkin kanun hükümleri saklıdır (II ve III doğru). I. öncül yanlıştır; çünkü 4483 yalnızca 'görevleri sebebiyle işledikleri suçlar' için uygulanır, kişisel suçlar genel hükümlere tabidir. C ve E şıkları I. öncülü doğru saydığı için çeldiricidir.",
+      "ilgili_kavramlar": [
+        "4483 m.2",
+        "Kişisel Suçlar",
+        "Disiplin Hükümlerinin Saklılığı"
+      ]
+    },
+    {
+      "id": "mev-4483-t3-s05",
+      "kazanim": "4483 sayılı Kanun'da suçun niteliği ve işkence/zor kullanma istisnalarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 2. maddesinde yer alan istisna ve saklı hükümler dikkate alındığında;\nI. Suçun niteliği yönünden kanunlarda gösterilen özel soruşturma ve kovuşturma usulleri saklıdır.\nII. Ağır cezayı gerektiren suçüstü hâlinde dahi önce kaymakam veya validen izin alınması zorunludur.\nIII. İşkence ve zor kullanma yetkisine ilişkin sınırın aşılması kapsamındaki soruşturmalarda 4483 hükümleri uygulanmaz.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'un 2. maddesinin ikinci fıkrası suçun niteliği yönünden özel kanunlardaki usulleri (örneğin 3628 sayılı Kanun kapsamındaki suçlar) saklı tutar; son fıkrası ise işkence ve zor kullanma sınırının aşılması ile savcının adli emirlerini yerine getirmeme suçlarında 4483'ün uygulanmayacağını belirtir (I ve III doğru). II. öncül, ağır cezayı gerektiren suçüstü hâlinin genel hükümlere tabi olduğu kuralına aykırıdır.",
+      "ilgili_kavramlar": [
+        "4483 m.2/2",
+        "4483 m.2/son",
+        "Özel Soruşturma Usulleri"
+      ]
+    },
+    {
+      "id": "mev-4483-t3-s06",
+      "kazanim": "Görev sebebiyle işlenen suç ile görev sırasında işlenen kişisel suçu ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un uygulanabilmesi için aranan 'görevi sebebiyle işlenen suç' ölçütüyle ilgili;\nI. Suçun, memurun kamu görevinin yerine getirilmesiyle doğrudan nedensellik bağı taşıması gerekir.\nII. Bir öğretmenin okul dışındaki bir trafik tartışmasında işlediği kasten yaralama fiili görev suçu sayılır.\nIII. Bir memurun yalnızca mesai saatleri içinde ve kamu binasında işlediği her fiil otomatik olarak 4483 kapsamına girer.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 1. ve 2. maddeleri gereğince Kanun'un uygulanabilmesi için fiilin memurun göreviyle doğrudan bağlantılı olması, yani 'görev sebebiyle' işlenmesi şarttır (I doğru). II. öncüldeki trafik tartışması tamamen kişisel suçtur; III. öncül ise mesai saatinde ve kurum içinde işlense bile görevle ilgisi olmayan kişisel suçları kapsama dahil ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Görev Sebebiyle Suç",
+        "Nedensellik Bağı",
+        "Kişisel Suç Ayrımı"
+      ]
+    },
+    {
+      "id": "mev-4483-t3-s07",
+      "kazanim": "4483 sayılı Kanun ile 3628 ve 657 sayılı Kanunlar arasındaki ilişkiyi çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 2. maddesi kapsamında diğer kanunlarla ilişkisine dair;\nI. Memur hakkında 4483 uyarınca soruşturma izni verilmemesi, aynı fiilden dolayı disiplin soruşturması yürütülmesini engellemez.\nII. 3628 sayılı Kanun kapsamına giren rüşvet ve zimmet gibi suçlarda suçun niteliği yönünden özel soruşturma usulü saklıdır.\nIII. Hâkimler ve savcılar ile yükseköğretim elemanlarının görev suçlarında öncelikle kendi özel kanunlarındaki usuller uygulanır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'un 2. maddesi disiplin hükümlerini, görev ve sıfatları sebebiyle özel soruşturma usullerine tabi olanların kanunlarını (2802 sayılı HSK/Hâkimler Kanunu, 2547 sayılı YÖK Kanunu vb.) ve suçun niteliği yönünden özel usulleri (3628 sayılı Kanun kapsamındaki zimmet, irtikâp, rüşvet) saklı tutmuştur. Bu nedenle üç öncülün üçü de doğrudur; B ve E şıkları doğru öncüllerden birini dışladığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Disiplin Bağımsızlığı",
+        "3628 Sayılı Kanun",
+        "Özel Soruşturma Usulü"
+      ]
+    },
+    {
+      "id": "mev-4483-t3-s08",
+      "kazanim": "Okul yöneticisinin görev suçu ile kişisel suçunu vaka üzerinden ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe lisesinde müdür olarak görev yapan Kemal Bey, hafta sonu kendi özel aracının park yeri konusunda komşusuyla tartışarak hakaret etmiştir. Aynı hafta içinde okul kantini ihalesinde usulsüzlük yaparak görevi kötüye kullandığı iddiasıyla da hakkında şikâyet yapılmıştır. 4483 sayılı Kanun m.2'ye göre bu iki fiil hakkında izlenecek usul aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Her iki fiil de devlet memuru sıfatı devam ettiği için kaymakamın soruşturma iznine tabidir.",
+        "B": "Her iki fiil de ağır ceza mahkemesi görev alanına girdiğinden doğrudan genel hükümler uygulanır.",
+        "C": "Komşusuna hakaret fiili 4483'e tabi iken, kantin ihalesi fiili yalnızca disiplin hukukuna tabidir.",
+        "D": "Kantin ihalesi fiilinde doğrudan savcılık dava açar; hakaret fiilinde ise validen izin istenir.",
+        "E": "Hakaret fiili genel hükümlere, kantin ihalesi fiili ise 4483 izin usulüne tabidir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'un 2. maddesi uyarınca yalnızca görev sebebiyle işlenen suçlar soruşturma izni usulüne tabidir. Kemal Bey'in hafta sonu komşusuyla yaşadığı hakaret olayı kişisel suç olduğundan genel hükümlere tabidir; okul kantini ihalesindeki görevi kötüye kullanma iddiası ise görev sebebiyle işlendiğinden 4483 kapsamında soruşturma iznine tabidir. A şıkkı memur sıfatının kişisel suçlara da koruma sağladığı yanılgısını taşıdığından yanlıştır.",
+      "ilgili_kavramlar": [
+        "Kişisel Suç",
+        "Görev Suçu",
+        "4483 m.2 Uygulaması"
+      ]
+    },
+    {
+      "id": "mev-4483-t3-s09",
+      "kazanim": "Ağır cezayı gerektiren suçüstü hâlinde 4483'ün uygulanmamasını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğünde görevli memur, resmî belgede sahtecilik yaparak yüksek tutarlı kamu zararına yol açan ve kanunda ağır cezayı gerektiren bir suçu işlerken kolluk kuvvetlerince suçüstü yakalanmıştır. Cumhuriyet savcısının 4483 sayılı Kanun m.2 uyarınca izlemesi gereken doğru hukuki yol aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yalnızca kaybolma ihtimali bulunan delilleri toplayıp valilikten soruşturma izni istemelidir.",
+        "B": "Soruşturma izni beklemeden doğrudan genel hükümlere göre soruşturma yürütmelidir.",
+        "C": "Şüphelinin ifadesini almadan dosyayı derhâl Millî Eğitim Bakanlığına göndermelidir.",
+        "D": "Öncelikle disiplin amirinin ön inceleme raporunu düzenlemesini beklemek zorundadır.",
+        "E": "Vali yerine doğrudan İçişleri Bakanından acele soruşturma izni talep etmelidir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'un 2. maddesinin üçüncü fıkrası 'Ağır cezayı gerektiren suçüstü hâli genel hükümlere tabidir.' hükmünü amirdir. Dolayısıyla ağır cezayı gerektiren bir suçta suçüstü yakalanan memur hakkında yetkili merciden soruşturma izni istenmez; Cumhuriyet savcısı doğrudan genel hükümlere göre soruşturmayı yürütür. En güçlü çeldirici olan A şıkkı, normal görev suçlarındaki m.4 usulünü suçüstü hâline yanlış uygulamaktadır.",
+      "ilgili_kavramlar": [
+        "Suçüstü Hâli",
+        "Genel Hükümler",
+        "Cumhuriyet Savcısının Yetkisi"
+      ]
+    },
+    {
+      "id": "mev-4483-t3-s10",
+      "kazanim": "Soruşturma izni verilmemesinin disiplin sürecine etkisini vaka üzerinden değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilköğretim kurumunda görevli müdür yardımcısı hakkında, nöbet görevini kasten aksatarak öğrencilerin güvenliğini tehlikeye attığı iddiasıyla yapılan ön inceleme sonunda kaymakamlıkça 'soruşturma izni verilmemesine' karar verilmiş ve karar kesinleşmiştir. Müdür yardımcısı, bu karara dayanarak hakkında başlatılan disiplin soruşturmasının da düşürülmesini talep etmiştir. 4483 sayılı Kanun m.2'ye göre doğru değerlendirme hangisidir?",
+      "siklar": {
+        "A": "Soruşturma izni verilmemesi kesinleştiğinden aynı fiil için hiçbir disiplin işlemi yürütülemez.",
+        "B": "Disiplin soruşturması ancak bölge idare mahkemesinden ayrıca izin alınması hâlinde sürdürülebilir.",
+        "C": "4483 kararı disiplin amirini bağladığından yalnızca uyarma cezası verilip dosya kapatılmalıdır.",
+        "D": "Disiplin hükümleri saklı olduğundan disiplin soruşturması bağımsız olarak yürütülebilir.",
+        "E": "Disiplin sürecinin devamı için Cumhuriyet başsavcılığının yazılı muvafakati alınmalıdır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'un 2. maddesinin dördüncü fıkrası 'Disiplin hükümleri saklıdır.' kuralını koymuştur. Ceza yargılamasına geçilmesi için soruşturma izni verilmemesi, fiilin disiplin hukuku bakımından incelenmesine ve 657 sayılı Kanun uyarınca disiplin cezası uygulanmasına engel oluşturmaz. En güçlü çeldirici olan A şıkkı, ceza soruşturması izni ile disiplin hukukunun bağımsızlığı ilkesini karıştırdığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.2/4",
+        "Disiplin Hükümleri Saklıdır",
+        "Soruşturma İzni Verilmemesi"
+      ]
+    }
+  ]
+}

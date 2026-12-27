@@ -1,0 +1,265 @@
+{
+  "ders_id": "inkilap-tarihi",
+  "ders_adi": "Atatürk İlkeleri ve İnkılap Tarihi",
+  "modul_id": "ink-inkilaplar-ilkeler",
+  "modul_adi": "Atatürk İlkeleri, İnkılaplar ve Dış Politika",
+  "test_no": 4,
+  "test_adi": "Konu Testi 15 — Atatürk İlkeleri, Çağdaşlaşan Türkiye İnkılapları ve Dış Politika",
+  "sorular": [
+    {
+      "id": "ink-t4-s01",
+      "kazanim": "Boğazlar üzerinde tam Türk egemenliğini sağlayan uluslararası sözleşmeyi bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Lozan Barış Antlaşması'nda Boğazların uluslararası bir komisyona bırakılması ve askerden arındırılması yönündeki egemenlik kısıtlamasını kaldırarak Türk askerinin Boğazlara girmesini sağlayan 20 Temmuz 1936 tarihli sözleşme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Balkan Antantı Güvenlik Paktı",
+        "B": "1926 Ankara Sınır Antlaşması",
+        "C": "Montrö Boğazlar Sözleşmesi",
+        "D": "1930 Nüfus Mübadelesi Protokolü",
+        "E": "Kellogg-Briand Barış Paktı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Almanya ve İtalya'nın silahlanması üzerine Türkiye'nin diplomatik girişimiyle imzalanan 20 Temmuz 1936 Montrö Boğazlar Sözleşmesi ile Boğazlar Komisyonu kaldırılmış, yetkileri tamamen Türkiye'ye devredilmiş ve Türk askerinin Boğazlara girmesi kabul edilmiştir. 1926 Ankara Antlaşması ise Boğazlarla değil Irak sınırı (Musul) ile ilgilidir.",
+      "ilgili_kavramlar": ["Montrö Boğazlar Sözleşmesi", "Boğazlar Komisyonu", "Atatürk Dönemi Dış Politika"]
+    },
+    {
+      "id": "ink-t4-s02",
+      "kazanim": "Cumhuriyetin ilk yıllarında köylüyü rahatlatan ekonomik ve halkçı düzenlemeyi tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1925 yılında kaldırılarak tarımla geçinen köylünün üzerindeki ağır vergi yükünü hafifleten, tarımsal üretimi teşvik eden ve doğrudan Halkçılık ilkesiyle ilişkilendirilen Osmanlı dönemi tarım vergisi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Avarız olağanüstü vergisi",
+        "B": "Çiftbozan arazi vergisi",
+        "C": "Cizye muafiyet vergisi",
+        "D": "Ağnam hayvancılık vergisi",
+        "E": "Aşar (Öşür) vergisi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1925 yılında Aşar (Öşür) vergisinin kaldırılması köylünün üzerindeki en ağır mali yükü ortadan kaldırmış, tarımsal üretimi canlandırmış ve toplumsal eşitlik açısından Halkçılık ilkesinin en somut adımlarından biri olmuştur (kısa vadede ilk bütçe açığına da yol açmıştır). Cizye ise 1856 Islahat Fermanı ile kaldırılmıştır.",
+      "ilgili_kavramlar": ["Aşar Vergisi", "Halkçılık", "Ekonomi İnkılapları"]
+    },
+    {
+      "id": "ink-t4-s03",
+      "kazanim": "Atatürk döneminde batı sınırlarını güvenceye alan bölgesel ittifakı bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "9 Şubat 1934 tarihinde İtalya ve Almanya'nın yayılmacı tehditlerine karşı Türkiye'nin batı sınırlarını güvence altına almak amacıyla Yunanistan, Romanya ve Yugoslavya ile imzaladığı bölgesel ittifak aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Balkan Antantı",
+        "B": "Sadabat Paktı",
+        "C": "Bağdat Paktı",
+        "D": "Varşova Paktı",
+        "E": "Locarno Antlaşması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "9 Şubat 1934'te Türkiye, Yunanistan, Yugoslavya ve Romanya arasında imzalanan Balkan Antantı, İtalya ve Almanya'nın saldırganlığına karşı batı sınırlarımızı güvence altına almıştır. Sadabat Paktı 1937'de doğu sınırını korumak için İran, Irak ve Afganistan ile; Bağdat Paktı ise 1955'te Soğuk Savaş döneminde imzalanmıştır.",
+      "ilgili_kavramlar": ["Balkan Antantı", "Atatürk Dönemi Dış Politika", "Barışçıl İttifaklar"]
+    },
+    {
+      "id": "ink-t4-s04",
+      "kazanim": "I. Beş Yıllık Kalkınma Planı kapsamındaki devletçi sanayi kurumlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1933 yılında kabul edilen I. Beş Yıllık Kalkınma Planı çerçevesinde devlet eliyle dokuma, kâğıt ve çeşitli sanayi fabrikalarını kurmak ve finanse etmek amacıyla oluşturulan banka aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Türkiye İş Bankası",
+        "B": "Sümerbank",
+        "C": "Türkiye Cumhuriyet Merkez Bankası",
+        "D": "Ziraat Bankası",
+        "E": "Emlak ve Eytam Bankası"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1933'te I. Beş Yıllık Kalkınma Planı ile birlikte kurulan Sümerbank, Devletçilik ilkesi doğrultusunda Kayseri, Nazilli, Ereğli, Malatya ve Bursa'daki tekstil ve sanayi tesislerinin kurulmasını ve işletilmesini üstlenmiştir. Türkiye İş Bankası 1924'te kurulan ilk özel banka, Merkez Bankası ise 1930'da para politikası için kurulan bankadır.",
+      "ilgili_kavramlar": ["Sümerbank", "I. Beş Yıllık Kalkınma Planı", "Devletçilik"]
+    },
+    {
+      "id": "ink-t4-s05",
+      "kazanim": "1921 ve 1924 Anayasalarının temel ilkelerini ve tarihsel değişimlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Cumhuriyeti'nin anayasal gelişim sürecine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. 1921 Teşkilat-ı Esasiye Kanunu, olağanüstü savaş koşullarında hazırlanmış olup güçler birliği ve Meclis Hükûmeti esaslarına dayanmıştır.\nII. Cumhuriyet tarihinin en uzun süre yürürlükte kalan anayasası olan 1924 Anayasası'ndan 1928'de 'Devletin dini İslam'dır' ibaresi çıkarılmış, 1937'de altı Atatürk ilkesi metne eklenmiştir.\nIII. Yasama, yürütme ve yargının birbirinden kesin olarak ayrıldığı kuvvetler ayrılığı ilkesine ilk kez 1924 Anayasası ile geçilmiştir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1921 Anayasası savaş koşullarında güçler birliği ve Meclis Hükûmeti esasıyla hazırlanmış; 1924 Anayasası ise 1928 laikleşme ve 1937 Atatürk ilkeleri değişiklikleriyle en uzun yürürlükte kalan anayasa olmuştur. III. öncül yanlıştır çünkü kuvvetler ayrılığı ilkesi 1924 Anayasası'yla değil, 1961 Anayasası ile benimsenmiştir.",
+      "ilgili_kavramlar": ["1921 Anayasası", "1924 Anayasası", "Kuvvetler Ayrılığı"]
+    },
+    {
+      "id": "ink-t4-s06",
+      "kazanim": "1923–1930 döneminde Lozan'dan kalan dış politika sorunlarının çözüm süreçlerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1923–1930 yılları arasında Lozan Barış Antlaşması'ndan kalan dış politika meselelerinin çözümüne ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Irak sınırı (Musul Meselesi), Şeyh Sait İsyanı'nın doğurduğu iç zafiyet ve Milletler Cemiyetinin İngiltere yanlısı tutumu sonucu 5 Haziran 1926 Ankara Antlaşması ile Irak'a bırakılmıştır.\nII. Yunanistan ile yaşanan Nüfus Mübadelesi (Etabli) sorunu 10 Haziran 1930 Ankara Antlaşması ile çözüme bağlanmış ve Türk-Yunan dostluk dönemi başlamıştır.\nIII. 1926 Ankara Antlaşması uyarınca Musul petrol gelirlerinin %10'unun 25 yıl süreyle Türkiye'ye verilmesi kararlaştırılmıştır.",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "Yalnız I",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Musul sorunu 5 Haziran 1926 Ankara Antlaşması ile İngiliz mandasındaki Irak'a bırakılırken petrol gelirinin %10'unun 25 yıl Türkiye'ye verilmesi kabul edilmiş; Nüfus Mübadelesi (Etabli) sorunu ise İstanbul Rumları ve Batı Trakya Türkleri kapsam dışı tutularak 10 Haziran 1930 Ankara Antlaşması ile çözülmüştür. Dolayısıyla üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["1926 Ankara Antlaşması", "Musul Meselesi", "Nüfus Mübadelesi (Etabli)"]
+    },
+    {
+      "id": "ink-t4-s07",
+      "kazanim": "Toplumsal ve eğitim-kültür alanındaki Cumhuriyet inkılaplarının amaç ve kapsamını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Cumhuriyetin ilk yıllarında toplumsal yaşam ve kültür alanında yapılan inkılaplara ilişkin aşağıdaki yargılardan hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "21 Haziran 1934 Soyadı Kanunu ile ağa, hacı, hafız, hoca, molla, efendi, bey ve paşa gibi ayrıcalık bildiren unvanların kullanımı yasaklanmıştır.",
+        "B": "30 Kasım 1925'te tekke, zaviye ve türbeler kapatılırken Fatih Sultan Mehmet ve Yavuz Sultan Selim gibi Türk büyüklerinin türbeleri açık tutulmuştur.",
+        "C": "1931'de Türk Tarih Kurumu, 1932'de ise Türkçeyi yabancı dillerin etkisinden kurtarıp bilim dili yapmak amacıyla Türk Dil Kurumu kurulmuştur.",
+        "D": "1933 yılında gerçekleştirilen Üniversite Reformu ile İstanbul Darülfünunu kapatılarak yerine çağdaş yapıdaki İstanbul Üniversitesi kurulmuştur.",
+        "E": "1925'te kabul edilen Miladi Takvim ile uluslararası saat düzenlemesi, hafta tatilini de aynı yıl cumadan pazara almıştır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "26 Aralık 1925'te kabul edilen Miladi Takvim ve uluslararası saat düzenlemeleri, hafta tatilini aynı yıl değiştirmemiştir; hafta tatilinin cuma gününden pazar gününe alınması 1935 yılında çıkarılan ayrı bir kanunla gerçekleştirilmiştir. A, B, C ve D seçenekleri Cumhuriyetin ilk yıllarındaki kültür ve toplum inkılaplarını doğru biçimde özetlemektedir.",
+      "ilgili_kavramlar": ["Miladi Takvim", "Soyadı Kanunu", "TTK ve TDK", "Üniversite Reformu"]
+    },
+    {
+      "id": "ink-t4-s08",
+      "kazanim": "Türkiye'nin Milletler Cemiyeti üyeliği ile 1934 Balkan Antantı ve 1954 Balkan Paktı farkını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'nin 1930'lu yıllar ve sonrasında katıldığı uluslararası barış ve güvenlik girişimlerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Musul meselesi yüzünden bir süre mesafeli durulan Milletler Cemiyetine Türkiye, barışçı dış politikası üzerine gelen davetle 18 Temmuz 1932'de üye olmuştur.\nII. 1934 Balkan Antantı'na Bulgaristan yayılmacı emelleri, Arnavutluk ise İtalya'nın siyasi baskısı nedeniyle katılmamıştır.\nIII. 1934 Balkan Antantı ile 1954 Balkan Paktı aynı dönemde ve her ikisi de yalnızca Almanya'nın yayılmacı tehdidine karşı imzalanmıştır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Türkiye 18 Temmuz 1932'de davet üzerine Milletler Cemiyetine üye olmuş; 1934 Balkan Antantı'na ise Bulgaristan revizyonist/yayılmacı amaçları, Arnavutluk da İtalya baskısı yüzünden katılmamıştır. III. öncül yanlıştır çünkü 1934 Balkan Antantı İtalya-Almanya tehdidine karşı, 1954 Balkan Paktı ise Soğuk Savaş'ta SSCB tehdidine karşı imzalanmıştır.",
+      "ilgili_kavramlar": ["Milletler Cemiyeti", "Balkan Antantı (1934)", "Balkan Paktı (1954)"]
+    },
+    {
+      "id": "ink-t4-s09",
+      "kazanim": "Atatürk dönemi millî ekonomi kurumlarını ve kalkınma planlarının akıbetini karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Atatürk döneminde millî ekonominin inşası ve kurumsallaşmasına ilişkin aşağıdaki yargılardan hangisi **söylenemez**?",
+      "siklar": {
+        "A": "1923 İzmir İktisat Kongresi'nde kabul edilen Misak-ı İktisadi kararları ile yeni Türk devletinin millî ekonomi temelleri atılmıştır.",
+        "B": "1938 yılında hazırlanan II. Beş Yıllık Kalkınma Planı, ağır sanayi hedeflerini aşarak tam kapasiteyle uygulanmıştır.",
+        "C": "1924 yılında kurulan Türkiye İş Bankası, Cumhuriyet döneminin millî sermayeyle açılan ilk özel bankası olma özelliğini taşır.",
+        "D": "1935 yılında maden aramalarını bilimsel yöntemlerle yürütmek için MTA ve madenciliği finanse etmek için Etibank kurulmuştur.",
+        "E": "1930 yılında kurulan Türkiye Cumhuriyet Merkez Bankası ile ulusal paranın değerini koruma ve para basma yetkisi millîleştirilmiştir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1933'te kabul edilen I. Beş Yıllık Kalkınma Planı başarıyla uygulanarak birçok fabrika açılmış; ancak 1938'de hazırlanan II. Beş Yıllık Kalkınma Planı, II. Dünya Savaşı'nın başlaması ve savaş ekonomisi şartları nedeniyle uygulamaya geçirilememiştir. İzmir İktisat Kongresi, İş Bankası, MTA, Etibank ve Merkez Bankasına dair diğer bilgiler doğrudur.",
+      "ilgili_kavramlar": ["II. Beş Yıllık Kalkınma Planı", "İzmir İktisat Kongresi", "MTA ve Etibank", "Merkez Bankası"]
+    },
+    {
+      "id": "ink-t4-s10",
+      "kazanim": "Türk İnkılabının Osmanlı ıslahatlarından ayrılan yönlerini ve İnkılapçılık ilkesini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türk İnkılabının tarihsel karakteri ve Osmanlı ıslahatlarıyla karşılaştırılmasına ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Türk İnkılabı yabancı devletlerin baskısıyla değil, Türk milletinin kendi bağımsızlık ve çağdaşlaşma iradesiyle köklü biçimde gerçekleştirilmiştir.\nII. Osmanlı ıslahatlarında eski kurumlar korunup yanlarına yenileri açıldığı için ikilik doğmuş; Türk İnkılabında ise eski kurum kaldırılıp yerine çağdaş yenisi kurulmuştur.\nIII. İnkılapçılık ilkesi, diğer ilkelerin durağanlaşmasını önleyerek devlet ve toplumun çağın gereklerine göre sürekli yenilenmesini esas alır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Türk İnkılabı dış baskı taşımayan, eski kurumu kaldırıp yerine çağdaşını kuran (ikiliği bitiren) ve yalnızca devleti değil halkı da yükselten köklü bir modernleşme hareketidir; İnkılapçılık ilkesi de bu dönüşüme süreklilik ve dinamizm kazandırır. Bu nedenle üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["Türk İnkılabı", "Osmanlı Islahatları", "İnkılapçılık"]
+    },
+    {
+      "id": "ink-t4-s11",
+      "kazanim": "Türk kadınının siyasal hakları kazanma kronolojisini 5 Aralık okul etkinliği senaryosunda sıralama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "5 Aralık Dünya Kadın Hakları Günü dolayısıyla bir ortaokulda zaman şeridi hazırlatan okul müdürü, bazı öğrencilerin 1926 Türk Medeni Kanunu ile kadınlara tanınan siyasal hakları birbirine karıştırdığını fark etmiştir. Bunun üzerine öğrencilere, Medeni Kanun'un toplumsal-hukuki eşitlik getirdiğini, siyasal hakların ise üç ayrı yasal aşamada verildiğini açıklamıştır.\n\nOkul müdürünün zaman şeridinde Türk kadınının siyasal haklarını kazanma sırasını doğru gösteren düzenleme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "1930 Belediye – 1933 Muhtarlık – 1934 Milletvekili seçimleri",
+        "B": "1926 Medeni Kanun – 1930 Milletvekili – 1934 Belediye seçimleri",
+        "C": "1930 Muhtarlık – 1933 Belediye – 1934 Milletvekili seçimleri",
+        "D": "1928 Harf İnkılabı – 1930 Belediye – 1933 Cumhurbaşkanlığı seçimleri",
+        "E": "1930 Milletvekili – 1933 Muhtarlık – 1934 Belediye seçimleri"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Cumhuriyet döneminde Türk kadınlarına siyasal haklar kronolojik sırayla 1930'da belediye seçimlerine, 1933'te muhtarlık seçimlerine ve 5 Aralık 1934'te milletvekili seçme ve seçilme hakkına katılma biçiminde tanınmıştır. 1926 Türk Medeni Kanunu ise siyasal hak değil, miras-boşanma-resmî nikâh gibi medeni hakları düzenlediği için B seçeneği yanlıştır.",
+      "ilgili_kavramlar": ["Kadınlara Siyasal Haklar", "Cumhuriyetçilik", "Halkçılık"]
+    },
+    {
+      "id": "ink-t4-s12",
+      "kazanim": "Atatürk ilkelerini okul yönetimi ve demokratik okul kültürü uygulamalarıyla eşleştirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul müdürü, sene başı öğretmenler kurulu toplantısında çağdaş okul kültürüyle Atatürk ilkeleri arasındaki bağı şu üç uygulamayla örneklendirmiştir:\n- 1. Uygulama: Okul öğrenci temsilcisinin tüm öğrencilerin eşit ve serbest oyuyla seçilmesi.\n- 2. Uygulama: Hiçbir öğrenciye ailesinin sosyoekonomik statüsü veya unvanı nedeniyle ayrıcalık tanınmaksızın okul kuralları önünde tam eşit davranılması.\n- 3. Uygulama: Derslerin dogmalardan uzak, akıl ve bilim verilerine dayalı yürütülmesi ve inanç özgürlüğüne saygı gösterilmesi.\n\nOkul müdürünün sıraladığı bu üç uygulama hangi Atatürk ilkeleriyle sırasıyla doğrudan örtüşmektedir?",
+      "siklar": {
+        "A": "Halkçılık – Devletçilik – Milliyetçilik",
+        "B": "Laiklik – Cumhuriyetçilik – İnkılapçılık",
+        "C": "Milliyetçilik – Laiklik – Devletçilik",
+        "D": "Devletçilik – Halkçılık – Cumhuriyetçilik",
+        "E": "Cumhuriyetçilik – Halkçılık – Laiklik"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Serbest seçim ve temsil hakkı Cumhuriyetçilik, ayrıcalıksız tam eşitlik Halkçılık, akıl-bilim temelli yönetim ve vicdan/inanç özgürlüğü ise Laiklik ilkesinin doğrudan karşılığıdır. B seçeneği ilkeleri farklı sırayla eşleştirdiği için çeldiricidir.",
+      "ilgili_kavramlar": ["Cumhuriyetçilik", "Halkçılık", "Laiklik", "Atatürk İlkeleri"]
+    },
+    {
+      "id": "ink-t4-s13",
+      "kazanim": "Tevhid-i Tedrisat ve 1926 Maarif Teşkilatı Kanunu'nun sonuçlarını eğitim yöneticisi toplantısında ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe millî eğitim müdürü, eğitim tarihi seminerinde 3 Mart 1924 Tevhid-i Tedrisat Kanunu ile 2 Mart 1926 Maarif Teşkilatı Hakkında Kanun'un Türk millî eğitim sistemine kazandırdığı yapısal dönüşümleri okul müdürlerine aktarmaktadır.\n\nİlçe millî eğitim müdürünün bu iki yasanın ortak sonuçları arasında aşağıdakilerden hangisini göstermesi **yanlıştır**?",
+      "siklar": {
+        "A": "Ülkedeki tüm eğitim-öğretim kurumlarının Millî Eğitim Bakanlığı çatısı altında birleştirilmesi",
+        "B": "Medrese ve modern mektep ikiliğinin korunarak eğitimde iki farklı müfredatın sürdürülmesi",
+        "C": "Ders programlarının çağdaş, bilimsel, karma ve laik eğitim esaslarına göre yeniden düzenlenmesi",
+        "D": "Din görevlisi ihtiyacını karşılamak üzere İmam Hatip okulları ve İlahiyat Fakültesinin açılması",
+        "E": "Yabancı ve azınlık okullarının devletin eğitim ilkelerine ve Türk müfettişlerin denetimine bağlanması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Tevhid-i Tedrisat Kanunu'nun en temel amacı Osmanlı'dan devralınan medrese-mektep ve yabancı okul ikiliğini korumak değil, tam tersine medreseleri kapatıp bütün okulları MEB'e bağlayarak öğretimde tam birlik ve laiklik sağlamaktır. İmam Hatip okulları ve İlahiyat Fakültesinin açılması ile yabancı okulların MEB denetimine alınması ise bu sürecin gerçek sonuçlarıdır.",
+      "ilgili_kavramlar": ["Tevhid-i Tedrisat Kanunu", "Maarif Teşkilatı Kanunu", "Eğitimde Birlik"]
+    },
+    {
+      "id": "ink-t4-s14",
+      "kazanim": "II. Dünya Savaşı sonrası uluslararası barış ve güvenlik örgütlerini lise sunumu senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede 'II. Dünya Savaşı'nda Türkiye'nin Denge Politikası ve Savaş Sonrası Kuruluşlar' sunumunu hazırlayan öğrenciler şu kronolojiyi tahtaya yazmıştır:\n- Türkiye, 1939–1945 arasında aktif tarafsızlıkla fiilen savaşa girmemiş; Birleşmiş Milletlerin kurucu üyesi olabilmek için 1945 başında Almanya ve Japonya'ya sembolik savaş ilan etmiştir.\n- Savaş sonrası oluşan iki kutuplu dünyada Kore Savaşı'na asker göndererek uluslararası saygınlığını artırmış ve NATO ittifakına kabul edilmiştir.\n\nBu sunumda yer alması gereken Birleşmiş Milletler Güvenlik Konseyinin veto yetkili beş daimî üyesi ile Türkiye'nin NATO'ya kabul edildiği yıl aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "ABD, Almanya, Fransa, İngiltere, Japonya – 1949",
+        "B": "ABD, İtalya, Rusya, Çin, Türkiye – 1955",
+        "C": "ABD, İngiltere, Fransa, Rusya, Çin – 1952",
+        "D": "ABD, İngiltere, Kanada, Fransa, Çin – 1954",
+        "E": "ABD, İngiltere, Almanya, Rusya, İtalya – 1952"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Birleşmiş Milletler Güvenlik Konseyinin veto yetkili beş daimî üyesi ABD, İngiltere, Fransa, Rusya ve Çin'dir; Türkiye ise Kore Savaşı'ndaki katkısının ardından 1952 yılında NATO'ya üye kabul edilmiştir. A seçeneğindeki Almanya ve Japonya II. Dünya Savaşı'nın mağlup devletleri olup daimî üye değildir; 1949 ise NATO'nun kuruluş yılıdır.",
+      "ilgili_kavramlar": ["Birleşmiş Milletler Güvenlik Konseyi", "NATO", "II. Dünya Savaşı Sonrası Dış Politika"]
+    },
+    {
+      "id": "ink-t4-s15",
+      "kazanim": "1929 Dünya Ekonomik Bunalımı sonrası Devletçilik politikasına geçiş sürecini okul semineri senaryosunda yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir meslek lisesinde Cumhuriyet ekonomi tarihi semineri veren Okul Müdürü Faruk Bey, şu tespiti paylaşmıştır: '1927 yılında çıkarılan Teşvik-i Sanayi Kanunu ile özel girişimin büyük sanayi tesisleri kurması desteklenmiş; ancak ülkedeki sermaye yetersizliği ve 1929 Dünya Ekonomik Bunalımı nedeniyle özel sektör tek başına ağır sanayileşmeyi sırtlayamamıştır. Bu nedenle 1930'lu yıllardan itibaren devletin büyük yatırımlara öncülük ettiği yeni bir iktisat politikası benimsenmiştir.'\n\nFaruk Bey'in anlattığı bu dönüşümün temel niteliği aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Özel girişimin bütünüyle yasaklandığı merkeziyetçi komünist ekonomi düzenine geçilmesi",
+        "B": "Yabancı sermayeye tanınan gümrük ayrıcalıklarının genişletilerek dış borçlanmaya gidilmesi",
+        "C": "Devlet yatırımlarının tamamen durdurularak ekonominin yalnızca tarım ihracatına bırakılması",
+        "D": "Özel teşebbüsü de koruyan planlı karma ekonomi (Devletçilik) modeline geçilmesi",
+        "E": "Kamu bankalarının özelleştirilerek sanayi yatırımlarının yerel yönetimlere devredilmesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1929 Dünya Ekonomik Bunalımı ve özel sermaye yetersizliği üzerine 1930'larda benimsenen Atatürk Devletçiliği, özel mülkiyeti ve özel teşebbüsü ortadan kaldırmadan büyük sanayi, maden ve altyapı yatırımlarını devletin planlı biçimde yürüttüğü esnek bir 'karma ekonomi' modelidir. A seçeneği özel mülkiyeti yasaklayan Komünizm'i tarif ettiği için güçlü ama yanlış bir çeldiricidir.",
+      "ilgili_kavramlar": ["Teşvik-i Sanayi Kanunu", "1929 Dünya Ekonomik Bunalımı", "Devletçilik", "Karma Ekonomi"]
+    }
+  ]
+}

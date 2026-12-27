@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-3071",
+  "modul_adi": "3071 Sayılı Dilekçe Hakkı Kanunu",
+  "test_no": 3,
+  "test_adi": "3071 Sayılı Kanun — Test 3 (Amaç, Kapsam, Dilekçe Hakkının Kullanılması ve Yabancıların Karşılıklılık + Türkçe Şartı — m.1–3)",
+  "sorular": [
+    {
+      "id": "mev-3071-t3-s01",
+      "kazanim": "3071 sayılı Kanun'un 1'inci maddesinde düzenlenen temel amacını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 1'inci maddesine göre bu Kanunun temel amacı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yalnızca kamu görevlilerinin disiplin soruşturmalarındaki savunma usullerini belirlemek",
+        "B": "Sadece Türk vatandaşlarının adli mahkemelere dava açma ve temyiz süreçlerini düzenlemek",
+        "C": "İdari kurumların kendi aralarındaki resmî yazışma ve evrak arşivleme esaslarını saptamak",
+        "D": "TBMM'ye ve yetkili makamlara yazı ile başvurma hakkının kullanılma biçimini düzenlemek",
+        "E": "Yabancı uyruklu kişilerin Türkiye'de çalışma ve ikamet izni alma prosedürlerini belirlemek"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "3071 sayılı Kanun'un 1'inci maddesine göre bu Kanunun amacı; Türk vatandaşlarının ve Türkiye'de ikamet eden yabancıların kendileriyle veya kamu ile ilgili dilek ve şikâyetleri hakkında, Türkiye Büyük Millet Meclisine ve yetkili makamlara yazı ile başvurma haklarının kullanılma biçimini düzenlemektir. B şıkkı yargısal dava hakkıyla, C şıkkı ise Resmî Yazışma Yönetmeliğiyle ilgilidir.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Madde 1",
+        "Kanunun Amacı",
+        "Yazı ile Başvurma Hakkı"
+      ]
+    },
+    {
+      "id": "mev-3071-t3-s02",
+      "kazanim": "3071 sayılı Kanun'un kapsamına giren başvuru mercilerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 2'nci maddesine göre bu Kanun, Türk vatandaşları ve Türkiye'de ikamet eden yabancılar tarafından hangi makamlara yapılan dilek ve şikâyet başvurularını kapsar?",
+      "siklar": {
+        "A": "Yalnızca adli yargı mahkemeleri ile Cumhuriyet başsavcılıklarına yapılan başvuruları",
+        "B": "Türkiye Büyük Millet Meclisi ile idari makamlara yapılan başvuruları",
+        "C": "Sadece özel hukuk tüzel kişileri ve meslek odalarına yapılan başvuruları",
+        "D": "Yalnızca Cumhurbaşkanlığı ve Anayasa Mahkemesine yapılan bireysel başvuruları",
+        "E": "Sadece belediyeler ve il özel idarelerinin meclislerine yapılan başvuruları"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "3071 sayılı Kanun'un 2'nci maddesi uyarınca bu Kanun, Türk vatandaşları ve Türkiye'de ikamet eden yabancılar tarafından Türkiye Büyük Millet Meclisi ile idari makamlara yapılan dilek ve şikâyetler hakkındaki başvuruları kapsar. A şıkkındaki yargı mercileri Kanun'un 6'ncı maddesi gereğince zaten kapsam dışındadır; E şıkkı ise idari makamları yalnızca yerel yönetimlerle sınırlandırdığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Madde 2",
+        "Kanunun Kapsamı",
+        "TBMM ve İdari Makamlar"
+      ]
+    },
+    {
+      "id": "mev-3071-t3-s03",
+      "kazanim": "Türkiye'de ikamet eden yabancıların dilekçe hakkından yararlanma koşullarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 3'üncü maddesine göre Türkiye'de ikamet eden yabancıların dilekçe hakkından yararlanabilmesi hangi iki koşulun birlikte gerçekleşmesine bağlıdır?",
+      "siklar": {
+        "A": "En az beş yıl çalışma iznine sahip olmaları ve noter onayı almaları",
+        "B": "Kendi konsolosluklarından izin almaları ve başvuru harcı yatırmaları",
+        "C": "Bir Türk vatandaşının kefil olması ve dilekçenin İngilizce yazılması",
+        "D": "İçişleri Bakanlığından ön onay almaları ve adli sicil kaydı sunmaları",
+        "E": "Karşılıklılık esasının gözetilmesi ve dilekçelerinin Türkçe yazılması"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "3071 sayılı Kanun'un 3'üncü maddesinin ikinci fıkrasına göre Türkiye'de ikamet eden yabancılar, karşılıklılık esası gözetilmek ve dilekçelerinin Türkçe yazılması kaydıyla dilekçe hakkından yararlanabilirler. A ve B şıklarında yer alan çalışma izni süresi, noter onayı, konsolosluk izni veya harç gibi ek yükümlülükler Kanun'da kesinlikle öngörülmemiştir.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Madde 3",
+        "Karşılıklılık Esası",
+        "Türkçe Yazılma Şartı"
+      ]
+    },
+    {
+      "id": "mev-3071-t3-s04",
+      "kazanim": "Dilekçe hakkının konusu ve kullanılma biçimine ilişkin ilkeleri çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 1, 2 ve 3'üncü maddeleri dikkate alındığında aşağıdakilerden hangileri doğrudur?\n\nI. Türk vatandaşları yalnızca kendi kişisel işleriyle değil, kamu ile ilgili dilek ve şikâyetlerle de başvuruda bulunabilir.\nII. Dilekçe hakkının kullanılması için başvurunun yetkili makama sözlü olarak bildirilmesi yeterlidir.\nIII. Dilekçe hakkı yalnızca resmî kurumlardan maaş alan kamu görevlilerine tanınmış bir haktır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "3071 sayılı Kanun'un 3'üncü maddesine göre Türk vatandaşları kendileriyle veya kamu ile ilgili dilek ve şikâyetleri hakkında TBMM'ye ve yetkili makamlara yazı ile başvurma hakkına sahiptirler (I doğru). Başvuru yazılı olmak zorundadır, sözlü bildirim dilekçe hakkı kapsamında değildir (II yanlış). Ayrıca hak sadece kamu görevlilerine değil tüm vatandaşlara ve şartları taşıyan yabancılara tanınmıştır (III yanlış).",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Kamu ile İlgili Dilekçe",
+        "Yazılı Başvuru",
+        "Hak Özneleri"
+      ]
+    },
+    {
+      "id": "mev-3071-t3-s05",
+      "kazanim": "Yabancıların dilekçe hakkını kullanabilme ölçütlerini öncüller üzerinden analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 3'üncü maddesine göre yabancı uyruklu bir kişinin Türkiye'deki idari makamlara dilekçe verebilmesi için aşağıdakilerden hangileri aranır?\n\nI. Türkiye'de ikamet ediyor olması\nII. Ülkesi ile Türkiye arasında karşılıklılık esasının bulunması\nIII. Dilekçesini kendi ülkesinin resmî dilinde yazıp Türkçe özet eklemesi",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "3071 sayılı Kanun'un 3'üncü maddesi uyarınca yabancıların dilekçe hakkından yararlanabilmesi için Türkiye'de ikamet etmeleri (I), karşılıklılık esasının gözetilmesi (II) ve dilekçelerinin bizzat Türkçe yazılması zorunludur. III numaralı öncülde yer alan yabancı dilde yazıp Türkçe özet ekleme yöntemi Kanun'un 'dilekçelerinin Türkçe yazılması' şartını karşılamadığından yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Yabancıların Dilekçe Hakkı",
+        "Türkiye'de İkamet",
+        "Türkçe Şartı"
+      ]
+    },
+    {
+      "id": "mev-3071-t3-s06",
+      "kazanim": "3071 sayılı Kanun'un kapsam ve uygulanma esaslarına aykırı ifadeyi ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un ilk üç maddesi birlikte değerlendirildiğinde aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Türk vatandaşları hem kendileriyle hem de kamuyla ilgili konularda dilekçe verebilir",
+        "B": "Türkiye'de ikamet etmeyen turist yabancılar da karşılıklılık aranmadan dilekçe verebilir",
+        "C": "Dilekçe hakkı, Türkiye Büyük Millet Meclisine ve yetkili idari makamlara karşı kullanılır",
+        "D": "Türkiye'de ikamet eden yabancıların vereceği dilekçelerin Türkçe yazılması zorunludur",
+        "E": "Kanun, dilek ve şikâyetlerin yazı ile bildirilmesine ilişkin usul ve esasları düzenler"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "3071 sayılı Kanun'un 2 ve 3'üncü maddeleri yabancıların dilekçe hakkını üç açık koşula bağlamıştır: Türkiye'de ikamet etmek, karşılıklılık esasının bulunması ve dilekçenin Türkçe yazılması. Dolayısıyla Türkiye'de ikamet etmeyen turistlerin karşılıklılık aranmaksızın bu Kanun kapsamındaki haktan yararlanabileceği söylenemez. A, C, D ve E şıkları m. 1-3 hükümleriyle birebir örtüşmektedir.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "İkamet Şartı",
+        "Karşılıklılık",
+        "Kapsam Sınırları"
+      ]
+    },
+    {
+      "id": "mev-3071-t3-s07",
+      "kazanim": "Türk vatandaşlarının dilekçe hakkının unsurlarını bütüncül olarak çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 3'üncü maddesine göre Türk vatandaşlarının dilekçe hakkını kullanmalarına ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Kendileriyle ilgili dilek ve şikâyetlerini yetkili idari makamlara yazı ile bildirebilirler.\nII. Kamu ile ilgili dilek ve şikâyetlerini Türkiye Büyük Millet Meclisine yazı ile iletebilirler.\nIII. Kendi şahsi menfaatleri doğrudan zedelenmese dahi kamu adına başvuruda bulunabilirler.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "3071 sayılı Kanun'un 3'üncü maddesine göre Türk vatandaşları kendileriyle veya kamu ile ilgili dilek ve şikâyetleri hakkında TBMM'ye ve yetkili makamlara yazı ile başvurabilirler (I ve II doğru). Kamu ile ilgili konularda da başvuru yapılabildiği için idari davalardaki gibi mutlaka kişisel menfaat ihlali aranmaz (III doğru). Bu nedenle üç öncülün üçü de doğrudur.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Madde 3",
+        "Kamu Yararı",
+        "Dilekçe Hakkının Kapsamı"
+      ]
+    },
+    {
+      "id": "mev-3071-t3-s08",
+      "kazanim": "Türkiye'de ikamet etmeyen yabancının yabancı dildeki başvurusunu senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Türkiye'ye bir haftalık turistik gezi amacıyla gelen ve Türkiye'de ikamet izni bulunmayan yabancı uyruklu Bayan Elena, ziyaret ettiği bir tarihî okul binasının çevre düzenlemesiyle ilgili İngilizce olarak yazdığı bir şikâyet dilekçesini ilçe millî eğitim müdürlüğüne vermiştir. 3071 sayılı Kanun'un 3'üncü maddesine göre bu başvurunun hukuki durumu hakkında en doğru değerlendirme hangisidir?",
+      "siklar": {
+        "A": "İkamet ve Türkçe yazım şartları eksik olduğundan 3071 kapsamında dilekçe hakkı doğmaz",
+        "B": "İngilizce uluslararası geçerli dil olduğundan idare dilekçeyi tercüme ettirip cevaplar",
+        "C": "Konu kamu yararıyla ilgili olduğu için yabancı kişinin ikamet şartı aranmaksızın işleme alınır",
+        "D": "Bayan Elena'nın ülkesiyle karşılıklılık varsa ikamet ve dil şartı kendiliğinden ortadan kalkar",
+        "E": "İlçe millî eğitim müdürlüğü dilekçeyi doğrudan TBMM Dilekçe Komisyonuna sevk etmek zorundadır"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "3071 sayılı Kanun'un 3'üncü maddesine göre yabancıların dilekçe hakkından yararlanabilmesi için Türkiye'de ikamet etmeleri, karşılıklılık esasının gözetilmesi ve dilekçelerinin Türkçe yazılması şartlarının birlikte sağlanması gerekir. Somut olayda Bayan Elena hem Türkiye'de ikamet etmemekte hem de dilekçeyi İngilizce yazmaktadır; dolayısıyla 3071 sayılı Kanun kapsamında dilekçe hakkı şartları oluşmamıştır. D şıkkı şartların kümülatif (birlikte) olma özelliğini ihlal ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "İkamet Şartı",
+        "Türkçe Şartı",
+        "Yabancı Başvurusu"
+      ]
+    },
+    {
+      "id": "mev-3071-t3-s09",
+      "kazanim": "Kamu ile ilgili konularda dilekçe hakkının kullanılmasını okul çevresi senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Emekli bir Türk vatandaşı olan Kemal Bey, evinin karşısındaki ilkokulun giriş kapısındaki yaya geçidi işaretlerinin silindiğini fark etmiş ve öğrencilerin güvenliği için önlem alınması talebiyle tüm şekil şartlarını taşıyan bir dilekçeyi ilçe millî eğitim müdürlüğüne vermiştir. Bir görevli, 'Sizin bu okulda okuyan çocuğunuz yok, şahsi ilginiz olmadığı için dilekçenizi alamayız' demiştir. 3071 sayılı Kanun'un 3'üncü maddesine göre görevlinin bu tutumu nasıl değerlendirilir?",
+      "siklar": {
+        "A": "Doğrudur; okul işleriyle ilgili dilekçeleri yalnızca o okulda öğrencisi olan veliler verebilir",
+        "B": "Doğrudur; kamu güvenliği konularında vatandaşlar ancak TBMM'ye başvurabilir, idareye başvuramaz",
+        "C": "Hatalıdır; Türk vatandaşları kamu ile ilgili dilek ve şikâyetlerde de yazı ile başvurabilir",
+        "D": "Kısmen doğrudur; Kemal Bey'in önce okul aile birliğinden yazılı yetki belgesi alması gerekir",
+        "E": "Hatalıdır; ancak Kemal Bey'in dilekçeyi kaymakamlık yerine doğrudan belediye meclisine vermesi gerekirdi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "3071 sayılı Kanun'un 3'üncü maddesine göre Türk vatandaşları yalnızca kendileriyle ilgili değil, 'kamu ile ilgili' dilek ve şikâyetleri hakkında da TBMM'ye ve yetkili makamlara yazı ile başvurma hakkına sahiptirler. Okul önündeki yaya geçidi güvenliği açıkça kamu ile ilgili bir konudur; Kemal Bey'in okulda çocuğunun bulunmaması dilekçe hakkını engellemez. A şıkkı Kanun'daki 'kamu ile ilgili' ibaresini yok saydığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Kamu ile İlgili Başvuru",
+        "Vatandaşlık Hakkı",
+        "Okul Güvenliği"
+      ]
+    },
+    {
+      "id": "mev-3071-t3-s10",
+      "kazanim": "Karşılıklılık ve ikamet şartını sağlayan yabancının dil şartına uymamasını senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Türkiye'de uzun süreli ikamet izniyle yaşayan ve kendi ülkesi ile Türkiye arasında karşılıklılık esası bulunan yabancı uyruklu bir veli, çocuğunun devam ettiği ortaokulun müdürlüğüne adı-soyadı, imzası ve ikametgâh adresini içeren ancak tamamen Almanca yazılmış bir şikâyet dilekçesi vermiştir. 3071 sayılı Kanun'un 3'üncü maddesi uyarınca okul müdürlüğünün yapması gereken doğru değerlendirme hangisidir?",
+      "siklar": {
+        "A": "Karşılıklılık ve ikamet şartı sağlandığı için okulun Almanca öğretmeni dilekçeyi çevirip işleme alır",
+        "B": "Ad-soyad, imza ve adres tam olduğu için dil farkı gözetilmeden otuz gün içinde Almanca cevap verilir",
+        "C": "Yabancı uyruklu veli okul yönetimine değil, yalnızca il millî eğitim müdürlüğüne başvurabilir",
+        "D": "Dilekçenin Türkçe yazılması zorunlu olduğundan bu hâliyle 3071 kapsamında işleme alınamaz",
+        "E": "Okul müdürlüğü dilekçeyi Dışişleri Bakanlığına göndererek yeminli tercüme yapılmasını talep eder"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "3071 sayılı Kanun'un 3'üncü maddesinin ikinci fıkrası, Türkiye'de ikamet eden yabancıların dilekçe hakkından yararlanmasını karşılıklılık esasının yanında 'dilekçelerinin Türkçe yazılması' kaydına bağlamıştır. Somut olayda ikamet, karşılıklılık ve şekil unsurları mevcut olsa bile dilekçe Türkçe yazılmadığı için Kanun şartı yerine getirilmemiştir. A şıkkındaki idarenin tercüme yaptırma zorunluluğu 3071 sayılı Kanun'da yer almaz.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Türkçe Yazılma Şartı",
+        "Yabancı Veli",
+        "Madde 3"
+      ]
+    }
+  ]
+}

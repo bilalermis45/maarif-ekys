@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-1739",
+  "modul_adi": "1739 Sayılı Millî Eğitim Temel Kanunu",
+  "test_no": 12,
+  "test_adi": "1739 METK — Okul Binaları, Araç-Gereçler ve MEB Denetim Yetkisi (m.51–61)",
+  "sorular": [
+    {
+      "id": "mev-1739-t12-s01",
+      "kazanim": "1739 sayılı Kanun'da okul yapımı ve onarımı için MEB bütçesine ödenek kaydetmeye yetkili mercii bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 51'inci maddesine göre ihtiyaç duyulan yerlerde okul yapımı ve onarımı amacıyla kullanılmak üzere Millî Eğitim Bakanlığı bütçesine ödenek kaydetmeye hangi merci yetkilidir?",
+      "siklar": {
+        "A": "Hazine ve Maliye Bakanlığı yetkilidir.",
+        "B": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı yetkilidir.",
+        "C": "İlgili ilin valiliği ile il özel idaresi yetkilidir.",
+        "D": "İçişleri Bakanlığı ile yerel belediyeler yetkilidir.",
+        "E": "Türkiye Büyük Millet Meclisi Plan ve Bütçe Komisyonu yetkilidir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 51'inci maddesine göre her derece ve türdeki eğitim kurumlarına ait bina ve tesisler MEB'ce planlanır ve yaptırılır; ihtiyaç duyulan yerlerde okul yapımı ve onarımı amacıyla kullanılmak üzere Millî Eğitim Bakanlığı bütçesine ödenek kaydetmeye ise Hazine ve Maliye Bakanlığı (Kanun'un eski metninde Maliye Bakanlığı) yetkilidir. En güçlü çeldirici olan B şıkkı yapı işlerindeki teknik rol nedeniyle karıştırılsa da bütçeye ödenek kaydetme yetkisi Hazine ve Maliye Bakanlığına aittir.",
+      "ilgili_kavramlar": [
+        "Okul Binaları ve Tesisleri",
+        "Ödenek Kaydetme",
+        "Hazine ve Maliye Bakanlığı",
+        "1739 Madde 51"
+      ]
+    },
+    {
+      "id": "mev-1739-t12-s02",
+      "kazanim": "1739 sayılı Kanun'a aykırı eğitim faaliyeti yasağının tek istisnasını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 57'nci maddesine göre aşağıdakilerden hangisi hariç olmak üzere bu Kanun hükümlerine aykırı hiçbir eğitim faaliyetinde bulunulamaz?",
+      "siklar": {
+        "A": "Vakıflar tarafından açılacak özel yükseköğretim kurumları hariç",
+        "B": "Belediyelerin yetişkinler için açacağı sanat ve meslek kursları hariç",
+        "C": "Uluslararası kuruluşların Türkiye'de açacağı yabancı dil okulları hariç",
+        "D": "Meslek odalarının çıraklık eğitimi için açacağı atölyeler hariç",
+        "E": "Askerî maksatlarla açılacak okullar hariç"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 57'nci maddesi 'Yasaklık' başlığı altında açıkça 'Askerî maksatlarla açılacak okullar hariç, bu Kanun hükümlerine aykırı hiçbir eğitim faaliyetinde bulunulamaz.' hükmünü düzenlemektedir. En güçlü çeldirici olan C şıkkındaki yabancı dil veya uluslararası okullar dâhil olmak üzere askerî maksatlarla açılanlar dışındaki hiçbir kurum bu yasaklığın istisnası değildir.",
+      "ilgili_kavramlar": [
+        "Yasaklık Hükmü",
+        "Askerî Maksatlı Okullar",
+        "Devletin Denetim Görevi",
+        "1739 Madde 57"
+      ]
+    },
+    {
+      "id": "mev-1739-t12-s03",
+      "kazanim": "Türk vatandaşlarının yurt dışında eğitim, öğrenim ve ihtisas hizmetlerinin düzenlenmesindeki yetkili mercii ve istisnasını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 59'uncu maddesine göre Türk vatandaşlarının yurt dışında eğitim, öğrenim ve ihtisas görmeleri ile ilgili Devlet hizmetlerinin düzenlenmesinden sorumlu kurum ve istisnası hangisidir?",
+      "siklar": {
+        "A": "Dışişleri Bakanlığı sorumludur — diplomat çocukları hariç",
+        "B": "Yükseköğretim Kurulu sorumludur — özel burslu öğrenciler hariç",
+        "C": "Millî Eğitim Bakanlığı sorumludur — askerî öğrenciler hariç",
+        "D": "Cumhurbaşkanlığı sorumludur — lisansüstü öğrenciler hariç",
+        "E": "Millî Eğitim Bakanlığı sorumludur — tıp ve hukuk öğrencileri hariç"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 59'uncu maddesine göre Türk vatandaşlarının yurt dışında eğitim, öğrenim ve ihtisas görmeleri ile ilgili Devlet hizmetlerinin düzenlenmesinden (askerî öğrenciler hariç) Millî Eğitim Bakanlığı sorumludur. En güçlü çeldirici olan B şıkkı yurt dışındaki ihtisas süreçlerini YÖK'e bağlayarak Kanun'un MEB'e verdiği açık düzenleme sorumluluğunu gözden kaçırmaktadır.",
+      "ilgili_kavramlar": [
+        "Yurt Dışı Eğitim",
+        "Askerî Öğrenciler Hariç",
+        "MEB Sorumluluğu",
+        "1739 Madde 59"
+      ]
+    },
+    {
+      "id": "mev-1739-t12-s04",
+      "kazanim": "Eğitim araç ve gereçlerinin tanımı, hazırlanması ve MEB'in görevlerini öncüllü yapıda çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 52 ve 53'üncü maddelerine göre eğitim araç ve gereçlerine ilişkin olarak:\nI. Ders kitapları, öğretmen ve öğrenciye kaynak ve yardımcı olacak basılı eğitim malzemeleri ile milletlerarası standartlarda tespit edilen ders araç ve gereçleri bu kapsamdadır.\nII. Millî Eğitim Bakanlığı; araç ve gereçlerin kullanılış sürelerini, telif haklarını ve ders kitabı fiyatlarını tespit ederek paralı veya parasız olarak ilgililerin yararlanmasına sunmakla görevlidir.\nIII. Özel kesimce hazırlanan veya yabancı ülkelerden getirilen eğitim araç ve gereçleri, Bakanlık izni aranmaksızın okullarda serbestçe kullanılabilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 52'nci maddesi eğitim araç ve gereçlerini ders kitapları, basılı yardımcı eğitim malzemeleri ve milletlerarası standartlarda tespit edilen ders araç-gereçleri olarak tanımlar; 53'üncü madde ise MEB'in bunların kullanılış sürelerini, telif haklarını ve ders kitabı fiyatlarını tespit edip paralı veya parasız sunma görevini düzenler. III. öncül 54'üncü maddeye aykırıdır; çünkü özel kesimce hazırlanan veya yabancı ülkelerden getirilen eğitim araç ve gereçlerinin eğitim kurumlarında kullanılması Millî Eğitim Bakanlığının iznine bağlıdır.",
+      "ilgili_kavramlar": [
+        "Eğitim Araç ve Gereçleri",
+        "Telif Hakları ve Fiyat",
+        "MEB İzni",
+        "1739 Madde 52–54"
+      ]
+    },
+    {
+      "id": "mev-1739-t12-s05",
+      "kazanim": "Askerî eğitim kurumları ile diğer okulların derece ve müfredat tespit usullerini öncüllü yapıda değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 58'inci maddesine göre okulların dereceleri ve müfredatlarının tespitine ilişkin olarak:\nI. Millî Eğitim Bakanlığı veya diğer bir bakanlık tarafından açılmış veya açılacak okullar (askerî liseler dâhil) ile özel okulların derecelerinin tayini Millî Eğitim Bakanlığına aittir.\nII. Askerî eğitim kurumlarının dereceleri ve müfredatı, Millî Savunma Bakanlığı ile birlikte Millî Eğitim Bakanlığınca tespit edilir.\nIII. Özel okulların derece tayini ilgili valilik ile il millî eğitim müdürlüğünün müşterek kararıyla kesinleşir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 58'inci maddesine göre MEB veya diğer bir bakanlık tarafından açılmış veya açılacak okullar (askerî liseler dâhil) ile özel okulların derecelerinin tayini Millî Eğitim Bakanlığına aittir; askerî eğitim kurumlarının dereceleri ve müfredatı ise Millî Savunma Bakanlığı ile birlikte tespit edilir. III. öncül yanlıştır çünkü özel okulların derece tayini valiliğe değil doğrudan Millî Eğitim Bakanlığına aittir. En güçlü çeldirici olan A şıkkı askerî eğitim kurumlarında MSB ile ortak tespit hükmünü gözden kaçırmaktadır.",
+      "ilgili_kavramlar": [
+        "Derece Tayini",
+        "Askerî Eğitim Kurumları",
+        "MSB ve MEB İş Birliği",
+        "1739 Madde 58"
+      ]
+    },
+    {
+      "id": "mev-1739-t12-s06",
+      "kazanim": "Ders kitabı hazırlama, redaksiyon, yarışma ödülü ve özel kesim inceleme ücreti hükümlerini öncüllü yapıda çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 55'inci maddesine göre ders kitapları ve eğitim araç-gereçlerine ilişkin olarak:\nI. Millî Eğitim Bakanlığınca hazırlanacak veya hazırlatılacak kitap ve araç-gereçlerin hazırlama, inceleme ve redaksiyonunda görevlendirilenlere ücret ödenir.\nII. Ders kitaplarına ilişkin yarışmalarda derece alanlara verilecek ödülün ödeme usul ve esasları ile miktarı yönetmelikle belirlenir.\nIII. Özel kesimce hazırlanan ve okullarda ders kitabı olarak okutulmak üzere Bakanlığa gönderilen eserler ücret karşılığı incelenir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "Yalnız I",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 55'inci maddesi bu üç hükmün tamamını açıkça düzenler: MEB'ce hazırlanacak veya hazırlatılacak kitap ve eğitim araç-gereçlerinin hazırlama, inceleme ve redaksiyonunda görevlendirilenlere ücret ödenir; ders kitabı yarışmalarında derece alanlara verilecek ödülün ödeme usul, esas ve miktarı yönetmelikle belirlenir; özel kesimce hazırlanıp okutulmak üzere Bakanlığa gönderilen eserler ise ücret karşılığı incelenir. En güçlü çeldirici olan C şıkkı özel kesim eserlerinin kamu hizmeti gereği ücretsiz incelendiği yanılgısına dayanmaktadır.",
+      "ilgili_kavramlar": [
+        "Redaksiyon Ücreti",
+        "Ders Kitabı Yarışması",
+        "Ücret Karşılığı İnceleme",
+        "1739 Madde 55"
+      ]
+    },
+    {
+      "id": "mev-1739-t12-s07",
+      "kazanim": "1739 sayılı Kanun'da eğitim yüksekokulu kurulması ile Devletin gözetim-denetim sorumluluğunu analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 56 ve 61'inci maddeleri ile ilgili hükümlerine göre aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Eğitim ve öğretim hizmetinin Devlet adına yürütülmesinden, gözetim ve denetiminden Millî Eğitim Bakanlığı sorumludur.",
+        "B": "Öğretmenlik formasyonu veren ve öğretmen yetiştiren MEB'e bağlı eğitim yüksekokulları Cumhurbaşkanı kararı ile kurulabilir.",
+        "C": "Türkiye'de ilköğretim okulu, lise veya dengi okullar Millî Eğitim Bakanlığının izni olmaksızın açılamaz.",
+        "D": "1739 sayılı Millî Eğitim Temel Kanunu hükümlerini yürütme yetkisi Cumhurbaşkanına aittir.",
+        "E": "Millî Eğitim Bakanlığı, okul bina ve tesislerinin planlanmasında diğer bakanlık ve kurumlarla iş birliği yapamaz."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 51'inci maddesine göre her derece ve türdeki eğitim kurumlarına ait bina ve tesisler çevrenin ihtiyacına ve program özelliğine göre Millî Eğitim Bakanlığınca planlanır ve yaptırılır; Millî Eğitim Bakanlığı bu amaçla diğer bakanlık ve kurumlarla iş birliği yapabilir. Dolayısıyla E şıkkı 51'inci maddenin açık metnine aykırıdır. En güçlü çeldirici olan B şıkkındaki eğitim yüksekokullarının Cumhurbaşkanı kararı ile kurulabilmesi hükmü Kanun'da mevcuttur.",
+      "ilgili_kavramlar": [
+        "Devletin Gözetim ve Denetimi",
+        "Eğitim Yüksekokulu",
+        "Bakanlıklar Arası İş Birliği",
+        "1739 Madde 51 ve 56"
+      ]
+    },
+    {
+      "id": "mev-1739-t12-s08",
+      "kazanim": "Yurt dışından getirilen eğitim araç-gereçlerinin okulda kullanılmasında MEB izni şartını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir özel ortaokul müdürü, yabancı bir ülkeden getirtilen fen bilimleri deney setleri ile özel bir yayınevinin hazırladığı ders kitabını, Millî Eğitim Bakanlığının tespit, tasvip veya iznini almaksızın velilerin onayına dayanarak derslerde okutmaya ve kullanmaya başlamıştır. 1739 sayılı Millî Eğitim Temel Kanunu'nun 54'üncü maddesine göre okul müdürünün bu uygulaması hakkında doğru değerlendirme hangisidir?",
+      "siklar": {
+        "A": "Özel okullar kendi kaynaklarını serbestçe seçebileceğinden veli onayı alınması yeterlidir.",
+        "B": "Yalnızca ders kitapları için Bakanlık izni gerekir; yurt dışından gelen deney setleri izne tabi değildir.",
+        "C": "Kitap ve araç-gereçler MEB'ce tespit/tasvip edilir; özel veya yabancı kaynaklar MEB iznine bağlıdır.",
+        "D": "Yabancı ülkelerden getirilen eğitim araçlarının kullanım izni Dışişleri Bakanlığınca verilir.",
+        "E": "İl millî eğitim müdürlüğüne bilgi verilmesi kaydıyla Bakanlık tasvibi olmadan ders kitabı okutulabilir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 54'üncü maddesine göre eğitim kurumlarında okutulacak veya kullanılacak kitap, araç ve gereçler Millî Eğitim Bakanlığınca tespit veya tasvip edilir; özel kesimce hazırlanan veya yabancı ülkelerden getirilen eğitim araç ve gereçlerinin eğitim kurumlarında kullanılması Millî Eğitim Bakanlığının iznine bağlıdır. En güçlü çeldirici olan B şıkkı yalnızca kitapların izne tabi olduğunu varsayarak maddedeki 'araç ve gereçler' kapsamını daraltmaktadır.",
+      "ilgili_kavramlar": [
+        "Kitap ve Araç-Gereç Niteliği",
+        "Tespit ve Tasvip",
+        "Yabancı Kaynak İzni",
+        "1739 Madde 54"
+      ]
+    },
+    {
+      "id": "mev-1739-t12-s09",
+      "kazanim": "Diğer bakanlıklara bağlı okulların denetiminde denkliğin iptali ve düzenleyici işlem yetkisini senaryoda çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Başka bir bakanlığa bağlı olarak faaliyet gösteren bir mesleki lise, Millî Eğitim Bakanlığı müfettişlerince yapılan denetimde uygun eğitim ortamı ve niteliğini taşımadığı gerekçesiyle raporlanmıştır. İlgili bakanlık yetkilileri, okulun kendi teşkilatlarına bağlı olması nedeniyle MEB'in denetim yapamayacağını ve denkliği iptal edemeyeceğini savunmuştur. 1739 sayılı Millî Eğitim Temel Kanunu'nun 58'inci maddesine göre bu savunmaya karşı doğru hukuki hüküm hangisidir?",
+      "siklar": {
+        "A": "Diğer bakanlık okulları yalnızca kendi bakanlıklarının teftişine tabidir; MEB yalnızca tavsiye raporu yazar.",
+        "B": "Denkliğin iptali için her iki bakanlığın müşterek genelge yayımlaması zorunludur.",
+        "C": "MEB denetim yapabilir ancak denkliği iptal etme yetkisi yalnızca Yükseköğretim Kuruluna aittir.",
+        "D": "MEB denetimine tabidir; uygun olmayanın denkliğini MEB iptal eder, esaslar Cumhurbaşkanı yönetmeliğindedir.",
+        "E": "Denkliğin iptali yalnızca il valisinin onayı ve idare mahkemesinin ön kararıyla gerçekleştirilebilir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 58'inci maddesine göre diğer bakanlıklara bağlı okullar Millî Eğitim Bakanlığının gözetim ve denetimine tabidir; gözetim ve denetim sonunda uygun eğitim ortamı ve niteliği taşımayan kurumların denkliği Millî Eğitim Bakanlığınca iptal edilir ve buna ait esas ve usuller Cumhurbaşkanınca çıkarılan bir yönetmelikle düzenlenir. En güçlü çeldirici olan B şıkkı denkliğin iptalini müşterek genelge şartına bağlayarak MEB'in tek başına iptal yetkisini ve Cumhurbaşkanı yönetmeliği hükmünü ihlal etmektedir.",
+      "ilgili_kavramlar": [
+        "Diğer Bakanlık Okulları",
+        "Denkliğin İptali",
+        "Gözetim ve Denetim",
+        "1739 Madde 58"
+      ]
+    },
+    {
+      "id": "mev-1739-t12-s10",
+      "kazanim": "Diğer bakanlık okullarının program-yönetmelik onay süreci ile okul açma izni şartını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir bakanlık, kendi görev alanına giren bir teknik meslek lisesinin öğretim programını ve okul yönetmeliğini tek başına hazırlayıp yürürlüğe koymuş; aynı ilde bir dernek de Millî Eğitim Bakanlığından izin almadan lise dengi bir eğitim kurumu açmıştır. 1739 sayılı Millî Eğitim Temel Kanunu'nun 58'inci maddesine göre bu iki işlemin hukuki durumu aşağıdakilerden hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Bakanlık kendi okulunun yönetmeliğini tek başına çıkarabilir; dernek okulu ise valilik onayıyla açılabilir.",
+        "B": "Program ve yönetmelik ilgili bakanlıkla MEB tarafından birlikte yapılıp MEB'ce onanır; MEB izni olmadan okul açılamaz.",
+        "C": "Program ve yönetmelik yalnızca ilgili bakanlıkça onanır; derneklerin lise açması yalnızca belediye ruhsatına bağlıdır.",
+        "D": "Programları YÖK hazırlar ve ilgili bakanlık onaylar; lise dengi okullar yalnızca kanunla açılabilir.",
+        "E": "Diğer bakanlık okulları 1739 sayılı Kanun kapsamı dışındadır; yalnızca resmî okullar MEB iznine tabidir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 58'inci maddesine göre Türkiye'de ilköğretim okulu, lise veya dengi okullar Millî Eğitim Bakanlığının izni olmaksızın açılamaz; diğer bakanlıklara bağlı lise ve dengi okulların program ve yönetmelikleri ise ilgili bakanlıkla Millî Eğitim Bakanlığı tarafından birlikte yapılır ve Millî Eğitim Bakanlığınca onanır. En güçlü çeldirici olan A şıkkı dernek okulunu valilik onayına bağlayıp diğer bakanlığa tek taraflı yönetmelik yetkisi tanıdığı için 58'inci maddeye aykırıdır.",
+      "ilgili_kavramlar": [
+        "Okul Açma İzni",
+        "Program ve Yönetmelik Onayı",
+        "MEB ve İlgili Bakanlık",
+        "1739 Madde 58"
+      ]
+    }
+  ]
+}

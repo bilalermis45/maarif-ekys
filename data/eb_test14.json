@@ -1,0 +1,325 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-insan-kaynaklari",
+  "modul_adi": "Eğitimde İnsan Kaynakları Yönetimi",
+  "test_no": 14,
+  "test_adi": "Eğitimde İnsan Kaynakları — Seri 3 (İş Analizi, Seçme, Oryantasyon ve Stres/Tükenmişlik)",
+  "sorular": [
+    {
+      "id": "eb-t14-s01",
+      "kazanim": "İKY işlevleri içinde iş analizi ile iş tanımı arasındaki bağı kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Eğitimde insan kaynakları yönetimi kapsamında kurumda iş alanlarını, işleri ve işlemleri ayrıntılı olarak inceleyip bu verilerden yararlanarak görevlerin kapsamını belirleyen temel süreç aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Örgüt içi ücret ve bordro kayıtlarının düzenlenmesi",
+        "B": "İş analizine dayalı iş tanımlarının oluşturulması",
+        "C": "Çalışanların yıllık izin ve rapor takibinin yapılması",
+        "D": "Birimler arası hizmet içi eğitim takviminin ilanı",
+        "E": "Sendikalarla toplu sözleşme görüşmelerinin yürütülmesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Taymaz'ın sıraladığı İKY işlevlerine göre önce kurumda işler analiz edilerek iş alanları ve işlemler belirlenir, ardından bu analizlerden yararlanılarak iş tanımları hazırlanır. En güçlü çeldirici olan ücret ve bordro kayıtlarının düzenlenmesi ise geleneksel özlük ve mali kayıt işlemlerine odaklanır; işin kapsamını tanımlamaz.",
+      "ilgili_kavramlar": [
+        "İş Analizi",
+        "İş Tanımı",
+        "İKY İşlevleri"
+      ]
+    },
+    {
+      "id": "eb-t14-s02",
+      "kazanim": "İKY işlev sınıflamasında istihdam sürecinin alt başlıklarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "İnsan kaynakları yönetiminin istihdam işlevi kapsamında personel planlaması ve personel sağlama çalışmalarıyla birlikte yer alan temel alt süreç aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sosyal yardım ve hizmetlerin belirlenmesi",
+        "B": "Disiplin ve şikâyet süreçlerinin yürütülmesi",
+        "C": "Sendikalarla toplu sözleşme yapılması",
+        "D": "Uygun nitelikteki personelin seçilmesi",
+        "E": "Örgüt içi başarı değerlendirme çalışması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "İKY işlev sınıflamasında istihdam başlığı altında personel planlaması, personel sağlama ve personel seçme alt süreçleri bir bütün olarak yer alır. En güçlü çeldirici olan başarı değerlendirme ise geliştirme işlevinin alt süreçleri arasında konumlandırıldığı için istihdam kapsamında değerlendirilmez.",
+      "ilgili_kavramlar": [
+        "İstihdam İşlevi",
+        "Personel Seçme",
+        "Personel Planlaması"
+      ]
+    },
+    {
+      "id": "eb-t14-s03",
+      "kazanim": "İş başı eğitim yöntemlerinden monitör aracılığıyla eğitimi tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Karmaşık ve teknik beceri gerektiren işlerde, eğitim formasyonu bulunmayan ustabaşılara bırakılmak yerine pedagojik ve teknik bilgiyle donatılmış seçilmiş görevlilerin yürüttüğü iş başı eğitim yöntemi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Monitör aracılığıyla eğitim yöntemi",
+        "B": "Staj yoluyla mesleki uyum ve eğitim",
+        "C": "Örnek olay incelemesi yöntemi",
+        "D": "Birimler arası rotasyon uygulaması",
+        "E": "İşletme oyunları benzetim tekniği"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Monitör (kılavuz) aracılığıyla eğitimde kalifiye personel arasından seçilen kişiler pedagojik ve teknik bilgilerle donatılarak özellikle alt kademe çalışanların eğitiminde görevlendirilir. En güçlü çeldirici olan staj yoluyla eğitim ise personele ileride yapacağı görevlere ilişkin iş şartlarını tanıtma ve sorumluluk kazandırmaya odaklanır.",
+      "ilgili_kavramlar": [
+        "Monitör Eğitimi",
+        "İş Başı Eğitim",
+        "Pedagojik Donanım"
+      ]
+    },
+    {
+      "id": "eb-t14-s04",
+      "kazanim": "Örgüt kültürünün çalışanların stres ve tükenmişlik düzeyi üzerindeki etkisini kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Eğitim kurumlarında kapalı ve otoriter bir örgüt kültürünün egemen olması durumunda çalışanlar arasında aşağıdaki olumsuz psikolojik yansımalardan hangisinin gözlenmesi **beklenmez**?",
+      "siklar": {
+        "A": "Kuruma yönelik yoğun kaygı duygusu",
+        "B": "Yönetime karşı güvensizlik tutumu",
+        "C": "Görevle ilgili düşük iş doyumu",
+        "D": "İlerleyen süreçte mesleki tükenmişlik",
+        "E": "Karar alma süreçlerine aktif katılım"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kapalı ve otoriter örgüt kültüründe çalışanlarda kaygı, güvensizlik, düşük iş doyumu ve mesleki tükenmişlik gibi olumsuz psikolojik yansımalar ortaya çıkar. Karar mekanizmalarına aktif katılım ve yüksek sorumluluk üstlenme ise demokratik örgüt kültürünün ayırt edici özelliğidir.",
+      "ilgili_kavramlar": [
+        "Örgüt Kültürü",
+        "Mesleki Tükenmişlik",
+        "İş Doyumu"
+      ]
+    },
+    {
+      "id": "eb-t14-s05",
+      "kazanim": "Oryantasyon eğitiminin temel kapsamını ve hedef kitlesini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Oryantasyon eğitimiyle ilgili;\nI. Kuruma yeni giren personele olduğu kadar kurum içinde birim değiştiren personele de uygulanır.\nII. Çalışanın en kısa zaman diliminde işe uyum sağlaması hedeflenir.\nIII. Sadece kuramsal anlatım yöntemine dayanarak yürütülmesi zorunludur.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Oryantasyon eğitimi, kuruma yeni katılan veya birim değiştiren çalışanlara işe başlamadan önce ya da başlar başlamaz verilir ve en az zamanda işe uyum sağlanmasını amaçlar. Üçüncü öncül yanlıştır; oryantasyonda anlatım dışında örnek olay, işletme oyunları, rol oynama ve in basket gibi teknikler de kullanılır.",
+      "ilgili_kavramlar": [
+        "Oryantasyon Eğitimi",
+        "İşe Uyum",
+        "Eğitim Teknikleri"
+      ]
+    },
+    {
+      "id": "eb-t14-s06",
+      "kazanim": "İKY'nin açıklık ve bilimsellik ilkelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "İnsan kaynakları yönetiminin çağdaş ilkeleriyle ilgili;\nI. Açıklık ilkesi, çalışanların örgütsel amaçlar ve işin sonuçları hakkında bilgi talep edebilmesini kapsar.\nII. Bilimsellik ilkesi, insan kaynaklarına ilişkin bilgi ve becerilerin bilimsel yöntemle irdelenip örgüte kazandırılmasını gerektirir.\nIII. İnsana saygı ilkesi, insanı yalnızca maliyet unsuru olarak kayıt altında tutmaya odaklanır.\n\nifadelerinden hangileri **yanlıştır**?",
+      "siklar": {
+        "A": "Yalnız III",
+        "B": "Yalnız I",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Açıklık ve bilimsellik ilkelerine ilişkin ilk iki ifade doğrudur; çağdaş İKY şeffaf bilgi akışını ve bilimsel yaklaşımı esas alır. Üçüncü öncül ise yanlıştır çünkü insanı yalnızca maliyet unsuru ve kayıt nesnesi görmek geleneksel personel yönetiminin anlayışıdır, insana saygı ilkesiyle çelişir.",
+      "ilgili_kavramlar": [
+        "Açıklık İlkesi",
+        "Bilimsellik İlkesi",
+        "İnsana Saygı"
+      ]
+    },
+    {
+      "id": "eb-t14-s07",
+      "kazanim": "İK İş Ortağı ve Stratejik İK yaklaşımlarını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Çağdaş İKY yaklaşımlarından İK İş Ortağı ve Stratejik İK yaklaşımları hakkında;\nI. İK iş ortağı yaklaşımında uzmanlar, iş stratejilerini desteklemek üzere iş liderleriyle iş birliği yapar.\nII. Stratejik İK yaklaşımı, örgütün rekabet avantajını sürdürmesine ve iş sonuçlarını artırmasına yardımcı olmayı amaçlar.\nIII. Her iki yaklaşım da İK işlevini yalnızca maaş hesaplamaları ve personel kayıt işleriyle sınırlar.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "İK iş ortağı yaklaşımı liderlerle iş birliği içinde stratejik hedefleri desteklemeye, stratejik İK yaklaşımı ise rekabet avantajı ve iş sonuçlarını güçlendirmeye odaklanır. Üçüncü öncül ise İK işlevini maaş ve personel kaydıyla sınırlayan geleneksel yaklaşımı tanımladığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "İK İş Ortağı",
+        "Stratejik İKY",
+        "Geleneksel Yaklaşım"
+      ]
+    },
+    {
+      "id": "eb-t14-s08",
+      "kazanim": "Personel geliştirme programlarının uygulama hazırlık boyutlarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Geliştirme programlarının uygulanması öncesinde eğitim ortamı hazırlanırken yanıtlanması gereken temel sorular ve kapsamlarıyla ilgili;\nI. 'Kim öğretecek' sorusu denetmen, koordinatör, rehber kişi, alan uzmanı ve çalışanları kapsar.\nII. 'Nasıl öğretecek' sorusu düzenlenecek öğretim ortamı ve kullanılacak yöntemlerin seçimine odaklanır.\nIII. Uygulama aşamasında yalnızca okul dışından getirilen uzmanların görev alması şarttır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Personel geliştirme etkinliklerinin planlanmasında kim, nerede ve nasıl öğretecek soruları yanıtlanır; 'kim' boyutunda denetmen, rehber, alan uzmanı ve çalışanlar yer alır. Üçüncü öncül yanlıştır; kurum içindeki deneyimli çalışanlar ve koordinatörler de geliştirme sürecinde eğitici rol üstlenebilir.",
+      "ilgili_kavramlar": [
+        "Personel Geliştirme",
+        "Eğitim Ortamı",
+        "Eğitici Seçimi"
+      ]
+    },
+    {
+      "id": "eb-t14-s09",
+      "kazanim": "Gözetimci nezaretinde eğitim ile coaching yöntemlerinin özelliklerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "İş başı eğitim yöntemleriyle ilgili;\nI. Gözetimci nezaretinde eğitim, düşük maliyetli ve uygulaması kolay en eski yöntemlerden biridir.\nII. Coaching eğitiminde amirler personelin başarısını sistemli gözlemleyip denetleyerek değerlendirir.\nIII. İş başı eğitim yöntemlerinin tamamında çalışanın uzun süreli olarak görev yerinden ayrılması gerekir.\n\nyargılarından hangileri **söylenemez**?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Gözetimci nezaretinde eğitim düşük maliyetli ve yaygın bir yöntemdir; coaching ise amirlerin sistemli gözlem ve geri bildirimine dayanır. Üçüncü öncül söylenemez, çünkü iş başı eğitim yöntemlerinin temel esası çalışanı kuruluştan ve işinden uzaklaştırmadan, işi yürütürken eğitmektir.",
+      "ilgili_kavramlar": [
+        "Gözetimci Nezaretinde Eğitim",
+        "Coaching",
+        "İş Başı Eğitim"
+      ]
+    },
+    {
+      "id": "eb-t14-s10",
+      "kazanim": "İKY'nin geliştirme, ücretleme ve bütünleştirme işlevlerinin alt süreçlerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "İnsan kaynakları yönetimi işlevlerinden;\nI. Geliştirme işlevi; sosyalizasyon, başarı değerlendirme, hizmet içi eğitim ve kariyer geliştirmeyi içerir.\nII. Ücretleme işlevi; ücret belirleme, sosyal yardım ve hizmetler alt süreçlerinden oluşur.\nIII. Bütünleştirme işlevi; sendikalar, toplu sözleşme, iş güvenliği ile şikâyet ve disiplin konularını kapsar.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "İKY işlev sınıflamasına göre geliştirme (sosyalizasyon, başarı değerlendirme, hizmet içi eğitim, kariyer), ücretleme (ücret belirleme, sosyal yardım) ve bütünleştirme (sendika, iş güvenliği, disiplin) alt süreçlerinin üçü de doğru eşleştirilmiştir. Diğer seçenekler bu bütünlüklü sınıflamanın eksik bir bölümünü yansıttığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Geliştirme İşlevi",
+        "Ücretleme İşlevi",
+        "Bütünleştirme İşlevi"
+      ]
+    },
+    {
+      "id": "eb-t14-s11",
+      "kazanim": "Oryantasyon tekniklerinden in basket yöntemini senaryoda teşhis etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "İlçe millî eğitim müdürlüğü tarafından düzenlenen yönetici adayları oryantasyon programında katılımcılara varsayımsal olarak görevden ayrılan bir okul müdürünün masasında biriken dilekçe, kriz notu ve planlama dosyaları verilir. Adaylardan belirlenen süre içinde bu makamı fiilen devralmış gibi çözüm üretip karar almaları istenir.\n\nBu uygulama aşağıdaki eğitim tekniklerinden hangisidir?",
+      "siklar": {
+        "A": "İn basket masa başı eğitim tekniği",
+        "B": "Monitör aracılığıyla eğitim tekniği",
+        "C": "İş değiştirme ve rotasyon uygulaması",
+        "D": "Düzey belirleme amaçlı konferans yöntemi",
+        "E": "Gözetimci nezaretinde saha eğitimi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "İn basket tekniğinde katılımcılardan hayali bir kurumda varsayımsal olarak görevden ayrılan yöneticilerden boşalan yerleri doldurmaları ve işleri yöneterek problemlere çözüm bulmaları istenir. En güçlü çeldirici olan iş değiştirme (rotasyon) ise kurgusal bir masa başı uygulama değil, kurumun gerçek birimlerinde belirli sürelerle fiilen çalışmaya dayanır.",
+      "ilgili_kavramlar": [
+        "İn Basket Yöntemi",
+        "Yönetici Oryantasyonu",
+        "Karar Verme"
+      ]
+    },
+    {
+      "id": "eb-t14-s12",
+      "kazanim": "Oryantasyon tekniklerinden işletme oyunları yöntemini senaryoda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir eğitim kurumunda göreve başlayan müdür yardımcıları için gerçek okul bütçesi ve personel krizini taklit eden bir benzetim ortamı hazırlanır. Katılımcıların, kurumun geleceğini doğrudan etkileyecek kararlar alma baskısı altında yeteneklerini sergilemeleri ve ani gelişmelere tepki vermeleri beklenir.\n\nBu etkinlik aşağıdaki eğitim tekniklerinden hangisine örnek oluşturur?",
+      "siklar": {
+        "A": "Anlatım ve konferans temelli seminer",
+        "B": "Kıdemli personel yanında gözetimli çalışma",
+        "C": "Programlanmış soru-cevaplı bireysel öğretim",
+        "D": "Farklı şubelerde planlı görev rotasyonu",
+        "E": "İşletme oyunları benzetim yöntemi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "İşletme oyunları yönteminde bir sorunun benzetimi yapılarak katılımcıların kuruluşu etkileyecek kararlar alma durumunda tepki göstermeleri beklenir ve yeteneklerini ortaya çıkaracak zorlayıcı bir ortam kurulur. En güçlü çeldirici olan anlatım temelli seminer ise katılımcıyı pasif dinleyici konumunda bıraktığı için bu etkileşimli benzetim yapısını karşılamaz.",
+      "ilgili_kavramlar": [
+        "İşletme Oyunları",
+        "Benzetim Ortamı",
+        "Oryantasyon Teknikleri"
+      ]
+    },
+    {
+      "id": "eb-t14-s13",
+      "kazanim": "İş başı eğitim yöntemlerinden coaching uygulamasını okul senaryosunda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, yeni göreve başlayan bir öğretmeni dönem boyunca sistemli biçimde gözlemlemekte; kendisine özel görevler vererek ders sonlarında yapıcı yorumlar, uyarılar, öğütler ve yönlendirici sorularla mesleki gelişimini sürekli değerlendirmektedir.\n\nOkul müdürünün uyguladığı bu iş başı eğitim yöntemi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İn basket masa başı alıştırması",
+        "B": "Coaching (yönlendirme) eğitimi",
+        "C": "Geleneksel anlatım yöntemi",
+        "D": "İşletme oyunları uygulaması",
+        "E": "Uzman liderliğinde konferans"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Coaching (yönlendirme) eğitimi, personelin başarı düzeyinin amiri tarafından sistemli olarak gözlemlenmesi ve özel görev verme, yorum yapma, eleştirme, uyarma, öğüt verme ve soru sorma yollarıyla değerlendirilmesi esasına dayanır. En güçlü çeldirici olan in basket tekniği ise gerçek görev başındaki süreli gözlemden farklı olarak varsayımsal yönetici dosyaları üzerinde yapılan bir alıştırmadır.",
+      "ilgili_kavramlar": [
+        "Coaching",
+        "Yönlendirme Eğitimi",
+        "Geri Bildirim"
+      ]
+    },
+    {
+      "id": "eb-t14-s14",
+      "kazanim": "Örgüt iklimi ve stres/tükenmişlik sorununa yönelik yönetici müdahalesini değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Katı hiyerarşinin ve kapalı örgüt kültürünün hâkim olduğu bir lisede öğretmenlerde yüksek kaygı, yönetime güvensizlik, düşük iş doyumu ve mesleki tükenmişlik belirtileri gözlemlenmektedir. Yeni atanan okul müdürü bu tabloyu iyileştirmek amacıyla öncelikli bir değişim planı hazırlamaktadır.\n\nOkul müdürünün aşağıdaki adımlardan hangisini atması en etkili sonucu verir?",
+      "siklar": {
+        "A": "Devam ve izin kayıtlarına yönelik denetim sıklığını artırması",
+        "B": "Öğretmenlerden gelen eleştirileri toplantı gündeminden çıkarması",
+        "C": "Zümreler arasındaki bilgi paylaşımını üst yönetimle sınırlandırması",
+        "D": "Karar alma süreçlerine katılımı destekleyen demokratik kültür kurması",
+        "E": "Kurum içi kuralları sertleştirerek tek yönlü talimat sistemini güçlendirmesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Demokratik örgüt kültürüne sahip kurumlarda çalışanlar karar mekanizmalarına daha aktif katılabilir ve örgütsel süreçlerde daha fazla sorumluluk üstlenebilir; bu da kaygı ve tükenmişliği azaltır. En güçlü çeldirici olan denetim sıklığını artırma veya tek yönlü talimat sistemini güçlendirme ise kapalı-otoriter kültürü pekiştirerek stres ve güvensizliği daha da derinleştirir.",
+      "ilgili_kavramlar": [
+        "Demokratik Örgüt Kültürü",
+        "Tükenmişlik",
+        "İş Doyumu"
+      ]
+    },
+    {
+      "id": "eb-t14-s15",
+      "kazanim": "Oryantasyon tekniklerinden örnek olay yöntemini okul içi problem çözmede seçme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okulda göreve yeni başlayan aday öğretmenlerle yapılan uyum toplantısında müdür yardımcısı, geçmiş yıllarda yaşanmış bir veli-öğretmen iletişim krizini tüm ayrıntılarıyla yazılı olarak dağıtır. Grubun olayı tartışarak değerlendirmesini, bilinçli düşünmesini ve etkili çözüm kararları üretmesini sağlar.\n\nMüdür yardımcısının yararlandığı oryantasyon tekniği aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Gözetimci nezaretinde saha eğitimi",
+        "B": "Planlı birim değiştirme rotasyonu",
+        "C": "Gerçek durum temelli örnek olay yöntemi",
+        "D": "Teknik donanımlı monitör yönlendirmesi",
+        "E": "Örgüt içi staj ve sorumluluk eğitimi dersi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Örnek olay yönteminin temel amacı, bir tartışma ortamı içinde gerçek bir durumu veya problemi bütün ayrıntılarıyla gruba inceleterek katılanları bilinçli düşünmeye, etkili kararlar almaya ve çözüm bulmaya yöneltmektir. En güçlü çeldirici olan staj ve sorumluluk eğitimi ise bir vakanın grupça tartışılmasına değil, işin fiili şartları içinde uygulamalı deneyim kazanmaya dayanır.",
+      "ilgili_kavramlar": [
+        "Örnek Olay Yöntemi",
+        "Oryantasyon Eğitimi",
+        "Problem Çözme"
+      ]
+    }
+  ]
+}

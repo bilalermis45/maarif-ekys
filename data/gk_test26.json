@@ -1,0 +1,341 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-guncel",
+  "modul_adi": "Güncel Olaylar ve Genel Kültür Bilgileri",
+  "test_no": 26,
+  "test_adi": "Güncel & Kültür — Seri 7 (Uluslararası Kuruluşlar, UNESCO Türkiye Mirasları ve Temel Yurttaşlık/Kültür)",
+  "sorular": [
+    {
+      "id": "gk-t26-s01",
+      "kazanim": "Birleşmiş Milletlere bağlı ihtisas kuruluşlarının görev alanlarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Birleşmiş Milletler çatısı altında faaliyet gösteren; dünya genelinde çocuk haklarını korumak, çocukların temel eğitim, beslenme, aşılama ve acil insani yardım ihtiyaçlarını karşılamak amacıyla kurulan uluslararası kuruluş aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İnsanlığın ortak kültür ve doğa mirasını koruyan UNESCO",
+        "B": "Küresel gıda güvenliği ve tarım politikalarını yürüten FAO",
+        "C": "Çalışma hayatı ve işçi hakları standartlarını belirleyen ILO",
+        "D": "Salgın hastalıklar ve küresel halk sağlığını izleyen WHO",
+        "E": "Çocuk hakları ve çocuklara insani yardım sağlayan UNICEF"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "UNICEF (Birleşmiş Milletler Çocuklara Yardım Fonu), 1946 yılında kurulmuş olup dünya genelinde çocuk haklarının savunulması, çocukların eğitim, sağlık ve acil yardım ihtiyaçlarının karşılanması için çalışır. UNESCO ise eğitim, bilim ve kültür alanlarında çalışıp özellikle dünya kültür ve doğa mirasını korumaya odaklandığından çeldiricidir.",
+      "ilgili_kavramlar": [
+        "UNICEF",
+        "Birleşmiş Milletler",
+        "Çocuk Hakları",
+        "UNESCO"
+      ]
+    },
+    {
+      "id": "gk-t26-s02",
+      "kazanim": "Uluslararası eğitim değerlendirme programlarını ve bağlı olduğu kuruluşu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Üye ülkeler arasında ekonomik iş birliğini ve kalkınmayı teşvik etmenin yanı sıra, 15 yaş grubundaki öğrencilerin okuma, matematik ve fen okuryazarlığını ölçen Uluslararası Öğrenci Değerlendirme Programını (PISA) üç yılda bir düzenleyen kuruluş aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Merkezi Brüksel'de bulunan savunma ittifakı NATO",
+        "B": "Ekonomik İşbirliği ve Kalkınma Örgütü olan OECD",
+        "C": "Avrupa'da güvenlik ve iş birliğini yürüten AGİT",
+        "D": "Merkezi Paris'te bulunan kültür kuruluşu UNESCO",
+        "E": "Küresel ticaret kurallarını denetleyen DTÖ örgütü"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "OECD (Ekonomik İşbirliği ve Kalkınma Örgütü), merkezi Paris'te bulunan ve Türkiye'nin de kurucu üyeleri arasında yer aldığı kuruluştur; eğitim sistemlerini karşılaştırmak amacıyla 3 yılda bir PISA araştırmasını düzenler. UNESCO kültür-bilim-eğitim politikaları üretmekle birlikte PISA sınavını gerçekleştiren kurum değildir.",
+      "ilgili_kavramlar": [
+        "OECD",
+        "PISA",
+        "Uluslararası Kuruluşlar",
+        "Eğitim Değerlendirme"
+      ]
+    },
+    {
+      "id": "gk-t26-s03",
+      "kazanim": "Türk dünyası uluslararası iş birliği örgütlerinin kuruluş ve merkez bilgilerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3 Ekim 2009 tarihinde imzalanan Nahçıvan Anlaşması ile Azerbaycan, Kazakistan, Kırgızistan ve Türkiye arasında temeli atılan, sonradan Özbekistan'ın da tam üye olarak katıldığı ve genel sekreterlik merkezi İstanbul'da bulunan uluslararası örgüt aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Merkezi Ankara'da bulunan kültür örgütü TÜRKSOY",
+        "B": "Türkiye'nin dış kalkınma yardımlarını yürüten TİKA",
+        "C": "Yurt dışında Türk dili ve kültürünü tanıtan Yunus Emre Enstitüsü",
+        "D": "İstanbul merkezli Türk Devletleri Teşkilatı (TDT)",
+        "E": "Uluslararası burslu öğrenci işlerini yürüten YTB"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Türk Devletleri Teşkilatı (eski adıyla Türk Konseyi), 3 Ekim 2009 Nahçıvan Anlaşması ile kurulmuş olup merkezi İstanbul'dadır; Türkiye, Azerbaycan, Kazakistan, Kırgızistan ve Özbekistan tam üyeleridir. En güçlü çeldirici olan TÜRKSOY ise 1993 yılında kurulmuş, merkezi Ankara'da bulunan ve Türkmenistan'ın da tam üye olduğu kültür teşkilatıdır.",
+      "ilgili_kavramlar": [
+        "Türk Devletleri Teşkilatı",
+        "Nahçıvan Anlaşması",
+        "TÜRKSOY",
+        "Türk Dünyası"
+      ]
+    },
+    {
+      "id": "gk-t26-s04",
+      "kazanim": "Türkiye'den UNESCO Dünya Mirası Listesi'ne eklenen güncel kültür varlıklarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Frig uygarlığının siyasi ve kültürel başkenti olarak bilinen, Ankara'nın Polatlı ilçesi sınırlarında yer alan ve 2023 yılında UNESCO Dünya Mirası Listesi'ne kaydedilen arkeolojik yerleşim alanı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ankara Polatlı'daki Gordion Antik Kenti",
+        "B": "Malatya Battalgazi'deki Arslantepe Höyüğü",
+        "C": "Şanlıurfa sınırlarındaki Göbeklitepe Ören Yeri",
+        "D": "Çorum Boğazkale'deki Hitit başkenti Hattuşa",
+        "E": "İzmir Selçuk'ta bulunan Efes Antik Kenti"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Friglerin başkenti Gordion (Ankara-Polatlı), 2023 yılında Anadolu'nun Ortaçağ Dönemi Ahşap Hipostil Camileri ile birlikte UNESCO Dünya Mirası Listesi'ne dâhil edilmiştir. Çeldiricilerden Arslantepe Höyüğü 2021'de, Göbeklitepe 2018'de, Hattuşa 1986'da ve Efes ise 2015 yılında listeye alınmıştır.",
+      "ilgili_kavramlar": [
+        "Gordion",
+        "UNESCO Dünya Mirası",
+        "Frigler",
+        "Arslantepe"
+      ]
+    },
+    {
+      "id": "gk-t26-s05",
+      "kazanim": "Birleşmiş Milletler temel organlarının görev ve merkezlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Birleşmiş Milletler (BM) teşkilatı ve temel organlarıyla ilgili olarak;\nI. BM Güvenlik Konseyinin merkezi New York'ta olup beş daimî üyenin (ABD, Rusya, Çin, İngiltere, Fransa) veto yetkisi bulunmaktadır.\nII. BM'nin temel yargı organı olan Uluslararası Adalet Divanı, Hollanda'nın Lahey kentinde görev yapmaktadır.\nIII. Birleşmiş Milletlerin tüm temel organları ve ihtisas kuruluşlarının merkezleri İsviçre'nin Cenevre kentinde toplanmıştır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "BM Güvenlik Konseyi New York'ta toplanır ve beş daimî üyesinin veto hakkı vardır; BM'nin ana yargı organı Uluslararası Adalet Divanı ise Lahey'dedir. Üçüncü öncül yanlıştır çünkü BM kuruluşlarının merkezleri farklı kentlere dağılmıştır (örneğin UNESCO Paris'te, FAO Roma'da, BM Genel Merkezi New York'tadır).",
+      "ilgili_kavramlar": [
+        "Birleşmiş Milletler",
+        "Güvenlik Konseyi",
+        "Uluslararası Adalet Divanı",
+        "Lahey"
+      ]
+    },
+    {
+      "id": "gk-t26-s06",
+      "kazanim": "NATO'nun kuruluş amacı, merkezi ve Türkiye'nin üyelik sürecini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Kuzey Atlantik Antlaşması Örgütü (NATO) ile ilgili olarak;\nI. 1949 yılında kolektif savunma amacıyla kurulmuş olup karargâh merkezi Belçika'nın başkenti Brüksel'dedir.\nII. Türkiye, Kore Savaşı'ndaki katkılarının da etkisiyle 1952 yılında Yunanistan ile birlikte NATO'ya üye olmuştur.\nIII. NATO, yalnızca Avrupa Birliği üyesi devletlerin katılabildiği bölgesel bir ekonomik iş birliği örgütüdür.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "NATO 1949'da kurulan, merkezi Brüksel'de bulunan bir kolektif savunma ittifakıdır ve Türkiye 1952 yılında üye olmuştur. Üçüncü öncül yanlıştır çünkü NATO ekonomik değil askerî-siyasi bir savunma örgütüdür ve ABD, Kanada, İngiltere, Norveç ile Türkiye gibi Avrupa Birliği üyesi olmayan devletleri de kapsar.",
+      "ilgili_kavramlar": [
+        "NATO",
+        "Kolektif Savunma",
+        "Brüksel",
+        "1952 Üyeliği"
+      ]
+    },
+    {
+      "id": "gk-t26-s07",
+      "kazanim": "Türk Devletleri Teşkilatı ile TÜRKSOY'un üye ve merkez yapılarını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türk dünyasındaki uluslararası kuruluşlardan Türk Devletleri Teşkilatı (TDT) ve TÜRKSOY'un yapıları incelendiğinde;\nI. TDT'nin gözlemci üyeleri arasında Macaristan, Türkmenistan ve Kuzey Kıbrıs Türk Cumhuriyeti yer almaktadır.\nII. 1993 yılında kurulan TÜRKSOY'un merkezi Ankara olup Türkmenistan bu kuruluşun tam üyelerinden biridir.\nIII. TDT ve TÜRKSOY, üye ülkeler arasında siyasi, ekonomik ve kültürel dayanışmayı güçlendirmeyi amaçlamaktadır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "İstanbul merkezli TDT'de beş tam üyenin yanında Macaristan, Türkmenistan ve KKTC gözlemci statüsündedir; Ankara merkezli TÜRKSOY'da (1993) ise Türkmenistan altı tam üyeden biridir. Her iki teşkilat da Türk dünyasında iş birliği ve ortak kültürel mirası geliştirme hedefini taşır; dolayısıyla üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "Türk Devletleri Teşkilatı",
+        "TÜRKSOY",
+        "Gözlemci Üyeler",
+        "Türkmenistan"
+      ]
+    },
+    {
+      "id": "gk-t26-s08",
+      "kazanim": "Türkiye'nin UNESCO Dünya Mirası Listesi'ne eklenen son kültür varlıklarını kronolojik çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'nin UNESCO Dünya Mirası Listesi'ndeki son dönem kayıtlarıyla ilgili olarak;\nI. 2023 yılında listeye giren 'Anadolu'nun Ortaçağ Dönemi Ahşap Hipostil Camileri' arasında Konya Beyşehir Eşrefoğlu Camii ve Afyonkarahisar Ulu Cami de yer alır.\nII. Malatya'nın Battalgazi ilçesindeki Arslantepe Höyüğü 2021 yılında, Şanlıurfa'daki Göbeklitepe ise 2018 yılında listeye kaydedilmiştir.\nIII. Türkiye'den UNESCO Dünya Mirası Listesi'ne kabul edilen varlıklar yalnızca arkeolojik antik kentlerden oluşmakta olup karma miras alanı yoktur.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "2023'te listeye alınan Anadolu'nun Ahşap Hipostil Camileri (Eşrefoğlu Camii, Afyonkarahisar Ulu Cami, Sivrihisar Ulu Cami, Mahmut Bey Camii, Ahi Şerafettin Camii) ile 2021 Arslantepe ve 2018 Göbeklitepe bilgileri doğrudur. Üçüncü öncül yanlıştır çünkü Göreme-Kapadokya ile Pamukkale-Hierapolis hem doğal hem kültürel değer taşıyan karma miras alanlarımızdır.",
+      "ilgili_kavramlar": [
+        "Ahşap Hipostil Camiler",
+        "Arslantepe",
+        "Göbeklitepe",
+        "Karma Miras"
+      ]
+    },
+    {
+      "id": "gk-t26-s09",
+      "kazanim": "1982 Anayasası'na göre Cumhuriyetin temel nitelikleri ve kuvvetler ayrılığı ilkelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Temel yurttaşlık bilgisi ve 1982 Anayasası'nın başlangıç ile temel ilkeleri dikkate alındığında;\nI. Türkiye Cumhuriyeti; toplumun huzuru, millî dayanışma ve adalet anlayışı içinde demokratik, laik ve sosyal bir hukuk devletidir.\nII. Yasama yetkisi Türk Milleti adına Türkiye Büyük Millet Meclisine, yargı yetkisi ise bağımsız ve tarafsız mahkemelere aittir.\nIII. Türkiye Büyük Millet Meclisi sahip olduğu yasama yetkisini gerekli gördüğü hâllerde yürütme organına devredebilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1982 Anayasası'nın 2. maddesi Cumhuriyetin demokratik, laik ve sosyal hukuk devleti niteliğini; 7. ve 9. maddeleri ise yasama yetkisinin TBMM'ye, yargı yetkisinin bağımsız ve tarafsız mahkemelere ait olduğunu düzenler. Üçüncü öncül yanlıştır çünkü Anayasa'nın 7. maddesine göre yasama yetkisi TBMM'nindir ve kesinlikle devredilemez.",
+      "ilgili_kavramlar": [
+        "1982 Anayasası",
+        "Hukuk Devleti",
+        "Kuvvetler Ayrılığı",
+        "Yasama Yetkisi"
+      ]
+    },
+    {
+      "id": "gk-t26-s10",
+      "kazanim": "Türkiye'nin kamu diplomasisi ve dış kalkınma kuruluşlarının görevlerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'nin yurt dışına yönelik kalkınma, kültür ve diaspora politikalarını yürüten kurumlarıyla ilgili olarak;\nI. 1992 yılında kurulan TİKA, yurt dışı ofisleri aracılığıyla Türkiye'nin kalkınma yardımları, restorasyon ve altyapı projelerini koordine eder.\nII. 2007 yılında kurulan Yunus Emre Enstitüsü, yurt dışındaki kültür merkezleriyle Türk dilini, tarihini ve sanatını dünyaya tanıtır.\nIII. 2010 yılında kurulan Yurt Dışı Türkler ve Akraba Topluluklar Başkanlığı (YTB), yalnızca Türkiye içindeki belediye hizmetlerini denetler.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "TİKA (1992) Türkiye'nin dış kalkınma ve restorasyon projelerini, Yunus Emre Enstitüsü (2007) ise yurt dışında Türkçe öğretimi ve kültür diplomasisini yürütür; her ikisi de Ankara merkezlidir. Üçüncü öncül yanlıştır çünkü YTB belediyeleri denetlemez; yurt dışında yaşayan Türkler, akraba topluluklar ve Türkiye Bursları kapsamındaki uluslararası öğrencilerle ilgilenir.",
+      "ilgili_kavramlar": [
+        "TİKA",
+        "Yunus Emre Enstitüsü",
+        "YTB",
+        "Kamu Diplomasisi"
+      ]
+    },
+    {
+      "id": "gk-t26-s11",
+      "kazanim": "Türkiye'deki UNESCO Dünya Mirası alanlarını bulundukları illerle okul etkinliğinde eşleştirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, Kültür ve Turizm Haftası kapsamında okul koridorunda 'UNESCO Dünya Mirası Listesi'ndeki Değerlerimiz' başlıklı bir fotoğraf sergisi açmıştır. Sergideki bilgi etiketleri incelendiğinde aşağıdaki miras alanı ve il eşleştirmelerinden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Göbeklitepe Arkeolojik Alanı — Şanlıurfa ili sınırları içinde yer alır",
+        "B": "Arslantepe Höyüğü — Malatya ilinin Battalgazi ilçesinde bulunur",
+        "C": "Hattuşa Hitit Başkenti — Çorum ilinin Boğazkale ilçesinde yer alır",
+        "D": "Selimiye Camii ve Külliyesi — Bursa ilinin merkezinde bulunur",
+        "E": "Gordion Antik Kenti — Ankara ilinin Polatlı ilçesinde yer alır"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Mimar Sinan'ın ustalık eseri olan ve 2011 yılında UNESCO Dünya Mirası Listesi'ne giren Selimiye Camii ve Külliyesi Bursa'da değil, Edirne'de yer almaktadır. Bursa'daki UNESCO Dünya Mirası alanı ise 'Bursa ve Cumalıkızık: Osmanlı İmparatorluğunun Doğuşu' başlığıyla kayıtlıdır; diğer dört eşleştirme doğrudur.",
+      "ilgili_kavramlar": [
+        "Selimiye Camii",
+        "UNESCO Türkiye Mirasları",
+        "Göbeklitepe",
+        "Hattuşa"
+      ]
+    },
+    {
+      "id": "gk-t26-s12",
+      "kazanim": "Türk eğitim tarihindeki temel kuramları öğretmenler kurulu senaryosunda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulda yapılan hizmet içi eğitim seminerinde iki öğretmen eğitimde ıslahatın nereden başlaması gerektiğini tartışmaktadır. Birinci öğretmen 'Eğitimi düzeltmeye tepeden, yani üniversite ve yükseköğretimden başlamalıyız; kaliteli hocalar yetişince alt kademeler de gelişir.' derken, ikinci öğretmen 'Ağaç kökten beslenir; eğitimde reform ilköğretimden ve temel eğitimden başlamalıdır.' görüşünü savunmaktadır. İki öğretmenin dile getirdiği bu görüşler Türk eğitim tarihinde sırasıyla hangi iki kuram ve düşünürle eşleşir?",
+      "siklar": {
+        "A": "Emrullah Efendi (Tuba Ağacı) — Satı Bey (Kiraz Ağacı)",
+        "B": "Satı Bey (Tuba Ağacı) — Emrullah Efendi (Kiraz Ağacı)",
+        "C": "İsmail Hakkı Baltacıoğlu (Köy Enstitüsü) — Ziya Gökalp (Tuba Ağacı)",
+        "D": "Ziya Gökalp (Kiraz Ağacı) — Hasan Ali Yücel (Tuba Ağacı)",
+        "E": "Emrullah Efendi (Kiraz Ağacı) — İsmail Hakkı Tonguç (Tuba Ağacı)"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Osmanlı Maarif Nazırı Emrullah Efendi, kökleri gökte olan 'Tuba Ağacı' benzetmesiyle eğitim reformunun yükseköğretimden (tepeden) başlamasını savunmuştur. Buna karşı çıkan Satı Bey (Mustafa Satı el-Husri) ise 'Kiraz Ağacı' kuramıyla eğitimin temelden, yani ilköğretimden başlayarak güçlendirilmesi gerektiğini ileri sürmüştür.",
+      "ilgili_kavramlar": [
+        "Tuba Ağacı Kuramı",
+        "Kiraz Ağacı Kuramı",
+        "Emrullah Efendi",
+        "Satı Bey"
+      ]
+    },
+    {
+      "id": "gk-t26-s13",
+      "kazanim": "Uluslararası örgütlerin kuruluş amaçlarını çalıştay senaryosunda doğru ilişkilendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe millî eğitim müdürlüğünün düzenlediği 'Küresel Vatandaşlık ve Uluslararası Örgütler' çalıştayında öğretmenler çeşitli uluslararası kuruluşların görev alanlarını özetleyen bilgi kartları hazırlamıştır. Hazırlanan aşağıdaki kartlardan hangisinde verilen bilgi uluslararası kuruluşun görev alanı bakımından **söylenemez**?",
+      "siklar": {
+        "A": "UNESCO — Eğitim, bilim, kültür iş birliği ve dünya mirasının korunması",
+        "B": "FAO — Roma merkezli olarak küresel gıda güvenliği ve tarımın geliştirilmesi",
+        "C": "UNICEF — Çocuk haklarının korunması, eğitim ve acil insani yardım sağlanması",
+        "D": "OECD — Ekonomik kalkınma iş birliği ve PISA eğitim araştırmasının yürütülmesi",
+        "E": "NATO — Dünya genelinde temel eğitim müfredat standartlarının belirlenmesi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "NATO (Kuzey Atlantik Antlaşması Örgütü), üye devletlerin kolektif güvenliğini ve savunmasını amaçlayan askerî-siyasi bir ittifaktır; dünya genelinde temel eğitim müfredatı belirlemek gibi bir görevi yoktur. UNESCO, FAO, UNICEF ve OECD'ye ilişkin diğer dört karttaki görev ve merkez tanımları ise doğrudur.",
+      "ilgili_kavramlar": [
+        "NATO",
+        "FAO",
+        "UNESCO",
+        "OECD",
+        "UNICEF"
+      ]
+    },
+    {
+      "id": "gk-t26-s14",
+      "kazanim": "Türk tarihindeki öncü ilk kadınların alanlarını kültür etkinliğinde ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü, 8 Mart Dünya Kadınlar Günü programında öğrencilerin Türk tarihindeki öncü kadınları doğru tanıması için soru-cevap yarışması düzenlemiştir. Yarışmada sunucu, 'Türkiye'nin ilk kadın pilotu ile dünyanın ilk kadın savaş pilotu sıkça karıştırılmaktadır.' diyerek bu iki öncü ismin sırasıyla söylenmesini istemiştir. Yarışmada tam puan almak isteyen öğrencinin vermesi gereken doğru yanıt aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İlk kadın pilot Sabiha Gökçen — İlk kadın savaş pilotu Leman Altınçekiç",
+        "B": "İlk kadın pilot Bedriye Tahir Gökmen — İlk kadın savaş pilotu Sabiha Gökçen",
+        "C": "İlk kadın pilot Leman Altınçekiç — İlk kadın savaş pilotu Bedriye Tahir Gökmen",
+        "D": "İlk kadın pilot Halet Çambel — İlk kadın savaş pilotu Sabiha Gökçen",
+        "E": "İlk kadın pilot Safiye Ali — İlk kadın savaş pilotu Bedriye Tahir Gökmen"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Türkiye'nin ilk kadın pilotu (Gökmen Bacı olarak da anılan) Bedriye Tahir Gökmen, dünyanın ilk kadın savaş pilotu ise Mustafa Kemal Atatürk'ün manevi kızı Sabiha Gökçen'dir. Çeldiricilerden Leman Altınçekiç Türkiye'nin ve NATO'nun ilk kadın jet pilotu, Safiye Ali ilk kadın doktor, Halet Çambel ise olimpiyatlara katılan ilk Türk kadın sporcu ve arkeologdur.",
+      "ilgili_kavramlar": [
+        "Bedriye Tahir Gökmen",
+        "Sabiha Gökçen",
+        "Leman Altınçekiç",
+        "Öncü Kadınlar"
+      ]
+    },
+    {
+      "id": "gk-t26-s15",
+      "kazanim": "Güncel kültür, bilim ve ödül bilgilerini okul bilgilendirme panosunda doğrulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulun Sosyal Bilgiler ve Kültür Kulübü, 2025 yılı güncel kültür ve bilim olaylarını içeren 'Yılın Öne Çıkanları' panosu hazırlamıştır. Panoda yer alan aşağıdaki bilgilerden hangisi güncel kültür verilerine göre **yanlıştır**?",
+      "siklar": {
+        "A": "TEKNOFEST 2025, 17-21 Eylül 2025 tarihlerinde İstanbul Atatürk Havalimanı'nda düzenlenmiştir",
+        "B": "Atatürk Uluslararası Barış Ödülü, Birleşmiş Milletler Genel Sekreteri António Guterres'e verilmiştir",
+        "C": "2015 Nobel Kimya Ödülü'nü DNA onarımı çalışmasıyla kazanan Türk bilim insanı Uğur Şahin'dir",
+        "D": "2025 yılında 97. Oscar Ödülleri'nde En İyi Film ödülünü Sean Baker'ın yönettiği Anora kazanmıştır",
+        "E": "1915 Çanakkale Köprüsü'nün 2023 metrelik orta açıklığı Cumhuriyetin 100. yılını simgelemektedir"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "2015 Nobel Kimya Ödülü'nü 'DNA Onarımı' alanındaki öncü çalışmalarıyla kazanan Türk bilim insanı Uğur Şahin değil, Prof. Dr. Aziz Sancar'dır; Prof. Dr. Uğur Şahin ise Özlem Türeci ile birlikte BioNTech bünyesinde mRNA tabanlı COVID-19 aşısını geliştirmiştir. Diğer dört seçenekteki 2025 TEKNOFEST, Atatürk Barış Ödülü, 97. Oscar ve 1915 Çanakkale Köprüsü bilgileri doğrudur.",
+      "ilgili_kavramlar": [
+        "Aziz Sancar",
+        "TEKNOFEST 2025",
+        "António Guterres",
+        "1915 Çanakkale Köprüsü"
+      ]
+    }
+  ]
+}

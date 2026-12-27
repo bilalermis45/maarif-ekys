@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-5",
+  "modul_adi": "Farklılaştırma ve Kapsayıcılık (Zenginleştirme, Destekleme, Okul Temelli Planlama)",
+  "test_no": 5,
+  "test_adi": "Zenginleştirme Yaklaşımı III — Ürün ve Öğrenme Ortamı Boyutları",
+  "sorular": [
+    {
+      "id": "m5-t5-s01",
+      "kazanim": "Zenginleştirmenin Ürün boyutundaki altı alt bölümü diğer boyutlardan ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ndeki zenginleştirme tablosuna göre aşağıdakilerden hangisi **Ürün** boyutunun alt bölümleri arasında **yer almaz**?",
+      "siklar": {
+        "A": "Gerçek Hayat Problemleri",
+        "B": "Gerçek Alıcı Kitle",
+        "C": "Ürün Değerlendirmesi",
+        "D": "Keşifçi Öğrenme",
+        "E": "Dönüşümler"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'deki zenginleştirme tablosunda Ürün boyutunun altı alt bölümü Gerçek Hayat Problemleri, Gerçek Alıcı Kitle, Ürün Değerlendirmesi, Sentez Ürün, Üründe Çeşitlilik ve Dönüşümler'dir. Keşifçi Öğrenme ise gözlem, deney ve veri toplama etkinliklerini içeren Süreç boyutunun alt bölümüdür.",
+      "ilgili_kavramlar": ["Zenginleştirme Ürün Boyutu", "Keşifçi Öğrenme", "Dönüşümler"]
+    },
+    {
+      "id": "m5-t5-s02",
+      "kazanim": "Ürün boyutundaki Dönüşümler alt bölümünü tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'deki zenginleştirme tablosunun Ürün boyutunda 'Mevcut ürünler, yeni bağlamlarda kullanılmalı ve değiştirilmeli' açıklamasına karşılık gelen alt bölüm aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Üründe Çeşitlilik",
+        "B": "Dönüşümler",
+        "C": "Sentez Ürün",
+        "D": "Gerçek Alıcı Kitle",
+        "E": "Ürün Değerlendirmesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Zenginleştirmenin Ürün boyutunda mevcut ürünlerin yeni bağlamlarda kullanılması ve değiştirilmesi 'Dönüşümler' alt bölümüyle ifade edilir. Sentez Ürün yaratıcı ve orijinal ürünlere odaklanmayı, Üründe Çeşitlilik ise farklı ürün türlerinin teşvik edilmesini anlatır.",
+      "ilgili_kavramlar": ["Dönüşümler", "Sentez Ürün", "Zenginleştirme Ürün Boyutu"]
+    },
+    {
+      "id": "m5-t5-s03",
+      "kazanim": "Zenginleştirmenin Öğrenme Ortamı boyutundaki üç alt bölümü bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ndeki zenginleştirme tablosunda **Öğrenme Ortamı** boyutunu oluşturan üç alt bölüm aşağıdakilerden hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Ortamın Tanımı ve Önemi — Tercihler — Öğrenen Merkezli Ortamlar",
+        "B": "Erişilebilir Teknoloji — Sessiz Çalışma Alanları — Yapılandırılmış Rutin",
+        "C": "Geleneksel Fiziksel Ortamlar — Çevrim İçi Ortamlar — Sosyal Ortamlar",
+        "D": "Soyutluk — Karmaşıklık — Organizasyon",
+        "E": "Gerçek Hayat Problemleri — Gerçek Alıcı Kitle — Dönüşümler"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'deki zenginleştirme tablosunda Öğrenme Ortamı boyutu; Ortamın Tanımı ve Önemi, Tercihler ve Öğrenen Merkezli Ortamlar olmak üzere üç alt bölümden oluşur. Erişilebilir teknoloji, sessiz çalışma alanları ve yapılandırılmış günlük rutin ise Destekleme tablosunun Öğrenme Ortamı bölümünde yer alır.",
+      "ilgili_kavramlar": ["Zenginleştirme Öğrenme Ortamı", "Ortamın Tanımı ve Önemi", "Tercihler", "Öğrenen Merkezli Ortamlar"]
+    },
+    {
+      "id": "m5-t5-s04",
+      "kazanim": "Gerçek Hayat Problemleri, Gerçek Alıcı Kitle ve Ürün Değerlendirmesi ilkelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Zenginleştirme tablosunun Ürün boyutundaki ilkelere ilişkin aşağıdaki ifadelerden hangileri Ortak Metin ile birebir uyumludur?\n\nI. Gerçek Hayat Problemleri kapsamında gerçek ve ilgi çekici problemlere odaklanılmalıdır.\nII. Gerçek Alıcı Kitle kapsamında projeler yalnızca sınıf içi notlandırmada değil gerçek hedef kitlelere sunulmalıdır.\nIII. Ürün Değerlendirmesi kapsamında değerlendirmeler profesyonel ürün kriterlerine göre yapılmalıdır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'deki Ürün tablosunda Gerçek Hayat Problemleri gerçek ve ilgi çekici problemlere odaklanmayı, Gerçek Alıcı Kitle projelerin gerçek hedef kitlelere sunulmasını, Ürün Değerlendirmesi ise değerlendirmelerin profesyonel ürün kriterlerine göre yapılmasını öngörür. Üç öncülün hepsi doğru olduğundan eksik seçenekler elenir.",
+      "ilgili_kavramlar": ["Gerçek Hayat Problemleri", "Gerçek Alıcı Kitle", "Ürün Değerlendirmesi", "Profesyonel Ürün Kriterleri"]
+    },
+    {
+      "id": "m5-t5-s05",
+      "kazanim": "Sentez Ürün alt bölümünü Üründe Çeşitlilik ve Dönüşümler'den ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'deki zenginleştirme Ürün tablosunda 'Yaratıcı ve orijinal ürünlere odaklanılmalı' açıklaması aşağıdaki alt bölümlerden hangisine aittir?",
+      "siklar": {
+        "A": "Dönüşümler",
+        "B": "Üründe Çeşitlilik",
+        "C": "Sentez Ürün",
+        "D": "Ürün Değerlendirmesi",
+        "E": "Gerçek Hayat Problemleri"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Zenginleştirme Ürün tablosunda yaratıcı ve orijinal ürünlere odaklanmayı tanımlayan alt bölüm 'Sentez Ürün'dür. Güçlü çeldirici olan 'Dönüşümler' mevcut ürünlerin yeni bağlamlarda kullanılmasını ve değiştirilmesini, 'Üründe Çeşitlilik' ise ürün çeşitliliğinin teşvik edilmesini ifade eder.",
+      "ilgili_kavramlar": ["Sentez Ürün", "Üründe Çeşitlilik", "Dönüşümler"]
+    },
+    {
+      "id": "m5-t5-s06",
+      "kazanim": "Zenginleştirmenin Öğrenme Ortamı boyutundaki üç ilkenin açıklamalarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Zenginleştirme tablosunun Öğrenme Ortamı boyutuna ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Öğrenme ortamı, öğrencilere etkileşim ve öğrenme fırsatları sunan alanlar olarak tanımlanmalı ve tasarlanmalıdır.\nII. Öğrencilerin öğrenme profilleri ve ortam tercihleri çeşitlidir ve bu tercihler değişken olmalıdır.\nIII. Öğrenen merkezli ortamlarda öğretmen bilgiyi tek yönlü aktaran değil, öğrencilerin kendi fikir ve ilgilerini keşfetmelerinde yönlendirici rol üstlenen kişidir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'deki Öğrenme Ortamı tablosu; ortamın etkileşim ve öğrenme fırsatları sunan alanlar olarak tasarlanmasını, öğrencilerin çeşitli ortam tercihlerinin değişken olmasını ve öğrencilerin kendi fikir ile ilgilerini keşfetmelerine olanak tanıyan, öğretmenin yönlendirici rolü üstlendiği öğrenen merkezli ortamların oluşturulmasını öngörür. Üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["Ortamın Tanımı ve Önemi", "Tercihler", "Öğrenen Merkezli Ortamlar"]
+    },
+    {
+      "id": "m5-t5-s07",
+      "kazanim": "Zenginleştirilmiş öğrenme tasarımlarının program bileşenleriyle bütünlüğünü kavrama",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki zenginleştirilmiş öğrenme tasarımlarının temel amacı hakkında aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Programın temel bileşenleri olan bilgi, beceri, değer ve eğilimlere hâkim öğrencileri içerik, süreç ve üründe zenginleştirir.",
+        "B": "Öğrencilerin içeriği keşfetmelerine ve öğrendiklerini sergilemelerine olanak tanıyan uygulamaları kapsar.",
+        "C": "Hazırbulunuşluk, ilgi, yetenek ve öğrenme profillerini gözeterek sürecin sonunda bir ürün ortaya koymayı amaçlar.",
+        "D": "Programın temel bilgi ve değerlerine henüz ulaşamayan öğrencilerin akranlarına yetişmesini önceler.",
+        "E": "İçeriğin daha derin ve karmaşık hâle getirilmesini, sürecin farklı düşünme biçimlerini desteklemesini hedefler."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'e göre zenginleştirme, programın temel bileşenlerini oluşturan bilgi, beceri, değer ve eğilimlere hâkim olan öğrencilerin içerik, süreç ve ürün boyutunda zenginleştirilmesini hedefler. Programın temel bileşenlerinde desteğe ihtiyaç duyan öğrencilerin akranlarına yetişmesini önceleyen yaklaşım zenginleştirme değil desteklemedir.",
+      "ilgili_kavramlar": ["Zenginleştirilmiş Öğrenme Tasarımları", "Program Bileşenleri", "Destekleme Ayrımı"]
+    },
+    {
+      "id": "m5-t5-s08",
+      "kazanim": "Gerçek Alıcı Kitle ve Ürün Değerlendirmesi ilkelerini okul projesinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen lisesinde coğrafya ve biyoloji öğretmenlerinin rehberliğinde yürütülen zenginleştirme projesinde öğrenciler, ilçedeki kuraklık sorununa yönelik su verimliliği raporu ve sulama prototipi geliştirmiştir. Hazırlanan rapor ve prototip, yalnızca öğretmen tarafından puanlanmak yerine ilçe tarım müdürlüğü uzmanlarına sunulmuş ve mühendislik-raporlama standartlarına dayalı profesyonel ölçütlerle değerlendirilmiştir.\n\nBu uygulama zenginleştirmenin Ürün boyutundaki hangi iki alt bölümü doğrudan karşılamaktadır?",
+      "siklar": {
+        "A": "Gerçek Alıcı Kitle ve Ürün Değerlendirmesi",
+        "B": "Seçimde Özgürlük ve Süreç Çeşitlendirmesi",
+        "C": "Soyutluk, Karmaşıklık ve Organizasyon",
+        "D": "Ortamın Tanımı ve Önemi ile Öğrenen Merkezli Ortamlar",
+        "E": "Öğretim Hızı ve Araştırma Yöntemleri"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Projelerin ilçe tarım müdürlüğü uzmanları gibi gerçek hedef kitlelere sunulması 'Gerçek Alıcı Kitle', değerlendirmelerin profesyonel ürün kriterlerine göre yapılması ise 'Ürün Değerlendirmesi' alt bölümüdür. Seçimde Özgürlük ve Araştırma Yöntemleri Süreç boyutunda yer aldığından doğru cevap değildir.",
+      "ilgili_kavramlar": ["Gerçek Alıcı Kitle", "Ürün Değerlendirmesi", "Profesyonel Ürün Kriterleri"]
+    },
+    {
+      "id": "m5-t5-s09",
+      "kazanim": "Tercihler ve Öğrenen Merkezli Ortamlar alt bölümlerini sınıf yönetimi senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul yöneticisi ders gözlemi sırasında, öğretmenin sınıf düzenini öğrencilerin değişen çalışma tercihlerine göre farklı etkinlik alanlarına ayırdığını, öğrencilerin kendi fikir ve ilgi alanlarını keşfetmelerine fırsat verdiğini ve kendisinin bilgi aktarıcı değil yönlendirici bir rehber rolü üstlendiğini kaydetmiştir.\n\nYöneticinin gözlemlediği bu sınıf ortamı, zenginleştirmenin Öğrenme Ortamı boyutundaki hangi iki alt bölümü birlikte örneklendirmektedir?",
+      "siklar": {
+        "A": "Ekonomiklik ve Yöntemler alt bölümlerini",
+        "B": "Sentez Ürün ve Dönüşümler alt bölümlerini",
+        "C": "Üst Düzey Düşünme ve Akıl Yürütme alt bölümlerini",
+        "D": "Gerçek Hayat Problemleri ve Üründe Çeşitlilik alt bölümlerini",
+        "E": "Tercihler ve Öğrenen Merkezli Ortamlar alt bölümlerini"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Öğrencilerin öğrenme profilleri ve ortam tercihlerinin çeşitli ve değişken olmasına göre sınıfın uyarlanması 'Tercihler', öğrencilerin kendi fikir ve ilgilerini keşfetmelerine olanak tanıyan ve öğretmenin yönlendirici rol üstlendiği yapı ise 'Öğrenen Merkezli Ortamlar' alt bölümüdür. Diğer seçenekler İçerik, Süreç veya Ürün boyutlarına aittir.",
+      "ilgili_kavramlar": ["Tercihler", "Öğrenen Merkezli Ortamlar", "Yönlendirici Öğretmen Rolü"]
+    },
+    {
+      "id": "m5-t5-s10",
+      "kazanim": "Dönüşümler ve Üründe Çeşitlilik alt bölümlerini sınıf içi üretim görevinde ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul Türkçe öğretmeni, önceki ünitede yazılan kısa hikâyeleri öğrencilerin yeni bir bağlamda radyo tiyatrosu metnine, etkileşimli dijital haritaya veya kısa belgesel senaryosuna dönüştürmelerini istemiş; her grubun farklı türde bir ürün geliştirmesini teşvik etmiştir.\n\nÖğretmenin mevcut ürünleri yeni bağlamlarda değiştirerek yeniden kullanması ve farklı ürün türlerini desteklemesi, zenginleştirmenin Ürün boyutundaki hangi iki alt bölümü yansıtmaktadır?",
+      "siklar": {
+        "A": "Gerçek Alıcı Kitle ve Ürün Değerlendirmesi",
+        "B": "Soyutluk ve Karmaşıklık",
+        "C": "Dönüşümler ve Üründe Çeşitlilik",
+        "D": "Seçkin Kişiler ve Çeşitlilik",
+        "E": "Açık Uçluluk ve Keşifçi Öğrenme"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Mevcut ürünlerin (kısa hikâyelerin) yeni bağlamlarda kullanılması ve değiştirilmesi Ürün boyutundaki 'Dönüşümler', öğrencilerin radyo tiyatrosu, dijital harita veya senaryo gibi farklı ürün türleri ortaya koymasının teşvik edilmesi ise 'Üründe Çeşitlilik' alt bölümüdür. Çeşitlilik tek başına İçerik boyutunda program dışı konu/disiplinleri ifade ettiği için Üründe Çeşitlilik ile karıştırılmamalıdır.",
+      "ilgili_kavramlar": ["Dönüşümler", "Üründe Çeşitlilik", "Zenginleştirme Ürün Boyutu"]
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "ders_id": "inkilap-tarihi",
+  "konular": [
+    {
+      "id": "konu-ink-01",
+      "ders_id": "inkilap-tarihi",
+      "unit_id": "ink-milli-mucadele",
+      "baslik": "Mondros'tan Kongrelere Millî Mücadele Hazırlık Dönemi",
+      "alt_baslik": "Kavramlar, Fikir Akımları, I. Dünya Savaşı, Mondros, Cemiyetler, Genelge-Kongreler, Misak-ı Millî ve TBMM",
+      "sure_dk": 10,
+      "ozet": "30 Ekim 1918'de imzalanan Mondros Mütarekesi'nin 7. ve 24. maddeleriyle Osmanlı fiilen sona ermiş ve Anadolu işgale açık hâle gelmiştir. Halkın önce bölgesel Millî Cemiyetler ve Kuva-yı Millîye ile başlattığı direniş, Mustafa Kemal'in 19 Mayıs 1919'da Samsun'a çıkışıyla ulusal bir programa kavuşmuştur. Havza ve Amasya Genelgeleri, Erzurum ve Sivas Kongreleri, Amasya Görüşmeleri ve Misak-ı Millî süreci 16 Mart 1920'de İstanbul'un resmen işgali üzerine 23 Nisan 1920'de TBMM'nin açılmasıyla kurumsal egemenliğe ulaşmıştır.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Temel Kavramlar ve Osmanlı'yı Kurtarma Fikir Akımları",
+          "icerik": "Islahat (mevcut düzende iyileştirme), İhtilal (zorla rejimi yıkıp ilerici düzen kurma), İnkılap (köklü çağdaş yenilik), İrtica (geriye dönüş, örn. 31 Mart Olayı). Osmanlı'yı dağılmaktan kurtarmak için Osmanlıcılık (eşitlik-Tanzimat/Meşrutiyet), İslamcılık (II. Abdülhamit/Halifelik, I. Dünya Savaşı'nda Arap isyanıyla çöktü), Türkçülük (Balkan Savaşları sonrası Ziya Gökalp) ve Batıcılık (Celal Nuri-Abdullah Cevdet) akımları gelişti.",
+          "kodlama": {
+            "kod": "ISLAHAT DÜZELTİR, İNKILAP YENİLER, İRTİCA GERİ DÖNER",
+            "acilim": "Islahat mevcut düzende iyileştirme, İhtilal zorla rejim yıkma, İnkılap köklü çağdaş yenilik, İrtica ise geriye dönüştür. Osmanlı'yı kurtarma akımları ise Osmanlıcılık, İslamcılık, Türkçülük ve Batıcılıktır."
+          }
+        },
+        {
+          "baslik": "Mondros Mütarekesi (30 Ekim 1918) ve İşgaller",
+          "icerik": "Rauf Orbay ile Amiral Calthorpe arasında Agamemnon Zırhlısı'nda imzalandı. 7. Madde (İtilaf Devletleri güvenliklerini tehdit eden herhangi bir stratejik noktayı işgal edebilecek) işgallerin sözde hukuki dayanağı, 24. Madde (Vilayet-i Sitte: Erzurum, Van, Elazığ, Sivas, Bitlis, Diyarbakır) Doğu'da Ermeni devleti projesinin aracı oldu. İlk işgal edilen yer Musul (İngiltere), işgallere ilk silahlı tepki Hatay Dörtyol'da (Mehmet Kara), Batı'da ilk Kuva-yı Millîye direnişi Ayvalık'ta (Ali Çetinkaya) gerçekleşti. 15 Mayıs 1919 İzmir'in işgali millî bilinci uyandırdı; Amiral Bristol Raporu Türklerin haklılığını belgeleyen ilk uluslararası rapor oldu.",
+          "kodlama": {
+            "kod": "YEDİ İŞGAL KAPISI, YİRMİ DÖRT DOĞU'DA ALTI İL",
+            "acilim": "Mondros 7. Madde tüm Anadolu'yu işgale açan maddedir; 24. Madde ise Doğu'da Ermeni devleti için ayrılan Vilayet-i Sitte'yi (Erzurum, Van, Elazığ, Sivas, Bitlis, Diyarbakır) kapsar."
+          }
+        },
+        {
+          "baslik": "Cemiyetler: Millî, Azınlık ve Millî Varlığa Düşman",
+          "icerik": "Millî Cemiyetler (Trakya Paşaeli, İzmir Müdafaa-i Hukuk, Redd-i İlhak, Kilikyalılar, Trabzon Muhafaza-i Hukuk, Doğu Anadolu Müdafaa-i Hukuk, Millî Kongre) başlangıçta bölgesel olup Sivas Kongresi'nde 'Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti' çatısında birleşti (Millî Kongre ilk kez Kuva-yı Millîye tabirini kullandı). Azınlık cemiyetleri Mavri Mira, Pontus Rum, Etnik-i Eterya, Hınçak-Taşnak; Millî Varlığa Düşman cemiyetler ise Sulh ve Selamet-i Osmaniye, Teali İslam, İngiliz Muhipleri, Wilson Prensipleri, Kürt Teali ve Hürriyet ve İtilaf'tır."
+        },
+        {
+          "baslik": "Samsun, Havza ve Amasya Genelgesi (22 Haziran 1919)",
+          "icerik": "IX. Ordu Müfettişi olarak Samsun'a çıkan Mustafa Kemal, Havza Genelgesi ile İzmir'in işgaline karşı ulusal mitingler istedi. Amasya Genelgesi Millî Mücadelenin gerekçesini ('Vatanın bütünlüğü ve milletin istiklali tehlikededir; İstanbul Hükûmeti görevini yapamıyor'), amacını ve yöntemini ('Milletin istiklalini yine milletin azim ve kararı kurtaracaktır') belirledi; üstü kapalı olarak ilk kez millî egemenlikten ve Heyet-i Temsiliye fikrinden söz etti. Ardından Mustafa Kemal askerlikten istifa ederek sine-i millete döndü.",
+          "kodlama": {
+            "kod": "AMASYA'DA ÜÇ SÖZ: GEREKÇE, AMAÇ VE YÖNTEM",
+            "acilim": "Amasya Genelgesi Millî Mücadelenin yol haritasıdır: Gerekçe (vatan tehlikede, İstanbul Hükûmeti görevini yapamıyor), Amaç (milletin istiklali), Yöntem (yine milletin azim ve kararı)."
+          }
+        },
+        {
+          "baslik": "Erzurum ve Sivas Kongreleri ile Amasya Görüşmeleri",
+          "icerik": "Erzurum Kongresi (23 Temmuz-7 Ağustos 1919) toplanış bakımından bölgesel, aldığı kararlar bakımından ulusaldır: İlk kez millî sınırlardan bahsedildi, manda ve himaye ilk kez reddedildi, 9 kişilik Temsil Heyeti kuruldu. Sivas Kongresi (4-11 Eylül 1919) hem toplanışı hem kararlarıyla ulusaldır: Cemiyetler birleştirildi, manda kesin olarak reddedildi, Temsil Heyeti 15 kişiyle tüm yurdu temsil eder hâle geldi, Ali Fuat Cebesoy'un Batı Cephesi'ne atanmasıyla ilk kez yürütme yetkisi kullanıldı ve İrade-i Millîye gazetesi çıkarıldı. Amasya Görüşmeleri'nde (20-22 Ekim 1919) İstanbul Hükûmeti (Salih Paşa) Temsil Heyetini hukuken tanıdı."
+        },
+        {
+          "baslik": "Misak-ı Millî (28 Ocak 1920) ve TBMM'nin Açılışı (23 Nisan 1920)",
+          "icerik": "Son Osmanlı Mebusan Meclisi'nde Felah-ı Vatan grubu Misak-ı Millî'yi (vatanın bölünmezliği, Arap toprakları-Elviye-i Selase-Batı Trakya'da halk oylaması, Boğazlar, azınlıklarda eşitlik, kapitülasyonların reddi) kabul etti; millî egemenlikten değil tam bağımsızlıktan söz edildi. Bunun üzerine İtilaf Devletleri 16 Mart 1920'de İstanbul'u resmen işgal edip meclisi dağıttı. 23 Nisan 1920'de açılan I. TBMM kurucu, ihtilalci ve olağanüstü yetkili bir meclisti: Güçler birliği ve Meclis Hükûmeti sistemi benimsendi; iç isyanlara karşı Hıyanet-i Vataniye Kanunu çıkarılıp İstiklal Mahkemeleri kuruldu.",
+          "kodlama": {
+            "kod": "SINIR, BOĞAZ, AZINLIK, KAPİTÜLASYON: TAM BAĞIMSIZLIK",
+            "acilim": "Misak-ı Millî'nin temel başlıkları: Sınırların bölünmezliği, Boğazlar, azınlıklarda eşitlik, kapitülasyonların reddi ve üç bölgede (Arap toprakları, Elviye-i Selase, Batı Trakya) halk oylaması. Millî egemenlik değil tam bağımsızlık vurgulanır."
+          }
+        }
+      ],
+      "sinav_tuzagi": "ÖSYM iki noktada çok aday eler: 1) Amasya GENELGESİ (Haziran 1919) ihtilal bildirisidir ve İstanbul'a tepkidir; Amasya GÖRÜŞMELERİ (Ekim 1919) ise Ali Rıza Paşa Hükûmetinin (Salih Paşa) Temsil Heyetini hukuken tanıdığı uzlaşma görüşmesidir. 2) Misak-ı Millî kararlarında 'tam bağımsızlık' ve 'kapitülasyonların reddi' vardır ama saltanat ortamı nedeniyle 'millî egemenlik / cumhuriyet' maddesi yer almaz!",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Bölgesel Çabaların Tek Çatıda Güce Dönüşmesi",
+        "senaryo": "Bir afet sonrası her mahallenin kendi başına yardım toplaması (bölgesel cemiyetler ve Kuva-yı Millîye) ilk tepki olarak değerlidir ama koordinasyon eksiktir. Sivas Kongresi'nde bütün cemiyetlerin tek çatı altında toplanması, bugün afet yönetiminde tüm gönüllü ekiplerin tek bir koordinasyon merkezine bağlanarak ortak planla hareket etmesine benzer."
+      },
+      "hafiza_sifresi": {
+        "kod": "HAVZA'DAN AMASYA'YA, ERZURUM'DAN SİVAS'A MİLLÎ YOL",
+        "acilim": "Hazırlık döneminin dört büyük durağı: Havza (ilk miting çağrısı) → Amasya Genelgesi (amaç-gerekçe-yöntem) → Erzurum Kongresi (bölgesel toplanış, ulusal karar, manda ilk ret) → Sivas Kongresi (tam ulusal, cemiyetler birleşti, manda kesin ret).",
+        "sembol": "📜"
+      },
+      "basit_anlatim": {
+        "ozet": "Mondros'la ülke işgale açılınca önce halk bölgesel direniş başlattı; Mustafa Kemal genelge ve kongrelerle bu dağınık direnişi tek bir millî meclise (TBMM) dönüştürdü.",
+        "adimlar": [
+          "1. Adım — Çağrı ve Program: Havza mitingleriyle halk uyandı; Amasya Genelgesi 'milletin azim ve kararı' diyerek mücadelenin amacını ve yöntemini çizdi.",
+          "2. Adım — Birleşme: Erzurum'da manda ilk kez reddedildi, Sivas'ta tüm cemiyetler birleşti ve Temsil Heyeti bütün yurdu temsil etmeye başladı.",
+          "3. Adım — Kurumsallaşma: Mebusan Meclisi Misak-ı Millî'yi ilan edince İstanbul işgal edildi; cevap olarak 23 Nisan 1920'de Ankara'da TBMM açıldı."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "Millî Mücadele hazırlık döneminde Temsil Heyetinin Ali Fuat Cebesoy'u Batı Cephesi Kuva-yı Millîye Komutanlığına ataması aşağıdakilerden hangisinin göstergesidir?",
+        "secenekler": [
+          "Temsil Heyetinin yargı yetkisini kullandığının",
+          "Temsil Heyetinin hükûmet gibi yürütme yetkisi kullandığının",
+          "İstanbul Hükûmetinin Millî Mücadeleyi hukuken tanıdığının",
+          "Düzenli ordunun kesin olarak kurulduğunun"
+        ],
+        "dogru_index": 1,
+        "aciklama": "Sivas Kongresi'nde Temsil Heyetinin Ali Fuat Paşa'yı Batı Cephesi'ne ataması, bir devletin yürütme (atama) görevini üstlendiğinin açık kanıtıdır. İstanbul Hükûmetinin hukuken tanıması ise daha sonra Amasya Görüşmeleri'nde gerçekleşmiştir."
+      }
+    },
+    {
+      "id": "konu-ink-02",
+      "ders_id": "inkilap-tarihi",
+      "unit_id": "ink-milli-mucadele",
+      "baslik": "Kurtuluş Savaşı Cepheleri ve Lozan Barış Antlaşması",
+      "alt_baslik": "Sevr'in Reddi, Doğu-Güney-Batı Cepheleri, Başkomutanlık-Tekâlif-i Millîye, Mudanya ve Lozan",
+      "sure_dk": 10,
+      "ozet": "Osmanlı'nın imzaladığı ancak Meclis-i Mebusan onayından geçmediği için hukuken ölü doğan Sevr Antlaşması'na Türk milletinin cevabı üç cephede verilen Kurtuluş Savaşı olmuştur. Doğu'da Kâzım Karabekir'in XV. Kolordusu Gümrü Antlaşması'yla TBMM'nin ilk başarısını almış, Güney'de halk direnişi (Kuva-yı Millîye) Sakarya sonrası Ankara Antlaşması'yla cepheyi kapatmış, Batı'da ise düzenli ordu İnönü, Sakarya ve Büyük Taarruz zaferleriyle Yunan ordusunu Anadolu'dan atmıştır. Mudanya Mütarekesi ile silahlı dönem kapanmış, 24 Temmuz 1923 Lozan Barış Antlaşması ile yeni Türk devletinin tam bağımsızlığı dünyaca tescil edilmiştir.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Sevr Antlaşması (10 Ağustos 1920) ve Düzenli Ordunun Kurulması",
+          "icerik": "Saltanat Şurasınca (Rıza Paşa hariç) kabul edilen Sevr Antlaşması, Kanun-ı Esasi gereği Meclis-i Mebusan'dan geçmediği için hukuken geçersizdir; TBMM imzalayanları vatan haini ilan etti. Gediz Muharebeleri sonrası Kuva-yı Millîye'nin disiplinsizliği ve Yunan ilerleyişini durduramaması üzerine 8 Kasım 1920'de düzenli orduya geçildi ve Batı Cephesi'ne İsmet İnönü atandı. Demirci Mehmet Efe ikna edilirken, düzenli orduya girmeyen Çerkez Ethem isyanı bastırıldı."
+        },
+        {
+          "baslik": "Doğu Cephesi (Gümrü) ve Güney Cephesi (Ankara Antlaşması)",
+          "icerik": "Doğu'da Kâzım Karabekir komutasındaki XV. Kolordu Ermenileri yenerek 3 Aralık 1920 Gümrü Antlaşması'nı imzaladı: TBMM'nin ilk askerî ve siyasi başarısı, Sevr'e ilk darbe, TBMM'yi tanıyan ilk devlet Ermenistan oldu. Güney'de Fransız ve Ermenilere karşı halk topyekûn savaştı (Maraş'ta Sütçü İmam, Antep'te Şahin Bey, Urfa'da halk direnişi); TBMM Maraş'a 'Kahraman', Urfa'ya 'Şanlı', Antep'e 'Gazi' unvanı verdi. 20 Ekim 1921 Ankara Antlaşması ile Güney Cephesi kapandı, Hatay hariç güney sınırı çizildi (Misak-ı Millî'den ikinci taviz).",
+          "kodlama": {
+            "kod": "GAZİ MUSTAFA KEMAL (Doğu Sınırı Antlaşmaları)",
+            "acilim": "Doğu sınırını çizen antlaşmalar kronolojik sırayla: Gümrü (Gazi — 1920, ilk askerî-siyasi başarı), Moskova (Mustafa — 1921) ve Kars (Kemal — 1921, kesinleşti)."
+          }
+        },
+        {
+          "baslik": "Batı Cephesi I: İnönü Savaşları, Londra ve Moskova",
+          "icerik": "I. İnönü Zaferi (6-10 Ocak 1921) düzenli ordunun ilk zaferidir; sonuçları: 1921 Teşkilat-ı Esasiye, İstiklal Marşı (12 Mart), Afganistan Dostluk Antlaşması (1 Mart, tanıyan ilk İslam devleti), Londra Konferansı (TBMM hukuken tanındı, Tevfik Paşa sözü Bekir Sami'ye bıraktı) ve Moskova Antlaşması (16 Mart 1921: SSCB tanıyan ilk Avrupalı devlet, kapitülasyonları kaldıran ilk devlet, Batum'un Gürcistan'a bırakılması Misak-ı Millî'den ilk taviz). II. İnönü'de (23-31 Mart 1921) Mustafa Kemal 'Siz orada yalnız düşmanı değil, milletin makûs talihini de yendiniz' dedi.",
+          "kodlama": {
+            "kod": "MİLAT (I. İnönü'nün Beş Büyük Sonucu)",
+            "acilim": "I. İnönü zaferinin sonuçları: Moskova Antlaşması, İstiklal Marşı, Londra Konferansı, Afganistan Dostluk Antlaşması ve Teşkilat-ı Esasiye (1921 Anayasası)."
+          }
+        },
+        {
+          "baslik": "Kütahya-Eskişehir, Başkomutanlık ve Tekâlif-i Millîye",
+          "icerik": "Eskişehir-Kütahya Muharebeleri (Temmuz 1921) düzenli ordunun tek yenilgisidir; ordu telef olmasın diye Sakarya'nın doğusuna çekildi. 5 Ağustos 1921'de Başkomutanlık Kanunu ile TBMM yetkileri 3 aylığına Mustafa Kemal'e verildi. 7-8 Ağustos 1921'de çıkarılan Tekâlif-i Millîye Emirleri (Osmanlı'daki Avarız'a benzer) ile Türk milleti topyekûn seferber edildi ve ordunun taarruz gücü hazırlandı.",
+          "kodlama": {
+            "kod": "ÇEKİL, YETKİ AL, SEFERBER OL",
+            "acilim": "Eskişehir-Kütahya yenilgisi sonrası üç kritik adım: Ordu Sakarya doğusuna çekildi → Başkomutanlık Kanunu ile yetki Mustafa Kemal'e verildi → Tekâlif-i Millîye Emirleri ile millet topyekûn seferber edildi."
+          }
+        },
+        {
+          "baslik": "Sakarya Meydan Savaşı, Büyük Taarruz ve Mudanya",
+          "icerik": "Sakarya Savaşı'nda (23 Ağustos-12 Eylül 1921) 'Hattı müdafaa yoktur, sathı müdafaa vardır' stratejisiyle 1683 II. Viyana'dan beri süren geri çekiliş bitti; Mustafa Kemal'e Gazilik ve Mareşallik verildi; Kars (doğu sınırı kesinleşti) ve Ankara Antlaşmaları imzalandı, İtalyanlar Anadolu'yu terk etti. 26 Ağustos 1922 Büyük Taarruz ve 30 Ağustos Dumlupınar zaferinin ardından 9 Eylül'de İzmir kurtarıldı. 11 Ekim 1922 Mudanya Mütarekesi ile Doğu Trakya, İstanbul ve Boğazlar savaşsız alındı; Osmanlı Devleti hukuken sona erdi.",
+          "kodlama": {
+            "kod": "MONDROS FİİLEN, MUDANYA HUKUKEN, SALTANAT RESMEN",
+            "acilim": "Osmanlı Devleti'nin sona erme aşamaları: Mondros Mütarekesi ile fiilen, Mudanya Mütarekesi (İstanbul'un TBMM'ye devri) ile hukuken, 1 Kasım 1922 Saltanatın Kaldırılması ile resmen sona erdi."
+          }
+        },
+        {
+          "baslik": "Lozan Barış Antlaşması (24 Temmuz 1923)",
+          "icerik": "İsmet İnönü başkanlığındaki heyetin kapitülasyonlar ve Ermeni yurdu konusunda kesin taviz vermediği Lozan'da; kapitülasyonlar ve Düyun-ı Umumiye tamamen kaldırıldı, tüm azınlıklar Türk vatandaşı sayıldı, savaş tazminatı olarak Yunanistan Karaağaç'ı verdi, Osmanlı borçları ayrılan devletler arasında paylaştırıldı. Irak sınırı (Musul) çözülemeyip sonraya bırakıldı; Boğazlar başkanı Türk olan uluslararası komisyona verildi (1936 Montrö ile düzeltildi). Lozan, I. Dünya Savaşı sonrası geçerliliğini koruyan tek barış antlaşmasıdır."
+        }
+      ],
+      "sinav_tuzagi": "ÖSYM 'Osmanlı'nın sona erme aşamaları'nı çok karıştırır: Osmanlı Devleti Mondros Mütarekesi ile FİİLEN, Mudanya Mütarekesi ile HUKUKEN (İstanbul'un TBMM'ye devri), Saltanatın Kaldırılması (1 Kasım 1922) ile RESMEN sona ermiştir. Ayrıca Doğu sınırı Gümrü ile başladı, Moskova ile şekillendi, Kars Antlaşması ile KESİNLEŞTİ!",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Kriz Anında Stratejik Geri Çekilme ve Kaynak Seferberliği",
+        "senaryo": "Kütahya-Eskişehir sonrası ordunun Sakarya doğusuna çekilmesi bir yenilgi kabulü değil, gücü koruyup yeniden toplanma stratejisidir. Bir okul veya kurum kriz anında tüm imkânlarını birleştirip (Tekâlif-i Millîye dayanışması) hızlı karar mekanizması kurduğunda, savunmadan başarıya geçişi (Sakarya ve Büyük Taarruz) sağlayabilir."
+      },
+      "hafiza_sifresi": {
+        "kod": "MİLAT (I. İnönü) & GAZİ MUSTAFA KEMAL (Doğu Sınırı)",
+        "acilim": "I. İnönü sonuçları MİLAT: Moskova Antlaşması, İstiklal Marşı, Londra Konferansı, Afganistan Dostluk Antlaşması, Teşkilat-ı Esasiye (1921). Doğu sınırını çizen antlaşmalar kronolojik sırayla GAZİ MUSTAFA KEMAL: Gümrü (1920) → Moskova (1921) → Kars (1921, kesinleşti). Misak-ı Millî tavizleri ise sırasıyla Batum, Hatay (1939'da geri alındı) ve Musul'dur.",
+        "sembol": "⚔️"
+      },
+      "basit_anlatim": {
+        "ozet": "Kurtuluş Savaşı üç cephede yürütüldü: Doğu'da düzenli eski kolordu, Güney'de halk direnişi, Batı'da TBMM'nin kurduğu düzenli ordu savaştı ve zafer Lozan'da tapuya dönüştü.",
+        "adimlar": [
+          "1. Adım — Doğu ve Güney: Gümrü Antlaşması Doğu'yu, 1921 Ankara Antlaşması Güney'i kapattı; tüm güç Batı Cephesi'ne kaydırıldı.",
+          "2. Adım — Batı'da Savunmadan Taarruza: I. ve II. İnönü savunma zaferleri, Kütahya-Eskişehir taktik çekilme, Sakarya dönüm noktası, Büyük Taarruz kesin zaferdir.",
+          "3. Adım — Diplomasi: Mudanya ile silahlar sustu ve Doğu Trakya-İstanbul savaşsız alındı; Lozan ile kapitülasyonlar bitip tam bağımsızlık onaylandı."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "Lozan Barış Antlaşması'nda üzerinde uzlaşma sağlanamadığı için Türkiye ile İngiltere arasındaki ikili görüşmelere bırakılan tek sorun aşağıdakilerden hangisidir?",
+        "secenekler": [
+          "Kapitülasyonların kaldırılması",
+          "Irak sınırı (Musul Meselesi)",
+          "Yunanistan'dan alınacak savaş tazminatı",
+          "Osmanlı dış borçlarının paylaştırılması"
+        ],
+        "dogru_index": 1,
+        "aciklama": "Lozan'da İngiltere'nin Musul petrolleri konusundaki direnci nedeniyle Irak sınırı (Musul Meselesi) çözülememiş ve antlaşmadan sonra Türkiye-İngiltere ikili görüşmelerine bırakılmıştır. Kapitülasyonlar, borçlar ve Karaağaç (savaş tazminatı) Lozan'da çözüme bağlanmıştır."
+      }
+    },
+    {
+      "id": "konu-ink-03",
+      "ders_id": "inkilap-tarihi",
+      "unit_id": "ink-inkilaplar-ilkeler",
+      "baslik": "Atatürk İlkeleri — 6 İlke Karşılaştırması",
+      "alt_baslik": "Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik ve İnkılapçılık Bütünlüğü",
+      "sure_dk": 8,
+      "ozet": "Atatürk ilkeleri dışarıdan alınmış dogmatik ideolojiler değil, Türk milletinin tarihî ve toplumsal ihtiyaçlarından doğan, birbirini tamamlayan uyumlu bir düşünce sistemidir. 1937 yılında 1924 Anayasası'na eklenen altı ilke; siyasal rejimde Cumhuriyetçiliği, ulusal birlikte Milliyetçiliği, eşitlik ve dayanışmada Halkçılığı, planlı karma ekonomide Devletçiliği, akıl-bilim ve vicdan özgürlüğünde Laikliği, sürekli çağdaşlaşmada ise İnkılapçılığı esas alır.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Cumhuriyetçilik (Siyasi Egemenlik)",
+          "icerik": "Devletin yönetim biçimini belirler ve egemenliğin kayıtsız şartsız millete ait olmasını esas alır. Demokratiktir, seçme-seçilme hakkını tüm vatandaşlara tanır ve anayasanın değiştirilemez hükmüdür. Mustafa Kemal'in parti tartışmalarının dışında tuttuğu ilkelerdendir. Doğrudan ilgili inkılaplar: TBMM'nin açılması, Saltanatın kaldırılması, Cumhuriyetin ilanı, Halifeliğin kaldırılması, çok partili hayat denemeleri ve kadınlara siyasal haklar.",
+          "kodlama": {
+            "kod": "SANDIK, OY, REJİM = CUMHURİYETÇİLİK",
+            "acilim": "Yönetim biçimi, millî egemenlik, seçim, parlamento, çok partili hayat ve kadınlara siyasal haklar doğrudan Cumhuriyetçilik ilkesinin göstergeleridir."
+          }
+        },
+        {
+          "baslik": "Milliyetçilik (Ulus Bilinci ve Birlik)",
+          "icerik": "Kurtuluş Savaşı'nın ve yeni Türk devletinin kurucu temel ilkesidir. Irkçılığı ve ümmetçiliği reddeder; Türkiye Cumhuriyeti'ni benimseyip 'Türküm' diyen herkesi kapsayan eşitlikçi bir anlayıştır (bu yönüyle Faşizm ve Nazizm'den ayrılır). İlgili inkılaplar: TTK ve TDK'nin kurulması, Türk Harflerinin kabulü, Tevhid-i Tedrisat, Kabotaj Kanunu, kapitülasyonların kaldırılması ve Merkez Bankası."
+        },
+        {
+          "baslik": "Halkçılık (Eşitlik ve Sosyal Dayanışma)",
+          "icerik": "Cumhuriyetçilik ve Milliyetçiliğin doğal sonucudur. Kanun önünde tam eşitliği, ayrıcalıksız-sınıfsız toplumu ve halk yararına devleti savunur. Sınıf çatışmasını değil sosyal dayanışmayı esas aldığı için Komünizm'den ayrılır. İlgili inkılaplar: Aşar vergisinin kaldırılması, Medeni Kanun, Soyadı Kanunu (ağa-paşa-bey unvanlarının yasaklanması), Kılık-Kıyafet düzenlemesi, kadınlara siyasal haklar, Millet Mektepleri ve Halkevleri.",
+          "kodlama": {
+            "kod": "EŞİTLİK, AŞAR, SOYADI = HALKÇILIK",
+            "acilim": "Sınıfsız-imtiyazsız toplum, kanun önünde eşitlik, Aşar vergisinin kaldırılması ve unvanların yasaklanması Halkçılık ilkesinin anahtarlarıdır."
+          }
+        },
+        {
+          "baslik": "Devletçilik (Karma ve Planlı Kalkınma)",
+          "icerik": "Halkçılığın tamamlayıcısı olarak özel sermayenin yetersiz kaldığı büyük sanayi, maden ve altyapı yatırımlarını devletin üstlenmesidir. Özel mülkiyeti ve özel girişimi koruyan karma ekonomi modeli olması nedeniyle Komünizm'den ayrılır; katı değil, zamanın şartlarına göre esnektir. İlgili kurum ve adımlar: I. Beş Yıllık Kalkınma Planı (1933), Sümerbank, Etibank, MTA, kamu fabrikaları ve Devlet Demiryolları.",
+          "kodlama": {
+            "kod": "DEVLET FABRİKASI + ÖZEL GİRİŞİM = KARMA EKONOMİ",
+            "acilim": "Devletçilik, özel mülkiyeti koruyarak büyük yatırımları (Sümerbank, Etibank, I. Beş Yıllık Plan) devlet eliyle yürüten esnek karma ekonomi modelidir; bu yönüyle Komünizm'den ayrılır."
+          }
+        },
+        {
+          "baslik": "Laiklik (Akıl, Bilim ve Vicdan Özgürlüğü)",
+          "icerik": "Din-devlet işlerinin ayrılmasını, hukuk birliğini ve herkesin inanma-inanmama (inanç ve ibadet) hürriyetini güvence altına alır. Parti tartışmalarının dışında tutulmuştur; ayrıca yabancı devletlerin azınlık din-mezhep haklarını bahane edip iç işlerimize karışmasını engellemiştir. Aşamaları: Saltanatın ve Halifeliğin kaldırılması, Şer'iyye ve Evkaf Vekâletinin kaldırılması, Tevhid-i Tedrisat, Tekke-Zaviyelerin kapatılması, Medeni Kanun, 1928'de 'Devletin dini İslam'dır' ibaresinin çıkarılması, 1937'de Anayasaya girmesi.",
+          "kodlama": {
+            "kod": "AKIL, BİLİM, HUKUK BİRLİĞİ = LAİKLİK",
+            "acilim": "Din-devlet ayrımı, inanç-ibadet özgürlüğü ve hukuk birliği (Medeni Kanun, Tevhid-i Tedrisat, 1928 anayasa değişikliği) Laiklik ilkesinin temel taşlarıdır."
+          }
+        },
+        {
+          "baslik": "İnkılapçılık (Sürekli Çağdaşlaşma ve Dinamizm)",
+          "icerik": "Diğer beş ilkeyi koruyan ve çağın değişen gereklerine göre sürekli yenilenmeyi, modernleşmeyi esas alan dinamik ilkedir; durağanlığı ve dogmatizmi reddeder. Osmanlı ıslahatlarından farkı; köklü olması, dış baskı taşımaması, önce eski kurumun kaldırılıp yerine yenisinin kurulması ve sadece devleti değil halkı da yüceltmesidir. Takvim, saat, ölçü, hafta tatili ve uluslararası rakam değişiklikleri doğrudan çağdaşlaşma/inkılapçılık örneğidir."
+        }
+      ],
+      "sinav_tuzagi": "ÖSYM en çok 'Halkçılık vs. Cumhuriyetçilik' ve 'Halkçılık vs. Devletçilik' ayrımını sorar: Seçim, oy, parlamento, rejim vurgusu varsa CUMHURİYETÇİLİK; kanun önünde eşitlik, unvanların kalkması, köylünün yükünün hafiflemesi (Aşar) varsa HALKÇILIK; devletin fabrika-banka kurması ve 5 yıllık planla ekonomiye yatırım yapması varsa DEVLETÇİLİK seçilmelidir. Ayrıca bir inkılap birden fazla ilkeyle ilişkili olabilir (ör. Medeni Kanun = Laiklik + Halkçılık).",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Eşitlikçi ve Dinamik Bir Okul Yönetimi",
+        "senaryo": "Bir okulda öğrenci temsilcisinin tüm öğrencilerin oyuyla seçilmesi Cumhuriyetçiliğe; hiçbir öğrenciye sosyoekonomik statüsüne göre ayrıcalık tanınmaması Halkçılığa; ders programlarının bilimsel verilerle yürütülmesi Laikliğe; teknolojideki değişime göre okulun sürekli kendini yenilemesi ise İnkılapçılığa birebir karşılık gelir."
+      },
+      "hafiza_sifresi": {
+        "kod": "CAMİDE HALK (Atatürk'ün Altı İlkesi)",
+        "acilim": "Atatürk'ün altı ilkesi CAMİDE HALK: Cumhuriyetçilik (Rejim/Seçim) • Milliyetçilik (Ulus Birliği/Dil-Tarih) • İnkılapçılık (Sürekli Çağdaşlaşma) • Devletçilik (Karma Planlı Ekonomi) • Halkçılık (Eşitlik/Dayanışma) • Laiklik (Akıl-Bilim/Vicdan Hürriyeti).",
+        "sembol": "⭐"
+      },
+      "basit_anlatim": {
+        "ozet": "Atatürk'ün 6 ilkesi tek bir yapının altı taşıyıcı sütunudur; her ilke devletin ve toplumun farklı bir ihtiyacına cevap verir.",
+        "adimlar": [
+          "1. Adım — Siyaset ve Toplum: Cumhuriyetçilik yönetimi millete verir, Milliyetçilik milleti birleştirir, Halkçılık herkesi eşit kılar.",
+          "2. Adım — Ekonomi ve Hukuk: Devletçilik büyük yatırımlarla kalkınmayı sağlar, Laiklik devleti ve hukuku akıl-bilim temeline oturtur.",
+          "3. Adım — Süreklilik: İnkılapçılık tüm bu kazanımların donup kalmadan çağın gereğine göre ilerlemesini güvence altına alır."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "Atatürk'ün Devletçilik ilkesini Komünizm'den ayıran en temel özellik aşağıdakilerden hangisidir?",
+        "secenekler": [
+          "Beş yıllık kalkınma planları hazırlaması",
+          "Özel mülkiyete ve özel teşebbüse yer veren karma ekonomiyi esas alması",
+          "Sanayi ve maden yatırımlarında kamu bankaları kurması",
+          "1929 Dünya Ekonomik Bunalımından sonra uygulanması"
+        ],
+        "dogru_index": 1,
+        "aciklama": "Atatürk'ün Devletçilik ilkesi özel mülkiyeti ortadan kaldırmaz; büyük yatırımları devlet üstlenirken özel teşebbüse de alan tanıyan 'karma ekonomi' modelini benimser. Bu yönüyle özel mülkiyeti reddeden Komünizm'den ayrılır."
+      }
+    },
+    {
+      "id": "konu-ink-04",
+      "ders_id": "inkilap-tarihi",
+      "unit_id": "ink-inkilaplar-ilkeler",
+      "baslik": "Siyasi, Hukuk, Eğitim, Toplumsal ve Ekonomi İnkılapları",
+      "alt_baslik": "Saltanattan Cumhuriyete, Çok Partili Denemeler, Medeni Kanun, Tevhid-i Tedrisat ve Planlı Ekonomi",
+      "sure_dk": 10,
+      "ozet": "Cumhuriyetin ilk on beş yılında Türk toplumunu çağdaşlaştırmak amacıyla siyasi, hukuki, eğitim-kültür, toplumsal ve ekonomik alanlarda köklü inkılaplar yapılmıştır. Saltanatın kaldırılması, Cumhuriyetin ilanı ve 3 Mart 1924 kanunları yeni devletin rejimini ve laik temelini kurarken; Türk Medeni Kanunu, Tevhid-i Tedrisat, Harf İnkılabı, Soyadı Kanunu ve kadınlara siyasal haklar toplumsal eşitliği tamamlamıştır. Ekonomide ise İzmir İktisat Kongresi ile başlayan millî kalkınma süreci Aşar'ın kaldırılması, Kabotaj Kanunu ve I. Beş Yıllık Kalkınma Planı ile kurumsallaşmıştır.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Siyasi İnkılaplar ve 3 Mart 1924 Devrimleri",
+          "icerik": "1 Kasım 1922 Saltanatın kaldırılması Lozan'da ikiliği önledi ve laikliğin ilk adımı oldu. 13 Ekim 1923'te Ankara başkent oldu; 29 Ekim 1923'te Cumhuriyet ilan edilerek rejim adı, devlet başkanlığı sorunu ve meclis hükûmeti krizleri (Kabine sistemine geçiş) çözüldü. 3 Mart 1924'te dört kritik yasa birlikte çıktı: Halifeliğin kaldırılması, Tevhid-i Tedrisat Kanunu, Şer'iyye ve Evkaf Vekâletinin kaldırılması (Diyanet ve Vakıflar kuruldu) ve Erkan-ı Harbiye Vekâletinin kaldırılması (ordu siyasetten ayrıldı).",
+          "kodlama": {
+            "kod": "ÜÇ MART DÖRTLÜSÜ: HALİFE, EĞİTİM, DİYANET, ORDU",
+            "acilim": "3 Mart 1924'te aynı gün kabul edilen dört yasa: Halifeliğin kaldırılması, Tevhid-i Tedrisat (eğitim birliği), Şer'iyye ve Evkaf'ın kaldırılması (Diyanet-Vakıflar) ve Erkan-ı Harbiye'nin kaldırılması (ordu siyasetten ayrıldı)."
+          }
+        },
+        {
+          "baslik": "Anayasalar, Çok Partili Denemeler ve Kadın Hakları",
+          "icerik": "1921 Anayasası (Teşkilat-ı Esasiye) güçler birliği ve meclis hükûmeti esaslı kısa savaş anayasasıdır. 1924 Anayasası en uzun ömürlü ve en çok değişen (1928 laikleşme, 1934 kadın hakları, 1937 6 ilke) anayasadır; kuvvetler ayrılığına 1961 Anayasası ile geçilmiştir. Çok partili denemelerde Terakkiperver Cumhuriyet Fırkası (1924, Kâzım Karabekir-Rauf Orbay) Şeyh Sait İsyanı sonrası (Takrir-i Sükûn Kanunu, 1925) kapatıldı; Serbest Cumhuriyet Fırkası (1930, Fethi Okyar) kendini feshetti ve ardından Menemen Olayı (Asteğmen Kubilay) yaşandı. Kadınlara 1930'da Belediye, 1933'te Muhtarlık, 1934'te Milletvekili seçme-seçilme hakkı verildi.",
+          "kodlama": {
+            "kod": "BELEDİYE → MUHTAR → VEKİL (1930-1933-1934)",
+            "acilim": "Türk kadınının siyasal hakları üç basamakta tamamlandı: 1930 Belediye, 1933 Muhtarlık ve 1934 Milletvekili seçme-seçilme hakkı."
+          }
+        },
+        {
+          "baslik": "Hukuk İnkılabı: Türk Medeni Kanunu (17 Şubat 1926)",
+          "icerik": "Sadece Hanefi fıkhına dayanan Mecelle yerine en yeni, pratik ve demokratik olan İsviçre Medeni Kanunu uyarlandı. Hukuk birliği ve laikleşme sağlandı; resmî nikâh, tek eşlilik, mirasta-boşanmada-tanıklıkta kadın-erkek eşitliği ve kadına meslek seçme hakkı getirildi. Patrikhane ve konsoloslukların yargı yetkisi ile azınlıkların hukuki özerkliği sona erdi. (Dikkat: Medeni Kanun siyasal hak değil, toplumsal/medeni haklar verir!)",
+          "kodlama": {
+            "kod": "MEDENİ KANUN EŞİTLİK VERİR, OY HAKKI VERMEZ",
+            "acilim": "1926 Türk Medeni Kanunu resmî nikâh, tek eşlilik, miras-boşanma-tanıklık ve meslek eşitliği (medeni haklar) getirmiştir; siyasal oy hakkı ise 1930–1934 arasında verilmiştir."
+          }
+        },
+        {
+          "baslik": "Eğitim ve Kültür İnkılapları",
+          "icerik": "Tevhid-i Tedrisat (3 Mart 1924) tüm okulları MEB'e bağlayıp medreseleri kapattı; 1926 Maarif Teşkilatı Kanunu ders programlarını çağdaşlaştırdı. 1 Kasım 1928'de Yeni Türk Harfleri kabul edilip Millet Mektepleri açıldı (24 Kasım 1928 Atatürk'e Başöğretmen unvanı). 1931'de Türk Tarih Kurumu (millî tarih bilinci), 1932'de Türk Dil Kurumu (Türkçeyi yabancı etkilerden kurtarma ve bilim dili yapma), 1933'te Darülfünun yerine İstanbul Üniversitesi kuruldu."
+        },
+        {
+          "baslik": "Toplumsal Alan Düzenlemeleri",
+          "icerik": "Şapka Kanunu (25 Kasım 1925, Kastamonu'da tanıtıldı), Tekke-Zaviye ve Türbelerin kapatılması (30 Kasım 1925; Fatih ve Yavuz gibi Türk büyüklerinin türbeleri açık tutuldu), Miladi Takvim ve uluslararası saat (26 Aralık 1925), Uluslararası Rakamlar (1928), Ölçü ve Tartılar (1931), Soyadı Kanunu (21 Haziran 1934; ağa-paşa-bey-molla unvanları yasaklandı, Mustafa Kemal'e 'Atatürk' soyadı verildi) ve Hafta Tatilinin Cumadan Pazara alınması (1935)."
+        },
+        {
+          "baslik": "Ekonomi Alanındaki İnkılaplar",
+          "icerik": "İzmir İktisat Kongresi (1923) Misak-ı İktisadi ile millî ekonominin temelini attı. 1924'te İş Bankası, 1925'te Aşar (Öşür) vergisinin kaldırılması (köylü rahatladı, ilk bütçe açığı oluştu), 1926'da Kabotaj Kanunu (Türk denizlerinde taşıma hakkı Türk gemicilerine verildi), 1927'de Teşvik-i Sanayi Kanunu, 1930'da Merkez Bankası, 1933'te I. Beş Yıllık Kalkınma Planı ve Sümerbank, 1935'te Etibank ve MTA kuruldu. II. Beş Yıllık Plan (1938) II. Dünya Savaşı nedeniyle uygulanamadı.",
+          "kodlama": {
+            "kod": "AŞAR KALKTI, KABOTAJ ALINDI, PLANLI SANAYİ KURULDU",
+            "acilim": "Ekonomide üç dönüm noktası: 1925 Aşar vergisi kalkarak köylü rahatladı, 1926 Kabotaj Kanunu ile Türk denizleri millîleşti, 1933 I. Beş Yıllık Plan ve Sümerbank ile planlı sanayileşme başladı."
+          }
+        }
+      ],
+      "sinav_tuzagi": "ÖSYM'nin klasik iki çeldiricisi: 1) 'Türk Medeni Kanunu kadınlara seçme-seçilme hakkı verdi' ifadesi YANLIŞTIR; Medeni Kanun (1926) sosyal-ekonomik-hukuki eşitlik verir, siyasal haklar 1930-1933-1934'te verilmiştir! 2) 3 Mart 1924'te yapılan dört düzenleme içine Medeni Kanun veya Soyadı Kanunu koyarak 'Hangisi 3 Mart 1924'te kabul edilmemiştir?' sorusu çok sorulur.",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Bir Okul Gününde Cumhuriyet İnkılaplarının İzleri",
+        "senaryo": "Öğrencilerin MEB'e bağlı tek çatı altında (Tevhid-i Tedrisat) yeni Türk alfabesiyle (1928) ders işlemesi, soyadlarıyla yoklama alınması (1934), derslerin uluslararası saat ve Miladi takvime göre planlanması (1925) ve hafta sonunun Pazar olması (1935), günlük okul hayatımızın doğrudan Cumhuriyet inkılaplarıyla şekillendiğini gösterir."
+      },
+      "hafiza_sifresi": {
+        "kod": "ÜÇ MART DÖRTLÜSÜ & BELEDİYE-MUHTAR-VEKİL (30-33-34)",
+        "acilim": "3 Mart 1924'ün dört kanunu: Halifeliğin kaldırılması, Tevhid-i Tedrisat (eğitim birliği), Şer'iyye ve Evkaf Vekâletinin kaldırılması (Diyanet-Vakıflar) ve Erkan-ı Harbiye Vekâletinin kaldırılması (ordu siyasetten ayrıldı). Kadınların siyasal hakları ise kronolojik sırayla 1930 Belediye → 1933 Muhtarlık → 1934 Milletvekili seçme-seçilme hakkıdır.",
+        "sembol": "⚖️"
+      },
+      "basit_anlatim": {
+        "ozet": "Cumhuriyet inkılapları önce devleti (Saltanat-Cumhuriyet-Halifelik), sonra hukuku ve eğitimi (Medeni Kanun-Tevhid-i Tedrisat-Harf), ardından toplumsal yaşamı ve ekonomiyi (Soyadı-Aşar-Kabotaj-Planlı Sanayi) yeniledi.",
+        "adimlar": [
+          "1. Adım — Siyaset: Saltanat kalktı, Cumhuriyetle Kabine sistemine geçildi, 3 Mart 1924'te Halifelik kalkıp eğitim birleşti ve ordu siyasetten ayrıldı.",
+          "2. Adım — Hukuk ve Eğitim: Medeni Kanun kadın-erkek eşitliğini ve hukuk birliğini kurdu; Harf İnkılabı, TTK ve TDK millî kültürü yükseltti.",
+          "3. Adım — Toplum ve Ekonomi: Takvim-ölçü-soyadı dünyayla uyum ve eşitlik sağladı; Aşar kalktı, Kabotaj ve I. Beş Yıllık Planla millî sanayi kuruldu."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "Aşağıdaki düzenlemelerden hangisi 3 Mart 1924 tarihinde TBMM tarafından kabul edilen kanunlar arasında **yer almaz**?",
+        "secenekler": [
+          "Halifeliğin kaldırılması",
+          "Tevhid-i Tedrisat Kanunu'nun kabulü",
+          "Türk Medeni Kanunu'nun kabulü",
+          "Erkan-ı Harbiye Vekâletinin kaldırılması"
+        ],
+        "dogru_index": 2,
+        "aciklama": "Halifeliğin kaldırılması, Tevhid-i Tedrisat Kanunu, Şer'iyye ve Evkaf Vekâletinin kaldırılması ve Erkan-ı Harbiye Vekâletinin kaldırılması 3 Mart 1924'te kabul edilmiştir. Türk Medeni Kanunu ise 17 Şubat 1926'da kabul edilmiştir."
+      }
+    },
+    {
+      "id": "konu-ink-05",
+      "ders_id": "inkilap-tarihi",
+      "unit_id": "ink-inkilaplar-ilkeler",
+      "baslik": "Atatürk Dönemi Türk Dış Politikası",
+      "alt_baslik": "Lozan'dan Kalan Sorunlar, Bölgesel Paktlar, Montrö Boğazlar Sözleşmesi, Hatay ve Savaş Sonrası Kuruluşlar",
+      "sure_dk": 9,
+      "ozet": "Atatürk dönemi Türk dış politikası 'Yurtta Sulh, Cihanda Sulh' ilkesi ekseninde tam bağımsızlık, mütekabiliyet (eşitlik) ve akılcı diplomasiye dayanır. 1923–1930 arasında Lozan'dan kalan Nüfus Mübadelesi, Yabancı Okullar, Dış Borçlar ve Musul sorunları çözüme bağlanmıştır. 1930–1938 arasında ise İtalya ve Almanya'nın yayılmacı politikalarına karşı Milletler Cemiyeti üyeliği, Balkan Antantı, Montrö Boğazlar Sözleşmesi, Sadabat Paktı ve Hatay'ın anavatana katılmasıyla Türkiye bölgesel barışın öncüsü olmuştur.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Dış Politikanın Temel İlkeleri ve Dönemleri",
+          "icerik": "Yurtta Sulh Cihanda Sulh, tam bağımsızlık, devletlerin eşitliği, başka devletlerin toprağında gözü olmama ve yayılmacılığa karşı barışçıl ittifaklar esastır. 1920–1936 arası Batı'ya karşı SSCB dostluğu (1925 Saldırmazlık Antlaşması) korunmuş; 1936–1945 arası İtalya'nın saldırganlığına karşı İngiltere ile ilişkiler geliştirilmiştir."
+        },
+        {
+          "baslik": "Lozan'dan Kalan Sorunlar (1923–1930)",
+          "icerik": "1) Yabancı Okullar: Türkiye bunu iç mesele sayarak Fransa ve Papalık itirazlarını reddetti; Türkçe-Tarih-Coğrafya derslerinin Türk öğretmenlerce okutulmasını ve Türk müfettiş denetimini yasalaştırdı. 2) Irak Sınırı / Musul (5 Haziran 1926 Ankara Antlaşması): Şeyh Sait İsyanı'nın yarattığı zafiyet ve Milletler Cemiyeti'nin İngiltere yanlısı tutumu sonucu Musul İngiliz mandasındaki Irak'a bırakıldı, petrol gelirinin %10'unun 25 yıl Türkiye'ye verilmesi kararlaştırıldı (Misak-ı Millî'den taviz). 3) Dış Borçlar: 1929 Buhranı sonrası 1930'da Fransa ile yeniden yapılandırıldı. 4) Nüfus Mübadelesi (Etabli): İstanbul Rumları ve Batı Trakya Türkleri hariç mübadele 10 Haziran 1930 Ankara Antlaşması ile çözüldü ve Türk-Yunan dostluğu başladı.",
+          "kodlama": {
+            "kod": "OKUL İÇ MESELE, MUSUL IRAK'A, BORÇ VE MÜBADELE OTUZDA",
+            "acilim": "Lozan'dan kalan dört sorunun çözümü: Yabancı Okullar iç mesele sayılarak, Musul 1926 Ankara Antlaşması ile Irak'a bırakılarak, Dış Borçlar ve Nüfus Mübadelesi (Etabli) 1930'da çözüldü."
+          }
+        },
+        {
+          "baslik": "Milletler Cemiyeti (1932) ve Balkan Antantı (9 Şubat 1934)",
+          "icerik": "Musul nedeniyle uzun süre mesafeli durulan Milletler Cemiyeti'ne, Türkiye'nin barışçı politikası üzerine gelen davetle 18 Temmuz 1932'de üye olundu. İtalya'nın 1933 sonrası silahlanıp Balkanlar'a yönelmesi üzerine 9 Şubat 1934'te Türkiye, Yunanistan, Romanya ve Yugoslavya arasında Balkan Antantı imzalandı; böylece Türkiye batı sınırını güvence altına aldı (Bulgaristan yayılmacı emelleri, Arnavutluk İtalya baskısı nedeniyle katılmadı).",
+          "kodlama": {
+            "kod": "TAYYAR (1934 Balkan Antantı Üyeleri)",
+            "acilim": "Batı sınırımızı güvenceye alan 1934 Balkan Antantı üyeleri: Türkiye, Yunanistan, Yugoslavya ve Romanya (Bulgaristan yayılmacılığı, Arnavutluk İtalya baskısı nedeniyle katılmadı)."
+          }
+        },
+        {
+          "baslik": "Montrö Boğazlar Sözleşmesi (20 Temmuz 1936)",
+          "icerik": "Lozan'da Boğazların uluslararası bir komisyona bırakılması ve askerden arındırılması Türkiye'nin egemenliğini kısıtlıyordu. Almanya ve İtalya'nın silahlanması üzerine Türkiye'nin 1936'daki notasıyla toplanan Montrö Konferansı'nda Boğazlar Komisyonu kaldırıldı, yetkileri tamamen Türkiye'ye devredildi, Türk askerinin Boğazlara girmesi ve savaş hâlinde Boğazları kapatma hakkı kabul edildi. Misak-ı Millî ve tam egemenlik yolunda büyük bir zafer kazanıldı."
+        },
+        {
+          "baslik": "Sadabat Paktı (9 Temmuz 1937) ve Hatay'ın Katılması (1938–1939)",
+          "icerik": "İtalya'nın Habeşistan'ı işgali ve Ortadoğu'yu tehdit etmesi üzerine 1937'de Türkiye, İran, Irak ve Afganistan arasında Sadabat Paktı imzalanarak doğu sınırlarımız güvence altına alındı. Fransa 1936'da Suriye'den çekilip Hatay'ı Suriye'ye bırakmak isteyince Türkiye 1921 Ankara Antlaşması'na dayanarak Milletler Cemiyeti'ne başvurdu. 2 Eylül 1938'de bağımsız Hatay Devleti kuruldu (Cumhurbaşkanı Tayfur Sökmen, Başbakan Abdurrahman Melek); Hatay Meclisinin kararıyla 29 Haziran 1939'da Hatay Türkiye'ye katıldı (Misak-ı Millî'de son adım ve anavatana katılan son toprak).",
+          "kodlama": {
+            "kod": "SADABAT DOĞU KALKANI, HATAY SON TOPRAK",
+            "acilim": "1937 Sadabat Paktı (Türkiye, İran, Irak, Afganistan) doğu sınırını güvenceye aldı; 1938'de bağımsız olan Hatay, 29 Haziran 1939'da anavatana katılarak Misak-ı Millî'de son adım oldu."
+          }
+        },
+        {
+          "baslik": "II. Dünya Savaşı ve Sonrası Barış Örgütleri",
+          "icerik": "Türkiye II. Dünya Savaşı'nda (1939–1945) tarafsız kalarak savaşa fiilen girmedi; BM kurucu üyesi olabilmek için 1945 başında Almanya ve Japonya'ya sembolik savaş ilan etti. Savaş sonrası Birleşmiş Milletler (Türkiye kurucu üye; Güvenlik Konseyi daimî veto üyeleri ABD, İngiltere, Fransa, Rusya, Çin), NATO (Türkiye Kore Savaşı sonrası 1952'de üye), Varşova Paktı, Balkan Paktı (1954) ve Bağdat Paktı / CENTO (1955) kuruldu.",
+          "kodlama": {
+            "kod": "FİRÇA (BM Güvenlik Konseyi 5 Daimî Üyesi)",
+            "acilim": "BM Güvenlik Konseyinin veto yetkili beş daimî üyesi: Fransa, İngiltere, Rusya, Çin ve ABD."
+          }
+        }
+      ],
+      "sinav_tuzagi": "ÖSYM 'Balkan Antantı (1934)' ile 'Sadabat Paktı (1937)' üyelerini ve 'Balkan Antantı (1934)' ile 'Balkan Paktı (1954)' ayrımını sıkça sorar: 1934 Balkan Antantı İtalya-Almanya tehdidine karşı (T-Y-Y-R), 1937 Sadabat Paktı İtalya'nın Ortadoğu tehdidine karşı (T-İ-İ-A) kuruldu; 1954 Balkan Paktı ve 1955 Bağdat Paktı ise Soğuk Savaş'ta SSCB tehdidine karşı kurulmuştur. Ayrıca Hatay'ın anavatana katılması (1939) Atatürk'ün vefatından SONRA, ancak onun diplomatik çabalarıyla tamamlanmıştır!",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Diplomatik Öngörü ve 'Benim Şahsi Meselem' Kararlılığı",
+        "senaryo": "1921 Ankara Antlaşması'na 'Fransa çekilirse Hatay'ı Suriye'ye bırakamaz' kaydının konulması, 15 yıl sonra (1936) Türkiye'ye uluslararası hukukta haklı bir koz vermiştir. Bir yöneticinin de bugünkü sözleşmeleri ve protokolleri yalnızca bugünü değil, yıllar sonra çıkabilecek senaryoları öngörerek hazırlaması aynı stratejik aklın ürünüdür."
+      },
+      "hafiza_sifresi": {
+        "kod": "TAYYAR (Balkan) & FİRÇA (BM Veto) & DOĞU'DA SADABAT",
+        "acilim": "1934 Balkan Antantı (batı sınırı) üyeleri TAYYAR: Türkiye, Yunanistan, Yugoslavya, Romanya. 1937 Sadabat Paktı (doğu sınırı) dörtlüsü: Türkiye, İran, Irak, Afganistan. BM Güvenlik Konseyi 5 Daimî Veto Üyesi FİRÇA: Fransa, İngiltere, Rusya, Çin, ABD.",
+        "sembol": "🕊️"
+      },
+      "basit_anlatim": {
+        "ozet": "Atatürk dış politikada önce 1923–1930 arası Lozan'dan kalan pürüzleri temizledi; ardından 1930–1938 arası II. Dünya Savaşı yaklaşırken komşularla paktlar kurup Boğazları ve Hatay'ı kazandı.",
+        "adimlar": [
+          "1. Adım — 1923-1930 (Lozan Pürüzleri): Yabancı Okullar iç mesele sayılarak, Musul 1926 Ankara Antlaşması ile, Borçlar ve Mübadele 1930'da çözüldü.",
+          "2. Adım — 1932-1937 (Barış Kuşağı): Milletler Cemiyeti'ne girildi; batıda Balkan Antantı (1934), doğuda Sadabat Paktı (1937) ile sınırlar güvenceye alındı.",
+          "3. Adım — Büyük Diplomatik Zaferler: 1936 Montrö ile Boğazlarda tam egemenlik sağlandı; 1938-1939'da Hatay barışçıl diplomasiyle anavatana katıldı."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "1936 Montrö Boğazlar Sözleşmesi ile Türkiye'nin elde ettiği en önemli kazanım aşağıdakilerden hangisidir?",
+        "secenekler": [
+          "Hatay'ın bağımsız devlet statüsü kazanması",
+          "Uluslararası Boğazlar Komisyonunun kaldırılarak Boğazlarda Türk askerî egemenliğinin sağlanması",
+          "Musul petrol gelirlerinin %10'unun Türkiye'ye devredilmesi",
+          "Ege Adalarının tamamının Türkiye'ye iade edilmesi"
+        ],
+        "dogru_index": 1,
+        "aciklama": "Montrö Boğazlar Sözleşmesi ile Lozan'da kurulan uluslararası Boğazlar Komisyonu kaldırılmış, yetkileri Türkiye'ye devredilmiş ve Türk ordusunun Boğazlara asker yerleştirmesi kabul edilerek tam egemenlik sağlanmıştır."
+      }
+    }
+  ]
+}

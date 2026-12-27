@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5442",
+  "modul_adi": "5442 Sayılı İl İdaresi Kanunu",
+  "test_no": 9,
+  "test_adi": "5442 Kaymakamın Memurlar, Kolluk, Yerel Yönetimler Üzerindeki Yetkileri ve İlçe İdare Kurulu (m.31-40, 58)",
+  "sorular": [
+    {
+      "id": "mev-5442-t9-s01",
+      "kazanim": "Kaymakamın re'sen verebileceği disiplin cezalarını valinin yetkisinden ayırt ederek bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 31. maddesine göre kaymakam, ilçedeki memurlara ve kolluk görevlilerine savunmasını aldıktan sonra re'sen aşağıdaki disiplin cezalarından hangilerini verebilir?",
+      "siklar": {
+        "A": "Yalnızca uyarma cezasını verebilir.",
+        "B": "Uyarma ve kınama cezalarını verebilir.",
+        "C": "Uyarma, kınama ve beş günlük aylıktan kesme",
+        "D": "Kınama ve kademe ilerlemesinin durdurulması",
+        "E": "Uyarma, kınama ve üç günlük aylıktan kesme"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı Kanun'un 31. maddesine göre kaymakam, ilçenin idare şube başkanlarıyla ikinci derecedeki memurlarına, genel ve özel kolluk amir ve memurlarına savunmasını aldıktan sonra uyarma ve kınama cezaları verir ve uygular; bu cezalar kesindir ve tebliğ tarihinden itibaren sicile geçer. En güçlü çeldirici olan C şıkkındaki beş günlüğe kadar aylıktan kesme yetkisi 13. madde gereği yalnızca valiye aittir.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Kaymakamın Disiplin Yetkisi",
+        "Uyarma ve Kınama"
+      ]
+    },
+    {
+      "id": "mev-5442-t9-s02",
+      "kazanim": "Kaymakamın yıllık devir ve teftiş kapsamındaki köy oranını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 35. maddesine göre kaymakam, her yıl ilçenin bütün bucaklarıyla birlikte köylerinin en az ne kadarını ve ilçe içindeki teşkilatı teftiş etmekle görevlidir?",
+      "siklar": {
+        "A": "Köylerinin en az dörtte birini",
+        "B": "Köylerinin en az üçte birini",
+        "C": "Köylerinin en az yarısını",
+        "D": "Köylerinin en az üçte ikisini",
+        "E": "Köylerinin her yıl eksiksiz bütününü"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı Kanun'un 35. maddesine göre kaymakam, her yıl ilçenin bütün bucaklarıyla köylerinin en az yarısını ve ilçe içindeki teşkilatı teftiş eder; devir ve teftişe çıkacağı zaman valiyi haberdar eder ve devir-teftiş sonucunu bir raporla valiye bildirir. En güçlü çeldirici olan E şıkkı tüm köylerin her yıl teftişini şart koştuğu için 35. maddenin açık oranına aykırıdır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 35",
+        "Devir ve Teftiş"
+      ]
+    },
+    {
+      "id": "mev-5442-t9-s03",
+      "kazanim": "İlçe İdare Kurulu üyelerini İl İdare Kurulu üyelerinden ayırt ederek bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 58. maddesine göre aşağıdakilerden hangisi İlçe İdare Kurulunun daimî üyeleri arasında **yer almaz**?",
+      "siklar": {
+        "A": "Tahrirat kâtibi (yazı işleri müdürü)",
+        "B": "İlçe malmüdürü ve hükümet hekimi",
+        "C": "İlçe millî eğitim memuru (müdürü)",
+        "D": "İlçe emniyet müdürü veya amiri",
+        "E": "İlçe tarım memuru ile veterineri"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı Kanun'un 58. maddesine göre İlçe İdare Kurulu, kaymakamın başkanlığı altında tahrirat kâtibi (yazı işleri müdürü), malmüdürü, hükümet hekimi, millî eğitim memuru (müdürü), tarım memuru ve veterinerden teşekkül eder. İlçe emniyet müdürü veya jandarma komutanı kurulun daimî üyesi değildir; ancak 59. madde kapsamında kendi idarelerine ait iş görüşülürken üye sıfatıyla çağrılabilirler.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 58",
+        "İlçe İdare Kurulu"
+      ]
+    },
+    {
+      "id": "mev-5442-t9-s04",
+      "kazanim": "Kaymakamın işten el çektirme ve izin verme yetkilerindeki ayrımları çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 31. maddesine göre kaymakamın ilçe memurları üzerindeki yetkileriyle ilgili aşağıdakilerden hangileri doğrudur?\n\nI. Kaymakam, denetlemesi sırasında iş başında kalmalarında mahzur gördüğü ilçe idare şube başkanlarını valinin muvafakatiyle işten el çektirebilir.\nII. Kaymakam, iş başında kalmasında mahzur gördüğü diğer memur ve müstahdemleri re'sen sorumluluğu altında işten el çektirebilir.\nIII. Kaymakam, ilçe idare şube başkanlarına acele hâllerde 8 güne kadar, tayini kendisine ait memurlara yıllık izne mahsupen 1 aya kadar izin verebilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı Kanun'un 31. maddesine göre kaymakam, denetlemesi sırasında iş başında kalmalarında mahzur gördüğü ilçe idare şube başkanlarını valinin muvafakatiyle (I), diğer memur ve müstahdemleri ise re'sen sorumluluğu altında işten el çektirebilir (II). Ayrıca ilçe idare şube başkanlarına acele hâllerde 8 güne kadar ve tayini kendisine ait memurlara yıllık izin süresine mahsup edilmek üzere 1 aya kadar izin verebilir (III). Dolayısıyla üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "5442",
+        "İşten El Çektirme",
+        "Kaymakamın İzin Yetkisi"
+      ]
+    },
+    {
+      "id": "mev-5442-t9-s05",
+      "kazanim": "Kaymakamın devir ve teftiş sürecinde valiye karşı bildirim yükümlülüklerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 35. maddesine göre kaymakamın devir ve teftiş görevini yerine getirirken uyması gereken kurallarla ilgili aşağıdakilerden hangileri doğrudur?\n\nI. Kaymakam, devir ve teftişe çıkacağı zaman valiyi haberdar eder.\nII. Kaymakam, devir ve teftiş sonucunu bir raporla valiye bildirir.\nIII. Kaymakamın teftiş yetkisi yalnızca köy okullarıyla sınırlı olup belediye ve köy idarelerini kapsamaz.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı Kanun'un 35. maddesine göre kaymakam devir ve teftişe çıkacağı zaman valiyi haberdar eder (I) ve devir-teftiş sonucunu bir raporla valiye bildirir (II). 31/ç maddesi uyarınca kaymakamın denetim ve teftiş yetkisi bütün devlet daire ve işletmelerini, özel işyerlerini, il özel idaresi, belediye ve köy idareleriyle bunlara bağlı bütün müesseseleri kapsadığından III numaralı öncül yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Teftiş Raporu",
+        "Yerel Yönetim Denetimi"
+      ]
+    },
+    {
+      "id": "mev-5442-t9-s06",
+      "kazanim": "Kaymakamın ilçe idare şube başkanlarıyla ilişkilerini ve heyet toplantısı kurallarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 36, 38 ve 40. maddelerine göre aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "İlçe idare şube başkanları görevlerinin intizam içinde görülmesinden doğrudan kaymakama sorumludur.",
+        "B": "Kaymakamın heyet toplantısına yalnızca devlet memurları çağrılır; oda başkanları çağrılamaz.",
+        "C": "Kaymakamın heyet toplantısı çağrısına katılmamak kanunen vazifeden kaçınma sayılır.",
+        "D": "Kaymakamın düzenlediği heyet toplantısında alınan kararlar ilgili valiye bildirilir.",
+        "E": "Kaymakamın re'sen verdiği emri aykırı gören şube başkanı durumu kaymakama yazılı bildirir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı Kanun'un 40. maddesine göre kaymakam, lüzum gördüğü zamanlarda ilçe idare şube başkanlarıyla diğer memurları, belediye ve ticaret ve ziraat odaları başkanlarını heyet hâlinde toplar. Dolayısıyla oda başkanlarının ve belediye başkanının çağrılamayacağını ileri süren B şıkkı yanlıştır. A şıkkı 36. maddeye, C ve D şıkları 40. maddeye, E şıkkı ise 38. maddeye tam olarak uygundur.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 40",
+        "İlçe Heyet Toplantısı"
+      ]
+    },
+    {
+      "id": "mev-5442-t9-s07",
+      "kazanim": "İl İdare Kurulu ile İlçe İdare Kurulu üyeleri arasındaki yapısal farkları çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 57 ve 58. maddelerine göre İl İdare Kurulu ile İlçe İdare Kurulunun oluşumu karşılaştırıldığında aşağıdakilerden hangileri doğrudur?\n\nI. İl İdare Kurulunda defterdar yer alırken İlçe İdare Kurulunda malmüdürü yer alır.\nII. İl İdare Kurulunda hukuk işleri müdürü bulunurken İlçe İdare Kurulunda tahrirat kâtibi (yazı işleri müdürü) bulunur.\nIII. Her iki kurulda da il veya ilçe belediye başkanı kanunen daimî üye olarak yer alır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı Kanun'un 57. maddesine göre İl İdare Kurulunda defterdar ve hukuk işleri müdürü yer alırken, 58. maddeye göre İlçe İdare Kurulunda malmüdürü ve tahrirat kâtibi (yazı işleri müdürü) yer alır (I ve II). Buna karşılık belediye başkanları merkezi idarenin taşra teşkilatına değil yerel yönetim organına dâhil olduklarından ne İl ne de İlçe İdare Kurulunun daimî üyesidirler; bu nedenle III yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "İl ve İlçe İdare Kurulu Karşılaştırması",
+        "Malmüdürü"
+      ]
+    },
+    {
+      "id": "mev-5442-t9-s08",
+      "kazanim": "Kaymakamın ilçe idare şube başkanı ile ikinci derece memuru işten el çektirme farkını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede yaptığı denetim sırasında kaymakam, görevi başında kalmasında ciddi mahzur gördüğü ilçe millî eğitim müdürü ile aynı müdürlükte görevli bir memuru işten el çektirmeye karar vermiştir. 5442 sayılı Kanun'un 31. maddesine göre kaymakamın bu iki görevli hakkında izlemesi gereken yasal usul hangisidir?",
+      "siklar": {
+        "A": "Her ikisini de hiçbir makama danışmadan doğrudan re'sen işten el çektirebilir.",
+        "B": "Her ikisi için de önce İçişleri Bakanlığından yazılı onay alması zorunludur.",
+        "C": "Her ikisi için de ilçe idare kurulunun salt çoğunluk kararı olmadan işlem yapamaz.",
+        "D": "İlçe millî eğitim müdürünü valinin muvafakatiyle, diğer memuru re'sen el çektirebilir.",
+        "E": "Memuru valinin muvafakatiyle, ilçe millî eğitim müdürünü ise doğrudan re'sen el çektirebilir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı Kanun'un 31. maddesi uyarınca kaymakam, denetlemesi sırasında iş başında kalmalarında mahzur gördüğü ilçe idare şube başkanlarını (ilçe millî eğitim müdürü gibi) valinin muvafakatiyle, diğer memur ve müstahdemleri ise re'sen sorumluluğu altında işten el çektirebilir. En güçlü çeldirici olan A şıkkı, şube başkanları için aranan 'valinin muvafakati' şartını göz ardı ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Valinin Muvafakati",
+        "İlçe İdare Şube Başkanı"
+      ]
+    },
+    {
+      "id": "mev-5442-t9-s09",
+      "kazanim": "Kaymakamın disiplin yetki sınırını aşan bir fiilde izlemesi gereken prosedürü senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede görevli okul müdür yardımcısının fiili üzerine savunmasını alan kaymakam, bu fiilin aylıktan kesme cezası gerektirdiği kanaatine varmıştır. 5442 sayılı İl İdaresi Kanunu'nun 31. maddesi çerçevesinde kaymakamın atabileceği hukuka uygun adım aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Vali gibi beş günlüğe kadar aylıktan kesme cezasını re'sen verip kesinleştirebilir.",
+        "B": "İlçe idare kurulunu toplayarak aylıktan kesme cezasını kurul kararıyla verebilir.",
+        "C": "Aylıktan kesme yerine kendi yetkisinde olmayan kademe ilerlemesini durdurma cezası verir.",
+        "D": "Hiçbir teklif ve talepte bulunamayacağından disiplin dosyasını işlemsiz olarak kapatır.",
+        "E": "Daha ağır ceza verilmesi için özel kanunu hükümlerine göre teklif ve talepte bulunur."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı Kanun'un 31. maddesine göre kaymakam re'sen yalnızca uyarma ve kınama cezaları verebilir; aylıktan kesme gibi daha ağır disiplin cezaları verilmesi için özel kanunu hükümlerine göre yetkili mercilere teklif ve talepte bulunabilir. En güçlü çeldirici olan A şıkkı, 13. maddede yalnızca valiye tanınan beş günlüğe kadar aylıktan kesme yetkisini kaymakama atfettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Disiplin Teklifi",
+        "Yetki Sınırı"
+      ]
+    },
+    {
+      "id": "mev-5442-t9-s10",
+      "kazanim": "Kaymakamın ilçe kolluk personelinin yerini değiştirme şartını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede okul bölgelerinin asayişini güçlendirmek isteyen kaymakam, ilçe emniyet müdürlüğünde görevli bir komiser ile bir polis memurunun ilçe sınırları içinde başka bir birime sürekli olarak yerlerinin değiştirilmesini planlamaktadır. 5442 sayılı Kanun'un 32/e maddesine göre kaymakam bu yer değişikliğini hangi şartla gerçekleştirebilir?",
+      "siklar": {
+        "A": "İlgili valinin tasvibini almak suretiyle geçici veya sürekli olarak değiştirebilir.",
+        "B": "Valiye hiç bildirmeden yalnızca ilçe emniyet müdürünün sözlü onayıyla değiştirebilir.",
+        "C": "Sürekli yer değişikliği yapamaz; yalnızca en fazla on beş günlük geçici görevlendirme yapabilir.",
+        "D": "Kolluk personelinin yerini değiştirmek için doğrudan İçişleri Bakanından yazılı onay almalıdır.",
+        "E": "Ancak Cumhuriyet başsavcısının yazılı talebi bulunması hâlinde görev yerini değiştirebilir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı Kanun'un 32/e maddesine göre kaymakam, valinin tasvibiyle ilçe genel ve özel kolluk kuvvetleri mensuplarının geçici veya sürekli olarak yerlerini değiştirebilir. En güçlü çeldirici olan C şıkkı, kaymakamın sürekli yer değişikliği yetkisini reddettiği için; B şıkkı ise valinin tasvibi şartını atladığı için 32/e maddesine aykırıdır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 32/e",
+        "Valinin Tasvibi"
+      ]
+    }
+  ]
+}

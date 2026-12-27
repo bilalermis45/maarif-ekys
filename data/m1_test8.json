@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-1",
+  "modul_adi": "Temel Yaklaşım ve Öğrenci Profili",
+  "test_no": 8,
+  "test_adi": "Öğrenci Profili Çapraz Analiz I: Ahlaklı, Bilge, Cesaretli, Estetik, İradeli",
+  "sorular": [
+    {
+      "id": "m1-t8-s01",
+      "kazanim": "Estetik profilindeki 'Güzelliğe duyarlı' ile Bilge profilindeki 'Estetik duyarlılık sahibi' bileşenini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'de 'güzel bakmayı bilme, güzellikleri takdir etme ve ahlaki değerlerle uyumlu bir şekilde güzellik anlayışını oluşturma' şeklinde tanımlanan 'güzelliğe duyarlı' alt bileşeni hangi öğrenci profili özelliğine aittir?",
+      "siklar": {
+        "A": "Bilge",
+        "B": "Estetik",
+        "C": "Ahlaklı",
+        "D": "Üretken",
+        "E": "Sorgulayıcı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 9. sayfasında 'Güzelliğe duyarlı' alt bileşeni Estetik profili altında yer alır ve ahlaki değerlerle uyumlu güzellik anlayışını oluşturma biçiminde açıklanır. En güçlü çeldirici olan Bilge profilinde ise 'güzelliğe duyarlı' değil, sanat eserleri ve kültürel değerler konusunda bilinçli olmayı ifade eden 'estetik duyarlılık sahibi' bileşeni yer alır.",
+      "ilgili_kavramlar": ["Estetik", "Güzelliğe Duyarlı", "Bilge", "Estetik Duyarlılık Sahibi"]
+    },
+    {
+      "id": "m1-t8-s02",
+      "kazanim": "'Olgun' alt bileşeninin hangi öğrenci profili özelliğinde yer aldığını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'in Öğrenci Profili bölümünde 'zorlukları olgunlukla karşılama ve sorumluluklarını yerine getirme konusunda tutarlı olma' şeklinde tanımlanan 'olgun' alt bileşeni hangi profil özelliğinin kapsamındadır?",
+      "siklar": {
+        "A": "İradeli",
+        "B": "Cesaretli",
+        "C": "Ahlaklı",
+        "D": "Estetik",
+        "E": "Merhametli"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'in 9. sayfasında 'Olgun' alt bileşeni; güzelliğe duyarlı, seçici, zarif, ölçülü ve sanatsal yeteneklerini bilen ve kullanan bileşenleriyle birlikte 'Estetik' profil özelliğine aittir. Tanımında sorumluluk ve tutarlılık ifadeleri geçtiği için sıklıkla İradeli profiliyle karıştırılsa da metinde doğrudan Estetik başlığı altında yer alır.",
+      "ilgili_kavramlar": ["Estetik", "Olgun", "İradeli"]
+    },
+    {
+      "id": "m1-t8-s03",
+      "kazanim": "'İlme ulaşan' alt bileşeninin Bilge profiline ait olduğunu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'de 'dünyayı anlama ve anlamlandırma için bilgiye ulaşmaya istekli bir şekilde ilerleme' biçiminde tanımlanan 'ilme ulaşan' alt bileşeni hangi öğrenci profili özelliğine aittir?",
+      "siklar": {
+        "A": "Sorgulayıcı",
+        "B": "Üretken",
+        "C": "Bilge",
+        "D": "İradeli",
+        "E": "Vatansever"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'in 8. sayfasında 'İlme ulaşan' bileşeni; bağımsız ve özgür düşünen, belagat sahibi, bilgilerini paylaşan ve estetik duyarlılık sahibi bileşenleriyle birlikte 'Bilge' profili altında tanımlanır. Sorgulayıcı profilinde 'araştırmacı' ve 'meraklı', Üretken profilinde ise 'öğrenmeye istekli' bileşenleri yer almaktadır.",
+      "ilgili_kavramlar": ["Bilge", "İlme Ulaşan", "Sorgulayıcı", "Üretken"]
+    },
+    {
+      "id": "m1-t8-s04",
+      "kazanim": "Ahlaklı, Bilge, Cesaretli, Estetik ve İradeli profillerindeki yüksek çeldiricili bileşenleri doğru eşleştirme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'in 8 ve 9. sayfalarında yer alan 'alt bileşen — öğrenci profili özelliği' eşleştirmelerinden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Estetik duyarlılık sahibi — Bilge profil özelliği",
+        "B": "Destekleyici — Cesaretli profil özelliği",
+        "C": "Seçici — Estetik profil özelliği",
+        "D": "İlkeli — İradeli profil özelliği",
+        "E": "Bilgilerini paylaşan — Merhametli profil özelliği"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'in 8. sayfasında 'Bilgilerini paylaşan' (bilgi ve deneyimlerini aktaran, iletişim yoluyla bilgi alışverişine katkı sağlayan) alt bileşeni Merhametli değil, 'Bilge' profil özelliğine aittir. Merhametli profilinde ise bilgiyi, kaynakları ve zamanı diğerleriyle paylaşmayı kapsayan 'Paylaşımcı' bileşeni yer almaktadır.",
+      "ilgili_kavramlar": ["Bilgilerini Paylaşan", "Bilge", "Paylaşımcı", "Merhametli"]
+    },
+    {
+      "id": "m1-t8-s05",
+      "kazanim": "Cesaretli ve İradeli profillerindeki 'Öfkesini kontrol eden' tanım farklarını ve 'Destekleyici' bileşenini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ortak Metin'de yer alan Cesaretli ve İradeli öğrenci profillerinin alt bileşenlerine ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. 'Öfkesini kontrol eden' bileşeni Cesaretli profilinde duygusal zekâsıyla olumsuz duygularını başkalarına zarar vermeden yönetme ve çatışmaları yapıcı çözme şeklinde açıklanır.\nII. 'Öfkesini kontrol eden' bileşeni İradeli profilinde zorlayıcı durumlar veya stresli anlarda öfkesini kontrol etme biçiminde tanımlanır.\nIII. 'Destekleyici' alt bileşeni hem Cesaretli hem de Merhametli profil özelliğinde ortak olarak yer alır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 8 ve 9. sayfalarında 'Öfkesini kontrol eden' alt bileşeni hem Cesaretli hem İradeli profilinde belirtilen tanım nüanslarıyla yer almaktadır. III. öncül ise yanlıştır çünkü 'Destekleyici' (insanlara destek sağlamada duyarlı olma) yalnızca Cesaretli profiline aittir; Merhametli profilinde yer almaz.",
+      "ilgili_kavramlar": ["Cesaretli", "İradeli", "Öfkesini Kontrol Eden", "Destekleyici"]
+    },
+    {
+      "id": "m1-t8-s06",
+      "kazanim": "Ahlaklı profilinin yedi alt bileşenindeki kapsam ve nüansları çözümleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'de açıklanan 'Ahlaklı' öğrenci profilinin alt bileşenlerine ilişkin aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Başkalarının haklarına saygı duyan bileşeni, başkalarının hak ve mahremiyetlerine saygıyı içerir.",
+        "B": "Saygılı bileşeni; insanlara, diğer canlılara, çevreye, farklı inançlara ve üzerinde emeği olanlara saygıyı kapsar.",
+        "C": "Tabiata ve toplumsal sorunlara duyarlı bileşeni, toplumun daha adil ve eşit bir düzene sahip olması için çalışmayı içerir.",
+        "D": "Doğru bileşeni; akla, mantığa, gerçeğe veya kurala uygun davranmayı ve yasa ile ahlaka bağlılığı ifade eder.",
+        "E": "Sorumluluk alan bileşeni, çalışma ve görevlerini düzenli biçimde yerine getirmeyi ifade ederek bu profilde yer alır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'in 9. sayfasında 'Sorumluluk alan' alt bileşeni Ahlaklı profilinde değil, 'İradeli' öğrenci profili özelliği altında yer almaktadır. Ahlaklı profilinin yedi alt bileşeni ise adil, başkalarının haklarına saygı duyan, tabiata ve toplumsal sorunlara duyarlı, güvenilir, saygılı, doğru ve dürüst olarak sıralanmıştır.",
+      "ilgili_kavramlar": ["Ahlaklı", "İradeli", "Sorumluluk Alan", "Saygılı"]
+    },
+    {
+      "id": "m1-t8-s07",
+      "kazanim": "Estetik profilindeki Seçici, Zarif ve Ölçülü alt bileşenlerinin tanımlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ortak Metin'in 9. sayfasında yer alan 'Estetik' profil özelliğinin alt bileşenlerine dair aşağıdaki tanım eşleştirmelerinden hangileri doğrudur?\n\nI. Seçici: Karar alırken seçicidir, seçimlerini dikkatli yapar, etkili ve nitelikli sonuçlar elde etmeye çalışır.\nII. Zarif: Hoşa giden, zarafetli bir davranış ve iletişim tarzına sahiptir; başkalarına saygılı ve nazik yaklaşır.\nIII. Ölçülü: Dengeli bir şekilde davranır, aşırılıklardan kaçınır ve ölçülü bir hayat tarzını benimser.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'in 9. sayfasında Estetik profilinin alt bileşenlerinden 'Seçici' etkili ve nitelikli sonuçlar için dikkatli seçim yapmayla, 'Zarif' zarafetli iletişim ve nazik yaklaşımla, 'Ölçülü' ise dengeli davranıp aşırılıklardan kaçınmayla birebir tanımlanmıştır. Bu üç bileşenin sanatsal üretimin ötesinde karar alma ve yaşam dengesini kapsaması önemlidir.",
+      "ilgili_kavramlar": ["Estetik", "Seçici", "Zarif", "Ölçülü"]
+    },
+    {
+      "id": "m1-t8-s08",
+      "kazanim": "Okul içi çatışma ve dayanışma senaryosunda Cesaretli profilinin bileşenlerini tanıma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okul meclisinde zorlu bir sosyal sorumluluk projesini başlatmak için ilk adımı atan bir öğrenci; karşılaştığı engeller ve korkular karşısında yolundan dönmemiş, ekip içi bir gerginlikte duygusal zekâsıyla olumsuz duygularını başkalarına zarar vermeden yöneterek çatışmayı yapıcı biçimde çözmüş ve zorlanan arkadaşlarına destek sağlamıştır. Bu öğrenci Ortak Metin'deki hangi profil özelliğini bütünüyle sergilemektedir?",
+      "siklar": {
+        "A": "Cesaretli",
+        "B": "Merhametli",
+        "C": "Estetik",
+        "D": "Bilge",
+        "E": "Sağlıklı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'in 8. sayfasında Cesaretli profili; yiğit ve mert (korkularına rağmen yolundan dönmeyen), girişimci (ilk adımı cesurca atan), öfkesini kontrol eden (duygusal zekâsıyla çatışmaları yapıcı çözen), destekleyici (insanlara destek sağlamada duyarlı olan), risk alan ve inisiyatif alan bileşenlerinden oluşur. Merhametli profili şefkat ve yardımseverlik içerse de girişimcilik ve çatışma çözümü Cesaretli profiline özgüdür.",
+      "ilgili_kavramlar": ["Cesaretli", "Yiğit ve Mert", "Destekleyici", "Girişimci"]
+    },
+    {
+      "id": "m1-t8-s09",
+      "kazanim": "Okul ortamında Estetik profilinin davranışsal ve sanatsal bileşenlerini ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir sanat ve tasarım kulübünde görev alan öğrenci; seçtiği malzeme ve kararlarda nitelikli sonuçlar için özenli davranmakta, arkadaşlarıyla nazik ve zarafetli bir iletişim kurmakta, aşırılıklardan uzak dengeli bir tutum sergilemekte, zorlukları olgunlukla karşılamakta ve kendi sanatsal yeteneklerini özgün eserler üretmek için kullanmaktadır. Bu davranış kümesi hangi öğrenci profili özelliğine karşılık gelir?",
+      "siklar": {
+        "A": "Bilge profili",
+        "B": "Ahlaklı profili",
+        "C": "Estetik profili",
+        "D": "Üretken profili",
+        "E": "Vatansever profili"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'in 9. sayfasında Estetik profili; seçici, zarif, ölçülü, olgun, güzelliğe duyarlı ile sanatsal yeteneklerini bilen ve kullanan olmak üzere altı bileşeni kapsar. Bilge profilinde yalnızca 'estetik duyarlılık sahibi' yer alırken, ölçülü, zarif, olgun ve seçici bileşenleri doğrudan Estetik profiline aittir.",
+      "ilgili_kavramlar": ["Estetik", "Sanatsal Yetenek", "Zarif", "Ölçülü", "Olgun"]
+    },
+    {
+      "id": "m1-t8-s10",
+      "kazanim": "Sınıf rehberliği senaryosunda Ahlaklı profilinin alt bileşenlerini bütünleşik değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir sınıf rehber öğretmeni, öğrencilerinin dijital ve fiziksel ortamlarda başkalarının mahremiyetine ve farklı inançlara saygı göstermesini, üzerinde emeği olanları gözetmesini, verdiği sözleri tutmasını ve toplumun daha adil, eşit bir düzene kavuşması için çevre ile toplumsal sorunlara duyarlılık geliştirmesini hedefleyen bir etkinlik serisi planlamıştır. Öğretmenin odaklandığı temel öğrenci profili özelliği aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sorgulayıcı profili",
+        "B": "Vatansever profili",
+        "C": "Cesaretli profili",
+        "D": "Ahlaklı profili",
+        "E": "İradeli profili"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'in 8. sayfasında Ahlaklı profilinin alt bileşenleri arasında 'başkalarının haklarına saygı duyan' (hak ve mahremiyetlere saygı), 'saygılı' (farklı inançlara ve üzerinde emeği olanlara saygı), 'güvenilir' (verdiği sözleri tutan) ve 'tabiata ve toplumsal sorunlara duyarlı' (toplumun daha adil ve eşit düzeni için çalışan) yer alır. Vatansever profilinde ise tabiata duyarlılık ve mahremiyet yerine devlet bilinci ve millî sembollere bağlılık öne çıkar.",
+      "ilgili_kavramlar": ["Ahlaklı", "Mahremiyet", "Saygılı", "Güvenilir", "Adil"]
+    }
+  ]
+}

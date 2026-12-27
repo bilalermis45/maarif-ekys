@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-2",
+  "modul_adi": "Erdem-Değer-Eylem Çerçevesi",
+  "test_no": 7,
+  "test_adi": "Fiziksel Çevre (Yaşanabilir Çevre) Değer Alanı — Temizlik, Duyarlılık, Estetik ve Merhamet",
+  "sorular": [
+    {
+      "id": "m2-t7-s01",
+      "kazanim": "Fiziksel Çevre (Yaşanabilir Çevre) değer alanındaki dört değeri eksiksiz bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Erdem-Değer-Eylem Çerçevesi'nde 'Fiziksel Çevre (Yaşanabilir Çevre)' değer alanında yer alan dört değer aşağıdakilerin hangisinde tam ve doğru olarak verilmiştir?",
+      "siklar": {
+        "A": "Temizlik, Duyarlılık, Estetik, Merhamet",
+        "B": "Temizlik, Tasarruf, Estetik, Sağlıklı Yaşam",
+        "C": "Temizlik, Duyarlılık, Tasarruf, Sorumluluk",
+        "D": "Duyarlılık, Merhamet, Yardımseverlik, Estetik",
+        "E": "Temizlik, Estetik, Tasarruf, Sağlıklı Yaşam ve Duyarlılık"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de temizlik, duyarlılık, estetik ve merhamet değerlerinin 'Fiziksel Çevre (Yaşanabilir Çevre)' alanında yer aldığı açıkça belirtilir. Tasarruf ve Sağlıklı Yaşam değerleri sıklıkla fiziksel çevreyle karıştırılsa da Ortak Metin'de 'İnsan (Huzurlu İnsan)' değer alanında konumlandırılmıştır.",
+      "ilgili_kavramlar": ["Fiziksel Çevre", "Yaşanabilir Çevre", "Temizlik", "Duyarlılık", "Estetik", "Merhamet"]
+    },
+    {
+      "id": "m2-t7-s02",
+      "kazanim": "Duyarlılık değerinin Ek-12'deki üç alt boyutunu (özellikle afet bilinci) tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ek-12 Erdem-Değer-Eylem Tabloları'na göre 'Afet bilincine sahip olmak' alt boyutu aşağıdaki hangi ana değer kapsamında yer almaktadır?",
+      "siklar": {
+        "A": "D16. Sorumluluk",
+        "B": "D5. Duyarlılık",
+        "C": "D9. Merhamet",
+        "D": "D20. Yardımseverlik",
+        "E": "D13. Sağlıklı Yaşam ve Güvenlik"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ek-12'de 'Afet bilincine sahip olmak' (D5.3) doğrudan D5. Duyarlılık değerinin üç alt boyutundan (insana ve topluma değer vermek, çevreye ve canlılara değer vermek, afet bilincine sahip olmak) biridir. D16. Sorumluluk afet sonrası dayanışma faaliyetlerine katılmayı bir eylem göstergesi olarak barındırsa da afet bilinci alt başlığı D5. Duyarlılık altındadır.",
+      "ilgili_kavramlar": ["D5 Duyarlılık", "D5.3 Afet Bilinci", "Fiziksel Çevre"]
+    },
+    {
+      "id": "m2-t7-s03",
+      "kazanim": "Merhamet değerinin Ek-12'deki üç alt boyutunu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ek-12'ye göre 'D9. Merhamet' değeri aşağıdaki hangi üç alt değer başlığı altında yapılandırılmıştır?",
+      "siklar": {
+        "A": "Cömert olmak — Dayanışma göstermek — İyiliksever ve gönüllü olmak",
+        "B": "Anlayışlı olmak — Vefalı olmak — Sadakatli ve özverili olmak",
+        "C": "Vicdanlı olmak — Şefkatli olmak — İnsanı ve doğayı sevmek",
+        "D": "İnsana ve topluma değer vermek — Çevreye ve canlılara değer vermek — Afet bilincine sahip olmak",
+        "E": "Kişisel temizlik ve bakım — Yaşadığı ortamın temizliği — Çevresel sürdürülebilirlik"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ek-12'de D9. Merhamet değeri; vicdanlı olmak (D9.1), şefkatli olmak (D9.2) ve insanı ve doğayı sevmek (D9.3) olmak üzere üç alt değerden oluşur. Cömertlik ve iyilikseverlik D20. Yardımseverlik değerinin; anlayışlı, vefalı ve özverili olmak ise D15. Sevgi değerinin alt boyutlarıdır.",
+      "ilgili_kavramlar": ["D9 Merhamet", "Vicdanlı Olmak", "Şefkatli Olmak", "İnsanı ve Doğayı Sevmek"]
+    },
+    {
+      "id": "m2-t7-s04",
+      "kazanim": "Merhamet ile Tasarruf değerlerinin değer alanları arasındaki kritik ayrımı analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Erdem-Değer-Eylem Çerçevesi'ndeki değer alanları sınıflandırmasına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Değerlerin ilgili olduğu alana karar verilirken o değerin daha çok katkı sağladığı alan dikkate alınmıştır.\nII. Merhamet değeri, insanlara ve doğadaki tüm canlılara şefkat ve duyarlılık boyutuyla Fiziksel Çevre alanında yer alır.\nIII. Tasarruf değeri, enerji ve kaynak kullanımıyla ilişkili olduğu için Fiziksel Çevre alanında konumlandırılmıştır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de değerlerin alanlara yerleştirilmesinde daha çok katkı sağladığı alanın dikkate alındığı; Merhamet'in Fiziksel Çevre (Yaşanabilir Çevre) alanında, Tasarruf'un ise İnsan (Huzurlu İnsan) alanında yer aldığı açıkça belirtilir. Bu nedenle I ve II doğru, Tasarruf'u Fiziksel Çevre alanına yerleştiren III. öncül yanlıştır.",
+      "ilgili_kavramlar": ["Merhamet vs Tasarruf", "Fiziksel Çevre", "İnsan Değer Alanı", "Daha Çok Katkı Sağladığı Alan"]
+    },
+    {
+      "id": "m2-t7-s05",
+      "kazanim": "Estetik değerinin duyusal derinlik, ruhsal esenlik ve görecelik göstergelerini çözümleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ek-12'deki 'D7. Estetik' değerinin eylem göstergeleri dikkate alındığında aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Güzelliğin göreceli olduğunu fark etmek 'Duyusal derinliği anlamak' alt boyutunun bir göstergesidir.",
+        "B": "İnsanın ruhsal esenliğine sanatın etkisini fark etmek 'Üretkenliği ve ruhsal gelişimi desteklemek' boyutundadır.",
+        "C": "Geleneksel sanatlara ve yerel kültüre yönelik etkinliklere katılmak estetik değerinin eylem göstergelerindendir.",
+        "D": "Sanat eserlerini tek ve değişmez bir beğeni ölçütüyle değerlendirip kişisel yorumlardan kaçınmak gerekir.",
+        "E": "Renk, desen ve doku gibi duyusal özelliklerin estetik algı ile ilişkisini fark etmek bu değerin kapsamındadır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ek-12'de D7.1.4 'Güzelliğin göreceli olduğunu fark eder' ve D7.1.5 'Sanat eserini kendi deneyim ve değerleriyle ilişkilendirerek yorumlar' göstergeleri, sanat eserlerinin tek tip bir ölçütle değil öznel deneyim ve değerlerle yorumlandığını açıkça ortaya koyar. Ruhsal esenlik (D7.2.1) ve geleneksel sanatlara katılım (D7.3.1) ise D7'nin resmi göstergeleridir.",
+      "ilgili_kavramlar": ["D7 Estetik", "Duyusal Derinlik", "Güzelliğin Göreceliği", "Ruhsal Esenlik"]
+    },
+    {
+      "id": "m2-t7-s06",
+      "kazanim": "Merhamet değerinin öz eleştiri, öz şefkat ve affetme göstergelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ek-12'deki 'D9. Merhamet' değerinin eylem göstergeleri arasında aşağıdakilerden hangileri bulunmaktadır?\n\nI. Öz eleştiri yaparak davranışlarını düzenler ve haksızlıklar karşısında haklı olanı savunur.\nII. Kendisine şefkatli davranır ve affetmenin öz şefkatin bir gereği olduğunu kabul eder.\nIII. Doğadaki tüm canlıların yaşam haklarını savunur ve doğal yaşamı korumaya yönelik etkinliklere gönüllü katılır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ek-12'de D9. Merhamet değeri; öz eleştiri yapıp davranışlarını düzenlemeyi ve haklı olanı savunmayı D9.1 (Vicdanlı olmak), kendisine şefkatli davranmayı ve affetmenin öz şefkatin bir gereği olduğunu kabul etmeyi D9.2 (Şefkatli olmak), doğadaki canlıların yaşam haklarını savunmayı ise D9.3 (İnsanı ve doğayı sevmek) altında toplar. Özellikle öz şefkat ve affetme göstergeleri Merhamet'in yalnızca başkalarına değil kişinin kendisine de yöneldiğini gösterir.",
+      "ilgili_kavramlar": ["D9 Merhamet", "Öz Şefkat", "Affetme", "Öz Eleştiri", "Canlıların Yaşam Hakkı"]
+    },
+    {
+      "id": "m2-t7-s07",
+      "kazanim": "Temizlik değerinin kişisel bakım, ortam temizliği ve sürdürülebilirlik boyutlarını ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ek-12'ye göre 'Kişisel temizlik ve bakımın öz saygı göstergesi olduğunu bilir' ve 'Temiz ve düzenli bir ortamın üretkenlik, sağlık ve yaşam kalitesi için önemini bilir' göstergeleri sırasıyla D18. Temizlik değerinin hangi alt boyutlarına aittir?",
+      "siklar": {
+        "A": "Çevresel temizliğe ve sürdürülebilirliğe önem vermek — Yaşadığı ortamın temizliğine dikkat etmek",
+        "B": "Kişisel temizlik ve bakımına önem vermek — Çevresel temizliğe ve sürdürülebilirliğe önem vermek",
+        "C": "Yaşadığı ortamın temizliğine dikkat etmek — Kişisel temizlik ve bakımına önem vermek",
+        "D": "Kişisel temizlik ve bakımına önem vermek — Yaşadığı ortamın temizliğine dikkat etmek",
+        "E": "Yaşadığı ortamın temizliğine dikkat etmek — Çevresel temizliğe ve sürdürülebilirliğe önem vermek"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ek-12'de kişisel temizlik ve bakımın öz saygı göstergesi olduğunu bilmek (D18.1.4) 'Kişisel temizlik ve bakımına önem vermek' alt boyutunda; temiz ve düzenli bir ortamın üretkenlik, sağlık ve yaşam kalitesi için önemini bilmek (D18.2.1) ise 'Yaşadığı ortamın temizliğine dikkat etmek' alt boyutunda yer alır. Üçüncü alt boyut olan D18.3 ise çevre kirliliği, ekosistem, atık yönetimi ve temiz enerji kaynaklarına odaklanır.",
+      "ilgili_kavramlar": ["D18 Temizlik", "Öz Saygı Göstergesi", "Ortam Temizliği", "Atık Yönetimi"]
+    },
+    {
+      "id": "m2-t7-s08",
+      "kazanim": "Duyarlılık değerinin afet bilinci ve stres yönetimi boyutlarını okul yönetimi senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Deprem riski yüksek bir ilde görev yapan bir ortaokul müdürü, yıl içi tatbikatların ötesine geçerek öğrencilerin afet öncesi, esnası ve sonrasında yapılacakları kavramasını, afetlerin yol açtığı stres ve kaygıyı yönetmeye yönelik çalışmalar yapmasını ve afet durumlarında ulaşabildikleri insanlarla birlikte diğer canlılara da yardımcı olma bilinci kazanmasını amaçlayan bir program başlatmıştır. Bu program Ek-12'deki hangi değer ve alt boyutu doğrudan eyleme dönüştürmektedir?",
+      "siklar": {
+        "A": "D12. Sabır — Düşünce, duygu ve davranışlarında kontrollü olmak",
+        "B": "D9. Merhamet — İnsanı ve doğayı sevmek ve canlıları korumak",
+        "C": "D5. Duyarlılık — Afet bilincine sahip olmak",
+        "D": "D16. Sorumluluk — Topluma karşı görevlerini yerine getirmek",
+        "E": "D20. Yardımseverlik — Dayanışma ve fedakârlık göstermek"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Senaryodaki afet öncesi-esnası-sonrasında yapılması gerekenlerin farkında olma (D5.3.3), afetlerin neden olduğu stres ve kaygıyı yönetmeye yönelik çalışmalar yapma (D5.3.4) ve afet durumlarında ulaşabildiği insanlara ve diğer canlılara yardımcı olma (D5.3.5) eylemlerinin tümü D5. Duyarlılık değerinin 'Afet bilincine sahip olmak' alt boyutunda yer alır. Stres yönetimi ifadesi Sabır'ı, diğer canlılara yardım ifadesi Merhamet'i çağrıştırsa da afet odaklı bu bütün D5.3 kapsamındadır.",
+      "ilgili_kavramlar": ["D5.3 Afet Bilinci", "Afet Stres Yönetimi", "D5 Duyarlılık", "Okul Güvenliği"]
+    },
+    {
+      "id": "m2-t7-s09",
+      "kazanim": "Estetik değerinin okul ortamını sanatsal ve kültürel ögelerle zenginleştirme boyutunu senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü, okul koridorlarını ve bahçesini yeniden tasarlarken öğrencilerin geleneksel sanatlar ve yerel kültür atölyelerinde ürettikleri özgün eserlerin sergilenmesine, renk-doku-simetri uyumunun gözetilmesine ve mimari-müzik-edebiyat etkinlikleriyle sanat eserleriyle donatılmış bir okul çevresinin öğrencilerin ruhsal olgunlaşmasına katkı sunmasına özen göstermiştir. Müdürün bu yaklaşımı Ek-12'deki hangi değerin göstergelerini bütüncül olarak yansıtır?",
+      "siklar": {
+        "A": "D7. Estetik",
+        "B": "D18. Temizlik",
+        "C": "D19. Vatanseverlik",
+        "D": "D3. Çalışkanlık ve Özgün Üretim",
+        "E": "D10. Mütevazılık ve Sadelik Anlayışı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Senaryoda yer alan renk-desen-doku ve uyum-simetri ilişkisi (D7.1.1, D7.1.3), sanat eserleriyle donatılmış bir çevrenin insanın gelişimine ve olgunlaşmasına katkısı (D7.2.3), estetik bakış açısıyla özgün eserler ortaya koyma (D7.2.4), geleneksel sanatlara katılım (D7.3.1) ve hayatı mimari, müzik, edebiyat gibi estetik unsurlarla zenginleştirme (D7.3.3) doğrudan D7. Estetik değerinin göstergeleridir. Yerel kültür ifadesi Vatanseverlik'i çağrıştırsa da sanatsal derinlik ve ruhsal esenlik bütünüyle Estetik altındadır.",
+      "ilgili_kavramlar": ["D7 Estetik", "Sanat ve Ruhsal Gelişim", "Özgün Eser", "Geleneksel Sanatlar"]
+    },
+    {
+      "id": "m2-t7-s10",
+      "kazanim": "Temizlik değerinin ortam düzeni ve ekosistem temelli atık yönetimi boyutlarını senaryoda analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulda 'Sıfır Atık ve Temiz Okul' projesi yürüten zümre öğretmenleri, öğrencilerin sınıf ve okul bahçesi temizliğinde aktif görev almasını, temiz bir ortamın üretkenlik ve yaşam kalitesi üzerindeki etkisini fark etmesini, çevre kirliliğinin kaynaklarını inceleyip belediye ile iş birliği içinde atık yönetimi uygulamasını ve gelecek nesillere temiz bir çevre bırakma bilinci geliştirmesini sağlamıştır. Bu süreçte temel alınan değer ve değer alanı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "D17. Tasarruf — Fiziksel Çevre (Yaşanabilir Çevre)",
+        "B": "D18. Temizlik — Fiziksel Çevre (Yaşanabilir Çevre)",
+        "C": "D13. Sağlıklı Yaşam — Fiziksel Çevre (Yaşanabilir Çevre)",
+        "D": "D18. Temizlik — İnsan (Huzurlu İnsan) ve Öz Bakım Alanı",
+        "E": "D16. Sorumluluk — Aile ve Sosyal Çevre (Huzurlu Aile ve Toplum)"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Temiz ve düzenli ortamın üretkenlik ve yaşam kalitesi için önemini bilme (D18.2.1), sınıf ve okul bahçesi gibi ortak alanların temizliğinde görev alma (D18.2.4), çevre sorunlarını azaltmak için kurumlarla iş birliği yapma (D18.3.3), etkili atık yönetimi (D18.3.4) ve gelecek nesillere temiz çevre bırakma (D18.3.8) doğrudan D18. Temizlik değerine aittir; Temizlik ise Fiziksel Çevre (Yaşanabilir Çevre) alanındadır. Temizlik kişisel bakım boyutu içerse de İnsan alanında değil Fiziksel Çevre alanında sınıflandırılmıştır.",
+      "ilgili_kavramlar": ["D18 Temizlik", "Fiziksel Çevre", "Atık Yönetimi", "Kurumlarla İş Birliği"]
+    }
+  ]
+}

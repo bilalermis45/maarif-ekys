@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-657",
+  "modul_adi": "657 Sayılı Devlet Memurları Kanunu",
+  "test_no": 9,
+  "test_adi": "657 DMK — Test 9 (Çalışma Saatleri, Yıllık İzin, Mazeret İzni ve Refakat İzni m.99–105)",
+  "sorular": [
+    {
+      "id": "mev-657-t9-s01",
+      "kazanim": "Kadın memurlara verilen doğum sonrası süt izninin sürelerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 104'üncü maddesine göre kadın memura, çocuğunu emzirmesi için doğum sonrası analık izni süresinin bitim tarihinden itibaren verilecek süt izni süreleri aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "İlk altı ayda günde iki saat, ikinci altı ayda günde bir saat süreyle",
+        "B": "İlk üç ayda günde üç saat, sonraki dokuz ayda günde bir buçuk saat",
+        "C": "İlk altı ayda günde üç saat, ikinci altı ayda günde bir buçuk saat",
+        "D": "İlk dokuz ayda günde üç saat, son üç ayda günde bir saat süreyle",
+        "E": "İlk bir yıl boyunca kesintisiz günde iki buçuk saat süreyle"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 104'üncü maddesinin (D) fıkrasına göre kadın memura, çocuğunu emzirmesi için doğum sonrası analık izni süresinin bitim tarihinden itibaren ilk altı ayda günde üç saat, ikinci altı ayda günde bir buçuk saat süt izni verilir ve saat tercihinde memurun isteği esastır. En güçlü çeldirici olan A şıkkındaki iki saat ve bir saat süreleri eski veya iş mevzuatıyla karıştırılan hatalı değerlerdir.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Madde 104",
+        "Süt İzni",
+        "Analık İzni"
+      ]
+    },
+    {
+      "id": "mev-657-t9-s02",
+      "kazanim": "Evlilik ve yakınların vefatı hâlinde verilen mazeret izni süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 104'üncü maddesine göre memura; kendisinin veya çocuğunun evlenmesi ya da eşinin, çocuğunun, kendisinin veya eşinin ana, baba ve kardeşinin ölümü hâllerinde isteği üzerine kaç gün mazeret izni verilir?",
+      "siklar": {
+        "A": "Yedi gün süreyle izin verilir",
+        "B": "Beş gün süreyle izin verilir",
+        "C": "On gün süreyle mazeret izni verilir",
+        "D": "Üç gün süreyle zorunlu izin verilir",
+        "E": "On beş gün süreyle mazeret izni verilir"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 104'üncü maddesinin (B) fıkrası uyarınca memura eşinin doğum yapması hâlinde isteği üzerine on gün babalık izni; kendisinin veya çocuğunun evlenmesi ya da eşinin, çocuğunun, kendisinin veya eşinin ana, baba ve kardeşinin ölümü hâllerinde ise isteği üzerine yedi gün izin verilir. En güçlü çeldirici olan C şıkkındaki on günlük süre babalık izni ile amir takdiriyle verilen mazeret iznine aittir.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Mazeret İzni",
+        "Evlilik İzni",
+        "Ölüm İzni"
+      ]
+    },
+    {
+      "id": "mev-657-t9-s03",
+      "kazanim": "Ağır kaza veya uzun süreli hastalık durumunda verilen refakat izninin süresini ve uzatım sınırını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 105'inci maddesine göre memurun bakmakla yükümlü olduğu veya refakat etmediği takdirde hayatı tehlikeye girecek yakınlarının ağır kaza veya uzun süreli hastalığı hâlinde aylık ve özlük hakları korunarak verilen refakat izninin süresi ve uzatma sınırı nedir?",
+      "siklar": {
+        "A": "İki aya kadar verilir, gerektiğinde iki ay daha uzatılabilir",
+        "B": "Altı aya kadar verilir, gerektiğinde bir katına kadar uzatılabilir",
+        "C": "Üç aya kadar verilir, ancak hiçbir şartta süre uzatılamaz",
+        "D": "Dört aya kadar verilir, sağlık kurulu raporuyla iki ay uzatılır",
+        "E": "Üç aya kadar verilir, gerektiğinde bir katına kadar uzatılır"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 105'inci maddesinin son fıkrasına göre memurun bakmakla yükümlü olduğu veya refakat etmediği takdirde hayatı tehlikeye girecek ana, baba, eş ve çocukları ile kardeşlerinden birinin ağır kaza geçirmesi veya uzun süreli hastalığının sağlık kurulu raporuyla belgelendirilmesi şartıyla aylık ve özlük hakları korunarak üç aya kadar refakat izni verilir ve gerektiğinde bu süre bir katına kadar (toplam altı ay) uzatılır. En güçlü çeldirici olan B şıkkı başlangıç süresini altı ay gösterdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Madde 105",
+        "Refakat İzni",
+        "Sağlık Kurulu Raporu"
+      ]
+    },
+    {
+      "id": "mev-657-t9-s04",
+      "kazanim": "Analık izni, çoğul gebelik ve doğum öncesi çalışma esaslarını öncüllü yapıda çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 104'üncü maddesinde düzenlenen analık iznine ilişkin olarak:\nI. Kadın memura doğumdan önce sekiz, doğumdan sonra sekiz hafta olmak üzere toplam on altı hafta süreyle analık izni verilir.\nII. Çoğul gebelik durumunda, doğum öncesi sekiz haftalık analık izni süresine iki hafta eklenir.\nIII. Sağlık durumunun çalışmaya uygun olduğunu tabip raporuyla belgeleyen kadın memur, isteği hâlinde doğumdan önceki son bir haftaya kadar kurumunda çalışabilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 104'üncü maddesinin (A) fıkrasına göre kadın memura doğumdan önce 8, doğumdan sonra 8 hafta analık izni verilir; çoğul gebelikte doğum öncesi 8 haftalık süreye 2 hafta eklenir. III. öncül yanlıştır; çünkü sağlık durumunun çalışmaya uygun olduğunu tabip raporuyla belgeleyen kadın memur doğumdan önceki son bir haftaya kadar değil, doğuma üç hafta kalıncaya kadar çalışabilir ve çalıştığı süreler doğum sonrası iznine eklenir.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Analık İzni",
+        "Çoğul Gebelik",
+        "Üç Hafta Kuralı"
+      ]
+    },
+    {
+      "id": "mev-657-t9-s05",
+      "kazanim": "Amir takdiriyle verilen mazeret izninde yetkili makamları ve öğretmen istisnasını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 104'üncü maddesinin (C) fıkrası uyarınca amir takdiriyle verilen mazeret iznine ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Merkezde atamaya yetkili amir, ilde vali, ilçede kaymakam ve yurt dışında diplomatik misyon şefi tarafından birim amirinin muvafakatiyle bir yıl içinde on gün izin verilebilir.\nII. Zaruret hâlinde öğretmenler dâhil bütün memurlara aynı usulle on gün daha mazeret izni verilebilir.\nIII. Zaruret hâlinde ikinci kez verilen on günlük mazeret izni memurun yıllık izninden düşülür.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 104'üncü maddesinin (C) fıkrasına göre merkezde atamaya yetkili amir, ilde vali, ilçede kaymakam ve yurt dışında diplomatik misyon şefi tarafından birim amirinin muvafakatiyle bir yıl içinde toptan veya bölümler hâlinde 10 gün mazeret izni verilebilir; zaruret hâlinde aynı usulle 10 gün daha verilir ve bu ikinci izin yıllık izinden düşülür. II. öncül yanlıştır; çünkü kanun metni 'öğretmenler hariç olmak üzere' ifadesiyle ikinci 10 günlük mazeret iznini öğretmenler için kapsam dışı bırakmıştır.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Mazeret İzni",
+        "Öğretmen İstisnası",
+        "Yıllık İzinden Düşme"
+      ]
+    },
+    {
+      "id": "mev-657-t9-s06",
+      "kazanim": "Doğum sonrası yarı zamanlı çalışma hakkı ve engelli çocuk mazeret iznini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 104'üncü maddesinde yer alan özel mazeret ve yarı zamanlı çalışma hükümlerine ilişkin olarak:\nI. En az yüzde yetmiş oranında engelli ya da süreğen hastalığı olan çocuğun hastalanması hâlinde, hastalık raporuna dayalı olarak ana veya babadan sadece biri bir yıl içinde on güne kadar mazeret izni kullanabilir.\nII. Doğum sonrası analık izni bitiminde süt izni verilmeksizin birinci doğumda iki ay, ikinci doğumda dört ay, sonraki doğumlarda altı ay süreyle günlük çalışma süresinin yarısı kadar çalışılabilir.\nIII. Çocuğun engelli doğması hâlinde doğum sonrası yarı zamanlı çalışma süresi sekiz ay olarak uygulanır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 104'üncü maddesinin (E) ve (F) fıkralarına göre en az %70 engelli veya süreğen hastalığı olan çocuğun hastalanması hâlinde raporla ana veya babadan yalnızca biri yılda 10 güne kadar mazeret izni kullanabilir; ayrıca doğum sonrası analık izni sonunda süt izni verilmeksizin birinci doğumda 2, ikinci doğumda 4, sonraki doğumlarda 6 ay yarı zamanlı çalışılabilir. III. öncül yanlıştır; çünkü çocuğun engelli doğması veya doğumdan sonraki 12 ay içinde engellilik durumunun tespiti hâlinde bu süre sekiz ay değil on iki ay olarak uygulanır.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Yarı Zamanlı Çalışma",
+        "Engelli Çocuk İzni",
+        "Madde 104"
+      ]
+    },
+    {
+      "id": "mev-657-t9-s07",
+      "kazanim": "Yıllık izinlerin kullanımı, öğretmenlerin izin statüsü ve cari yıl devir kuralını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 102 ve 103'üncü maddelerine göre yıllık izinlerle ilgili aşağıdakilerden hangileri **yanlıştır**?\n\nI. Cari yıl ile bir önceki yıl hariç, önceki yıllara ait kullanılmayan yıllık izin hakları düşer.\nII. Öğretmenler yaz tatili ile dinlenme tatillerinde izinli sayılırlar ve bunlara hastalık ile mazeret izinleri dışında ayrıca yıllık izin verilmez.\nIII. Hizmeti tam on yıl olan bir Devlet memuru, onuncu yılını tamamladığı anda otuz gün yıllık izin hakkı kazanır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 102'nci maddesine göre hizmeti bir yıldan on yıla kadar (on yıl dâhil) olan memurların yıllık izin süresi yirmi gün, hizmeti on yıldan fazla olanların yıllık izin süresi ise otuz gündür. Bu nedenle hizmeti tam on yıl olan bir memur 30 gün değil 20 gün yıllık izin hakkına sahip olup III. öncül yanlıştır. I ve II. öncüller ise Kanun'un 103'üncü maddesindeki devir sınırı ve öğretmenlerin yıllık izin statüsünü birebir yansıtmaktadır.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Yıllık İzin Süresi",
+        "On Yıl Dâhil",
+        "Öğretmen İzin Statüsü"
+      ]
+    },
+    {
+      "id": "mev-657-t9-s08",
+      "kazanim": "Doğumda annenin vefatı ile üç yaşından küçük çocuk evlat edinme izinlerini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğünde görevli şef Murat Bey'in eşi doğum sırasında vefat etmiştir. Aynı müdürlükte görevli veri hazırlama memuru Ayşe Hanım ise eşiyle birlikte iki yaşındaki bir çocuğu evlat edinerek çocuğu fiilen teslim almıştır. 657 sayılı Devlet Memurları Kanunu'nun 104'üncü maddesine göre Murat Bey ve Ayşe Hanım'ın kullanabilecekleri yasal izin süreleri aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Murat Bey on gün babalık izni; Ayşe Hanım dört hafta mazeret izni kullanır",
+        "B": "Murat Bey yedi gün ölüm izni; Ayşe Hanım on gün mazeret izni kullanır",
+        "C": "Murat Bey on altı hafta izin; Ayşe Hanım on iki hafta evlat edinme izni kullanır",
+        "D": "Murat Bey dört hafta izin; Ayşe Hanım yalnızca yıllık iznini kullanabilir",
+        "E": "Murat Bey anne için öngörülen süre; Ayşe Hanım sekiz hafta izin kullanır"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 104'üncü maddesinin (A) fıkrasına göre doğumda veya doğum sonrasında analık izni kullanılırken annenin ölümü hâlinde, isteği üzerine memur olan babaya anne için öngörülen süre kadar izin verilir; ayrıca üç yaşını doldurmamış bir çocuğu eşiyle birlikte veya münferit olarak evlat edinen memurlara çocuğun teslim edildiği tarihten itibaren sekiz hafta süre ile izin verilir. En güçlü çeldirici olan B şıkkı babaya yalnızca yedi gün ölüm izni tanıyarak bu özel koruyucu hükmü göz ardı etmektedir.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Annenin Ölümü Hâlinde İzin",
+        "Evlat Edinme İzni",
+        "Madde 104"
+      ]
+    },
+    {
+      "id": "mev-657-t9-s09",
+      "kazanim": "Çalışma saatleri ve engelli memur mesai düzenlemesini taşra teşkilatı senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Kış şartlarının ağır geçtiği bir ilçede görev yapan engelli memur Hakan Bey, ulaşım ve iklim koşulları sebebiyle günlük mesai başlama ve bitiş saatleri ile öğle dinlenme süresinin kendisi için farklı belirlenmesini talep etmiştir. Okul müdürü bu talebi reddederek mesai saatlerini yalnızca Cumhurbaşkanının değiştirebileceğini belirtmiştir. 657 sayılı Devlet Memurları Kanunu'nun 100'üncü maddesine göre bu durumun hukuki değerlendirmesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Müdür haklıdır; engelli memurlar dâhil tüm mesai saatlerini yalnızca Cumhurbaşkanı belirler",
+        "B": "Müdür yanılmaktadır; taşrada engelli memur saatlerini mülki amir farklı belirleyebilir",
+        "C": "Müdür yanılmaktadır; engelli memurun mesai saatlerini okul müdürü doğrudan belirler",
+        "D": "Müdür haklıdır; ancak ildeki genel mesai saatlerini yalnızca il millî eğitim müdürü değiştirir",
+        "E": "Müdür yanılmaktadır; bu değişiklik yalnızca sendika ve okul aile birliği kararıyla yapılır"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 100'üncü maddesi uyarınca günlük çalışmanın başlama ve bitme saatleri ile öğle dinlenme süresi merkezde Cumhurbaşkanınca, illerde valilerce tespit olunur; ancak engelliler için engel durumu, hizmet gerekleri, iklim ve ulaşım şartları göz önünde bulundurulmak suretiyle merkezde üst yönetici, taşrada mülki amirlerce farklı belirleme yapılabilir. En güçlü çeldirici olan A şıkkı engelli memurlara özgü taşra mülki amir yetkisini yok saydığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Madde 100",
+        "Engelli Memur Mesaisi",
+        "Mülki Amir Yetkisi"
+      ]
+    },
+    {
+      "id": "mev-657-t9-s10",
+      "kazanim": "Öğretmenin ikinci on günlük mazeret izni talebini ve kaymakam yetkisini senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede görev yapan sınıf öğretmeni Zehra Hanım, ailevi gerekçelerle nisan ayında kaymakam onayıyla 10 gün mazeret izni kullanmıştır. Aynı yılın kasım ayında yeni bir zaruret doğması üzerine, okul müdürünün uygun görüşüyle kaymakamlıktan 10 gün daha mazeret izni talep etmiştir. 657 sayılı Devlet Memurları Kanunu'nun 104'üncü maddesine göre kaymakamlığın vereceği karar aşağıdakilerden hangisi olmalıdır?",
+      "siklar": {
+        "A": "İkinci on günlük izin verilir ve gelecek yaz tatilinden on gün düşülür",
+        "B": "Zaruret belgelendiği için beş günlük ek mazeret izni onayı verilebilir",
+        "C": "İkinci on günlük izin verilir ancak sadece ek ders ücreti kesilir",
+        "D": "Öğretmenler hariç tutulduğu için ikinci on günlük mazeret izni verilemez",
+        "E": "Birim amiri muvafakat verdiği için valilik onayıyla ikinci izin kullandırılır"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 104'üncü maddesinin (C) fıkrası uyarınca amir takdiriyle verilen ilk on günlük mazeret izninden sonra zaruret hâlinde ikinci kez on gün daha mazeret izni verilmesi 'öğretmenler hariç olmak üzere' kuralına bağlanmıştır; çünkü bu ikinci izin yıllık izinden düşülür ve öğretmenlerin ayrıca yıllık izin hakkı bulunmaz. En güçlü çeldirici olan A şıkkı yaz tatilinden mahsup edilebileceğini varsayarak kanunda bulunmayan bir uygulama üretmektedir.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Madde 104/C",
+        "Öğretmen Mazeret İzni",
+        "İkinci Mazeret İzni Yasağı"
+      ]
+    }
+  ]
+}

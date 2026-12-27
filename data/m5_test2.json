@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-5",
+  "modul_adi": "Farklılaştırma ve Kapsayıcılık (Zenginleştirme, Destekleme, Okul Temelli Planlama)",
+  "test_no": 2,
+  "test_adi": "Esnek Gruplama, Hazırbulunuşluk-İlgi-Öğrenme Profili ve Yanlış Anlamalar",
+  "sorular": [
+    {
+      "id": "m5-t2-s01",
+      "kazanim": "Farklılaştırmada özelleştirmenin dayandırıldığı üç temel öğrenci özelliğini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre içerik, süreç ve ürün boyutlarında yapılan özelleştirmelerin öğrencilerin hangi üç özelliğine uygun düzenlemelerle yapılması gerekir?",
+      "siklar": {
+        "A": "Yaş grupları, dönem sonu karne notları ve yıllık devam durumları",
+        "B": "Sınıf mevcutları, haftalık ders saatleri ve merkezi sınav takvimleri",
+        "C": "Hazırbulunuşluk seviyeleri, ilgi alanları ve öğrenme profilleri",
+        "D": "Aile gelir düzeyi, coğrafi yerleşim yeri ve okul türü özellikleri",
+        "E": "Okuma hızları, ezber kapasitesi ve devamsızlık oranları"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de içerik, süreç ve ürün boyutlarındaki özelleştirmenin öğrencilerin hazırbulunuşluk seviyeleri, ilgi alanları ve öğrenme profillerine uygun düzenlemelerle yapılması gerektiği açıkça belirtilir. Sınıf mevcutları veya karne notları bu üç temel bireysel farklılık boyutunun yerini tutmaz.",
+      "ilgili_kavramlar": ["Hazırbulunuşluk Seviyesi", "İlgi Alanları", "Öğrenme Profilleri"]
+    },
+    {
+      "id": "m5-t2-s02",
+      "kazanim": "Farklılaştırma uygulamalarının sınıf içi organizasyon biçimlerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre farklılaştırılmış öğretimde sınıfın düzeyine göre farklılaştırma uygulamaları hangi biçimlerde gerçekleştirilebilir?",
+      "siklar": {
+        "A": "Bireysel, iki ya da daha fazla kişilik gruplar hâlinde veya tüm öğrencilerle",
+        "B": "Yalnızca bire bir özel ders şeklinde ve okul saatleri dışında yürütülerek",
+        "C": "Sadece aynı başarı puanına sahip öğrencilerden kurulu kalıcı kümelerle",
+        "D": "Yalnızca üst düzey öğrencilerin ayrı çalışma odalarına alınması yoluyla",
+        "E": "Sadece tüm sınıfa yapılan düz anlatımların ardından verilen bireysel ev ödevleriyle"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de farklılaştırılmış öğretimde sınıfın düzeyine göre uygulamaların bireysel, iki ya da daha fazla kişilik gruplar hâlinde ya da tüm öğrencilerle yapılabileceği vurgulanır. Yalnızca bire bir çalışma veya kalıcı homojen kümeler kurma anlayışı modelin esnek gruplama ilkesiyle bağdaşmaz.",
+      "ilgili_kavramlar": ["Esnek Gruplama", "Bireysel ve Grup Çalışması", "Sınıf İçi Uygulama"]
+    },
+    {
+      "id": "m5-t2-s03",
+      "kazanim": "Farklılaştırma hakkındaki temel yanlış anlamayı ('her öğrenciye ayrı plan') ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde farklılaştırmanın amaçları arasında kişilere odaklanma bulunmasına karşın, farklılaştırmanın hedefi **olmadığı** açıkça vurgulanan durum aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğrencilerin bireysel öğrenme yollarını keşfetmelerine rehberlik etmek",
+        "B": "Öğrenme yaşantılarında öğrencilerin ilgi alanlarını ve profillerini gözetmek",
+        "C": "Öğrencilerin kendi ilerlemeleri için daha fazla sorumluluk almasını sağlamak",
+        "D": "Görev ve konunun yapısına göre esnek gruplama yöntemlerinden yararlanmak",
+        "E": "Her öğrenci için ayrı ve özel bir plan yapmak"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de 'Farklılaştırmanın amaçları arasında kişilere odaklanma olmasına karşın hedef, her öğrenci için özel bir plan yapmak değildir' ifadesiyle yaygın bir yanlış anlama açıkça düzeltilir. Bireysel öğrenme yollarını keşfetmek ve öğrencilerin sorumluluk almasını desteklemek ise farklılaştırmanın doğrudan amaçları arasındadır.",
+      "ilgili_kavramlar": ["Farklılaştırmada Yanlış Anlamalar", "Kişilere Odaklanma", "Esnek Gruplama"]
+    },
+    {
+      "id": "m5-t2-s04",
+      "kazanim": "Etkili farklılaştırmanın ön öğrenme ve öğrenci sorumluluğu kabullerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre etkili farklılaştırma anlayışıyla ilgili aşağıdaki yargılardan hangileri doğrudur?\n\nI. Öğrenilenlerin ön öğrenmeler üzerine kurulduğunu ve her öğrencinin öğrenmeyi aynı düzeyde gerçekleştirmediğini kabul eder.\nII. Öğretmen, her öğrencinin kendi ilerlemesini desteklemek için daha fazla sorumluluk almasına yardımcı olur.\nIII. Öğrencilerin görevlerini yerine getirirken etkin biçimde karar almaları ve aldıkları kararları uygulamaları önemlidir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de etkili farklılaştırmanın öğrenilenlerin ön öğrenmeler üzerine kurulduğunu ve her öğrencinin aynı düzeyde öğrenmediğini kabul ettiği; bu nedenle öğretmenin öğrencilere daha fazla sorumluluk almalarında yardımcı olduğu ve öğrencilerin görevlerini yerine getirirken etkin karar alıp uygulamalarının önem taşıdığı belirtilir. Üç öncülün hepsi doğru olduğu için kısmi kombinasyonlar eksiktir.",
+      "ilgili_kavramlar": ["Etkili Farklılaştırma", "Ön Öğrenmeler", "Öğrenci Sorumluluğu", "Karar Alma"]
+    },
+    {
+      "id": "m5-t2-s05",
+      "kazanim": "Esnek gruplamada dikkate alınan ölçütleri ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'e göre etkili farklılaştırmada kullanılan esnek gruplama yöntemlerinde farklı şekillerde gruplama yapılırken aşağıdakilerden hangisinin dikkate alınması **beklenmez**?",
+      "siklar": {
+        "A": "Öğrencilerin farklı beceri düzeyleri ve öğrenme ihtiyaçları",
+        "B": "Öğrencilerin hazırbulunuşlukları, ilgileri ve öğrenme tercihleri",
+        "C": "Öğrencilere verilen görevin niteliği ve işlenecek konunun yapısı",
+        "D": "Öğrencilerin yıl sonuna kadar değişmeyecek sabit etiketli başarı sıralaması",
+        "E": "Bireysel, ikili, küçük grup veya tüm sınıf düzeyindeki çalışma gereksinimleri"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de esnek gruplamada öğrencilerin farklı becerileri, ihtiyaçları, hazırbulunuşlukları, ilgileri ve öğrenme tercihleri ile verilen görev ve konunun yapısının dikkate alındığı belirtilir. Yıl sonuna kadar değişmeyen sabit etiketli başarı sıralaması ise esnek gruplamanın dinamik ve kapsayıcı doğasına aykırıdır.",
+      "ilgili_kavramlar": ["Esnek Gruplama", "Konunun Yapısı", "Öğrenme Tercihleri"]
+    },
+    {
+      "id": "m5-t2-s06",
+      "kazanim": "Bireysel öğrenme yolları ile grup aidiyeti arasındaki ilişkiyi analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Farklılaştırılmış öğretim ortamlarında birey ve grup dengesine ilişkin aşağıdaki ifadelerden hangileri Ortak Metin ile uyumludur?\n\nI. Öğrenciler kendilerine özgü öğrenme yollarında ilerlerken bir gruba ait olduklarının da farkındadır.\nII. Zenginleştirme ve destekleme planlamalarında öğrenme hızları, öğrenme stilleri ve yetenekler birlikte dikkate alınır.\nIII. Bireysel farklılıklara odaklanıldığı için tüm sınıfın katıldığı ortak etkinliklere kesinlikle yer verilmez.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de öğrencilerin kendi öğrenme yollarında ilerlerken bir gruba ait olduklarının farkında olduğu; zenginleştirme ve destekleme planlamalarında öğrenme hızları, öğrenme stilleri, yetenekler ile ilgi ve ihtiyaçların dikkate alındığı vurgulanır. III. öncül yanlıştır çünkü farklılaştırma uygulamaları sınıfın düzeyine göre gerektiğinde tüm öğrencilerle de yapılabilir.",
+      "ilgili_kavramlar": ["Gruba Aidiyet", "Öğrenme Hızları ve Stilleri", "Tüm Sınıf Uygulaması"]
+    },
+    {
+      "id": "m5-t2-s07",
+      "kazanim": "İçerik, süreç ve ürün boyutlarının öğrenci öğrenmesindeki karşılıklarını eşleştirme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'e göre bir öğretmen içerik, süreç ve ürün boyutlarını farklılaştırırken sırasıyla öğrencilerin hangi üç boyutunu farklı yaklaşımlarla ele almış olur?",
+      "siklar": {
+        "A": "Ne öğrendiklerini — Nasıl öğrendiklerini — Öğrendiklerini nasıl yansıttıklarını",
+        "B": "Nasıl öğrendiklerini — Ne öğrendiklerini — Hangi kaynakta depoladıklarını",
+        "C": "Hangi sınıfta okuduklarını — Kaç saat çalıştıklarını — Hangi notu aldıklarını",
+        "D": "Öğrendiklerini nasıl yansıttıklarını — Ne öğrendiklerini — Nasıl öğrendiklerini",
+        "E": "Hangi gruba ayrıldıklarını — Hangi sınavı çözdüklerini — Hangi ödevi seçtiklerini"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de öğretmenin içerik, süreç ve ürün boyutlarını farklılaştırırken sırasıyla öğrencilerin ne öğrendiklerini (içerik), nasıl öğrendiklerini (süreç) ve öğrendiklerini nasıl yansıttıklarını (ürün) farklı yaklaşımlarla ele aldığı belirtilir. Diğer seçenekler bu üç temel boyutun sırasını bozmakta veya daraltıcı ifadeler kullanmaktadır.",
+      "ilgili_kavramlar": ["İçerik Boyutu", "Süreç Boyutu", "Ürün Boyutu"]
+    },
+    {
+      "id": "m5-t2-s08",
+      "kazanim": "Farklılaştırmaya ilişkin öğretmen yanılgılarını okul yöneticisi gözüyle çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Zümre toplantısında bir öğretmen, 'Sınıfımda 32 öğrenci var; farklılaştırılmış öğretim uygulamak demek her ders için 32 ayrı plan hazırlamak demektir, bunu uygulamak mümkün görünmüyor' şeklinde kaygısını dile getirmiştir.\n\nTürkiye Yüzyılı Maarif Modeli Ortak Metni'ni esas alan zümre başkanının bu öğretmene vereceği en doğru açıklama aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Farklılaştırma gerçekten her öğrenciye ayrı yıllık plan yapmayı gerektirir ancak bu planları yalnızca okul rehberlik servisi üstlenir.",
+        "B": "Farklılaştırma her öğrenciye ayrı plan yapmayı hedeflemez; esnek gruplama, ikili, grup veya tüm sınıf düzenlemeleriyle yürütülür.",
+        "C": "Farklılaştırma sadece sınıf mevcudu on beşin altında olan okullarda ve yalnızca özel yetenekli öğrenciler için zorunlu tutulmuştur.",
+        "D": "Kalabalık sınıflarda farklılaştırma yerine tüm öğrencilere aynı ödevi verip yalnızca değerlendirme notlarını farklılaştırmak yeterlidir.",
+        "E": "Her öğrenciye ayrı plan hazırlamak yerine yalnızca ortalamanın gerisindeki birkaç öğrenciye ek çalışma kağıdı dağıtmak gerekir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin, farklılaştırmanın amacının her öğrenci için özel bir plan yapmak olmadığını, sınıfın düzeyine göre bireysel, iki ya da daha fazla kişilik gruplar hâlinde ya da tüm öğrencilerle esnek biçimde yürütülebileceğini açıkça ortaya koyar. Sadece birkaç öğrenciye çalışma kağıdı dağıtmak veya sadece notu farklılaştırmak ise kapsayıcı farklılaştırma yaklaşımını daraltır.",
+      "ilgili_kavramlar": ["Her Öğrenciye Ayrı Plan Yanılgısı", "Esnek Gruplama", "Zümre Rehberliği"]
+    },
+    {
+      "id": "m5-t2-s09",
+      "kazanim": "Sabit gruplama ile esnek gruplama arasındaki farkı sınıf içi vaka üzerinden değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul öğretmeni, eylül ayında yaptığı hazırbulunuşluk sınavı sonucunda sınıfı 'ileri', 'orta' ve 'temel' şeklinde üç sabit oturma grubuna ayırmış ve tüm eğitim öğretim yılı boyunca öğrencilerin bu gruplar arasında geçiş yapmasına izin vermemiştir.\n\nBu uygulama Türkiye Yüzyılı Maarif Modeli'ndeki farklılaştırılmış öğretim anlayışı açısından neden **yanlıştır**?",
+      "siklar": {
+        "A": "Eylül ayında hazırbulunuşluk düzeyinin belirlenmesi ön değerlendirme sürecinin ilkelerine aykırı olduğu için",
+        "B": "İlkokul kademesinde öğrencilerin grup çalışması yapması öğretim programlarında açıkça sınırlandırıldığı için",
+        "C": "Üç grup yerine her sınıf düzeyinde mutlaka en az beş ayrı başarı kümesi oluşturulması zorunlu tutulduğu için",
+        "D": "Hazırbulunuşluk belirlemesinin öğretmen yerine yalnızca okul müdürü ve rehberlik servisi tarafından yapılması gerektiği için",
+        "E": "Esnek gruplama görev ve konuya göre dinamik geçişler gerektirdiği hâlde bu uygulama ayrıştırıcı sabitlik yarattığı için"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de farklılaştırmanın yarıştırıcı ve ayrıştırıcı anlayışlardan uzak olduğu, esnek gruplamanın öğrencilerin değişen beceri, ilgi, tercihleri ile görev ve konunun yapısına göre farklı şekillerde düzenlendiği ve ölçme-değerlendirmenin sürekli tanıya dayalı işlediği belirtilir. Yıl boyu değişmeyen sabit başarı grupları öğrencileri etiketler ve esneklik ilkesini ihlal eder.",
+      "ilgili_kavramlar": ["Esnek Gruplama", "Ayrıştırıcı Olmama", "Sürekli Tanılama"]
+    },
+    {
+      "id": "m5-t2-s10",
+      "kazanim": "Hazırbulunuşluk, ilgi ve öğrenme profili temelli çoklu düzenlemeyi analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Türkçe öğretmeni yeni üniteye başlarken önce öğrencilerin ön öğrenmelerini belirlemiş; ardından öğrencilere kendi seçtikleri okuma metinleri üzerinden çalışabilecekleri bireysel okuma köşeleri, görsel şema hazırlayan ikili çalışma masaları ve tartışma grubu oluşturmuştur. Ayrıca öğrencilerin hangi görevde hangi adımı izleyeceklerine karar vermelerini teşvik etmiştir.\n\nBu öğretmenin ders tasarımı hakkında aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Öğrencilerin ilgi alanları ile öğrenme profillerine uygun çeşitli öğrenme yaşantıları sunmuştur.",
+        "B": "Öğrencilerin kendi ilerlemelerini desteklemek için sorumluluk ve karar alma süreçlerini etkinleştirmiştir.",
+        "C": "Ön öğrenmeleri temel alarak bireysel, ikili ve grup çalışmalarını esnek biçimde birleştirmiştir.",
+        "D": "Tüm öğrencilerin öğrenmeyi aynı düzeyde ve tek öğrenme yolundan gerçekleştirdiğini varsaymıştır.",
+        "E": "Öğrencilerin ne öğrendiklerini ve nasıl öğrendiklerini farklı yaklaşımlarla özelleştirmiştir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Öğretmenin ön öğrenmeleri yoklayıp bireysel, ikili ve grup seçenekleri sunması ile karar alma sorumluluğu vermesi, etkili farklılaştırmanın her öğrencinin aynı düzeyde ve tek yoldan öğrenmediği kabulüne dayanır. Dolayısıyla tüm öğrencilerin aynı düzeyde ve tek yoldan öğrendiğini varsaydığı söylenemez; diğer seçenekler uygulamanın Ortak Metin ile uyumlu yönleridir.",
+      "ilgili_kavramlar": ["Öğrenme Profilleri", "Ön Öğrenmeler", "Karar Alma Sorumluluğu", "Esnek Gruplama"]
+    }
+  ]
+}

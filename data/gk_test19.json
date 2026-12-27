@@ -1,0 +1,265 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-tarih",
+  "modul_adi": "Tarih (Kültür ve Medeniyet)",
+  "test_no": 19,
+  "test_adi": "Tarih — Seri 7 (Osmanlı Kültür, Saray, Eğitim, Bilim ve Islahat)",
+  "sorular": [
+    {
+      "id": "gk-t19-s01",
+      "kazanim": "Osmanlı saray teşkilatının bölümlerini ve işlevlerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Osmanlı Devleti'nde Topkapı Sarayı'nın devlet işlerinin yürütüldüğü, Divân-ı Hümâyun toplantılarının yapıldığı ve yabancı elçilerin kabul edildiği dış bölümü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Şehzadelerin yetiştirildiği Harem bölümü",
+        "B": "Dış hizmetlerin görüldüğü Birun bölümü",
+        "C": "Devlet memuru yetiştiren Enderun bölümü",
+        "D": "Tarihî hazinenin korunduğu Hazine Odası",
+        "E": "Padişah yazışmalarının yapıldığı Kalemiye"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Birun, Topkapı Sarayı'nın dış bölümü olup Divân-ı Hümâyun toplantıları, elçi kabulleri ve genel yönetim işlerinin yürütüldüğü alandır. Enderun sarayın iç okul kısmı, Harem ise padişah ve ailesinin özel yaşam bölümüdür.",
+      "ilgili_kavramlar": ["Topkapı Sarayı", "Birun", "Saray Teşkilatı"]
+    },
+    {
+      "id": "gk-t19-s02",
+      "kazanim": "Osmanlı döneminin önde gelen astronomi bilginlerini ve eserlerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "XVI. yüzyılda İstanbul'da Osmanlı Devleti'nin ilk rasathanesini kurarak astronomi alanında gözlem ve ölçüm çalışmaları yapan bilim insanı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Minyatür ustası bilgin Matrakçı Nasuh",
+        "B": "Ünlü denizci haritacı Seydi Ali Reis",
+        "C": "Tıp ve cerrahi uzmanı Sabuncuoğlu Şerafettin",
+        "D": "İlk rasathaneyi kuran Takiyüddin Mehmet",
+        "E": "Matematik ve gökbilimci Kadızade-i Rumi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Takiyüddin Mehmet, XVI. yüzyılda İstanbul'da Osmanlı Devleti'nin ilk rasathanesini kurarak astronomi gözlemleri gerçekleştirmiştir. Matrakçı Nasuh coğrafya, minyatür ve matematik alanlarıyla; Sabuncuoğlu Şerafettin ise tıp ve cerrahi alanındaki çalışmalarıyla öne çıkmıştır.",
+      "ilgili_kavramlar": ["Takiyüddin Mehmet", "Rasathane", "Osmanlı Bilimi"]
+    },
+    {
+      "id": "gk-t19-s03",
+      "kazanim": "Osmanlı esnaf ve zanaat teşkilatındaki meslek adlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Osmanlı Devleti'nde ahilik ve lonca geleneği içinde yapı, kapı, pencere ve mimari süslemelerde ahşap işçiliği ile marangozluk yapan ustalara verilen ad aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ahşap ve marangozluk ustası Neccar",
+        "B": "Taş ve mermer oyma ustası Hakkâk",
+        "C": "Minyatür ve süsleme sanatçısı Nakkaş",
+        "D": "Yazma eser ciltleme ustası Mücellit",
+        "E": "Güzel yazı sanatı ustası Hattat"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Osmanlı zanaat kültüründe neccar, ahşap doğrama ve marangozluk işlerini yürüten ustaya verilen addır. Hakkâk mühür ve taş oymacılığıyla, nakkaş minyatür ve bezeme sanatıyla, mücellit ise kitap ciltleme işiyle ilgilenmiştir.",
+      "ilgili_kavramlar": ["Neccar", "Ahşap İşçiliği", "Osmanlı Zanaatları"]
+    },
+    {
+      "id": "gk-t19-s04",
+      "kazanim": "Osmanlı'da basın-yayın ve ıslahat hareketlerinin ilklerini kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "II. Mahmud'un emriyle 1831 yılında İstanbul'da yayımlanmaya başlanan ve Osmanlı Devleti'nin ilk resmî Türkçe gazetesi olma özelliğini taşıyan yayın aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İlk özel gazete olan Tercüman-ı Ahval",
+        "B": "Yarı resmî çıkarılan Ceride-i Havadis",
+        "C": "Mısır'da yayımlanan Vakayi-i Mısriye",
+        "D": "Fikir ve edebiyat gazetesi olan Tasvir-i Efkâr",
+        "E": "Resmî nitelikteki gazete Takvim-i Vakayi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Takvim-i Vakayi, 1831 yılında II. Mahmud'un buyruğuyla İstanbul'da yayımlanan ilk resmî Türkçe gazetedir. Vakayi-i Mısriye 1828'de Mısır Valisi Mehmed Ali Paşa tarafından çıkarılmış, Tercüman-ı Ahval ise 1860'ta yayımlanan ilk özel Türkçe gazete olmuştur.",
+      "ilgili_kavramlar": ["Takvim-i Vakayi", "II. Mahmud", "Osmanlı Basını"]
+    },
+    {
+      "id": "gk-t19-s05",
+      "kazanim": "Osmanlı saray eğitimi ve yönetim birimlerini bütüncül olarak analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Osmanlı Devleti'nde Topkapı Sarayı'nın bölümleri ve işlevlerine ilişkin olarak;\n\nI. Enderun Mektebi, devşirme sistemiyle seçilen yetenekli öğrencilerin devlet yöneticisi olarak yetiştirildiği iç saray okuludur.\nII. Birun bölümünde elçi kabulleri ve Divân-ı Hümâyun toplantıları gibi dışa dönük devlet işleri yürütülür.\nIII. Harem, yalnızca eyaletlerden toplanan tımarlı sipahilerin kışla olarak kullandığı askerî bir birimdir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Enderun devşirme kökenli yetenekli çocukların bürokrat ve yönetici olarak eğitildiği iç bölümdür; Birun ise devlet işlerinin ve elçi kabullerinin yürütüldüğü dış bölümdür. Harem tımarlı sipahilerin kışlası değil, padişahın ailesinin yaşadığı ve saray kadınlarının eğitim aldığı özel bölümdür.",
+      "ilgili_kavramlar": ["Enderun", "Birun", "Harem"]
+    },
+    {
+      "id": "gk-t19-s06",
+      "kazanim": "Osmanlı bilim insanları ile eser ve çalışma alanlarını ilişkilendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Osmanlı bilim tarihinde önemli yere sahip isimlerle ilgili olarak;\n\nI. Kâtip Çelebi, Cihannüma ve Keşfü'z-Zünûn adlı eserleriyle coğrafya ve bibliyografya alanına katkı sağlamıştır.\nII. Matrakçı Nasuh, Cemalü'l-Küttab ve Kemalü'l-Hisab adlı eserlerini tarih ve matematik alanında kaleme almıştır.\nIII. Seyahatname adlı ünlü gezi eseri, XVII. yüzyılda Kâtip Çelebi tarafından yazılmıştır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Cihannüma ve Keşfü'z-Zünûn Kâtip Çelebi'nin en tanınmış eserleridir; Matrakçı Nasuh da matematik, tarih ve minyatür alanlarında önemli çalışmalar yapmıştır. Seyahatname ise Kâtip Çelebi'ye değil, XVII. yüzyıl gezgini Evliya Çelebi'ye aittir.",
+      "ilgili_kavramlar": ["Kâtip Çelebi", "Matrakçı Nasuh", "Evliya Çelebi"]
+    },
+    {
+      "id": "gk-t19-s07",
+      "kazanim": "Osmanlı klasik dönem eğitim kurumlarının temel niteliklerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Osmanlı Devleti'ndeki sıbyan mektepleri ve medreselere ilişkin;\n\nI. Sıbyan mekteplerinde günümüzdeki gibi sıra, yazı tahtası ve sabit ders saati düzeni uygulanmamıştır.\nII. Medreseler vakıf sistemiyle desteklenmiş ve öğrencilerin eğitim giderleri vakıf gelirlerinden karşılanmıştır.\nIII. Medreselerde yalnızca askerî mühendislik dersleri verilmiş, hukuk ve ilahiyat öğretimine yer verilmemiştir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Sıbyan mekteplerinde modern sınıf düzeni, masa ve sabit teneffüs uygulaması yoktu; eğitim sabah başlayıp ikindiye kadar sürerdi. Medreseler vakıf gelirleriyle desteklenir ve dinî bilimlerin yanında hukuk, mantık, matematik ve astronomi gibi alanlarda da eğitim verilirdi.",
+      "ilgili_kavramlar": ["Sıbyan Mektebi", "Medrese", "Vakıf Sistemi"]
+    },
+    {
+      "id": "gk-t19-s08",
+      "kazanim": "Osmanlı'da denizcilik ve havacılık alanındaki öncü isimleri karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Osmanlı bilim ve keşif tarihine damga vuran isimlere ilişkin;\n\nI. Piri Reis, Kitab-ı Bahriye adlı eseri ve çizdiği dünya haritasıyla kartografya tarihinde öne çıkmıştır.\nII. Lagari Hasan Çelebi, ilk roket örneğini geliştirerek uçuş denemesi gerçekleştiren öncülerdendir.\nIII. Hezarfen Ahmed Çelebi, Osmanlı Devleti'nde ilk matbaayı kuran ve Vankulu Lügati'ni basan kişidir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Piri Reis Kitab-ı Bahriye ve dünya haritasıyla, Lagari Hasan Çelebi ise barutlu roket denemesiyle tanınır. İlk Türk matbaasını kurarak Vankulu Lügati'ni basan kişi Hezarfen Ahmed Çelebi değil İbrahim Müteferrika'dır; Hezarfen kanat takıp uçuş denemesiyle bilinir.",
+      "ilgili_kavramlar": ["Piri Reis", "Lagari Hasan Çelebi", "Hezarfen Ahmed Çelebi"]
+    },
+    {
+      "id": "gk-t19-s09",
+      "kazanim": "Osmanlı'da matbaa ve basın alanındaki tarihsel dönüşümleri yorumlama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Osmanlı Devleti'nde matbaa ve gazete yayıncılığının gelişimiyle ilgili;\n\nI. İbrahim Müteferrika matbaasında basılan ilk eser, Vani Mehmet Efendi'nin çevirdiği Vankulu Lügati'dir.\nII. William Churchill'in çıkardığı Ceride-i Havadis, devlet desteğiyle sürdürülen yarı resmî gazetedir.\nIII. Tercüman-ı Ahval, 1860 yılında Agah Efendi ve İbrahim Şinasi öncülüğünde yayımlanan ilk özel gazetedir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "İbrahim Müteferrika matbaasında basılan ilk eser Vankulu Lügati'dir; Ceride-i Havadis 1840'ta yarı resmî nitelik kazanmıştır. Tercüman-ı Ahval ise 21 Ekim 1860'ta yayımlanmaya başlayan ilk özel Türkçe gazetedir.",
+      "ilgili_kavramlar": ["Vankulu Lügati", "Ceride-i Havadis", "Tercüman-ı Ahval"]
+    },
+    {
+      "id": "gk-t19-s10",
+      "kazanim": "Ahmet Cevdet Paşa'nın hukuk ve tarih alanındaki katkılarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "XIX. yüzyıl Osmanlı devlet adamı ve bilgini Ahmet Cevdet Paşa ile ilgili olarak;\n\nI. Mecelle'yi hazırlayan komisyonun başkanlığını yapmış ve kanunlaştırma çalışması 1876 yılında tamamlanmıştır.\nII. Tarih-i Cevdet, Tezakir ve Kısas-ı Enbiya gibi tarih ve kültür alanında önemli eserler kaleme almıştır.\nIII. Mecelle, Avrupa'dan birebir çevrilerek tüm maddeleri Fransız Medeni Kanunu'ndan alınmış bir metindir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ahmet Cevdet Paşa başkanlığındaki komisyonun hazırladığı Mecelle 1876'da tamamlanmıştır; Tarih-i Cevdet, Tezakir ve Kısas-ı Enbiya da onun başlıca eserleridir. Mecelle Fransız Medeni Kanunu'nun çevirisi değil, İslam hukuku (Hanefi fıkhı) esas alınarak hazırlanan ilk Osmanlı medeni kanunudur.",
+      "ilgili_kavramlar": ["Ahmet Cevdet Paşa", "Mecelle", "Tarih-i Cevdet"]
+    },
+    {
+      "id": "gk-t19-s11",
+      "kazanim": "Saray ve eğitim kurumlarını tarihsel bağlamda ilişkilendirerek sunma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesi müdürü, okul koridorunda hazırlanan 'Topkapı Sarayı ve Osmanlı Yönetim Kültürü' sergisinde iki öğrencinin hazırladığı bilgi panosunu inceler. Panoda, yabancı elçilerin kabul edildiği ve Divân-ı Hümâyun toplantılarının yapıldığı yer 'Enderun', devşirme çocuklarının yönetici olarak eğitildiği iç okul ise 'Birun' olarak etiketlenmiştir. Müdürün bu tarihsel kavram yanılgısını düzeltmek için yapması gereken en uygun yönlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Birun ve Enderun etiketlerini karşılıklı olarak değiştirmelidir",
+        "B": "İki panoyu birleştirip tek başlık altında Harem yazmalıdır",
+        "C": "Enderun yerine Sıbyan Mektebi kavramını yerleştirmelidir",
+        "D": "Birun yerine yalnızca Tımarlı Sipahi Ocağı ifadesini yazmalıdır",
+        "E": "Panoyu kaldırıp yerine Tanzimat Fermanı özetini asmalıdır"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Birun, Divân-ı Hümâyun toplantıları ile elçi kabullerinin yürütüldüğü dış saray bölümü; Enderun ise devşirme gençlerin yönetici olarak yetiştirildiği iç saray okuludur. Harem padişah ailesinin özel yaşam alanı olduğundan bu iki bölümün yerine yazılamaz.",
+      "ilgili_kavramlar": ["Birun", "Enderun", "Okul Sergisi"]
+    },
+    {
+      "id": "gk-t19-s12",
+      "kazanim": "Osmanlı bilim insanlarını çağdaş ders senaryolarında doğru eşleştirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen lisesinde 'Bilim Tarihi Günleri' etkinliği düzenleyen müdür yardımcısı, üç öğrenciden her birinin farklı bir Osmanlı bilim insanını canlandırmasını ister. Birinci öğrenci İstanbul'da ilk rasathaneyi kurduğunu, ikinci öğrenci tıp ve cerrahi alanında görsel çizimli eser yazdığını, üçüncü öğrenci ise Fatih döneminde astronomi ve matematik dersleri verdiğini söylemektedir. Buna göre bu üç öğrencinin canlandırdığı bilim insanları sırasıyla aşağıdakilerden hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Ali Kuşçu — Takiyüddin Mehmet — Piri Reis",
+        "B": "Piri Reis — Kâtip Çelebi — Matrakçı Nasuh",
+        "C": "Takiyüddin Mehmet — Kâtip Çelebi — Evliya Çelebi",
+        "D": "Takiyüddin Mehmet — Sabuncuoğlu Şerafettin — Kâtip Çelebi",
+        "E": "Takiyüddin Mehmet — Sabuncuoğlu Şerafettin — Ali Kuşçu"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "İstanbul'da ilk rasathaneyi kuran bilgin Takiyüddin Mehmet, cerrahi alanındaki çalışmalarıyla öne çıkan hekim Sabuncuoğlu Şerafettin, Fatih Sultan Mehmet döneminde İstanbul'a gelerek astronomi ve matematik alanında çalışan âlim ise Ali Kuşçu'dur. Kâtip Çelebi coğrafya ve bibliyografya, Piri Reis ise denizcilik ve haritacılık alanlarında tanınır.",
+      "ilgili_kavramlar": ["Takiyüddin Mehmet", "Sabuncuoğlu Şerafettin", "Ali Kuşçu"]
+    },
+    {
+      "id": "gk-t19-s13",
+      "kazanim": "Geleneksel Osmanlı zanaatlarını mesleki eğitim etkinliğiyle bağdaştırma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir mesleki ve teknik Anadolu lisesinin mobilya ve iç mekân tasarımı öğretmeni, geleneksel Osmanlı sanatlarının kökenini anlatırken öğrencilerinden ahşap oyma, pencere kündekârisi ve marangozluk yapan lonca ustalarının tarihî adını araştırmalarını ister. Öğrencilerin bir sonraki derste sunacakları çalışma için doğru olarak seçmesi gereken zanaatçı kavramı ve açıklaması aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kitap sayfalarını altın tozuyla süsleyen müzehhip",
+        "B": "Ahşap işçiliği ve marangozluk yapan usta neccar",
+        "C": "Yazma eserleri deriyle ciltleyen sanatçı mücellit",
+        "D": "Mühür ve taş üzerine yazı işleyen usta hakkâk",
+        "E": "El yazısıyla estetik eserler veren usta hattat"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Neccar, Osmanlı esnaf ve mimari geleneğinde ahşap işleri ve marangozlukla uğraşan ustaya verilen addır. Müzehhip tezhip sanatçısı, mücellit kitap ciltçisi, hakkâk mühür ve taş oymacısıdır.",
+      "ilgili_kavramlar": ["Neccar", "Ahşap Teknolojisi", "Lonca Teşkilatı"]
+    },
+    {
+      "id": "gk-t19-s14",
+      "kazanim": "Türk-İslam ve Osmanlı yazılı kültür mirasını kronolojik olarak analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulun kütüphane kulübü 'Türk Kültür Tarihinde Başvuru Eserleri' başlıklı bir zaman çizelgesi hazırlar. Öğrenciler, en başa Kaşgarlı Mahmud'un 1072-1074 yılları arasında kaleme aldığı ve Türkçe söz varlığı ile Türk boylarının haritasını içeren ansiklopedik sözlüğü yerleştirir. Öğretmenin bu eserin ardından Osmanlı dönemi coğrafya ve bibliyografya geleneğini temsil etmek üzere çizelgeye eklemesi en uygun eser ikilisi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kutadgu Bilig ve Divan-ı Hikmet eserleri",
+        "B": "Tarih-i Yemin ve Muhakemetü'l-Lügateyn",
+        "C": "Atabetü'l-Hakayık ve Mukaddimetü'l-Edeb",
+        "D": "Cihannüma ve Keşfü'z-Zünûn adlı eserler",
+        "E": "Orhun Abideleri ve Siyasetname eserleri"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kaşgarlı Mahmud'un 1072-1074 yıllarında yazdığı eser Divanü Lügati't-Türk'tür; onu izleyen Osmanlı dönemi coğrafya ve bibliyografya başyapıtları ise Kâtip Çelebi'nin Cihannüma ve Keşfü'z-Zünûn adlı eserleridir. Kutadgu Bilig, Atabetü'l-Hakayık ve Divan-ı Hikmet İlk Türk-İslam dönemine aittir.",
+      "ilgili_kavramlar": ["Divanü Lügati't-Türk", "Cihannüma", "Keşfü'z-Zünûn"]
+    },
+    {
+      "id": "gk-t19-s15",
+      "kazanim": "XIX. yüzyıl Osmanlı hukuk ıslahatlarını eğitimde kaynak eleştirisiyle değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir tarih zümresi toplantısında öğretmenler, öğrencilerin çalışma kâğıdında yer alan 'Osmanlı'da ilk medeni kanun çalışması olan Mecelle, 1878 yılında Tanzimat Fermanı'ndan hemen önce tamamlanmıştır' cümlesini fark eder. Zümre başkanının bilimsel ve kronolojik doğruluk adına bu ifadeyi aşağıdaki hangi biçimde düzeltmesi gerekir?",
+      "siklar": {
+        "A": "Mecelle, 1839'da ilan edilen ilk anayasa metnidir",
+        "B": "Mecelle, 1856'da yalnızca gayrimüslimler için çıkarıldı",
+        "C": "Mecelle, 1876 yılında tamamlanan medeni kanundur",
+        "D": "Mecelle, 1831'de çıkarılan ilk resmî gazetedir",
+        "E": "Mecelle, 1924 yılında yürürlüğe giren kanundur"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ahmet Cevdet Paşa başkanlığındaki komisyon tarafından hazırlanan Mecelle 1876 yılında tamamlanmış olup Tanzimat Fermanı'ndan (1839) sonra yürürlüğe giren Osmanlı'nın ilk medeni kanunudur. 1831'de çıkarılan ilk resmî gazete Takvim-i Vakayi, 1856'da ilan edilen belge ise Islahat Fermanı'dır.",
+      "ilgili_kavramlar": ["Mecelle", "1876", "Hukuk Islahatları"]
+    }
+  ]
+}

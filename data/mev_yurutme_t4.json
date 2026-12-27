@@ -1,0 +1,340 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-anayasa",
+  "modul_adi": "T.C. Anayasası",
+  "test_no": 53,
+  "test_adi": "Yürütme — Seri 4 (Cumhurbaşkanlığı Teşkilatı, Yönetmelikler, Memuriyet ve Kamu Hizmeti)",
+  "sorular": [
+    {
+      "id": "mev-yurutme-t4-s01",
+      "kazanim": "Cumhurbaşkanlığı Genel Sekreterliğinin anayasal ve teşkilatsal niteliğini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre Cumhurbaşkanlığı teşkilatının en üst idari amiri olan Cumhurbaşkanlığı Genel Sekreteri ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "TBMM Genel Kurulu tarafından gizli oylamayla seçilir.",
+        "B": "Anayasa Mahkemesi Başkanının teklifiyle göreve başlar.",
+        "C": "Doğrudan Cumhurbaşkanı tarafından atanır ve görevden alınır.",
+        "D": "Devlet Denetleme Kurulu üyelerinin salt çoğunluğuyla belirlenir.",
+        "E": "Hâkimler ve Savcılar Kurulunun onayıyla resmen görevlendirilir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Cumhurbaşkanlığı teşkilatında yürütmenin idari koordinasyonundan sorumlu olan Cumhurbaşkanlığı Genel Sekreteri, üst kademe kamu yöneticisi olarak doğrudan Cumhurbaşkanı tarafından atanır ve görevden alınır. TBMM veya yüksek yargı organları bu atamada belirleyici merci değildir.",
+      "ilgili_kavramlar": [
+        "Cumhurbaşkanlığı Genel Sekreteri",
+        "Cumhurbaşkanlığı Teşkilatı",
+        "Atama Yetkisi",
+        "Üst Kademe Yöneticisi"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t4-s02",
+      "kazanim": "Kamu Denetçiliği Kurumunun bağlılığını ve seçim usulünü bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'nın 74. maddesine göre idarenin işleyişiyle ilgili şikâyetleri inceleyen Kamu Denetçiliği Kurumu aşağıdaki organlardan hangisine bağlı olarak kurulmuştur?",
+      "siklar": {
+        "A": "Türkiye Büyük Millet Meclisi Başkanlığına",
+        "B": "Danıştay Genel Sekreterliği birimine",
+        "C": "Cumhurbaşkanlığı İletişim Başkanlığına",
+        "D": "Anayasa Mahkemesi Genel Kuruluna",
+        "E": "Hazine ve Maliye Bakanlığına bağlı denetim birimine"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 74. maddesine göre Kamu Denetçiliği Kurumu, Türkiye Büyük Millet Meclisi Başkanlığına bağlı olarak kurulur ve idarenin işleyişiyle ilgili şikâyetleri inceler. Kamu Başdenetçisi ise TBMM tarafından gizli oyla dört yıl için seçilir; bu nedenle yürütme veya yargı organlarına bağlı değildir.",
+      "ilgili_kavramlar": [
+        "Kamu Denetçiliği Kurumu",
+        "Ombudsman",
+        "TBMM Başkanlığı",
+        "Madde 74"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t4-s03",
+      "kazanim": "İllerin idaresinde uygulanan yetki genişliği ilkesini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'nın 126. maddesine göre merkezi idarenin taşra teşkilatında illerin idaresinin dayandığı anayasal ilke aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yerinden yönetim özerkliği ilkesi",
+        "B": "Yasama yetkisinin genelliği ilkesi",
+        "C": "Kanuni idare ve hâkimiyet ilkesi",
+        "D": "Görevde birlik ve uzmanlaşma ilkesi",
+        "E": "Yetki genişliği esası ilkesi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'nın 126. maddesine göre Türkiye, merkezî idare kuruluşu bakımından illere, iller de diğer kademeli bölümlere ayrılır ve illerin idaresi yetki genişliği esasına dayanır. Yerinden yönetim özerkliği ise merkezî idareye değil mahallî idareler ve hizmet yerinden yönetim kuruluşlarına özgüdür.",
+      "ilgili_kavramlar": [
+        "Yetki Genişliği",
+        "İl İdaresi",
+        "Merkezî İdare",
+        "Madde 126"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t4-s04",
+      "kazanim": "Cumhurbaşkanının görev süresini ve yeniden seçilme kuralını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'nın 101. maddesine göre Cumhurbaşkanının olağan görev süresi ve kural olarak seçilebilme sayısı aşağıdakilerden hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Dört yıl görev süresi, en fazla iki defa",
+        "B": "Beş yıl görev süresi, en fazla iki defa",
+        "C": "Beş yıl görev süresi, en fazla üç defa",
+        "D": "Altı yıl görev süresi, yalnızca bir defa",
+        "E": "Beş yıl görev süresi, sınırsız kez seçilebilme"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 101. maddesine göre Cumhurbaşkanının görev süresi beş yıldır ve bir kimse en fazla iki defa Cumhurbaşkanı seçilebilir. İkinci döneminde TBMM'nin seçimleri yenilemesine karar vermesi ise bu kuralın tek anayasal istisnasıdır.",
+      "ilgili_kavramlar": [
+        "Cumhurbaşkanı Görev Süresi",
+        "Beş Yıl",
+        "İki Defa",
+        "Madde 101"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t4-s05",
+      "kazanim": "Olağan dönem Cumhurbaşkanlığı Kararnamesi ile düzenlenemeyecek konuları analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 104. maddesine göre olağan dönem Cumhurbaşkanlığı Kararnamesi ile aşağıdakilerden hangileri **düzenlenemez**?\nI. Anayasa'da yer alan kişi hakları ve ödevleri\nII. Anayasa'da münhasıran kanunla düzenlenmesi öngörülen konular\nIII. Sosyal ve ekonomik haklar ve ödevler",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'nın 104. maddesinin 17. fıkrasına göre kişi hakları ve ödevleri, siyasi haklar ve ödevler ile Anayasa'da münhasıran kanunla düzenlenmesi öngörülen konular Cumhurbaşkanlığı kararnamesiyle düzenlenemez. Sosyal ve ekonomik haklar ve ödevler ise olağan dönem kararnamesiyle düzenlenebilir.",
+      "ilgili_kavramlar": [
+        "Cumhurbaşkanlığı Kararnamesi",
+        "Konu Sınırı",
+        "Kişi Hakları",
+        "Sosyal ve Ekonomik Haklar"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t4-s06",
+      "kazanim": "Yönetmeliklerin çıkarılması, yayımlanması ve yargı denetimi kurallarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 124. maddesine göre yönetmeliklerle ilgili olarak aşağıdakilerden hangileri doğrudur?\nI. Cumhurbaşkanı, bakanlıklar ve kamu tüzelkişileri kendi görev alanlarını ilgilendiren yönetmelikler çıkarabilirler.\nII. Bütün yönetmeliklerin yürürlüğe girebilmesi için Resmî Gazete'de yayımlanması anayasal zorunluluktur.\nIII. Hangi yönetmeliklerin Resmî Gazete'de yayımlanacağı kanunla belirtilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 124. maddesine göre Cumhurbaşkanı, bakanlıklar ve kamu tüzelkişileri kendi görev alanlarındaki kanun ve Cumhurbaşkanlığı kararnamelerinin uygulanmasını sağlamak üzere yönetmelik çıkarabilirler ve hangi yönetmeliklerin Resmî Gazete'de yayımlanacağı kanunla belirtilir. Dolayısıyla tüm yönetmeliklerin Resmî Gazete'de yayımlanması zorunlu değildir.",
+      "ilgili_kavramlar": [
+        "Yönetmelik",
+        "Resmî Gazete",
+        "Kamu Tüzelkişiliği",
+        "Madde 124"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t4-s07",
+      "kazanim": "Anayasa'nın 128 ve 129. maddelerindeki kamu görevlisi güvencelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 128. ve 129. maddelerine göre memurlar ve diğer kamu görevlileriyle ilgili olarak aşağıdakilerden hangileri doğrudur?\nI. Asli ve sürekli kamu görevleri memurlar ve diğer kamu görevlileri eliyle görülür.\nII. Memurların nitelikleri, atanmaları, görev ve yetkileri kanunla düzenlenir.\nIII. Üst kademe yöneticilerinin yetiştirilme usul ve esasları yalnızca yönetmelikle belirlenir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anayasa'nın 128. maddesine göre devletin asli ve sürekli görevleri memurlar ve diğer kamu görevlileri eliyle yürütülür; bunların özlük ve görev hakları kanunla düzenlenir. Aynı maddenin son fıkrasına göre üst kademe yöneticilerinin yetiştirilme usul ve esasları yönetmelikle değil kanunla özel olarak düzenlenir.",
+      "ilgili_kavramlar": [
+        "Memurlar",
+        "Asli ve Sürekli Görevler",
+        "Üst Kademe Yöneticileri",
+        "Madde 128"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t4-s08",
+      "kazanim": "Memurların üçüncü kişilere verdiği zararlardan doğan tazminat davası kuralını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 129. maddesinin 5. fıkrasına göre memurlar ve diğer kamu görevlilerinin yetkilerini kullanırken işledikleri kusurlardan doğan tazminat davalarıyla ilgili olarak aşağıdakilerden hangileri doğrudur?\nI. Tazminat davaları doğrudan kusurlu memur aleyhine açılmalıdır.\nII. Tazminat davaları kendisine rücu edilmek kaydıyla ancak idare aleyhine açılabilir.\nIII. İdare ödediği tazminatı kusurlu görevliye rücu etme hakkına sahiptir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'nın 129/5 maddesine göre kamu görevlilerinin yetkilerini kullanırken işledikleri kusurlardan doğan tazminat davaları, kendilerine rücu edilmek kaydıyla ve kanunun gösterdiği şekil ve şartlara uygun olarak ancak idare aleyhine açılabilir. Doğrudan memur aleyhine dava açılacağı ifadesi anayasal güvenceye aykırıdır.",
+      "ilgili_kavramlar": [
+        "Rücu Hakkı",
+        "Hizmet Kusuru",
+        "Tazminat Davası",
+        "Madde 129"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t4-s09",
+      "kazanim": "İdarenin kuruluş ve görevlerine hâkim olan anayasal ilkeleri değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 123. maddesine göre idarenin bütünlüğü ve kamu tüzelkişiliği ilkeleriyle ilgili olarak aşağıdakilerden hangileri doğrudur?\nI. İdare, kuruluş ve görevleriyle bir bütündür ve kanunla düzenlenir.\nII. İdarenin kuruluş ve görevleri, merkezden yönetim ve yerinden yönetim esaslarına dayanır.\nIII. Kamu tüzelkişiliği yalnızca TBMM tarafından çıkarılan kanunla kurulabilir.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 123. maddesine göre idare kuruluş ve görevleriyle bir bütündür ve merkezden yönetim ile yerinden yönetim esaslarına dayanır. 2017 değişikliği sonrası kamu tüzelkişiliği yalnızca kanunla değil, Cumhurbaşkanlığı kararnamesiyle de kurulabilir.",
+      "ilgili_kavramlar": [
+        "İdarenin Bütünlüğü",
+        "Kamu Tüzelkişiliği",
+        "Merkezden Yönetim",
+        "Yerinden Yönetim"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t4-s10",
+      "kazanim": "2017 Anayasa değişikliği sonrası Millî Güvenlik Kurulunun üye yapısını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 118. maddesine göre aşağıdakilerden hangileri Millî Güvenlik Kurulunun (MGK) üyeleri arasında **yer almaz**?\nI. Jandarma Genel Komutanı\nII. Hazine ve Maliye Bakanı\nIII. Dışişleri Bakanı",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "2017 Anayasa değişikliği sonrasında MGK; Cumhurbaşkanı başkanlığında Cumhurbaşkanı yardımcıları, Adalet, Millî Savunma, İçişleri, Dışişleri Bakanları, Genelkurmay Başkanı ile Kara, Deniz ve Hava Kuvvetleri Komutanlarından oluşur. Jandarma Genel Komutanı ile Hazine ve Maliye Bakanı Kurulun üyeleri arasında yer almaz.",
+      "ilgili_kavramlar": [
+        "Millî Güvenlik Kurulu",
+        "Hazine ve Maliye Bakanlığı",
+        "Jandarma Genel Komutanı",
+        "Madde 118"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t4-s11",
+      "kazanim": "Okul yönetiminde hizmet kusurundan doğan tazminat davasında doğru husumeti belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir devlet ortaokulunda fen bilimleri laboratuvarı sorumlusu öğretmen, görevini yürütürken gerekli güvenlik tedbirlerini ihmal etmesi sonucu bir öğrencinin yaralanmasına sebebiyet vermiştir. Öğrencinin velisi maddi ve manevi tazminat talebiyle doğrudan öğretmenin şahsına karşı adli yargıda dava açmak istemektedir. Anayasa'nın 129. maddesine göre bu durumda izlenmesi gereken doğru hukuki yol hangisidir?",
+      "siklar": {
+        "A": "Tazminat davası kusurlu öğretmene rücu edilmek kaydıyla doğrudan idare aleyhine açılmalıdır.",
+        "B": "Veli doğrudan öğretmene dava açabilir; ancak okul müdürlüğü davaya taraf olarak katılamaz.",
+        "C": "Öğretmen devlet memuru olduğundan veli hiçbir yargı merciinde tazminat talebinde bulunamaz.",
+        "D": "Dava yalnızca TBMM Kamu Denetçiliği Kurumuna açılabilir ve idari yargı görevli kabul edilmez.",
+        "E": "İdare ödediği tazminat tutarını kusurlu olsa bile hiçbir şartta öğretmenden talep edemez."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 129/5 maddesi uyarınca kamu görevlilerinin yetkilerini kullanırken işledikleri kusurlardan doğan tazminat davaları ancak idare aleyhine (bu örnekte Millî Eğitim Bakanlığına karşı) açılabilir. İdare yargı kararıyla ödediği tazminatı kusuru oranında ilgili kamu görevlisine rücu eder.",
+      "ilgili_kavramlar": [
+        "İdarenin Mali Sorumluluğu",
+        "Rücu",
+        "Hizmet Kusuru",
+        "Okul Yönetimi"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t4-s12",
+      "kazanim": "CBK ile temel hak ve kişi haklarının düzenlenememesi yasağını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir bakanlığın talebi üzerine, öğretmenlerin meslek dışı dernek kurma şartlarını sınırlandıran ve izne bağlayan yeni bir düzenleme hazırlanmıştır. İlgili taslak Türkiye Büyük Millet Meclisine sunulmadan doğrudan olağan dönem Cumhurbaşkanlığı kararnamesi olarak yayımlanmıştır. Bu işlem Anayasa'nın 104. maddesi bakımından nasıl değerlendirilir?",
+      "siklar": {
+        "A": "Eğitim hizmetinin bütünlüğünü korumaya yönelik olduğu için anayasal yetki sınırları içindedir.",
+        "B": "TBMM'nin onayına ihtiyaç duymadan bir yıl süreyle geçerli olacak şekilde yürürlüğe girebilir.",
+        "C": "Dernek kurma hürriyeti kişi hakkı olduğundan olağan dönem Cumhurbaşkanlığı kararnamesiyle düzenlenemez.",
+        "D": "Cumhurbaşkanlığı kararnameleri kişi haklarını yalnızca ilgili bakanlığın yönetmeliği eşliğinde düzenleyebilir.",
+        "E": "Bu düzenleme yalnızca valilik genelgesi olarak yayımlandığında Anayasa'ya uygun hâle gelir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anayasa'nın 104. maddesinin 17. fıkrasına göre Anayasa'nın ikinci kısmının birinci ve ikinci bölümlerinde yer alan temel haklar, kişi hakları ve ödevleri (dernek kurma hürriyeti dâhil) olağan dönem Cumhurbaşkanlığı kararnamesiyle düzenlenemez. Bu nedenle söz konusu düzenleme konu bakımından anayasaya aykırıdır.",
+      "ilgili_kavramlar": [
+        "Cumhurbaşkanlığı Kararnamesi",
+        "Dernek Kurma Hürriyeti",
+        "Kişi Hakları",
+        "Yetki Sınırı"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t4-s13",
+      "kazanim": "Ülke çapındaki ve yerel yönetmelikler arasında iptal davası mercii ve hiyerarşi çatışmasını çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Millî Eğitim Bakanlığı tarafından ülke genelinde uygulanmak üzere çıkarılan bir yönetmelik maddesi, aynı konuda yürürlükte olan bir kanun hükmüne aykırı bulunarak sendika tarafından dava edilmek istenmektedir. Anayasa ve yargı düzenine göre bu yönetmeliğin iptali istemiyle açılacak davanın ilk derece mercii neresidir?",
+      "siklar": {
+        "A": "Anayasa Mahkemesi Genel Kurulu",
+        "B": "Danıştay (ilgili idari dava dairesi)",
+        "C": "Bakanlığın bulunduğu yerdeki Asliye Hukuk Mahkemesi",
+        "D": "Uyuşmazlık Mahkemesi Hukuk Bölümü",
+        "E": "Ankara Bölge İdare Mahkemesi Başkanlığı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Bakanlıklar ve kamu tüzelkişilerinin ülke çapında uygulanacak yönetmeliklerinin iptal davalarına ilk derece mahkemesi sıfatıyla bakmakla Danıştay görevlidir. Anayasa Mahkemesi ise yönetmelikleri değil kanunları, Cumhurbaşkanlığı kararnamelerini ve TBMM İçtüzüğünü denetler.",
+      "ilgili_kavramlar": [
+        "Yönetmelik İptali",
+        "Danıştay",
+        "Normlar Hiyerarşisi",
+        "İlk Derece Yargılama"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t4-s14",
+      "kazanim": "Yetki genişliği ilkesinin yalnızca il valisine ait olmasını senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede şiddetli kış şartları nedeniyle ulaşımda ciddi aksamalar yaşanmıştır. İlçe kaymakamı, acil eğitim-öğretim tedbirleri kapsamında merkezî idare adına doğrudan merkeze danışmadan yetki genişliği ilkesine dayanarak genel bir karar alıp uygulamaya koymak istemektedir. Anayasa'nın 126. maddesi çerçevesinde bu durum için aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Yetki genişliği tüm taşra yöneticilerine tanındığından kaymakam bu yetkiyi sınırsız kullanabilir.",
+        "B": "Yetki genişliği ilkesi yalnızca belediye başkanlarına ve il genel meclislerine özgü bir yetkidir.",
+        "C": "İlçe millî eğitim müdürünün yazılı onayı alındığında kaymakam yetki genişliğini devralabilir.",
+        "D": "Kaymakam bu yetkiyi yalnızca olağanüstü hâl ilan edildiğinde sürekli olarak kullanabilir.",
+        "E": "Yetki genişliği yalnızca il idaresinde valiye tanındığından kaymakam bu yetkiye sahip değildir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'nın 126. maddesine göre illerin idaresi yetki genişliği esasına dayanır ve bu anayasal yetki merkezî idare adına yalnızca ilin en üst mülki amiri olan valiye tanınmıştır. Kaymakamlar ise yetki genişliğine sahip olmayıp valinin gözetim ve denetiminde ilçe idaresini yürütür.",
+      "ilgili_kavramlar": [
+        "Yetki Genişliği",
+        "Vali",
+        "Kaymakam",
+        "Taşra Teşkilatı"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t4-s15",
+      "kazanim": "Memurların görevlerinden dolayı ceza kovuşturması açılmasında idari izin güvencesini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir kamu lisesinde görevli okul müdürü hakkında, ihale sürecindeki görevine ilişkin bir suç iddiasıyla Cumhuriyet savcılığına suç duyurusunda bulunulmuştur. Suçun kanunun gösterdiği doğrudan kovuşturma istisnalarından biri olmadığı anlaşılmıştır. Anayasa'nın 129. maddesinin son fıkrasına göre ceza kovuşturması açılabilmesi için aşağıdakilerden hangisi gereklidir?",
+      "siklar": {
+        "A": "Anayasa Mahkemesi tarafından soruşturmaya izin kararı verilmesi",
+        "B": "Okul müdürünün bağlı olduğu sendikanın yazılı muvafakatinin alınması",
+        "C": "İl millî eğitim disiplin kurulunun oybirliğiyle karar alması",
+        "D": "Kanunun belirlediği yetkili idari merciin soruşturma izni vermesi",
+        "E": "Yüksek Seçim Kurulunun görev suçunu tespit edip onaylaması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'nın 129. maddesinin 6. fıkrasına göre memurlar ve diğer kamu görevlileri hakkında işledikleri iddia edilen suçlardan ötürü ceza kovuşturması açılması, kanunla belirlenen istisnalar dışında kanunun gösterdiği idari merciin iznine bağlıdır. Bu güvence kamu görevlilerinin keyfi suç duyurularına karşı korunmasını amaçlar.",
+      "ilgili_kavramlar": [
+        "Ceza Kovuşturması İzni",
+        "Memur Güvencesi",
+        "İdari Merci",
+        "Madde 129"
+      ]
+    }
+  ]
+}

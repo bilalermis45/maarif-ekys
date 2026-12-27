@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-6",
+  "modul_adi": "Ölçme ve Değerlendirme",
+  "test_no": 2,
+  "test_adi": "Öğrenme Kanıtları Türleri ve Öğretim Aşamalarındaki İşlevi",
+  "sorular": [
+    {
+      "id": "m6-t2-s01",
+      "kazanim": "Öğrenme kanıtlarının TYMM öğretim programlarındaki temel işlevini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre 'öğrenme kanıtları' aşağıdakilerden hangisinin gerçekleştirilmesi açısından doğrudan önem taşır?",
+      "siklar": {
+        "A": "Bilgi ve beceri yetkinlikleri ile eğilim ve değer gelişiminin değerlendirilmesi",
+        "B": "Okul yönetimlerinin yıllık personel atama ve yer değiştirme süreçlerinin yürütülmesi",
+        "C": "Öğretim programlarının ders saatlerinin okul idaresince her hafta yeniden değiştirilmesi",
+        "D": "Öğrencilerin yalnızca merkezi sınavlara yönelik test çözme hızlarının sıralanması",
+        "E": "Dersliklerin fiziksel donanım ihtiyaçlarının il milli eğitim müdürlüklerine raporlanması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de öğrenme kanıtlarının, öğrencilerin öğretim programlarında tanımlanan bilgi ve becerilerdeki yetkinliklerinin, eğilim ve değerlerdeki gelişimlerinin değerlendirilmesi ve uygun öğretim yöntemlerinin belirlenmesi için son derece önemli olduğu belirtilir. Merkezi sınav hızı sıralaması veya idari donanım raporlaması öğrenme kanıtlarının kapsamına girmez.",
+      "ilgili_kavramlar": ["Öğrenme Kanıtları", "Bilgi ve Beceri Yetkinliği", "Eğilim ve Değer Gelişimi"]
+    },
+    {
+      "id": "m6-t2-s02",
+      "kazanim": "Ortak Metin'de sayılan öğrenme kanıtı türlerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Aşağıdakilerden hangisi Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde öğrenci performansını ölçmek ve geliştirmek amacıyla kullanılabilecek öğrenme kanıtları arasında doğrudan sayılan araçlardan biri **değildir**?",
+      "siklar": {
+        "A": "Öğrenci portfolyoları, ödevler ve yansıtma yazıları",
+        "B": "Kontrol listeleri, gözlem ve görüşme formları",
+        "C": "Rol yapma, sunumlar ve sınıf içi tartışmalar",
+        "D": "Okul aile birliği mali harcama tutanakları",
+        "E": "Mezun anketleri, öğrenci anketleri ve ölçekler"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de öğrenci portfolyoları, ödevler, projeler, performans görevleri, sunumlar, kontrol listeleri, sınavlar, gözlem ve görüşme formları, öğrenci anketleri, rol yapma, grup çalışması, ölçekler, mezun anketleri, sınıf içi tartışmalar, öz/akran/grup değerlendirmeleri ve yansıtma yazıları öğrenme kanıtı olarak sayılmıştır. Mali denetim tutanakları ise eğitim-öğretim performansına ilişkin bir öğrenme kanıtı değildir.",
+      "ilgili_kavramlar": ["Öğrenme Kanıtları", "Portfolyo", "Mezun Anketleri", "Yansıtma Yazıları", "Kontrol Listeleri"]
+    },
+    {
+      "id": "m6-t2-s03",
+      "kazanim": "Öğrenme kanıtlarının kullanıldığı temel öğretim aşamalarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre öğrenme kanıtları öğretimin hangi üç temel aşamasında kullanılabilir?",
+      "siklar": {
+        "A": "Denetim, yaptırım ve arşivleme aşamalarında",
+        "B": "Planlama, tasarım ve uygulama aşamalarında",
+        "C": "Sınıflama, eleme ve yerleştirme aşamalarında",
+        "D": "Yalnızca sınav, notlandırma ve mezuniyet aşamalarında",
+        "E": "Kayıt, devamsızlık takibi ve disiplin aşamalarında"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 1.4.7 bölümünde öğrenme kanıtlarının öğretimin planlanması, tasarımı ve uygulanması aşamalarında kullanılabileceği açıkça ifade edilmiştir. Eleme-yerleştirme veya denetim-yaptırım gibi ifadeler TYMM'nin öğretim aşamaları sınıflandırmasında yer almaz.",
+      "ilgili_kavramlar": ["Öğrenme Kanıtları", "Öğretimin Planlanması", "Öğretimin Tasarımı", "Öğretimin Uygulanması"]
+    },
+    {
+      "id": "m6-t2-s04",
+      "kazanim": "Öğrenme kanıtlarının planlama, tasarım ve uygulama aşamalarındaki görevlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde öğrenme kanıtlarının kullanım aşamalarına ilişkin verilen örnekler düşünüldüğünde;\nI. Ölçme değerlendirme araçlarını seçme ve performans kriterlerini belirleme — Planlama aşaması\nII. Ölçme ve değerlendirme araçlarının tasarımı — Tasarım aşaması\nIII. Veri toplama, verileri analiz etme, geri bildirim sağlama ve öğrenme-öğretme tasarımlarını güncelleme — Uygulama aşaması\n\neşleştirmelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de öğrenme kanıtlarının kullanım alanları; planlama aşamasında ölçme-değerlendirme araçlarını seçme ve performans kriterlerini belirleme, tasarım aşamasında araçların tasarımı, uygulama aşamasında ise veri toplama, analiz etme, geri bildirim sağlama, tasarımları güncelleme ve sürekli iyileştirme olarak örneklendirilmiştir. Dolayısıyla üç eşleştirmenin tamamı metne birebir uygundur.",
+      "ilgili_kavramlar": ["Planlama Aşaması", "Tasarım Aşaması", "Uygulama Aşaması", "Sürekli İyileştirme"]
+    },
+    {
+      "id": "m6-t2-s05",
+      "kazanim": "Öğrenci performansını belirlemede çoklu kanıt ihtiyacını kavrama",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'e göre öğretmenlerin öğrenci performansını belirlemek için çeşitli ölçme yöntemlerinden elde edilen birden fazla öğrenme kanıtına ihtiyaç duymasının temel gerekçesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Tek bir sınavın sınıf içindeki disiplin sorunlarını çözmekte yetersiz kalması",
+        "B": "Öğrencilerin her derste en az beş ayrı yazılı sınav notuna sahip olmasının zorunlu olması",
+        "C": "Portfolyo ve sunum gibi araçların akademik başarıyı ölçmede sınavlardan daha geçersiz kabul edilmesi",
+        "D": "Bilgi, beceri, eğilim ve değer gelişiminin tek bir araçla belirlenememesi",
+        "E": "Öğrenme kanıtlarının yalnızca sınıf dışı etkinliklerde toplanmasının hedeflenmesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de öğrenme kanıtlarının bilgi ve becerilerdeki yetkinliklerin yanı sıra eğilim ve değerlerdeki gelişimleri değerlendirmek için kullanıldığı ve öğretmenlerin öğrenci performansını belirlemek için çeşitli ölçme yöntemlerinden elde edilen birden fazla kanıta ihtiyaç duyduğu vurgulanır. Her derste beş yazılı zorunluluğu veya sınav dışı araçların geçersizliği gibi yargılar metinle çelişir.",
+      "ilgili_kavramlar": ["Birden Fazla Öğrenme Kanıtı", "Çok Yönlü Değerlendirme", "Bilgi-Beceri-Eğilim-Değer"]
+    },
+    {
+      "id": "m6-t2-s06",
+      "kazanim": "Öğretimin uygulama aşamasında öğrenme kanıtlarıyla yürütülen işlemleri analiz etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Aşağıdakilerden hangisi Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre öğrenme kanıtlarının öğretimin **uygulama** aşamasındaki işlevlerinden biri **değildir**?",
+      "siklar": {
+        "A": "Öğrenci performansına ilişkin veri toplama",
+        "B": "Toplanan değerlendirme verilerini analiz etme",
+        "C": "Öğretim öncesi performans kriterlerini belirleme",
+        "D": "Öğrenme-öğretme tasarımlarını güncelleme ve sürekli iyileştirme",
+        "E": "Öğrencilere yapıcı geri bildirim sağlama"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de veri toplama, verileri analiz etme, geri bildirim sağlama, öğrenme-öğretme tasarımlarını güncelleme ve sürekli iyileştirme uygulama aşamasının işlevleri arasında sayılır. Ölçme-değerlendirme araçlarını seçme ve performans kriterlerini belirleme ise öğretimin planlanması aşamasına aittir.",
+      "ilgili_kavramlar": ["Öğretimin Uygulanması", "Öğretimin Planlanması", "Performans Kriterleri"]
+    },
+    {
+      "id": "m6-t2-s07",
+      "kazanim": "Öğrenme kanıtlarının sistematik belirlenmesi ve paydaş paylaşımının katkısını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ortak Metin'e göre öğrenme çıktılarına ulaşmada yararlı olacağı vurgulanan uygulamalar arasında;\nI. Öğrenme çıktılarının açıkça tanımlanması ve birden çok öğrenme kanıtının toplanması,\nII. Öğrenme kanıtlarının sistematik olarak bir plan dâhilinde belirlenmesi,\nIII. Öğrenme kanıtları ile ilgili zümredeki öğretmen, yönetici veya diğer ilgili paydaşlarla paylaşımlar yapılması ve geri bildirim alınması\n\nhususlarından hangileri yer alır?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de öğrenme çıktılarının açıkça tanımlanması, birden çok öğrenme kanıtının toplanması, bu kanıtların sistematik olarak bir plan dâhilinde belirlenmesi ve zümredeki öğretmen, yönetici ya da diğer paydaşlarla paylaşımlar yapılarak geri bildirim alınmasının öğrenme çıktılarına ulaşmada yararlı olacağı açıkça ifade edilir. Her üç öncül de bu bütünün parçasıdır.",
+      "ilgili_kavramlar": ["Sistematik Planlama", "Zümre Paylaşımı", "Çoklu Öğrenme Kanıtı", "Öğrenme Çıktıları"]
+    },
+    {
+      "id": "m6-t2-s08",
+      "kazanim": "Öğretmenin planlama, tasarım ve uygulama aşamalarında öğrenme kanıtlarını bütünleştirmesini inceleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Türkçe öğretmeni Murat Bey, yeni bir temaya başlamadan önce kullanacağı rubrik ve kontrol listelerini seçmiş, performans kriterlerini belirlemiş ve sınıfına özgü bir gözlem formu oluşturmuştur. Tema işlenirken ise topladığı verileri analiz ederek öğrencilere geri bildirim vermiş ve bir sonraki haftanın etkinliklerini bu sonuçlara göre yeniden düzenlemiştir. Murat Bey'in bu uygulamasıyla ilgili en doğru değerlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ölçme araçlarını dersin sonunda seçmediği için yalnızca sonuç değerlendirmesi yapmıştır.",
+        "B": "Öğrenme kanıtlarını planlama, tasarım ve uygulama aşamalarında işlevsel kullanmıştır.",
+        "C": "Kendi gözlem formunu oluşturarak öğretim programındaki standart ölçme ilkelerinin dışına çıkmıştır.",
+        "D": "Sadece gözlem formuna dayandığı için öz ve akran değerlendirmeyi tamamen dışlamıştır.",
+        "E": "Öğrenme-öğretme tasarımını süreç içinde değiştirdiği için planlı öğretim ilkesini zedelemiştir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Murat Bey, araç seçimi ve kriter belirleme ile planlama; özgün gözlem formu oluşturma ile tasarım; veri analizi, geri bildirim ve etkinlik güncelleme ile uygulama aşamasında öğrenme kanıtlarını TYMM Ortak Metni'ne tam uyumlu biçimde kullanmıştır. Öğretmenin kendi aracını oluşturması ve tasarımı güncellemesi ilkeye aykırı değil, aksine Ortak Metin tarafından teşvik edilen esnek ve sürekli iyileştirme anlayışıdır.",
+      "ilgili_kavramlar": ["Planlama-Tasarım-Uygulama", "Sürekli İyileştirme", "Öğrenme Kanıtları"]
+    },
+    {
+      "id": "m6-t2-s09",
+      "kazanim": "Okul yöneticisinin çoklu öğrenme kanıtı kullanımını okul genelinde desteklemesini analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü, yıl sonu değerlendirme toplantısında öğrencilerin bilgi, beceri, eğilim ve değer gelişimlerini daha sağlıklı izleyebilmek amacıyla ders içi ürünlerin yanında uzun vadeli izleme kanıtlarına da yer verilmesini önermektedir. Buna göre aşağıdakilerden hangisi müdürün Ortak Metin'deki öğrenme kanıtları çerçevesine uygun bir uygulamasıdır?",
+      "siklar": {
+        "A": "Portfolyo, proje, tartışma, gözlem, yansıtma yazısı ve mezun anketi gibi kanıtları sistematik planlamak",
+        "B": "Tüm derslerde değerlendirme yükünü azaltmak için portfolyo ve grup çalışmalarını kaldırıp tek tip çoktan seçmeli testlere geçmek",
+        "C": "Öğrenme kanıtlarını yalnızca öğretmenlerin kişisel not defterlerinde tutup zümre ve yöneticilerle paylaşılmasını engellemek",
+        "D": "Eğilim ve değer gelişiminin ölçülemeyeceğini varsayarak öğrenme kanıtlarını yalnızca bilişsel bilgi testleriyle sınırlamak",
+        "E": "Ölçme ve değerlendirme verilerini sadece yıl sonunda toplayarak dönem içi öğretim yöntemlerine müdahale etmemek"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin; portfolyo, proje, sınıf içi tartışma, gözlem formu, yansıtma yazısı ve mezun anketleri gibi çok çeşitli öğrenme kanıtlarının sistematik bir plan dâhilinde kullanılmasını ve bilgi-beceri yanında eğilim-değer gelişiminin de izlenmesini öngörür. Eğilim ve değerleri kapsam dışı bırakmak ya da tek tip teste dönmek TYMM'nin çok boyutlu kanıt yaklaşımına terstir.",
+      "ilgili_kavramlar": ["Çoklu Öğrenme Kanıtları", "Mezun Anketleri", "Portfolyo", "Yansıtma Yazısı", "Okul Yönetimi"]
+    },
+    {
+      "id": "m6-t2-s10",
+      "kazanim": "Öğrenme kanıtlarının öğretim yöntemlerini iyileştirme işlevini sınıf senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Sosyal bilgiler öğretmeni Ayşe Hanım, ünite boyunca topladığı rol yapma gözlemleri, grup çalışması değerlendirmeleri ve yansıtma yazıları sonucunda öğrencilerin argüman üretme becerisinde güçlü, ancak kanıtları karşılaştırmada zorlandığını belirlemiştir. Ayşe Hanım bu bulgular doğrultusunda bir sonraki temada işbirlikli karşılaştırma etkinliklerine ağırlık vermeye karar verir. Bu senaryo, öğrenme kanıtlarının Ortak Metin'deki hangi işlevini en iyi örneklendirir?",
+      "siklar": {
+        "A": "Öğrencileri başarı düzeylerine göre farklı şubelere ayırma aracı olma",
+        "B": "Yalnızca velilere dönem sonu başarı notunu ispatlama belgesi olma",
+        "C": "Gelişimi takip etme ve öğretim yöntemlerini iyileştirmede rehberlik etme",
+        "D": "Merkezi sınavlarda sorulacak soru türlerini önceden tahmin etme imkânı sunma",
+        "E": "Öğrencilerin derse devam durumlarını yasal kayıt altına alma işlevi görme"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de ölçme ve değerlendirme uygulamalarının öğretmenlere öğrenci gelişimini takip etme, öğretim yöntemlerini iyileştirme ve öğrenme çıktılarına ulaşma konularında rehberlik ettiği açıkça vurgulanır. Ayşe Hanım'ın topladığı kanıtları bir sonraki temanın yöntemini iyileştirmek için kullanması bu işlevin doğrudan örneğidir; salt not ispatı veya şube ayrımı bu anlayışla örtüşmez.",
+      "ilgili_kavramlar": ["Öğretim Yöntemlerini İyileştirme", "Öğrenci Gelişimini Takip", "Rol Yapma", "Yansıtma Yazıları"]
+    }
+  ]
+}

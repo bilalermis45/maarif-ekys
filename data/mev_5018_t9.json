@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5018",
+  "modul_adi": "5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+  "test_no": 9,
+  "test_adi": "5018 Sayılı Kanun — Kamu Gelirleri, Taşınır-Taşınmaz İşlemleri, Kesin Hesap ve Faaliyet Raporları (m.36–48)",
+  "sorular": [
+    {
+      "id": "mev-5018-t9-s01",
+      "kazanim": "Kesin hesap kanunu teklifinin hazırlanma, TBMM'ye sunulma zamanı ve yetkili mercilerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 42'nci maddesine göre kesin hesap kanunu teklifi hangi kurum tarafından hazırlanır ve en geç ne zaman Cumhurbaşkanı tarafından Türkiye Büyük Millet Meclisine sunulur?",
+      "siklar": {
+        "A": "Sayıştay Başkanlığınca hazırlanır – İzleyen malî yılın Mart ayı sonuna kadar sunulur.",
+        "B": "Hazine ve Maliye Bakanlığınca hazırlanır – İzleyen malî yılın Haziran ayı sonuna kadar sunulur.",
+        "C": "Strateji ve Bütçe Başkanlığınca hazırlanır – İzleyen malî yılın Mayıs ayı sonuna kadar sunulur.",
+        "D": "Hazine ve Maliye Bakanlığınca hazırlanır – İzleyen malî yılın Eylül ayı sonuna kadar sunulur.",
+        "E": "Cumhurbaşkanlığınca hazırlanır – Malî yılbaşından en az yetmiş beş gün önce sunulur."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'un 42'nci maddesine göre kesin hesap kanunu teklifi, muhasebe kayıtları dikkate alınarak merkezî yönetim bütçe kanununun şekline uygun olarak Hazine ve Maliye Bakanlığınca hazırlanır ve izleyen malî yılın Haziran ayı sonuna kadar Cumhurbaşkanı tarafından Türkiye Büyük Millet Meclisine sunulur, bir örneği de Sayıştay'a gönderilir. En güçlü çeldirici olan E şıkkındaki yetmiş beş gün süresi kesin hesap teklifine değil, bütçe kanunu teklifine ve Sayıştay'ın genel uygunluk bildirimine aittir.",
+      "ilgili_kavramlar": [
+        "Kesin Hesap Kanunu",
+        "Hazine ve Maliye Bakanlığı",
+        "Haziran Ayı Sonu",
+        "TBMM Onama Yetkisi"
+      ]
+    },
+    {
+      "id": "mev-5018-t9-s02",
+      "kazanim": "Sayıştay'ın genel uygunluk bildirimini TBMM'ye sunma süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 43'üncü maddesine göre Sayıştay, merkezî yönetim kapsamındaki kamu idareleri için düzenleyeceği genel uygunluk bildirimini, kesin hesap kanunu teklifinin verilmesinden başlayarak en geç kaç gün içinde Türkiye Büyük Millet Meclisine sunar?",
+      "siklar": {
+        "A": "Kesin hesap kanunu teklifinin verilmesinden itibaren en geç otuz gün içinde",
+        "B": "Kesin hesap kanunu teklifinin verilmesinden itibaren en geç kırk beş gün içinde",
+        "C": "Kesin hesap kanunu teklifinin verilmesinden itibaren en geç altmış gün içinde sunulur",
+        "D": "Kesin hesap kanunu teklifinin verilmesinden başlayarak en geç yetmiş beş gün içinde",
+        "E": "Kesin hesap kanunu teklifinin verilmesinden itibaren en geç doksan gün içinde"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'un 43'üncü maddesi uyarınca Sayıştay, merkezî yönetim kapsamındaki kamu idareleri için düzenleyeceği genel uygunluk bildirimini, kesin hesap kanunu teklifinin verilmesinden başlayarak en geç yetmiş beş gün içinde Türkiye Büyük Millet Meclisine sunar. Genel uygunluk bildirimi dış denetim raporları, idare faaliyet raporları ve genel faaliyet raporu dikkate alınarak hazırlanır. En güçlü çeldirici olan C şıkkındaki altmış gün ise Kanun'da yer almayan bir süredir.",
+      "ilgili_kavramlar": [
+        "Genel Uygunluk Bildirimi",
+        "Sayıştay",
+        "Yetmiş Beş Gün",
+        "TBMM"
+      ]
+    },
+    {
+      "id": "mev-5018-t9-s03",
+      "kazanim": "Genel bütçeli ve diğer kamu idarelerinin edindiği taşınmazların tapu sicilinde kimin adına tescil edildiğini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 45'inci maddesine göre genel bütçe kapsamındaki kamu idarelerinin edindiği taşınmazlar ile diğer kamu idarelerine ait taşınmazlar tapu sicilinde sırasıyla kimin adına tescil olunur?",
+      "siklar": {
+        "A": "Hazine adına – Tüzel kişilikleri adına tescil olunur.",
+        "B": "İlgili bakanlık adına – Çevre ve Şehircilik Bakanlığı adına tescil olunur.",
+        "C": "Hazine adına – Hazine ve Maliye Bakanlığı adına tescil olunur.",
+        "D": "Cumhurbaşkanlığı adına – İlgili il özel idaresi adına tescil olunur.",
+        "E": "Millî Emlak Genel Müdürlüğü adına – İlgili belediye adına tescil olunur."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'un 45'inci maddesine göre genel bütçe kapsamındaki kamu idarelerinin edindiği taşınmazlar Hazine adına, diğer kamu idarelerine (özel bütçeli idareler, düzenleyici-denetleyici kurumlar, SGK ve mahallî idareler) ait taşınmazlar ise kendi tüzel kişilikleri adına tapu sicilinde tescil olunur. En güçlü çeldirici olan C şıkkı diğer kamu idarelerinin ayrı tüzel kişiliklerini göz ardı ederek tüm taşınmazları Hazine ve Maliye Bakanlığına bağladığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Taşınmaz Tescili",
+        "Hazine Adına Tescil",
+        "Tüzel Kişilik",
+        "Genel Bütçe"
+      ]
+    },
+    {
+      "id": "mev-5018-t9-s04",
+      "kazanim": "Kamu gelirlerinin dayanakları, paylarda ödenek ekleme yetkisi ve özel gelir esaslarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 36, 37 ve 39'uncu maddelerindeki kamu gelirleri hükümlerine göre:\nI. Gelir politikaları ve uygulamaları konusunda ilkeler, amaçlar, stratejiler ve taahhütler her malî yılbaşında kamuoyuna duyurulur.\nII. Vergi, resim, harç ve benzeri malî yükümlülükler kanunla konulur, değiştirilir veya kaldırılır ve genel yönetim kapsamındaki kamu idarelerinin gelirlerinin kanuni dayanakları bütçelerinde gösterilir.\nIII. Tahsil edilen özel gelirlerin ödenek tutarını aşması hâlinde, aradaki fark kadar özel ödenek eklemeye Hazine ve Maliye Bakanı yetkilidir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'un 36'ncı maddesine göre gelir politikaları ve uygulamaları konusunda ilkeler, amaçlar, stratejiler ve taahhütler her malî yılbaşında kamuoyuna duyurulur. 37'nci maddeye göre vergi, resim, harç ve benzeri malî yükümlülükler kanunla konulur, değiştirilir veya kaldırılır ve gelirlerin kanuni dayanakları bütçelerde gösterilir. III. öncül yanlıştır; çünkü 39'uncu maddeye göre tahsil edilen özel gelirlerin ödenek tutarını aşması hâlinde ödenek eklenemez (ödenek ekleme yetkisi m.37'deki kanunla ayrılan paylar için geçerlidir).",
+      "ilgili_kavramlar": [
+        "Gelir Politikası",
+        "Verginin Kanuniliği",
+        "Özel Gelirler",
+        "Ödenek Ekleme Yasağı"
+      ]
+    },
+    {
+      "id": "mev-5018-t9-s05",
+      "kazanim": "Faaliyet raporlarının hazırlanma hiyerarşisini, gönderileceği mercileri ve TBMM görüşme kuralını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 41'inci maddesinde düzenlenen faaliyet raporlarıyla ilgili olarak:\nI. Üst yönetici, harcama yetkilileri tarafından hazırlanan birim faaliyet raporlarını esas alarak idare faaliyet raporunu düzenler ve kamuoyuna açıklar.\nII. Mahallî idareler genel faaliyet raporu Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca; genel faaliyet raporu ise Cumhurbaşkanlığı tarafından hazırlanır ve kamuoyuna açıklanır.\nIII. Türkiye Büyük Millet Meclisinde faaliyet raporları çerçevesinde kamu idarelerinin hesap verme sorumluluklarının görüşülmesine üst yönetici veya görevlendireceği yardımcısının ilgili bakanla birlikte katılması zorunludur.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'un 41'inci maddesine göre üst yönetici birim faaliyet raporlarını esas alarak idare faaliyet raporunu düzenler ve kamuoyuna açıklar; Mahallî İdareler Genel Faaliyet Raporunu Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, Genel Faaliyet Raporunu ise Cumhurbaşkanlığı hazırlayıp kamuoyuna açıklar; ayrıca TBMM'deki görüşmelere üst yönetici veya görevlendireceği yardımcısının ilgili bakanla birlikte katılması zorunludur. Üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "İdare Faaliyet Raporu",
+        "Mahallî İdareler Genel Faaliyet Raporu",
+        "Genel Faaliyet Raporu",
+        "TBMM Görüşmeleri"
+      ]
+    },
+    {
+      "id": "mev-5018-t9-s06",
+      "kazanim": "Kesin hesap kanunu teklifi eklerini ve genel uygunluk bildiriminin hukuki etkisini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 42 ve 43'üncü maddelerine göre kesin hesap kanunu ve genel uygunluk bildirimiyle ilgili olarak:\nI. Kesin hesap kanunu teklifinin ekinde genel mizan, bütçe gelir-gider kesin hesap cetvelleri, yılı içerisinde silinen kamu alacakları cetveli ve mal yönetim hesabı icmal cetvelleri yer alır.\nII. Kesin hesap kanunu teklifi ve genel uygunluk bildiriminin Türkiye Büyük Millet Meclisine verilmiş olması, ilgili yıla ait Sayıştay'ca sonuçlandırılmamış denetimleri önlemez.\nIII. Genel uygunluk bildiriminin Türkiye Büyük Millet Meclisine sunulmasıyla birlikte ilgili yılın tüm kamu hesapları kesin hükme bağlanmış sayılır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'un 42'nci maddesine göre kesin hesap kanunu teklifi ekinde genel mizan, bütçe gelir-gider kesin hesap cetvelleri, iller ve idareler itibarıyla dağılım, devlet borçları ve Hazine garantileri cetvelleri, yılı içinde silinen kamu alacakları cetveli ve mal yönetim hesabı icmal cetvelleri bulunur. 43'üncü maddeye göre teklif ve genel uygunluk bildiriminin TBMM'ye verilmiş olması sonuçlandırılmamış Sayıştay denetimlerini önlemez ve hesapların kesin hükme bağlandığı anlamına gelmez; bu nedenle III. öncül yanlıştır.",
+      "ilgili_kavramlar": [
+        "Kesin Hesap Ekleri",
+        "Genel Mizan",
+        "Genel Uygunluk Bildirimi",
+        "Kesin Hüküm"
+      ]
+    },
+    {
+      "id": "mev-5018-t9-s07",
+      "kazanim": "Taşınır ve taşınmaz edinme, kendi tüketiminde kullanma ve bedelsiz devir esaslarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 45'inci maddesindeki taşınır ve taşınmaz işlemlerine göre:\nI. Genel yönetim kapsamındaki kamu idareleri, kamu hizmetlerinin zorunlu kıldığı durumlarda taşınır ve taşınmazları yurt içinde veya yurt dışında peşin, taksitle veya finansal kiralama suretiyle edinebilirler.\nII. Kamu idarelerince üretilen malların kendi tüketimlerinde kullanılması hâlinde bunların bedelleri, rayiç bedel üzerinden ilgili ödenek tertibine gider ve karşılığı gelir kaydedilir.\nIII. Kamu idarelerinin taşınmazlarını diğer kamu idarelerine bedelsiz devredebilmesi için amacına uygun kullanılmaması hâlinde geri alınacağına dair tapu kütüğüne şerh konulması şarttır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'un 45'inci maddesine göre kamu idareleri taşınır ve taşınmazları yurt içinde veya yurt dışında peşin, taksitle veya finansal kiralama yoluyla edinebilirler; kendi ürettikleri malları kendi tüketimlerinde kullandıklarında bedellerini rayiç bedel üzerinden gider ve gelir kaydederler; ayrıca ihtiyaç fazlası taşınmazlarını diğer kamu idarelerine bedelsiz devrederken kamu hizmetinde kullanılacağına ve amacına uygun kullanılmaması hâlinde geri alınacağına dair tapu kütüğüne şerh konulması şarttır. Üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "Finansal Kiralama",
+        "Rayiç Bedel",
+        "Bedelsiz Devir",
+        "Tapu Kütüğüne Şerh"
+      ]
+    },
+    {
+      "id": "mev-5018-t9-s08",
+      "kazanim": "Kamu hizmetiyle ilişkilendirilerek bağış-yardım toplama yasağını ve şartlı bağışın amaç dışı kullanımını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir kamu okulunda kayıt ve belge düzenleme hizmetlerinin karşılığı olarak velilerden bağış adı altında tahsilat yapılmış; ayrıca bir hayırsever tarafından yalnızca kütüphane kurulumu şartıyla yapılan nakdi bağış, okulun farklı bir gideri için amaç dışı kullanıldığından hayırsever tarafından geri istenmiştir. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 40'ıncı maddesine göre bu iki durum hakkında doğru hukuki değerlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kamu hizmeti karşılığı bağış toplanabilir; amaç dışı kullanılan bağış ise hiçbir surette iade edilmez.",
+        "B": "Kamu hizmeti karşılığı bağış yasaktır; amaç dışı kullanılan bağış gider kaydıyla iade edilip sorumluya ödettirilir.",
+        "C": "Velilerden alınan tahsilat gelir kaydedilirse hukuka uygundur; şartlı bağış yalnızca mahkeme kararıyla iade edilir.",
+        "D": "Her iki işlem de okul aile birliği kararı varsa geçerlidir; doğan zarar genel bütçeden karşılanarak kapatılır.",
+        "E": "Kamu hizmeti karşılığı bağış yalnızca nakdi olmayan eşyada serbesttir; şartlı bağışta iade süresi beş yıldır."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'un 40'ıncı maddesine göre herhangi bir gerçek veya tüzel kişi tarafından kamu hizmetinin karşılığı olarak veya kamu hizmetleriyle ilişkilendirilerek bağış veya yardım toplanamaz, benzeri adlar altında tahsilat yapılamaz. Ayrıca bağış ve yardımlar kullanılmadığı veya amaç dışı kullanıldığı için geri istenildiğinde bütçeye gider kaydıyla ilgilisine geri verilir ve amaç dışı kullanım nedeniyle yapılan harcamalar sorumluluğu tespit edilenlere ödettirilir. En güçlü çeldirici olan C şıkkı gelir kaydıyla hizmet karşılığı bağış yasağının aşılabileceğini iddia ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Bağış ve Yardımlar",
+        "Kamu Hizmeti Karşılığı Tahsilat Yasağı",
+        "Şartlı Bağış",
+        "Sorumlulara Ödettirme"
+      ]
+    },
+    {
+      "id": "mev-5018-t9-s09",
+      "kazanim": "Bedelsiz devredilen kamu taşınmazının amacına aykırı kullanılması hâlindeki hukuki sonucu senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir bakanlık, ihtiyaç fazlası bir taşınmazını yalnızca mesleki eğitim merkezi olarak kullanılmak üzere tapu kütüğüne gerekli şerhi koydurarak başka bir kamu idaresine bedelsiz devretmiştir. Devralan idare, iki yıl sonra bu taşınmazı mesleki eğitim dışında ticari kiralama amacıyla kullanmaya başlamıştır. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 45'inci maddesine göre bu durumda uygulanacak hukuki sonuç nedir?",
+      "siklar": {
+        "A": "Tapu devri tamamlandığı için taşınmaz geri alınamaz; yalnızca kira gelirinin yarısı Hazineye aktarılır.",
+        "B": "Devralan idare rayiç bedelin yüzde ellisini ödeyerek taşınmazı ticari amaçla kullanmaya devam edebilir.",
+        "C": "Amacına uygun kullanılmadığı için tapu kütüğündeki şerh uyarınca taşınmaz geri alınır.",
+        "D": "Taşınmazın geri alınabilmesi için Türkiye Büyük Millet Meclisince özel bir kanun çıkarılması gerekir.",
+        "E": "Devir işlemi beş yıl boyunca değiştirilemez; yalnızca beşinci yılın sonunda geri alma talep edilebilir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'un 45'inci maddesine göre kamu idareleri, görmekle yükümlü olduğu kamu hizmetlerinde kullanılacağına ve amacına uygun kullanılmaması hâlinde geri alınacağına dair tapu kütüğüne şerh konulması kaydıyla taşınmazlarını diğer kamu idarelerine bedelsiz olarak devredebilirler. Devralan idare taşınmazı devir amacına aykırı kullandığında, tapu kütüğündeki bu şerhe dayanılarak taşınmaz geri alınır. En güçlü çeldirici olan B şıkkı bedel ödenerek amaca aykırı kullanımın meşrulaştırılabileceğini öne sürdüğü için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Taşınmazın Bedelsiz Devri",
+        "Tapu Kütüğüne Şerh",
+        "Amaca Aykırı Kullanım",
+        "Geri Alma Hakkı"
+      ]
+    },
+    {
+      "id": "mev-5018-t9-s10",
+      "kazanim": "Merkezî yönetim idareleri ile mahallî idarelerin faaliyet raporlarını gönderme mercilerini senaryoda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Aynı ilde faaliyet gösteren iki farklı kamu idaresi —(1) Millî Eğitim Bakanlığı (merkezî yönetim idaresi) ve (2) İl Belediyesi (mahallî idare)— yıllık idare faaliyet raporlarını hazırlayıp kamuoyuna açıklamışlardır. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 41'inci maddesine göre bu iki idare, hazırladıkları idare faaliyet raporlarının birer örneğini sırasıyla hangi mercilere göndermek zorundadır?",
+      "siklar": {
+        "A": "Millî Eğitim Bakanlığı: TBMM ve Sayıştay Başkanlığı – İl Belediyesi: İçişleri Bakanlığı ve İl Valiliği Makamı",
+        "B": "Millî Eğitim Bakanlığı: Hazine ve Maliye Bakanlığı ile TBMM – İl Belediyesi: Sayıştay ve İl Valiliği Makamı",
+        "C": "Millî Eğitim Bakanlığı: Sayıştay ve Hazine Bakanlığı – İl Belediyesi: Cumhurbaşkanlığı ve Sayıştay Başkanlığı",
+        "D": "Millî Eğitim Bakanlığı: Cumhurbaşkanlığı ile TBMM – İl Belediyesi: İçişleri Bakanlığı ve Sayıştay Başkanlığı",
+        "E": "MEB: Sayıştay ve Cumhurbaşkanlığı – Belediye: Sayıştay ve Çevre, Şehircilik ve İklim Değişikliği Bakanlığı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'un 41'inci maddesine göre merkezî yönetim kapsamındaki kamu idareleri ve sosyal güvenlik kurumları, idare faaliyet raporlarının birer örneğini Sayıştay'a ve Cumhurbaşkanlığına gönderir; mahallî idarelerce hazırlanan idare faaliyet raporlarının birer örneği ise Sayıştay'a ve Çevre, Şehircilik ve İklim Değişikliği Bakanlığına gönderilir. En güçlü çeldirici olan D şıkkı mahallî idare raporlarını Çevre, Şehircilik ve İklim Değişikliği Bakanlığı yerine İçişleri Bakanlığına yönlendirdiği için güncel mevzuata aykırıdır.",
+      "ilgili_kavramlar": [
+        "İdare Faaliyet Raporu",
+        "Sayıştay ve Cumhurbaşkanlığı",
+        "Mahallî İdareler",
+        "Çevre Şehircilik ve İklim Değişikliği Bakanlığı"
+      ]
+    }
+  ]
+}

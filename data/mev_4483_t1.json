@@ -1,0 +1,325 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4483",
+  "modul_adi": "4483 Sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+  "test_no": 34,
+  "test_adi": "4483 Sayılı Kanun — Derinlik Testi 1 (İzin Mercileri, 30+15 Gün, 10 Gün İtiraz ve İstisnalar)",
+  "sorular": [
+    {
+      "id": "mev-4483-t1-s01",
+      "kazanim": "4483 sayılı Kanun'da yer alan temel izin mercilerinden merkez ve yasama teşkilatındaki görevliler için yetkili mercileri belirleme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'a göre, Türkiye Büyük Millet Meclisinde görevli memurlar hakkında soruşturma izni vermeye yetkili merci aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Türkiye Büyük Millet Meclisi Başkanı makamınca",
+        "B": "Cumhurbaşkanlığı Genel Sekreteri makamınca",
+        "C": "Türkiye Büyük Millet Meclisi Genel Sekreteri",
+        "D": "TBMM Başkanlık Divanı kıdemli üyesi tarafından",
+        "E": "Ankara Cumhuriyet Başsavcısı vekili tarafından"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'a göre Türkiye Büyük Millet Meclisinde görevli memurlar ve diğer kamu görevlileri hakkında soruşturma izni vermeye Türkiye Büyük Millet Meclisi Genel Sekreteri yetkilidir. En güçlü çeldirici olan A şıkkındaki TBMM Başkanı ise bizzat TBMM Genel Sekreteri ve yardımcıları hakkında soruşturma izni vermeye yetkili mercidir; Cumhurbaşkanlığı teşkilatı için de eski adıyla Cumhurbaşkanlığı İdari İşler Başkanı, güncel unvanıyla CB Genel Sekreteri yetkilidir.",
+      "ilgili_kavramlar": [
+        "4483 Sayılı Kanun",
+        "İzin Mercileri",
+        "TBMM Genel Sekreteri"
+      ]
+    },
+    {
+      "id": "mev-4483-t1-s02",
+      "kazanim": "4483 sayılı Kanun kapsamında ön inceleme ve soruşturma izni karar süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'a göre yetkili merci, soruşturma izni konusundaki kararını suçun öğrenilmesinden itibaren ön inceleme dâhil kural olarak kaç gün içinde verir ve bu süre zorunlu hâllerde bir defa olmak üzere en fazla kaç gün uzatılabilir?",
+      "siklar": {
+        "A": "On beş gün içinde verilir; on beş gün uzatılabilir",
+        "B": "Yirmi gün içinde verilir; en fazla on gün uzatılabilir",
+        "C": "Otuz gün içinde verilir; en fazla otuz gün uzatılabilir",
+        "D": "Kırk beş gün içinde verilir; on beş gün uzatılabilir",
+        "E": "Otuz gün içinde verilir; on beş gün uzatılabilir"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun uyarınca yetkili merci, soruşturma izni konusundaki kararını suçun öğrenilmesinden itibaren ön inceleme dâhil en geç otuz gün içinde verir ve bu süre zorunlu hâllerde on beş günü geçmemek üzere yalnızca bir defa uzatılabilir. En güçlü çeldirici olan D şıkkı, uzatma dâhil toplam üst sınır olan kırk beş günü temel süre gibi vererek kavram yanılgısı oluşturmaktadır.",
+      "ilgili_kavramlar": [
+        "Ön İnceleme Süresi",
+        "30+15 Gün Kuralı",
+        "Soruşturma İzni"
+      ]
+    },
+    {
+      "id": "mev-4483-t1-s03",
+      "kazanim": "4483 sayılı Kanun kapsamında yerel yönetimlerde soruşturma izni vermeye yetkili mercileri ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'a göre, ilçe belediye başkanı ile ilçe belediye meclisi üyeleri hakkında görevleri sebebiyle işledikleri suçlardan dolayı soruşturma izni vermeye yetkili merci aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İçişleri Bakanı",
+        "B": "Görevli vali",
+        "C": "İlçe kaymakamı",
+        "D": "İl İdare Kurulu",
+        "E": "Danıştay Dairesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'a göre büyükşehir, il ve ilçe belediye başkanları ile bu belediyelerin meclis üyeleri ve il genel meclisi üyeleri hakkında soruşturma izni vermeye İçişleri Bakanı yetkilidir. En güçlü çeldirici olan C şıkkındaki kaymakam ise yalnızca ilçelerdeki belde belediye başkanları ve belde meclis üyeleri ile köy ve mahalle muhtarları hakkında yetkilidir.",
+      "ilgili_kavramlar": [
+        "İçişleri Bakanı",
+        "İlçe Belediye Başkanı",
+        "Belde Belediye Başkanı"
+      ]
+    },
+    {
+      "id": "mev-4483-t1-s04",
+      "kazanim": "4483 sayılı Kanun kapsamı dışında kalan genel hükümlere tabi suçüstü hâlini ve istisnaları tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun hükümlerine göre aşağıdakilerden hangisi soruşturma izni vermeye yetkili merciler arasında **yer almaz**?",
+      "siklar": {
+        "A": "İlçede görevli tüm memurlar için ilçe kaymakamı",
+        "B": "İlde görevli diğer memurlar için görevli vali",
+        "C": "TBMM Genel Sekreteri hakkında TBMM Başkanı",
+        "D": "İlçe öğretmenleri için ilçe millî eğitim müdürü",
+        "E": "CB Genel Sekreteri hakkında Cumhurbaşkanı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'a göre il veya ilçe millî eğitim müdürleri ile idare şube başkanları soruşturma izni vermeye yetkili merciler arasında yer almaz; ilçedeki öğretmenler hakkında soruşturma iznini kaymakam, merkez ilçede ise vali verir. E şıkkında geçen Cumhurbaşkanlığı Genel Sekreteri (kaynaklardaki eski adıyla Cumhurbaşkanlığı İdari İşler Başkanı) için yetkili merci Cumhurbaşkanıdır.",
+      "ilgili_kavramlar": [
+        "Yetkisiz Merciler",
+        "İlçe Millî Eğitim Müdürü",
+        "CB Genel Sekreteri"
+      ]
+    },
+    {
+      "id": "mev-4483-t1-s05",
+      "kazanim": "4483 sayılı Kanun'da itiraz süresi, incelenme önceliği ve kararın kesinliği hükümlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un soruşturma izni kararlarına itiraz hükümleriyle ilgili;\nI. İtiraz süresi, yetkili merciin kararının tebliğinden itibaren on gündür.\nII. İtirazlar öncelikle incelenir ve en geç üç ay içinde karara bağlanır.\nIII. İşleme koymama kararına karşı yalnızca Cumhuriyet başsavcısı itiraz edebilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'a göre itiraz süresi kararın tebliğinden itibaren 10 gündür; itirazlar öncelikle incelenir ve en geç 3 ay içinde kesin olarak karara bağlanır. III. öncül yanlıştır çünkü izin vermeye yetkili merciler tarafından verilen işleme koymama kararına karşı Cumhuriyet başsavcısı değil, şikâyetçi itiraz yoluna gidebilir.",
+      "ilgili_kavramlar": [
+        "10 Gün İtiraz",
+        "3 Ay Karar Süresi",
+        "İşleme Koymama Kararı"
+      ]
+    },
+    {
+      "id": "mev-4483-t1-s06",
+      "kazanim": "4483 sayılı Kanun'da ön inceleme yapacakların belirlenmesi ve kurum dışı görevlendirme esaslarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'a göre ön incelemenin kimler tarafından yapılacağı ve görevlendirme esaslarıyla ilgili;\nI. İnceleme yapacakların izin vermeye yetkili merciin bulunduğu kurum içerisinden belirlenmesi esastır.\nII. Başka bir kurum elemanıyla inceleme yaptırılması istendiğinde ilgili kuruluş bu isteği yerine getirmek zorundadır.\nIII. Ön inceleme ile birden fazla kişi görevlendirilmişse içlerinden biri başkan olarak belirlenir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve III",
+        "B": "Yalnız I",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ön incelemecilerin yetkili merciin bulunduğu kurum içerisinden belirlenmesi esas olup birden fazla kişi görevlendirildiğinde içlerinden biri başkan olarak belirlenir. II. öncül yanlıştır çünkü başka bir kamu kurum veya kuruluşunun elemanlarıyla inceleme yaptırılması isteğinin yerine getirilmesi ilgili kuruluşun takdirine bağlıdır; zorunlu değildir.",
+      "ilgili_kavramlar": [
+        "Ön İncelemeci",
+        "Kurum Dışı Görevlendirme",
+        "Takdir Yetkisi"
+      ]
+    },
+    {
+      "id": "mev-4483-t1-s07",
+      "kazanim": "4483 sayılı Kanun'da ihbar ve şikâyetlerin işleme konulmama şartları ile gizlilik yükümlülüğünü ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'a göre memurlar hakkındaki ihbar ve şikâyetlerle ilgili;\nI. Soyut ve genel nitelikteki dilekçeler yetkili mercilerce işleme konulmaz.\nII. İddialar sıhhati şüpheye mahal vermeyecek belgelerle ortaya konulmuşsa ad, soyad ve imza doğruluğu şartı aranmaz.\nIII. Başsavcılar ve yetkili merciler ihbarcı veya şikâyetçinin kimlik bilgilerini gizli tutmak zorundadır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun uyarınca ihbar ve şikâyetlerin soyut ve genel nitelikte olmaması şarttır; ancak iddialar sıhhati şüpheye mahal vermeyecek belgelerle ortaya konulmuşsa ad, soyad, imza ve adres doğruluğu aranmaz. Her hâlükârda Cumhuriyet başsavcıları ve yetkili merciler ihbarcı veya şikâyetçinin kimlik bilgilerini gizli tutmakla yükümlüdür; üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "İhbar ve Şikâyet",
+        "Belgeye Dayalı İddia",
+        "Kimlik Gizliliği"
+      ]
+    },
+    {
+      "id": "mev-4483-t1-s08",
+      "kazanim": "4483 sayılı Kanun kapsamında itiraz mercilerinden Danıştay İkinci Dairesi ve Bölge İdare Mahkemesi ayrımını yapma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'a göre aşağıdakilerden hangileri hakkındaki soruşturma izni kararlarına yapılan itirazlara Danıştay İkinci Dairesi bakar?\nI. Büyükşehir, il ve ilçe belediye başkanları\nII. TBMM Genel Sekreteri ve yardımcıları\nIII. İlçedeki belde belediye başkanları ve köy muhtarları",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Büyükşehir, il ve ilçe belediye başkanları ile meclis üyeleri, TBMM Genel Sekreteri ve yardımcıları, Cumhurbaşkanı kararıyla atananlar ve CB Genel Sekreteri (eski adıyla CB İdari İşler Başkanı) hakkındaki itirazlara Danıştay İkinci Dairesi bakar. III. öncüldeki ilçedeki belde belediye başkanları ve köy muhtarları hakkındaki itirazları inceleme görevi ise yetkili merciin yargı çevresinde bulunduğu bölge idare mahkemesine aittir.",
+      "ilgili_kavramlar": [
+        "Danıştay İkinci Dairesi",
+        "Bölge İdare Mahkemesi",
+        "İtiraz Mercileri"
+      ]
+    },
+    {
+      "id": "mev-4483-t1-s09",
+      "kazanim": "4483 sayılı Kanun'da hazırlık soruşturması mercileri ve görevli mahkeme ayrımını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'a göre valiler, bakan yardımcıları, TBMM Genel Sekreteri ve CB Genel Sekreteri (eski adıyla CB İdari İşler Başkanı) hakkında;\nI. Hazırlık soruşturması Yargıtay Cumhuriyet Başsavcısı veya Başsavcıvekili tarafından yapılır.\nII. Hâkim kararı alınmasını gerektiren hususlarda Yargıtay'ın ilgili ceza dairesine başvurulur.\nIII. Davaya bakmaya yetkili ve görevli mahkeme il ağır ceza mahkemesidir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'a göre sayılan üst düzey kamu görevlileri için hazırlık soruşturmasını Yargıtay Cumhuriyet Başsavcısı veya Başsavcıvekili yürütür ve hâkim kararı gereken hâllerde Yargıtay'ın ilgili ceza dairesine başvurulur. III. öncül yanlıştır çünkü il ağır ceza mahkemesi bu görevliler için değil kaymakamlar için yetkili ve görevli mahkemedir; anılan üst düzey görevliler Yargıtay'ın ilgili ceza dairesinde yargılanır.",
+      "ilgili_kavramlar": [
+        "Yargıtay Ceza Dairesi",
+        "Hazırlık Soruşturması",
+        "CB Genel Sekreteri"
+      ]
+    },
+    {
+      "id": "mev-4483-t1-s10",
+      "kazanim": "4483 sayılı Kanun'da Cumhuriyet başsavcısının re'sen soruşturma açma yetkisini ve memurun haklarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'a göre bir kamu görevlisi hakkındaki ihbar ve şikâyetin, onu mağdur etmek amacıyla ve uydurma bir suç isnadı suretiyle yapıldığı ortaya çıktığında;\nI. Haksız isnatta bulunanlar hakkında Cumhuriyet başsavcılığınca re'sen soruşturmaya geçilir.\nII. İsnat edilen memurun genel hükümlere göre tazminat davası açma hakkı saklıdır.\nIII. Re'sen soruşturmaya geçilebilmesi için memurun mutlaka yargılamasının tamamlanıp beraat etmesi şarttır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'a göre ihbarın mağdur etmek amacıyla ve uydurma suç isnadıyla yapıldığı hazırlık soruşturması sonucunda anlaşılır veya yargılama sonucunda sabit olursa Cumhuriyet başsavcılığınca re'sen soruşturmaya geçilir; memurun tazminat davası açma hakkı da saklıdır. III. öncül yanlıştır çünkü bu durum yargılama tamamlanmadan hazırlık soruşturması sonucunda da anlaşıldığında re'sen soruşturma başlatılır.",
+      "ilgili_kavramlar": [
+        "Re'sen Soruşturma",
+        "Uydurma Suç İsnadı",
+        "Tazminat Davası"
+      ]
+    },
+    {
+      "id": "mev-4483-t1-s11",
+      "kazanim": "Ön inceleme sonrası izin kararının gerekçelendirilmesi ve bildirim yükümlülüğünü senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede görev yapan ortaokul müdürü hakkında verilen ön inceleme raporunun ardından kaymakamlık, soruşturma izni verilmemesine ilişkin kararını yalnızca 'iddialar yetersizdir' ifadesiyle düzenleyerek sadece okul müdürüne tebliğ etmiştir. 4483 sayılı Kanun'a göre bu işlemdeki iki temel usul eksikliği aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Gerekçe zorunluluğu eksikliği ve başsavcılık ile şikâyetçiye bildirim yapılmaması",
+        "B": "Ön incelemenin polislerce yürütülmemesi ve kararın Danıştaya zamanında gitmemesi",
+        "C": "İl millî eğitim müdürünün imzasının eksikliği ve savunma süresinin beklenmemesi",
+        "D": "Kararın ilgili bakanlık onayına sunulmaması ve Resmî Gazete'de ilan edilmemesi",
+        "E": "Şikâyetçinin kimliğinin gizli tutulmaması ve yetkinin kaymakam vekiline geçmemesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'a göre soruşturma izni verilmesine veya verilmemesine ilişkin kararlarda gerekçe gösterilmesi zorunludur ve kararın Cumhuriyet başsavcılığına, hakkında inceleme yapılan memura ve varsa şikâyetçiye bildirilmesi gerekir. En güçlü çeldirici olan C şıkkındaki il millî eğitim müdürünün bu süreçte karar veya imza yetkisi bulunmamaktadır.",
+      "ilgili_kavramlar": [
+        "Gerekçe Zorunluluğu",
+        "Karar Bildirimi",
+        "Soruşturma İzni Verilmemesi"
+      ]
+    },
+    {
+      "id": "mev-4483-t1-s12",
+      "kazanim": "Soruşturma izni alındıktan sonra farklı bir suç unsurunun ortaya çıkması hâlinde izlenecek usulü senaryoda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir merkez ilçe lise müdür yardımcısı hakkında 'görevi kötüye kullanma' iddiasıyla vali tarafından soruşturma izni verilmiştir. Cumhuriyet başsavcılığı hazırlık soruşturması sırasında aynı olayın hukuki niteliğinin değiştiğini, ayrıca aynı eylemden tamamen ayrı ve bağımsız başka bir görev suçunun da işlendiğini tespit etmiştir. 4483 sayılı Kanun'a göre başsavcılığın nasıl hareket etmesi gerekir?",
+      "siklar": {
+        "A": "Her iki durum için de valilikten yeniden soruşturma izni alınması gerekir",
+        "B": "Her iki durum için de mevcut izin yeterli olduğundan doğrudan dava açılır",
+        "C": "Yalnızca hukuki nitelik değişimi için yeniden izin alınması zorunludur",
+        "D": "Hukuki nitelik değişimi izin gerektirmez; ayrı suç için yeniden izin alınır",
+        "E": "Mevcut dosya kapatılarak her iki konu için Danıştay İkinci Dairesine gidilir"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'un soruşturma izninin kapsamına ilişkin maddesi uyarınca suçun hukuki niteliğinin değişmesi yeniden izin alınmasını gerektirmez; ancak izin verilen olay ve konudan tamamen ayrı veya farklı bir suç olarak nitelendirilebilecek fiil ortaya çıktığında yeniden izin alınması zorunludur. En güçlü çeldirici olan A şıkkı hukuki nitelik değişimiyle tamamen ayrı suç fiilini aynı usule tabi tutarak yanılgı oluşturmaktadır.",
+      "ilgili_kavramlar": [
+        "İznin Kapsamı",
+        "Hukuki Nitelik Değişimi",
+        "Ayrı Suç Unsuru"
+      ]
+    },
+    {
+      "id": "mev-4483-t1-s13",
+      "kazanim": "Ast ve üst memurun aynı fiile iştiraki ile bölge düzeyinde teşkilatlanan kurum personelinde izin merciini senaryoda tespit etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçedeki okulda görev yapan bir öğretmen ile aynı ilin merkezinde görevli ve bölge düzeyinde teşkilatlanan bir kamu kuruluşunda çalışan üst konumdaki memur, görevleriyle ilgili aynı suça iştirak etmişlerdir. 4483 sayılı Kanun'a göre bu iki görevli hakkında soruşturma izni kimden istenmelidir?",
+      "siklar": {
+        "A": "Öğretmen için ilçe kaymakamından, üst memur için bakanlık merkezinden",
+        "B": "Her ikisi için de üst memurun görev yaptığı ilin valisinden",
+        "C": "Her ikisi için de suçun fiilen işlendiği ilçenin kaymakamından",
+        "D": "Öğretmen için il millî eğitim müdüründen, üst memur için validen",
+        "E": "Her ikisi için de doğrudan Cumhurbaşkanlığı makamından istenmelidir"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'a göre ast memur ile üst memurun aynı fiile iştiraki hâlinde izin, üst memurun bağlı olduğu merciden istenir; ayrıca bölge düzeyinde teşkilatlanan kurum ve kuruluşlarda görev yapan memurlar için izin vermeye yetkili merci görev yaptıkları ilin valisidir. En güçlü çeldirici olan A şıkkı, iştirak kuralını göz ardı ederek her memur için ayrı ayrı izin mercii belirlemiştir.",
+      "ilgili_kavramlar": [
+        "Ast-Üst İştiraki",
+        "Bölge Düzeyi Teşkilat",
+        "İlin Valisi"
+      ]
+    },
+    {
+      "id": "mev-4483-t1-s14",
+      "kazanim": "Cumhuriyet başsavcısının ihbar aldığında yapabileceği ve yapamayacağı işlemleri senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul müdürü hakkında ciddi bulgu ve belgelere dayanan görevi kötüye kullanma ihbarı alan Cumhuriyet başsavcısının, soruşturma izni istemeden önce hangi işlemi yapması 4483 sayılı Kanun'a uygun olur?",
+      "siklar": {
+        "A": "Okul müdürünü davet ederek şüpheli sıfatıyla doğrudan kendi ifadesine başvurması",
+        "B": "Okul müdürünü geçici olarak görevden uzaklaştırıp okul yönetimine kayyım ataması",
+        "C": "Ön inceleme başlatarak bakanlık müfettişi yetkileriyle geniş rapor hazırlatması",
+        "D": "Suç şüphesi kuvvetli olduğu için doğrudan kamu davası iddianamesini düzenlemesi",
+        "E": "Kaybolma ihtimali bulunan delilleri tespit edip evrak örneğini mercie iletmesi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'a göre Cumhuriyet başsavcısı ihbar aldığında ivedilikle toplanması gerekli ve kaybolma ihtimali bulunan delilleri tespitten başka hiçbir işlem yapmadan ve memurun ifadesine başvurmaksızın evrakın bir örneğini yetkili makama göndererek soruşturma izni ister. En güçlü çeldirici olan A şıkkındaki ifade alma işlemi, savcılık tarafından değil ön inceleme görevlisi tarafından yürütülür.",
+      "ilgili_kavramlar": [
+        "Delil Tespiti",
+        "İfade Almama Yasağı",
+        "Soruşturma İzni İstemi"
+      ]
+    },
+    {
+      "id": "mev-4483-t1-s15",
+      "kazanim": "Daha önce sonuçlandırılmış bir ön inceleme konusunda yeniden yapılan başvurunun işleme konulma şartını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe müdür yardımcısı hakkında yürütülen ön inceleme sonucunda soruşturma izni verilmemesi kararı kesinleşmiştir. İki ay sonra aynı şikâyetçi, önceki ön incelemenin neticesini doğrudan etkileyecek yeni bir resmî belgeyi dilekçesine ekleyerek yeniden valiliğe başvurmuştur. 4483 sayılı Kanun'a göre yetkili merciin izlemesi gereken yol aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kesinleşen karar değiştirilemeyeceği için başvuruyu doğrudan usulden reddetmelidir",
+        "B": "Başvuruyu doğrudan Danıştay İkinci Dairesine temyiz incelemesi için göndermelidir",
+        "C": "Yeni belge önceki sonucu etkileyeceği için müracaatı işleme koyabilmelidir",
+        "D": "Şikâyetçiye uydurma isnat gerekçesiyle doğrudan idari para cezası kesmelidir",
+        "E": "Yeni belgeyi incelemeden savcılığa gönderip kamu davası açılmasını sağlamalıdır"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun uyarınca daha önce sonuçlandırılmış bir ön inceleme varsa kural olarak aynı konudaki müracaat işleme konulmaz; ancak şikâyetçinin önceki ön incelemenin neticesini etkileyecek yeni belge sunması hâlinde yetkili merci müracaatı işleme koyabilir. En güçlü çeldirici olan A şıkkı, yeni belge istisnasını göz ardı ederek kesin kararın her koşulda yeniden incelemeyi engellediğini varsaymaktadır.",
+      "ilgili_kavramlar": [
+        "Yeni Belge İstisnası",
+        "Sonuçlanmış Ön İnceleme",
+        "Yeniden Başvuru"
+      ]
+    }
+  ]
+}

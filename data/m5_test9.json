@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-5",
+  "modul_adi": "Farklılaştırma ve Kapsayıcılık (Zenginleştirme, Destekleme, Okul Temelli Planlama)",
+  "test_no": 9,
+  "test_adi": "Okul Temelli Planlama",
+  "sorular": [
+    {
+      "id": "m5-t9-s01",
+      "kazanim": "Okul temelli planlama çalışmalarını kararlaştıran resmî kurulu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre okul temelli planlama kapsamında ders bünyesinde gerçekleştirilecek araştırma-gözlem, sosyal etkinlik, proje, yerel çalışma ve okuma etkinlikleri hangi kurul tarafından kararlaştırılır?",
+      "siklar": {
+        "A": "Okul aile birliği yönetim kurulu",
+        "B": "Öğrenci disiplin ve ödül kurulu",
+        "C": "İlçe millî eğitim değerlendirme komisyonu",
+        "D": "Zümre öğretmenler kurulu",
+        "E": "Talim ve Terbiye Kurulu Başkanlığı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'in 1.4.10 Okul Temelli Planlama bölümünde okul temelli planlamanın, zümre öğretmenler kurulu tarafından ders kapsamında gerçekleştirilmesi kararlaştırılan araştırma ve gözlem, sosyal etkinlikler, proje çalışmaları, yerel çalışmalar ve okuma etkinlikleri gibi çalışmalara ayrılan süreyi ifade ettiği belirtilir. Diğer kurullar bu ders içi planlamanın doğrudan karar organı değildir.",
+      "ilgili_kavramlar": ["Okul Temelli Planlama", "Zümre Öğretmenler Kurulu"]
+    },
+    {
+      "id": "m5-t9-s02",
+      "kazanim": "Okul temelli planlama süresinin programdaki ve okuldaki yerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'e göre okul temelli planlama için belirlenen süre nerede belirtilir ve okul düzeyinde hangi planda ifade edilir?",
+      "siklar": {
+        "A": "Yalnızca okul stratejik planında belirtilir ve haftalık nöbet çizelgesinde ifade edilir.",
+        "B": "Ünite/tema/öğrenme alanı süre tablolarında belirtilir ve yıllık planlarda ifade edilir.",
+        "C": "Yalnızca ders kitaplarının ek bölümünde belirtilir ve öğrenci karnelerinde ifade edilir.",
+        "D": "Millî Eğitim Bakanlığı bütçe rehberinde belirtilir ve okul aile birliği raporlarında ifade edilir.",
+        "E": "Rehberlik hizmetleri çerçeve programında belirtilir ve yalnızca dönem sonu tutanaklarında ifade edilir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de okul temelli planlama için belirlenen sürenin tüm öğretim programlarının üniteler/temalar/öğrenme alanları için ayrılan süre tablolarında belirtildiği; bu sürenin eğitim öğretim yılı içinde planlanıp yıllık planlarda ifade edildiği açıkça yazılmaktadır. Stratejik plan veya rehberlik çerçevesi bu teknik süre göstergesinin yeri değildir.",
+      "ilgili_kavramlar": ["Süre Tabloları", "Yıllık Planlar", "Okul Temelli Planlama"]
+    },
+    {
+      "id": "m5-t9-s03",
+      "kazanim": "Okul temelli planlamanın yasal ve programsal dayanaklarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre okul temelli planlama çalışmalarında öğretim programlarının genel amaçları ve öğrenme çıktılarıyla birlikte hangi kanundaki genel amaçlar ve temel ilkeler dikkate alınmalıdır?",
+      "siklar": {
+        "A": "1739 sayılı Millî Eğitim Temel Kanunu",
+        "B": "657 sayılı Devlet Memurları Kanunu",
+        "C": "222 sayılı İlköğretim ve Eğitim Kanunu",
+        "D": "5580 sayılı Özel Öğretim Kurumları Kanunu",
+        "E": "3308 sayılı Mesleki Eğitim Kanunu"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de okul temelli planlama çalışmalarında 1739 sayılı Millî Eğitim Temel Kanunu'ndaki Genel Amaçlar ile Türk Millî Eğitiminin Temel İlkelerinin, öğretim programlarının genel amaçları ve öğrenme çıktılarıyla birlikte dikkate alınması gerektiği vurgulanır. 222 veya 657 sayılı kanunlar bu bölümde anılan temel program dayanağı değildir.",
+      "ilgili_kavramlar": ["1739 Sayılı Millî Eğitim Temel Kanunu", "Türk Millî Eğitiminin Temel İlkeleri", "Öğrenme Çıktıları"]
+    },
+    {
+      "id": "m5-t9-s04",
+      "kazanim": "Okul temelli planlamanın kapsamını, amacını ve öğretmen özerkliği boyutunu analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre okul temelli planlamaya ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Öğretmenlere öğretim programını uyarlama imkânı tanıyarak uygulamada esneklik sağlamayı amaçlar.\nII. Öğretmenlere özerklik tanıyan yapısıyla öğretim programlarının tamamlayıcısı ve destekleyicisi bir alan olarak görülür.\nIII. Araştırma-gözlem, sosyal etkinlikler, proje çalışmaları, yerel çalışmalar ve okuma etkinlikleri bu kapsamda yürütülebilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de okul temelli planlamanın öğretmenlere öğretim programını uyarlama imkânı tanıyarak esneklik sağladığı, özerklik tanıyan yapısıyla öğretim programlarının tamamlayıcısı ve destekleyicisi olduğu ve araştırma-gözlem, sosyal etkinlikler, proje çalışmaları, yerel çalışmalar ile okuma etkinliklerini kapsadığı belirtilir. Üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["Öğretmen Özerkliği", "Program Esnekliği", "Yerel Çalışmalar", "Tamamlayıcı ve Destekleyici Alan"]
+    },
+    {
+      "id": "m5-t9-s05",
+      "kazanim": "Okul temelli planlamanın sistematik yaklaşım aşamalarını sıralama ve ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'e göre okul temelli planlama özünde sistematik bir yaklaşımı gerektirdiğinden, ayrılan süreler dâhilinde sırasıyla hangi üç temel adımın gerçekleştirilmesi beklenmektedir?",
+      "siklar": {
+        "A": "Merkezi sınav takvimini inceleme — Eksik konuları hızla tekrar etme — Yazılı sınavla dönem notu verme",
+        "B": "Veli anketi düzenleme — Okul dışı gezi izni alma — Dönem sonu maliyet raporu hazırlama",
+        "C": "İhtiyaçları net belirleme — Uygun faaliyetleri yürütme — Faaliyetlerin etkisini değerlendirme",
+        "D": "Öğrencileri başarıya göre kümeleme — Zenginleştirme ödevi dağıtma — Dönem sonu sergi açma",
+        "E": "Ders saatlerini bölme — Sosyal kulüp seçimi yapma — Aylık devamsızlık kayıtlarını tutma"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de okul temelli planlamanın sistematik bir yaklaşım gerektirdiği ve bu doğrultuda (1) ihtiyaçların net olarak belirlenmesi, (2) bu ihtiyacı giderecek uygun eğitim öğretim faaliyetlerinin yürütülmesi ve (3) bu faaliyetlerin etkisine yönelik bir değerlendirme yapılması gerektiği açıkça ifade edilir. Diğer seçenekler bu üçlü sistematik döngüyü yansıtmaz.",
+      "ilgili_kavramlar": ["Sistematik Yaklaşım", "İhtiyaç Belirleme", "Etki Değerlendirmesi"]
+    },
+    {
+      "id": "m5-t9-s06",
+      "kazanim": "Okul temelli planlama faaliyetlerinin pedagojik ilkelerini ve yerel boyutunu çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul temelli planlama kapsamında yürütülecek eğitim öğretim faaliyetlerine ilişkin aşağıdaki yargılardan hangileri Ortak Metin ile uyumludur?\n\nI. Öğrenci katılımı desteklenmeli, yaparak ve yaşayarak öğrenmeye olanak tanınmalıdır.\nII. Yerel ve bölgesel eğitim ihtiyaçları dikkate alınmalı, öğretmenler iş birliğine dayalı karar verebilmelidir.\nIII. Yürütülen faaliyetler yalnızca tek bir akademik sınav becerisine değil öğrencinin bütüncül gelişimine hizmet etmelidir.",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin ve TYMM bütüncül model görselinde okul temelli planlamanın yerel ve bölgesel eğitim ihtiyaçlarını dikkate aldığı, öğretmenlerin ihtiyaca yönelik iş birliğine dayalı karar vermesini sağladığı, öğrenci katılımını destekleyerek yaparak ve yaşayarak öğrenmeye olanak tanıdığı ve öğrencinin bütüncül gelişimine hizmet ettiği vurgulanır. Üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["Yaparak ve Yaşayarak Öğrenme", "Bütüncül Gelişim", "Yerel ve Bölgesel İhtiyaçlar"]
+    },
+    {
+      "id": "m5-t9-s07",
+      "kazanim": "Okul Temelli Planlama ile Program Dışı Etkinlikler arasındaki yapısal farkı kavrama",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki **Okul Temelli Planlama** ile **Program Dışı Etkinlikler** bileşenleri karşılaştırıldığında aşağıdakilerden hangisi bu iki bileşen arasındaki temel farkı doğru ortaya koyar?",
+      "siklar": {
+        "A": "Okul temelli planlama yalnızca ortaöğretimde, program dışı etkinlikler ise yalnızca okul öncesinde uygulanır.",
+        "B": "Okul temelli planlama ders saatlerinde zümre kararıyla yıllık plana işlenir; program dışı etkinlikler sınıf sınırlarını aşar.",
+        "C": "Okul temelli planlamada öğrenci katılımı gerekmezken program dışı etkinliklerde yalnızca zümre öğretmenleri görev alır.",
+        "D": "Program dışı etkinlikler 1739 sayılı Kanun'a bağlı değildir; okul temelli planlama ise yalnızca okul dışı kariyer günlerini kapsar.",
+        "E": "Okul temelli planlama öğretim programının yerine geçen bağımsız bir ders iken program dışı etkinlikler zorunlu sınav notuna dönüşür."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de okul temelli planlama, her ders özelinde ünite/tema/öğrenme alanı süre tablolarında ayrılan ders saatlerinde zümre öğretmenler kurulu kararıyla yıllık planlarda yer alan tamamlayıcı bir ders içi esneklik alanıdır; program dışı etkinlikler ise sosyal sorumluluk programı ve hayat boyu öğrenme boyutlarıyla okul dışı deneyimler sunar. Okul temelli planlama programın yerine geçmez, onu tamamlar ve destekler.",
+      "ilgili_kavramlar": ["Okul Temelli Planlama", "Program Dışı Etkinlikler", "Süre Tabloları", "Yıllık Plan"]
+    },
+    {
+      "id": "m5-t9-s08",
+      "kazanim": "Okul temelli planlama saatlerinin amacına aykırı kullanımını yönetici gözüyle düzeltme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda fen bilimleri öğretmeni, öğretim programındaki süre tablosunda okul temelli planlama için ayrılan ders saatlerini zümre kararı almadan yalnızca test çözümü ve konu tekrarına ayırdığını yıllık planında belirtmiştir.\n\nBu durumu inceleyen okul müdürünün Ortak Metin doğrultusunda yapması gereken en doğru yönlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Okul temelli planlama saatlerinin nasıl kullanılacağına her öğretmenin bireysel olarak karar vermesi özerkliğin tek şartıdır.",
+        "B": "Bu saatler öğretim programına dâhil olmadığından yıllık planda gösterilmesine ve değerlendirme yapılmasına gerek yoktur.",
+        "C": "Okul temelli planlama zümre kararıyla yerel ihtiyaçlara göre araştırma, gözlem, proje veya okuma etkinlikleriyle planlanmalıdır.",
+        "D": "Okul temelli planlama saatleri yalnızca okul aile birliğinin belirlediği sosyal yardım kermesleri için ayrılabilir.",
+        "E": "Ayrılan bu ders saatlerinin tümü öğrencilerin yalnızca merkezi sınavlara hazırlanması için ekstra deneme sınavlarına tahsis edilmelidir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'e göre okul temelli planlama, öğretmenlerin iş birliğine dayalı olarak zümre öğretmenler kurulunda karar verdiği; araştırma-gözlem, sosyal etkinlikler, proje, yerel çalışma ve okuma etkinlikleri gibi öğrenci katılımını, yaparak-yaşayarak öğrenmeyi ve bütüncül gelişimi destekleyen sistematik bir alandır. Tek başına karar alıp sadece test çözümüne indirgemek bu amaca aykırıdır.",
+      "ilgili_kavramlar": ["Zümre Öğretmenler Kurulu", "İş Birliğine Dayalı Karar", "Yaparak ve Yaşayarak Öğrenme"]
+    },
+    {
+      "id": "m5-t9-s09",
+      "kazanim": "Okul temelli planlamanın sistematik döngüsündeki etki değerlendirmesi eksikliğini tespit etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Tarım ve su kaynaklarıyla öne çıkan bir ilçedeki lisenin coğrafya zümresi, dönem başında bölgesel ihtiyaçları net biçimde tespit ederek okul temelli planlama saatlerini yerel su havzası gözlemi ve okuma atölyelerine ayırmış; bu etkinlikleri yıllık plana işleyip öğrencilerle başarıyla uygulamıştır. Ancak etkinlikler tamamlandıktan sonra bu çalışmaların öğrencilerdeki öğrenme ve farkındalık üzerindeki etkisine ilişkin hiçbir değerlendirme yapılmamıştır.\n\nBu zümre, Ortak Metin'de okul temelli planlamanın gerektirdiği sistematik yaklaşımın hangi aşamasını eksik bırakmıştır?",
+      "siklar": {
+        "A": "İhtiyaçların net olarak belirlenmesi aşamasını",
+        "B": "Zümre öğretmenler kurulu kararı alma aşamasını",
+        "C": "Sürelerin yıllık planlarda ifade edilmesi aşamasını",
+        "D": "İhtiyacı giderecek uygun eğitim öğretim faaliyetlerinin yürütülmesi aşamasını",
+        "E": "Yürütülen faaliyetlerin etkisine yönelik değerlendirme aşamasını"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de okul temelli planlamanın sistematik üç adımı; ihtiyaçların net belirlenmesi, uygun eğitim öğretim faaliyetlerinin yürütülmesi ve bu faaliyetlerin etkisine yönelik bir değerlendirme yapılmasıdır. Senaryoda ilk iki adım ve yıllık plan kaydı eksiksiz yürütülmüş, ancak son adım olan etki değerlendirmesi ihmal edilmiştir.",
+      "ilgili_kavramlar": ["Etki Değerlendirmesi", "Sistematik Yaklaşım", "Okul Temelli Planlama"]
+    },
+    {
+      "id": "m5-t9-s10",
+      "kazanim": "Okul temelli planlama sürecinin bütün bileşenlerini okul yöneticisi senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, yeni eğitim öğretim yılı başında tüm zümre başkanlarıyla bir araya gelerek her dersin süre tablolarındaki okul temelli planlama saatlerinin yıllık planlara işlenmesini istemiştir. Toplantıda, planlanacak yerel tarih incelemesi, bilim gözlemi ve okuma etkinliklerinin 1739 sayılı Kanun'daki Genel Amaçlar ve Türk Millî Eğitiminin Temel İlkeleri ile derslerin öğrenme çıktılarıyla uyumlu olması kararlaştırılmıştır.\n\nBu okul temelli planlama süreci hakkında aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Öğretim programlarının tamamlayıcısı ve destekleyicisi olan esnek bir uygulama alanı oluşturulmuştur.",
+        "B": "Yasal dayanak olan 1739 sayılı Kanun ilkeleri ile programın öğrenme çıktıları birlikte gözetilmiştir.",
+        "C": "Süre tablolarındaki saatler yıllık planlara işlenerek öğretmenlerin iş birliği ve özerkliği desteklenmiştir.",
+        "D": "Okul temelli planlama, öğretim programının yerini alarak zorunlu öğrenme çıktılarını devre dışı bırakmıştır.",
+        "E": "Öğrencilerin yaparak-yaşayarak katılımını ve bütüncül gelişimini gözeten bir çerçeve kurulmuştur."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de okul temelli planlamanın öğretim programlarının yerini almadığı, aksine öğretmenlere özerklik tanıyan yapısıyla öğretim programlarının tamamlayıcısı ve destekleyicisi bir alan olduğu ve öğrenme çıktılarının dikkate alınması gerektiği vurgulanır. Dolayısıyla zorunlu öğrenme çıktılarının devre dışı bırakıldığı söylenemez.",
+      "ilgili_kavramlar": ["Tamamlayıcı ve Destekleyici Alan", "1739 Sayılı Kanun", "Öğrenme Çıktıları", "Öğretmen Özerkliği"]
+    }
+  ]
+}

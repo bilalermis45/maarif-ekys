@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5442",
+  "modul_adi": "5442 Sayılı İl İdaresi Kanunu",
+  "test_no": 8,
+  "test_adi": "5442 İlçe İdaresi ve Kaymakamın Hukuki Durumu, Görev ve Yetkileri (m.27-32)",
+  "sorular": [
+    {
+      "id": "mev-5442-t8-s01",
+      "kazanim": "Kaymakamın ilçedeki hukuki statüsünü valinin statüsünden ayırt ederek bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 27. maddesine göre kaymakamın ilçedeki hukuki konumu aşağıdakilerden hangisinde doğru tanımlanmıştır?",
+      "siklar": {
+        "A": "İlçede Cumhurbaşkanının idari yürütme vasıtasıdır.",
+        "B": "İlçede Cumhurbaşkanının siyasi temsilcisi ve vekilidir.",
+        "C": "İlçede yalnızca İçişleri Bakanlığının bağımsız müfettişidir.",
+        "D": "İlçede yerel yönetimlerin seçilmiş yürütme başkanıdır.",
+        "E": "İlçede il genel meclisinin doğrudan atadığı yöneticidir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "703 sayılı KHK ile güncellenen 5442 sayılı Kanun'un 27. maddesine göre ilçe genel idaresinin başı ve mercii kaymakamdır ve kaymakam, ilçede Cumhurbaşkanının idari yürütme vasıtasıdır. En güçlü çeldirici olan B şıkkındaki 'temsilci' sıfatı yalnızca 9. maddede vali için kullanılmıştır; kaymakamın Cumhurbaşkanını temsil sıfatı bulunmayıp yalnızca idari yürütme vasıtası niteliği vardır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 27",
+        "Kaymakamın Hukuki Durumu"
+      ]
+    },
+    {
+      "id": "mev-5442-t8-s02",
+      "kazanim": "İlçede Cumhuriyet Bayramı resmî törenlerine kimin başkanlık yapacağını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 31. maddesine göre Cumhuriyet Bayramı'nda ilçede yapılacak resmî törenlere başkanlık yapmak ve tebrikleri kabul etmek aşağıdakilerden hangisinin görevidir?",
+      "siklar": {
+        "A": "İlçe belediye başkanının",
+        "B": "İlçe kaymakamının",
+        "C": "İlçe garnizon komutanının",
+        "D": "İlçe millî eğitim müdürünün",
+        "E": "İlçe yazı işleri müdürünün"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı Kanun'un 31. maddesine göre kaymakam, Cumhuriyet Bayramı'nda ilçede yapılacak resmî törenlere başkanlık yapar ve tebrikleri kabul eder. İlde aynı görev 9. madde uyarınca valiye aittir. En güçlü çeldirici olan A şıkkındaki belediye başkanı yerel yönetim organı olduğundan devlet adına yapılan resmî bayram törenlerinin başkanı değildir.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 31",
+        "Cumhuriyet Bayramı Töreni"
+      ]
+    },
+    {
+      "id": "mev-5442-t8-s03",
+      "kazanim": "Valilerin ilçeye ait işlerdeki yazışma ve tebliğ kanalını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 31. maddesine göre valiler tarafından ilçe idare şube başkanlarına verilecek talimat ve emirler hangi yolla tebliğ olunur?",
+      "siklar": {
+        "A": "Doğrudan il idare şube başkanları eliyle",
+        "B": "İlgili bakanlığın merkez teşkilatı aracılığıyla",
+        "C": "İlçenin mülki amiri olan kaymakamlar yoluyla",
+        "D": "İlçe idare kurulunun haftalık toplantı tutanağıyla",
+        "E": "Vali yardımcılarının sözlü bildirimi ve ilanı yoluyla"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı Kanun'un 31/b ve 31/c maddelerine göre valiler ilçeye ait bütün işleri doğrudan doğruya kaymakama yazarlar; kanun, Cumhurbaşkanlığı kararnamesi ve diğer mevzuat ile bunlara dayanılarak valiler tarafından verilecek talimat ve emirler ilçe idare şube başkanlarına kaymakamlar yolu ile tebliğ olunur. En güçlü çeldirici olan A şıkkı, il idare şube başkanlarının kaymakamı atlayarak ilçe müdürlüklerine doğrudan emir verebileceği yanılgısına dayanır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Tebliğ Kanalı",
+        "İlçe Yazışma Usulü"
+      ]
+    },
+    {
+      "id": "mev-5442-t8-s04",
+      "kazanim": "Vali ile kaymakamın hukuki statüsü ve yetki genişliği arasındaki farkları çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu hükümlerine göre vali ve kaymakamın hukuki konumları karşılaştırıldığında aşağıdakilerden hangileri doğrudur?\n\nI. Vali ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtası iken kaymakam ilçede Cumhurbaşkanının idari yürütme vasıtasıdır.\nII. İllerin idaresi yetki genişliği esasına dayanır; kaymakam ise valinin talimat ve emirlerini yürütmekle ödevlidir.\nIII. Kaymakam da vali gibi olağan dönemlerde bakanlıklarla doğrudan yazışma yapabilir ve 11/C kapsamında 15 günlük giriş-çıkış yasağı koyabilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı Kanun'un 9 ve 27. maddeleri uyarınca vali ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtası, kaymakam ise ilçede Cumhurbaşkanının idari yürütme vasıtasıdır (I). İller yetki genişliği esasına dayanırken kaymakam 29. madde gereği valinin talimat ve emirlerini yürütmekle ödevlidir (II). Buna karşılık kaymakam bakanlıklarla yalnızca olağanüstü hâllerde (valiye bilgi vererek) yazışabilir ve 11/C'deki 15 günlük giriş-çıkış kısıtlaması yalnızca valiye tanınmıştır; III yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Vali-Kaymakam Farkı",
+        "Yetki Genişliği"
+      ]
+    },
+    {
+      "id": "mev-5442-t8-s05",
+      "kazanim": "Kaymakamın genel idare, mevzuatın ilanı ve denetim görevlerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 29 ve 31. maddelerine göre kaymakamın ilçedeki görev ve yetkileri arasında aşağıdakilerden hangileri yer alır?\n\nI. Kanun, Cumhurbaşkanlığı kararnamesi ve diğer mevzuatın neşir ve ilanını, uygulanmasını sağlama\nII. İlçedeki bütün devlet daire, müessese ve işletmeleri ile özel işyerlerini denetleme ve teftiş etme\nIII. İlçedeki özel idare, belediye ve köy idareleriyle bunlara bağlı müesseseleri denetleme",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı Kanun'un 29. maddesine göre kaymakam kanun, Cumhurbaşkanlığı kararnamesi ve diğer mevzuatın neşir ve ilanını, uygulanmasını sağlar (I). 31/ç maddesine göre ise kaymakamlar bütün devlet daire, müessese ve işletmelerini ve özel işyerlerini (II), özel idare, belediye ve köy idareleriyle bunlara bağlı tekmil müesseseleri (III) denetler ve teftiş ederler. Dolayısıyla üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 29",
+        "Kaymakamın Denetim Yetkisi"
+      ]
+    },
+    {
+      "id": "mev-5442-t8-s06",
+      "kazanim": "İlçe genel idare teşkilatının yapısını ve kaymakamın istisnalarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 28 ve 31. maddelerine göre ilçe genel idare teşkilatı hakkında aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "İlçedeki adliye personeli ile askerlik şubesi kaymakamın doğrudan emri altındadır.",
+        "B": "İlçedeki genel idare teşkilatının başında ilçe idare şube başkanları bulunur.",
+        "C": "İlçe idare şube başkanlarının emri altında çalışanlar ikinci derece memurlardır.",
+        "D": "Kaymakam ilçenin her yönden genel idaresini düzenlemek ve denetlemekle sorumludur.",
+        "E": "Kaymakam, olağan hâllerde ilçenin işleri için bağlı bulunduğu vali ile muhabere eder."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı Kanun'un 4. maddesinin son fıkrası ve 28. maddesi gereğince adli teşkilat (yargıç, Cumhuriyet savcısı ve İcra İflas Kanunu'nda yazılı adalet memurları) ile askeri birlikler ve askerlik daire ve şubeleri mülki amirlerin (vali ve kaymakamın) emri altında değildir. Dolayısıyla A şıkkı açıkça yanlıştır. B, C, D ve E şıkları ise 28 ve 31. maddelerle tam uyumludur.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 28",
+        "İlçe Teşkilatı İstisnası"
+      ]
+    },
+    {
+      "id": "mev-5442-t8-s07",
+      "kazanim": "Kaymakamın önleyici kolluk ve kamu esenliği görevlerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 32. maddesine göre kaymakamın kolluk ve güvenlik görevlerine ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. İlçe sınırları içinde huzur ve güvenliğin, kişi dokunulmazlığının, tasarrufa müteallik emniyetin ve kamu esenliğinin sağlanması kaymakamın ödevlerindendir.\nII. Önleyici kolluk yetkisi kapsamında kaymakam gereken karar ve tedbirleri alır.\nIII. Kaymakam, ilçe genelinde valinin onayı olmaksızın genel kolluk personelini başka ilçelere sürekli olarak atayabilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı Kanun'un 32. maddesine göre ilçe sınırları içinde huzur ve güvenliğin, kişi dokunulmazlığının, tasarrufa müteallik emniyetin, kamu esenliğinin sağlanması ve önleyici kolluk yetkisi kaymakamın ödev ve görevlerindendir (I ve II). Buna karşılık kaymakam, kolluk personelinin yerini yalnızca ilçe içinde ve valinin tasvibiyle geçici veya sürekli değiştirebilir; başka ilçelere atama yetkisi yoktur. Bu nedenle III yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 32",
+        "Önleyici Kolluk"
+      ]
+    },
+    {
+      "id": "mev-5442-t8-s08",
+      "kazanim": "Olağanüstü hâlde kaymakamın bakanlıklarla doğrudan yazışma yetkisini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede meydana gelen şiddetli sel felaketi nedeniyle il merkeziyle ulaşım ve iletişim bir süreliğine aksamış, acil barınma ve eğitim kurumlarının tahliyesi için hızlı koordinasyon gerekmiştir. Kaymakam, doğrudan İçişleri Bakanlığı ve Millî Eğitim Bakanlığı ile yazışma yaparak acil destek talep etmiştir. 5442 sayılı Kanun'un 31/b maddesine göre kaymakamın bu işlemi ve sonrasında yapması gereken hakkında hangisi doğrudur?",
+      "siklar": {
+        "A": "Kaymakam hiçbir olağanüstü durumda bakanlıklarla doğrudan yazışamayacağından işlem hukuksuzdur.",
+        "B": "Doğrudan yalnızca İçişleri Bakanlığına yazabilir; Millî Eğitim Bakanlığına yazması kesinlikle yasaktır.",
+        "C": "Olağanüstü hâlde bakanlıklarla muhabere edebilir; ancak bu muhaberelerden valiye bilgi verir.",
+        "D": "Olağanüstü hâlde yaptığı yazışmaları gizli tutmak zorunda olduğundan valiye bilgi vermemelidir.",
+        "E": "Bakanlıklarla yazışabilmesi için önce ilçe idare kurulundan oy birliğiyle yetki kararı almalıdır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı Kanun'un 31/b maddesine göre kaymakamlar kural olarak bağlı bulundukları valilerle muhaberede bulunurlar; ancak olağanüstü hâllerde İçişleri Bakanlığı ve diğer bakanlıklarla doğrudan muhabere edebilirler ve bu muhaberelerden valiye bilgi verirler. En güçlü çeldirici olan B şıkkı 've diğer bakanlıklarla' ibaresini göz ardı ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 31/b",
+        "Olağanüstü Hâl Muhaberesi"
+      ]
+    },
+    {
+      "id": "mev-5442-t8-s09",
+      "kazanim": "İlçede uzman veya fen kollarındaki memurlardan mahallî hizmet istenmesi usulünü senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede yeni yapılacak köy okulu binasının zemin etüdü ve teknik kontrolü için kaymakam, ilçede görev yapan başka bir bakanlığa bağlı teknik ve fen kolundaki mühendis memurlardan geçici mahallî hizmet görülmesini istemektedir. 5442 sayılı Kanun'un 31/h maddesine göre kaymakam hangi usulü izlemelidir?",
+      "siklar": {
+        "A": "Valiliğe hiç bildirmeden mühendislere re'sen yazılı görevlendirme emri vermelidir.",
+        "B": "Mühendislerin asli görevlerini tamamen durdurarak onları ilçe millî eğitime nakletmelidir.",
+        "C": "Konuyu doğrudan ilgili mühendislerin bağlı bulunduğu merkez bakanlığına yazmalıdır.",
+        "D": "Asli görevlerine halel getirmeden valiliğe teklif edip valilik emriyle yaptırır.",
+        "E": "İlçe belediye başkanından yazılı muvafakat alarak mühendisleri kendi emrine bağlamalıdır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı Kanun'un 31/h maddesine göre kaymakam, ilçedeki uzman veya fen kollarına dâhil memurlardan mahallî hizmet görülmesini asli görevlerine halel getirmemek şartıyla valiliğe teklif suretiyle ister ve valilikten alınacak emir üzerine yaptırır. En güçlü çeldirici olan A şıkkı, 31/g'deki teşkilatı bulunmayan işlerdeki doğrudan isteme yetkisiyle 31/h'deki valilik emri şartını karıştırdığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 31/h",
+        "Fen ve Uzman Memurlar"
+      ]
+    },
+    {
+      "id": "mev-5442-t8-s10",
+      "kazanim": "İl müdürlüğünün ilçedeki okul müdürüne doğrudan emir vermesi durumunda 31/c kuralını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Valilik tarafından eğitim öğretim düzenine ilişkin çıkarılan yeni bir uygulama talimatı, kaymakamlığa hiç gönderilmeden doğrudan ilçe millî eğitim müdürüne iletilmiş ve uygulanması istenmiştir. 5442 sayılı İl İdaresi Kanunu'nun 31/b ve 31/c maddeleri dikkate alındığında bu durumla ilgili doğru değerlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Eğitim hizmetleri teknik nitelikte olduğundan valilik talimatları kaymakama gönderilmez.",
+        "B": "Vali, ilçe idare şube başkanlarına her durumda kaymakamı atlayarak doğrudan emir verebilir.",
+        "C": "İlçe millî eğitim müdürü, kaymakama bilgi vermeden talimatı doğrudan uygulamaya koymalıdır.",
+        "D": "Valilik talimatlarının ilçe şube başkanlarına tebliği yalnızca ilçe belediyesi üzerinden yapılır.",
+        "E": "Valilik talimat ve emirleri ilçe şube başkanlarına kaymakam yoluyla tebliğ edilir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı Kanun'un 31/b ve 31/c maddeleri açıkça valilerin ilçeye ait bütün işleri doğrudan doğruya kaymakama yazacağını ve valiler tarafından verilecek talimat ve emirlerin ilçe idare şube başkanlarına kaymakamlar yolu ile tebliğ olunacağını hükme bağlar. En güçlü çeldirici olan B şıkkı, ilçede genel idarenin başı ve mercii olan kaymakamın hiyerarşik bütünlüğünü zedelediği için kanuna aykırıdır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 31/c",
+        "Hiyerarşik Tebliğ"
+      ]
+    }
+  ]
+}

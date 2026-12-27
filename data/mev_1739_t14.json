@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-1739",
+  "modul_adi": "1739 Sayılı Millî Eğitim Temel Kanunu",
+  "test_no": 14,
+  "test_adi": "1739 Öğretmen İzinleri (m.50/A), Okul Binaları, Araç-Gereç, Denklik ve Denetim Karma 2",
+  "sorular": [
+    {
+      "id": "mev-1739-t14-s01",
+      "kazanim": "1739 sayılı Kanun m.50/A uyarınca öğretmenlerin tatil dönemlerindeki izin hakkı ve mesleki çalışma yükümlülüğünü bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 50/A maddesine göre öğretmenlerin yaz tatili ve ara tatillerdeki izin ve görev durumuna ilişkin doğru hüküm hangisidir?",
+      "siklar": {
+        "A": "Öğretmenler yaz tatilinde tamamen serbest olup hiçbir mesleki çalışmaya katılamazlar.",
+        "B": "Öğretmenler yalnızca 657 sayılı Kanun'daki yirmi günlük yıllık izin hakkından yararlanırlar.",
+        "C": "Yaz tatilinde aralıksız iki ay izinlidir; kalan sürede mesleki çalışmalara katılırlar.",
+        "D": "Öğretmenlerin yaz tatili izin süresi okul müdürlerinin yıllık takdir yetkisine göre belirlenir.",
+        "E": "Öğretmenler ara tatillerde ders işlemek zorunda olup yalnızca temmuz ayında izin kullanabilirler."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 50/A maddesine göre öğretmenler, yaz tatili içinde aralıksız iki ay izinlidirler; ancak bu iki aylık izin sürelerine dokunulmadan kalan tatil zamanlarında yönetmelikle belirlenecek meslekle ilgili çalışmalara katılmakla yükümlüdürler. En güçlü çeldirici olan A şıkkı, öğretmenlerin iki aylık kesintisiz izin dışındaki tatil dönemlerinde mesleki çalışma yükümlülüğünü göz ardı ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Öğretmenlerin İzinleri",
+        "Aralıksız İki Ay İzin",
+        "Meslekle İlgili Çalışmalar",
+        "1739 Madde 50/A"
+      ]
+    },
+    {
+      "id": "mev-1739-t14-s02",
+      "kazanim": "1739 sayılı Kanun m.50/A uyarınca rehberlik öğretmenlerinin tatil dönemlerinde görevlendirilmesinde asgari izin süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 50/A maddesine göre rehberlik öğretmenleri tercih danışmanlığı, alan ve ders seçimi ile öğrenci tanılama çalışmalarında izin ve tatil dönemlerinde görevlendirilirse izinleri ne kadar süreden az olamaz?",
+      "siklar": {
+        "A": "Bir aydan az olamaz.",
+        "B": "On beş iş gününden az olamaz.",
+        "C": "Kırk beş günden az olamaz.",
+        "D": "Altmış günden az olamaz.",
+        "E": "Yirmi takvim gününden az olamaz."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 50/A maddesine göre rehberlik öğretmenleri, tercih danışmanlığı, alan ve ders seçimi ile öğrenci tanılama sürecine bağlı olarak yapılacak çalışmalarda ihtiyaç duyulması hâlinde izin ve tatil dönemlerinde de görevlendirilebilir; bu durumda rehberlik öğretmenlerinin izinleri bir aydan az olamaz. En güçlü çeldirici olan C şıkkındaki kırk beş gün ifadesi Kanun metninde yer almayan bir süredir.",
+      "ilgili_kavramlar": [
+        "Rehberlik Öğretmenleri",
+        "Tercih Danışmanlığı",
+        "Bir Aydan Az Olamaz",
+        "1739 Madde 50/A"
+      ]
+    },
+    {
+      "id": "mev-1739-t14-s03",
+      "kazanim": "1739 sayılı Kanun'da öğretmen konutlarının öncelikli yapım yerlerini (m.50) bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 50'nci maddesine göre Millî Eğitim Bakanlığınca yaptırılacak öğretmen konutlarında öncelik hangi yerlere verilir?",
+      "siklar": {
+        "A": "Büyükşehir belediye sınırları içindeki merkez ilçelere öncelik verilir.",
+        "B": "Yalnızca üniversite kampüslerine komşu olan mesleki liselere öncelik verilir.",
+        "C": "Nüfusu yüz bini aşan sanayi bölgelerindeki fen liselerine öncelik verilir.",
+        "D": "Özellikle kalkınmada öncelikli bölgelerde görev yapan öğretmenlere öncelik verilir.",
+        "E": "Yalnızca yabancı dil ağırlıklı proje okullarının bulunduğu il merkezlerine öncelik verilir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 50'nci maddesi 'Öğretmen konutları' başlığı altında, Millî Eğitim Bakanlığının özellikle kalkınmada öncelikli bölgelerde görev yapan öğretmenlerin konut ihtiyacını karşılamak üzere konut yapımı için gerekli tedbirleri alacağını hükme bağlar. En güçlü çeldirici olan A şıkkı, kira fiyatlarının yüksekliği nedeniyle büyükşehirleri çağrıştırsa da Kanun'un açık önceliği kalkınmada öncelikli bölgelerdir.",
+      "ilgili_kavramlar": [
+        "Öğretmen Konutları",
+        "Kalkınmada Öncelikli Bölgeler",
+        "MEB Görevi",
+        "1739 Madde 50"
+      ]
+    },
+    {
+      "id": "mev-1739-t14-s04",
+      "kazanim": "1739 m.50/A kapsamındaki zorunlu telafi eğitimlerinin öğretmen izinlerine etkisini öncüllü yapıda çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 50/A maddesine göre ilçe, il veya ülke genelinde genel hayatı etkileyen salgın hastalık, doğal afet, elverişsiz hava koşulları gibi nedenlerle eğitim ve öğretim faaliyetinin aksaması durumunda:\nI. Eğitim ve öğretim faaliyetinin iki haftadan fazla süreyle yapılamaması hâlinde telafi programları uygulanabilir.\nII. Telafi programlarının ders yılı içerisinde tamamlanamadığı durumlarda yaz tatilinde yapılacak eğitim ve öğretim faaliyetleri nedeniyle öğretmenlerin izinleri kısaltılabilir.\nIII. Yaz tatilinde telafi eğitimi nedeniyle izinlerin kısaltılması hâlinde öğretmenlerin izin süresi on beş günden az olamaz.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 50/A maddesine göre ilçe, il veya ülke genelinde genel hayatı etkileyen salgın hastalık, doğal afet, elverişsiz hava koşulları gibi nedenlerle eğitim ve öğretim faaliyetinin iki haftadan fazla süreyle yapılamaması hâlinde uygulanacak telafi programlarının ders yılı içinde tamamlanamaması durumunda yaz tatilinde yapılacak faaliyetler nedeniyle öğretmenlerin izinleri kısaltılabilir; ancak bu durumda öğretmenlerin izinleri bir aydan az olamaz. III. öncül 'bir ay' yerine 'on beş gün' dediği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Telafi Programı",
+        "İki Haftadan Fazla",
+        "İznin Kısaltılması",
+        "1739 Madde 50/A"
+      ]
+    },
+    {
+      "id": "mev-1739-t14-s05",
+      "kazanim": "1739 sayılı Kanun'da öğretmenlerin yurt içinde ve yurt dışında yetişmeleri (m.48-49) esaslarını öncüllü yapıda analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 48 ve 49'uncu maddelerine göre öğretmenlerin hizmet içi ve yurt dışı yetişmeleriyle ilgili olarak:\nI. Öğretmenlerin daha üst öğrenim görmelerini sağlamak üzere yaz ve akşam okulları açılır veya hizmet içinde yetiştirilmeleri maksadıyla kurslar ve seminerler düzenlenir.\nII. Yaz ve akşam okulları, öğretmen yetiştiren kurumlarca açılır ve bunlara devam ederek yeterli kredi dolduran öğretmenlere o kurumun diploması verilir.\nIII. Yurt içinde ve yurt dışında yetişme imkânlarından yararlanacak öğretmenlerin nitelikleri, seçimleri ve çalışma şartları Millî Eğitim Bakanlığınca hazırlanacak yönetmelikle tespit edilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 48'inci maddesi öğretmenlerin daha üst öğrenim görmeleri için yaz ve akşam okullarının açılmasını, kurs ve seminerlerin düzenlenmesini ve yeterli kredi dolduranlara ilgili öğretmen yetiştiren kurumca diploma verilmesini düzenler. 49'uncu madde ise yurt içinde ve yurt dışında yetişme imkânlarından yararlanacak öğretmenlerin nitelik, seçim ve çalışma şartlarının MEB yönetmeliğiyle tespit edileceğini hükme bağlar. En güçlü çeldirici olan B şıkkı, 49'uncu maddedeki yönetmelik hükmünü dışarıda bırakmaktadır.",
+      "ilgili_kavramlar": [
+        "Hizmet İçi Yetiştirme",
+        "Yaz ve Akşam Okulları",
+        "Yurt Dışında Yetişme",
+        "1739 Madde 48–49"
+      ]
+    },
+    {
+      "id": "mev-1739-t14-s06",
+      "kazanim": "1739 sayılı Kanun m.51 ve m.53-55 çerçevesinde okul binaları ve eğitim araç-gereçlerine dair mali-idari hükümleri çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 51, 53 ve 55'inci maddelerine göre:\nI. Her derece ve türdeki eğitim kurumlarına ait bina ve tesisler, çevrenin ihtiyacına ve program özelliğine göre Millî Eğitim Bakanlığınca planlanır ve yaptırılır.\nII. Millî Eğitim Bakanlığı, eğitim araç ve gereçlerinin kullanılış sürelerini, telif haklarını ve ders kitabı fiyatlarını tespit eder.\nIII. Özel kesimce hazırlanan ve ders kitabı olarak okutulmak üzere Bakanlığa gönderilen eserlerin incelenmesinden hiçbir ücret alınmaz.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 51'inci maddesi okul bina ve tesislerinin çevrenin ihtiyacına ve program özelliğine göre MEB'ce planlanıp yaptırılacağını; 53'üncü madde ise MEB'in araç-gereçlerin kullanılış sürelerini, telif haklarını ve ders kitabı fiyatlarını tespit görevini düzenler. III. öncül 55'inci maddeye aykırıdır; çünkü özel kesimce hazırlanan ve ders kitabı olarak okutulmak üzere Bakanlığa gönderilen eserler ücret karşılığı incelenir.",
+      "ilgili_kavramlar": [
+        "Okul Bina ve Tesisleri",
+        "Ders Kitabı Fiyatları",
+        "Ücret Karşılığı İnceleme",
+        "1739 Madde 51, 53, 55"
+      ]
+    },
+    {
+      "id": "mev-1739-t14-s07",
+      "kazanim": "1739 sayılı Kanun'da denetim, yasaklık, denklik ve yurt dışı eğitim hükümleri (m.56-59) arasındaki ayrımı yapma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 56, 57, 58 ve 59'uncu maddelerine göre aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Özel okulların derecelerinin tayini ilgili il özel idaresinin yetkisine bırakılmıştır.",
+        "B": "Eğitim ve öğretim hizmetinin Devlet adına yürütülmesinden, gözetim ve denetiminden MEB sorumludur.",
+        "C": "Askerî maksatlarla açılacak okullar hariç, bu Kanun'a aykırı hiçbir eğitim faaliyetinde bulunulamaz.",
+        "D": "Askerî eğitim kurumlarının dereceleri ve müfredatı Millî Savunma Bakanlığı ile birlikte tespit edilir.",
+        "E": "Türk vatandaşlarının yurt dışında eğitim ve ihtisas hizmetlerinin düzenlenmesinden (askerî öğrenciler hariç) MEB sorumludur."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 58'inci maddesine göre Millî Eğitim Bakanlığı veya diğer bir bakanlık tarafından açılmış veya açılacak okullar (askerî liseler dâhil) ile özel okulların derecelerinin tayini doğrudan Millî Eğitim Bakanlığına aittir; il özel idaresinin bu konuda bir yetkisi bulunmamaktadır. En güçlü çeldirici olan D şıkkı, 58'inci maddedeki MSB ve MEB ortak tespiti hükmünü doğru yansıtmaktadır.",
+      "ilgili_kavramlar": [
+        "Derece Tayini",
+        "MEB Gözetim ve Denetimi",
+        "Askerî Okullar İstisnası",
+        "1739 Madde 56–59"
+      ]
+    },
+    {
+      "id": "mev-1739-t14-s08",
+      "kazanim": "1739 m.50/A hükmünü doğal afet sonrası yaz telafi eğitimi senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde yaşanan büyük deprem nedeniyle il genelinde eğitim ve öğretim faaliyetleri üç hafta süreyle yapılamamıştır. Ders yılı içinde tamamlanamayan telafi programı için yaz tatilinde eğitim yapılması kararlaştırılmış, il millî eğitim müdürlüğü ise öğretmenlerin o yaz yalnızca 20 gün izin kullanabileceğini duyurmuştur. 1739 sayılı Millî Eğitim Temel Kanunu'nun 50/A maddesine göre bu duyuru hakkında doğru değerlendirme hangisidir?",
+      "siklar": {
+        "A": "Doğrudur; doğal afet hâlinde öğretmenlerin yaz izni tamamen kaldırılarak tüm yaz telafi yapılabilir.",
+        "B": "Yanlıştır; iki haftadan fazla kesinti olsa bile öğretmenlerin iki aylık yaz izni hiçbir şartta kısaltılamaz.",
+        "C": "Doğrudur; il millî eğitim müdürlüğü telafi süresine göre izni on beş güne kadar indirebilir.",
+        "D": "Yanlıştır; telafi programı yaz tatiline sarktığında öğretmen izni en az kırk beş gün olmak zorundadır.",
+        "E": "Yanlıştır; yaz telafi eğitimiyle izin kısaltılabilir ancak öğretmen izni bir aydan az olamaz."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 50/A maddesine göre doğal afet gibi nedenlerle eğitim ve öğretim faaliyetinin iki haftadan fazla süreyle yapılamaması hâlinde ders yılı içinde tamamlanamayan telafi programları için yaz tatilinde yapılacak eğitim nedeniyle öğretmenlerin izinleri kısaltılabilir; ancak bu durumda öğretmenlerin izinleri bir aydan az olamaz. 20 günlük izin belirlenmesi Kanun'a aykırıdır. En güçlü çeldirici olan B şıkkı, iki aylık iznin hiçbir şartta kısaltılamayacağını savunarak 50/A'daki telafi istisnasını gözden kaçırmaktadır.",
+      "ilgili_kavramlar": [
+        "Doğal Afet Telafi Programı",
+        "İzin Kısaltma Sınırı",
+        "Bir Aydan Az Olamaz",
+        "1739 Madde 50/A"
+      ]
+    },
+    {
+      "id": "mev-1739-t14-s09",
+      "kazanim": "1739 m.50/A kapsamında rehberlik öğretmenlerinin yaz dönemi tercih danışmanlığı görevlendirmesini senaryoda çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesinde görev yapan rehberlik öğretmeni, temmuz ve ağustos aylarında yürütülecek yükseköğretim tercih danışmanlığı ve alan seçimi çalışmaları için ilçe millî eğitim müdürlüğünce tatil döneminde görevlendirilmiştir. Öğretmen, aralıksız iki ay izin hakkı bulunduğunu belirterek görevlendirmeye itiraz etmiştir. 1739 sayılı Millî Eğitim Temel Kanunu'nun 50/A maddesine göre bu durumla ilgili doğru hukuki sonuç hangisidir?",
+      "siklar": {
+        "A": "Öğretmen haklıdır; rehberlik öğretmenleri hiçbir gerekçeyle yaz tatili döneminde görevlendirilemezler.",
+        "B": "Görevlendirme yalnızca öğretmenin yazılı rızası ve okul-aile birliği kararıyla yapılabilir.",
+        "C": "Görevlendirme yapılabilir; ancak rehberlik öğretmeninin izin süresi on beş güne kadar düşürülebilir.",
+        "D": "İhtiyaç hâlinde tatil döneminde görevlendirilebilir; ancak bu durumda izni bir aydan az olamaz.",
+        "E": "Rehberlik öğretmenleri yalnızca öğrenci tanılama için görevlendirilir, tercih danışmanlığı kapsam dışındadır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 50/A maddesi açıkça rehberlik öğretmenlerinin tercih danışmanlığı, alan ve ders seçimi ile öğrenci tanılama sürecine bağlı çalışmalarda ihtiyaç duyulması hâlinde izin ve tatil dönemlerinde de görevlendirilebileceğini ve bu durumda izinlerinin bir aydan az olamayacağını düzenler. En güçlü çeldirici olan E şıkkı, maddedeki 'tercih danışmanlığı' ibaresini kapsam dışı göstererek Kanun metnine aykırı düşmektedir.",
+      "ilgili_kavramlar": [
+        "Rehberlik Öğretmeni Görevlendirme",
+        "Alan ve Ders Seçimi",
+        "Asgari Bir Ay İzin",
+        "1739 Madde 50/A"
+      ]
+    },
+    {
+      "id": "mev-1739-t14-s10",
+      "kazanim": "1739 m.54 ve m.58 kapsamında izinsiz okul açma ve onaysız eğitim materyali kullanımını senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir vakıf, Millî Eğitim Bakanlığından izin almadan lise dengi bir eğitim kurumu açmış ve kurumda yurt dışından getirdiği ders araç-gereçlerini Bakanlık izni olmaksızın kullanmaya başlamıştır. Vakıf yöneticileri, müfredatın uluslararası standartlara uygun olduğunu savunmuştur. 1739 sayılı Millî Eğitim Temel Kanunu'nun 54 ve 58'inci maddelerine göre bu uygulama hakkında doğru değerlendirme hangisidir?",
+      "siklar": {
+        "A": "Uluslararası standartlara uygun araç-gereçler için MEB izni aranmaz; ancak okul açmak için valilik izni gerekir.",
+        "B": "MEB izni olmadan lise dengi okul açılamaz; yabancı ülkelerden getirilen araç-gereçler de MEB iznine bağlıdır.",
+        "C": "Vakıfların lise dengi okul açması Vakıflar Genel Müdürlüğü iznine, araç-gereç temini ise gümrük onayına tabidir.",
+        "D": "Lise dengi okul açmak için MEB izni zorunludur; fakat yurt dışından getirilen eğitim araçları serbestçe kullanılır.",
+        "E": "Vakıf okulları askerî okullar gibi 1739 sayılı Kanun'daki yasaklık ve denetim hükümlerinin istisnasıdır."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 58'inci maddesine göre Türkiye'de ilköğretim okulu, lise veya dengi okullar Millî Eğitim Bakanlığının izni olmaksızın açılamaz. 54'üncü maddeye göre ise özel kesimce hazırlanan veya yabancı ülkelerden getirilen eğitim araç ve gereçlerinin eğitim kurumlarında kullanılması Millî Eğitim Bakanlığının iznine bağlıdır. En güçlü çeldirici olan D şıkkı, okul açma iznini doğru bilse de yabancı kaynaklı araç-gereçlerin de MEB iznine tabi olduğunu gözden kaçırmaktadır.",
+      "ilgili_kavramlar": [
+        "Okul Açma İzni",
+        "Yabancı Eğitim Araçları",
+        "MEB İzni",
+        "1739 Madde 54 ve 58"
+      ]
+    }
+  ]
+}

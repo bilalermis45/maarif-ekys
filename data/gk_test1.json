@@ -1,0 +1,180 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-tarih",
+  "modul_adi": "Tarih ve Fiziki Coğrafya",
+  "test_no": 1,
+  "test_adi": "İslamiyet Öncesi, Türk-İslam, Osmanlı Tarihi ve Türkiye Fiziki Coğrafyası",
+  "sorular": [
+    {
+      "id": "gk-t1-s01",
+      "kazanim": "İslamiyet öncesi Türk devletlerinde hukuk ve yönetim kavramlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "İslamiyet öncesi Türk devletlerinde devlet ile halk arasındaki karşılıklı görevleri belirleyen yazısız sözleşmeye ne ad verilir?",
+      "siklar": {
+        "A": "Yelme",
+        "B": "Tüz",
+        "C": "Balbal",
+        "D": "Otağ",
+        "E": "Kurultay"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "İslamiyet öncesi Türk hukuk anlayışında halk ile devletin karşılıklı görev ve sorumluluklarını bildiren yazısız sözleşmeye Tüz adı verilir. Kurultay devlet işlerinin görüşüldüğü danışma meclisi, Yelme ise savaş öncesi gönderilen keşif birliği olduğu için doğru cevap değildir.",
+      "ilgili_kavramlar": ["Tüz", "Töre", "İslamiyet Öncesi Türk Hukuku"]
+    },
+    {
+      "id": "gk-t1-s02",
+      "kazanim": "Türk-İslam kültür ve medeniyetindeki ilk yazılı eserleri tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Karahanlılar döneminde kaleme alınan, Araplara Türkçeyi öğretmeyi amaçlayan ve ilk sayfalarında bir Türk tarafından çizilmiş ilk dünya haritasını barındıran eser aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kutadgu Bilig",
+        "B": "Atabetü'l-Hakayık",
+        "C": "Divan-ı Hikmet",
+        "D": "Divanü Lügati't-Türk",
+        "E": "Muhakemetü'l-Lügateyn"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kaşgarlı Mahmut tarafından 1072–1074 yılları arasında Karahanlılar döneminde yazılan Divanü Lügati't-Türk, ilk Türkçe sözlük ve ansiklopedi olmasının yanı sıra bir Türk'ün çizdiği ilk dünya haritasını içerir. Muhakemetü'l-Lügateyn ise Timur döneminde Ali Şîr Nevai'nin Türkçenin Farsçadan zenginliğini göstermek için yazdığı eserdir.",
+      "ilgili_kavramlar": ["Divanü Lügati't-Türk", "Kaşgarlı Mahmut", "Karahanlılar"]
+    },
+    {
+      "id": "gk-t1-s03",
+      "kazanim": "Türkiye'deki kıyı tipleri ile oluşum nedenlerini eşleştirme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Dağların kıyıya paralel uzandığı alanlarda deniz sularının dağlar arasındaki çukurluklara dolmasıyla oluşan ve Türkiye'de Antalya-Kaş çevresinde görülen kıyı tipi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Dalmaçya tipi kıyı",
+        "B": "Limanlı kıyı tipi",
+        "C": "Fiyort tipi kıyı",
+        "D": "Ria tipi kıyı yapısı",
+        "E": "Enine kıyı oluşumu"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Dalmaçya tipi kıyı, kıyıya paralel uzanan dağlar arasındaki çukurlukların deniz sularıyla dolmasıyla oluşur ve Türkiye'de Antalya-Kaş çevresinde görülür. Ria tipi kıyı ise akarsu vadilerinin sular altında kalmasıyla İstanbul-Çanakkale Boğazları ve Muğla kıyılarında görülür.",
+      "ilgili_kavramlar": ["Dalmaçya Kıyı Tipi", "Türkiye Kıyı Tipleri", "Fiziki Coğrafya"]
+    },
+    {
+      "id": "gk-t1-s04",
+      "kazanim": "Osmanlı veraset sistemi ve merkez teşkilatındaki dönüşümleri analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Osmanlı Devleti'nde veraset anlayışı ve şehzade yetiştirme sistemine ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. I. Murat, ülke topraklarının yalnızca hükümdar ve oğullarına ait olduğu kuralını getirmiştir.\nII. I. Ahmet döneminde getirilen Ekber ve Erşed sistemi taht kavgalarını önlemeyi amaçlamıştır.\nIII. III. Mehmet döneminde Kafes usulüne geçilmesi şehzadelerin yönetim deneyimini artırmıştır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "I. Murat merkezi otoriteyi güçlendirmek için ülkeyi padişah ve oğullarının ortak malı saymış, I. Ahmet de en yaşlı ve akıllı şehzadenin tahta geçmesini öngören Ekber ve Erşed sistemiyle taht kavgalarını önlemeyi hedeflemiştir. III. öncül yanlıştır; çünkü III. Mehmet döneminde sancağa çıkma kaldırılıp Kafes usulüne geçilmesi şehzadelerin yönetim tecrübesinden yoksun kalmasına yol açmıştır.",
+      "ilgili_kavramlar": ["Veraset Sistemi", "Ekber ve Erşed", "Kafes Usulü"]
+    },
+    {
+      "id": "gk-t1-s05",
+      "kazanim": "Osmanlı yöneten sınıflarının ve Divan-ı Hümayun üyelerinin görevlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Osmanlı Devleti'nde Divan-ı Hümayun üyeleri ve mensup oldukları sınıflara ilişkin aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Sadrazam, Seyfiye sınıfına mensup olup Fatih döneminden itibaren Divan başkanlığını üstlenmiştir.",
+        "B": "Kazasker, İlmiye sınıfının üyesi olarak şer'î yargı ve eğitim işlerinden sorumlu en yüksek görevlidir.",
+        "C": "Defterdar, Kalemiye sınıfında yer alıp devlet hazinesinin gelir-gider hesaplarını tutar ve bütçeyi hazırlar.",
+        "D": "Şeyhülislam, Divan kararlarının dine uygunluğunu denetler ve şer'î davalarda doğrudan yargılama yapar.",
+        "E": "Reisü'l-Küttab, başlangıçta Nişancı'ya bağlı çalışırken 17. yüzyıldan itibaren dış işlerinden sorumlu Divan üyesi olmuştur."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Osmanlı hukuk düzeninde Şeyhülislam, Divan'da alınan kararların ve çıkarılan kanunların dine uygun olup olmadığını kontrol eder (fetva verir); ancak Şeyhülislamın yargılama yetkisi yoktur. Yargı işleri ve kadıların denetimi İlmiye sınıfının diğer yüksek üyesi olan Kazasker'in sorumluluğundadır.",
+      "ilgili_kavramlar": ["Divan-ı Hümayun", "Şeyhülislam", "Kazasker", "Seyfiye-İlmiye-Kalemiye"]
+    },
+    {
+      "id": "gk-t1-s06",
+      "kazanim": "Türk-İslam devletlerindeki toprak yönetimi ve ikta sistemini çözümleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Büyük Selçuklu Devleti'nde toprağın genel olarak devletin malı sayılması ve askerî ikta sisteminin uygulanmasıyla ilgili aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Toprağın devlete ait olması feodal ve özerk derebeylik yapılarının oluşmasını önlemiştir.",
+        "B": "Askerî ikta sistemi ilk kez Büyük Selçuklu veziri Nizamülmülk tarafından uygulanmıştır.",
+        "C": "İkta sahibi, gelirinin bir bölümüyle devlete atlı asker yetiştirmekle yükümlü tutulmuştur.",
+        "D": "İkta topraklarını işleyen çiftçi, haksızlığa uğradığı takdirde ikta sahibini kadıya veya sultana şikâyet etme hakkına sahiptir.",
+        "E": "İkta sahibi, bölgesindeki çiftçileri doğrudan yargılama ve mülklerine el koyma yetkisine sahiptir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Türk-İslam toprak düzeninde ikta sahibi yalnızca vergiyi toplar ve atlı asker yetiştirirdi; köylüyü yargılama yetkisi yoktu ve köylü haksızlığa uğradığında ikta sahibini kadıya ya da Divan-ı Mezalim'e şikâyet edebilirdi. Toprağın devlete ait olması feodaliteyi önlediği için ilk öncül de doğrudur.",
+      "ilgili_kavramlar": ["İkta Sistemi", "Nizamülmülk", "Büyük Selçuklu Toprak Yönetimi"]
+    },
+    {
+      "id": "gk-t1-s07",
+      "kazanim": "Türkiye'de heyelan ve erozyon afetlerinin nedenlerini ve önleme yöntemlerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de görülen heyelan ve erozyon doğal afetleriyle ilgili aşağıdaki değerlendirmelerden hangileri doğrudur?\n\nI. Türkiye'de heyelanların büyük çoğunluğu kar ve buz erimeleriyle toprağın suya doyduğu ilkbahar mevsiminde görülür.\nII. Erozyon, toprağın kütlesel olarak eğim doğrultusunda kayması değil; verimli üst katmanın dış kuvvetlerce süpürülmesidir.\nIII. Toprağı nadasa bırakmak ve tarlayı eğime paralel sürmek erozyonu önlemenin en etkili yöntemlerindendir.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Türkiye'de heyelanların yaklaşık %65'i kar erimelerinin toprağı suya doyurduğu ilkbaharda ve özellikle Karadeniz'de gerçekleşir; erozyon ise kurak iç bölgelerde verimli üst toprağın su ve rüzgârla süpürülmesidir. III. öncül yanlıştır çünkü nadas uygulaması ve eğime paralel sürüm erozyonu önlemez, aksine hızlandırır; çözüm nöbetleşe ekim ve eğime dik sürümdür.",
+      "ilgili_kavramlar": ["Heyelan", "Erozyon", "Türkiye Doğal Afetleri"]
+    },
+    {
+      "id": "gk-t1-s08",
+      "kazanim": "İslamiyet öncesi ve Türk-İslam bilim mirasını eğitim ortamında doğru ilişkilendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda 'Medeniyetimizin Bilim Öncüleri' sergisi hazırlayan okul müdürü ve tarih zümresi, sergi panolarında bilginleri eserleri ve lakaplarıyla eşleştirmiştir:\n- Pano 1: Batı'da 'Muallim-i Sani' (İkinci Öğretmen) diye anılan ve 'El-Medinetü'l-Fazıla'yı yazan bilgin.\n- Pano 2: 'El-Kanun fi't-Tıp' eseri Avrupa üniversitelerinde okutulan ve 'Avicenna' diye tanınan hekim.\n- Pano 3: Osmanlı'da ilk rasathaneyi İstanbul'da kuran 16. yüzyıl astronomi bilgini.\n\nSerginin hatasız açılması için bu üç panoda yer alması gereken isimler sırasıyla hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "İbn-i Rüşd – El-Biruni – Ali Kuşçu",
+        "B": "Farabi – İbn-i Sina – Takiyüddin Mehmet",
+        "C": "İmam Gazali – El-Harezmi – Uluğ Bey",
+        "D": "Farabi – Sabuncuoğlu Şerafettin – Kâtip Çelebi",
+        "E": "İbn-i Haldun – İbn-i Sina – Kadızade-i Rumi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Aristo felsefesini en iyi açıkladığı için 'Muallim-i Sani' unvanını alan ve El-Medinetü'l-Fazıla'yı yazan bilgin Farabi; 'El-Kanun fi't-Tıp' eseriyle Batı'da 'Avicenna' olarak tanınan bilgin İbn-i Sina; 16. yüzyılda İstanbul'da Osmanlı'nın ilk rasathanesini kuran astronom ise Takiyüddin Mehmet'tir. Uluğ Bey Semerkant Rasathanesini kurduğu, Ali Kuşçu ise Fatih döneminde İstanbul'a getirilen matematikçi olduğu için çeldiricidir.",
+      "ilgili_kavramlar": ["Farabi", "İbn-i Sina", "Takiyüddin Mehmet", "Türk-İslam Bilim Tarihi"]
+    },
+    {
+      "id": "gk-t1-s09",
+      "kazanim": "Türkiye'nin yer şekilleri, göl oluşumları ve yerel rüzgâr bilgisini okul gezisi senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Coğrafya öğretmeni Selim Bey, öğrencileriyle Türkiye'nin jeomorfolojik yapısını incelemek üzere iki ayrı gezi rotası planlamıştır. İlk rotada Nemrut volkanından çıkan lavların bir akarsu vadisinin önünü kapatmasıyla oluşan sodalı gölü, ikinci rotada ise kireçtaşının çözünmesiyle oluşmuş karstik bir polyeyi yerinde gözlemlemek istemektedir.\n\nSelim Bey'in öğrencileriyle ziyaret etmesi gereken göl ve ova ikilisi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Büyükçekmece Gölü – Bafra Ovası",
+        "B": "Abant Gölü – Çukurova Deltası",
+        "C": "Tuz Gölü – Gediz Graben Ovası",
+        "D": "Bafa Gölü – Çarşamba Delta Ovası",
+        "E": "Van Gölü – Elmalı Karstik Ovası"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Van Gölü, Nemrut volkanından çıkan lavların akarsu vadisinin önünü kapatmasıyla oluşan volkanik set (karma) gölüdür ve çevresindeki volkanik kayaçlardan dolayı suyu sodalıdır; Antalya'daki Elmalı Ovası ise kalkerli arazide oluşan karstik bir polyedir. Abant heyelan set gölü, Bafa alüvyal set gölü, Büyükçekmece ise lagün gölü olduğu için senaryoya uymaz.",
+      "ilgili_kavramlar": ["Volkanik Set Gölleri", "Van Gölü", "Karstik Ovalar", "Polye"]
+    },
+    {
+      "id": "gk-t1-s10",
+      "kazanim": "Türkiye'de dağların uzanış doğrultusu ile iklim ve ulaşım arasındaki ilişkiyi okul planlamasında analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Millî Eğitim Bakanlığının bölge içi okul gezi ve ulaşım maliyetleri raporunu inceleyen bir şube müdürü, İzmir'den iç kesimlere (Manisa-Aydın) yapılan otobüs yolculuklarının hem daha kısa sürdüğünü hem de iklim farkının az olduğunu; buna karşın Trabzon ve Antalya'dan iç kesimlere geçerken geçit ve tüneller nedeniyle maliyetin arttığını ve bitki örtüsünün keskin biçimde değiştiğini gözlemlemiştir.\n\nBu bölgesel farklılığın temel fiziki coğrafya nedeni aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ege kıyılarında dağların denize dik, Karadeniz ve Akdeniz'de paralel uzanması",
+        "B": "Ege Bölgesi'nin ortalama yükseltisinin Doğu Anadolu'dan daha yüksek bulunması",
+        "C": "Karadeniz ve Akdeniz kıyılarında güçlü gel-git genliği nedeniyle haliçlerin oluşması",
+        "D": "Akdeniz ve Karadeniz bölgelerinde tüm akarsuların kapalı havza niteliği taşıması",
+        "E": "Ege Bölgesi'ndeki kırıklı yapıların yalnızca kış mevsiminde konveksiyonel yağış oluşturması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ege Bölgesi'nde dağların kıyıya dik uzanması denizel iklimin graben vadileri boyunca iç kesimlere sokulmasını ve kıyı-iç kesim ulaşımının kolaylaşmasını sağlar. Karadeniz ve Akdeniz'de ise dağların kıyıya paralel uzanması deniz etkisini kıyıda sınırlar, iç kesimle keskin iklim-bitki farkı doğurur ve ulaşımı geçitlere zorunlu kılar. Türkiye'de gel-git kaynaklı haliçler bulunmadığı için diğer seçenek yanlıştır.",
+      "ilgili_kavramlar": ["Dağların Uzanış Doğrultusu", "Enine ve Boyuna Kıyılar", "Ulaşım ve İklim"]
+    }
+  ]
+}

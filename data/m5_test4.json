@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-5",
+  "modul_adi": "Farklılaştırma ve Kapsayıcılık (Zenginleştirme, Destekleme, Okul Temelli Planlama)",
+  "test_no": 4,
+  "test_adi": "Zenginleştirme Yaklaşımı II — Süreç Boyutu",
+  "sorular": [
+    {
+      "id": "m5-t4-s01",
+      "kazanim": "Zenginleştirmenin Süreç boyutundaki dokuz alt bölümü diğer boyutlardan ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ndeki zenginleştirme tablosuna göre aşağıdakilerden hangisi **Süreç** boyutunun alt bölümleri arasında **yer almaz**?",
+      "siklar": {
+        "A": "Keşifçi Öğrenme",
+        "B": "Seçimde Özgürlük",
+        "C": "Sentez Ürün",
+        "D": "Öğretim Hızı",
+        "E": "Grup Etkileşimi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Zenginleştirme tablosunda Süreç boyutunun alt bölümleri Üst Düzey Düşünme, Açık Uçluluk, Keşifçi Öğrenme, Akıl Yürütme, Seçimde Özgürlük, Süreç Çeşitlendirmesi, Araştırma Yöntemleri, Öğretim Hızı ve Grup Etkileşimi'dir. Sentez Ürün ise Süreç boyutunda değil, yaratıcı ve orijinal ürünlere odaklanmayı ifade eden Ürün boyutunda yer alır.",
+      "ilgili_kavramlar": ["Zenginleştirme Süreç Boyutu", "Sentez Ürün", "Ürün Boyutu"]
+    },
+    {
+      "id": "m5-t4-s02",
+      "kazanim": "Süreç boyutundaki Açık Uçluluk alt bölümünü tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'deki zenginleştirme tablosunun Süreç boyutunda 'Birden fazla çözüm yolu sunan problemlere odaklanılmalı' açıklamasına karşılık gelen alt bölüm aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Açık Uçluluk",
+        "B": "Öğretim Hızı",
+        "C": "Grup Etkileşimi",
+        "D": "Araştırma Yöntemleri",
+        "E": "Süreç Çeşitlendirmesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Zenginleştirmenin Süreç boyutunda birden fazla çözüm yolu sunan problemlere odaklanılması 'Açık Uçluluk' alt bölümüyle açıklanır. Süreç Çeşitlendirmesi farklı öğrenme-öğretme yöntemlerinin kullanılmasını, Öğretim Hızı ise anlatımın kısa tutulup tekrarlardan kaçınılmasını ifade eder.",
+      "ilgili_kavramlar": ["Açık Uçluluk", "Zenginleştirme Süreç Boyutu"]
+    },
+    {
+      "id": "m5-t4-s03",
+      "kazanim": "Süreç boyutundaki Öğretim Hızı alt bölümünü ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Zenginleştirme tablosunun Süreç boyutunda 'Anlatım kısa tutulmalı ve tekrarlardan kaçınılmalı' açıklamasıyla tanımlanan alt bölüm aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Akıl Yürütme",
+        "B": "Keşifçi Öğrenme",
+        "C": "Seçimde Özgürlük",
+        "D": "Üst Düzey Düşünme",
+        "E": "Öğretim Hızı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Zenginleştirme, temel bileşenlere hâkim ve akranlarına göre ileri düzeydeki öğrencilere yönelik olduğundan Süreç boyutundaki 'Öğretim Hızı' alt bölümünde anlatımın kısa tutulması ve tekrarlardan kaçınılması öngörülür. Keşifçi Öğrenme ise gözlem, deney ve veri toplama etkinliklerine yer verilmesini ifade eder.",
+      "ilgili_kavramlar": ["Öğretim Hızı", "Zenginleştirme Süreç Boyutu"]
+    },
+    {
+      "id": "m5-t4-s04",
+      "kazanim": "Üst Düzey Düşünme, Keşifçi Öğrenme ve Akıl Yürütme alt bölümlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Zenginleştirme tablosunun Süreç boyutundaki alt bölümlere ilişkin aşağıdaki eşleştirmelerden hangileri doğrudur?\n\nI. Üst Düzey Düşünme: Problem çözme, karar verme, eleştirel düşünme gibi becerilerin ön plana çıkarılması\nII. Keşifçi Öğrenme: Gözlem, deney ve veri toplama gibi keşifçi öğrenme etkinliklerine yer verilmesi\nIII. Akıl Yürütme: Öğrenme çıktılarının akıl yürütme becerilerini geliştirmeyi hedeflemesi",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'deki Süreç tablosunda Üst Düzey Düşünme problem çözme, karar verme ve eleştirel düşünme becerilerinin öne çıkarılmasını; Keşifçi Öğrenme gözlem, deney ve veri toplama etkinliklerini; Akıl Yürütme ise öğrenme çıktılarının akıl yürütme becerilerini geliştirmeyi hedeflemesini ifade eder. Üç öncül de doğru olduğu için diğer seçenekler eksiktir.",
+      "ilgili_kavramlar": ["Üst Düzey Düşünme", "Keşifçi Öğrenme", "Akıl Yürütme"]
+    },
+    {
+      "id": "m5-t4-s05",
+      "kazanim": "Seçimde Özgürlük ile Süreç Çeşitlendirmesi alt bölümleri arasındaki farkı kavrama",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Zenginleştirmenin Süreç boyutunda 'Öğrencilere öğrenme yollarını seçme özgürlüğü tanınmalı' ve 'Farklı öğrenme-öğretme yöntemleri kullanılmalı' açıklamalarına karşılık gelen alt bölümler sırasıyla aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Süreç Çeşitlendirmesi — Seçimde Özgürlük",
+        "B": "Seçimde Özgürlük — Süreç Çeşitlendirmesi",
+        "C": "Açık Uçluluk — Keşifçi Öğrenme",
+        "D": "Grup Etkileşimi — Araştırma Yöntemleri",
+        "E": "Seçimde Özgürlük — Öğretim Hızı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Süreç tablosunda öğrencilere kendi öğrenme yollarını seçme özgürlüğünün tanınması 'Seçimde Özgürlük', farklı öğrenme-öğretme yöntemlerinin kullanılması ise 'Süreç Çeşitlendirmesi' alt bölümüdür. Sıralamanın ters verildiği çeldirici kavramları karıştıran adayları ayırt etmek için konulmuştur.",
+      "ilgili_kavramlar": ["Seçimde Özgürlük", "Süreç Çeşitlendirmesi", "Zenginleştirme Süreç Boyutu"]
+    },
+    {
+      "id": "m5-t4-s06",
+      "kazanim": "Araştırma Yöntemleri ve Grup Etkileşimi ile zenginleştirme sürecinin genel ilkelerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre zenginleştirmenin Süreç boyutu hakkında aşağıdaki yargılardan hangileri doğrudur?\n\nI. Araştırma Yöntemleri kapsamında araştırma becerileri öğretilmeli ve uygulamalı olarak sunulmalıdır.\nII. Grup Etkileşimi kapsamında akran öğretimi ve grup çalışmalarını destekleyen etkinliklere yer verilmelidir.\nIII. Zenginleştirmede ileri düzey öğrenciler daima yalnız çalıştırılmalı, grup çalışmalarına dâhil edilmemelidir.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de Araştırma Yöntemleri araştırma becerilerinin öğretilip uygulamalı sunulması, Grup Etkileşimi ise akran öğretimi ve grup çalışmalarını destekleyen etkinliklere yer verilmesi olarak tanımlanır. III. öncül yanlıştır çünkü zenginleştirme ortamları bireysel çalışmanın yanı sıra grup hâlinde çalışmayı kolaylaştıracak yöntem ve tekniklerle de donatılır.",
+      "ilgili_kavramlar": ["Araştırma Yöntemleri", "Grup Etkileşimi", "Akran Öğretimi"]
+    },
+    {
+      "id": "m5-t4-s07",
+      "kazanim": "Zenginleştirmedeki Öğretim Hızı yaklaşımı ile Desteklemedeki zaman-tekrar yaklaşımını karşılaştırma",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'de yer alan zenginleştirme ve destekleme yaklaşımları, anlatım süresi ve tekrar kullanımı bakımından karşılaştırıldığında aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Zenginleştirmede konunun pekişmesi için bol tekrar yapılırken desteklemede anlatım mümkün olduğunca kısa tutulur.",
+        "B": "Her iki yaklaşımda da sınıfın ortak ritmini korumak adına anlatım süresi ve tekrar sayısı sabit tutulur.",
+        "C": "Zenginleştirmede yalnızca öğretmenin uzun sunumlarına yer verilir, desteklemede ise tekrar yerine hızlandırma yapılır.",
+        "D": "Desteklemede öğrenciler kendi başına araştırma yöntemlerine bırakılır, zenginleştirmede ise adım adım tekrar uygulanır.",
+        "E": "Zenginleştirmede anlatım kısa tutulup tekrarlardan kaçınılırken desteklemede daha fazla zaman ve tekrar sunulur."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'e göre zenginleştirmenin Süreç boyutundaki Öğretim Hızı ilkesi anlatımın kısa tutulmasını ve tekrarlardan kaçınılmasını öngörürken; destekleme boyutu öğrenme sürecinde daha fazla zaman ve tekrara ihtiyaç duyan öğrenciler için uyarlamalar yapar. İki yaklaşımın tersine çevrildiği seçenek en güçlü çeldiricidir.",
+      "ilgili_kavramlar": ["Öğretim Hızı", "Zenginleştirme", "Destekleme", "Zaman ve Tekrar"]
+    },
+    {
+      "id": "m5-t4-s08",
+      "kazanim": "Açık Uçluluk ve Seçimde Özgürlük alt bölümlerini sınıf içi matematik senaryosunda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul matematik öğretmeni, temel öğrenme çıktılarını hızla kavrayan öğrenciler için tek bir işlem adımıyla çözülmeyen, farklı stratejilerle birden çok doğru sonuca ulaşılabilecek bir şehir içi ulaşım optimizasyonu problemi hazırlamıştır. Öğrencilere problemi ister grafik modelleme, ister tablo analizi isterse dijital benzetim yoluyla inceleyebileceklerini bildirmiştir.\n\nBu senaryoda zenginleştirmenin Süreç boyutundaki hangi iki alt bölüm öncelikle işe koşulmuştur?",
+      "siklar": {
+        "A": "Öğretim Hızı ve Grup Etkileşimi",
+        "B": "Açık Uçluluk ve Seçimde Özgürlük",
+        "C": "Ekonomiklik ve Seçkin Kişiler",
+        "D": "Gerçek Alıcı Kitle ve Ürün Değerlendirmesi",
+        "E": "Soyutluk ve Karmaşıklık"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Birden fazla çözüm yolu sunan problemlere odaklanılması 'Açık Uçluluk', öğrencilere kendi öğrenme ve çözüm yollarını seçme imkânı verilmesi ise 'Seçimde Özgürlük' alt bölümüne karşılık gelir. Soyutluk ve Karmaşıklık İçerik boyutuna, Gerçek Alıcı Kitle ve Ürün Değerlendirmesi ise Ürün boyutuna aittir.",
+      "ilgili_kavramlar": ["Açık Uçluluk", "Seçimde Özgürlük", "Zenginleştirme Süreç Boyutu"]
+    },
+    {
+      "id": "m5-t4-s09",
+      "kazanim": "Öğretim Hızı ve Keşifçi Öğrenme ilkelerini fen bilimleri uygulama örneğinde analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen bilimleri öğretmeni, ünite kavramlarına hâkim olan öğrencilere yönelik zenginleştirme etkinliğinde kavramsal girişi yalnızca beş dakikalık özet bir çerçeveyle sınırlayıp bilinen tanımları tekrar etmemiştir. Ardından öğrencileri okul bahçesindeki toprak örnekleri üzerinde doğrudan gözlem, kontrollü deney ve sistemli veri toplama aşamalarına yönlendirmiştir.\n\nBu uygulama zenginleştirmenin Süreç boyutundaki hangi iki alt bölümün birlikte kullanıldığını göstermektedir?",
+      "siklar": {
+        "A": "Dönüşümler ve Üründe Çeşitlilik",
+        "B": "Organizasyon ve Ekonomiklik",
+        "C": "Öğretim Hızı ve Keşifçi Öğrenme",
+        "D": "Tercihler ve Öğrenen Merkezli Ortamlar",
+        "E": "Seçkin Kişiler ve Çeşitlilik"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anlatımın kısa tutulup tekrarlardan kaçınılması 'Öğretim Hızı', gözlem, deney ve veri toplama etkinliklerine yer verilmesi ise 'Keşifçi Öğrenme' alt bölümünü doğrudan yansıtır. Organizasyon ve Ekonomiklik İçerik boyutuna, Tercihler ve Öğrenen Merkezli Ortamlar ise Öğrenme Ortamı boyutuna aittir.",
+      "ilgili_kavramlar": ["Öğretim Hızı", "Keşifçi Öğrenme", "Veri Toplama ve Deney"]
+    },
+    {
+      "id": "m5-t4-s10",
+      "kazanim": "Grup Etkileşimi ve Üst Düzey Düşünme alt bölümlerini okul içi uygulamada değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesinde Türk dili ve edebiyatı öğretmeni, zenginleştirme grubundaki öğrencileri farklı bakış açılarını savunan küçük çalışma ekiplerine ayırmıştır. Ekipler bir metindeki etik ikilemi eleştirel düşünme, problem çözme ve karar verme süreçleriyle analiz etmekte; ayrıca her ekip uzmanlaştığı analiz yöntemini diğer arkadaşlarına akran öğretimi yoluyla aktarmaktadır.\n\nÖğretmenin bu tasarımı zenginleştirmenin Süreç boyutundaki hangi iki alt bölümü en güçlü biçimde örneklemektedir?",
+      "siklar": {
+        "A": "Soyutluk ve Seçkin Kişiler alt bölümlerini",
+        "B": "Sentez Ürün ve Gerçek Hayat Problemleri alt bölümlerini",
+        "C": "Ortamın Tanımı ve Önemi ile Tercihler alt bölümlerini",
+        "D": "Üst Düzey Düşünme ve Grup Etkileşimi alt bölümlerini",
+        "E": "Çeşitlilik ve Ekonomiklik alt bölümlerini"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Problem çözme, karar verme ve eleştirel düşünme becerilerinin öne çıkarılması Süreç boyutundaki 'Üst Düzey Düşünme', akran öğretimi ve grup çalışmalarını destekleyen etkinliklere yer verilmesi ise 'Grup Etkileşimi' alt bölümüdür. Sentez Ürün Ürün boyutunda, Soyutluk ise İçerik boyutunda yer alır.",
+      "ilgili_kavramlar": ["Üst Düzey Düşünme", "Grup Etkileşimi", "Akran Öğretimi"]
+    }
+  ]
+}

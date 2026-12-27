@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-4",
+  "modul_adi": "Öğrenme-Öğretme Yaşantıları",
+  "test_no": 9,
+  "test_adi": "Kapsamlı Gelişimsel Rehberlik Programı (KGRP) ve Öğretmen Yansıtmaları",
+  "sorular": [
+    {
+      "id": "m4-t9-s01",
+      "kazanim": "KGRP'nin odaklandığı üç temel beceri alanını bilir.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nin temel yaklaşımına uygun olarak Kapsamlı Gelişimsel Rehberlik Programı (KGRP), öğrencilerin aşağıdaki hangi üç beceri alanının geliştirilmesi amacıyla bütüncül gelişimlerini desteklemeye odaklanır?",
+      "siklar": {
+        "A": "Sosyal-duygusal, eğitsel ve mesleki beceriler",
+        "B": "Yalnızca finansal, hukuki ve teknolojik beceriler",
+        "C": "Sadece fiziksel, sportif ve sanatsal performans becerileri",
+        "D": "Disipline özgü, epistemik ve işlemsel bilgi becerileri",
+        "E": "İdari denetim, bütçe yönetimi ve arşivleme becerileri"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'e göre KGRP, öğrencilerin 'sosyal-duygusal, eğitsel ve mesleki becerilerinin' geliştirilmesi amacıyla zengin öğrenme yaşantıları ile bütüncül gelişimlerini desteklemeye odaklanır; öğrenme ürünü/çıktısı temelli, somut ve kanıtlanabilir beceriler kazandırır. Diğer seçeneklerdeki alanlar KGRP'nin üç temel beceri alanını yansıtmaz.",
+      "ilgili_kavramlar": ["KGRP", "sosyal-duygusal beceriler", "eğitsel beceriler", "mesleki beceriler"]
+    },
+    {
+      "id": "m4-t9-s02",
+      "kazanim": "Öğretmen yansıtmalarının temel amacını bilir.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ne göre 'öğretmen yansıtmaları' sürecinin temel amacı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğrencilerin dönem sonu sınıf geçme notlarını okul yönetimiyle birlikte yeniden hesaplamak",
+        "B": "Öğretmen ve öğretimin gelişimini desteklemek",
+        "C": "Öğretim programlarındaki öğrenme çıktılarının sayısını öğretmen tercihiyle azaltmak",
+        "D": "Sadece mesleğe yeni başlayan aday öğretmenlerin idari disiplin sicillerini düzenlemek",
+        "E": "Velilerin ders kitapları hakkındaki şikâyetlerini doğrudan merkezi sınav sistemine aktarmak"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de yansıtmanın temel amacının 'öğretmen ve öğretimin gelişimini desteklemek' olduğu açıkça ifade edilir; yansıtma yoluyla öğretmenlerin hem kendilerinin hem de öğretim programlarının güçlü ve iyileştirilmesi gereken yönlerini değerlendirmeleri beklenir. Aday öğretmen sicili veya not hesaplama yansıtmanın amacı değildir.",
+      "ilgili_kavramlar": ["öğretmen yansıtmaları", "öğretmen gelişimi", "öğretimin iyileştirilmesi"]
+    },
+    {
+      "id": "m4-t9-s03",
+      "kazanim": "KGRP'nin dayanağını oluşturan 10 öğrenci profili özelliğini tanır.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Aşağıdakilerden hangisi Türkiye Yüzyılı Maarif Modeli'nde Kapsamlı Gelişimsel Rehberlik Programı'nın (KGRP) dayanağını oluşturan on öğrenci profili özelliğinden biri **değildir**?",
+      "siklar": {
+        "A": "Ahlaklı, bilge ve cesaretli",
+        "B": "Estetik, iradeli ve merhametli",
+        "C": "Sağlıklı ve sorgulayıcı",
+        "D": "Rekabetçi ve itaatkâr",
+        "E": "Üretken ve vatansever"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de KGRP'nin dayanağını oluşturan öğrenci profili özellikleri 'ahlaklı, bilge, cesaretli, estetik, iradeli, merhametli, sağlıklı, sorgulayıcı, üretken, vatansever' olarak on özellik hâlinde sıralanmıştır. 'Rekabetçi ve itaatkâr' kavramları öğrenci profili özellikleri arasında yer almaz.",
+      "ilgili_kavramlar": ["KGRP", "öğrenci profili", "yetkin ve erdemli insan"]
+    },
+    {
+      "id": "m4-t9-s04",
+      "kazanim": "Gelişimsel rehberlik modelinin amaçlarını ve RPD hizmetlerinin kapsamını analiz eder.",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli kapsamında yürütülen okul rehberlik ve psikolojik danışma (RPD) hizmetleri ve KGRP ile ilgili,\nI. Okul RPD hizmetleri hem programlı etkinlikler hem de program dışı etkinlikler kapsamında yer alır.\nII. Gelişimsel rehberlik modeli; bağımlılık, şiddet, zorbalık gibi olası problemleri önlemeyi, var olan problemlerin etkin ve sorumlu bir birey olarak çözümüne yardımcı olmayı ve yaşam becerileri kazandırmayı amaçlar.\nIII. KGRP; öğrenme ürünü/çıktısı temelli, somut ve kanıtlanabilir sosyal-duygusal, eğitsel ve mesleki becerileri kazandıran bir programdır.\nIV. RPD hizmetleri yalnızca kriz anlarında ve sadece ortaöğretim kademesinde uygulanır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "II ve IV",
+        "C": "I, II ve III",
+        "D": "I, III ve IV",
+        "E": "II, III ve IV"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de okul RPD hizmetlerinin hem programlı hem program dışı etkinliklerde yer aldığı; gelişimsel rehberlik modelinin bağımlılık-şiddet-zorbalık gibi olası problemleri önleme, var olanları çözme ve yaşam becerisi kazandırmayı amaçladığı; KGRP'nin öğrenme ürünü/çıktısı temelli, somut ve kanıtlanabilir beceriler kazandırdığı belirtilir. RPD hizmetleri eğitimin tüm kademelerinde planlı ve programlı yürütüldüğü için IV. yargı yanlıştır.",
+      "ilgili_kavramlar": ["RPD hizmetleri", "gelişimsel rehberlik modeli", "önleyici rehberlik", "kanıtlanabilir beceriler"]
+    },
+    {
+      "id": "m4-t9-s05",
+      "kazanim": "Öğretmen yansıtmalarında kullanılan veri kaynaklarını ayırt eder.",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ne göre öğretmen yansıtmaları için kullanılabilecek veri kaynakları arasında aşağıdakilerden hangileri yer alır?\nI. Görüşme formları, öz değerlendirme formları, anekdot kayıtları ve günlükler\nII. Münazara, zümre ve şube öğretmenler kurulu raporları ile öğretmenler kurulu raporları\nIII. Gelişim dosyaları, mikro öğretim değerlendirmeleri ve ders raporları\nIV. Yalnızca merkezi sınav sonuç belgeleri ve öğrenci disiplin ceza tutanakları",
+      "siklar": {
+        "A": "I ve II",
+        "B": "II ve III",
+        "C": "I, III ve IV",
+        "D": "I, II ve III",
+        "E": "I, II, III ve IV"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de öğretmen yansıtmaları için kullanılabilecek veri kaynakları 'görüşme formları, öz değerlendirme formları, anekdot kayıtları, günlükler, münazara, zümre ve şube öğretmenler kurulu raporları, öğretmenler kurulu raporları, gelişim dosyaları, mikro öğretim değerlendirmeleri, ders raporları' olarak sıralanır (I, II, III doğru). Merkezi sınav sonuçları ve disiplin ceza tutanakları bu kaynaklar arasında sayılmamıştır.",
+      "ilgili_kavramlar": ["öğretmen yansıtmaları", "veri kaynakları", "anekdot kayıtları", "mikro öğretim"]
+    },
+    {
+      "id": "m4-t9-s06",
+      "kazanim": "Öğretmen yansıtmalarında değerlendirme kapsamını ve paydaş geri bildirimini çözümler.",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde yer alan 'Öğretmen Yansıtmaları' bölümüne göre aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Yansıtma yoluyla öğretmenlerin hem kendilerinin hem de öğretim programlarının güçlü ve iyileştirilmesi gereken yönlerini değerlendirmeleri beklenir.",
+        "B": "Öğretmenler yansıtma sonuçlarına bağlı olarak öğretim sürecini iyileştirebilir ve öğrencilere daha nitelikli öğrenme deneyimleri sunabilirler.",
+        "C": "Öğrenme-öğretme süreçleri genel olarak sınıf içinde gerçekleşse de öğretmenler etkileşim içinde oldukları farklı paydaşlardan aldıkları geri bildirimleri kullanabilirler.",
+        "D": "Öğretmenlerin yansıtma yaparken geri bildirim alabilecekleri paydaşlar arasında okul yöneticileri, öğretmenler, veliler ve akademisyenler yer alır.",
+        "E": "Öğretmen yansıtmaları yalnızca öğretmenin kendi sınıf içi özeleştirisiyle sınırlı kalmalı, veli veya akademisyen gibi dış paydaş görüşleri sürece dâhil edilmemelidir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de öğrenme-öğretme süreçlerinin genel olarak sınıf içinde gerçekleştiği düşünülse de öğretmenlerin yansıtma yaparken etkileşim içinde oldukları okul yöneticileri, öğretmenler, veliler ve akademisyenler gibi paydaşlardan aldıkları geri bildirimleri de kullanabilecekleri açıkça belirtilmiştir. Dış paydaş görüşlerini sürecin dışında bırakmak metinle çelişir.",
+      "ilgili_kavramlar": ["paydaş geri bildirimi", "okul yöneticileri", "veliler", "akademisyenler"]
+    },
+    {
+      "id": "m4-t9-s07",
+      "kazanim": "KGRP'nin okul iklimine ve öğrenci gelişimine katkılarını değerlendirir.",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde Kapsamlı Gelişimsel Rehberlik Programı'nın (KGRP) öğrencilere ve okul ortamına sağladığı katkılarla ilgili aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Yalnızca sorun yaşayan öğrencileri tespit edip onları okul dışı kurumlara yönlendirmeye odaklanan tek yönlü bir müdahale sistemidir.",
+        "B": "Kendini tanıma ve geliştirme fırsatı sunar; esnek, özgür öğrenme ortamlarına ve ruh-beden bütünlüğüne katkı sağlar.",
+        "C": "Program dışı etkinliklerden tamamen bağımsız olarak yalnızca rehberlik ders kitapçıklarındaki testlerin doldurulması yoluyla uygulanır.",
+        "D": "Sosyal-duygusal ve eğitsel becerileri kapsam dışı bırakarak sadece ortaöğretim son sınıf öğrencilerinin üniversite tercih dönemine odaklanır.",
+        "E": "Öğrenme çıktılarından ve somut kanıtlardan bağımsız, yalnızca öğretmenin öznel izlenimlerine dayanan plansız sohbetlerden oluşur."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de KGRP'nin öğrencilere kendini tanıma, keşfetme ve geliştirme fırsatı sunduğu; ilgi ve yetenekleri doğrultusunda okullarda esnek ve özgür öğrenme ortamlarının oluşturulmasına ve öğrencilerin ruh ve beden bütünlüğü içinde gelişimine katkı sağladığı vurgulanır. KGRP yalnızca kriz odaklı veya plansız değil, planlı, programlı ve çıktısı kanıtlanabilir bir yapıdır.",
+      "ilgili_kavramlar": ["KGRP", "esnek ve özgür ortamlar", "ruh ve beden bütünlüğü", "kendini tanıma"]
+    },
+    {
+      "id": "m4-t9-s08",
+      "kazanim": "Okul yöneticisi gözüyle KGRP'nin önleyici ve gelişimsel yaklaşımını senaryoda uygular.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, rehberlik hizmetleri yürütme komisyonu toplantısında şu tespiti paylaşmıştır: 'Okulumuzda rehberlik çalışmaları yalnızca akran zorbalığı ya da disiplin olayı yaşandıktan sonra devreye giriyor; oysa bizim bağımlılık, şiddet ve zorbalık gibi riskler ortaya çıkmadan önce önleyici çalışmalar yapmamız, öğrencilere yaşam becerileri kazandırmamız ve program dışı kulüp-toplum hizmeti faaliyetlerini de rehberlik yaklaşımıyla bütünleştirmemiz gerekiyor.' Müdürün bu değerlendirmesi Türkiye Yüzyılı Maarif Modeli'ndeki hangi yaklaşımı en doğrudan yansıtmaktadır?",
+      "siklar": {
+        "A": "Yalnızca öğretmen yansıtmaları kapsamında zümre raporlarının idari arşivleme ilkelerini",
+        "B": "İçerik çerçevesindeki dört bilgi kümesinin ders kitaplarına yerleştirilme yöntemini",
+        "C": "Programlı ve program dışı etkinlikleri kapsayan, önleyici ve yaşam becerisi odaklı KGRP anlayışını",
+        "D": "Alan becerilerinin temel eğitim düzeyinde temel becerilere dönüştürülmesine ilişkin öğrenme çıktısı yazım kurallarını",
+        "E": "Öğrenme ortamlarının seçiminde yalnızca artırılmış gerçeklik ve eğitim portallerinin kullanımını"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'e göre okul RPD hizmetleri hem programlı hem program dışı etkinlikler kapsamında yer alır; gelişimsel rehberlik modeli ise bağımlılık, şiddet, zorbalık gibi olası problemleri önlemeyi, var olan problemlerin etkin ve sorumlu birey olarak çözülmesine yardımcı olmayı ve yaşam becerilerini kazandırmayı amaçlar. Müdürün tepkisel yaklaşımdan önleyici-gelişimsel KGRP anlayışına geçiş çağrısı bunu doğrudan karşılar.",
+      "ilgili_kavramlar": ["gelişimsel rehberlik modeli", "KGRP", "önleyici rehberlik", "yaşam becerileri"]
+    },
+    {
+      "id": "m4-t9-s09",
+      "kazanim": "Öğretmen yansıtmalarında çoklu paydaş ve veri kaynağı kullanımını senaryoda çözümler.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulda görev yapan sınıf öğretmeni, dönem boyunca yürüttüğü yeni öğretim programının hem kendi uygulamalarındaki hem de program tasarımındaki güçlü ve iyileştirilmesi gereken yönlerini belirlemek istemektedir. Bu amaçla ders günlükleri ve anekdot kayıtları tutmuş, mikro öğretim değerlendirmeleri yapmış, ayrıca okul müdüründen, zümre arkadaşlarından, velilerden ve üniversiteden davet edilen bir eğitim fakültesi akademisyeninden geri bildirim toplamıştır. Öğretmenin bu çalışması için aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Hem öğretmenin kendisinin hem de öğretim programının güçlü ve geliştirilmesi gereken yönlerinin değerlendirilmesini amaçlamıştır.",
+        "B": "Günlükler, anekdot kayıtları ve mikro öğretim değerlendirmeleri gibi modelde önerilen geçerli yansıtma veri kaynaklarını kullanmıştır.",
+        "C": "Okul yöneticileri, öğretmenler, veliler ve akademisyenler gibi etkileşim içinde olunan paydaşların geri bildirimlerinden yararlanmıştır.",
+        "D": "Öğretim sürecini iyileştirmeye ve öğrencilere daha nitelikli öğrenme deneyimleri sunmaya yönelik bir yansıtma yaklaşımı sergilemiştir.",
+        "E": "Akademisyen ve veli geri bildirimlerini sürece katarak öğretmen yansıtmalarının sınıf içi sınırını ihlal etmiştir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de öğretmenlerin yansıtma yaparken okul yöneticileri, öğretmenler, veliler ve akademisyenler gibi paydaşlardan aldıkları geri bildirimleri kullanabilecekleri; anekdot kayıtları, günlükler ve mikro öğretim değerlendirmelerinin geçerli veri kaynakları olduğu açıkça belirtilir. Bu nedenle veli ve akademisyen geri bildirimi almak bir ihlal değil, aksine modelin desteklediği bütüncül bir yansıtma uygulamasıdır.",
+      "ilgili_kavramlar": ["öğretmen yansıtmaları", "paydaş geri bildirimi", "mikro öğretim", "anekdot kayıtları"]
+    },
+    {
+      "id": "m4-t9-s10",
+      "kazanim": "Okul müdürünün KGRP ve öğretmen yansıtmalarını okul geliştirme sürecinde bütünleştirmesini değerlendirir.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü, yıl sonu değerlendirme kurulu için rehberlik servisinden KGRP kapsamında öğrencilerin kazandığı sosyal-duygusal, eğitsel ve mesleki becerilere ilişkin somut, kanıtlanabilir ürün raporlarını; branş zümrelerinden ise ders raporları, şube öğretmenler kurulu raporları ve öz değerlendirme formlarına dayalı yansıtma analizlerini hazırlamalarını istemiştir. Okul müdürünün bu bütüncül yönetim uygulamasının Türkiye Yüzyılı Maarif Modeli açısından temel amacı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yalnızca öğretmenler arasında rekabet oluşturarak düşük performanslı branşları disiplin soruşturmasına tabi tutmak",
+        "B": "KGRP'nin kanıtlanabilir beceri verileriyle yansıtma kaynaklarını birleştirip öğretimi iyileştirmek",
+        "C": "Öğretim programlarındaki içerik çerçevesini tamamen kaldırarak tüm ders saatlerini rehberlik ve program dışı etkinliklere dönüştürmek",
+        "D": "Velilerin ve diğer paydaşların okul değerlendirme süreçlerine katılımını engelleyerek tüm kararları yalnızca idari kayıtlarla almak",
+        "E": "Sadece ders raporları üzerinden öğrencilerin diploma notlarını yeniden hesaplayarak okulun sınav sıralamasını yükseltmek"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de KGRP'nin öğrenme ürünü/çıktısı temelli, somut ve kanıtlanabilir sosyal-duygusal, eğitsel ve mesleki beceriler kazandırdığı; öğretmen yansıtmalarının ise ders raporları, şube öğretmenler kurulu raporları ve öz değerlendirme formları gibi kaynaklarla öğretmen ve öğretimin gelişimini desteklediği belirtilir. Müdürün iki mekanizmayı bütünleştirmesi doğrudan öğretimi iyileştirmeye ve yetkin-erdemli insan yetiştirmeye hizmet eder.",
+      "ilgili_kavramlar": ["KGRP", "kanıtlanabilir beceriler", "öğretmen yansıtmaları", "okul geliştirme"]
+    }
+  ]
+}

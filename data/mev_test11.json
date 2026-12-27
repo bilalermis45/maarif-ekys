@@ -1,0 +1,335 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4688",
+  "modul_adi": "4688 Sayılı Kamu Görevlileri Sendikaları Kanunu",
+  "test_no": 11,
+  "test_adi": "Konu Testi 15 — 4688 Sayılı Kanun (Sendika Kurma, Üyelik Yasakları, Temsilci ve Toplu Sözleşme)",
+  "sorular": [
+    {
+      "id": "mev-t11-s01",
+      "kazanim": "4688 sayılı Kanun'da sendika ve konfederasyon genel kurullarının toplanma sürelerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre sendika veya konfederasyonun ilk genel kurulu tüzel kişilik kazanmasından başlayarak en geç kaç ay içinde, olağan genel kurul toplantıları ise en çok kaç yılda bir yapılır?",
+      "siklar": {
+        "A": "İlk genel kurul 3 ay içinde — Olağan genel kurul en çok 2 yılda bir",
+        "B": "İlk genel kurul 6 ay içinde — Olağan genel kurul en çok 4 yılda bir",
+        "C": "İlk genel kurul 6 ay içinde — Olağan genel kurul en çok 3 yılda bir yapılır",
+        "D": "İlk genel kurul 12 ay içinde — Olağan genel kurul en çok 4 yılda bir yapılır",
+        "E": "İlk genel kurul 4 ay içinde — Olağan genel kurul en çok 5 yılda bir yapılır"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'a göre sendika veya konfederasyonun ilk genel kurulu tüzel kişilik kazanmasından başlayarak 6 ay içinde yapılır; olağan genel kurul toplantıları ise 4 yılı aşmamak üzere tüzüklerde belirtilen sürede gerçekleştirilir. 3 yıllık süre veya 12 aylık ilk genel kurul süresi Kanun'da yer almamaktadır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "İlk Genel Kurul",
+        "Olağan Genel Kurul"
+      ]
+    },
+    {
+      "id": "mev-t11-s02",
+      "kazanim": "4688 sayılı Kanun'da sendika üyesi olamayacaklar ile üye olabilecek kamu görevlilerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre aşağıda belirtilen kamu görevlilerinden hangisi bir kamu görevlileri sendikasına üye olabilir?",
+      "siklar": {
+        "A": "İlçe teşkilatının en üst amiri ilçe millî eğitim müdürü",
+        "B": "Bakanlık merkez teşkilatındaki merkezî denetim elemanı",
+        "C": "Adalet Bakanlığı ceza infaz kurumlarında çalışan görevli",
+        "D": "Devlet üniversitelerinde fakülte dekanı ve enstitü müdürü",
+        "E": "Resmî bir ortaöğretim kurumunda görev yapan okul müdürü"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'da bölge, il ve ilçe teşkilatlarının en üst amirleri (ilçe millî eğitim müdürü), kurumların merkezî denetim elemanları, ceza infaz kurumları çalışanları ile fakülte dekanları ve enstitü müdür yardımcıları sendika üyesi olamayacaklar arasında sayılmıştır. Resmî okul müdürleri ise il veya ilçe teşkilatının en üst amiri olmadığından sendika üyesi olabilirler.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Sendika Üyesi Olamayacaklar",
+        "Okul Müdürü"
+      ]
+    },
+    {
+      "id": "mev-t11-s03",
+      "kazanim": "4688 sayılı Kanun'da Kamu Personeli Danışma Kurulunun toplantı dönemlerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kanun'a göre sosyal diyaloğun geliştirilmesi ve kamu personel mevzuatının değerlendirilmesi amacıyla oluşturulan Kamu Personeli Danışma Kurulu her yıl hangi aylarda toplanır?",
+      "siklar": {
+        "A": "Her yıl mart ve kasım aylarında",
+        "B": "Her yıl ocak ve temmuz aylarında",
+        "C": "Nisan ve ekim aylarında iki kez",
+        "D": "Mayıs ve ağustos aylarında",
+        "E": "Şubat, haziran ve kasım aylarında"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'a göre Kamu Personeli Danışma Kurulu her yıl mart ve kasım aylarında toplanır; Kanun metninde Devlet Personel Başkanlığına atfedilen sekretarya görevi KHK-703 sonrası Çalışma ve Sosyal Güvenlik Bakanlığına devredilmiştir. Mayıs ve ağustos ayları ise bu Kurulun toplantı dönemi değil, yetki tespiti ve toplu sözleşme takviminin aylarıdır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Kamu Personeli Danışma Kurulu",
+        "Mart ve Kasım"
+      ]
+    },
+    {
+      "id": "mev-t11-s04",
+      "kazanim": "4688 sayılı Kanun'da sendika üyeliğinden çıkarma kararını vermeye yetkili organı bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre bir üyenin sendikadan çıkarılmasına karar vermeye yetkili organ aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sendika merkez disiplin ve denetleme kurulu",
+        "B": "Üyenin kayıtlı olduğu şube genel kurulu",
+        "C": "Bağlı bulunduğu konfederasyon yönetim kurulu",
+        "D": "Üyesi bulunduğu sendika merkez genel kurulu",
+        "E": "Sendika merkez yönetimi ve işyeri temsilcisi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'un üyeliğin sona ermesini düzenleyen maddesine göre üyenin sendikadan çıkarılma kararı yalnızca sendika merkez genel kurulunca alınır ve çıkarılana ile işverene yazı ile bildirilir. Merkez disiplin kurulu veya şube genel kurulunun üyelikten çıkarma yetkisi yoktur.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Üyelikten Çıkarılma",
+        "Sendika Merkez Genel Kurulu"
+      ]
+    },
+    {
+      "id": "mev-t11-s05",
+      "kazanim": "4688 sayılı Kanun'da sendika kuruluşu sonrası valilik incelemesi ve kapatma sürecini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kanun'a göre sendika ve konfederasyonların kuruluş belgelerinin incelenmesi ve zorunlu organ bildirimlerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Valilik, kendisine verilen tüzük ve kuruluş belgelerinin birer örneğini on beş iş günü içinde Çalışma ve Sosyal Güvenlik Bakanlığına gönderir.\nII. Tüzükte kanuna aykırılık tespit edilirse valilik eksikliklerin tamamlanması için doğrudan sendikanın kapatılmasına karar verir.\nIII. Genel kurullarca zorunlu organlara seçilen üyelerin bilgileri ve tüzük değişiklikleri otuz gün içinde valiliklere ve Çalışma ve Sosyal Güvenlik Bakanlığına bildirilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'a göre valilik tüzük ve belgelerin birer örneğini 15 iş günü içinde Çalışma ve Sosyal Güvenlik Bakanlığına gönderir; zorunlu organ seçim sonuçları ile tüzük değişiklikleri de 30 gün içinde valiliklere ve Bakanlığa bildirilir. II. öncül yanlıştır çünkü valilik doğrudan kapatma kararı veremez; eksikliklerin 1 ay içinde tamamlanmasını ister, tamamlanmazsa 1 ay içinde iş mahkemesine başvurur ve kapatma kararını ancak mahkeme verebilir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Kuruluş Bildirimi",
+        "Valilik",
+        "İş Mahkemesi"
+      ]
+    },
+    {
+      "id": "mev-t11-s06",
+      "kazanim": "4688 sayılı Kanun'da zorunlu organ üye sayıları ve genel kurul esaslarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kanun'a göre sendika ve konfederasyon organlarının oluşumu ve toplantılarına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Sendika şubesi ve sendika yönetim kurulları en az üç, en çok yedi üyeden; konfederasyon yönetim kurulları ise en az beş, en çok on üyeden oluşur.\nII. Olağanüstü genel kurul, genel kurul üye veya delegelerinin beşte birinin yazılı isteği üzerine en geç altmış gün içinde toplanır.\nIII. Konfederasyon genel kurulları, üye sendikalarca seçilen en çok bin delegeden oluşur.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'da sendika ve şube yönetim kurullarının 3-7 üyeden, konfederasyon yönetim kurullarının ise 5-10 üyeden oluşacağı ve olağanüstü genel kurulun üye/delegelerin 1/5'inin yazılı isteğiyle en geç 60 gün içinde toplanacağı hükme bağlanmıştır. III. öncül yanlıştır çünkü konfederasyon genel kurulları en çok bin değil, en çok beş yüz delegeden oluşur.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Yönetim Kurulu Üye Sayısı",
+        "Olağanüstü Genel Kurul",
+        "500 Delege"
+      ]
+    },
+    {
+      "id": "mev-t11-s07",
+      "kazanim": "4688 sayılı Kanun'da üyelik başvurusu, hizmet kolu değişikliği ve emekliliğin organ görevlerine etkisini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kanun'a göre sendika üyeliğinin kazanılması ve organ görevlerinin devamına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Üyelik başvurusu sendika tarafından en çok otuz gün içinde reddedilmediği takdirde üyelik istemi kabul edilmiş sayılır.\nII. Farklı bir hizmet koluna giren kuruma atananların sendika ve şube organlarındaki görevleri sona erer, ancak varsa konfederasyon organlarındaki görevleri devam eder.\nIII. Emekliye ayrılanların sendika şubesi, sendika veya konfederasyon organlarındaki görevleri seçildikleri dönemin sonuna kadar devam eder.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'a göre 30 gün içinde reddedilmeyen üyelik başvurusu kabul edilmiş sayılır. Ayrıca farklı bir hizmet koluna atananların üyelikleri ile şube/sendika organlarındaki görevleri sona ererken konfederasyon organlarındaki görevleri devam eder; emekliye ayrılanların ise şube, sendika ve konfederasyon organlarındaki görevleri seçildikleri dönemin sonuna kadar sürer. En güçlü çeldirici olan hizmet kolu değişikliğinde tüm organ görevlerinin sona erdiğini düşünmektir; oysa konfederasyon görevleri bu durumdan etkilenmez.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Hizmet Kolu Değişikliği",
+        "Emeklilik",
+        "Konfederasyon Organları"
+      ]
+    },
+    {
+      "id": "mev-t11-s08",
+      "kazanim": "4688 sayılı Kanun'da sendika gelirleri, ödenti sınırları ve gider zorunluluklarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kanun'a göre sendika ve konfederasyonların gelir, gider ve üyelik ödentilerine ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Üyelik ödentisi, 15. derecenin 1. kademesinden aylık alan Devlet memurunun damga vergisine tabi brüt gelirleri toplamının binde dördünden az, otuzda birinden fazla olamaz.\nII. Sendika ve konfederasyonlar, gelirlerinin en az yüzde onunu üyelerinin mesleki bilgi ve tecrübelerini artırmak için kullanmak zorundadır.\nIII. Sendika ve konfederasyonlar dış kaynaklı tüm kuruluşlardan herhangi bir izin almadan serbestçe yardım ve bağış kabul edebilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'a göre üyelik ödentisi 15/1 Devlet memurunun damga vergisine tabi brüt gelirleri toplamının binde 4'ü ile 1/30'u arasında belirlenir ve gelirlerin en az %10'u üyelerin mesleki bilgi ve tecrübelerini artırmak için harcanır. III. öncül yanlıştır çünkü kendilerinin veya Devletin üyesi bulunduğu uluslararası kuruluşlar hariç, dış kaynaklardan Cumhurbaşkanının izni olmadıkça yardım ve bağış kabul edilemez.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Üyelik Ödentisi",
+        "Mesleki Eğitim Harcaması",
+        "Dış Kaynak Bağışı"
+      ]
+    },
+    {
+      "id": "mev-t11-s09",
+      "kazanim": "4688 sayılı Kanun'da toplu sözleşme heyeti ve kapsam kurallarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kanun'un toplu sözleşme hükümlerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Kamu Görevlileri Sendikaları Heyeti, konfederasyon ve hizmet kolu sendika temsilcilerinden oluşan toplam on beş üyeden meydana gelir.\nII. Toplu sözleşme ikramiyesi hariç olmak üzere toplu sözleşme hükümlerinin uygulanmasında sendika üyesi olan ve olmayan kamu görevlileri arasında ayrım yapılamaz.\nIII. Toplu sözleşmenin taraflarca uzlaşılıp imzalanan bölümleri için daha sonra Kamu Görevlileri Hakem Kuruluna başvurulabilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'a göre Kamu Görevlileri Sendikaları Heyeti toplam 15 üyeden oluşur ve toplu sözleşme ikramiyesi dışında sendikalı-sendikasız ayrımı yapılamaz. III. öncül yanlıştır çünkü toplu sözleşmenin imzalanan bölümlerine ilişkin Kamu Görevlileri Hakem Kuruluna başvurulamaz.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Kamu Görevlileri Sendikaları Heyeti",
+        "Toplu Sözleşme İkramiyesi"
+      ]
+    },
+    {
+      "id": "mev-t11-s10",
+      "kazanim": "4688 sayılı Kanun'da Kamu Görevlileri Hakem Kurulunun oluşumu ve çalışma esaslarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kanun'a göre Kamu Görevlileri Hakem Kurulunun çalışma usulü ve kararlarına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Toplam on bir üyeden oluşan Kurul, Başkanın çağrısı üzerine Başkan dâhil en az sekiz üyenin katılımı ile toplanır.\nII. Kurul üyeleri oylamalarda çekimser oy kullanabilir; oyların eşitliği hâlinde konu ertesi gün yeniden oylanır.\nIII. Kurul başvuru tarihinden itibaren beş gün içinde kesin kararını verir ve bu kararlar toplu sözleşme hükmündedir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'a göre 11 üyeli Kamu Görevlileri Hakem Kurulu Başkan dâhil en az 8 üye ile toplanır, başvurudan itibaren 5 gün içinde karar verir ve kararları kesin olup toplu sözleşme hükmündedir. II. öncül yanlıştır çünkü Kurul üyeleri çekimser oy kullanamaz ve oyların eşitliği hâlinde Başkanın bulunduğu taraf çoğunluğu sağlamış sayılır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Kamu Görevlileri Hakem Kurulu",
+        "Toplantı Yeter Sayısı",
+        "Çekimser Oy Yasağı"
+      ]
+    },
+    {
+      "id": "mev-t11-s11",
+      "kazanim": "4688 sayılı Kanun'da sendikadan çekilme ve yeni sendikaya üyelik tarihlerini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulda görev yapan öğretmen Murat Bey, 10 Mayıs tarihinde üyesi olduğu A Sendikasından çekilme bildirimini üç nüsha olarak doldurup imzalayarak okul müdürlüğüne teslim etmiştir. Ardından 18 Mayıs tarihinde B Sendikasına üyelik formunu doldurarak başvurmuştur.\n\n4688 sayılı Kanun'a göre okul yönetiminin işlemi ve Murat Bey'in sendika üyeliği hakkında aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Çekilme 10 Mayıs günü derhal geçerli olur ve Murat Bey 18 Mayıs'ta doğrudan B Sendikasının üyesi sayılır.",
+        "B": "Okul müdürlüğü çekilme bildirimini 30 gün içinde A Sendikasına gönderir; çekilme 15 gün sonra yürürlüğe girer.",
+        "C": "Murat Bey 30 günlük bekleme süresi içinde başka bir sendikaya başvurduğu için her iki sendikaya üyeliği geçersiz sayılır.",
+        "D": "Okul bildirimi 15 gün içinde A Sendikasına yollar; çekilme 30 gün sonra geçerli olur, B üyeliği de o gün kazanılır.",
+        "E": "Çekilme bildirimi yalnızca sendika merkezine verilebilir; okul müdürlüğüne verilen çekilme dilekçesi hukuken geçersizdir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'a göre çekilme bildirimi üç nüsha hâlinde kuruma verilir, kayıt numarası ve tarihli bir sureti derhal üyeye teslim edilir ve kamu işvereni bir örneğini 15 gün içinde sendikaya gönderir. Çekilme kuruma başvuru tarihinden 30 gün sonra geçerli olur; bu süre içinde başka bir sendikaya üye olan kişinin yeni üyeliği de bu 30 günlük sürenin bitim tarihinde kazanılır. B seçeneği 15 ve 30 günlük süreleri ters verdiği için en güçlü çeldiricidir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Üyelikten Çekilme",
+        "30 Günlük Süre",
+        "Yeni Sendika Üyeliği"
+      ]
+    },
+    {
+      "id": "mev-t11-s12",
+      "kazanim": "4688 sayılı Kanun'da il/ilçe temsilcisi izni ile aylıksız izinli yöneticinin göreve dönüş süresini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Sendika şubesi bulunmayan bir ilçede eğitim hizmet kolundaki X Sendikasının 65 üyesi bulunmakta ve ilçe temsilciliği faaliyet göstermektedir. Aynı sendikanın merkez yönetim kurulunda aylıksız izne ayrılmadan görev yapan bir öğretmen ile aylıksız izne ayrılmış ancak yöneticilik görevi yeni sona ermiş başka bir öğretmen bulunmaktadır.\n\n4688 sayılı Kanun'a göre bu üç kamu görevlisinin izin ve göreve dönüş haklarına ilişkin aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "İlçe temsilcisi 100 üyenin altında olduğundan izin alamaz; aylıksız izinden dönen yönetici 15 gün içinde kurumuna başvurmalıdır.",
+        "B": "İlçe temsilcisi haftada 4 saat, aylıksız izne ayrılmayan yönetici haftada 1 gün izinlidir; izinden dönen 30 gün içinde başvurur.",
+        "C": "İlçe temsilcisi haftada 1 tam gün izinli sayılır; aylıksız izne ayrılan yönetici görevi bitince 60 gün içinde kurumuna başvurmalıdır.",
+        "D": "Aylıksız izne ayrılmayan yönetim kurulu üyesi haftada 4 saat izinlidir; aylıksız izinden dönen yönetici 30 gün içinde başvurmazsa aylıktan kesilir.",
+        "E": "İlçe temsilciliğinin izin hakkı yalnızca en az 400 üyeye ulaşan şube yöneticilerine tanındığından temsilciye haftalık izin verilemez."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'a göre şubesi bulunmayan ilçede üye sayısı 50 ve daha fazla olan sendikanın ilçe temsilcisi (ilde 100+) haftada 4 saat, aylıksız izne ayrılmayan yönetim kurulu üyeleri ise haftada 1 gün izinli sayılır. Aylıksız izinli yöneticiler ise görevlerinin son bulmasından itibaren 30 gün içinde yazılı başvururlarsa kurum onları 30 gün içinde atamak zorundadır; başvurmayanlar görevlerinden çekilmiş sayılır. A seçeneği ildeki 100 üye eşiğini ilçe içinmiş gibi gösterdiğinden yanlıştır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "İlçe Temsilcisi İzni",
+        "Yönetim Kurulu İzni",
+        "Aylıksız İzinden Dönüş"
+      ]
+    },
+    {
+      "id": "mev-t11-s13",
+      "kazanim": "4688 sayılı Kanun'da 15 Mayıs yetki tespiti takvimini ve itiraz sürecini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda 15 Mayıs sendika üye sayım süreci başlamıştır. Okul müdürü, mali işlerden sorumlu müdür yardımcısı ve hizmet kolundaki sendika temsilcileri toplantı yaparak sayım tutanağını imzalayacak; ardından tutanaklar ilçe millî eğitim müdürlüğünde ve Bakanlık merkezinde birleştirilerek Çalışma ve Sosyal Güvenlik Bakanlığına gönderilecektir.\n\n4688 sayılı Kanun'a göre bu tespit ve itiraz takvimine ilişkin aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Taşra tutanakları 5 iş gününde merkeze yollanır; sonuçlar haziran ilk haftasında yayımlanır ve 10 gün içinde Danıştaya itiraz edilir.",
+        "B": "Toplantı 15 Mayıs'tan sonra 10 iş günü içinde yapılır; sonuçlar ağustos ilk haftasında Resmî Gazete'de yayımlanarak kesinleşir.",
+        "C": "Taşra tutanakları 2 iş gününde merkeze, mayıs son iş günü Bakanlığa gider; temmuz ilk haftasında yayımlanır, itiraz 5 iş gününde yapılır.",
+        "D": "Üye tespiti yalnızca çift yıllarda mayıs ayında yapılır; yanlışlık iddiasıyla 15 iş günü içinde yetkili bölge idare mahkemesine başvurulur.",
+        "E": "Okul tutanakları doğrudan Çalışma ve Sosyal Güvenlik Bakanlığına gönderilir; itiraz üzerine Ankara İş Mahkemesi 30 gün içinde karar verir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'a göre taşra teşkilatları 15 Mayıs'ı takip eden 2 iş günü içinde tutanakları merkeze gönderir, merkezdeki tek tutanak mayıs ayının son iş gününe kadar Çalışma ve Sosyal Güvenlik Bakanlığına iletilir ve sonuçlar temmuz ayının ilk haftasında Resmî Gazete'de yayımlanır. Yayım tarihinden itibaren 5 iş günü içinde Ankara İş Mahkemesine itiraz edilebilir ve mahkeme 15 gün içinde karar verir. A seçeneği itiraz merciini Danıştay ve süreyi 10 gün olarak verdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "15 Mayıs Üye Tespiti",
+        "Temmuz İlk Hafta",
+        "Ankara İş Mahkemesi"
+      ]
+    },
+    {
+      "id": "mev-t11-s14",
+      "kazanim": "4688 sayılı Kanun'da toplu sözleşme uzlaşmazlığı ve kısmi imza durumunu senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Son rakamı tek olan bir yılın ağustos ayında başlayan toplu sözleşme görüşmelerinde; eğitim, öğretim ve bilim hizmet koluna ilişkin bölüm taraflarca imzalanmış, ancak kamu görevlilerinin geneline yönelik mali haklar bölümünde uzlaşma sağlanamadığı gibi toplantı tutanağı da imzalanamamıştır.\n\n4688 sayılı Kanun'a göre bu aşamada izlenecek hukuki usul aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Uzlaşmazlık tespit tutanağı tutulur; 3 iş gününde yalnız genel bölüm için Hakem Kuruluna gidilir.",
+        "B": "İmzalanan hizmet kolu bölümü de dâhil tüm sözleşme metni 5 iş günü içinde Hakem Kuruluna götürülür.",
+        "C": "Toplantı tutanağı imzalanamadığı için Hakem Kuruluna gidilemez; görüşmeler eylül sonuna uzar.",
+        "D": "Yetkili sendika doğrudan Kamu Personeli Danışma Kuruluna giderek 15 günde bağlayıcı karar ister.",
+        "E": "Görüşmeler uzlaşmazlıkla bittiğinden imzalanan eğitim hizmet kolu bölümü de hükümsüz hâle gelir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'a göre uzlaşmazlık hâlinde toplantı tutanağı imzalanamazsa uzlaşmazlık tespit tutanağı tutulur ve 3 iş günü içinde ilgili bölümü imzalamaya yetkili olanlar yalnızca uzlaşılamayan bölüm için Kamu Görevlileri Hakem Kuruluna başvurabilir. Kanun metninde Devlet Personel Başkanlığına verilen bu görev KHK-703 sonrası Çalışma ve Sosyal Güvenlik Bakanlığına devredilmiştir. B seçeneği imzalanan hizmet kolu bölümünü de Hakem Kuruluna dahil ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Uzlaşmazlık Tespit Tutanağı",
+        "Üç İş Günü",
+        "Hakem Kurulu"
+      ]
+    },
+    {
+      "id": "mev-t11-s15",
+      "kazanim": "4688 sayılı Kanun'da üyelikten çıkarılmaya itiraz ve sendika temsilcisi güvencesini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda görev yapan A öğretmeni, üyesi olduğu sendikanın merkez genel kurulu kararıyla üyelikten çıkarılmış ve kararın bildiriminden itibaren yasal süresi içinde mahkemeye itiraz etmiştir. Aynı okulda işyeri sendika temsilcisi olan B öğretmeninin görev yeri ise ilçe idaresince hiçbir açık sebep gösterilmeden başka bir okula değiştirilmek istenmektedir.\n\n4688 sayılı Kanun'a göre her iki öğretmenin hukuki durumu hakkında aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "A öğretmeninin üyeliği çıkarma kararının tebliğiyle derhal düşer; B öğretmeninin işyeri idarenin genel takdir yetkisiyle sebep belirtilmeden değiştirilebilir.",
+        "B": "A öğretmeni çıkarma kararına 30 gün içinde idare mahkemesinde dava açar; B öğretmeni yalnızca sendika şube başkanıysa işyeri güvencesinden yararlanır.",
+        "C": "A öğretmeni 15 gün içinde Çalışma ve Sosyal Güvenlik Bakanlığına başvurur; B öğretmeninin yer değişikliği için sendika genel kurulunun onayı şarttır.",
+        "D": "A öğretmeninin üyeliği dava süresince askıya alınarak aidatı kesilmez; B öğretmeninin işyeri yalnızca kendi yazılı muvafakati alınarak değiştirilebilir.",
+        "E": "A öğretmeni 15 günde iş mahkemesine itiraz eder ve karar kesinleşene dek üyeliği sürer; B öğretmeninin işyeri açık ve kesin sebep olmadan değiştirilemez."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'a göre sendika merkez genel kurulunun çıkarma kararına karşı üye 15 gün içinde görevli iş mahkemesine itiraz edebilir (mahkeme 2 ayda kesin karar verir) ve karar kesinleşinceye kadar üyelik sürer. Ayrıca kamu işvereni, işyeri sendika temsilcisinin işyerini sebebini açık ve kesin şekilde belirtmedikçe değiştiremez. B seçeneği dava merciini idare mahkemesi, süreyi 30 gün olarak gösterdiğinden en güçlü çeldiricidir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Çıkarma Kararına İtiraz",
+        "Temsilci Güvencesi",
+        "İşyeri Değişikliği"
+      ]
+    }
+  ]
+}

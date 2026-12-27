@@ -1,0 +1,265 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-insan-kaynaklari",
+  "modul_adi": "Eğitimde İnsan Kaynakları Yönetimi",
+  "test_no": 4,
+  "test_adi": "Konu Testi 15 — İnsan Kaynakları Planlama, Motivasyon, Performans ve Çatışma Yönetimi",
+  "sorular": [
+    {
+      "id": "eb-t4-s01",
+      "kazanim": "Çağdaş İnsan Kaynakları Yönetiminin altı temel işlevini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Çağdaş bir örgütte insan kaynakları yönetimi sürecinin sağlıklı işlemesini sağlamak üzere tanımlanan altı ana işlev başlığı arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "İnsan kaynakları planlaması ve işgören seçimi",
+        "B": "Öğretim programının ders ve içerik tasarımı",
+        "C": "İnsan kaynağını geliştirme ve ödüllendirme",
+        "D": "Çalışanların iş güvenliği ve sağlığını koruma",
+        "E": "Endüstriyel ilişkiler ve çalışma barışı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Çağdaş İKY'nin altı ana işlevi; insan kaynakları planlaması, işgören bulma ve seçimi, insan kaynağı geliştirme, değerleme ve ödüllendirme, endüstriyel ilişkiler ile güvenlik ve sağlıktır. Öğretim programlarının ders saati ve içerik tasarımı program geliştirme alanı kapsamında olup İKY'nin altı ana işlevi arasında yer almaz.",
+      "ilgili_kavramlar": ["İKY İşlevleri", "İnsan Kaynakları Planlaması", "Endüstriyel İlişkiler"]
+    },
+    {
+      "id": "eb-t4-s02",
+      "kazanim": "Eğitimde İKY amaçlarından iş hayatının kalitesi kavramını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Eğitimde insan kaynakları yönetiminin amaçları arasında yer alan; 'çalışanların ilgi, ihtiyaç ve beklentileri doğrultusunda iş ortamında değişiklikler yaparak çalışma ortamının daha insani bir niteliğe kavuşturulması' ve öğretmenlerin örgütsel bağlılığının temel belirleyicisi sayılan kavram aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İşgücü uyum yeteneği",
+        "B": "Hukuksal uyum ve barış",
+        "C": "Piyasa rekabet avantajı",
+        "D": "İş hayatının kalitesi",
+        "E": "Ekonomik çıktı verimliliği"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "İş hayatının kalitesi; çalışanların ilgi, ihtiyaç ve beklentilerine göre iş ortamının daha insani bir şekle sokulması olarak tanımlanır ve eğitim örgütlerinde yapılan çalışmalar bu unsurun öğretmenlerin örgütsel bağlılığının önemli bir belirleyicisi olduğunu göstermektedir. Hukuksal uyum çalışan haklarının yasal güvencesine, verimlilik ise öğrencilerin önceden belirlenen amaçlara ulaşma düzeyine odaklanır.",
+      "ilgili_kavramlar": ["İKY Amaçları", "İş Hayatının Kalitesi", "Örgütsel Bağlılık"]
+    },
+    {
+      "id": "eb-t4-s03",
+      "kazanim": "Kariyer ilkesi kapsamındaki pozisyon (kadro) ve rütbe sistemlerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "İnsan kaynakları yönetiminin kariyer ilkesi kapsamında; bireyin belirli bir göreve uydurulmasını esas alan ve adayın atanacağı görevin gerektirdiği tüm nitelikleri hizmete girmeden önce kazanmış olmasını şart koşan, işe yönelik kariyer sistemi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Pozisyon (kadro) sistemi",
+        "B": "Kişisel rütbe sistemi",
+        "C": "Siyasal tarafsızlık ilkesi",
+        "D": "Genel meslek alanı sistemi",
+        "E": "İstihdam güvencesi sistemi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Kariyer ilkesinde işe yönelik sistem olan Pozisyon (kadro) sisteminde temel amaç bireyin belirli bir göreve uydurulmasıdır ve aday, atanacağı görevin gerektirdiği tüm nitelikleri hizmete girmeden önce kazanmış olmalıdır. Rütbe sistemi ise kişiye yönelik olup bireyin özel bir tek görev yerine genel bir meslek alanı için işe alınmasına dayanır.",
+      "ilgili_kavramlar": ["Kariyer İlkesi", "Pozisyon (Kadro) Sistemi", "Rütbe Sistemi"]
+    },
+    {
+      "id": "eb-t4-s04",
+      "kazanim": "Çağdaş İKY yaklaşımlarından yetenek yönetimi yaklaşımını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Örgütlerin nitelikli ve yüksek potansiyelli çalışanları kuruma çekme, geliştirme ve elde tutma stratejilerine odaklanarak organizasyonun gelecekteki liderlerini yetiştirmeyi hedefleyen çağdaş insan kaynakları yönetimi yaklaşımı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Geleneksel personel yaklaşımı",
+        "B": "İşveren ilişkileri yaklaşımı",
+        "C": "Klasik bordro kaydı yaklaşımı",
+        "D": "Performans yönetimi yaklaşımı",
+        "E": "Yetenek yönetimi yaklaşımı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Yetenek yönetimi yaklaşımı; organizasyonların yetenekli çalışanları çekme, geliştirme ve elde tutma stratejilerini kapsar ve kurumun gelecekteki liderleri ile nitelikli çalışanlarını yetiştirmeyi amaçlar. Performans yönetimi yaklaşımı ise çalışanların mevcut performansını sürekli ölçme, değerlendirme ve iyileştirmeye odaklandığı için yetenek yönetiminden ayrılır.",
+      "ilgili_kavramlar": ["Çağdaş İKY Yaklaşımları", "Yetenek Yönetimi", "Lider Yetiştirme"]
+    },
+    {
+      "id": "eb-t4-s05",
+      "kazanim": "Eğitimde İKY'nin verimlilik, hukuksal uyum ve rekabet avantajı amaçlarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitimde insan kaynakları yönetiminin temel amaçlarına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Eğitimde verimlilik, önceden belirlenen veya saptanan eğitimsel amaçlara öğrencilerin ne ölçüde ulaştığının bir göstergesidir.\nII. Yasal düzenlemelerin eğitim çalışanlarının haklarını koruyucu nitelikte olmaması, çalışanların sürekli yargıda hak arayışına girmesine ve çalışma barışının bozulmasına yol açabilir.\nIII. Yeni-kamu yönetimi yaklaşımı kamu eğitim kurumlarında rekabetçi felsefeyi dışlayarak geleneksel personel yönetimi modelinin korunmasını savunur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Eğitimde verimlilik öğrencilerin hedeflenen amaçlara ulaşma düzeyini ifade eder; hukuksal uyumun bozulması ise adli ve idari yargı süreçlerini artırarak çalışma barışını zedeler. III. öncül yanlıştır çünkü yeni-kamu yönetimi anlayışı özel sektördeki rekabet anlayışını kamu kurumlarına uyarlamış ve geleneksel personel yönetiminin yerini çağdaş insan kaynakları yönetimine bırakmasına yol açmıştır.",
+      "ilgili_kavramlar": ["Eğitimde Verimlilik", "Hukuksal Uyum", "Yeni-Kamu Yönetimi"]
+    },
+    {
+      "id": "eb-t4-s06",
+      "kazanim": "Kariyer sistemlerini ve 657 sayılı DMK'daki kariyer tanımını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitimde insan kaynakları yönetiminin kariyer ilkesi hakkında aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Kişiye yönelik kariyer modeli olan rütbe sisteminde kişi belirli ve özel bir tek görev için değil, belli bir meslek ya da uğraş alanı için işe alınır.\nII. 657 sayılı Devlet Memurları Kanunu'nun 3. maddesi kariyeri; memurlara yaptıkları hizmetler için gerekli bilgilere ve yetişme şartlarına uygun şekilde sınıfları içinde en yüksek derecelere kadar ilerleme imkânı sağlamak olarak tanımlar.\nIII. Eğitim hizmeti sınıfında öğretmenlere yönelik kariyer basamakları yalnızca aday öğretmen ve uzman öğretmen olmak üzere iki kademeden oluşur.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Rütbe sisteminde görevden çok görevi üstlenecek kişi ağırlık kazanır ve kişi genel bir meslek alanı için istihdam edilir; DMK'nın 3. maddesi de memurlara sınıfları içinde en yüksek derecelere ilerleme olanağı tanır. III. öncül yanlıştır çünkü kaynaklarda eğitim hizmeti sınıfında görev yapan öğretmenlere yönelik kariyer basamaklarının öğretmen, uzman öğretmen ve başöğretmen şeklinde üç basamaklı olduğu belirtilmektedir.",
+      "ilgili_kavramlar": ["Kariyer İlkesi", "Rütbe Sistemi", "DMK 3. Madde", "Öğretmenlik Kariyer Basamakları"]
+    },
+    {
+      "id": "eb-t4-s07",
+      "kazanim": "Eşitlik, güvence ve tarafsızlık ilkelerinin kamu İKY'deki yansımalarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "İnsan kaynakları yönetiminin dayandığı temel ilkelere ilişkin aşağıdaki değerlendirmelerden hangileri doğrudur?\n\nI. İstihdam güvencesi ilkesi çalışanın ağır bir kusur işlemedikçe işini kaybetmemesini öngörmekle birlikte, yetersiz memurun çıkarılamamasından doğabilecek verimsizlik sakıncalarına karşı önlem alınmasını da gerektirir.\nII. Tarafsızlık ilkesi, kamu yönetiminde siyasal amaçlı atamaların önlenmesini ve kamu görevlilerinin siyasal davranış ile eylemleri üzerine kısıtlamalar getirilmesini kapsar.\nIII. Eşitlik ilkesi kamu yönetiminde işe almada ve eşit işe eşit ücret temelinde kendini gösterirken, özel kesimde akit güvencesiyle eşit işlem yapma borcu biçiminde ortaya çıkar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Güvence ilkesi memuru tehlikelere karşı korurken aşırı korumanın yaratacağı verimsizlik ve duyarsızlık riskine karşı dengeleyici önlemleri de içerir; tarafsızlık siyasal atamaları önler ve siyasal eylemlere sınır koyar; eşitlik ise kamu kesiminde eşit işe eşit ücret, özel kesimde işverenin eşit işlem borcu olarak tezahür eder. Bu nedenle üç öncülün tamamı doğrudur.",
+      "ilgili_kavramlar": ["Güvence İlkesi", "Tarafsızlık İlkesi", "Eşitlik İlkesi"]
+    },
+    {
+      "id": "eb-t4-s08",
+      "kazanim": "İKY yaklaşımlarının odak alanlarını birbirinden ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "İnsan kaynakları yönetimi yaklaşımlarıyla ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. İşveren İlişkileri Yaklaşımı, işverenlerin işçi sendikaları ve çalışanlarla ilişkilerini yönetmeye ve toplu sözleşme süreçlerine odaklanır.\nII. İK İş Ortağı Yaklaşımı, İK profesyonellerinin örgütün stratejik hedeflerini desteklemek ve iş süreçlerini geliştirmek için iş liderleriyle iş birliği yapmasını öngörür.\nIII. Geleneksel İK Yaklaşımı, bordro ve personel kayıtlarını tamamen terk ederek yalnızca çalışanların performansını sürekli ölçme ve iyileştirme süreçlerini yürütür.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "İşveren İlişkileri Yaklaşımı sendika ve toplu sözleşme süreçlerine, İK İş Ortağı Yaklaşımı ise İK birimlerinin iş liderleriyle stratejik iş birliği kurmasına odaklanır. III. öncül yanlıştır çünkü geleneksel yaklaşım tam tersine işe alım, maaş hesaplamaları ve personel kaydı gibi temel personel işlerini öncelikli gören klasik modeldir; sürekli ölçme ve iyileştirme ise Performans Yönetimi Yaklaşımı'nın odağıdır.",
+      "ilgili_kavramlar": ["İşveren İlişkileri Yaklaşımı", "İK İş Ortağı Yaklaşımı", "Geleneksel İK Yaklaşımı"]
+    },
+    {
+      "id": "eb-t4-s09",
+      "kazanim": "İş başı eğitim yöntemlerinin temel esaslarını ve farklarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Personel yetiştirmede kullanılan iş başı eğitim yöntemlerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Gözetimci nezaretinde eğitim, düşük maliyetli olması ve kolay uygulanabilmesi nedeniyle en eski ve en yaygın kullanılan yöntemlerden biridir.\nII. Coaching (yönlendirme) eğitimi, personelin başarı düzeyinin amirlerince sistemli biçimde gözlemlenerek özel görev verme, soru sorma, eleştiri ve öğüt verme yoluyla değerlendirilmesine dayanır.\nIII. İş başı eğitim yöntemlerinin ortak özelliği, eğitilecek personelin görevinden ve kurumundan tamamen uzaklaştırılarak dış merkezlerde kursa alınmasıdır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Gözetimci nezaretinde eğitim yeni veya iş değiştiren personelin deneyimli bir çalışanın yanına verilmesi esasına dayanan en eski ve ekonomik yöntemdir; coaching ise amirin çalışanı sistemli gözlem ve yönlendirmelerle geliştirmesidir. III. öncül yanlıştır çünkü iş başı eğitim yöntemlerinin temel esası çalışanı kuruluştan ve işinden uzaklaştırmadan, bir yandan işini yaparken diğer yandan eğitmektir.",
+      "ilgili_kavramlar": ["İş Başı Eğitim", "Gözetimci Nezaretinde Eğitim", "Coaching (Yönlendirme)"]
+    },
+    {
+      "id": "eb-t4-s10",
+      "kazanim": "Oryantasyon eğitiminin amacını ve oryantasyon tekniklerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Oryantasyon eğitimleri ve bu eğitimlerde kullanılan tekniklere ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Oryantasyon eğitimi, kuruma yeni katılan ya da birim değiştiren personelin en kısa zaman diliminde işe uyum sağlamasını ve gerekli temel bilgi-becerileri edinmesini amaçlar.\nII. İşletme oyunları yöntemi, bir sorunun benzetimi yoluyla katılımcıların kuruluşu etkileyecek kararlar karşısında tepki geliştirmesini isteyen zorlayıcı bir öğrenme ortamı oluşturur.\nIII. Örnek olay yöntemi, katılımcılara tartışma ve çözüm arama fırsatı tanımadan programlanmış bir konunun eğiticiden dinleyicilere tek yönlü aktarılması esasına dayanır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Oryantasyon eğitimi yeni veya birim değiştiren çalışanın en kısa sürede kuruma uyumunu hedefler; işletme oyunları ise bir sorunun benzetimini yaparak katılımcıların stratejik karar alma becerilerini test eder. III. öncül yanlıştır çünkü konunun geniş dinleyici grubuna tek yönlü aktarılması 'anlatım yöntemi'nin özelliğidir; örnek olay yöntemi ise gerçek bir problemin tartışma ortamında bütün ayrıntılarıyla incelenmesine dayanır.",
+      "ilgili_kavramlar": ["Oryantasyon Eğitimi", "İşletme Oyunları", "Örnek Olay Yöntemi", "Anlatım Yöntemi"]
+    },
+    {
+      "id": "eb-t4-s11",
+      "kazanim": "Örgüt kültürünün çalışan psikolojisi ve iş doyumu üzerindeki etkisini senaryoda teşhis etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda son üç yıldır alınan kararlar öğretmenler kurulunda tartışılmadan doğrudan idare tarafından tebliğ edilmekte, farklı öneri getiren öğretmenler eleştirilmekte ve denetim süreçleri katı bir baskı ortamında yürütülmektedir. Yapılan bir iklim araştırmasında bu okuldaki öğretmenlerde belirgin biçimde kaygı, güvensizlik, düşük iş doyumu ve mesleki tükenmişlik belirtilerinin arttığı tespit edilmiştir.\n\nBu okulda ortaya çıkan olumsuz psikolojik tablo, eğitimde İKY bağlamında aşağıdakilerden hangisinin doğrudan bir sonucudur?",
+      "siklar": {
+        "A": "Kapalı ve otoriter kültürünün",
+        "B": "Dış işgücü piyasası rekabetinin",
+        "C": "Sendikal toplu sözleşme sürecinin",
+        "D": "Kişiye yönelik rütbe sisteminin",
+        "E": "Demokratik ve katılımcı kültürün"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Kaynaklara göre demokratik örgüt kültüründe çalışanlar karar mekanizmalarına aktif katılır ve daha fazla sorumluluk üstlenirken; kapalı ve otoriter kültürün egemen olduğu örgütlerde çalışanlar arasında kaygı, güvensizlik, düşük iş doyumu ve mesleki tükenmişlik gibi olumsuz psikolojik yansımalar görülür. Dış işgücü rekabeti ise örgüt içi yönetim ikliminden değil dış çevresel etmenlerden kaynaklanır.",
+      "ilgili_kavramlar": ["Örgüt Kültürü", "Kapalı ve Otoriter Kültür", "Mesleki Tükenmişlik"]
+    },
+    {
+      "id": "eb-t4-s12",
+      "kazanim": "İş değiştirme (rotasyon) eğitim yöntemini diğer iş başı yöntemlerinden senaryoda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe millî eğitim müdürlüğü, yeni görevlendirilen şube müdürü ve müdür yardımcılarının kurumun bütün işleyişini bütünsel olarak kavramaları için bir yıllık gelişim planı hazırlamıştır. Bu plana göre katılımcılar üçer aylık dönemler hâlinde sırasıyla insan kaynakları, destek hizmetleri, ölçme-değerlendirme ve strateji geliştirme birimlerinde aktif olarak çalışmaktadır.\n\nBu ilçe millî eğitim müdürlüğünün uyguladığı iş başı eğitim yöntemi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Gözetimci nezaretinde eğitim",
+        "B": "Monitör (kılavuz) eğitimi",
+        "C": "İş değiştirme (rotasyon)",
+        "D": "In basket (gelen kutusu)",
+        "E": "Hizmet öncesi mesleki staj"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "İş değiştirme (rotasyon) eğitimi; kurumların çeşitli birimlerinde önceden belirlenmiş bir programa göre personelin günlerini, haftalarını, aylarını veya yılını farklı birimlerde çalışarak geçirmesi esasına dayanır. Staj daha çok ileride yapılacak göreve hazırlık ve uyum için uygulanırken, in basket yöntemi hayali bir kurumda ayrılan yöneticinin birikmiş işlerini çözmeye yönelik bir oryantasyon tekniğidir.",
+      "ilgili_kavramlar": ["İş Değiştirme (Rotasyon)", "İş Başı Eğitim", "Yönetici Geliştirme"]
+    },
+    {
+      "id": "eb-t4-s13",
+      "kazanim": "İKY'nin eşitlik ve tarafsızlık ilkelerinin ihlalini okul yönetimi senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede ders dışı egzersiz, kurs görevlendirmeleri ve başarı belgesi teklifleri hazırlanırken okul müdürü; nesnel ölçütleri ve mesleki performansı dikkate almak yerine kendiyle aynı siyasal görüşü paylaşan belirli bir zümredeki öğretmenlere öncelik tanımış, diğer öğretmenlerin başvurularını gerekçesiz olarak geri çevirmiştir. Bu uygulama okulda adalet duygusunu ciddi biçimde zedelemiştir.\n\nOkul müdürü bu tutumuyla insan kaynakları yönetiminin aşağıdaki ilke çiftlerinden hangisini öncelikle ihlal etmiştir?",
+      "siklar": {
+        "A": "İstihdam güvencesi ve kadro ilkelerini",
+        "B": "İş kalitesi ve endüstriyel ilişkileri",
+        "C": "Uyum yeteneği ve rekabet ilkelerini",
+        "D": "Süreklilik ve donatım ilkelerini",
+        "E": "Eşitlik ve tarafsızlık ilkelerini"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Eşitlik ilkesi dil, ırk, cinsiyet, siyasal düşünce, inanç veya zümre ayrımı gözetilmeksizin hiçbir kişiye ya da gruba ayrıcalık tanınmamasını ve adalet duygusunun korunmasını gerektirir; tarafsızlık ilkesi ise yöneticilerin çalışanlara karşı yansız davranmasını ve siyasal amaçlı kayırmalardan kaçınmasını zorunlu kılar. İstihdam güvencesi ise ağır kusur olmadıkça işin kaybedilmemesine ilişkin bir ilkedir.",
+      "ilgili_kavramlar": ["Eşitlik İlkesi", "Tarafsızlık İlkesi", "Örgütsel Adalet"]
+    },
+    {
+      "id": "eb-t4-s14",
+      "kazanim": "Oryantasyon tekniklerinden rol oynama yöntemini uygulama senaryosunda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yeni atanan okul yöneticilerine yönelik uyum eğitiminde, katılımcıların gerçek iş yaşamı koşullarına alışmaları, başkalarıyla sağlıklı iletişim kurmayı ve iş birliğini geliştirmeleri hedeflenmektedir. Bu amaçla eğitmen, yöneticilerden birinin öfkeli bir veliyi, diğerinin ise okul müdürünü canlandırarak disiplin kuruluna sevk edilen bir öğrencinin durumunu çözmeye çalıştığı bir uygulama yaptırmıştır.\n\nEğitmenin bu uyum programında kullandığı oryantasyon tekniği aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Klasik anlatım yöntemi",
+        "B": "Rol oynama yöntemi",
+        "C": "In basket yöntemi",
+        "D": "Monitör teknik eğitimi",
+        "E": "Birim rotasyonu yöntemi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Rol oynama yöntemi; insanları gerçek iş yaşamı koşullarına alıştıran, başkalarıyla etkili iletişim kurmayı ve iş birliğini öğreten, problemlere yaşayarak çözüm aramaya yönelten bir oryantasyon eğitim tekniğidir. Örnek olay ve işletme oyunlarından farklı olarak katılımcıların doğrudan bir karakteri ve iş rolünü canlandırmasına dayanır.",
+      "ilgili_kavramlar": ["Oryantasyon Teknikleri", "Rol Oynama Yöntemi", "İletişim ve İş Birliği"]
+    },
+    {
+      "id": "eb-t4-s15",
+      "kazanim": "Çağdaş İKY yaklaşımlarından çeşitlilik ve dahil etme yaklaşımını senaryoda teşhis etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Çok kültürlü bir bölgede görev yapan okul müdürü, okul içi komisyonları ve proje ekiplerini oluştururken yalnızca benzer deneyim ve yaklaşıma sahip öğretmenleri seçmek yerine; farklı branş, yaş, kıdem, beceri ve bakış açılarına sahip çalışanların bir arada görev almasını özellikle teşvik etmekte ve işe uyum süreçlerinde farklı yeteneklerden yararlanmayı kurumsal bir politika hâline getirmektedir.\n\nBu okul müdürünün benimsediği çağdaş insan kaynakları yaklaşımı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Geleneksel personel modeli",
+        "B": "İşveren ilişkileri yaklaşımı",
+        "C": "Bilimsel verimlilik yaklaşımı",
+        "D": "Çeşitlilik ve dahil etme",
+        "E": "Performans ölçme yaklaşımı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Çeşitlilik ve dahil etme yaklaşımı; organizasyonların çeşitli yetenekleri çekme, işe alım ve görevlendirme süreçlerinde çeşitliliği destekleme ve işgücünün farklı perspektifleri ile yeteneklerinden yararlanmasını teşvik etme pratiğine odaklanır. Performans yönetimi yaklaşımı ise çalışanların performansını sürekli ölçme ve iyileştirme ekseninde işlediğinden bu senaryodan ayrılır.",
+      "ilgili_kavramlar": ["Çağdaş İKY Yaklaşımları", "Çeşitlilik ve Dahil Etme", "Okul Yönetimi"]
+    }
+  ]
+}

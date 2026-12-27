@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-657",
+  "modul_adi": "657 Sayılı Devlet Memurları Kanunu",
+  "test_no": 12,
+  "test_adi": "657 DMK — Test 12 (Zamanaşımı, Savunma Hakkı, İtiraz, Silinme ve Görevden Uzaklaştırma m.127–145)",
+  "sorular": [
+    {
+      "id": "mev-657-t12-s01",
+      "kazanim": "Disiplin cezalarında soruşturmaya başlama ve ceza verme zamanaşımı sürelerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 127'nci maddesine göre uyarma, kınama, aylıktan kesme ve kademe ilerlemesinin durdurulması cezalarında fiilin öğrenildiği tarihten itibaren soruşturmaya başlama zamanaşımı ile fiilin işlendiği tarihten itibaren kesin ceza verme zamanaşımı süreleri aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Bir ay içinde soruşturma; iki yıl içinde ceza",
+        "B": "Altı ay içinde soruşturma; iki yıl içinde ceza",
+        "C": "On beş gün içinde soruşturma; bir yıl içinde ceza",
+        "D": "Bir ay içinde soruşturma; beş yıl içinde ceza",
+        "E": "Üç ay içinde soruşturma; iki yıl içinde kesin ceza"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 127'nci maddesine göre fiil ve hâllerin işlendiğinin öğrenildiği tarihten itibaren uyarma, kınama, aylıktan kesme ve kademe ilerlemesinin durdurulması cezalarında bir ay, memurluktan çıkarma cezasında ise altı ay içinde disiplin soruşturmasına/kovuşturmasına başlanmazsa; her hâlde fiilin işlendiği tarihten itibaren nihayet iki yıl içinde ceza verilmezse ceza verme yetkisi zamanaşımına uğrar. En güçlü çeldirici olan B şıkkındaki altı aylık süre yalnızca memurluktan çıkarma için geçerlidir.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Madde 127",
+        "Soruşturma Zamanaşımı",
+        "Ceza Verme Zamanaşımı"
+      ]
+    },
+    {
+      "id": "mev-657-t12-s02",
+      "kazanim": "Disiplin cezalarının özlük dosyasından silinme sürelerini (m.133) bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 133'üncü maddesine göre memurun atamaya yetkili amire başvurarak disiplin cezalarının özlük dosyasından silinmesini isteyebileceği bekleme süreleri aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Uyarma ve kınamada üç yıl, diğer cezalarda yedi yıl sonra",
+        "B": "Uyarmada üç yıl, kınamada beş yıl, aylıktan kesmede sekiz yıl sonra",
+        "C": "Uyarma ve kınamada iki yıl, aylıktan kesme ve kademe durdurmada beş yıl sonra",
+        "D": "Bütün disiplin cezalarında cezanın kesinleşmesinden itibaren sekiz yıl sonra",
+        "E": "Uyarma ve kınamada beş yıl, aylıktan kesme ve kademe durdurmada on yıl"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 133'üncü maddesine göre Devlet memurluğundan çıkarma cezasından başka bir disiplin cezasına çarptırılmış olan memur, uyarma ve kınama cezalarının uygulanmasından beş sene, aylıktan kesme ve kademe ilerlemesinin durdurulması cezalarının uygulanmasından on sene sonra atamaya yetkili amire başvurarak cezanın özlük dosyasından silinmesini isteyebilir. En güçlü çeldirici olan D şıkkındaki sekiz yıllık süre 64'üncü maddedeki ilave kademe ilerlemesi süresiyle karıştırılmaktadır.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Madde 133",
+        "Özlük Dosyasından Silinme",
+        "Beş ve On Yıl"
+      ]
+    },
+    {
+      "id": "mev-657-t12-s03",
+      "kazanim": "Görevden uzaklaştırılan memura ödenen aylık oranını (m.141) bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 141'inci maddesine göre görevden uzaklaştırılan veya herhangi bir suçtan tutuklanan ya da gözaltına alınan Devlet memurlarına bu süre içinde aylıklarının ne kadarı ödenir?",
+      "siklar": {
+        "A": "Aylıklarının yarısı ödenir ve sosyal yardımları tamamen kesilir",
+        "B": "Aylıklarının üçte ikisi ödenir ve sosyal haklardan yararlanırlar",
+        "C": "Aylıklarının üçte biri ödenir ve sosyal yardımları aynen ödenir",
+        "D": "Aylıklarının dörtte üçü ödenir ve kademe ilerlemesi devam eder",
+        "E": "Görevden uzaklaştırma süresince memura hiçbir aylık ödemesi yapılmaz"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 141'inci maddesi uyarınca görevden uzaklaştırılan ve görevi ile ilgili olsun veya olmasın herhangi bir suçtan tutuklanan veya gözaltına alınan memurlara bu süre içinde aylıklarının üçte ikisi (2/3) ödenir ve bu memurlar Kanun'un öngördüğü sosyal hak ve yardımlardan faydalanmaya devam ederler. En güçlü çeldirici olan C şıkkı kesilen oran olan 1/3 ile ödenen oran olan 2/3'ü tersine çevirmiştir.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Madde 141",
+        "Görevden Uzaklaştırma",
+        "Üçte İki Aylık"
+      ]
+    },
+    {
+      "id": "mev-657-t12-s04",
+      "kazanim": "Savunma hakkı, asgari savunma süresi ve itiraz mercilerini (m.130, 135) analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 130 ve 135'inci maddelerinde düzenlenen savunma ve itiraz haklarına ilişkin olarak:\nI. Devlet memuru hakkında savunması alınmadan hiçbir disiplin cezası verilemez; savunma için verilecek süre yedi günden az olamaz.\nII. Disiplin amirlerince verilen uyarma, kınama ve aylıktan kesme cezalarına karşı disiplin kuruluna, kademe ilerlemesinin durdurulması cezasına karşı yüksek disiplin kuruluna itiraz edilebilir.\nIII. Disiplin cezalarına itiraz süresi kararın tebliğinden itibaren on beş gündür ve itiraz mercileri altmış gün içinde karar verir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 130 ve 135'inci maddelerine göre savunması alınmadan memura disiplin cezası verilemez ve savunma süresi 7 günden az olamaz; uyarma, kınama ve aylıktan kesme cezalarına disiplin kuruluna, kademe durdurma cezasına ise yüksek disiplin kuruluna itiraz edilir. III. öncül yanlıştır; çünkü itiraz süresi on beş gün değil tebliğden itibaren yedi gündür ve itiraz mercileri altmış gün değil otuz gün içinde karar vermek zorundadır.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Savunma Hakkı",
+        "Disiplin İtirazı",
+        "Yedi ve Otuz Gün"
+      ]
+    },
+    {
+      "id": "mev-657-t12-s05",
+      "kazanim": "Görevden uzaklaştırma tedbirinin niteliği, yetkilileri ve soruşturmaya başlama süresini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 137, 138 ve 139'uncu maddelerine göre görevden uzaklaştırmayla ilgili aşağıdakilerden hangileri doğrudur?\n\nI. Görevden uzaklaştırma bir disiplin cezası olmayıp kamu hizmetlerinin gerektirdiği hâllerde alınan ihtiyati bir tedbirdir.\nII. Atamaya yetkili amirler, bakanlık ve genel müdürlük müfettişleri, illerde valiler ve ilçelerde kaymakamlar görevden uzaklaştırmaya yetkilidir.\nIII. Görevden uzaklaştırılan Devlet memuru hakkında uzaklaştırmayı izleyen on iş günü içinde soruşturmaya başlanması şarttır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 137'nci maddesine göre görevden uzaklaştırma bir ceza değil ihtiyati bir tedbirdir; 138'inci maddeye göre atamaya yetkili amirler, bakanlık ve genel müdürlük müfettişleri, valiler ve kaymakamlar bu tedbire yetkilidir; 139'uncu maddeye göre de uzaklaştırmayı izleyen 10 iş günü içinde soruşturmaya başlanması zorunludur. En güçlü çeldirici olan B şıkkı üçüncü öncüldeki 10 iş günlük emredici süreyi dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "İhtiyati Tedbir",
+        "On İş Günü",
+        "Yetkili Makamlar"
+      ]
+    },
+    {
+      "id": "mev-657-t12-s06",
+      "kazanim": "Görevden uzaklaştırmada disiplin ve ceza kovuşturması süre farklarını (m.145) çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 145'inci maddesine göre görevden uzaklaştırma tedbirinin devam süresine ilişkin olarak:\nI. Görevden uzaklaştırma bir disiplin kovuşturması icabından olduğu takdirde en çok üç ay devam edebilir.\nII. Disiplin kovuşturması kaynaklı üç aylık süre sonunda hakkında bir karar verilmediği takdirde memur görevine başlatılır.\nIII. Bir ceza kovuşturması icabından olduğu takdirde yetkili amir ilgilinin durumunu her iki ayda bir inceleyerek görevine dönüp dönmemesi hakkında karar verir ve ilgiliye yazı ile tebliğ eder.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 145'inci maddesine göre görevden uzaklaştırma bir disiplin kovuşturması icabından ise en çok üç ay devam edebilir ve bu süre sonunda karar verilmezse memur görevine başlatılır; bir ceza kovuşturması icabından ise yetkili amir ilgilinin durumunu her iki ayda bir inceleyerek karar verir ve ilgiliye yazı ile tebliğ eder. En güçlü çeldirici olan B şıkkı ceza kovuşturmasındaki iki aylık periyodik inceleme kuralını dışarıda bırakmaktadır.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Madde 145",
+        "Üç Ay Sınırı",
+        "İki Aylık İnceleme"
+      ]
+    },
+    {
+      "id": "mev-657-t12-s07",
+      "kazanim": "Görevden uzaklaştırmanın kaldırılmasının zorunlu olduğu hâlleri ve mali iadeleri (m.143) değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 143'üncü maddesine göre görevden uzaklaştırılan memurun göreve tekrar başlatılmasına ilişkin aşağıdakilerden hangileri **yanlıştır**?\n\nI. Haklarında memurluktan çıkarmadan başka bir disiplin cezası verilen memurlar da görevlerine başlatılsa bile kesilen üçte bir aylıkları hiçbir durumda geri ödenmez.\nII. Soruşturma veya yargılama sonunda yargılamanın men'ine veya beraatine karar verilen memurlar hakkında görevden uzaklaştırma tedbiri kaldırılır.\nIII. Göreve tekrar başlatılanların görevden uzakta geçirdikleri süreler derecelerindeki kademe ilerlemesinde değerlendirilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve II",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 143'üncü maddesine göre soruşturma veya yargılama sonunda haklarında memurluktan çıkarmadan başka bir disiplin cezası verilenler, yargılamanın men'ine veya beraatine karar verilenler ya da hükümden evvel haklarındaki kovuşturma genel af ile kaldırılanlar hakkında görevden uzaklaştırma tedbiri kaldırılır; kesilmiş olan üçte bir aylıkları kendilerine ödenir ve görevden uzakta geçirdikleri süreler kademe ilerlemesinde değerlendirilir. Dolayısıyla I. öncül yanlıştır.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Madde 143",
+        "Kesilen Aylık İadesi",
+        "Göreve Başlatma"
+      ]
+    },
+    {
+      "id": "mev-657-t12-s08",
+      "kazanim": "Kademe ilerlemesinin durdurulması cezasının özlük dosyasından silinmesi usulünü senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "On yıl önce kademe ilerlemesinin durdurulması cezası alan ve bu süre boyunca tutum ve davranışlarıyla disiplin amirlerinin olumlu kanaatini kazanan bir okul müdürü, cezasının özlük dosyasından silinmesi için atamaya yetkili amire yazılı başvuruda bulunmuştur. 657 sayılı Devlet Memurları Kanunu'nun 133'üncü maddesine göre atamaya yetkili amirin bu talebi karara bağlamadan önce yerine getirmesi gereken zorunlu usul şartı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kademe durdurma cezası hiçbir süre sonunda özlük dosyasından silinemez",
+        "B": "Disiplin kurulunun mütalaasını aldıktan sonra silme işlemini yapabilir",
+        "C": "Yüksek Disiplin Kurulunun bağlayıcı onay kararını alması zorunludur",
+        "D": "On yıllık süre dolduğu için herhangi bir görüş almadan resen silebilir",
+        "E": "Sadece il millî eğitim müdürünün sözlü uygun görüşünü alması yeterlidir"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 133'üncü maddesine göre aylıktan kesme ve kademe ilerlemesinin durdurulması cezaları uygulanmasından on sene sonra atamaya yetkili amire başvurularak özlük dosyasından silinebilir; ancak kademe ilerlemesinin durdurulması cezasının özlük dosyasından çıkarılmasında disiplin kurulunun mütalaası alındıktan sonra işlem yapılması zorunludur. En güçlü çeldirici olan D şıkkı bu özel mütalaa şartını atladığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Madde 133",
+        "Disiplin Kurulu Mütalaası",
+        "Özlük Dosyasından Silinme"
+      ]
+    },
+    {
+      "id": "mev-657-t12-s09",
+      "kazanim": "Disiplin cezasının itiraz üzerine kaldırılması veya hafifletilmesi ve idari yargı yolunu senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Disiplin amiri tarafından kendisine aylıktan kesme cezası verilen bir öğretmen, tebliğden sonraki 5'inci günde yetkili disiplin kuruluna itiraz etmiştir. Kurul, 20 gün içinde itirazı haklı bularak kabul etmiştir. 657 sayılı Devlet Memurları Kanunu'nun 135'inci maddesine göre itirazın kabulü üzerine disiplin amirinin yetkisi ile memurun yargı hakkı aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Disiplin amiri cezayı artırabilir; memur yalnızca yüksek kurula başvurabilir",
+        "B": "Kurul cezayı doğrudan uyarmaya çevirir; idari yargı yolu tamamen kapalıdır",
+        "C": "Disiplin amiri eski cezasında ısrar edebilir; memur dava açma hakkını yitirir",
+        "D": "Amir cezayı hafifletir veya kaldırır; tüm cezalara idari yargı açıktır",
+        "E": "Aylıktan kesme cezasına itiraz edilemez; yalnızca idare mahkemesine gidilir"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 135'inci maddesine göre disiplin amirince verilen aylıktan kesme cezasına tebliğden itibaren 7 gün içinde disiplin kuruluna itiraz edilebilir ve kurul 30 gün içinde karar verir. İtirazın kabulü hâlinde disiplin amirleri kararı gözden geçirerek verilen cezayı hafifletebilir veya tamamen kaldırabilirler; ayrıca uyarma ve kınama dâhil bütün disiplin cezalarına karşı idari yargı yoluna başvurulabilir. En güçlü çeldirici olan B şıkkı kurulun doğrudan başka ceza tayin edemeyeceğini ve yargı yolunun açıklığını göz ardı etmektedir.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Madde 135",
+        "İtirazın Kabulü",
+        "İdari Yargı Yolu"
+      ]
+    },
+    {
+      "id": "mev-657-t12-s10",
+      "kazanim": "Görevden uzaklaştırma sonrasında on iş gününde soruşturmaya başlamayan amirin sorumluluğunu uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir kurumda atamaya yetkili amir, kişisel anlaşmazlık yaşadığı bir şef hakkında somut bir delil olmaksızın görevden uzaklaştırma kararı almış ve uzaklaştırmayı izleyen 20 iş günü geçmesine rağmen herhangi bir disiplin soruşturması başlatmamıştır. 657 sayılı Devlet Memurları Kanunu'nun 139'uncu maddesine göre bu amirin durumu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Amirin takdir yetkisi mutlak olduğu için hiçbir sorumluluğu doğmaz",
+        "B": "Amir yalnızca yazılı uyarma cezası alır; mali ve cezai sorumluluğu yoktur",
+        "C": "Amir hukuki, mali ve cezai sorumluluğa tabidir; süre on iş günüdür",
+        "D": "Soruşturmaya başlama süresi bir ay olduğu için amirin işlemi geçerlidir",
+        "E": "Amir sadece görevden alınır; memurun uğradığı zararlar Hazinece karşılanır"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 139'uncu maddesi uyarınca görevden uzaklaştırılan Devlet memurları hakkında görevden uzaklaştırmayı izleyen on iş günü içinde soruşturmaya başlanması şarttır. Memuru görevden uzaklaştırdıktan sonra memur hakkında derhal soruşturmaya başlamayan, keyfî olarak veya garaz veya kini dolayısıyla bu tasarrufu yaptığı soruşturma sonunda anlaşılan amirler hukuki, mali ve cezai sorumluluğa tabidirler. En güçlü çeldirici olan D şıkkı 10 iş günlük süreyi 127'nci maddedeki bir aylık soruşturma zamanaşımıyla karıştırmaktadır.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Madde 139",
+        "Amirin Sorumluluğu",
+        "Keyfî Uzaklaştırma"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-4",
+  "modul_adi": "Öğrenme-Öğretme Yaşantıları",
+  "test_no": 4,
+  "test_adi": "Öğrenme Sürecinin 5 Temel İlkesi ve 5 Temel Öğrenme Yaklaşımı",
+  "sorular": [
+    {
+      "id": "m4-t4-s01",
+      "kazanim": "Öğrenme sürecinin 5 temel ilkesini ayırt eder.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Aşağıdakilerden hangisi Türkiye Yüzyılı Maarif Modeli'nde belirtilen öğrenme sürecinin beş temel ilkesinden biri **değildir**?",
+      "siklar": {
+        "A": "Öğrencinin aktif katılımını sağlayacak öğrenci merkezli etkinliklerin temel alınması",
+        "B": "Farklı öğrenci ihtiyaçlarını karşılayabilecek esnek ve zenginleştirilmiş öğrenme yaşantılarına dayanması",
+        "C": "Derin öğrenmeyi sağlamak amacıyla anlamlı öğrenme bağlamları içinde gerçekleşmesi",
+        "D": "Öğrencilerin yalnızca standart çoktan seçmeli testlerde hız kazanması için tek tip tekrarlara dayanması",
+        "E": "Bilgi, beceri, eğilim ve değerleri birlikte kullanarak bütüncül gelişime odaklanması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de öğrenme sürecinin beş temel ilkesi; öğrenci merkezli aktif katılım, esnek ve zenginleştirilmiş yaşantılar, anlamlı öğrenme bağlamları, araştırma-sorgulamayı merkeze alma ve bilgi-beceri-eğilim-değerlerle bütüncül gelişime odaklanma olarak sıralanır. Tek tip tekrarlara ve yalnızca test hızına odaklanmak modelin bütüncül ve esnek anlayışıyla çelişir.",
+      "ilgili_kavramlar": ["öğrenme sürecinin temel ilkeleri", "derin öğrenme", "bütüncül gelişim"]
+    },
+    {
+      "id": "m4-t4-s02",
+      "kazanim": "Modelde dayanak kabul edilen beş temel öğrenme yaklaşımını tanır.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde öğrenme süreçlerine yansıtılmak üzere dayanak olarak kabul edilen beş temel öğrenme yaklaşımı aşağıdaki seçeneklerin hangisinde eksiksiz ve doğru verilmiştir?",
+      "siklar": {
+        "A": "Yaşantı temelli, proje temelli, bağlam temelli, sorgulamaya dayalı ve iş birlikli öğrenme",
+        "B": "Tam öğrenme, programlı öğretim, sunuş yoluyla öğrenme, ezbere dayalı öğrenme ve mikro öğretim",
+        "C": "Yaşantı temelli, davranışçı koşullanma, düz anlatım, ödev temelli ve bireysel yarışmacı öğrenme",
+        "D": "Proje temelli, uzaktan asenkron öğrenme, yalnızca laboratuvar temelli, oyunlaştırma ve ters yüz öğrenme",
+        "E": "Bağlam temelli, sorgulamaya dayalı, standart test odaklı, kademeli tekrar ve öğretici merkezli öğrenme"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de programın uygulanmasında temel alınan beş öğrenme yaklaşımı; yaşantı temelli, proje temelli, bağlam temelli, sorgulamaya dayalı ve iş birlikli öğrenme olarak belirlenmiştir. Sunuş yoluyla öğrenme, programlı öğretim veya bireysel yarışmacı öğrenme modelin dayanak kabul ettiği bu beş yaklaşım arasında yer almaz.",
+      "ilgili_kavramlar": ["temel öğrenme yaklaşımları", "yaşantı temelli", "bağlam temelli", "sorgulamaya dayalı"]
+    },
+    {
+      "id": "m4-t4-s03",
+      "kazanim": "Sorgulamaya dayalı öğrenmenin 'yaşayan sınıflar' özelliğini bilir.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde 'Bu yaklaşımın uygulandığı sınıflar, yaşayan sınıflardır; öğrenciler sınıf içinde dolaşır, birbiriyle tartışır, materyaller oluşturur, araştırır ve sunum yaparlar.' biçiminde betimlenen öğrenme yaklaşımı hangisidir?",
+      "siklar": {
+        "A": "Yaşantı temelli öğrenme yaklaşımı",
+        "B": "Sorgulamaya dayalı öğrenme",
+        "C": "Bağlam temelli öğrenme yaklaşımı",
+        "D": "İş birlikli öğrenme yaklaşımı",
+        "E": "Proje temelli öğrenme yaklaşımı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de sorgulamaya dayalı öğrenmenin uygulandığı sınıflar 'yaşayan sınıflar' olarak tanımlanır; süreç bir soruyla başlar, bilimsel yöntem izlenir ve öğrenciler sınıf içinde dolaşarak tartışır, materyal oluşturur, araştırır ve sunum yapar. Yaşantı temelli öğrenme ise deneyimlerin döngüsel olarak kavramsallaştırılması ve dönüştürülmesine odaklanır.",
+      "ilgili_kavramlar": ["sorgulamaya dayalı öğrenme", "yaşayan sınıflar", "bilimsel yöntem"]
+    },
+    {
+      "id": "m4-t4-s04",
+      "kazanim": "Eğilimlerin öğrenme yaşantılarındaki rolünü analiz eder.",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde eğilimlerin öğrenme yaşantılarındaki işlevine ilişkin,\nI. Becerilerin öğrenilmesini kolaylaştırıcı, öğrenilen becerinin niteliğini zenginleştirici ve değerleri besleyici bir role sahiptir.\nII. Kişinin yalnızca zihinsel gelişimini değil, aynı zamanda ahlaki gelişimini de etkilemektedir.\nIII. Değerlerin yaşantıda görünür ve etkili hâle gelmesi için gerekli olan temeli oluşturmaktadır.\nIV. Becerilerden ve değerlerden bağımsız olarak yalnızca program dışı spor faaliyetlerinde ölçülür.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "II ve IV",
+        "C": "I, II ve III",
+        "D": "I, III ve IV",
+        "E": "II, III ve IV"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'e göre eğilimler becerilerin öğrenilmesini kolaylaştırır, niteliğini zenginleştirir, değerleri besler; zihinsel gelişim yanında ahlaki gelişimi de etkiler ve değerlerin yaşantıda görünür hâle gelmesi için temel oluşturur. Eğilimler ile beceriler ve değerler arasında tamamlayıcı ve bütünleyici bir ilişki bulunduğundan IV. yargı yanlıştır.",
+      "ilgili_kavramlar": ["eğilimler", "değerler", "beceriler", "öğrenme ekosistemi"]
+    },
+    {
+      "id": "m4-t4-s05",
+      "kazanim": "Temel öğrenme yaklaşımlarının ortak özelliklerini ve kullanım esnekliğini değerlendirir.",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde seçilen beş temel öğrenme yaklaşımının ortak özellikleri ve uygulanma ilkeleriyle ilgili aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Seçilen yaklaşımların her biri öğrenci özerkliğini vurgulamakta ve öğretmen rolünü rehber olarak tanımlamaktadır.",
+        "B": "Öğrenci merkezli bir bakış açısıyla bilgi, beceri, eğilim ve değerler ekseninde anlamlı öğrenmelere ulaşılmasını desteklemektedir.",
+        "C": "Benzer anlayışı paylaşan, birbirini destekleyen ve güçlendiren yaklaşımlar olarak farklı disiplinler ve ağırlıklarda ele alınabilirler.",
+        "D": "Dersin niteliğine ve öğrenme çevresinin özelliğine göre bu beş yaklaşımdan başka farklı öğrenme yaklaşımları da kullanılabilir.",
+        "E": "Her derste ve her ünitede beş yaklaşımın da aynı ağırlıkla ve değiştirilemez katı bir sırayla uygulanması zorunlu tutulmuştur."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de bu yaklaşımların öğrenci özerkliğini vurguladığı, öğretmeni rehber konumlandırdığı, farklı disiplinler ve ağırlıklarda ele alınabileceği ve dersin niteliğine göre başka yaklaşımların da kullanılabileceği belirtilir. Dolayısıyla tüm derslerde aynı ağırlıkla ve katı bir sırayla uygulanma zorunluluğu bulunmamaktadır.",
+      "ilgili_kavramlar": ["öğrenci özerkliği", "rehber öğretmen", "yaklaşım esnekliği"]
+    },
+    {
+      "id": "m4-t4-s06",
+      "kazanim": "Yaşantı temelli öğrenme ile bağlam temelli öğrenme arasındaki farkları çözümler.",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki yaşantı temelli öğrenme ve bağlam temelli öğrenme yaklaşımları karşılaştırıldığında aşağıdaki yargılardan hangisi doğrudur?",
+      "siklar": {
+        "A": "Yaşantı temelli öğrenme deneyimlerin döngüsel dönüştürülmesine; bağlam temelli öğrenme ise senaryo ya da örnek olayı arayüz olarak kullanmaya dayanır.",
+        "B": "Yaşantı temelli öğrenme yalnızca sınıf dışı açık alanlarda uygulanabilirken; bağlam temelli öğrenme sadece çevrim içi sanal sınıflarda yürütülebilen kuramsal bir yaklaşımdır.",
+        "C": "Bağlam temelli öğrenmede öğrenci mutlaka sabit bir başlangıç adımından başlamak zorundayken; yaşantı temelli öğrenmede gerçek yaşam deneyimleriyle hiçbir bağlantı kurulmaz.",
+        "D": "Yaşantı temelli öğrenme yalnızca fiziksel becerileri geliştirmeye odaklanırken; bağlam temelli öğrenme sadece disiplin içi kavram ezberini güçlendirmeyi amaçlar.",
+        "E": "Her iki yaklaşım da öğretmen merkezli bilgi aktarımını esas aldığından öğrenci deneyimlerinin ve ilgi alanlarının sürece dâhil edilmesini sınırlandırır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'e göre yaşantı temelli öğrenme, döngüsel bir süreç içinde deneyimlerin kavramsallaştırılması ve dönüştürülmesine dayanır ve öğrenci kendisine uygun aşamadan başlayabilir; bağlam temelli öğrenme ise öğrencilerin ilgi ve deneyimleriyle ilişkili bir senaryo ya da örnek olayı bilgiyi yapılandırmak için arayüz olarak kullanır. İki yaklaşımın belirli mekânlara hapsedilmesi veya öğretmen merkezli görülmesi metne aykırıdır.",
+      "ilgili_kavramlar": ["yaşantı temelli öğrenme", "bağlam temelli öğrenme", "döngüsel süreç", "senaryo arayüzü"]
+    },
+    {
+      "id": "m4-t4-s07",
+      "kazanim": "Proje temelli öğrenme ve iş birlikli öğrenmenin temel karakteristiklerini analiz eder.",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki proje temelli öğrenme ve iş birlikli öğrenme yaklaşımlarıyla ilgili,\nI. Proje temelli öğrenmede öğrenciler farklı disiplinlerde öğrendikleri ön bilgileri sentezleyerek bilimsel araştırma basamaklarıyla bir ürün oluştururlar.\nII. Proje temelli öğrenme yalnızca grup çalışmasıyla yürütülür; öğrencilerin kişisel olarak proje konusu belirlemesi uygun görülmez.\nIII. İş birlikli öğrenmede öğrenciler kendileri ve birbirlerinin öğrenmesini en üst düzeye çıkarmak amacıyla küçük takımlar içinde ortak bir amaç doğrultusunda çalışırlar.\nIV. İş birlikli öğrenmenin pek çok tekniği olması ve öğrencilere üstlenebilecekleri farklı roller sunması öğrenme sürecine esneklik kazandırır.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "II ve IV",
+        "C": "I, II ve III",
+        "D": "I, III ve IV",
+        "E": "I, II, III ve IV"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'e göre proje temelli öğrenmede öğrenciler farklı disiplinlerdeki ön bilgileri sentezleyerek bilimsel araştırma basamaklarıyla ürün oluşturur; iş birlikli öğrenmede küçük takımlar hâlinde ortak amaç doğrultusunda çalışılır ve farklı teknikler-roller sürece esneklik kazandırır (I, III, IV doğru). Proje temelli öğrenmede öğrencilerin kişisel olarak ya da gruplar içinde çalışabileceği belirtildiği için II. yargı yanlıştır.",
+      "ilgili_kavramlar": ["proje temelli öğrenme", "iş birlikli öğrenme", "öğrenme ürünü", "takım çalışması"]
+    },
+    {
+      "id": "m4-t4-s08",
+      "kazanim": "Sınıf içi senaryoda bağlam temelli öğrenme yaklaşımını ayırt eder.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen bilimleri öğretmeni, 'Enerji Dönüşümleri' konusunu işlerken derse doğrudan formüllerle başlamak yerine öğrencilerin yaşadıkları mahallede sık yaşanan elektrik kesintileri ve yenilenebilir enerji faturaları üzerine kurgulanmış gerçekçi bir örnek olay metni sunar. Öğrenciler bu örnek olayı bir arayüz olarak kullanarak enerji tasarrufu üzerine düşünür, tartışır, farklı disiplinlerden verileri ilişkilendirir, sonuç çıkarır ve ulaştıkları sonuçları değerlendirir. Bu derste temel alınan öğrenme yaklaşımı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğrencilerin bilimsel araştırma basamaklarıyla dönem sonunda somut bir maket sergilediği proje temelli öğrenme",
+        "B": "Gerçek yaşam durumlarını içeren senaryo ya da örnek olayı arayüz kullanan bağlam temelli öğrenme",
+        "C": "Öğrencilerin yalnızca öğretmen tarafından hazırlanan çalışma yapraklarındaki boşlukları bireysel olarak doldurduğu programlı öğrenme",
+        "D": "Öğrencilerin küçük takımlar içinde sabit görev dağılımlarıyla birbirlerinin sınav puanlarını yükseltmeye çalıştığı iş birlikli öğrenme",
+        "E": "Ders öncesi fiziksel ortamın düzenlenip öğrencilerin ön bilgilerinin yoklandığı ön değerlendirme yaklaşımı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Senaryoda öğretmen, öğrencilerin ilgi ve deneyimleriyle ilişkili gerçek yaşam durumunu içeren bir örnek olayı bilgiyi yapılandırmak için arayüz olarak kullanmış, öğrencilerin bu bağlam içinde düşünüp tartışarak ve disiplinler arası ilişkiler kurarak sonuca ulaşmasını sağlamıştır; bu yapı Ortak Metin'deki bağlam temelli öğrenmeyi birebir karşılar. Proje temelli öğrenmede bilimsel araştırma basamaklarıyla bir ürün oluşturma odağı baskındır.",
+      "ilgili_kavramlar": ["bağlam temelli öğrenme", "örnek olay", "gerçek yaşam durumları"]
+    },
+    {
+      "id": "m4-t4-s09",
+      "kazanim": "Yaşantı temelli öğrenme ve sorgulamaya dayalı öğrenme farkını uygulama örneğinde çözer.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir biyoloji öğretmeni, dersin başında öğrencilere 'Aynı bitki türü neden okul bahçesinin güney cephesinde farklı, kuzey cephesinde farklı hızda gelişiyor?' temel sorusunu yöneltir. Öğrenciler bu sorudan hareketle kendi alt sorularını oluşturur, bilimsel yöntemin adımlarını izleyerek gözlem ve ölçümler yapar, sınıf içinde dolaşarak bulgularını arkadaşlarıyla tartışır, veri tabloları hazırlar ve ulaştıkları sonuçları sınıfa sunarlar. Öğretmenin bu derste merkeze aldığı yaklaşım aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğrencilerin mevcut bilgilerini metaforlarla geçmiş konulara bağladığı köprü kurma yaklaşımı",
+        "B": "Öğrencilerin yalnızca okul dışındaki gönüllülük faaliyetlerine yönlendirildiği sosyal sorumluluk yaklaşımı",
+        "C": "Bir temel soruyla başlayan, bilimsel yöntemi izleyen ve yaşayan sınıflar oluşturan sorgulamaya dayalı öğrenme",
+        "D": "Öğrencilerin belirli bir sanat veya spor alanında hayat boyu kariyer planlaması yaptığı hayat boyu öğrenme",
+        "E": "Öğrencilerin yalnızca ders kitabındaki hazır tanımları sınıflandırma tablolarına aktardığı bilgi kataloğu yaklaşımı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de sorgulamaya dayalı öğrenme; bilginin sunulmasına değil bir soruyla başlayıp yeni sorular sorarak bilimsel yöntemle öğrenciler tarafından oluşturulmasına ve öğrencilerin sınıf içinde dolaşıp tartışarak, materyal oluşturarak sunum yaptığı 'yaşayan sınıflar' kurmasına dayanır. Köprü kurma bir öğrenme yaklaşımı değil, öğrenme-öğretme yaşantılarının aşamalarından biridir.",
+      "ilgili_kavramlar": ["sorgulamaya dayalı öğrenme", "bilimsel yöntem", "yaşayan sınıflar"]
+    },
+    {
+      "id": "m4-t4-s10",
+      "kazanim": "Okul yöneticisi gözüyle çoklu kanal, yöntem çeşitliliği ve yaklaşımların bütünleştirilmesini değerlendirir.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, öğretmenler kurulunda öğrenme-öğretme yaşantılarının niteliğini artırmaya yönelik değerlendirme yaparken bazı öğretmenlerin yalnızca öğretim yöntem ve tekniklerini çeşitlendirmekle yetindiklerini; öğrenme ortamlarını, örgütsel düzenleyicileri ve teknoloji destekli materyalleri sürecin dışında tuttuklarını gözlemlemiştir. Okul müdürünün Türkiye Yüzyılı Maarif Modeli uygulama esaslarına göre kurula sunması gereken en doğru öneri aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yalnızca tartışma ve soru-cevap tekniklerinin her derste düzenli uygulanması, çoklu kanal materyallerine olan ihtiyacı tamamen ortadan kaldırır.",
+        "B": "Kavram haritaları, akış diyagramları ve sınıflandırma tabloları yalnızca ölçme değerlendirme sınavlarında kullanılmalı, ders işlenişine dâhil edilmemelidir.",
+        "C": "Dijital öyküleme ve karma öğretim gibi teknoloji temelli yaklaşımlar yalnızca bilişim teknolojileri dersinde uygulanabilir, diğer branşlara uygun değildir.",
+        "D": "Yöntem çeşitliliğiyle yetinmeyip ortam farklılaştırma, örgütsel düzenleyiciler, çoklu kanal materyalleri ve teknoloji destekli yaklaşımlar bütünleştirilmelidir.",
+        "E": "Öğrenme-öğretme süreçlerinde yalnızca yazılı ders kitapları kullanılmalı; drama, eğitsel oyun ve benzetim gibi etkinlikler sadece program dışı kulüp saatlerine bırakılmalıdır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de öğretim yöntem ve tekniklerinin çeşitlendirilmesiyle sınırlı kalmamak, öğrenme ortamlarını farklılaştırmak, örgütsel düzenleyiciler (kavram haritaları, akış diyagramları, sınıflandırma tabloları) ile çoklu kanal materyalleri (video, animasyon, ses kayıtları) ve teknoloji temelli yaklaşımları (dijital öyküleme, karma öğretim) öğrenme ortamının bileşenleri olarak görmek uygulama esasları içinde belirtilir. Bu bileşenleri tek bir derse veya yalnızca sınavlara sınırlamak bütüncül yaklaşımla bağdaşmaz.",
+      "ilgili_kavramlar": ["uygulama esasları", "örgütsel düzenleyiciler", "çoklu kanal materyalleri", "teknoloji temelli yaklaşımlar"]
+    }
+  ]
+}

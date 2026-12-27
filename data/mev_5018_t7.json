@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5018",
+  "modul_adi": "5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+  "test_no": 7,
+  "test_adi": "5018 Sayılı Kanun — Ödenek Kullanımı, Aktarma, Yedek Ödenek, Örtülü Ödenek ve Yüklenmeler (m.20–30)",
+  "sorular": [
+    {
+      "id": "mev-5018-t7-s01",
+      "kazanim": "Yedek ödeneğin oranını, hangi cetvel idarelerine aktarılabileceğini ve yetkili mercii bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 23'üncü maddesine göre yedek ödenek, genel bütçe ödeneklerinin en fazla yüzde kaçına kadar konulabilir ve bu ödenekten aktarma yapmaya kim yetkilidir?",
+      "siklar": {
+        "A": "Yüzde beşine kadar – Hazine ve Maliye Bakanı yetkilidir.",
+        "B": "Yüzde ikisine kadar – Cumhurbaşkanı yetkilidir.",
+        "C": "Yüzde onuna kadar – TBMM Plan ve Bütçe Komisyonu yetkilidir.",
+        "D": "Binde beşine kadar – Cumhurbaşkanı yetkilidir.",
+        "E": "Yüzde birine kadar – Strateji ve Bütçe Başkanı yetkilidir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'un 23'üncü maddesine göre (I) sayılı cetvelde yer alan idareler ile (II) sayılı cetvelde yer alan idarelerden merkezî yönetim bütçe kanununda gösterilecek olanların bütçelerine aktarılmak üzere genel bütçe ödeneklerinin yüzde ikisine kadar yedek ödenek konulabilir ve bu ödenekten aktarma yapmaya Cumhurbaşkanı yetkilidir. En güçlü çeldirici olan D şıkkındaki binde beş sınırı ise yedek ödeneğin değil, 24'üncü maddede düzenlenen örtülü ödeneğin üst sınırıdır.",
+      "ilgili_kavramlar": [
+        "Yedek Ödenek",
+        "Yüzde İki Oranı",
+        "Cumhurbaşkanı Yetkisi",
+        "I ve II Sayılı Cetvel"
+      ]
+    },
+    {
+      "id": "mev-5018-t7-s02",
+      "kazanim": "Kamu yatırım projelerinin gerçekleşme ve uygulama sonuçlarının bildirim zamanını ve mercilerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 25'inci maddesine göre kamu yatırım projelerinin gerçekleşme ve uygulama sonuçları, ilgili kamu idaresi tarafından izleyen yılın hangi ayının sonuna kadar bir rapor hâlinde Sayıştay Başkanlığına, Cumhurbaşkanlığına ve Hazine ve Maliye Bakanlığına gönderilir?",
+      "siklar": {
+        "A": "İzleyen yılın Ocak ayı sonuna kadar gönderilir",
+        "B": "İzleyen yılın Şubat ayı sonuna kadar gönderilir",
+        "C": "İzleyen yılın Haziran ayı sonuna kadar gönderilir",
+        "D": "İzleyen yılın Mart ayı sonuna kadar gönderilir",
+        "E": "İzleyen yılın Nisan ayı sonuna kadar gönderilir"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'un 25'inci maddesine göre kamu yatırım projelerinin gerçekleşme ve uygulama sonuçları, ilgili kamu idaresi tarafından izleyen yılın Mart ayı sonuna kadar bir rapor hâlinde Sayıştay Başkanlığına, Cumhurbaşkanlığına ve Hazine ve Maliye Bakanlığına gönderilir. En güçlü çeldirici olan C şıkkındaki Haziran ayı sonu ise yatırım projeleri raporunun değil, kesin hesap kanunu teklifinin TBMM'ye sunulma son tarihidir.",
+      "ilgili_kavramlar": [
+        "Kamu Yatırım Projeleri",
+        "Mart Ayı Sonu",
+        "Sayıştay Başkanlığı",
+        "Uygulama Sonuçları Raporu"
+      ]
+    },
+    {
+      "id": "mev-5018-t7-s03",
+      "kazanim": "Ödenek aktarması yapılamayacak tertipleri (aktarma yasaklarını) ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 21'inci maddesine göre aşağıdakilerden hangisinden diğer tertiplere ödenek aktarması **yapılamaz**?",
+      "siklar": {
+        "A": "Personel giderleri tertipleri ile aktarma yapılmış tertiplerden",
+        "B": "Yılı yatırım programına ek cetvellerde değişiklik yapılan proje tertiplerinden",
+        "C": "Yılı bütçe kanununda belirlenen sınır içinde kalan mal ve hizmet alım tertiplerinden",
+        "D": "Kurum içi ödenek aktarması yapılmamış sermaye gideri tertiplerinden",
+        "E": "Yedek ödenekten hiç pay almamış cari transfer tertiplerinden"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'un 21'inci maddesinin son fıkrasına göre personel giderleri tertiplerinden, aktarma yapılmış tertiplerden ve yedek ödenekten aktarma yapılmış tertiplerden diğer tertiplere aktarma yapılamaz. Bu hüküm, personel maaş güvencesini korumayı ve mükerrer aktarmalarla bütçe disiplinini bozmamayı amaçlar. En güçlü çeldirici olan B şıkkında ise yatırım programına ek cetvellerdeki proje değişikliklerinin gerektirdiği tertipler arası aktarmaları yapmaya ilgili idarelerin tamamen yetkili olduğu açıkça düzenlenmiştir.",
+      "ilgili_kavramlar": [
+        "Ödenek Aktarmaları",
+        "Personel Giderleri Tertibi",
+        "Aktarma Yasağı",
+        "Yedek Ödenek"
+      ]
+    },
+    {
+      "id": "mev-5018-t7-s04",
+      "kazanim": "Ödeneklerin kullanılması, kullanılmayan ödeneklerin iptali ve olağanüstü hâl hükümlerini öncüllü yapıda çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 20'nci maddesinde düzenlenen ödeneklerin kullanılması esaslarına göre:\nI. Cari yılda kullanılmayan ödenekler yıl sonunda iptal edilir.\nII. Ait olduğu malî yılda ödenemeyen ve emanet hesabına alınamayan zamanaşımına uğramamış geçen yıllar borçları ile ilama bağlı borçlar, ilgili kamu idaresinin cari yıl bütçesinden ödenir.\nIII. Seferberlik veya savaş ilanı hâllerinde Millî Savunma Bakanlığı, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı ödenekleri birleştirilerek kullanılabilir; yetersiz kalırsa toplam ödenek tutarının yüzde on beşine kadar ek harcama yapılabilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'un 20'nci maddesine göre cari yılda kullanılmayan ödenekler yıl sonunda iptal edilir; ait olduğu malî yılda ödenemeyen ve emanet hesabına alınamayan zamanaşımına uğramamış geçen yıllar borçları ile ilama bağlı borçlar cari yıl bütçesinden ödenir; ayrıca genel veya kısmi seferberlik, savaş ilanı veya zorunlu askeri hazırlıklarda MSB, Jandarma ve Sahil Güvenlik ödenekleri birleştirilebilir ve yetersiz kalması hâlinde toplam ödenek tutarının yüzde on beşine kadar ek harcama yapılabilir. Üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "Ödenek İptali",
+        "İlama Bağlı Borçlar",
+        "Seferberlik Hâli",
+        "Yüzde On Beş Ek Harcama"
+      ]
+    },
+    {
+      "id": "mev-5018-t7-s05",
+      "kazanim": "Örtülü ödeneğin kullanım amaçları, sınırı ve yasaklandığı alanları analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 24'üncü maddesinde düzenlenen örtülü ödenekle ilgili olarak:\nI. Kapalı istihbarat ve kapalı savunma hizmetleri, Devletin millî güvenliği ve yüksek menfaatleri ile Devlet itibarının gerekleri, siyasi, sosyal ve kültürel amaçlar ve olağanüstü hizmetlerle ilgili Hükümet icapları için kullanılır.\nII. Örtülü ödenekler, Cumhurbaşkanının ve ailesinin şahsi harcamaları ile siyasi partilerin idare, propaganda ve seçim ihtiyaçlarında kullanılamaz.\nIII. İlgili yılda bu amaçla tahsis edilen ödenekler toplamı, genel bütçe başlangıç ödenekleri toplamının yüzde ikisini geçemez.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'un 24'üncü maddesine göre örtülü ödenek; kapalı istihbarat ve kapalı savunma hizmetleri, Devletin millî güvenliği ve yüksek menfaatleri ile Devlet itibarının gerekleri, siyasi-sosyal-kültürel amaçlar ve olağanüstü hizmetlerle ilgili Hükümet icapları için Cumhurbaşkanlığı bütçesine konulur ve Cumhurbaşkanının ve ailesinin şahsi harcamaları ile siyasi partilerin idare, propaganda ve seçim ihtiyaçlarında kullanılamaz. III. öncül yanlıştır; çünkü örtülü ödenek üst sınırı genel bütçe başlangıç ödenekleri toplamının yüzde ikisi (yedek ödenek sınırı) değil, binde beşidir.",
+      "ilgili_kavramlar": [
+        "Örtülü Ödenek",
+        "Binde Beş Sınırı",
+        "Kullanım Yasakları",
+        "Cumhurbaşkanlığı Bütçesi"
+      ]
+    },
+    {
+      "id": "mev-5018-t7-s06",
+      "kazanim": "Ödenek aktarmalarında kanun, kurum içi ve Cumhurbaşkanlığı yetki sınırlarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 21 ve 23'üncü maddelerindeki ödenek aktarma ve yedek ödenek ilan esaslarına göre:\nI. Merkezî yönetim kapsamındaki kamu idarelerinin bütçeleri arasındaki ödenek aktarmaları kanunla yapılır.\nII. Merkezî yönetim kapsamındaki kamu idareleri, yılı bütçe kanununda farklı bir oran belirlenmedikçe, aktarma yapılacak tertipteki ödeneğin yüzde beşine kadar kendi bütçeleri içinde ödenek aktarması yapabilirler.\nIII. Malî yıl içinde yedek ödenekten yapılan aktarmaların tür, tutar ve idareler itibarıyla dağılımı, yılın bitimini takip eden on beş gün içinde Cumhurbaşkanlığı tarafından ilan edilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'un 21'inci maddesine göre merkezî yönetim kapsamındaki kamu idarelerinin bütçeleri arasındaki ödenek aktarmaları kanunla yapılır; idareler yılı bütçe kanununda farklı bir oran belirlenmedikçe aktarma yapılacak tertipteki ödeneğin yüzde beşine kadar kendi bütçeleri içinde aktarma yapabilirler. 23'üncü maddeye göre de yedek ödenekten yapılan aktarmaların tür, tutar ve idareler itibarıyla dağılımı yılın bitimini takip eden on beş gün içinde Cumhurbaşkanlığı tarafından ilan edilir. Bu nedenle üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "Bütçeler Arası Aktarma",
+        "Yüzde Beş Sınırı",
+        "Yedek Ödenek İlanı",
+        "On Beş Gün"
+      ]
+    },
+    {
+      "id": "mev-5018-t7-s07",
+      "kazanim": "Yüklenme, ertesi yıla geçen yüklenme ve gelecek yıllara yaygın yüklenme kurallarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 26, 27 ve 28'inci maddelerindeki yüklenme hükümlerine göre:\nI. Bütçede yeterli ödeneği bulunmayan işler için yüklenmeye girişilemez ve yüklenmeye girişilen tutara ait ödenekler saklı tutulur.\nII. Ertesi yıla geçen yüklenmelere, kural olarak bütçelerinde öngörülen ödeneklerin yüzde ellisini, izleyen yılın Haziran ayını ve yüklenme süresi on iki ayı aşmamak üzere ilgili üst yöneticinin onayıyla girişilebilir.\nIII. Gelecek yıllara yaygın yüklenmelerde, kanunda sayılanlar dışında birden fazla yıla yaygın olması zorunlu veya ekonomik olan mal ve hizmet alımlarını üç yılı geçmemek üzere belirlemeye ve bu süreleri beş katına kadar artırmaya Cumhurbaşkanı yetkilidir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "Yalnız I",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'un 26'ncı maddesine göre bütçede yeterli ödeneği bulunmayan işler için yüklenmeye girişilemez ve yüklenmeye girişilen tutara ait ödenekler saklı tutularak başka işlerde kullanılamaz. 27'nci maddeye göre ertesi yıla geçen yüklenmelerde %50, izleyen yıl Haziran ayı ve 12 ay sınırı ile üst yönetici onayı aranır. 28'inci maddeye göre ise diğer mal ve hizmet alımlarında 3 yılı geçmemek üzere belirleme ve süreleri 5 katına kadar artırma yetkisi Cumhurbaşkanına aittir. Üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "Yüklenmeye Girişilmesi",
+        "Ertesi Yıla Geçen Yüklenme",
+        "Gelecek Yıllara Yaygın Yüklenme",
+        "Üst Yönetici Onayı"
+      ]
+    },
+    {
+      "id": "mev-5018-t7-s08",
+      "kazanim": "Millî Eğitim Bakanlığına ertesi yıla geçen yüklenmelerde tanınan yüzde elli istisnasını vaka senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğü, eğitim-öğretim yılının iki takvim yılına yayılması nedeniyle Eylül ayında öğrencilerin taşıma, temizlik ve yemek hizmetleri için ertesi yılın Haziran ayına kadar sürecek on aylık bir sözleşme yapmak istemektedir. Malî hizmetler birimindeki bir görevli, bu hizmet için bütçede öngörülen ödeneğin yüzde ellisinin aşılamayacağını ileri sürerek işleme itiraz etmiştir. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 27'nci maddesine göre bu itiraz nasıl değerlendirilir?",
+      "siklar": {
+        "A": "Yerindedir; ertesi yıla geçen tüm yüklenmelerde yüzde elli sınırı hiçbir istisna olmadan uygulanır.",
+        "B": "Yerindedir; yalnızca Türk Silahlı Kuvvetleri ile emniyet teşkilatı yüzde elli sınırından muaftır.",
+        "C": "Hatalıdır; taşıma, temizlik ve yemek hizmetlerinde yüzde elli sınırı Millî Eğitim Bakanlığında aranmaz.",
+        "D": "Hatalıdır; Millî Eğitim Bakanlığı ertesi yıla geçen yüklenmelerde on iki aylık süreyle de bağlı değildir.",
+        "E": "Yerindedir; yüzde elli sınırının aşılabilmesi için Sayıştay Başkanlığından ön izin alınması şarttır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'un 27'nci maddesinde ertesi yıla geçen yüklenmelerde kural olarak her iş itibarıyla bütçede öngörülen ödeneklerin %50'sinin, izleyen yılın Haziran ayının ve 12 aylık sürenin aşılamayacağı belirtilmiş; ancak süreli yayın alımı, taşıma, koruma ve güvenlik, temizlik ve yemek hizmetlerinde ödeneklerin yüzde ellisinin aşılamayacağı hükmünün Millî Eğitim Bakanlığı için aranmayacağı açıkça istisna olarak düzenlenmiştir. En güçlü çeldirici olan D şıkkı 12 aylık süre sınırının da kaldırıldığını iddia ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Ertesi Yıla Geçen Yüklenme",
+        "Millî Eğitim Bakanlığı İstisnası",
+        "Taşıma Temizlik Yemek Hizmetleri",
+        "Yüzde Elli Sınırı"
+      ]
+    },
+    {
+      "id": "mev-5018-t7-s09",
+      "kazanim": "Bütçeler arası aktarma ve kurum içi aktarma yasaklarını vaka senaryosunda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir bakanlık, yıl ortasında ortaya çıkan acil kırtasiye ihtiyacını karşılamak amacıyla iki ayrı aktarma teklifi hazırlamıştır: (1) Personel giderleri tertibinde yıl sonuna kadar artacağı öngörülen tutardan kırtasiye tertibine aktarma yapılması, (2) Başka bir bakanlığın bütçesindeki kullanılmayan ödeneğin iki bakanın ortak protokolüyle kendi bütçesine aktarılması. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 21'inci maddesine göre bu iki teklif hakkında doğru değerlendirme hangisidir?",
+      "siklar": {
+        "A": "İki teklif de hukuka uygundur; ancak her ikisi için de ilgili üst yöneticinin yazılı onayı gereklidir.",
+        "B": "İkisi de aykırıdır; personel tertibinden aktarma yasaktır, idareler arası aktarma kanunladır.",
+        "C": "Birinci teklif hukuka uygundur; ikinci teklif ise yalnızca Cumhurbaşkanlığı genelgesiyle yapılabilir.",
+        "D": "Birinci teklif mevzuata aykırıdır; ikinci teklif Hazine ve Maliye Bakanının onayıyla gerçekleştirilebilir.",
+        "E": "İki teklif de yalnızca yüzde beş sınırını aşmamak şartıyla bakanlık tarafından doğrudan uygulanabilir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'un 21'inci maddesine göre personel giderleri tertiplerinden diğer tertiplere aktarma yapılması kesin olarak yasaktır; ayrıca merkezî yönetim kapsamındaki kamu idarelerinin bütçeleri arasındaki ödenek aktarmaları yalnızca kanunla yapılabilir, iki bakanın protokolü veya bakanlık onayıyla yapılamaz. En güçlü çeldirici olan D şıkkı idareler arası ödenek aktarmasının Hazine ve Maliye Bakanı onayıyla yapılabileceğini öne sürdüğü için TBMM'nin bütçe hakkına ve m.21'e aykırıdır.",
+      "ilgili_kavramlar": [
+        "Personel Giderleri Tertibi",
+        "İdareler Arası Aktarma",
+        "Kanunla Aktarma",
+        "Bütçe Disiplini"
+      ]
+    },
+    {
+      "id": "mev-5018-t7-s10",
+      "kazanim": "Ödenek üstü harcama yasağı ve yüklenmeye girişilen ödeneğin saklı tutulması kuralını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, onarım işi için tahsis edilen ödeneğin tamamı üzerinden bir yükleniciyle sözleşme imzalamış; ancak yüklenici işe henüz başlamadığı ve ödeme yapılmadığı için aynı ödeneği geçici olarak acil bilgisayar alımında kullanmayı, ilerleyen aylarda ek ödenek gelince onarım bedelini ödemeyi planlamıştır. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 20 ve 26'ncı maddelerine göre bu planlama nasıl değerlendirilir?",
+      "siklar": {
+        "A": "Mevzuata uygundur; fiilen ödeme yapılmadığı sürece ödenek başka acil ihtiyaçlara kaydırılabilir.",
+        "B": "Mevzuata uygundur; ancak yüklenicinin yazılı muvafakatinin alınması zorunlu tutulmaktadır.",
+        "C": "Kısmen uygundur; ödeneğin en fazla yüzde yirmisi geçici olarak başka bir alımda kullanılabilir.",
+        "D": "Mevzuata uygundur; il millî eğitim müdürlüğüne yazılı bilgi verilmesi kaydıyla yıl içinde mahsup edilir.",
+        "E": "Mevzuata aykırıdır; yüklenmeye girişilen ödenek saklı tutulur, başka işte kullanılamaz."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'un 20'nci maddesine göre kamu idareleri bütçelerinde yer alan ödeneklerin üzerinde harcama yapamaz; 26'ncı maddeye göre ise bütçede yeterli ödeneği bulunmayan işler için yüklenmeye girişilemez ve yüklenmeye girişilen tutara ait ödenekler saklı tutulur, başka iş yaptırılması, mal veya hizmet alınması için kullanılamaz. En güçlü çeldirici olan A şıkkı ödeme henüz gerçekleşmediği için ödeneğin serbest olduğunu varsaydığı için Kanun'un 26'ncı maddesine açıkça aykırıdır.",
+      "ilgili_kavramlar": [
+        "Yüklenme",
+        "Ödeneğin Saklı Tutulması",
+        "Ödenek Üstü Harcama Yasağı",
+        "Harcama Yetkilisi"
+      ]
+    }
+  ]
+}

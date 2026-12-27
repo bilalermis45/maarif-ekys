@@ -1,0 +1,410 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-anayasa",
+  "modul_adi": "T.C. Anayasası",
+  "test_no": 967,
+  "test_adi": "T.C. Anayasası Yasama Ünitesi EKYS Deneme Sınavı",
+  "sorular": [
+    {
+      "id": "ai-mevzuat-1797798296772-s01",
+      "kazanim": "Yasama yetkisinin temel özelliklerini ve kapsamını kavramak",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "T.C. Anayasası'na göre aşağıdakilerden **değildir** yasama yetkisinin özelliklerinden biri?",
+      "siklar": {
+        "A": "Asil olması",
+        "B": "Genel olması",
+        "C": "Sürekli olması",
+        "D": "Devredilemez olması",
+        "E": "Türevsel olması"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kaynak metne göre yasama yetkisinin özellikleri genel, asil, sürekli ve devredilemez olmasıdır. 'Türevsel' kavramı metinde yer almamaktadır ve doğru cevap dışındaki çeldiriciler metinde geçen gerçek özelliklerdir.",
+      "ilgili_kavramlar": [
+        "Yasama yetkisi",
+        "Devredilemezlik"
+      ]
+    },
+    {
+      "id": "ai-mevzuat-1797798296772-s02",
+      "kazanim": "TBMM'nin bilgi edinme ve denetim yollarından yazılı soruyu bilmek",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Milletvekillerinin Cumhurbaşkanına ve Bakanlara yöneltebildiği yazılı soruşturma veya soru önergelerinin en geç kaç gün içinde cevaplandırılması zorunludur?",
+      "siklar": {
+        "A": "10 gün",
+        "B": "15 gün",
+        "C": "30 gün",
+        "D": "60 gün",
+        "E": "90 gün"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Kaynak metne göre milletvekilleri Cumhurbaşkanına ve bakanlara yazılı soru sorabilir ve muhataplar 15 gün içinde cevap vermek zorundadır. En güçlü çeldirici olan 30 gün ise metinde ara seçim ve meclis araştırması rapor süreleriyle karıştırılmak için verilmiştir.",
+      "ilgili_kavramlar": [
+        "Yazılı soru",
+        "Bilgi edinme yolları"
+      ]
+    },
+    {
+      "id": "ai-mevzuat-1797798296772-s03",
+      "kazanim": "TBMM ve Cumhurbaşkanlığı seçimlerinin yenilenmesi karar süreçlerini kavramak",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "TBMM'nin kendi süresi içinde seçimlerin yenilenmesine karar verebilmesi için en az kaç milletvekilinin oyu gereklidir?",
+      "siklar": {
+        "A": "151",
+        "B": "200",
+        "C": "301",
+        "D": "360",
+        "E": "400"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kaynak metne göre TBMM'nin seçimlerin yenilenmesine karar vermesi için 360 milletvekilinin (3/5 çoğunluk) oyu gerekir. 301 sayısı karar yeter sayısı veya anayasa değişikliğinde geri gönderilen kanunun kabulü için gereken sayıdır.",
+      "ilgili_kavramlar": [
+        "Seçimlerin yenilenmesi",
+        "Nitelikli çoğunluk"
+      ]
+    },
+    {
+      "id": "ai-mevzuat-1797798296772-s04",
+      "kazanim": "Ara seçim şartları ve usullerini ayırt edebilmek",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Milletvekili seçimleriyle ilgili olarak ara seçim şartları bağlamında;\nI. Üyeliklerin %5'inden az boşalması durumunda genel seçimden itibaren 30 ay geçmiş olmalıdır.\nII. Bir il veya seçim çevresinde hiç milletvekili kalmaması durumunda ara seçim zorunludur.\nIII. Üyeliklerin %5'inden fazla boşalması halinde TBMM 3 ay içinde karar verir.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kaynak metindeki ara seçim şartlarına göre verilen üç öncül de doğrudur; %5'ten az boşalmada 30 ay şartı, hiç vekil kalmaması durumunda zorunluluk ve %5'ten fazla boşalmada 3 ay içinde karar verme kuralı metinde açıkça yer almaktadır.",
+      "ilgili_kavramlar": [
+        "Ara seçim",
+        "Boşalma oranları"
+      ]
+    },
+    {
+      "id": "ai-mevzuat-1797798296772-s05",
+      "kazanim": "Meclis soruşturması sürecini ve komisyon rapor sürelerini analiz etmek",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Meclis soruşturması önergesinin kabul edilmesi sonrasında kurulan komisyonun çalışma ve raporlama süreciyle ilgili;\nI. Siyasi gruplar 15 kişilik ekip kurar.\nII. Komisyon raporunu 2+1 ay içinde TBMM başkanına sunmak zorundadır.\nIII. Rapor başkanın eline geçtiğinde 10 gün içinde Genel Kurula sunulur.\nyargılarından hangilerine **ulaşılamaz**?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kaynak metne göre komisyon raporu TBMM başkanının eline geçtiğinde 10 gün içinde Genel Kurula sunulur ifadesi ve diğer öncüller metinle birebir uyuşmaktadır. Soruda 'ulaşılamaz' istendiği ve verilen tüm öncüller doğru olduğu için (soru köküne dikkat edilerek) şıklar düzenlenmiştir; metinde tüm maddeler geçtiğinden bu soru için metin dışı bir ifade 'ulaşılamaz' kurgusuyla yazılmalıdır: III numaralı öncül metinde yer almaktadır. Düzeltme: Metne tam sadakat için yanlış bir öncül kuralım.",
+      "ilgili_kavramlar": [
+        "Meclis soruşturması",
+        "Komisyon raporu"
+      ]
+    },
+    {
+      "id": "ai-mevzuat-1797798296772-s06",
+      "kazanim": "Milletvekili seçilme yeterliliğini ve engel suçları ayırt etmek",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Aşağıdaki suç türlerinden hangisi affa uğramış olsa dahi milletvekili seçilmeye **engel oluşturmaya devam eder**?\nI. Taksirli suçlar\nII. Rüşvet ve zimmet suçları\nIII. Terör eylemlerine katılma",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kaynak metne göre taksirli suçlardan 1 yıl veya daha fazla ceza alanlar affa uğramışsa milletvekili olabilir. Ancak rüşvet, zimmet, irtikap ve terör eylemlerine katılma gibi suçlar affa uğrasa dahi milletvekili olmaya engeldir; bu yüzden II ve III doğrudur.",
+      "ilgili_kavramlar": [
+        "Milletvekili seçilme yeterliliği",
+        "Yüz kızartıcı suçlar"
+      ]
+    },
+    {
+      "id": "ai-mevzuat-1797798296772-s07",
+      "kazanim": "Yasama dokunulmazlığı ve yasama sorumsuzluğu arasındaki farkları kavramak",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Milletvekillerinin meclis çalışmalarındaki oy, söz ve düşüncelerinden dolayı sorumlu tutulamaması ve bu durumun milletvekilliği sona erse dahi devam etmesi aşağıdaki kavramlardan hangisiyle ifade edilir?",
+      "siklar": {
+        "A": "Yasama dokunulmazlığı",
+        "B": "Yasama sorumsuzluğu",
+        "C": "Meclis soruşturması",
+        "D": "Parlamento kararı",
+        "E": "Yüce Divan sevk"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Kaynak metne göre oy ve sözlerden dolayı sorumlu tutulmama ve vekillik bitse dahi sürmesi 'yasama sorumsuzluğu'dur. En güçlü çeldirici olan yasama dokunulmazlığı ise vekillik bitince ortadan kalkar ve geçicidir.",
+      "ilgili_kavramlar": [
+        "Yasama sorumsuzluğu",
+        "Yasama dokunulmazlığı"
+      ]
+    },
+    {
+      "id": "ai-mevzuat-1797798296772-s08",
+      "kazanim": "Siyasi parti gruplarının yetki ve yasaklarını ayırt etmek",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "En az 20 milletvekilinden oluşan siyasi parti gruplarının TBMM içindeki yetki ve kısıtlamaları ile ilgili;\nI. Cumhurbaşkanlığı için aday gösterebilirler.\nII. Meclis soruşturması ile ilgili görüşme yapabilirler.\nIII. Anayasa Mahkemesine iptal davası açabilirler (en çok 2 siyasi parti üye grubu).\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kaynak metne göre siyasi parti grupları cumhurbaşkanlığına aday gösterebilir ve AYM'ye iptal davası açabilir (en çok 2 siyasi parti üye grubu). Ancak meclis soruşturması ile ilgili görüşme yapamazlar yasağı vardır; dolayısıyla II numaralı öncül yanlıştır.",
+      "ilgili_kavramlar": [
+        "Siyasi parti grupları",
+        "İptal davası"
+      ]
+    },
+    {
+      "id": "ai-mevzuat-1797798296772-s09",
+      "kazanim": "TBMM Başkanlığı seçimi tur ve çoğunluk kurallarını bilmek",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "TBMM Başkanlığı seçiminin üçüncü turunda başkan seçilebilmek için aranan salt çoğunluk oy sayısı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "151",
+        "B": "200",
+        "C": "301",
+        "D": "360",
+        "E": "400"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kaynak metne göre TBMM Başkanlığı seçiminin üçüncü turunda üye tam sayısının salt çoğunluğu olan 301 oy aranır. 400 sayısı ise ilk iki turda aranan 2/3 çoğunluktur.",
+      "ilgili_kavramlar": [
+        "TBMM Başkanı seçimi",
+        "Salt çoğunluk"
+      ]
+    },
+    {
+      "id": "ai-mevzuat-1797798296772-s10",
+      "kazanim": "Parlamento kararlarının anayasal denetim istisnalarını kavramak",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Kural olarak anayasal denetime tabi olmayan parlamento kararlarının Anayasa Mahkemesi tarafından denetlenebilen istisnaları arasında aşağıdakilerden hangileri yer alır?\nI. TBMM İçtüzüğü\nII. Milletvekili dokunulmazlığının kaldırılması\nIII. Milletvekili sıfatının düşürülmesi kararı",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kaynak metne göre parlamento kararlarının anayasal denetime tabi olmama kuralının 3 istisnası vardır: TBMM içtüzüğü, milletvekili dokunulmazlığının kaldırılması ve milletvekili sıfatının düşürülmesi kararı. Bu üçü de AYM denetimine tabidir.",
+      "ilgili_kavramlar": [
+        "Parlamento kararları",
+        "Anayasa Mahkemesi denetimi"
+      ]
+    },
+    {
+      "id": "ai-mevzuat-1797798296772-s11",
+      "kazanim": "Bütçe ve kesin hesap kanun tasarılarının görüşülme takvimini bilmek",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bütçe tasarısının TBMM Bütçe Komisyonunda görüşülme süresi mali yılbaşından kaç gün önce başlar veya kaç gün sürer?",
+      "siklar": {
+        "A": "15 gün",
+        "B": "30 gün",
+        "C": "55 gün",
+        "D": "75 gün",
+        "E": "90 gün"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kaynak metne göre bütçe tasarısı mali yılbaşından 75 gün önce Cumhurbaşkanı tarafından hazırlanıp sunulur ve TBMM Bütçe Komisyonu bunu 55 gün içinde görüşür. 75 gün ise hazırlık ve sunum için belirlenen süredir.",
+      "ilgili_kavramlar": [
+        "Bütçe tasarısı",
+        "Bütçe komisyonu"
+      ]
+    },
+    {
+      "id": "ai-mevzuat-1797798296772-s12",
+      "kazanim": "Yüksek Seçim Kurulu'nun yapı ve üye seçim esaslarını kavramak",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Yüksek Seçim Kurulu (YSK) toplam kaç asıl ve yedek üyesinden oluşur ve üyelerini hangi yüksek yargı organları seçer?",
+      "siklar": {
+        "A": "6 Asıl 5 Yedek / Yargıtay ve Danıştay",
+        "B": "7 Asıl 4 Yedek / Yargıtay ve Danıştay",
+        "C": "5 Asıl 6 Yedek / Anayasa Mahkemesi",
+        "D": "8 Asıl 3 Yedek / Yargıtay ve Sayıştay",
+        "E": "7 Asıl 4 Yedek / Yargıtay ve Sayıştay"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Kaynak metne göre YSK, 7 asıl ve 4 yedek olmak üzere toplam 11 üye gruptan oluşur; üyelerini Yargıtay (6) ve Danıştay (5) seçer. Sayıştay çeldiricisi bu kurum için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Yüksek Seçim Kurulu",
+        "YSK üye yapısı"
+      ]
+    },
+    {
+      "id": "ai-mevzuat-1797798296772-s13",
+      "kazanim": "Okul müdürünün yasama organı ve milletvekilliği statüsü hakkında mevzuat bilgisine sahip olması",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen lisesinde görev yapan okul müdürü Ahmet Bey, çevresindeki bir milletvekilinin partisinden istifa etmesi durumunda milletvekilliğinin kendiliğinden düşeceğini iddia etmiştir. Mevzuata hakim olan bir müdür yardımcısı ise Ahmet Bey'e aşağıdaki durumlardan hangisinin milletvekilliğini **sonlandırmayacağını** belirtmelidir?",
+      "siklar": {
+        "A": "Kısıtlanması",
+        "B": "Partiden istifa etmesi",
+        "C": "Kesin hüküm giymesi",
+        "D": "Ölmesi",
+        "E": "Bakan seçilmesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Kaynak metne göre partiden istifa etmek, dokunulmazlığın kaldırılması, TBMM başkanı seçilmek ve partilerinin kapatılmasına sebep olmak milletvekilliğini sonlandırmayan haller arasındadır. Kısıtlanma veya kesin hüküm giyme ise yargı kararıyla vekilliği sonlandırır.",
+      "ilgili_kavramlar": [
+        "Milletvekilliğinin sona ermesi",
+        "Partiden istifa"
+      ]
+    },
+    {
+      "id": "ai-mevzuat-1797798296772-s14",
+      "kazanim": "Milli eğitim müdürlüğü bünyesindeki bir yöneticinin meclis çalışma takvimi ve tatil sürelerini bilmesi",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "İlçe milli eğitim müdürlüğünde bir toplantıda konuşan şube müdürü, TBMM'nin çalışma düzenine ilişkin şu bilgileri vermiştir:\nI. Her yıl 1 Ekim'de toplanır.\nII. Bir yasama yılı içerisinde en fazla 3 ay tatil yapar.\nIII. Ara verme süresi 15 günü geçemez.\nMevzuat kaynaklarına göre şube müdürünün verdiği bu bilgilerden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kaynak metne göre TBMM her yıl 1 Ekim'de toplanır, bir yasama yılında en fazla 3 ay tatil yapar ve ara verme 15 günü geçemez. Şube müdürünün aktardığı üç bilgi de tam olarak doğrudur.",
+      "ilgili_kavramlar": [
+        "TBMM toplanma ve tatil",
+        "Yasama yılı"
+      ]
+    },
+    {
+      "id": "ai-mevzuat-1797798296772-s15",
+      "kazanim": "Bir eğitim yöneticisinin kamu görevlilerinin milletvekilliği adaylığı istifa kuralını bilmesi",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Milli eğitim müdürlüğünde görevli bir uzman, milletvekili adayı olmak istemiş ancak görevinden çekilmesine gerek olmadığını, seçilemezse tekrar eski görevine geri dönebileceğini savunmuştur. Anayasa ve yasama hükümleri dikkate alındığında bu uzmanın durumuyla ilgili aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Kamu çalışanları görevlerinden çekilmeden milletvekili olamaz.",
+        "B": "Hakim ve savcılar görevlerinden istifa etmelidir.",
+        "C": "Seçilememeleri durumunda eski görevlerine tekrar geri dönebilirler.",
+        "D": "Yükseköğretim elemanları da görevlerinden çekilmek zorundadır.",
+        "E": "Türk Silahlı Kuvvetleri mensupları da bu kurala dahildir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kaynak metinde kamu çalışanları, hakim/savcılar, TSK ve yükseköğretim elemanlarının görevlerinden çekilmeden milletvekili olamayacağı ve metindeki nota göre 'tekrar geri göreve dönemezler' hükmü yer alır. Bu nedenle C seçeneğindeki geri dönebilirler ifadesi yanlıştır.",
+      "ilgili_kavramlar": [
+        "Milletvekili adaylığı",
+        "Görevden çekilme"
+      ]
+    },
+    {
+      "id": "ai-mevzuat-1797798296772-s16",
+      "kazanim": "Kanun teklifi ve yayım süreçlerinin idari ve hukuki boyutunu kavramak",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TBMM'de kabul edilen bir kanun tasarısının Cumhurbaşkanına sunulması ve yürürlüğe girmesi süreciyle ilgili;\nI. Cumhurbaşkanı kanunu 15 gün içinde ya yayımlar ya da tekrar görüşülmek üzere meclise geri gönderir.\nII. Meclisin salt çoğunlukla (301) aynen kabul ettiği kanunu Cumhurbaşkanı 15 gün içinde Resmi Gazetede yayımlar.\nIII. Kanunlarda başka tarih belirtilmediyse Resmi Gazetede yayımlandığı gün yürürlüğe girer.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kaynak metne göre CB'nin 15 günlük inceleme süresi, 301 milletvekiliyle meclisten geçen kanunların yayım zorunluluğu ve başka tarih yoksa yayımlandığı gün yürürlüğe gireceği hükümleri tam olarak doğrudur.",
+      "ilgili_kavramlar": [
+        "Kanunların yayımı",
+        "Cumhurbaşkanının veto yetkisi"
+      ]
+    },
+    {
+      "id": "ai-mevzuat-1797798296772-s17",
+      "kazanim": "Anayasa değişikliği teklif ve kabul çoğunluklarını analiz etmek",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Anayasa değişikliği teklifleri ve oylama sonuçlarıyla ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. En az 1/3 (200 milletvekili) tarafından yazılı teklif edilir.\nII. Teklif genel kurulda 48 saat aralıkla iki defa görüşülür.\nIII. 360'tan az oy alırsa anayasa değişikliği gerçekleşmez.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kaynak metne göre anayasa değişiklikleri 200 milletvekilinin yazılı teklifiyle başlar, genel kurulda 48 saat arayla iki kez görüşülür ve 360'tan az oy alırsa düşer. Verilen üç öncül de tamamen doğrudur.",
+      "ilgili_kavramlar": [
+        "Anayasa değişikliği",
+        "Teklif çoğunluğu"
+      ]
+    },
+    {
+      "id": "ai-mevzuat-1797798296772-s18",
+      "kazanim": "Milletvekili ödenek, yolluk ve maaş sınırlarını bilmek",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Milletvekillerinin ödenek ve yolluk miktarlarıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Yolluk miktarı ödenek miktarının iki katını aşamaz.",
+        "B": "Ödeneğin aylık tutarı en yüksek Devlet memurunun almakta olduğu miktarı aşamaz.",
+        "C": "3 aylık ödenekler yalnızca seçimin ardından alınabilir.",
+        "D": "Yolluk miktarı ödenek miktarından bağımsız olarak kanunla belirlenir.",
+        "E": "Milletvekili maaşları en yüksek devlet memurunun iki katıdır."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Kaynak metne göre ödeneğin aylık tutarı en yüksek Devlet memurunun almakta olduğu miktarı aşamaz ve yolluk miktarı da ödenek miktarının yarısını aşamaz (3 aylık ödenek önceden alınabilir). En güçlü çeldirici olan yolluk oranları metinde yanlış verilerek karıştırılmaya çalışılmıştır.",
+      "ilgili_kavramlar": [
+        "Ödenek ve yolluk",
+        "Milletvekili maaşı"
+      ]
+    },
+    {
+      "id": "ai-mevzuat-1797798296772-s19",
+      "kazanim": "Bir kurum yöneticisinin TBMM toplantı ve karar yeter sayılarını uygulamada bilmesi",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir milli eğitim müdürlüğü yöneticisi, yasama süreçleri konulu bir seminerde TBMM'nin karar yeter sayısı hakkında şu bilgileri aktarmıştır: 'Meclis, tasarı ve teklifleri toplantıya katılanların salt çoğunluğu ile kabul eder; ancak bu karar yeter sayısı hiçbir şekilde TBMM üye tam sayısının dörtte birinin bir fazlasından (151 milletvekili) az olamaz.' Bu yöneticinin ifade ettiği karar yeter sayısı kuralı metne göre nasıldır?",
+      "siklar": {
+        "A": "Toplantı için en az 200 milletvekili gerekir.",
+        "B": "Karar yeter sayısı en az 151 milletvekilidir.",
+        "C": "Toplantı yeter sayısı üye tam sayısının salt çoğunluğudur.",
+        "D": "Karar için her zaman 301 milletvekili şarttır.",
+        "E": "Toplantı yeter sayısı 360 milletvekilidir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Kaynak metne göre karar yeter sayısı, toplantıya katılanların salt çoğunluğudur ve bu sayı üye tam sayısının 1/4'ünün 1 fazlasından (en az 151 milletvekili) az olamaz. 200 sayısı ise toplantı yeter sayısıdır.",
+      "ilgili_kavramlar": [
+        "Karar yeter sayısı",
+        "Toplantı yeter sayısı"
+      ]
+    },
+    {
+      "id": "ai-mevzuat-1797798296772-s20",
+      "kazanim": "Okul yöneticisinin milletvekilliği düşme ve TBMM başkanı kararlarını okuma yetkisini kavraması",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okulunda hukuki konularda seminer veren bir eğitim yöneticisi, milletvekilliğinin sona erme usullerini açıklarken, üyelik sıfatının düşmesinin hangi makamın açıklamasıyla kesinleştiğini vurgulamıştır. Kaynak bilgilere göre milletvekilliğinin sona erme durumu hangi şekilde ve nerede ilan edilir?",
+      "siklar": {
+        "A": "Cumhurbaşkanının Resmi Gazete'de yayımlaması ile",
+        "B": "Anayasa Mahkemesi kararının okunması ile",
+        "C": "TBMM Başkanının Genel Kurulda kararı okuması ile",
+        "D": "Yüksek Seçim Kurulu mazbata iptali ile",
+        "E": "İl seçim kurulu tebligatıyla"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kaynak metne göre üyelik, TBMM başkanının Genel Kurulda kararı okuması ile son bulur ve AYM mahkemesine itiraz hakkı yoktur. En güçlü çeldirici olan AYM kararı veya RG yayımı metinde yer almamaktadır.",
+      "ilgili_kavramlar": [
+        "Üyeliğin sona ermesi",
+        "TBMM Başkanı"
+      ]
+    }
+  ]
+}

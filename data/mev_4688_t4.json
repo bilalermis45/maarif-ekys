@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4688",
+  "modul_adi": "4688 Sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+  "test_no": 4,
+  "test_adi": "4688 Sayılı Kanun — Test 4 (Amaç, Kapsam, Tanımlar ve 11 Hizmet Kolu)",
+  "sorular": [
+    {
+      "id": "mev-4688-t4-s01",
+      "kazanim": "4688 sayılı Kanun'a göre konfederasyon tanımını ve asgari sendika sayısını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre değişik hizmet kollarında kurulmuş en az kaç sendikanın bir araya gelmesiyle tüzel kişiliği olan konfederasyon oluşturulur?",
+      "siklar": {
+        "A": "En az üç sendikanın bir araya gelmesiyle",
+        "B": "En az yedi sendikanın bir araya gelmesiyle",
+        "C": "En az beş sendikanın bir araya gelmesiyle",
+        "D": "En az dört sendikanın bir araya gelmesiyle",
+        "E": "En az altı sendikanın bir araya gelmesiyle"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'un 3'üncü maddesine göre değişik hizmet kollarında bu Kanun'a tabi olarak kurulmuş en az beş sendikanın bir araya gelerek oluşturdukları tüzel kişiliği olan üst kuruluşlara konfederasyon denir. En güçlü çeldirici olan B şıkkındaki yedi sayısı eski kurucu üye algısıyla karıştırılmakta olup konfederasyon kuruluşu için kanuni alt sınır değişik hizmet kollarından en az beş sendikadır.",
+      "ilgili_kavramlar": [
+        "Konfederasyon Tanımı",
+        "En Az Beş Sendika",
+        "Değişik Hizmet Kolları",
+        "4688 Madde 3"
+      ]
+    },
+    {
+      "id": "mev-4688-t4-s02",
+      "kazanim": "4688 sayılı Kanun'da yer alan 11 hizmet kolunu ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 5'inci maddesinde sayılan 11 hizmet kolu arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Büro, bankacılık ve sigortacılık hizmetleri",
+        "B": "Turizm, ticaret ve gümrük hizmetleri",
+        "C": "Bayındırlık, inşaat ve köy hizmetleri",
+        "D": "Basın, yayın ve iletişim hizmetleri",
+        "E": "Enerji, sanayi ve madencilik hizmetleri"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'un 5'inci maddesinde toplam 11 hizmet kolu sayılmıştır: büro-bankacılık-sigortacılık, eğitim-öğretim-bilim, sağlık-sosyal, yerel yönetim, basın-yayın-iletişim, kültür-sanat, bayındırlık-inşaat-köy, ulaştırma, tarım-ormancılık, enerji-sanayi-madencilik ile diyanet-vakıf hizmetleri. B şıkkındaki 'Turizm, ticaret ve gümrük hizmetleri' bu 11 hizmet kolu arasında bulunmaz; en güçlü çeldirici olan C şıkkındaki 'Bayındırlık, inşaat ve köy hizmetleri' ise m.5'te açıkça sayılmıştır.",
+      "ilgili_kavramlar": [
+        "11 Hizmet Kolu",
+        "4688 Madde 5",
+        "Hizmet Kolu Esası",
+        "Sendika Kurulabilecek Kollar"
+      ]
+    },
+    {
+      "id": "mev-4688-t4-s03",
+      "kazanim": "İşyeri sendika temsilcisi ile sendika işyeri temsilcisi arasındaki ayrımı bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre bir işyerinde en çok üye kaydetmiş sendika tarafından o işyerinden seçilen kamu görevlisine ne ad verilir?",
+      "siklar": {
+        "A": "Sendika işyeri temsilcisi adı verilir",
+        "B": "Hizmet kolu başdelegesi adı verilir",
+        "C": "Kurum idari kurulu sözcüsü adı verilir",
+        "D": "İşyeri sendika temsilcisi adı verilir",
+        "E": "Yetkili sendika şube müfettişi adı verilir"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'un 3'üncü maddesinde iki kavram net biçimde ayrılmıştır: Bir işyerinde en çok üye kaydetmiş sendikaca o işyerinden seçilen kamu görevlisine 'işyeri sendika temsilcisi', en çok üye kaydetmiş sendika dışındaki her bir sendika tarafından o işyerinden seçilen kamu görevlisine ise 'sendika işyeri temsilcisi' denir. En güçlü çeldirici olan A şıkkı sözcük sırasını değiştirerek bu kritik ayrımı yoklamaktadır.",
+      "ilgili_kavramlar": [
+        "İşyeri Sendika Temsilcisi",
+        "Sendika İşyeri Temsilcisi",
+        "En Çok Üye Kaydeden Sendika",
+        "4688 Madde 3"
+      ]
+    },
+    {
+      "id": "mev-4688-t4-s04",
+      "kazanim": "4688 sayılı Kanun'un kapsamını ve işçi statüsü dışındaki kamu görevlilerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun kapsam ve temel esaslarına göre:\nI. Genel, katma ve özel bütçeli idareler ile il özel idareleri ve belediyelerde işçi statüsü dışında çalışan kamu görevlileri Kanun kapsamındadır.\nII. Kamu iktisadi teşebbüsleri ile özel kanunlarla kurulan kamu bankalarında işçi statüsü dışında çalışan kamu görevlileri de Kanun kapsamındadır.\nIII. Kamu kurumlarında sürekli işçi kadrosunda çalışan personel, talep etmesi hâlinde 4688 sayılı Kanun kapsamındaki kamu görevlileri sendikalarına üye olabilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'un 2'nci maddesine göre Kanun; genel, katma ve özel bütçeli idareler, il özel idareleri, belediyeler, KİT'ler ve özel kanunla veya Cumhurbaşkanlığı kararnamesiyle kurulan kamu banka ve teşekküllerinde işçi statüsü dışında çalışan kamu görevlileri hakkında uygulanır. III. öncül yanlıştır; çünkü sürekli işçi statüsünde çalışanlar 4688 değil, 6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu kapsamındadır.",
+      "ilgili_kavramlar": [
+        "4688 Kapsam",
+        "İşçi Statüsü Dışı",
+        "Kamu İktisadi Teşebbüsleri",
+        "4688 Madde 2"
+      ]
+    },
+    {
+      "id": "mev-4688-t4-s05",
+      "kazanim": "Sendikaların kuruluş esaslarını (hizmet kolu, meslek/işyeri yasağı, çoklu sendika) analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun kuruluş esaslarına ilişkin hükümlerine göre:\nI. Sendikalar hizmet kolu esasına göre Türkiye çapında faaliyette bulunmak amacıyla kurulur.\nII. Bir hizmet kolunda birden fazla sendika kurulabilir.\nIII. Yeterli üye sayısına ulaşılması şartıyla yalnızca bir meslek grubuna veya tek bir işyerine özgü sendika kurulabilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'un 4'üncü maddesi uyarınca sendikalar hizmet kolu esasına göre Türkiye çapında faaliyette bulunmak amacıyla kurulur ve bir hizmet kolunda birden fazla sendika kurulabilir. III. öncül yanlıştır; çünkü aynı maddede açıkça 'Meslek veya işyeri esasına göre sendika kurulamaz' hükmüne yer verilmiştir.",
+      "ilgili_kavramlar": [
+        "Hizmet Kolu Esası",
+        "Meslek Sendikası Yasağı",
+        "İşyeri Sendikası Yasağı",
+        "4688 Madde 4"
+      ]
+    },
+    {
+      "id": "mev-4688-t4-s06",
+      "kazanim": "Toplu sözleşme ile toplu sözleşme tutanağı kavramlarını ve Kanun'un amacını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun amaç ve tanımlar bölümüne göre:\nI. Toplu sözleşme görüşmeleri sonucunda mutabık kalınması durumunda taraflarca imzalanan sözleşmeye toplu sözleşme denir.\nII. Toplu sözleşme görüşmeleri sonucunda toplu sözleşme imzalanamaması hâlinde, tarafların uzlaştığı ve uzlaşamadığı konuların yer aldığı tutanağa toplu sözleşme tutanağı denir.\nIII. Kanun'un amacı yalnızca sendikaların kuruluş esaslarını belirlemek olup toplu sözleşme yapılmasına ilişkin usul ve esaslar bu Kanun'un kapsamı dışındadır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'un 3'üncü maddesinde toplu sözleşme ve toplu sözleşme tutanağı I ve II. öncüllerdeki şekilde tanımlanmıştır. III. öncül yanlıştır; çünkü Kanun'un 1'inci maddesinde amacın sendika ve konfederasyonların kuruluş, organ, yetki ve faaliyetleri ile kamu görevlilerinin hak ve sorumluluklarını belirlemenin yanında toplu sözleşme yapılmasına ilişkin usul ve esasları düzenlemek olduğu açıkça belirtilmiştir.",
+      "ilgili_kavramlar": [
+        "Toplu Sözleşme",
+        "Toplu Sözleşme Tutanağı",
+        "4688 Amaç",
+        "4688 Madde 1 ve 3"
+      ]
+    },
+    {
+      "id": "mev-4688-t4-s07",
+      "kazanim": "4688 sayılı Kanun'da tanımlanan işyeri, kurum ve hizmet kolu kavramlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre aşağıdaki yargılardan hangileri doğrudur?\nI. Kamu hizmetlerinin yürütüldüğü yerlere işyeri; işyerinin niteliği bakımından bağlı yerler ile dinlenme, çocuk emzirme, yemek, uyku, yıkanma, muayene ve bakım, beden veya mesleki eğitim yerleri ve avlu gibi sair eklentiler de işyerinden sayılır.\nII. Eğitim, öğretim ve bilim hizmetleri ile diyanet ve vakıf hizmetleri Kanun'da sayılan 11 hizmet kolu arasında yer alır.\nIII. Kuruluş ve işleyişi bakımından kamu tüzel kişiliğine sahip kuruluşlar Kanun'da kurum olarak tanımlanır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'un 3 ve 5'inci maddelerine göre işyeri tanımı bağlı yerler ile yemek, dinlenme, emzirme, eğitim yerleri ve avlu gibi eklentileri de kapsar; eğitim-öğretim-bilim ve diyanet-vakıf hizmetleri 11 hizmet kolundandır; kamu tüzel kişiliğine sahip kuruluşlar ise kurum olarak tanımlanır. B şıkkı III. öncülü dışladığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "İşyeri Tanımı",
+        "Kurum Tanımı",
+        "Eğitim Öğretim ve Bilim Hizmetleri",
+        "4688 Madde 3 ve 5"
+      ]
+    },
+    {
+      "id": "mev-4688-t4-s08",
+      "kazanim": "Meslek ve işyeri esasına göre sendika kurulamayacağı kuralını vaka senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Farklı illerde görev yapan bir grup okul rehber öğretmeni yalnızca psikolojik danışmanların üye olabileceği 'Rehber Öğretmenler Meslek Sendikası' adıyla bir sendika kurmak için valiliğe başvurmuştur. Aynı gün büyük bir devlet hastanesindeki memurlar da yalnızca o hastanede çalışanları kapsayacak bir hastane sendikası kurmak istemiştir. 4688 sayılı Kanun'un 4'üncü maddesine göre bu iki girişimin hukuki durumu nedir?",
+      "siklar": {
+        "A": "Her ikisi de hukuka aykırıdır; meslek veya işyeri esasına göre sendika kurulamaz.",
+        "B": "Meslek sendikası Türkiye çapında kurulabilir; ancak işyeri bazlı hastane sendikası kurulamaz.",
+        "C": "İşyeri sendikası en az dört yüz üye varsa kurulabilir; meslek sendikası ise izinle kurulur.",
+        "D": "Her ikisi de Çalışma ve Sosyal Güvenlik Bakanlığının yazılı izni alınarak kurulabilir.",
+        "E": "Rehber öğretmenler eğitim hizmet kolunda oldukları için meslek esasına göre sendika kurabilirler."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'un 4'üncü maddesine göre sendikalar yalnızca hizmet kolu esasına göre ve Türkiye çapında faaliyette bulunmak amacıyla kurulabilir; meslek veya işyeri esasına göre sendika kurulması kesin olarak yasaktır. Dolayısıyla ne yalnızca rehber öğretmenlere özgü bir meslek sendikası ne de tek bir hastaneye özgü işyeri sendikası kurulabilir; en güçlü çeldirici olan B şıkkı meslek sendikasına izin vererek maddeye aykırı düşmektedir.",
+      "ilgili_kavramlar": [
+        "Hizmet Kolu Esası",
+        "Meslek Esası Yasağı",
+        "İşyeri Esası Yasağı",
+        "4688 Madde 4"
+      ]
+    },
+    {
+      "id": "mev-4688-t4-s09",
+      "kazanim": "Okulda işyeri sendika temsilcisi ile sendika işyeri temsilcisi ayrımını vaka senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "65 öğretmenin görev yaptığı bir Anadolu lisesinde A Sendikasının 28, B Sendikasının 19 ve C Sendikasının 11 üyesi bulunmaktadır. Her üç sendika da okulda kendi temsilcisini belirleyerek okul müdürüne yazılı olarak bildirmiştir. 4688 sayılı Kanun'un 3'üncü maddesindeki tanımlara göre okul müdürünün kayıtlarında bu temsilcilerin sıfatları nasıl yer almalıdır?",
+      "siklar": {
+        "A": "Üç sendikanın temsilcisi de eşit şekilde işyeri sendika temsilcisi sıfatını taşır.",
+        "B": "A Sendikasının temsilcisi sendika işyeri temsilcisi; B ve C'nin temsilcileri işyeri sendika temsilcisidir.",
+        "C": "A Sendikasının temsilcisi işyeri sendika temsilcisi; B ve C'nin temsilcileri sendika işyeri temsilcisidir.",
+        "D": "Yalnızca A Sendikası temsilci seçebilir; diğer iki sendikanın okulda temsilci seçme hakkı yoktur.",
+        "E": "A ve B Sendikalarının temsilcileri işyeri sendika temsilcisi; C Sendikasının temsilcisi gözlemcidir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'un 3'üncü maddesine göre bir işyerinde en çok üye kaydetmiş sendikaca (senaryoda 28 üyeyle A Sendikası) o işyerinden seçilen kamu görevlisine 'işyeri sendika temsilcisi'; en çok üye kaydetmiş sendika dışındaki her bir sendika tarafından (B ve C Sendikaları) o işyerinden seçilen kamu görevlisine ise 'sendika işyeri temsilcisi' denir. En güçlü çeldirici olan B şıkkı iki kavramın yerini ters çevirerek adayları yanıltmayı hedeflemektedir.",
+      "ilgili_kavramlar": [
+        "İşyeri Sendika Temsilcisi",
+        "Sendika İşyeri Temsilcisi",
+        "Okul Temsilciliği",
+        "4688 Madde 3"
+      ]
+    },
+    {
+      "id": "mev-4688-t4-s10",
+      "kazanim": "Konfederasyon kurulumunda değişik hizmet kolu şartını vaka senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Eğitim, öğretim ve bilim hizmetleri kolunda faaliyet gösteren 3 sendika ile sağlık ve sosyal hizmetler kolunda faaliyet gösteren 3 sendika olmak üzere toplam 6 sendika bir araya gelerek yeni bir konfederasyon kurmak için Ankara Valiliğine başvurmuştur. 4688 sayılı Kanun'un konfederasyon tanımına göre bu başvurunun hukuki değerlendirmesi nedir?",
+      "siklar": {
+        "A": "Toplam sendika sayısı beşi aştığı için başvurunun valilikçe kabul edilip tüzel kişilik verilmesi gerekir.",
+        "B": "Eğitim ve sağlık en büyük iki hizmet kolu olduğundan iki hizmet kolundan altı sendika yeterlidir.",
+        "C": "Çalışma ve Sosyal Güvenlik Bakanlığının özel izni alınırsa altı sendika ile konfederasyon kurulabilir.",
+        "D": "Konfederasyon kurmak için on bir hizmet kolunun her birinden en az birer sendika zorunludur.",
+        "E": "Değişik hizmet kollarından en az beş sendika şartı sağlanmadığı için konfederasyon kurulamaz."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'un 3'üncü maddesinde konfederasyon 'değişik hizmet kollarında bu Kanun'a tabi olarak kurulmuş en az beş sendikanın bir araya gelerek oluşturdukları tüzel kişiliği olan üst kuruluş' olarak tanımlanmıştır. Senaryoda toplam 6 sendika bulunsa da bunlar yalnızca 2 farklı hizmet kolundadır; en az 5 değişik hizmet kolundan sendika şartı sağlanmadığından konfederasyon kurulamaz. En güçlü çeldirici olan A şıkkı yalnızca sendika sayısına odaklanarak 'değişik hizmet kolları' şartını göz ardı etmektedir.",
+      "ilgili_kavramlar": [
+        "Konfederasyon Kuruluşu",
+        "Değişik Hizmet Kolları",
+        "En Az Beş Sendika",
+        "4688 Madde 3"
+      ]
+    }
+  ]
+}

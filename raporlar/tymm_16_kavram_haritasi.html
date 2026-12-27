@@ -1,0 +1,2540 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<title>Türkiye Yüzyılı Maarif Modeli (TYMM) — 16 Görsel Kavram Haritası Kitapçığı</title>
+<style>
+  @page { size: A4 landscape; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+  body { font-family: 'Segoe UI', Inter, Arial, sans-serif; color: #0F172A; background: #FFFFFF; }
+
+  /* COVER PAGE */
+  .cover {
+    width: 297mm; height: 210mm; page-break-after: always; position: relative; overflow: hidden;
+    background: linear-gradient(135deg, #12243B 0%, #1E3A5F 55%, #162C49 100%);
+    color: #FFFFFF; padding: 14mm 16mm; display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .cover::before {
+    content: ""; position: absolute; inset: 6mm; border: 1.5px solid rgba(201,162,39,0.45); border-radius: 14px; pointer-events: none;
+  }
+  .cover-top { display: flex; justify-content: space-between; align-items: center; }
+  .cover-badge { background: rgba(201,162,39,0.18); border: 1px solid #C9A227; color: #F3DE9A; padding: 5px 14px; border-radius: 999px; font-size: 11px; font-weight: 700; letter-spacing: 1px; }
+  .cover-weight { font-size: 11px; color: #CBD5E1; font-weight: 600; }
+  .cover-hero { margin-top: 6mm; }
+  .cover-hero h1 { font-family: Georgia, 'Times New Roman', serif; font-size: 32px; line-height: 1.15; letter-spacing: -0.3px; }
+  .cover-hero h1 span { color: #F3DE9A; }
+  .cover-hero p { margin-top: 6px; font-size: 13.5px; color: #CBD5E1; max-width: 220mm; }
+  .cover-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; margin-top: 10mm; }
+  .cov-item { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.14); border-radius: 8px; padding: 7px 9px; display: flex; align-items: center; justify-content: space-between; gap: 6px; font-size: 10.2px; }
+  .cov-left { display: flex; align-items: center; gap: 6px; min-width: 0; }
+  .cov-code { background: #C9A227; color: #12243B; font-weight: 800; font-size: 9.2px; padding: 2px 6px; border-radius: 5px; flex-shrink: 0; }
+  .cov-star { color: #F3DE9A; font-size: 10px; margin-left: 2px; }
+  .cov-dots { color: rgba(255,255,255,0.45); font-size: 9px; letter-spacing: 1px; flex-shrink: 0; }
+  .cover-foot { display: flex; justify-content: space-between; font-size: 10.5px; color: #94A3B8; border-top: 1px solid rgba(255,255,255,0.15); padding-top: 8px; }
+
+  /* MAP PAGES */
+  .page {
+    width: 297mm; height: 210mm; page-break-after: always; overflow: hidden;
+    padding: 9mm 11mm 8mm; display: flex; flex-direction: column; justify-content: space-between;
+    background-color: #FFFFFF;
+    background-image: radial-gradient(circle, rgba(30,58,95,0.08) 1px, transparent 1px);
+    background-size: 16px 16px;
+  }
+  .page:last-child { page-break-after: auto; }
+
+  .top-bar { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #1E3A5F; padding-bottom: 6px; background: rgba(255,255,255,0.92); }
+  .top-left { display: flex; align-items: center; gap: 9px; }
+  .code-pill { background: #1E3A5F; color: #F3DE9A; font-weight: 800; font-size: 13px; padding: 5px 10px; border-radius: 8px; }
+  .sec-pill { background: #FDF8E8; border: 1px solid #C9A227; color: #7D610C; font-weight: 700; font-size: 10px; padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
+  .titles h1 { font-family: Georgia, serif; font-size: 16.5px; color: #1E3A5F; line-height: 1.15; }
+  .titles p { font-size: 10.5px; color: #475569; margin-top: 2px; }
+  .top-right { text-align: right; flex-shrink: 0; }
+  .page-num { font-size: 12px; font-weight: 800; color: #1E3A5F; }
+  .brand-mini { font-size: 9px; font-weight: 700; color: #8E6F10; letter-spacing: 0.5px; }
+
+  .memory-box {
+    margin-top: 6px; border: 1.5px solid #C9A227; border-radius: 9px; overflow: hidden;
+    background: #FFFFFF; box-shadow: 0 1px 4px rgba(30,58,95,0.06);
+  }
+  .mem-row { display: flex; align-items: center; gap: 9px; padding: 5px 11px; }
+  .mem-code { background: #FDF8E8; border-bottom: 1px dashed #C9A22788; font-size: 11px; }
+  .mem-scene { background: #F0F6FF; font-size: 10.6px; }
+  .m-icon { background: #1E3A5F; color: #F3DE9A; font-weight: 800; font-size: 9.2px; padding: 2.5px 8px; border-radius: 5px; white-space: nowrap; flex-shrink: 0; }
+  .m-text { color: #1E293B; font-weight: 700; line-height: 1.28; }
+  .s-icon { background: #0D9488; color: #FFFFFF; font-weight: 800; font-size: 9.2px; padding: 2.5px 8px; border-radius: 5px; white-space: nowrap; flex-shrink: 0; }
+  .s-text { color: #1E3A5F; font-style: italic; font-weight: 500; line-height: 1.3; }
+  .hl { font-weight: 800; font-style: normal; color: #0F172A; }
+  .mem-scene .hl { color: #12243B; text-decoration: underline; text-decoration-color: #C9A22788; text-underline-offset: 2px; }
+
+  .canvas { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 8px 0; }
+
+  .hub-wrap { display: flex; justify-content: center; }
+  .hub {
+    background: linear-gradient(135deg, #1E3A5F, #284E7D); color: #FFF; border: 2px solid #C9A227;
+    border-radius: 12px; padding: 10px 26px; text-align: center; box-shadow: 0 3px 10px rgba(30,58,95,0.14);
+  }
+  .hub-title { font-family: Georgia, serif; font-size: 15.5px; font-weight: 700; color: #F3DE9A; letter-spacing: 0.3px; }
+  .hub-sub { font-size: 11.5px; color: #E2E8F0; margin-top: 3px; }
+  .conn-svg { width: 100%; height: 30px; display: block; }
+
+  .grid { display: grid; gap: 11px; }
+  .g2 { grid-template-columns: repeat(2, 1fr); }
+  .g3 { grid-template-columns: repeat(3, 1fr); }
+  .g4 { grid-template-columns: repeat(4, 1fr); }
+  .g5 { grid-template-columns: repeat(5, 1fr); }
+
+  .card { border: 1.8px solid #1E3A5F; border-radius: 11px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 2px 6px rgba(15,23,42,0.06); }
+  .card-head { padding: 9px 13px; font-size: 12.8px; font-weight: 800; display: flex; align-items: center; gap: 7px; }
+  .c-num { background: rgba(255,255,255,0.22); border-radius: 999px; padding: 1px 7px; font-size: 10.5px; }
+  .card-body { padding: 12px 13px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 9px; }
+  .tree { list-style: none; border-left: 2px solid #CBD5E1; padding-left: 11px; display: flex; flex-direction: column; gap: 9px; }
+  .tree li { position: relative; font-size: 11.6px; line-height: 1.4; }
+  .dot { position: absolute; left: -15.5px; top: 5px; width: 7.5px; height: 7.5px; border-radius: 50%; border: 1.5px solid #FFF; }
+  .li-top { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+  .li-top strong { color: #0F172A; font-size: 12px; }
+  .badge { font-size: 9.2px; font-weight: 800; padding: 1.5px 6px; border-radius: 4px; }
+  .li-desc { color: #475569; margin-top: 2px; font-size: 11px; }
+  .card-note { padding: 7px 10px; border-radius: 6px; font-size: 10.6px; font-weight: 600; }
+
+  /* Wheel (T-02) */
+  .wheel-layout { display: grid; grid-template-columns: 1fr 315px 1fr; gap: 14px; align-items: center; }
+  .wheel-side { display: flex; flex-direction: column; gap: 9px; }
+  .trait-card { background: #FFF; border: 1px solid #E2E8F0; border-radius: 9px; padding: 8px 12px; box-shadow: 0 1px 4px rgba(0,0,0,0.05); }
+  .trait-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+  .trait-top-r { justify-content: space-between; }
+  .grp-tag { font-size: 8.2px; font-weight: 800; padding: 1px 6px; border-radius: 999px; border: 1px solid transparent; letter-spacing: 0.4px; }
+  .trait-t { font-size: 12.6px; font-weight: 800; }
+  .trait-d { font-size: 10.5px; color: #475569; margin-top: 2px; }
+  .wheel-svg { width: 298px; height: 298px; display: block; margin: auto; }
+  .wheel-legend { display: flex; justify-content: center; gap: 14px; margin-top: 4px; font-size: 10px; font-weight: 700; color: #334155; }
+  .wheel-legend span { display: inline-flex; align-items: center; gap: 5px; }
+  .wheel-legend i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; }
+
+  /* E3 2-column grid (T-06) */
+  .e3-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
+  .e3-pill { background: #FDF8E8; border: 1px solid #C9A22766; border-radius: 7px; padding: 5.5px 8px; font-size: 10.6px; color: #1E293B; }
+  .e3-pill strong { color: #8E6F10; font-size: 10px; margin-right: 3px; }
+
+  /* SDB Arrow Row (T-07) */
+  .sdb-row { display: grid; grid-template-columns: 1fr 22px 1fr 22px 1fr; gap: 6px; align-items: stretch; }
+  .sdb-arrow { display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 800; color: #C9A227; }
+
+  /* Back Cover Summary Page (Page 18) */
+  .back-sec-title { font-size: 10.5px; font-weight: 800; color: #1E3A5F; letter-spacing: 0.5px; margin-top: 7px; margin-bottom: 5px; }
+  .stat-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 7px; }
+  .stat-card { background: #FFFFFF; border: 1.5px solid #1E3A5F33; border-top: 3px solid #C9A227; border-radius: 8px; padding: 6px 8px; text-align: center; display: flex; flex-direction: column; gap: 2px; }
+  .stat-card strong { font-size: 12.5px; color: #1E3A5F; font-weight: 800; }
+  .stat-card span { font-size: 9.2px; color: #475569; font-weight: 600; }
+  .back-bottom { flex: 1; display: grid; grid-template-columns: 1.15fr 1fr; gap: 10px; margin: 8px 0; align-items: stretch; }
+  .back-panel { background: #FFFFFF; border: 1.6px solid #1E3A5F; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; }
+  .bp-head { color: #FFFFFF; font-size: 10.5px; font-weight: 800; padding: 6px 11px; letter-spacing: 0.4px; }
+  .cheat-grid { padding: 8px 10px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 5px 8px; flex: 1; align-content: space-between; }
+  .ch-item { display: flex; align-items: center; gap: 6px; font-size: 9.6px; border-bottom: 1px dashed #E2E8F0; padding-bottom: 3px; }
+  .ch-item span { background: #1E3A5F; color: #F3DE9A; font-weight: 800; font-size: 8.5px; padding: 1.5px 5px; border-radius: 4px; flex-shrink: 0; }
+  .ch-item strong { color: #1E293B; font-weight: 700; }
+  .pair-list { padding: 9px 11px; display: flex; flex-direction: column; justify-content: space-between; gap: 6px; flex: 1; }
+  .pair-item { font-size: 10.2px; line-height: 1.35; color: #334155; background: #FFF8F8; border-left: 3px solid #BE123C; padding: 5px 8px; border-radius: 0 6px 6px 0; }
+  .pair-item strong { color: #9F1239; }
+
+  /* Layers (T-03) */
+  .layer-stack { display: flex; flex-direction: column; gap: 9px; }
+  .layer { border-radius: 10px; padding: 10px 16px; font-size: 12.5px; display: flex; align-items: center; gap: 10px; }
+  .l-tag { font-size: 10px; font-weight: 800; padding: 3px 9px; border-radius: 5px; }
+  .layer-arrow { text-align: center; font-size: 13px; color: #C9A227; line-height: 1; }
+  .bottom-strip { background: #F8FAFC; border: 1px solid #CBD5E1; border-radius: 9px; padding: 9px 13px; display: flex; gap: 16px; font-size: 11px; color: #334155; }
+  .strip-item { flex: 1; }
+
+  /* Tiers (T-04) */
+  .tier-stack { display: flex; flex-direction: column; gap: 11px; }
+  .tier { border: 1.8px solid #1E3A5F; border-radius: 11px; padding: 11px 14px; }
+  .tier-badge { display: inline-block; font-size: 10.8px; font-weight: 800; padding: 3px 10px; border-radius: 5px; margin-bottom: 8px; }
+  .tier-row { display: grid; gap: 10px; }
+  .mini-box { background: #FFF; border: 1px solid #E2E8F0; border-radius: 8px; padding: 9px 11px; font-size: 11px; display: flex; flex-direction: column; gap: 3px; }
+  .mini-box strong { color: #1E3A5F; font-size: 12px; }
+  .pill-cloud { display: flex; flex-wrap: wrap; gap: 6px; }
+  .pill-item { background: #FFF; border: 1px solid #1E3A5F44; color: #1E3A5F; font-size: 10.6px; font-weight: 700; padding: 4px 10px; border-radius: 999px; }
+  .tier-note { font-size: 11.8px; font-weight: 700; color: #065F46; }
+
+  /* Mini Cards (T-05, T-09, T-12) */
+  .mini-card { border: 1px solid #E2E8F0; border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 4px; }
+  .mc-title { font-size: 12px; font-weight: 800; }
+  .mc-badge { align-self: flex-start; font-size: 9.2px; font-weight: 700; padding: 1.5px 7px; border-radius: 4px; }
+  .mc-desc { font-size: 10.6px; color: #475569; line-height: 1.35; }
+
+  /* Temple Roof (T-08) */
+  .temple-roof { background: linear-gradient(135deg, #1E3A5F, #274B7A); border: 2px solid #C9A227; border-radius: 14px 14px 6px 6px; padding: 11px 18px; text-align: center; color: #FFF; }
+  .roof-label { font-size: 10.5px; font-weight: 800; letter-spacing: 1px; color: #F3DE9A; }
+  .roof-pills { display: flex; justify-content: center; gap: 18px; margin-top: 6px; }
+  .roof-pills span { background: #C9A227; color: #12243B; font-weight: 800; font-size: 13px; padding: 5px 18px; border-radius: 999px; }
+
+  /* Flow Steps (T-09, T-12) */
+  .flow-3 { display: grid; grid-template-columns: 1fr 24px 1fr 24px 1fr; align-items: center; gap: 5px; }
+  .flow-4 { display: grid; grid-template-columns: 1fr 20px 1fr 20px 1fr 20px 1fr; align-items: center; gap: 5px; }
+  .flow-step { border: 1.8px solid #1E3A5F; border-radius: 10px; padding: 10px 13px; text-align: center; display: flex; flex-direction: column; gap: 3px; }
+  .flow-step strong { font-size: 12.2px; color: #1E3A5F; }
+  .flow-step span { font-size: 10.5px; color: #475569; }
+  .flow-arrow { text-align: center; font-size: 18px; font-weight: 800; color: #C9A227; }
+
+  /* Footer Trap Bar */
+  .trap-bar {
+    background: #FFF1F2; border: 1.5px solid #FDA4AF; border-radius: 8px;
+    padding: 7px 12px; display: flex; align-items: center; gap: 9px; font-size: 11.2px;
+  }
+  .trap-badge { background: #BE123C; color: #FFF; font-weight: 800; font-size: 9.5px; padding: 3px 8px; border-radius: 5px; white-space: nowrap; }
+  .trap-text { color: #881337; font-weight: 600; }
+</style>
+</head>
+<body>
+  <section class="cover">
+    <div class="cover-top">
+      <span class="cover-badge">2027 MEB-EKYS • GÖRSEL KAVRAM HARİTALARI KİTAPÇIĞI</span>
+      <span class="cover-weight">Sınav Ağırlığı: %30 • 24 Soru</span>
+    </div>
+    <div class="cover-hero">
+      <h1>Türkiye Yüzyılı <span>Maarif Modeli</span><br/>16 Tek Bakışta Kavram Haritası</h1>
+      <p>Resmî MEB Ortak Metni'ne %100 sadık; kategorize edilmiş şemalar, hafıza şifreleri ve ÖSYM sınav tuzaklarıyla hızlı ve kalıcı öğrenme için tasarlandı.</p>
+    </div>
+    <div class="cover-grid">
+      <div class="cov-item"><div class="cov-left"><span class="cov-code">T-01</span><span>Temel Yaklaşım &amp; 4 Bütünlük Boyutu</span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">T-02</span><span>Öğrenci Profili (10 Özellik Çarkı)<span class="cov-star">★</span></span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">T-03</span><span>Bütüncül Eğitim &amp; Program Yapısı</span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">T-04</span><span>Kavramsal Beceriler (KB1–KB3)<span class="cov-star">★</span></span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">T-05</span><span>Fiziksel &amp; 10 Alan Becerisi</span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">T-06</span><span>Eğilimler (3 Küme • 21 Eğilim)<span class="cov-star">★</span></span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">T-07</span><span>Sosyal-Duygusal Öğrenme (SDB1–3)</span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">T-08</span><span>Erdem-Değer-Eylem (3 Çatı + 17)<span class="cov-star">★</span></span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">T-09</span><span>9 Sistem Okuryazarlığı (OB1–OB9)</span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">T-10</span><span>Çıktılar, İçerik &amp; 4 Bilgi Kümesi</span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">T-11</span><span>Öğrenme Kanıtları (Ölçme-Değ.)<span class="cov-star">★</span></span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">T-12</span><span>Öğrenme-Öğretme Yaşantıları</span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">T-13</span><span>Farklılaştırma (Zenginleştirme/UDL)<span class="cov-star">★</span></span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">T-14</span><span>Okul Temelli Planlama &amp; Yansıtma</span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">T-15</span><span>Program Dışı Etkinlikler</span></div><span class="cov-dots">○○○</span></div><div class="cov-item"><div class="cov-left"><span class="cov-code">T-16</span><span>Kapsamlı Gelişimsel Rehberlik</span></div><span class="cov-dots">○○○</span></div>
+    </div>
+    <div class="cover-foot">
+      <span>MEB EKYS Yapay Zekâ Çalışma Portalı  •  ★ Yüksek ÖSYM Ağırlığı  •  ○○○ 3 Tekrar Takibi</span>
+      <span>18 Sayfa (Kapak + 16 Harita + Özet) • A4 Yatay Çift Taraflı Baskı (9 Yaprak)</span>
+    </div>
+  </section>
+  
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">T-01</span>
+        <span class="sec-pill">Ortak Metin 1.1 – 1.2</span>
+        <div class="titles">
+          <h1>Temel Yaklaşım, Köklerden Geleceğe &amp; 4 Bütünlük Boyutu</h1>
+          <p>Eğitimin felsefi temeli, 3 Selim, 5 NİZAM dengesi ve 4 tamamlayıcı boyut</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">1 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • TYMM</div>
+      </div>
+    </div>
+
+    <div class="memory-box">
+            <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">ÖZEA</strong> ("Öz'e Aşina" = Ontolojik • Epistemolojik • Zamansal • Aksiyolojik)  |  <strong class="hl">3 SELİM</strong> (Akıl • Kalp • Zevk)  |  <strong class="hl">NİZAM</strong> (5 Denge)</span></div>
+            <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Bir çınar ağacı düşün: Kökleri geçmişten geleceğe uzanır (<strong class="hl">Zamansal</strong>), gövdesi beden-ruh sağlamlığıdır (<strong class="hl">Ontolojik</strong>), meyvesi ezber değil bilgeliktir (<strong class="hl">Epistemolojik</strong>), gölgesinde herkes huzur bulur (<strong class="hl">Aksiyolojik</strong>).</span></div>
+          </div>
+
+    <div class="canvas">
+      
+  <div class="hub-wrap">
+    <div class="hub">
+      <div class="hub-title">KÖKLERDEN GELECEĞE • BÜTÜNCÜL EĞİTİM</div>
+      <div class="hub-sub">Aklıselim (Dengeli Zihin) • Kalbiselim (Temiz Vicdan) • Zevkiselim (Estetik Duyarlılık)</div>
+    </div>
+  </div>
+      <svg class="conn-svg" viewBox="0 0 1000 38" preserveAspectRatio="none"><circle cx="500" cy="4" r="4.5" fill="#C9A227"/><path d="M 500 2 C 500 20, 125 16, 125 36" fill="none" stroke="#1E3A5F" stroke-width="2.6" /><circle cx="125" cy="35" r="4" fill="#1E3A5F" /><path d="M 500 2 C 500 20, 375 16, 375 36" fill="none" stroke="#C9A227" stroke-width="2.6" /><circle cx="375" cy="35" r="4" fill="#C9A227" /><path d="M 500 2 C 500 20, 625 16, 625 36" fill="none" stroke="#059669" stroke-width="2.6" /><circle cx="625" cy="35" r="4" fill="#059669" /><path d="M 500 2 C 500 20, 875 16, 875 36" fill="none" stroke="#4F46E5" stroke-width="2.6" /><circle cx="875" cy="35" r="4" fill="#4F46E5" /></svg>
+      <div class="grid g4">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Ontolojik Bütünlük</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İnsana Bakış</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">RUH + BEDEN</span>
+              </div>
+              <div class="li-desc">İnsan ruhsal, bedensel, zihinsel ve sosyal yönleriyle bölünmez bütündür.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Beden Sağlığı</strong>
+                
+              </div>
+              <div class="li-desc">Beslenme, uyku, egzersiz, bağımlılıktan kaçınma.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Ruh Sağlığı</strong>
+                
+              </div>
+              <div class="li-desc">İrade, disiplin, sorumluluk, akıl ve vicdan dengesi.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Epistemolojik Bütünlük</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Bilgiye Bakış</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">BİLGELİK</span>
+              </div>
+              <div class="li-desc">Ezber yığını değil; bilgi + erdem = bilgelik.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Bilgi Transferi</strong>
+                
+              </div>
+              <div class="li-desc">Gerçek yaşam problemlerini çözme ve ahlaki karar alma.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Sorgulayıcı Zihin</strong>
+                
+              </div>
+              <div class="li-desc">Araştırma, eleştirel bakış ve özgün üretim.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>Zamansal Bütünlük</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Eğitim Sürecine Bakış</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">SÜREKLİLİK</span>
+              </div>
+              <div class="li-desc">Geçmiş (kökler) → Bugün → Gelecek bağı.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kültürel Miras</strong>
+                
+              </div>
+              <div class="li-desc">Millî, manevi ve evrensel mirasın geleceğe taşınması.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Hayat Boyu</strong>
+                
+              </div>
+              <div class="li-desc">Eğitim herkesin hayat boyu erişeceği temel hak ve ödevdir.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#4F46E5; background:#FFFFFF;">
+    <div class="card-head" style="background:#4338CA; color:#FFFFFF;">
+      <span class="c-num">4</span>
+      <span>Aksiyolojik Olgunluk</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#4F46E544;">
+        
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Değerlere Bakış</strong>
+                <span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #4F46E555;">AHLAK + ESTETİK</span>
+              </div>
+              <div class="li-desc">İyi, doğru ve güzelin yaşama aktarılması.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Erdemli Eylem</strong>
+                
+              </div>
+              <div class="li-desc">Değerlerin soyut kalmayıp davranışa dönüşmesi.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>5 Denge (NİZAM)</strong>
+                
+              </div>
+              <div class="li-desc">Nefis-Vicdan, İnsan-Toplum, Zaman-Mekân, Akıl-Duygu, Madde-Mana.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+      <div class="bottom-strip" style="margin-top:10px; background:#FDF8E8; border-color:#C9A22788;">
+        <div class="strip-item"><strong>5 DENGE (NİZAM):</strong> <strong>N</strong>efis–Vicdan • <strong>İ</strong>nsan–Toplum • <strong>Z</strong>aman–Mekân • <strong>A</strong>kıl–Duygu • <strong>M</strong>adde–Mana dengesi eğitimin tüm boyutlarını birbirine bağlar.</div>
+      </div>
+    </div>
+
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">Modelde "ruh" yalnızca duygusal alan DEĞİLDİR; benliği oluşturan entelektüel, ahlaki ve duygusal yetilerin bütünüdür. Bilgi + Erdem = Bilgelik!</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">T-02</span>
+        <span class="sec-pill">Ortak Metin 1.3</span>
+        <div class="titles">
+          <h1>Öğrenci Profili: Yetkin ve Erdemli İnsan (10 Özellik)</h1>
+          <p>Yetkinlik (bilgi + beceri) ile Erdem (ruhsal + ahlaki olgunluk) ekseninde 10 profil özelliği</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">2 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • TYMM</div>
+      </div>
+    </div>
+
+    <div class="memory-box">
+            <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">3 KALP</strong> (Ahlaklı, Merhametli, Vatansever) + <strong class="hl">3 ZİHİN</strong> (Bilge, Sorgulayıcı, Üretken) + <strong class="hl">4 KİŞİLİK</strong> (Cesaretli, Estetik, İradeli, Sağlıklı)</span></div>
+            <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Okulda haksızlık gören öğrenci <strong class="hl">Cesaretli</strong> ve <strong class="hl">Ahlaklı</strong> duruşuyla gerçeği <strong class="hl">Sorgular</strong>; <strong class="hl">Bilge</strong> ve <strong class="hl">İradeli</strong> biçimde çözüm <strong class="hl">Üretirken</strong> <strong class="hl">Merhametli</strong>, <strong class="hl">Sağlıklı</strong>, <strong class="hl">Estetik</strong> ve <strong class="hl">Vatansever</strong> çizgisinden asla sapmaz.</span></div>
+          </div>
+
+    <div class="canvas">
+      <div class="wheel-layout">
+        <div class="wheel-side">
+          
+            <div class="trait-card" style="border-left:4px solid #BE123C;">
+              <div class="trait-top"><span class="trait-t" style="color:#BE123C;">1. Ahlaklı</span><span class="grp-tag" style="color:#BE123C; border-color:#BE123C44; background:#BE123C10;">KALP</span></div>
+              <div class="trait-d">Adalet, dürüstlük ve vicdan rehberliği</div>
+            </div>
+            <div class="trait-card" style="border-left:4px solid #1E3A5F;">
+              <div class="trait-top"><span class="trait-t" style="color:#1E3A5F;">2. Bilge</span><span class="grp-tag" style="color:#1E3A5F; border-color:#1E3A5F44; background:#1E3A5F10;">ZİHİN</span></div>
+              <div class="trait-d">Bilgiyi hikmet ve erdemle birleştirme</div>
+            </div>
+            <div class="trait-card" style="border-left:4px solid #059669;">
+              <div class="trait-top"><span class="trait-t" style="color:#059669;">3. Cesaretli</span><span class="grp-tag" style="color:#059669; border-color:#05966944; background:#05966910;">KİŞİLİK</span></div>
+              <div class="trait-d">Haklı olanı savunma ve girişimcilik</div>
+            </div>
+            <div class="trait-card" style="border-left:4px solid #059669;">
+              <div class="trait-top"><span class="trait-t" style="color:#059669;">4. Estetik</span><span class="grp-tag" style="color:#059669; border-color:#05966944; background:#05966910;">KİŞİLİK</span></div>
+              <div class="trait-d">Zevkiselim, sanat ve güzellik duyarlılığı</div>
+            </div>
+            <div class="trait-card" style="border-left:4px solid #059669;">
+              <div class="trait-top"><span class="trait-t" style="color:#059669;">5. İradeli</span><span class="grp-tag" style="color:#059669; border-color:#05966944; background:#05966910;">KİŞİLİK</span></div>
+              <div class="trait-d">Öz denetim, sabır ve kararlılık</div>
+            </div>
+        </div>
+        <div class="wheel-center">
+          <svg viewBox="0 0 320 320" class="wheel-svg">
+            <defs>
+              <linearGradient id="hubG" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#1E3A5F"/>
+                <stop offset="100%" stop-color="#294F80"/>
+              </linearGradient>
+            </defs>
+            <circle cx="160" cy="160" r="144" fill="none" stroke="#C9A227" stroke-width="2" stroke-dasharray="6 5"/>
+            <circle cx="160" cy="160" r="108" fill="#EEF3F9" stroke="#1E3A5F" stroke-width="1.5"/>
+            <line x1="109.1" y1="103.5" x2="69.0" y2="58.9" stroke="#BE123C" stroke-width="2" opacity="0.55"/>
+                        <circle cx="69.0" cy="58.9" r="12.5" fill="#BE123C"/>
+                        <text x="69.0" y="62.9" text-anchor="middle" font-size="11" font-weight="700" fill="#FFF">1</text><line x1="90.6" y1="129.1" x2="35.8" y2="104.7" stroke="#1E3A5F" stroke-width="2" opacity="0.55"/>
+                        <circle cx="35.8" cy="104.7" r="12.5" fill="#1E3A5F"/>
+                        <text x="35.8" y="108.7" text-anchor="middle" font-size="11" font-weight="700" fill="#FFF">2</text><line x1="84.0" y1="160.0" x2="24.0" y2="160.0" stroke="#059669" stroke-width="2" opacity="0.55"/>
+                        <circle cx="24.0" cy="160.0" r="12.5" fill="#059669"/>
+                        <text x="24.0" y="164.0" text-anchor="middle" font-size="11" font-weight="700" fill="#FFF">3</text><line x1="90.6" y1="190.9" x2="35.8" y2="215.3" stroke="#059669" stroke-width="2" opacity="0.55"/>
+                        <circle cx="35.8" cy="215.3" r="12.5" fill="#059669"/>
+                        <text x="35.8" y="219.3" text-anchor="middle" font-size="11" font-weight="700" fill="#FFF">4</text><line x1="109.1" y1="216.5" x2="69.0" y2="261.1" stroke="#059669" stroke-width="2" opacity="0.55"/>
+                        <circle cx="69.0" cy="261.1" r="12.5" fill="#059669"/>
+                        <text x="69.0" y="265.1" text-anchor="middle" font-size="11" font-weight="700" fill="#FFF">5</text><line x1="210.9" y1="103.5" x2="251.0" y2="58.9" stroke="#BE123C" stroke-width="2" opacity="0.55"/>
+                        <circle cx="251.0" cy="58.9" r="12.5" fill="#BE123C"/>
+                        <text x="251.0" y="62.9" text-anchor="middle" font-size="11" font-weight="700" fill="#FFF">6</text><line x1="229.4" y1="129.1" x2="284.2" y2="104.7" stroke="#059669" stroke-width="2" opacity="0.55"/>
+                        <circle cx="284.2" cy="104.7" r="12.5" fill="#059669"/>
+                        <text x="284.2" y="108.7" text-anchor="middle" font-size="11" font-weight="700" fill="#FFF">7</text><line x1="236.0" y1="160.0" x2="296.0" y2="160.0" stroke="#1E3A5F" stroke-width="2" opacity="0.55"/>
+                        <circle cx="296.0" cy="160.0" r="12.5" fill="#1E3A5F"/>
+                        <text x="296.0" y="164.0" text-anchor="middle" font-size="11" font-weight="700" fill="#FFF">8</text><line x1="229.4" y1="190.9" x2="284.2" y2="215.3" stroke="#1E3A5F" stroke-width="2" opacity="0.55"/>
+                        <circle cx="284.2" cy="215.3" r="12.5" fill="#1E3A5F"/>
+                        <text x="284.2" y="219.3" text-anchor="middle" font-size="11" font-weight="700" fill="#FFF">9</text><line x1="210.9" y1="216.5" x2="251.0" y2="261.1" stroke="#BE123C" stroke-width="2" opacity="0.55"/>
+                        <circle cx="251.0" cy="261.1" r="12.5" fill="#BE123C"/>
+                        <text x="251.0" y="265.1" text-anchor="middle" font-size="11" font-weight="700" fill="#FFF">10</text>
+            <circle cx="160" cy="160" r="74" fill="url(#hubG)" stroke="#C9A227" stroke-width="3.5"/>
+            <text x="160" y="147" text-anchor="middle" font-size="13" font-weight="700" fill="#F3DE9A">ÖĞRENCİ PROFİLİ</text>
+            <text x="160" y="167" text-anchor="middle" font-size="15" font-weight="800" fill="#FFFFFF">YETKİN ve</text>
+            <text x="160" y="185" text-anchor="middle" font-size="15" font-weight="800" fill="#FFFFFF">ERDEMLİ İNSAN</text>
+          </svg>
+          <div class="wheel-legend">
+            <span><i style="background:#BE123C;"></i>3 Kalp</span>
+            <span><i style="background:#1E3A5F;"></i>3 Zihin</span>
+            <span><i style="background:#059669;"></i>4 Kişilik</span>
+          </div>
+        </div>
+        <div class="wheel-side">
+          
+            <div class="trait-card" style="border-right:4px solid #BE123C; text-align:right;">
+              <div class="trait-top trait-top-r"><span class="grp-tag" style="color:#BE123C; border-color:#BE123C44; background:#BE123C10;">KALP</span><span class="trait-t" style="color:#BE123C;">6. Merhametli</span></div>
+              <div class="trait-d">Şefkat, empati ve canlılara saygı</div>
+            </div>
+            <div class="trait-card" style="border-right:4px solid #059669; text-align:right;">
+              <div class="trait-top trait-top-r"><span class="grp-tag" style="color:#059669; border-color:#05966944; background:#05966910;">KİŞİLİK</span><span class="trait-t" style="color:#059669;">7. Sağlıklı</span></div>
+              <div class="trait-d">Beden-ruh dengesi ve sağlıklı yaşam</div>
+            </div>
+            <div class="trait-card" style="border-right:4px solid #1E3A5F; text-align:right;">
+              <div class="trait-top trait-top-r"><span class="grp-tag" style="color:#1E3A5F; border-color:#1E3A5F44; background:#1E3A5F10;">ZİHİN</span><span class="trait-t" style="color:#1E3A5F;">8. Sorgulayıcı</span></div>
+              <div class="trait-d">Eleştirel düşünme ve hakikati arama</div>
+            </div>
+            <div class="trait-card" style="border-right:4px solid #1E3A5F; text-align:right;">
+              <div class="trait-top trait-top-r"><span class="grp-tag" style="color:#1E3A5F; border-color:#1E3A5F44; background:#1E3A5F10;">ZİHİN</span><span class="trait-t" style="color:#1E3A5F;">9. Üretken</span></div>
+              <div class="trait-d">Çalışkanlık, tasarım ve değer üretme</div>
+            </div>
+            <div class="trait-card" style="border-right:4px solid #BE123C; text-align:right;">
+              <div class="trait-top trait-top-r"><span class="grp-tag" style="color:#BE123C; border-color:#BE123C44; background:#BE123C10;">KALP</span><span class="trait-t" style="color:#BE123C;">10. Vatansever</span></div>
+              <div class="trait-d">Millî şuur, tarih ve sorumluluk bilinci</div>
+            </div>
+        </div>
+      </div></div>
+
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">Sınavda en sık sorulan ayrım: <strong class="hl">"Yetkinlik"</strong> belli bir alandaki bilgi ve beceri donanımı; <strong class="hl">"Erdem"</strong> ise ruhsal olgunluk ve ahlaken övülen meziyetlerdir.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">T-03</span>
+        <span class="sec-pill">Ortak Metin 1.4 – 1.4.14</span>
+        <div class="titles">
+          <h1>Bütüncül Eğitim &amp; Öğretim Programının Genel Yapısı</h1>
+          <p>Beceri + Eğilim + Değer + Okuryazarlık bütünleşmesi ve 3 öğretim programı yapısı</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">3 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • TYMM</div>
+      </div>
+    </div>
+
+    <div class="memory-box">
+            <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">TÜB</strong> (3 Program Yapısı): <strong class="hl">T</strong>ematik (Türkçe/Yabancı Dil) • <strong class="hl">Ü</strong>nite Temelli (Mat/Fen/Sosyal) • <strong class="hl">B</strong>eceri/Öğrenme Alanı (Sanat/Spor/Bilişim)</span></div>
+            <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Bir orkestra düşün: Enstrümanlar (<strong class="hl">Beceriler</strong>), nota kâğıdı (<strong class="hl">İçerik</strong>) ve şefin ruhu (<strong class="hl">Eğilim + Değer</strong>) aynı anda çalarsa müzik (<strong class="hl">Yetkin ve Erdemli İnsan</strong>) doğar; biri eksilirse bütüncül ahenk bozulur.</span></div>
+          </div>
+
+    <div class="canvas">
+      <div class="layer-stack">
+        <div class="layer" style="background:#1E3A5F; color:#FFF;">
+          <span class="l-tag" style="background:#C9A227; color:#1A1A1A;">NİHAİ AMAÇ</span>
+          <strong>Yetkin ve Erdemli İnsan</strong> — Bütüncül Gelişim (Zihinsel • Sosyal • Duygusal • Fiziksel • Ahlaki)
+        </div>
+        <div class="layer-arrow">▲</div>
+        <div class="grid g3">
+          
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">A</span>
+      <span>Öğrenme Çıktıları Çerçevesi</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kavramsal Beceriler</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">KB1–KB3</span>
+              </div>
+              
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Alan Becerileri</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">10 ALAN</span>
+              </div>
+              
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Fiziksel Beceriler</strong>
+                
+              </div>
+              <div class="li-desc">Psikomotor + zihinsel bütünlük</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Eğilimler</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">21 EĞİLİM</span>
+              </div>
+              
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+          
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">B</span>
+      <span>Programlar Arası Bileşenler</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Sosyal-Duygusal Öğrenme</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">SDB1–3</span>
+              </div>
+              
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Erdem-Değer-Eylem</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">3 ÇATI + 17</span>
+              </div>
+              
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Sistem Okuryazarlığı</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">OB1–OB9</span>
+              </div>
+              
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Disiplinler &amp; Beceriler Arası</strong>
+                
+              </div>
+              <div class="li-desc">Yatay ve dikey transfer</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+          
+  <div class="card" style="border-color:#4F46E5; background:#FFFFFF;">
+    <div class="card-head" style="background:#4338CA; color:#FFFFFF;">
+      <span class="c-num">C</span>
+      <span>Uygulama &amp; Kanıt Katmanı</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#4F46E544;">
+        
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Öğrenme-Öğretme Yaşantıları</strong>
+                <span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #4F46E555;">4 ADIM</span>
+              </div>
+              
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Öğrenme Kanıtları</strong>
+                <span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #4F46E555;">ÇOKLU ÖLÇME</span>
+              </div>
+              
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Farklılaştırma</strong>
+                
+              </div>
+              <div class="li-desc">Zenginleştirme + Destekleme</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>OTP &amp; Yansıtmalar</strong>
+                
+              </div>
+              <div class="li-desc">Okul temelli esnek süre</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        </div>
+        <div class="bottom-strip">
+          <div class="strip-item"><strong>1. Tematik Yapı:</strong> Türkçe, Yabancı Dil gibi tema eksenli sarmal dersler</div>
+          <div class="strip-item"><strong>2. Ünite Temelli Yapı:</strong> Matematik, Fen, Sosyal Bilimler gibi ardışık üniteli dersler</div>
+          <div class="strip-item"><strong>3. Beceri/Öğrenme Alanı Yapısı:</strong> Sanat, Beden Eğitimi, Bilişim gibi uygulama odaklı dersler</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">TYMM’de bilgi, beceri, eğilim ve değerler birbirinden kopuk DEĞİL, tek bir bütüncül öğrenme çıktısı çatısında harmanlanır.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">T-04</span>
+        <span class="sec-pill">Ortak Metin 1.4.1.1</span>
+        <div class="titles">
+          <h1>Kavramsal Beceriler (KB1 • KB2 • KB3)</h1>
+          <p>Temel becerilerden 20 bütünleşik beceriye ve 3 üst düzey düşünme becerisine hiyerarşi</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">4 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • TYMM</div>
+      </div>
+    </div>
+
+    <div class="memory-box">
+            <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">KEP</strong> (Mezuniyet Kepi = 3 Üst Düzey Beceri KB3): <strong class="hl">K</strong>arar Verme • <strong class="hl">E</strong>leştirel Düşünme • <strong class="hl">P</strong>roblem Çözme  |  KB1 (Süreçsiz) → KB2 (20) → KB3 (3)</span></div>
+            <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Mezuniyet <strong class="hl">KEP</strong>'ini takmak isteyen öğrenci önce temel adımları (<strong class="hl">KB1: oku-yaz-say</strong>) atar, sonra 20 bütünleşik aracı (<strong class="hl">KB2</strong>) kullanır, zirvede <strong class="hl">Karar Verme, Eleştirel Düşünme ve Problem Çözme (KB3)</strong> ile ödülünü alır.</span></div>
+          </div>
+
+    <div class="canvas">
+      <div class="tier-stack">
+        <div class="tier" style="border-color:#C9A227; background:#FDF8E8;">
+          <div class="tier-badge" style="background:#C9A227; color:#1A1A1A;">KB3 • ÜST DÜZEY DÜŞÜNME BECERİLERİ (3 BECERİ — KEP)</div>
+          <div class="tier-row g3">
+            <div class="mini-box"><strong>KB3.1 Karar Verme</strong><span>Amaç belirleme, seçenek üretme, ölçütlere göre en uygun kararı seçme</span></div>
+            <div class="mini-box"><strong>KB3.2 Problem Çözme</strong><span>Problemi tanımlama, çözüm stratejisi geliştirme, uygulama ve değerlendirme</span></div>
+            <div class="mini-box"><strong>KB3.3 Eleştirel Düşünme</strong><span>Sorgulama, akıl yürütme, kanıtları sınama ve yansıtma yapma</span></div>
+          </div>
+        </div>
+        <div class="layer-arrow">▲</div>
+        <div class="tier" style="border-color:#1E3A5F; background:#EEF3F9;">
+          <div class="tier-badge" style="background:#1E3A5F; color:#FFFFFF;">KB2 • BÜTÜNLEŞİK BECERİLER (20 SÜREÇLİ BECERİ: KB2.1 – KB2.20)</div>
+          <div class="pill-cloud">
+            <span class="pill-item">KB2.1 Çelişki Giderme</span><span class="pill-item">KB2.2 Gözlemleme</span><span class="pill-item">KB2.3 Özetleme</span><span class="pill-item">KB2.4 Çözümleme</span><span class="pill-item">KB2.5 Sınıflandırma</span><span class="pill-item">KB2.6 Bilgi Toplama</span><span class="pill-item">KB2.7 Karşılaştırma</span><span class="pill-item">KB2.8 Sorgulama</span><span class="pill-item">KB2.9 Genelleme</span><span class="pill-item">KB2.10 Çıkarım Yapma</span><span class="pill-item">KB2.11 Gözleme Dayalı Tahmin</span><span class="pill-item">KB2.12 Mevcut Bilgiye Dayalı Tahmin</span><span class="pill-item">KB2.13 Yapılandırma</span><span class="pill-item">KB2.14 Yorumlama</span><span class="pill-item">KB2.15 Yansıtma</span><span class="pill-item">KB2.16 Muhakeme (Tümdengelim/Tümevarım/Analoji)</span><span class="pill-item">KB2.17 Değerlendirme</span><span class="pill-item">KB2.18 Tartışma</span><span class="pill-item">KB2.19 Mantıksal Denetleme</span><span class="pill-item">KB2.20 Sentezleme</span>
+          </div>
+        </div>
+        <div class="layer-arrow">▲</div>
+        <div class="tier" style="border-color:#059669; background:#ECFDF5;">
+          <div class="tier-badge" style="background:#059669; color:#FFFFFF;">KB1 • TEMEL BECERİLER (Doğrudan Gözlenebilir — Süreç Bileşeni Eklenmez)</div>
+          <div class="tier-note">Saymak • Okumak • Yazmak • Çizmek • Seçmek • Ölçmek • İşaretlemek • Eşleştirmek • Sıralamak • Adlandırmak</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">KB1 Temel Becerilerde (sayma, okuma, yazma, ölçme) süreç bileşeni <strong class="hl">YAZILMAZ!</strong> Üst düzey beceriler (KB3) en az iki bütünleşik beceriyi içerir.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">T-05</span>
+        <span class="sec-pill">Ortak Metin 1.4.1.2 – 1.4.1.4</span>
+        <div class="titles">
+          <h1>Fiziksel Beceriler &amp; 10 Alan Becerisi Çerçevesi</h1>
+          <p>Disiplinlere özgü 10 alan becerisi ve öğrenme çıktısı oluşturma formülü</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">5 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • TYMM</div>
+      </div>
+    </div>
+
+    <div class="memory-box">
+            <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">ÇIKTI = B + İ + S</strong> (Beceri + İçerik + Süreç Bileşeni)  |  Sayı Sırası: <strong class="hl">Sosyal (17) &gt; Fen &amp; Sanat (13) &gt; Beden (10) &gt; Bilişim (6) &gt; Mat (5)</strong></span></div>
+            <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Fen laboratuvarında deney yapan öğrenci zihniyle hipotez kurar (<strong class="hl">Alan Becerisi</strong>), eliyle tüpü dengede tutar (<strong class="hl">Fiziksel Beceri</strong>) ve adımları raporlar (<strong class="hl">Süreç Bileşeni</strong>); yani el ile zihin bütün derslerde birlikte çalışır.</span></div>
+          </div>
+
+    <div class="canvas">
+      <div class="grid g5" style="margin-bottom:10px;">
+        <div class="mini-card" style="border-top:3px solid #1E3A5F; background:#EEF3F955;">
+              <div class="mc-title" style="color:#1E3A5F;">1. Türkçe</div>
+              <div class="mc-badge" style="background:#1E3A5F; color:#FFF;">4 Alan Becerisi</div>
+              <div class="mc-desc">Dinleme/İzleme, Okuma, Konuşma, Yazma</div>
+            </div><div class="mini-card" style="border-top:3px solid #C9A227; background:#FDF8E855;">
+              <div class="mc-title" style="color:#7D610C;">2. Matematik</div>
+              <div class="mc-badge" style="background:#B38B16; color:#FFF;">5 Alan Becerisi</div>
+              <div class="mc-desc">Muhakeme, Problem Çözme, Temsil, Veri, Araç</div>
+            </div><div class="mini-card" style="border-top:3px solid #059669; background:#ECFDF555;">
+              <div class="mc-title" style="color:#065F46;">3. Fen Bilimleri</div>
+              <div class="mc-badge" style="background:#047857; color:#FFF;">13 Alan Becerisi</div>
+              <div class="mc-desc">Bilimsel gözlem, hipotez, deney, modelleme</div>
+            </div><div class="mini-card" style="border-top:3px solid #4F46E5; background:#EEF2FF55;">
+              <div class="mc-title" style="color:#3730A3;">4. Sosyal Bilimler</div>
+              <div class="mc-badge" style="background:#4338CA; color:#FFF;">17 Alan Becerisi</div>
+              <div class="mc-desc">Zaman-kronoloji, mekân, kanıt, harita, empati</div>
+            </div><div class="mini-card" style="border-top:3px solid #E11D48; background:#FFF1F255;">
+              <div class="mc-title" style="color:#9F1239;">5. Sanat</div>
+              <div class="mc-badge" style="background:#BE123C; color:#FFF;">13 Alan Becerisi</div>
+              <div class="mc-desc">Estetik algı, sanatsal üretim, eleştiri, miras</div>
+            </div><div class="mini-card" style="border-top:3px solid #0D9488; background:#F0FDFA55;">
+              <div class="mc-title" style="color:#115E59;">6. Beden &amp; Spor</div>
+              <div class="mc-badge" style="background:#0F766E; color:#FFF;">10 Alan Becerisi</div>
+              <div class="mc-desc">Hareket yetkinliği, aktif/sağlıklı yaşam</div>
+            </div><div class="mini-card" style="border-top:3px solid #1E3A5F; background:#EEF3F955;">
+              <div class="mc-title" style="color:#1E3A5F;">7. Bilişim &amp; Yazılım</div>
+              <div class="mc-badge" style="background:#1E3A5F; color:#FFF;">6 Alan Becerisi</div>
+              <div class="mc-desc">Algoritmik düşünme, dijital ürün, güvenlik</div>
+            </div><div class="mini-card" style="border-top:3px solid #C9A227; background:#FDF8E855;">
+              <div class="mc-title" style="color:#7D610C;">8. Tasarım</div>
+              <div class="mc-badge" style="background:#B38B16; color:#FFF;">4 Alan Becerisi</div>
+              <div class="mc-desc">Tasarım odaklı düşünme, prototip, test</div>
+            </div><div class="mini-card" style="border-top:3px solid #059669; background:#ECFDF555;">
+              <div class="mc-title" style="color:#065F46;">9. DKAB</div>
+              <div class="mc-badge" style="background:#047857; color:#FFF;">Alana Özgü</div>
+              <div class="mc-desc">Dinî metin/kaynak okuma, değer yorumlama</div>
+            </div><div class="mini-card" style="border-top:3px solid #4F46E5; background:#EEF2FF55;">
+              <div class="mc-title" style="color:#3730A3;">10. Yabancı Dil</div>
+              <div class="mc-badge" style="background:#4338CA; color:#FFF;">Alana Özgü</div>
+              <div class="mc-desc">İletişimsel dil becerileri + destek becerileri</div>
+            </div>
+      </div>
+      <div class="grid g2">
+        
+  <div class="card" style="border-color:#0D9488; background:#FFFFFF;">
+    <div class="card-head" style="background:#0F766E; color:#FFFFFF;">
+      
+      <span>Fiziksel Beceriler (Bütüncül Akış)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#0D948844;">
+        
+          <li>
+            <span class="dot" style="background:#0D9488;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Sinir + Kas + Beyin</strong>
+                
+              </div>
+              <div class="li-desc">Kol, bacak, gövde ve kas gruplarının doğru ve tutarlı hareketleri.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#0D9488;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Tüm Derslere Nüfuz</strong>
+                
+              </div>
+              <div class="li-desc">Matematik aracı, harita, deney, yazma ve konuşma hem zihinsel hem fizikseldir.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      
+      <span>Öğrenme Çıktısı &amp; Süreç Bileşenleri</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Ölçülebilir Hedef</strong>
+                
+              </div>
+              <div class="li-desc">Eski "kazanım" yerine beceri + içerik bütünleşik "öğrenme çıktısı" kullanılır.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Aşamalı Süreç</strong>
+                
+              </div>
+              <div class="li-desc">Her bütünleşik beceri gözlenebilir alt süreç adımlarına ayrılır.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">Fiziksel beceriler yalnızca Beden Eğitimi dersine ait DEĞİLDİR; deney yapma, harita çizme, konuşma ve teknoloji kullanma süreçlerinin tümüne nüfuz eder.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">T-06</span>
+        <span class="sec-pill">Ortak Metin 1.4.1.3</span>
+        <div class="titles">
+          <h1>Eğilimler Çerçevesi (3 Küme • 21 Eğilim)</h1>
+          <p>Beceriye sahip olmayı tek başına yeterli görmeyip beceriyi eyleme geçiren içsel itici güç</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">6 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • TYMM</div>
+      </div>
+    </div>
+
+    <div class="memory-box">
+            <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">6 Benlik</strong> (MAB-KKS: Merak, Azim, Bağımsızlık, Kendine İnanma/Güvenme, <strong class="hl">Seçicilik</strong>) + <strong class="hl">5 Sosyal</strong> (ES-GGO) + <strong class="hl">10 Entelektüel</strong> = <strong class="hl">21 Eğilim</strong></span></div>
+            <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Yüzme bilmek (<strong class="hl">Beceri</strong>) yetmez; suya atlama isteği (<strong class="hl">Eğilim</strong>) yoksa yüzemezsin! Önce kendi içinde (<strong class="hl">6 Benlik</strong>), sonra arkadaşlarınla (<strong class="hl">5 Sosyal</strong>), en genişte de zihninde (<strong class="hl">10 Entelektüel</strong>) harekete geçersin.</span></div>
+          </div>
+
+    <div class="canvas">
+      
+  <div class="hub-wrap">
+    <div class="hub">
+      <div class="hub-title">21 EĞİLİM (E1 • E2 • E3)</div>
+      <div class="hub-sub">Becerilerin Gerçek Yaşamda Eyleme Dönüşmesini Sağlayan Duyuşsal-Bilişsel Yönelimler</div>
+    </div>
+  </div>
+      <svg class="conn-svg" viewBox="0 0 1000 38" preserveAspectRatio="none"><circle cx="500" cy="4" r="4.5" fill="#C9A227"/><path d="M 500 2 C 500 20, 166.66666666666666 16, 166.66666666666666 36" fill="none" stroke="#1E3A5F" stroke-width="2.6" /><circle cx="166.66666666666666" cy="35" r="4" fill="#1E3A5F" /><path d="M 500 2 C 500 20, 500 16, 500 36" fill="none" stroke="#059669" stroke-width="2.6" /><circle cx="500" cy="35" r="4" fill="#059669" /><path d="M 500 2 C 500 20, 833.3333333333334 16, 833.3333333333334 36" fill="none" stroke="#C9A227" stroke-width="2.6" /><circle cx="833.3333333333334" cy="35" r="4" fill="#C9A227" /></svg>
+      <div class="grid g3">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">E1</span>
+      <span>Benlik Eğilimleri (6 Eğilim)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>E1.1 Merak</strong>
+                
+              </div>
+              <div class="li-desc">Gözlemleme, araştırma, keşfetme arzusu</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>E1.2 Bağımsızlık</strong>
+                
+              </div>
+              <div class="li-desc">Baskısız özgür seçim ve sorumluluk alma</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>E1.3 Azim ve Kararlılık</strong>
+                
+              </div>
+              <div class="li-desc">Güçlüklerde yılmadan çabayı sürdürme</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>E1.4 Kendine İnanma (Öz Yeterlilik)</strong>
+                
+              </div>
+              <div class="li-desc">Hedef için planlayıp yürütme inancı</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>E1.5 Kendine Güvenme (Öz Güven)</strong>
+                
+              </div>
+              <div class="li-desc">Kapasite ve yargılarına güvenme</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>E1.6 Seçicilik</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">KRİTİK!</span>
+              </div>
+              <div class="li-desc">Amaç, değer ve ölçütlere göre gerekçeli tercih</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">E2</span>
+      <span>Sosyal Eğilimler (5 Eğilim)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>E2.1 Empati</strong>
+                
+              </div>
+              <div class="li-desc">Başkasının duygu ve düşüncesini anlama</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>E2.2 Sorumluluk</strong>
+                
+              </div>
+              <div class="li-desc">Görev ve kararların sonucunu üstlenme</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>E2.3 Girişkenlik</strong>
+                
+              </div>
+              <div class="li-desc">Haklara saygıyla sosyal girişimde bulunma</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>E2.4 Güven</strong>
+                
+              </div>
+              <div class="li-desc">Karşı tarafın yapıcı davranacağına inanma</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>E2.5 Oyunseverlik</strong>
+                
+              </div>
+              <div class="li-desc">Öğrenmeyi etkileşimli ve keyifli kılma</div>
+            </div>
+          </li>
+      </ul>
+      <div class="card-note" style="background:#ECFDF5; color:#065F46; border-left:3px solid #059669;">E2 Sosyal Eğilimler toplam 5 tanedir — en küçük kümedir!</div>
+    </div>
+  </div>
+        <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+          <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+            <span class="c-num">E3</span>
+            <span>Entelektüel Eğilimler (10 Eğilim)</span>
+          </div>
+          <div class="card-body">
+            <div class="e3-grid">
+              <div class="e3-pill"><strong>E3.1</strong> Muhakeme</div><div class="e3-pill"><strong>E3.2</strong> Odaklanma</div><div class="e3-pill"><strong>E3.3</strong> Yaratıcılık</div><div class="e3-pill"><strong>E3.4</strong> Gerçeği Arama</div><div class="e3-pill"><strong>E3.5</strong> Açık Fikirlilik</div><div class="e3-pill"><strong>E3.6</strong> Analitiklik</div><div class="e3-pill"><strong>E3.7</strong> Sistematiklik</div><div class="e3-pill"><strong>E3.8</strong> Soru Sorma</div><div class="e3-pill"><strong>E3.9</strong> Şüphe Duyma</div><div class="e3-pill"><strong>E3.10</strong> Eleştirel Bakma</div>
+            </div>
+            <div class="card-note" style="background:#FDF8E8; color:#7D610C; border-left:3px solid #C9A227;">E3 Entelektüel Eğilimler toplam 10 tanedir — en geniş kümedir!</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">Eğilimler becerilerin yerine geçmez; beceriyi KULLANMA İSTEĞİNİ belirler. Dikkat: <strong class="hl">E1.6 "Sorumluluk" değil "SEÇİCİLİK"tir</strong> (Sorumluluk E2.2 Sosyal Eğilimdedir)!</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">T-07</span>
+        <span class="sec-pill">Ortak Metin 1.4.4.1</span>
+        <div class="titles">
+          <h1>Sosyal-Duygusal Öğrenme Becerileri (SDB1 • SDB2 • SDB3)</h1>
+          <p>Benlik ve Sosyal Yaşam becerilerinin kesişiminde Ortak/Birleşik Beceriler (Toplam 9 SDB)</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">7 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • TYMM</div>
+      </div>
+    </div>
+
+    <div class="memory-box">
+            <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">3 × 3 = 9 SDB</strong>  |  SDB3 Kesişim Köprüsü = <strong class="hl">"UES"</strong> (<strong class="hl">U</strong>yum • <strong class="hl">E</strong>sneklik • <strong class="hl">S</strong>orumlu Karar Verme)</span></div>
+            <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Yeni okula nakil gelen öğrenci önce kendi heyecanını tanıyıp sakinleşir (<strong class="hl">SDB1 Benlik</strong>), sınıf arkadaşlarıyla iletişim ve iş birliği kurar (<strong class="hl">SDB2 Sosyal</strong>), iki dünya arasında <strong class="hl">Uyum, Esneklik ve Sorumlu Karar</strong> köprüsünü (<strong class="hl">SDB3</strong>) kurar.</span></div>
+          </div>
+
+    <div class="canvas">
+      <div class="sdb-row" style="margin-top:6px;">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">SDB1</span>
+      <span>Benlik Becerileri (3 Beceri)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>SDB1.1 Kendini Tanıma</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">ÖZ FARKINDALIK</span>
+              </div>
+              <div class="li-desc">Duygu, düşünce, güçlü-zayıf yönlerini tanıma.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>SDB1.2 Kendini Düzenleme</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">ÖZ DÜZENLEME</span>
+              </div>
+              <div class="li-desc">Duygu, dikkat ve davranışını hedefe göre yönetme.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>SDB1.3 Kendine Uyarlama</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">ÖZ YANSITMA</span>
+              </div>
+              <div class="li-desc">Deneyimlerinden ders çıkarıp kendini geliştirme.</div>
+            </div>
+          </li>
+      </ul>
+      <div class="card-note" style="background:#EEF3F9; color:#1E3A5F; border-left:3px solid #1E3A5F;">Odak: Kişinin kendi iç kaynakları ve kişilik süreçleri.</div>
+    </div>
+  </div>
+        <div class="sdb-arrow">➜</div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">SDB3</span>
+      <span>Ortak / Birleşik (SDB1 ∩ SDB2)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>SDB3.1 Uyum</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">KESİŞİM 1</span>
+              </div>
+              <div class="li-desc">Değişen durumlara yapıcı biçimde adapte olma.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>SDB3.2 Esneklik</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">KESİŞİM 2</span>
+              </div>
+              <div class="li-desc">Farklı bakış açılarına ve çözümlere açık olma.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>SDB3.3 Sorumlu Karar Verme</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">KESİŞİM 3</span>
+              </div>
+              <div class="li-desc">Etik, güvenli ve toplumsal sonuçları gözeterek karar alma.</div>
+            </div>
+          </li>
+      </ul>
+      <div class="card-note" style="background:#FDF8E8; color:#7D610C; border-left:3px solid #C9A227;">Hem Benlik (SDB1) hem Sosyal Yaşam (SDB2) alanından beslenir!</div>
+    </div>
+  </div>
+        <div class="sdb-arrow">⬅</div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">SDB2</span>
+      <span>Sosyal Yaşam Becerileri (3 Beceri)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>SDB2.1 İletişim</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">ETKİN DİNLEME</span>
+              </div>
+              <div class="li-desc">Açık, saygılı, empatik ve etkili iletişim kurma.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>SDB2.2 İş Birliği</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">TAKIM ÇALIŞMASI</span>
+              </div>
+              <div class="li-desc">Ortak amaç için dayanışma ve paylaşım içinde çalışma.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>SDB2.3 Sosyal Farkındalık</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">EMPATİ</span>
+              </div>
+              <div class="li-desc">Farklılıklara saygı, toplumsal duyarlılık ve anlayış.</div>
+            </div>
+          </li>
+      </ul>
+      <div class="card-note" style="background:#ECFDF5; color:#065F46; border-left:3px solid #059669;">Odak: Toplumsal yaşama etkin katılım ve ilişki yönetimi.</div>
+    </div>
+  </div>
+      </div>
+      <div class="bottom-strip" style="margin-top:12px;">
+        <div class="strip-item"><strong>Programdaki Akış:</strong> Eğilimler → Becerileri eyleme geçirir → SDB ile duygusal ve toplumsal denge kurulur → Erdemli davranışa dönüşür.</div>
+      </div>
+    </div>
+
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">SDB3 (Ortak/Birleşik Beceriler) yalnızca <strong class="hl">"Uyum, Esneklik, Sorumlu Karar Verme"</strong>dir; İletişim ve İş Birliği SDB2, Öz Farkındalık ise SDB1 içindedir!</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">T-08</span>
+        <span class="sec-pill">Ortak Metin 1.4.4.2</span>
+        <div class="titles">
+          <h1>Erdem – Değer – Eylem Çerçevesi (3 Çatı + 17 Değer = 20 Değer)</h1>
+          <p>Eylem → Değer → Erdem zinciriyle Huzurlu İnsan, Huzurlu Aile-Toplum ve Yaşanabilir Çevre</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">8 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • TYMM</div>
+      </div>
+    </div>
+
+    <div class="memory-box">
+            <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">3 ÇATI = "AS-S"</strong> (Adalet • Saygı • Sorumluluk)  |  <strong class="hl">4 Fiziksel = "DEMET"</strong> (Duyarlılık • Estetik • Merhamet • Temizlik)  |  <strong class="hl">6 Kişisel + 7 Sosyal</strong></span></div>
+            <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Bir ev düşün: Çatısı <strong class="hl">Adalet, Saygı ve Sorumluluk</strong>'tur; odasında huzurlu birey (<strong class="hl">6 Kişisel</strong>), salonunda sevgi dolu aile-toplum (<strong class="hl">7 Sosyal</strong>), bahçesinde ise <strong class="hl">DEMET</strong> gibi temiz, estetik ve merhametli bir doğa (<strong class="hl">4 Fiziksel</strong>) vardır.</span></div>
+          </div>
+
+    <div class="canvas">
+      <div class="temple-roof">
+        <div class="roof-label">3 ÇATI DEĞER (TÜM ALANLARIN KESİŞİM MERKEZİ)</div>
+        <div class="roof-pills">
+          <span>◈ ADALET</span>
+          <span>◈ SAYGI</span>
+          <span>◈ SORUMLULUK</span>
+        </div>
+      </div>
+      <svg class="conn-svg" viewBox="0 0 1000 38" preserveAspectRatio="none"><circle cx="500" cy="4" r="4.5" fill="#C9A227"/><path d="M 500 2 C 500 20, 166.66666666666666 16, 166.66666666666666 36" fill="none" stroke="#1E3A5F" stroke-width="2.6" /><circle cx="166.66666666666666" cy="35" r="4" fill="#1E3A5F" /><path d="M 500 2 C 500 20, 500 16, 500 36" fill="none" stroke="#059669" stroke-width="2.6" /><circle cx="500" cy="35" r="4" fill="#059669" /><path d="M 500 2 C 500 20, 833.3333333333334 16, 833.3333333333334 36" fill="none" stroke="#0D9488" stroke-width="2.6" /><circle cx="833.3333333333334" cy="35" r="4" fill="#0D9488" /></svg>
+      <div class="grid g3">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">6</span>
+      <span>Huzurlu İnsan (Kişisel Hayat)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Çalışkanlık • Sabır</strong>
+                
+              </div>
+              <div class="li-desc">Emek, azim ve sebat</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Mahremiyet • Mütevazılık</strong>
+                
+              </div>
+              <div class="li-desc">Özel alan saygısı ve tevazu</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Sağlıklı Yaşam • Tasarruf</strong>
+                
+              </div>
+              <div class="li-desc">Beden-ruh sağlığı ve tutumluluk</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">7</span>
+      <span>Huzurlu Aile ve Toplum (Sosyal Çevre)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Aile Bütünlüğü • Sevgi • Dostluk</strong>
+                
+              </div>
+              <div class="li-desc">Güçlü aile ve samimi ilişkiler</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Dürüstlük • Özgürlük</strong>
+                
+              </div>
+              <div class="li-desc">Güvenilirlik ve sorumlu özgürlük</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Vatanseverlik • Yardımseverlik</strong>
+                
+              </div>
+              <div class="li-desc">Millî bilinç ve dayanışma</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#0D9488; background:#FFFFFF;">
+    <div class="card-head" style="background:#0F766E; color:#FFFFFF;">
+      <span class="c-num">4</span>
+      <span>Yaşanabilir Çevre (Fiziksel — DEMET)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#0D948844;">
+        
+          <li>
+            <span class="dot" style="background:#0D9488;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>D — Duyarlılık</strong>
+                
+              </div>
+              <div class="li-desc">Doğa ve çevre bilinci</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#0D9488;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>E — Estetik</strong>
+                
+              </div>
+              <div class="li-desc">Güzellik ve zarafet algısı</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#0D9488;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>M — Merhamet</strong>
+                
+              </div>
+              <div class="li-desc">Tüm canlılara şefkat</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#0D9488;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>T — Temizlik</strong>
+                
+              </div>
+              <div class="li-desc">Bireysel ve çevresel hijyen</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+      <div class="bottom-strip" style="margin-top:8px;">
+        <div class="strip-item"><strong>Zincir:</strong> Eylem (gözlenebilir davranış) → Değer (ahlaki pusula) → Erdem (güçlü kişilik özelliği) | Değerler ayrı bir ders değil, tüm programlara bütünleştirilir.</div>
+      </div>
+    </div>
+
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">Çatı değerler YALNIZCA <strong class="hl">3 tanedir (Adalet, Saygı, Sorumluluk)</strong>. Sevgi veya Vatanseverlik çatı değer DEĞİL, Aile-Sosyal Çevre (7 değer) alanındadır!</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">T-09</span>
+        <span class="sec-pill">Ortak Metin 1.4.4.3</span>
+        <div class="titles">
+          <h1>Sistem Düşüncesi &amp; 9 Sistem Okuryazarlığı (OB1 – OB9)</h1>
+          <p>Bütünü ve parçalar arası ilişkileri görme + 3 aşamalı okuryazarlık gelişimi</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">9 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • TYMM</div>
+      </div>
+    </div>
+
+    <div class="memory-box">
+            <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">F-İ-E</strong> ("Fark Et → İşlet → Eyleme Geç" = <strong class="hl">F</strong>arkındalık → <strong class="hl">İ</strong>şlevsellik → <strong class="hl">E</strong>ylemsellik)  |  <strong class="hl">9 Sistem Okuryazarlığı (OB1–OB9)</strong></span></div>
+            <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Okuldaki su israfını gören öğrenci önce fatura grafiğini okur (<strong class="hl">Farkındalık</strong>), verileri analiz edip maliyetini hesaplar (<strong class="hl">İşlevsellik</strong>), sonunda tasarruf kampanyası başlatır (<strong class="hl">Eylemsellik</strong>) — <strong class="hl">Veri, Finansal ve Sürdürülebilirlik</strong> birleşir.</span></div>
+          </div>
+
+    <div class="canvas">
+      <div class="flow-3" style="margin-bottom:10px;">
+        <div class="flow-step" style="background:#EEF3F9; border-color:#1E3A5F;"><strong>1. FARKINDALIK</strong><span>Kavramı tanıma, anlama ve bilgiyi fark etme</span></div>
+        <div class="flow-arrow">➜</div>
+        <div class="flow-step" style="background:#FDF8E8; border-color:#C9A227;"><strong>2. İŞLEVSELLİK</strong><span>Çözümleme, yapılandırma, yorumlama ve tartışma</span></div>
+        <div class="flow-arrow">➜</div>
+        <div class="flow-step" style="background:#ECFDF5; border-color:#059669;"><strong>3. EYLEMSELLİK</strong><span>Problem çözme, ürün üretme ve eyleme dönüştürme</span></div>
+      </div>
+      <div class="grid g3">
+        <div class="mini-card" style="border-left:4px solid #1E3A5F; background:#FFF;">
+              <div class="mc-title" style="color:#1E3A5F;">OB1. Bilgi Okuryazarlığı</div>
+              <div class="mc-desc">Bilgiye erişim, doğrulama, etik ve eleştirel kullanım</div>
+            </div><div class="mini-card" style="border-left:4px solid #4F46E5; background:#FFF;">
+              <div class="mc-title" style="color:#3730A3;">OB2. Dijital Okuryazarlık</div>
+              <div class="mc-desc">Dijital araçları güvenli, üretken ve etik kullanma</div>
+            </div><div class="mini-card" style="border-left:4px solid #C9A227; background:#FFF;">
+              <div class="mc-title" style="color:#7D610C;">OB3. Finansal Okuryazarlık</div>
+              <div class="mc-desc">Bütçe, tasarruf, bilinçli tüketim ve finansal karar</div>
+            </div><div class="mini-card" style="border-left:4px solid #0D9488; background:#FFF;">
+              <div class="mc-title" style="color:#115E59;">OB4. Görsel Okuryazarlık</div>
+              <div class="mc-desc">Görsel, grafik, harita ve medya mesajlarını çözümleme</div>
+            </div><div class="mini-card" style="border-left:4px solid #E11D48; background:#FFF;">
+              <div class="mc-title" style="color:#9F1239;">OB5. Kültür Okuryazarlığı</div>
+              <div class="mc-desc">Millî ve evrensel kültürel mirası tanıma ve koruma</div>
+            </div><div class="mini-card" style="border-left:4px solid #1E3A5F; background:#FFF;">
+              <div class="mc-title" style="color:#1E3A5F;">OB6. Vatandaşlık Okuryazarlığı</div>
+              <div class="mc-desc">Hak-sorumluluk bilinci, demokrasi ve hukuka saygı</div>
+            </div><div class="mini-card" style="border-left:4px solid #4F46E5; background:#FFF;">
+              <div class="mc-title" style="color:#3730A3;">OB7. Veri Okuryazarlığı</div>
+              <div class="mc-desc">Veri toplama, analiz etme, yorumlama ve karar alma</div>
+            </div><div class="mini-card" style="border-left:4px solid #059669; background:#FFF;">
+              <div class="mc-title" style="color:#065F46;">OB8. Sürdürülebilirlik Okuryazarlığı</div>
+              <div class="mc-desc">Ekolojik denge, kaynak korunumu ve sürdürülebilir kalkınma</div>
+            </div><div class="mini-card" style="border-left:4px solid #C9A227; background:#FFF;">
+              <div class="mc-title" style="color:#7D610C;">OB9. Sanat Okuryazarlığı</div>
+              <div class="mc-desc">Sanat eserlerini anlama, estetik değerlendirme ve ifade</div>
+            </div>
+      </div>
+    </div>
+
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">Okuryazarlık becerileri 9 tanedir ve her biri 3 kademede (Farkındalık → İşlevsellik → Eylemsellik) yapılandırılır. Sistem düşüncesi tümünün zeminidir.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">T-10</span>
+        <span class="sec-pill">Ortak Metin 1.4.2 – 1.4.6</span>
+        <div class="titles">
+          <h1>Öğrenme Çıktıları, İçerik Çerçevesi &amp; Disiplinler/Beceriler Arası İlişkiler</h1>
+          <p>Sadeleştirilmiş ve derinleştirilmiş içerik, 4 bilgi kümesi ve transfer köprüleri</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">10 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • TYMM</div>
+      </div>
+    </div>
+
+    <div class="memory-box">
+            <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">OKİÜ</strong> ("Oku, Kavra, İşle, Üstüne Çık!" = <strong class="hl">O</strong>lgusal • <strong class="hl">K</strong>avramsal • <strong class="hl">İ</strong>şlemsel • <strong class="hl">Ü</strong>st Bilişsel Bilgi)</span></div>
+            <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Bir aşçı malzemeleri tanır (<strong class="hl">Olgusal</strong>), tatların uyum ilkelerini bilir (<strong class="hl">Kavramsal</strong>), yemeği tarife göre pişirir (<strong class="hl">İşlemsel</strong>), sonunda "tuzu nasıl dengeledim, daha iyi nasıl yaparım?" diye kendi sürecini yönetir (<strong class="hl">Üst Bilişsel</strong>).</span></div>
+          </div>
+
+    <div class="canvas">
+      <div class="grid g2">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>İçerik Çerçevesi &amp; 4 Bilgi Kümesi</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Olgusal Bilgi</strong>
+                
+              </div>
+              <div class="li-desc">Temel terimler, semboller ve somut gerçekler.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kavramsal Bilgi</strong>
+                
+              </div>
+              <div class="li-desc">Sınıflamalar, ilkeler, genellemeler ve kuramlar.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İşlemsel Bilgi</strong>
+                
+              </div>
+              <div class="li-desc">Yöntemler, algoritmalar, teknikler ve ölçütler.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Üst Bilişsel Bilgi</strong>
+                
+              </div>
+              <div class="li-desc">Kendi öğrenme sürecini bilme ve stratejik yönetme.</div>
+            </div>
+          </li>
+      </ul>
+      <div class="card-note" style="background:#EEF3F9; color:#1E3A5F; border-left:3px solid #1E3A5F;">İçerik çerçevesi sadeleştirilmiş ve kavram odaklı derinleştirilmiştir.</div>
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Disiplinler &amp; Beceriler Arası İlişkiler</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Disiplinler Arası İlişki</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">DERSLER ARASI</span>
+              </div>
+              <div class="li-desc">Bir dersteki kavramın başka derslerde anlamlı bağlantılarla desteklenmesi.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Beceriler Arası İlişki</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">TRANSFER</span>
+              </div>
+              <div class="li-desc">Kavramsal, alan, SDB ve okuryazarlık becerilerinin birlikte örülmesi.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Sarmal &amp; Birikimli</strong>
+                
+              </div>
+              <div class="li-desc">Sınıf düzeyleri ilerledikçe beceriler derinleşerek genişler.</div>
+            </div>
+          </li>
+      </ul>
+      <div class="card-note" style="background:#FDF8E8; color:#7D610C; border-left:3px solid #C9A227;">Öğrenme çıktısı = Beceri + İçerik + Süreç Bileşenleri.</div>
+    </div>
+  </div>
+      </div>
+    </div>
+
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">TYMM’de içerik azaltılarak yüzeysellikten kaçınılır; amaç "çok konu yetiştirmek" değil, "az konuda derinleşmek ve disiplinler arası transfer sağlamak"tır.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">T-11</span>
+        <span class="sec-pill">Ortak Metin 1.4.7</span>
+        <div class="titles">
+          <h1>Öğrenme Kanıtları (Ölçme, Değerlendirme &amp; Raporlama)</h1>
+          <p>Sürekli geliştirici ölçme, çoklu kanıtlar, performans görevleri ve Norm Referanslı Raporlama</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">11 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • TYMM</div>
+      </div>
+    </div>
+
+    <div class="memory-box">
+            <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">T-B-D</strong> (Tanılayıcı • Biçimlendirici • Düzey Belirleyici)  +  <strong class="hl">S1R</strong> (Sınıf İçi • Her Ünitede En Az 1 Performans • Rubrik &amp; Norm Rapor)</span></div>
+            <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Doktor hastayı sadece taburcu ederken değil; ilk gelişte (<strong class="hl">Tanılayıcı</strong>), tedavi boyunca (<strong class="hl">Biçimlendirici</strong>) ve iyileşince (<strong class="hl">Düzey Belirleyici</strong>) izler; tek tahlil yerine çoklu kanıtla anlaşılır bir gelişim raporu sunar.</span></div>
+          </div>
+
+    <div class="canvas">
+      
+  <div class="hub-wrap">
+    <div class="hub">
+      <div class="hub-title">ÖĞRENME KANITLARI (ÖLÇME VE DEĞERLENDİRME)</div>
+      <div class="hub-sub">Tek Sınav Değil → Süreç Boyunca Çoklu Kanıt + Çift Yönlü Geri Bildirim</div>
+    </div>
+  </div>
+      <svg class="conn-svg" viewBox="0 0 1000 38" preserveAspectRatio="none"><circle cx="500" cy="4" r="4.5" fill="#C9A227"/><path d="M 500 2 C 500 20, 125 16, 125 36" fill="none" stroke="#1E3A5F" stroke-width="2.6" /><circle cx="125" cy="35" r="4" fill="#1E3A5F" /><path d="M 500 2 C 500 20, 375 16, 375 36" fill="none" stroke="#C9A227" stroke-width="2.6" /><circle cx="375" cy="35" r="4" fill="#C9A227" /><path d="M 500 2 C 500 20, 625 16, 625 36" fill="none" stroke="#059669" stroke-width="2.6" /><circle cx="625" cy="35" r="4" fill="#059669" /><path d="M 500 2 C 500 20, 875 16, 875 36" fill="none" stroke="#4F46E5" stroke-width="2.6" /><circle cx="875" cy="35" r="4" fill="#4F46E5" /></svg>
+      <div class="grid g4">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>3 Kullanım Aşaması</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Öğrenme Öncesi</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">TANILAYICI</span>
+              </div>
+              <div class="li-desc">Hazırbulunuşluk ve ön bilgi tespiti.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Öğrenme Süreci</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">BİÇİMLENDİRİCİ</span>
+              </div>
+              <div class="li-desc">Sürekli izleme, anlık dönüt ve düzeltme.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Öğrenme Sonrası</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">DÜZEY BELİRLEYİCİ</span>
+              </div>
+              <div class="li-desc">Çıktılara ulaşma düzeyini kanıtlama.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Çoklu Öğrenme Kanıtları</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Alternatif Araçlar</strong>
+                
+              </div>
+              <div class="li-desc">Portfolyo, proje, kontrol listesi, gözlem/görüşme formu, rol yapma, kavram haritası.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Öz &amp; Akran Değ.</strong>
+                
+              </div>
+              <div class="li-desc">Öğrenci başarı ölçütlerini bilerek kendini ve akranını değerlendirir.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Dijital Ölçme</strong>
+                
+              </div>
+              <div class="li-desc">Simülasyon, çevrim içi platformlar ve senaryo tabanlı ölçme.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>Performans Görevleri</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Zorunlu Sıklık</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">EN AZ 1</span>
+              </div>
+              <div class="li-desc">Her ünite/tema/öğrenme alanında en az bir performans görevi.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Uygulama Yeri</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">SINIF İÇİ</span>
+              </div>
+              <div class="li-desc">Gerçek yaşamla ilişkili, bilgi transferine dayalı, sınıf ortamında.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Puanlama</strong>
+                
+              </div>
+              <div class="li-desc">Açık ölçütlü dereceli puanlama anahtarı (rubrik) ile.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#4F46E5; background:#FFFFFF;">
+    <div class="card-head" style="background:#4338CA; color:#FFFFFF;">
+      <span class="c-num">4</span>
+      <span>Şeffaf &amp; Norm Raporlama</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#4F46E544;">
+        
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Anlaşılır Dil</strong>
+                
+              </div>
+              <div class="li-desc">Karmaşık jargon yok; güçlü-zayıf yön + somut gelişim önerisi.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Norm Referanslı</strong>
+                
+              </div>
+              <div class="li-desc">Ülke çapında ve yıllara göre gelişimi karşılaştırmalı izleme.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Paydaş Paylaşımı</strong>
+                
+              </div>
+              <div class="li-desc">Ünite/tema bazlı veli ve öğrenciye açık paylaşım.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">Performans görevleri EV ÖDEVİ olarak değil, öncelikle SINIF ORTAMINDA ve her ünite/temada EN AZ BİR adet uygulanmalıdır!</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">T-12</span>
+        <span class="sec-pill">Ortak Metin 1.4.8</span>
+        <div class="titles">
+          <h1>Öğrenme-Öğretme Yaşantıları (4 Aşama + 5 Temel Yaklaşım)</h1>
+          <p>Her ünitenin 4 adımlı sınıf içi akışı ve öğrenci özerkliğini esas alan 5 yaklaşım</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">12 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • TYMM</div>
+      </div>
+    </div>
+
+    <div class="memory-box">
+            <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">KÖK-U</strong> (4 Aşama: <strong class="hl">K</strong>abul → <strong class="hl">Ö</strong>n Değerlendirme → <strong class="hl">K</strong>öprü Kurma → <strong class="hl">U</strong>ygulama)  |  5 Yaklaşım = <strong class="hl">YAB-PSİ</strong> (Yaşantı, Bağlam, Proje, Sorgulama, İş Birliği)</span></div>
+            <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Köprü ustası önce zemini varsayar (<strong class="hl">Temel Kabul</strong>), sonra ölçümle test eder (<strong class="hl">Ön Değerlendirme</strong>), eski yolla yeni yolu bağlar (<strong class="hl">Köprü Kurma</strong>) ve trafiği açar (<strong class="hl">Uygulamalar</strong>); tüm süreçte öğrenci yaşayarak öğrenir.</span></div>
+          </div>
+
+    <div class="canvas">
+      <div class="flow-4" style="margin-bottom:10px;">
+        <div class="flow-step" style="background:#EEF3F9; border-color:#1E3A5F;"><strong>1. TEMEL KABULLER</strong><span>Önceden edinildiği varsayılan ön bilgi ve beceriler</span></div>
+        <div class="flow-arrow">➜</div>
+        <div class="flow-step" style="background:#FDF8E8; border-color:#C9A227;"><strong>2. ÖN DEĞERLENDİRME</strong><span>Mevcut düzey, ilgi, zihinsel-sosyal hazırlık ölçümü</span></div>
+        <div class="flow-arrow">➜</div>
+        <div class="flow-step" style="background:#ECFDF5; border-color:#059669;"><strong>3. KÖPRÜ KURMA</strong><span>Önceki öğrenmeler ile yeni konu + günlük hayat bağı</span></div>
+        <div class="flow-arrow">➜</div>
+        <div class="flow-step" style="background:#EEF2FF; border-color:#4F46E5;"><strong>4. UYGULAMALAR</strong><span>Etkin katılım, beceri-değer bütünleşik yaşantılar</span></div>
+      </div>
+      <div class="grid g5">
+        <div class="mini-card" style="border-top:3px solid #1E3A5F; background:#FFF;">
+              <div class="mc-title" style="color:#1E3A5F;">1. Yaşantı Temelli</div>
+              <div class="mc-desc">Deneyim → yansıtma → kavramsallaştırma → yeni duruma aktarma döngüsü.</div>
+            </div><div class="mini-card" style="border-top:3px solid #C9A227; background:#FFF;">
+              <div class="mc-title" style="color:#7D610C;">2. Bağlam Temelli</div>
+              <div class="mc-desc">Gerçek yaşam senaryoları ve günlük olaylar üzerinden anlamlı öğrenme.</div>
+            </div><div class="mini-card" style="border-top:3px solid #059669; background:#FFF;">
+              <div class="mc-title" style="color:#065F46;">3. Proje Tabanlı</div>
+              <div class="mc-desc">Disiplinler arası uzun soluklu araştırma ve özgün ürün geliştirme.</div>
+            </div><div class="mini-card" style="border-top:3px solid #4F46E5; background:#FFF;">
+              <div class="mc-title" style="color:#3730A3;">4. Sorgulamaya Dayalı</div>
+              <div class="mc-desc">Soru sorma, hipotez kurma, kanıt toplama ve bilimsel çıkarım.</div>
+            </div><div class="mini-card" style="border-top:3px solid #0D9488; background:#FFF;">
+              <div class="mc-title" style="color:#115E59;">5. İş Birlikli Öğrenme</div>
+              <div class="mc-desc">Heterojen gruplarda olumlu bağlılık ve ortak sorumlulukla öğrenme.</div>
+            </div>
+      </div>
+    </div>
+
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">"Temel Kabuller" öğrencinin önceden bildiği VARSAYILAN bilgiler; "Ön Değerlendirme" ise bunu SINIFTA ÖLÇÜP doğrulama sürecidir!</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">T-13</span>
+        <span class="sec-pill">Ortak Metin 1.4.9</span>
+        <div class="titles">
+          <h1>Farklılaştırma: Zenginleştirme vs. Destekleme (UDL)</h1>
+          <p>6 temel ilke, 4 farklılaştırma boyutu ve kapsayıcı eğitimde iki kanat</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">13 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • TYMM</div>
+      </div>
+    </div>
+
+    <div class="memory-box">
+            <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">İSÜO</strong> ("İçerikle Süreç, Ürünle Ortam")  |  6 İlkenin Kalbi: <strong class="hl">ESNEKLİK</strong>  |  2 Kanat: <strong class="hl">Zenginleştirme + UDL Destekleme</strong></span></div>
+            <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Aynı dağa tırmanan iki sporcudan hızlı olana daha dik ve derin bir rota (<strong class="hl">Zenginleştirme</strong>), desteğe ihtiyacı olana ise işaretli basamaklar, sesli rehber ve ek süre (<strong class="hl">UDL Destekleme</strong>) verilir; hedef aynı zirvedir!</span></div>
+          </div>
+
+    <div class="canvas">
+      <div class="bottom-strip" style="margin-bottom:10px; background:#EEF3F9; border-color:#1E3A5F44;">
+        <div class="strip-item"><strong>6 İLKE:</strong> 1. Esneklik (En kritik!) • 2. Bireysel farklılıklara saygı • 3. Değişime açıklık • 4. Birey-grup dengesi • 5. Kendi hızında ilerleme • 6. Sürekli/çeşitli değerlendirme</div>
+      </div>
+      <div class="grid g2">
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">A</span>
+      <span>ZENGİNLEŞTİRME (İleri Düzey / Programın Ötesi)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Hedef Kitle</strong>
+                <span class="badge" style="background:#FDF8E8; color:#7D610C; border:1px solid #C9A22755;">İLERİ DÜZEY</span>
+              </div>
+              <div class="li-desc">Program bileşenlerine hâkim, yüksek öğrenme potansiyelli öğrenciler.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İçerik</strong>
+                
+              </div>
+              <div class="li-desc">Soyutluk, karmaşıklık, çeşitlilik, seçkin kişiler ve derinleştirme.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Süreç</strong>
+                
+              </div>
+              <div class="li-desc">Üst düzey düşünme, açık uçluluk, keşifçi öğrenme, seçim özgürlüğü.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Ürün &amp; Ortam</strong>
+                
+              </div>
+              <div class="li-desc">Gerçek alıcı kitleye yönelik özgün sentez ürünler ve bağımsız araştırma.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">B</span>
+      <span>DESTEKLEME (UDL — Öğrenme İçin Evrensel Tasarım)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Hedef Kitle</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">EK REHBERLİK</span>
+              </div>
+              <div class="li-desc">Daha fazla zaman, tekrar veya yapılandırılmış desteğe ihtiyaç duyanlar.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>İçerik (UDL)</strong>
+                
+              </div>
+              <div class="li-desc">Sesli kitap, alt yazılı video, küçük parçalara bölme, görsel/simge ipucu.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Süreç (UDL)</strong>
+                
+              </div>
+              <div class="li-desc">Kendi hızında ilerleme, kontrol listesi, adım adım modelleme, akran desteği.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Ürün &amp; Ortam</strong>
+                
+              </div>
+              <div class="li-desc">Uzatılmış süre, alternatif sunum (sözlü/görsel), dikkat dağıtıcısı az ortam.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">Farklılaştırma "her öğrenciye ayrı müfredat yazmak" DEĞİLDİR; Destekleme de öğrencinin "yetersizliği" anlamına gelmez, sadece daha fazla zaman/rehberlik uyarlamasıdır!</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">T-14</span>
+        <span class="sec-pill">Ortak Metin 1.4.10 – 1.4.13</span>
+        <div class="titles">
+          <h1>Okul Temelli Planlama (OTP) &amp; Öğretmen Yansıtmaları</h1>
+          <p>Zümre öğretmenler kurulu özerkliği, yerel esnek süre ve sürekli mesleki gelişim</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">14 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • TYMM</div>
+      </div>
+    </div>
+
+    <div class="memory-box">
+            <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">İPUE</strong> ("İpucu Zümrede!" = <strong class="hl">İ</strong>htiyaç → <strong class="hl">P</strong>lanlama → <strong class="hl">U</strong>ygulama → <strong class="hl">E</strong>tki  |  Yetkili Kurul: <strong class="hl">Zümre Öğretmenler Kurulu</strong>)</span></div>
+            <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Karadeniz'deki bir okul yerel tarımı, İzmir'deki bir okul deniz ekosistemini <strong class="hl">Zümre</strong> kararıyla <strong class="hl">OTP</strong> saatinde işler; dönem sonunda öğretmenler <strong class="hl">Yansıtma</strong> raporlarıyla programı bir sonraki yıl daha da güçlendirir.</span></div>
+          </div>
+
+    <div class="canvas">
+      <div class="flow-4" style="margin-bottom:12px;">
+        <div class="flow-step" style="background:#EEF3F9; border-color:#1E3A5F;"><strong>1. İHTİYAÇ ANALİZİ</strong><span>Okul, çevre ve öğrenci profilini belirleme</span></div>
+        <div class="flow-arrow">➜</div>
+        <div class="flow-step" style="background:#FDF8E8; border-color:#C9A227;"><strong>2. PLANLAMA</strong><span>Zümre kararıyla esnek OTP saatlerini kurgulama</span></div>
+        <div class="flow-arrow">➜</div>
+        <div class="flow-step" style="background:#ECFDF5; border-color:#059669;"><strong>3. UYGULAMA</strong><span>Gezi, proje, yerel kültür ve okuma etkinlikleri</span></div>
+        <div class="flow-arrow">➜</div>
+        <div class="flow-step" style="background:#EEF2FF; border-color:#4F46E5;"><strong>4. ETKİ DEĞERLENDİRME</strong><span>Öğretmen yansıtması ve sonraki yıl için güncelleme</span></div>
+      </div>
+      <div class="grid g2">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Okul Temelli Planlama (OTP)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Yetkili Kurul</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">ZÜMRE</span>
+              </div>
+              <div class="li-desc">Ders kapsamında Zümre Öğretmenler Kurulu kararıyla belirlenir.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kapsam</strong>
+                
+              </div>
+              <div class="li-desc">Araştırma-gözlem, proje, sosyal etkinlik, yerel çalışma, gezi ve okuma.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>4 Adımlı Döngü</strong>
+                
+              </div>
+              <div class="li-desc">1. İhtiyaç Analizi → 2. Planlama → 3. Uygulama → 4. Etki Değerlendirme.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Esnek Süre</strong>
+                
+              </div>
+              <div class="li-desc">Öğretim programlarının süre tablolarında OTP için özel esnek saat ayrılır.</div>
+            </div>
+          </li>
+      </ul>
+      <div class="card-note" style="background:#EEF3F9; color:#1E3A5F; border-left:3px solid #1E3A5F;">Amaç: Okulun yerel kültür, coğrafya ve öğrenci profiliyle programın bütünleşmesi.</div>
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#4F46E5; background:#FFFFFF;">
+    <div class="card-head" style="background:#4338CA; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Öğretmen Yansıtmaları</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#4F46E544;">
+        
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Çift Yönlü Amaç</strong>
+                <span class="badge" style="background:#EEF2FF; color:#3730A3; border:1px solid #4F46E555;">GELİŞİM</span>
+              </div>
+              <div class="li-desc">Hem öğretmenin kendi uygulamasını hem de öğretim programını geliştirmesi.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Yansıtma Araçları</strong>
+                
+              </div>
+              <div class="li-desc">Öz değerlendirme, anekdot kayıtları, mikro öğretim, meslektaş gözlemi.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kurumsal Dönüt</strong>
+                
+              </div>
+              <div class="li-desc">Zümre ve ŞÖK (Şube Öğretmenler Kurulu) raporları + veli/öğrenci dönütü.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#4F46E5;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Sürekli İyileştirme</strong>
+                
+              </div>
+              <div class="li-desc">Programın dinamik biçimde güncellenmesine sahadan veri sağlar.</div>
+            </div>
+          </li>
+      </ul>
+      <div class="card-note" style="background:#EEF2FF; color:#3730A3; border-left:3px solid #4F46E5;">Öğretmen pasif uygulayıcı değil, programı sahada yansıtarak geliştiren aktif uzmandır.</div>
+    </div>
+  </div>
+      </div>
+    </div>
+
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">OTP saatleri merkezi olarak tek tip DAYATILMAZ; okulun yerel imkânları ve öğrenci ihtiyacına göre <strong class="hl">ZÜMRE ÖĞRETMENLER KURULU</strong> tarafından planlanır.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">T-15</span>
+        <span class="sec-pill">Ortak Metin 1.4.11</span>
+        <div class="titles">
+          <h1>Program Dışı Etkinlikler (Sosyal Sorumluluk &amp; Hayat Boyu Öğrenme)</h1>
+          <p>Eğitimi sınıf duvarlarının ötesine taşıyan 2 ana boyut</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">15 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • TYMM</div>
+      </div>
+    </div>
+
+    <div class="memory-box">
+            <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">2 KANAT = S + H</strong> (<strong class="hl">S</strong>osyal Sorumluluk [Gönüllülük &amp; Toplum Hizmeti]  +  <strong class="hl">H</strong>ayat Boyu Öğrenme [Sürekli Gelişim])</span></div>
+            <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Ders zili çaldığında eğitim bitmez: Öğrenci hafta sonu huzurevi ziyaretiyle (<strong class="hl">Sosyal Sorumluluk</strong>) merhameti yaşar, robotik veya sanat kulübüyle (<strong class="hl">Hayat Boyu Öğrenme</strong>) ömür boyu sürecek bir öğrenme tutkusu kazanır.</span></div>
+          </div>
+
+    <div class="canvas">
+      
+  <div class="hub-wrap">
+    <div class="hub">
+      <div class="hub-title">PROGRAM DIŞI ETKİNLİKLER</div>
+      <div class="hub-sub">Okul Sınırlarının Ötesinde Gerçek Yaşam Deneyimi ve Toplumsal Katkı</div>
+    </div>
+  </div>
+      <svg class="conn-svg" viewBox="0 0 1000 38" preserveAspectRatio="none"><circle cx="500" cy="4" r="4.5" fill="#C9A227"/><path d="M 500 2 C 500 20, 250 16, 250 36" fill="none" stroke="#059669" stroke-width="2.6" /><circle cx="250" cy="35" r="4" fill="#059669" /><path d="M 500 2 C 500 20, 750 16, 750 36" fill="none" stroke="#1E3A5F" stroke-width="2.6" /><circle cx="750" cy="35" r="4" fill="#1E3A5F" /></svg>
+      <div class="grid g2">
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Sosyal Sorumluluk Programı (2 Boyut)</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Toplumsal Fayda</strong>
+                <span class="badge" style="background:#ECFDF5; color:#065F46; border:1px solid #05966955;">GÖNÜLLÜLÜK</span>
+              </div>
+              <div class="li-desc">İhtiyaç sahiplerine destek, yaşlı/engelli ziyareti, afet ve çevre duyarlılığı.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Aktif Vatandaşlık</strong>
+                
+              </div>
+              <div class="li-desc">Öğrencinin toplumsal sorunlara duyarlı çözüm üretmesi ve empati geliştirmesi.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Değer-Eylem Köprüsü</strong>
+                
+              </div>
+              <div class="li-desc">Yardımseverlik, sorumluluk ve merhamet değerlerinin somut eyleme dönüşmesi.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Hayat Boyu Öğrenme</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Sürekli Öğrenme</strong>
+                <span class="badge" style="background:#EEF3F9; color:#1E3A5F; border:1px solid #1E3A5F55;">YAŞAM BOYU</span>
+              </div>
+              <div class="li-desc">Okul sonrası da devam eden merak, kendi kendine öğrenme ve yenilenme alışkanlığı.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Çok Yönlü Gelişim</strong>
+                
+              </div>
+              <div class="li-desc">Kulüp, spor, sanat, bilim, teknoloji, kültür ve mesleki keşif etkinlikleri.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kişisel Özerklik</strong>
+                
+              </div>
+              <div class="li-desc">Öğrencinin ilgi ve yeteneğini keşfederek öz düzenleme kazanması.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">Program dışı etkinlikler "boş zaman / eğlence" etkinliği DEĞİLDİR; bütüncül gelişimi (zihinsel, sosyal-duygusal, fiziksel, ahlaki) tamamlayan planlı yaşantılardır.</span>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill">T-16</span>
+        <span class="sec-pill">Ortak Metin 1.4.12</span>
+        <div class="titles">
+          <h1>Kapsamlı Gelişimsel Rehberlik Programı (KGRP)</h1>
+          <p>Tüm öğrencilere yönelik, önleyici-gelişimsel, okul bütününe yayılan rehberlik modeli</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">16 / 16</div>
+        <div class="brand-mini">2027 MEB-EKYS • TYMM</div>
+      </div>
+    </div>
+
+    <div class="memory-box">
+            <div class="mem-row mem-code"><span class="m-icon">◆ HAFIZA ŞİFRESİ</span><span class="m-text"><strong class="hl">A-K-S</strong> ("Rehberliğin 3 Aksı": <strong class="hl">A</strong>kademik • <strong class="hl">K</strong>ariyer • <strong class="hl">S</strong>osyal-Duygusal Gelişim)  |  Önleyici + Gelişimsel + Tüm Öğrenciler</span></div>
+            <div class="mem-row mem-scene"><span class="s-icon">▸ AKILDA KALICI SENARYO</span><span class="s-text">Bir arabanın <strong class="hl">AKS</strong>'ı bozulmadan önce düzenli bakım yapılır: <strong class="hl">KGRP</strong> de sorun çıkmasını beklemez; tüm öğrencileri <strong class="hl">Akademik, Kariyer ve Sosyal-Duygusal</strong> yönden önleyici ve gelişimsel biçimde destekler.</span></div>
+          </div>
+
+    <div class="canvas">
+      
+  <div class="hub-wrap">
+    <div class="hub">
+      <div class="hub-title">TYMM KAPSAMLI GELİŞİMSEL REHBERLİK PROGRAMI (KGRP)</div>
+      <div class="hub-sub">Tüm Öğrenciler İçin • Önleyici &amp; Gelişimsel • Okul Geneli İş Birliği</div>
+    </div>
+  </div>
+      <svg class="conn-svg" viewBox="0 0 1000 38" preserveAspectRatio="none"><circle cx="500" cy="4" r="4.5" fill="#C9A227"/><path d="M 500 2 C 500 20, 166.66666666666666 16, 166.66666666666666 36" fill="none" stroke="#1E3A5F" stroke-width="2.6" /><circle cx="166.66666666666666" cy="35" r="4" fill="#1E3A5F" /><path d="M 500 2 C 500 20, 500 16, 500 36" fill="none" stroke="#C9A227" stroke-width="2.6" /><circle cx="500" cy="35" r="4" fill="#C9A227" /><path d="M 500 2 C 500 20, 833.3333333333334 16, 833.3333333333334 36" fill="none" stroke="#059669" stroke-width="2.6" /><circle cx="833.3333333333334" cy="35" r="4" fill="#059669" /></svg>
+      <div class="grid g3">
+        
+  <div class="card" style="border-color:#1E3A5F; background:#FFFFFF;">
+    <div class="card-head" style="background:#1E3A5F; color:#FFFFFF;">
+      <span class="c-num">1</span>
+      <span>Akademik Gelişim Alanı</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#1E3A5F44;">
+        
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Öğrenmeyi Öğrenme</strong>
+                
+              </div>
+              <div class="li-desc">Verimli ders çalışma, zaman yönetimi ve hedef belirleme.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#1E3A5F;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Okula Uyum</strong>
+                
+              </div>
+              <div class="li-desc">Üst öğrenime geçiş ve akademik motivasyon desteği.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#C9A227; background:#FFFFFF;">
+    <div class="card-head" style="background:#B38B16; color:#FFFFFF;">
+      <span class="c-num">2</span>
+      <span>Kariyer Gelişimi Alanı</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#C9A22744;">
+        
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kendini &amp; Meslekleri Tanıma</strong>
+                
+              </div>
+              <div class="li-desc">İlgi, yetenek ve değerlerin mesleklerle eşleştirilmesi.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#C9A227;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Kariyer Planlama</strong>
+                
+              </div>
+              <div class="li-desc">Gelecek tasarımı ve üretken toplumsal rol bilinci.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+        
+  <div class="card" style="border-color:#059669; background:#FFFFFF;">
+    <div class="card-head" style="background:#047857; color:#FFFFFF;">
+      <span class="c-num">3</span>
+      <span>Sosyal-Duygusal Gelişim Alanı</span>
+    </div>
+    <div class="card-body">
+      <ul class="tree" style="border-left-color:#05966944;">
+        
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>SDB &amp; Değer Uyumu</strong>
+                
+              </div>
+              <div class="li-desc">Öz farkındalık, duygu düzenleme, sağlıklı iletişim ve empati.</div>
+            </div>
+          </li>
+          <li>
+            <span class="dot" style="background:#059669;"></span>
+            <div class="li-wrap">
+              <div class="li-top">
+                <strong>Güvenli Yaşam</strong>
+                
+              </div>
+              <div class="li-desc">Zorbalıkla mücadele, mahremiyet ve psikolojik sağlamlık.</div>
+            </div>
+          </li>
+      </ul>
+      
+    </div>
+  </div>
+      </div>
+      <div class="bottom-strip" style="margin-top:10px;">
+        <div class="strip-item"><strong>KGRP Temel İlkeleri:</strong> Tüm öğrencilere açıktır • Gelişim dönemlerine göre aşamalıdır • Sınıf rehber öğretmeni, rehber öğretmen/psikolojik danışman, okul yönetimi ve veli eşgüdümüyle yürütülür.</div>
+      </div>
+    </div>
+
+    <div class="trap-bar">
+      <span class="trap-badge">▲ ÖSYM SINAV TUZAĞI</span>
+      <span class="trap-text">KGRP yalnızca "sorunlu öğrencilere kriz anında müdahale" DEĞİLDİR; TÜM öğrencilere yönelik, ÖNLEYİCİ, GELİŞİMSEL ve öğretmen-yönetici-veli iş birliğine dayalıdır!</span>
+    </div>
+  </section>
+  
+  <section class="page back-page">
+    <div class="top-bar">
+      <div class="top-left">
+        <span class="code-pill" style="background:#C9A227; color:#12243B;">ÖZET</span>
+        <span class="sec-pill">Sınav Sabahı 5 Dakikalık Tekrar</span>
+        <div class="titles">
+          <h1>Tek Bakışta TYMM: Kritik Sayılar, 16 Hafıza Şifresi &amp; 5 ÖSYM Tuzağı</h1>
+          <p>Tüm kitapçığın en sık sorulan rakamları, akılda kalıcı şifreleri ve çeldirici ayrımları tek sayfada</p>
+        </div>
+      </div>
+      <div class="top-right">
+        <div class="page-num">18 / 18</div>
+        <div class="brand-mini">ARKA KAPAK • ÖZET KARTI</div>
+      </div>
+    </div>
+
+    <div class="back-sec-title">1. TYMM KRİTİK SAYILAR TABLOSU (SINAVDA EN ÇOK SORULAN RAKAMLAR)</div>
+    <div class="stat-grid">
+      <div class="stat-card"><strong>3 Selim</strong><span>Akıl • Kalp • Zevk</span></div><div class="stat-card"><strong>4 Bütünlük</strong><span>O • E • Z • A</span></div><div class="stat-card"><strong>5 NİZAM</strong><span>5 Temel Denge</span></div><div class="stat-card"><strong>10 Profil</strong><span>3 Kalp • 3 Zihin • 4 Kişilik</span></div><div class="stat-card"><strong>3 + 20 KB</strong><span>KB3 (KEP) + 20 KB2</span></div><div class="stat-card"><strong>10 Alan</strong><span>Sosyal 17 • Fen/Sanat 13</span></div><div class="stat-card"><strong>21 Eğilim</strong><span>6 Benlik • 5 Sosyal • 10 Ent.</span></div><div class="stat-card"><strong>9 SDB</strong><span>3 Benlik • 3 Sosyal • 3 Ortak</span></div><div class="stat-card"><strong>20 Değer</strong><span>3 Çatı + 6 Kiş. + 7 Sos. + 4 Fiz.</span></div><div class="stat-card"><strong>9 OB × 3</strong><span>Farkındalık → İşlev → Eylem</span></div><div class="stat-card"><strong>4 + 5 Akış</strong><span>4 Yaşantı + 5 Yaklaşım</span></div><div class="stat-card"><strong>6 İlke / 4 Boyut</strong><span>Esneklik • İ-S-Ü-O</span></div>
+    </div>
+
+    <div class="back-bottom">
+      <div class="back-panel" style="border-color:#1E3A5F;">
+        <div class="bp-head" style="background:#1E3A5F;">2. 16 HAFIZA ŞİFRESİ TEK LİSTEDE</div>
+        <div class="cheat-grid">
+          <div class="ch-item"><span>T-01</span><strong>ÖZEA + 3 Selim + NİZAM</strong></div><div class="ch-item"><span>T-02</span><strong>3 Kalp + 3 Zihin + 4 Kişilik</strong></div><div class="ch-item"><span>T-03</span><strong>TÜB (Tematik • Ünite • Beceri)</strong></div><div class="ch-item"><span>T-04</span><strong>KEP (Karar • Eleştirel • Problem)</strong></div><div class="ch-item"><span>T-05</span><strong>ÇIKTI = B + İ + S</strong></div><div class="ch-item"><span>T-06</span><strong>6 Benlik + 5 Sosyal + 10 Entelektüel</strong></div><div class="ch-item"><span>T-07</span><strong>3×3 = 9 SDB | Kesişim: UES</strong></div><div class="ch-item"><span>T-08</span><strong>3 Çatı: AS-S | 4 Fiziksel: DEMET</strong></div><div class="ch-item"><span>T-09</span><strong>F-İ-E (Fark Et → İşlet → Eyleme Geç)</strong></div><div class="ch-item"><span>T-10</span><strong>OKİÜ (Olgusal • Kav. • İşl. • Üst B.)</strong></div><div class="ch-item"><span>T-11</span><strong>T-B-D + S1R (Sınıf İçi, En Az 1)</strong></div><div class="ch-item"><span>T-12</span><strong>KÖK-U (4 Aşama) + YAB-PSİ (5 Yak.)</strong></div><div class="ch-item"><span>T-13</span><strong>İSÜO + ESNEKLİK (Zengin. / UDL)</strong></div><div class="ch-item"><span>T-14</span><strong>İPUE (İhtiyaç-Plan-Uyg.-Etki / Zümre)</strong></div><div class="ch-item"><span>T-15</span><strong>2 Kanat: Sosyal Sor. + Hayat Boyu</strong></div><div class="ch-item"><span>T-16</span><strong>A-K-S (Akademik • Kariyer • S-D)</strong></div>
+        </div>
+      </div>
+
+      <div class="back-panel" style="border-color:#BE123C;">
+        <div class="bp-head" style="background:#BE123C;">3. EN ÇOK KARIŞTIRILAN 5 ÖSYM İKİLİSİ</div>
+        <div class="pair-list">
+          <div class="pair-item"><strong>1. Yetkinlik ↔ Erdem:</strong> Yetkinlik bilgi+beceri donanımıdır; Erdem ruhsal olgunluk ve ahlaki meziyetlerdir.</div>
+          <div class="pair-item"><strong>2. E1.6 Seçicilik ↔ E2.2 Sorumluluk:</strong> E1.6 Benlik eğilimi <em>Seçicilik</em>tir; Sorumluluk E2.2 Sosyal eğilimdedir.</div>
+          <div class="pair-item"><strong>3. Çatı Değerler ↔ Aile/Sosyal Değerler:</strong> Çatı yalnızca 3 tanedir (Adalet, Saygı, Sorumluluk); Sevgi ve Vatanseverlik Sosyal (7) alandadır.</div>
+          <div class="pair-item"><strong>4. Temel Kabuller ↔ Ön Değerlendirme:</strong> Temel kabul <em>varsayılan</em> ön bilgidir; Ön değerlendirme bunu sınıfta <em>ölçüp</em> doğrulamaktır.</div>
+          <div class="pair-item"><strong>5. Zenginleştirme ↔ UDL Destekleme:</strong> İkisi de ayrı müfredat değildir; Zenginleştirme ileri derinleştirme, Destekleme ek zaman/rehberlik uyarlamasıdır.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="trap-bar" style="background:#EEF3F9; border-color:#1E3A5F55;">
+      <span class="trap-badge" style="background:#1E3A5F; color:#F3DE9A;">★ ÇALIŞMA İPUCU</span>
+      <span class="trap-text" style="color:#1E3A5F;">Bu sayfayı sınav haftasında günde 1 kez (3 dakika) tara; kapaktaki <strong>○ ○ ○</strong> dairelerini 3 tekrar bitirdikçe doldur!</span>
+    </div>
+  </section>
+</body>
+</html>

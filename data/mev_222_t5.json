@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-222",
+  "modul_adi": "222 Sayılı İlköğretim ve Eğitim Kanunu",
+  "test_no": 5,
+  "test_adi": "222 Genel Hükümler, Mecburi Öğrenim Çağı ve Kurumların Sınıflandırılması (m.1–14)",
+  "sorular": [
+    {
+      "id": "mev-222-t5-s01",
+      "kazanim": "222 sayılı Kanun'da mecburi ilköğretim çağı yaş grubunu ve birinci sınıfa kayıt yaş ölçütünü bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun güncel hükmüne göre mecburi ilköğretim çağı hangi yaş grubundaki çocukları kapsar ve ilkokulların birinci sınıflarına hangi tarihte kaç ayını dolduran çocukların kaydı yapılır?",
+      "siklar": {
+        "A": "5-13 yaş grubu — O yılın 30 Eylül tarihinde 66 ayını dolduran çocukların kaydı yapılır.",
+        "B": "6-14 yaş grubu — O yılın 31 Aralık tarihinde 72 ayını dolduran çocukların kaydı yapılır.",
+        "C": "6-13 yaş grubu — O yılın 30 Eylül tarihinde 69 ayını dolduran çocukların kaydı yapılır.",
+        "D": "7-14 yaş grubu — O yılın 31 Aralık tarihinde 78 ayını dolduran çocukların kaydı yapılır.",
+        "E": "5-14 yaş grubu — O yılın 1 Eylül tarihinde 72 ayını doldurmuş olan çocukların kaydı yapılır."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 7180 sayılı Kanun ile değişik 3'üncü maddesine göre mecburi ilköğretim çağı 6-14 yaş grubundaki çocukları kapsar ve ilkokulların birinci sınıflarına o yılın 31 Aralık tarihinde 72 ayını dolduran çocukların kaydı yapılır. En güçlü çeldirici olan C şıkkındaki 69 ay sınırı Kanun metninde değil, Millî Eğitim Bakanlığı Okul Öncesi Eğitim ve İlköğretim Kurumları Yönetmeliği'nde düzenlenen kayıt takvimine ait bir ayrıntıdır.",
+      "ilgili_kavramlar": [
+        "Mecburi İlköğretim Çağı",
+        "6-14 Yaş Grubu",
+        "72 Ay",
+        "31 Aralık"
+      ]
+    },
+    {
+      "id": "mev-222-t5-s02",
+      "kazanim": "222 sayılı Kanun'da ilköğretimin temel niteliğini ve verildiği kurumları bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun genel hükümlerine göre ilköğretimle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "İlköğretim, kadın erkek bütün Türklerin millî gayelere uygun olarak bedeni, zihni ve ahlaki gelişmelerine hizmet eden temel eğitimdir.",
+        "B": "İlköğretim, ilköğrenim kurumlarında verilir; öğrenim çağında bulunan kız ve erkek çocuklar için mecburi ve Devlet okullarında parasızdır.",
+        "C": "Türk vatandaşı kız ve erkek çocuklar ilköğrenimlerini resmî veya özel Türk ilköğretim okullarında yapmakla mükelleftirler.",
+        "D": "İlköğretim kurumlarının ilkokul ve ortaokul olarak tek bir bina içinde birleşik okullar hâlinde kurulması kanunen esastır.",
+        "E": "İlköğretim kurumu, dört yıl süreli ve zorunlu ilkokul ile dört yıl süreli ve zorunlu ortaokuldan oluşan bir bütünlük taşır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 7'nci maddesine göre ilköğretim kurumlarının ilkokul ve ortaokul olarak bağımsız okullar hâlinde kurulması esastır; ancak imkân ve şartlara göre ortaokullar, ilkokullarla veya liselerle birlikte de kurulabilir. D şıkkı istisnai durumu kural gibi sunduğu için yanlıştır. En güçlü çeldirici olan C şıkkı ise Kanun'un 4'üncü maddesindeki resmî veya özel Türk ilköğretim okullarında öğrenim yükümlülüğünü doğru aktarmaktadır.",
+      "ilgili_kavramlar": [
+        "Bağımsız Kurulma Esası",
+        "İlkokul ve Ortaokul",
+        "Zorunlu ve Parasız Eğitim",
+        "Genel Hükümler"
+      ]
+    },
+    {
+      "id": "mev-222-t5-s03",
+      "kazanim": "İsteğe bağlı ilköğretim kurumlarının kapsamını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre isteğe bağlı ilköğretim kurumları aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Okul öncesi eğitim kurumları ile tamamlayıcı sınıflar ve kurslar",
+        "B": "Okul öncesi eğitim kurumları ile özel eğitime muhtaç çocuk okulları",
+        "C": "Gezici okullar ile yetiştirici ve tamamlayıcı sınıflar ve kurslar",
+        "D": "Pansiyonlu ilköğretim okulları ile okul öncesi eğitim kurumları",
+        "E": "Yatılı ilköğretim bölge okulları ile tamamlayıcı sınıflar ve kurslar"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 6'ncı maddesi ilköğretim kurumlarını mecburi ve isteğe bağlı olmak üzere ikiye ayırır. İsteğe bağlı ilköğretim kurumları; okul öncesi eğitim kurumları ile tamamlayıcı sınıflar ve kurslardan oluşur. En güçlü çeldirici olan C şıkkındaki gezici okullar ve yetiştirici sınıflar ise Kanun'un aynı maddesinde mecburi ilköğretim kurumları arasında sayılmıştır.",
+      "ilgili_kavramlar": [
+        "İsteğe Bağlı Kurumlar",
+        "Okul Öncesi Eğitim",
+        "Tamamlayıcı Sınıflar",
+        "Madde 6"
+      ]
+    },
+    {
+      "id": "mev-222-t5-s04",
+      "kazanim": "Yetiştirici ve tamamlayıcı sınıflar ve kursların açılma amaçlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 11'inci maddesine göre mecburi kapsamda açılan yetiştirici ve tamamlayıcı sınıflar ve kursların amaçları arasında:\nI. Mecburi ilköğrenim çağında bulundukları hâlde öğrenimlerini yaşıtlarıyla birlikte zamanında yapmamış olan çocuklara kısa yoldan ilköğrenim vermek,\nII. Yetişmelerine lüzum görülen çocukları ilköğretim okuluna hazırlamak,\nIII. İlköğretim okulunu bitirmiş olup henüz mecburi öğrenim çağında bulunan ve üst dereceli öğrenim kurumlarına gidemeyecek olanların genel bilgilerini artırmak ve iş-üretim hayatına faydalı bilgi ve maharetler kazandırmak\nhususlarından hangileri yer alır?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 11'inci maddesinde yetiştirici ve tamamlayıcı sınıflar ve kursların üç temel amacı sayılmıştır: yaşıtlarıyla zamanında öğrenim yapmamış çağ çocuklarına kısa yoldan ilköğrenim vermek, yetişmelerine lüzum görülenleri ilköğretim okuluna hazırlamak ve ilköğretimi bitirip hâlâ mecburi çağda olup üst kurumlara gidemeyeceklerin genel bilgilerini ile iş-üretim maharetlerini geliştirmek. En güçlü çeldirici olan B şıkkı, üçüncü amacın yalnızca isteğe bağlı kurslara ait olduğunu sanarak bu öncülü dışlamaktadır.",
+      "ilgili_kavramlar": [
+        "Yetiştirici Sınıflar",
+        "Tamamlayıcı Kurslar",
+        "İş ve Üretim Hayatı",
+        "Madde 11"
+      ]
+    },
+    {
+      "id": "mev-222-t5-s05",
+      "kazanim": "Köy okullarının yayla ve otlak göçü durumundaki statüsü ile bölge okullarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 9 ve 10'uncu maddelerine göre yerleşim yerlerinin özelliklerine bağlı ilköğretim teşkilatlanması hakkında:\nI. Köy okulunun bulunduğu yerleşim yerinin halkı, iş ve üretim hayatının gereği veya olağanüstü sebeplerle yayla, otlak ve bağ gibi yerlere taşındığında köy okulu da halkıyla birlikte göçecek şekilde düzenlenmiş olmalıdır.\nII. Nüfusun az veya dağınık olduğu yerlerde köyler gruplaştırılarak merkezi durumda olan veya durumu uygun bulunan köylerde ilköğretim bölge okulları ve bunlara bağlı pansiyonlar kurulur.\nIII. Gruplaştırmanın mümkün olmadığı dağınık yerleşimlerde yatılı ilköğretim bölge okulları veya gezici okullar açılabilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız II",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 9'uncu maddesi nüfusun az veya dağınık olduğu yerlerde merkezi köylerde ilköğretim bölge okulları ve pansiyonlar kurulmasını, gruplaştırmanın mümkün olmadığı yerlerde ise yatılı ilköğretim bölge okulları veya gezici okullar açılmasını öngörür. 10'uncu maddeye göre de yayla, otlak ve bağ gibi yerlere taşınan köy halkıyla birlikte köy okulu da göçecek ve gidilen yerde hemen günlük çalışmasını sürdürecek şekilde düzenlenir. En güçlü çeldirici olan D şıkkı, 10'uncu maddedeki göçer köy okulu hükmünü gözden kaçırmaktadır.",
+      "ilgili_kavramlar": [
+        "Köy Okulunun Göçmesi",
+        "İlköğretim Bölge Okulu",
+        "Gezici Okul",
+        "Madde 9-10"
+      ]
+    },
+    {
+      "id": "mev-222-t5-s06",
+      "kazanim": "Özel eğitime muhtaç çocuklar ile okul öncesi kurumların yasal dayanağını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 12 ve 13'üncü maddelerine göre:\nI. Mecburi ilköğrenim çağında bulundukları hâlde zihnen, bedenen, ruhen ve sosyal bakımdan engelli olan çocukların özel eğitim ve öğretim görmeleri sağlanır.\nII. Okul öncesi eğitim kurumlarında mecburi öğrenim çağına gelmemiş olan çocuklar eğitilir.\nIII. Okul öncesi eğitim kurumları yalnızca Millî Eğitim Bakanlığı tarafından açılabilir; gerçek veya tüzel kişilerce açılamaz.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 12'nci maddesi mecburi çağda olup zihnen, bedenen, ruhen ve sosyal bakımdan engelli çocukların özel eğitim ve öğretim görmelerinin sağlanacağını hükme bağlar; 13'üncü madde ise okul öncesi kurumlarında mecburi öğrenim çağına gelmemiş çocukların eğitileceğini belirtir. III. öncül yanlıştır; çünkü 13'üncü madde gereğince okul öncesi kurumları gerçek kişiler, tüzel kişiler, belediyeler, özel idareler ve Devlet tarafından açılabilir. En güçlü çeldirici olan E şıkkı açma yetkisindeki bu genişliği atlamaktadır.",
+      "ilgili_kavramlar": [
+        "Özel Eğitim",
+        "Okul Öncesi Kurumları",
+        "Kurum Açma Yetkisi",
+        "Madde 12-13"
+      ]
+    },
+    {
+      "id": "mev-222-t5-s07",
+      "kazanim": "İlköğretim kurumlarında bulunması gereken görevlilerin yasal kapsamını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 14'üncü maddesine göre ilköğretim kurumlarında bulunacak görevlilerle ilgili olarak:\nI. Müdür ve müdür yardımcıları ile sınıf, branş, okul öncesi, özel eğitim öğretmenleri ve gezici öğretmenler ilköğretim görevlileri arasındadır.\nII. Usta öğreticiler ve rehberlik uzmanları ilköğretim kurumlarında bulunacak görevliler kapsamında sayılmıştır.\nIII. Sağlık, teknik, genel idare ve yardımcı hizmetler sınıflarına dâhil personel ile diğer görevlilerin görev, yetki ve sorumlulukları Millî Eğitim Bakanlığınca çıkarılacak yönetmelikle belirlenir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 14'üncü maddesinde ilköğretim kurumlarında bulunacak görevliler açıkça sayılmıştır: müdür, müdür yardımcıları, sınıf, branş, okul öncesi, özel eğitim öğretmenleri, gezici öğretmenler, usta öğreticiler, rehberlik uzmanları ile sağlık, teknik, genel idare ve yardımcı hizmetler sınıflarına dâhil personel ve diğer görevliler. Bu görevlilerin görev, yetki ve sorumlulukları da MEB yönetmeliğiyle düzenlenir. En güçlü çeldirici olan B şıkkı, diğer hizmet sınıflarının görevliler arasında sayıldığını ve yönetmelikle düzenlendiğini gözden kaçırmaktadır.",
+      "ilgili_kavramlar": [
+        "İlköğretim Görevlileri",
+        "Rehberlik Uzmanları",
+        "Usta Öğreticiler",
+        "Madde 14"
+      ]
+    },
+    {
+      "id": "mev-222-t5-s08",
+      "kazanim": "Yurt dışında bulunma veya sağlık sebebiyle özel öğretim gören öğrencinin okula kabulünü senaryoda çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Ailesinin görevi nedeniyle üç yıl yurt dışında yaşayan ve mecburi ilköğretim çağında bulunan 10 yaşındaki Kerem, bu süre boyunca ailesinin sağladığı imkânlarla özel olarak öğretim görmüş, Türkiye'ye döndüğünde mahallesindeki devlet ilköğretim okuluna başvurmuştur. Okul müdürü, Kerem'in hangi sınıfa yerleştirileceğine karar vermek istemektedir. 222 sayılı İlköğretim ve Eğitim Kanunu'na göre okul müdürünün izlemesi gereken yasal yol aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kerem'in yurt dışında aldığı özel öğretimi geçersiz sayarak doğrudan birinci sınıfa kaydını yapmak",
+        "B": "Kerem'i imtihanla ve yaşına göre layık olduğu ilköğretim okulu sınıfına veya mezuniyet imtihanına almak",
+        "C": "Kerem'i herhangi bir sınav uygulamaksızın yalnızca doğum yılına bakarak yaşıtlarının bulunduğu sınıfa kaydetmek",
+        "D": "Kerem'i bir yıl boyunca zorunlu olarak isteğe bağlı tamamlayıcı kurslara yönlendirip sonrasında nakil almak",
+        "E": "Kerem'in sınıf tespiti için dosyasını doğrudan il özel idaresine ve köy ihtiyar heyetine sevk ederek karar beklemek"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 4'üncü maddesine göre mecburi öğretim çağında olup da memleket dışında olmak, oturduğu yerde okul bulunmamak veya sağlık durumu dolayısıyla ilköğretim okuluna devam edemeyen vatandaşlardan özel olarak öğretim görenler imtihanla ve yaşlarına göre layık oldukları ilköğretim okulu sınıflarına veya mezuniyet imtihanlarına alınırlar. En güçlü çeldirici olan C şıkkı imtihan şartını atlayarak yalnızca yaşa göre doğrudan yerleştirme öngördüğü için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Özel Öğretim Görenler",
+        "İmtihanla Sınıf Tespiti",
+        "Memleket Dışında Olma",
+        "Madde 4"
+      ]
+    },
+    {
+      "id": "mev-222-t5-s09",
+      "kazanim": "İlköğretim kurumlarının kurulma esası ve ortaokulların diğer okullarla birlikte kurulmasını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Nüfusu hızla artan bir ilçede yeni eğitim yatırımları planlanırken ilçe millî eğitim müdürü, müstakil bina bulunmayan bir mahallede açılacak ortaokulun mevcut bir ilkokul veya lise bünyesinde kurulup kurulamayacağı konusunda şube müdürleriyle değerlendirme yapmaktadır. 222 sayılı İlköğretim ve Eğitim Kanunu'na göre bu konuda uygulanacak doğru hukuki esas aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İlkokul ve ortaokullar hiçbir istisna olmaksızın daima ayrı kampüslerde ve bağımsız müdürlüklerle kurulmak zorundadır.",
+        "B": "Ortaokullar yalnızca ilkokullarla birlikte kurulabilir; ortaöğretim kademesindeki liselerle aynı bünyede kurulması yasaktır.",
+        "C": "Ortaokullar yalnızca il özel idaresinin meclis kararıyla bağımsız kurulabilir; ilkokulla birleşik kurulum yapılamaz.",
+        "D": "Bütün ilköğretim kurumlarının sekiz yıllık kesintisiz tek okul hâlinde kurulması kanunen zorunlu kılınmıştır.",
+        "E": "Bağımsız kurulmaları esastır; imkân ve şartlara göre ortaokullar ilkokul veya liselerle birlikte kurulabilir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 6287 sayılı Kanun ile değişik 7'nci maddesine göre ilköğretim kurumlarının ilkokul ve ortaokul olarak bağımsız okullar hâlinde kurulması esastır; ancak imkân ve şartlara göre ortaokullar, ilkokullarla veya liselerle birlikte de kurulabilir. En güçlü çeldirici olan B şıkkı ortaokulların liselerle birlikte kurulabileceği hükmünü reddettiği için hatalıdır; D şıkkı ise 2012 öncesi 8 yıllık kesintisiz dönemdeki eski düzenlemeye atıf yaptığı için güncel mevzuata aykırıdır.",
+      "ilgili_kavramlar": [
+        "Bağımsız Okul Esası",
+        "Ortaokulların Kurulması",
+        "İmkân ve Şartlar",
+        "Madde 7"
+      ]
+    },
+    {
+      "id": "mev-222-t5-s10",
+      "kazanim": "Yaz aylarında yaylaya göçen köy topluluğunda ilköğretim hizmetinin devamlılığını senaryoda çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Hayvancılıkla geçinen bir dağ köyünün sakinleri, her yıl iş ve üretim hayatlarının gereği olarak ilkbahar sonundan sonbahar başına kadar yüksek rakımlı bir yaylaya taşınmaktadır. Köy okulunda görev yapan müdür yetkili öğretmen, köy halkı yaylaya göçtüğünde öğrencilerin eğitim-öğretim sürecinin nasıl yürütülmesi gerektiğini ilçe millî eğitim müdürlüğüne sormuştur. 222 sayılı İlköğretim ve Eğitim Kanunu'na göre doğru uygulama aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Köy halkı yaylaya taşındığı tarihte okul otomatik olarak kapatılır ve öğrencilerin devamsızlığı mazeretli sayılarak yıl sonu beklenir.",
+        "B": "Köy okulundaki öğrenciler zorunlu olarak il merkezindeki yatılı bölge okuluna nakledilir ve yaylada eğitim faaliyeti kesinlikle yapılmaz.",
+        "C": "Köy okulu da halkıyla birlikte göçecek şekilde düzenlenir ve gidilen yerde hemen günlük çalışmasını ve görevini devam ettirir.",
+        "D": "Yaylaya göçen öğrencilerin kayıtları geçici olarak silinir ve ertesi öğretim yılında seviye tespit sınavıyla yeniden okula alınırlar.",
+        "E": "Öğrenciler yaylada kaldıkları sürece yalnızca muhtarlık gözetiminde bireysel çalışma yapar, öğretmen köy merkezinde kalır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 10'uncu maddesi uyarınca köy okulunun bulunduğu yerleşim yerinin halkı, iş ve üretim hayatının gereği olarak veya olağanüstü sebeplerle yayla, otlak ve bağ gibi yerlere taşındığında köy okulu da halkıyla birlikte göçecek şekilde düzenlenmiş olmalı ve gidilen yerde hemen günlük çalışmasını ve görevini devam ettirmelidir. En güçlü çeldirici olan B şıkkı, yatılı bölge okulunun ancak nüfusun dağınık olup gruplaştırmanın mümkün olmadığı yerlerde çözüm olarak öngörüldüğünü gözden kaçırmaktadır.",
+      "ilgili_kavramlar": [
+        "Göçer Köy Okulu",
+        "Yayla ve Otlak",
+        "Eğitimin Sürekliliği",
+        "Madde 10"
+      ]
+    }
+  ]
+}

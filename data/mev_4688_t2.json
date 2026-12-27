@@ -1,0 +1,325 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4688",
+  "modul_adi": "4688 Sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+  "test_no": 44,
+  "test_adi": "4688 Sayılı Kanun — Derinlik Testi 2 (Organlar, Denetim, Üyelikten Çekilme ve Hakem Kurulu)",
+  "sorular": [
+    {
+      "id": "mev-4688-t2-s01",
+      "kazanim": "4688 sayılı Kanun'da belirtilen zorunlu organları tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kanun'a göre sendika şubesi, sendika ve konfederasyonların zorunlu organları aşağıdakilerin hangisinde birlikte ve eksiksiz olarak verilmiştir?",
+      "siklar": {
+        "A": "Genel kurul, yönetim kurulu, yürütme kurulu ve yüksek danışma kurulu",
+        "B": "Genel kurul, temsilciler kurulu, denetleme kurulu ve mali işler kurulu",
+        "C": "Genel kurul, yönetim kurulu, denetleme kurulu ve disiplin kurulu",
+        "D": "Başkanlar kurulu, yönetim kurulu, denetleme kurulu ve tahkim kurulu",
+        "E": "Genel kurul, yönetim kurulu, eğitim kurulu ve denetleme kurulu"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'a göre sendika şubesi, sendika ve konfederasyonların zorunlu organları genel kurul, yönetim kurulu, denetleme kurulu ve disiplin kuruludur. Diğer seçeneklerde geçen yürütme, temsilciler veya başkanlar kurulları zorunlu organ olmayıp tüzüklerde öngörülebilecek isteğe bağlı organlardandır.",
+      "ilgili_kavramlar": [
+        "Zorunlu Organlar",
+        "Genel Kurul",
+        "Disiplin Kurulu"
+      ]
+    },
+    {
+      "id": "mev-4688-t2-s02",
+      "kazanim": "4688 sayılı Kanun'a göre sendika ve konfederasyonların ilk genel kurul süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kanun'a göre sendika veya konfederasyonun ilk genel kurulu, tüzel kişilik kazanmasından başlayarak en geç ne kadar süre içinde yapılır?",
+      "siklar": {
+        "A": "Altı ay içinde",
+        "B": "Üç ay içinde",
+        "C": "Dört ay içinde",
+        "D": "Dokuz ay içinde",
+        "E": "Bir yıl içinde"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun uyarınca sendika veya konfederasyonun ilk genel kurulu tüzel kişilik kazanmasından başlayarak altı ay içinde yapılır. En güçlü çeldirici olan E şıkkındaki bir yıl veya dört yıl ifadeleri ilk genel kurul için değil; olağan genel kurulun en fazla dört yılda bir yapılması kuralıyla karıştırılmamalıdır.",
+      "ilgili_kavramlar": [
+        "İlk Genel Kurul",
+        "Tüzel Kişilik",
+        "Altı Ay Süresi"
+      ]
+    },
+    {
+      "id": "mev-4688-t2-s03",
+      "kazanim": "4688 sayılı Kanun'da yıllık hesapların bağımsız denetim dayanağını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kanun'a göre sendikalar ve konfederasyonların yıllık hesapları aşağıdaki kanunların hangisine göre denetim yetkisi almış meslek mensupları tarafından denetlenerek bağımsız denetim raporu hazırlanır?",
+      "siklar": {
+        "A": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+        "B": "657 sayılı Devlet Memurları Kanunu çerçevesinde",
+        "C": "213 sayılı Vergi Usul Kanunu hükümlerine göre",
+        "D": "6085 sayılı Sayıştay Kanunu hükümlerine göre",
+        "E": "3568 sayılı Meslek Mensupları Kanunu"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun uyarınca sendika ve konfederasyonların yıllık hesapları 1.6.1989 tarihli ve 3568 sayılı Kanun'a göre denetim yetkisi almış meslek mensupları tarafından denetlenerek bağımsız denetim raporu hazırlanır ve genel kurula sunulur. C şıkkındaki 213 sayılı Vergi Usul Kanunu ise yalnızca demirbaş sayılan eşyaların belirlenmesi ve deftere kaydedilmesi bağlamında geçmektedir.",
+      "ilgili_kavramlar": [
+        "İdari ve Mali Denetim",
+        "3568 Sayılı Kanun",
+        "Bağımsız Denetim Raporu"
+      ]
+    },
+    {
+      "id": "mev-4688-t2-s04",
+      "kazanim": "4688 sayılı Kanun'da genel kurulun görevlerini diğer organ veya işveren görevlerinden ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kanun hükümlerine göre aşağıdakilerden hangisi genel kurulların görev ve yetkileri arasında **yer almaz**?",
+      "siklar": {
+        "A": "Sendika zorunlu organlarına üye seçimi ve tüzük değişikliği yapılması",
+        "B": "Aylık ödenti kesilen üye listesinin her ay işyerinde ilan edilmesi",
+        "C": "Taşınmaz malların alım ve satımı için yönetim kuruluna yetki verilmesi",
+        "D": "Aynı hizmet kolunda bulunan başka bir sendika ile birleşme ve katılma",
+        "E": "Konfederasyonlara ve uluslararası kuruluşlara üye olma veya çekilme"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'a göre sendikaya üye olan ve üyelik ödentisi kesilen kamu görevlilerinin listesini her ayın son haftasında işyerinde herkesin görebileceği yerde ilan etmek genel kurulun değil, kamu işvereninin görevidir. A, C, D ve E şıklarındaki işlemler ise doğrudan genel kurulun münhasır görev ve yetkileri arasındadır.",
+      "ilgili_kavramlar": [
+        "Genel Kurul Görevleri",
+        "Kamu İşvereni Yükümlülüğü",
+        "Ödenti Listesi"
+      ]
+    },
+    {
+      "id": "mev-4688-t2-s05",
+      "kazanim": "4688 sayılı Kanun'da genel kurul toplantı zamanı, rapor bildirimi ve olağanüstü toplantı şartlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kanun'un genel kurulların toplantı usullerine ilişkin;\nI. Olağan genel kurul toplantıları dört yılı aşmamak üzere tüzüklerde belirtilen sürede yapılır.\nII. Faaliyet ve hesap raporu ile denetleme kurulu raporu toplantı tarihinden en az otuz gün önce gönderilir.\nIII. Olağanüstü genel kurul, üye veya delegelerin beşte birinin yazılı isteği üzerine en geç altmış gün içinde toplanır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "I. ve III. öncüller doğrudur: olağan genel kurullar en geç dört yılda bir yapılır ve olağanüstü genel kurul üye/delegelerin beşte birinin yazılı isteği üzerine en geç altmış gün içinde toplanır. II. öncül yanlıştır çünkü faaliyet raporu, hesap raporu, denetleme raporu ve bütçe önerisi toplantı tarihinden en az on beş gün önce gönderilir ve internet sitesinde ilan edilir.",
+      "ilgili_kavramlar": [
+        "Olağan Genel Kurul",
+        "Olağanüstü Genel Kurul",
+        "On Beş Gün Bildirim"
+      ]
+    },
+    {
+      "id": "mev-4688-t2-s06",
+      "kazanim": "4688 sayılı Kanun'da delegelik, konfederasyon genel kurulu ve tüzük sınırlamalarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kanun'da genel kurulların oluşumu ve delege esaslarıyla ilgili;\nI. Sendika şubesi genel kurulları ile üye sayısı bini aşan sendikaların genel kurulları delegelerle yapılabilir.\nII. Konfederasyon genel kurulları, üye sendikalarca seçilen en çok yedi yüz elli delegeden oluşur.\nIII. Sendika tüzüklerine, üyelik süresine bağlı olarak delege seçilmeyi engelleyici hükümler konulabilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız II",
+        "B": "Yalnız I",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "I. öncül doğrudur; sendika şubesi genel kurulları ve üye sayısı bini aşan sendikaların genel kurulları delegelerle yapılabilir. II. öncül konfederasyon genel kurulu üst sınırını yedi yüz elli olarak verdiği için yanlıştır (doğrusu en çok beş yüz delegedir); III. öncül de tüzüklere delege seçilmeyi engelleyici hükümler konulamayacağı için hatalıdır.",
+      "ilgili_kavramlar": [
+        "Delege Seçimi",
+        "Konfederasyon Genel Kurulu",
+        "Tüzük Sınırlaması"
+      ]
+    },
+    {
+      "id": "mev-4688-t2-s07",
+      "kazanim": "4688 sayılı Kanun'da mali rapor bildirimi, eğitim gideri oranı ve demirbaş kuralını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kanun'un mali giderler ve denetim hükümlerine göre;\nI. Sendika ve konfederasyonlar bilanço, hesap ve denetleme raporlarını dönemi izleyen üç ay içinde Çalışma ve Sosyal Güvenlik Bakanlığına gönderir.\nII. Sendika ve konfederasyonlar gelirlerinin en az yüzde yirmisini üyelerinin mesleki bilgi ve tecrübelerini artırmak için kullanmak zorundadır.\nIII. Vergi Usul Kanunu'na göre demirbaş sayılan eşyalar, alındıkları dönemde doğrudan gider olarak işlem görür.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "I. öncül doğrudur; her hesap ya da bütçe dönemine ait bilanço, hesap, çalışma ve denetleme raporları ait oldukları dönemi izleyen üç ay içinde ÇSGB'ye gönderilir. II. öncül yüzde yirmi dediği için yanlıştır (doğrusu en az yüzde ondur); III. öncül ise demirbaşların demirbaş defterine kaydedileceği ve hiçbir şekilde gider olarak işlem göremeyeceği kuralına aykırıdır.",
+      "ilgili_kavramlar": [
+        "Mali Denetim Raporu",
+        "Yüzde On Eğitim Payı",
+        "Demirbaş Defteri"
+      ]
+    },
+    {
+      "id": "mev-4688-t2-s08",
+      "kazanim": "4688 sayılı Kanun'da üyelikten çekilme ve çıkarılma usul ve sürelerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kanun'da üyeliğin sona ermesiyle ilgili;\nI. Üyelikten çekilme, üç nüsha olarak doldurulup imzalanan bildirimin kuruma verilmesiyle gerçekleşir.\nII. Çekilme, kamu işverenine başvurma tarihinden başlayarak otuz gün sonra geçerli olur.\nIII. Sendika merkez genel kurulunca alınan çıkarma kararına karşı üye, bildirim tarihinden itibaren on beş gün içinde görevli iş mahkemesine itiraz edebilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Verilen üç öncül de 4688 sayılı Kanun'un üyeliğin sona ermesi hükümleriyle tam uyumludur: çekilme üç nüsha bildirimle kuruma verilir, başvurudan otuz gün sonra geçerli olur ve merkez genel kurulun çıkarma kararına karşı on beş gün içinde görevli iş mahkemesine itiraz edilebilir. Bu nedenle doğru seçenek E'dir.",
+      "ilgili_kavramlar": [
+        "Üyelikten Çekilme",
+        "Üyelikten Çıkarılma",
+        "İş Mahkemesi İtirazı"
+      ]
+    },
+    {
+      "id": "mev-4688-t2-s09",
+      "kazanim": "4688 sayılı Kanun'da Kamu Görevlileri Hakem Kurulunun yapısı ve oylama kurallarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kanun'da düzenlenen Kamu Görevlileri Hakem Kurulu ile ilgili;\nI. Kurul toplam on bir üyeden oluşur ve Başkan dâhil en az sekiz üyenin katılımı ile toplanır.\nII. Kurul üyeleri gerekli gördükleri toplantılarda çekimser oy kullanabilir.\nIII. Oyların eşitliği hâlinde Başkanın bulunduğu taraf çoğunluğu sağlamış sayılır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "I. ve III. öncüller doğrudur: Kamu Görevlileri Hakem Kurulu on bir üyeden oluşur, Başkan dâhil en az sekiz üyeyle toplanır ve oyların eşitliği hâlinde Başkanın bulunduğu taraf çoğunluğu sağlamış sayılır. II. öncül yanlıştır çünkü 4688 sayılı Kanun'da kurul üyelerinin çekimser oy kullanamayacağı açıkça hükme bağlanmıştır.",
+      "ilgili_kavramlar": [
+        "Hakem Kurulu",
+        "Toplantı Yeter Sayısı",
+        "Çekimser Oy Yasağı"
+      ]
+    },
+    {
+      "id": "mev-4688-t2-s10",
+      "kazanim": "4688 sayılı Kanun'da bildirim, kapatma ve kayyım tayini hükümlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kanun'un organ seçimi bildirimi ve kapatma esaslarıyla ilgili;\nI. Zorunlu organlara seçilen üyeler ve tüzük değişiklikleri otuz gün içinde valiliklere ve Çalışma ve Sosyal Güvenlik Bakanlığına bildirilir.\nII. Anayasada belirtilen Cumhuriyetin niteliklerine aykırı faaliyetlerde bulunan sendikalar doğrudan Bakanlık kararıyla kapatılır.\nIII. Faaliyeti durdurulan sendikanın mallarının idaresi için Medenî Kanun hükümlerine göre bir veya üç kayyım tayin edilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "I. ve III. öncüller doğrudur: genel kurul sonrası zorunlu organlara seçilenler ile tüzük değişiklikleri otuz gün içinde valiliklere ve ÇSGB'ye bildirilir; faaliyet durdurma hâlinde bir veya üç kayyım tayin edilir. II. öncül yanlıştır çünkü sendikanın kapatılmasına Bakanlık değil, Cumhuriyet başsavcısının istemi üzerine iş davalarına bakmakla görevli mahallî mahkeme karar verir.",
+      "ilgili_kavramlar": [
+        "Zorunlu Bildirim",
+        "Sendika Kapatma",
+        "Kayyım Tayini"
+      ]
+    },
+    {
+      "id": "mev-4688-t2-s11",
+      "kazanim": "Üyelikten çekilme sonrası otuz günlük süre içinde başka sendikaya üyelik sürecini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda görev yapan Hasan Öğretmen, 10 Nisan tarihinde üç nüsha olarak doldurduğu üyelikten çekilme bildirimini okul müdürlüğüne teslim etmiş ve tarih-kayıt numaralı suretini almıştır. Hasan Öğretmen, 18 Nisan tarihinde aynı hizmet kolundaki başka bir sendikaya üye olmak üzere başvuruda bulunmuştur. 4688 sayılı Kanun'a göre yeni sendikaya üyelik ne zaman geçerlilik kazanır?",
+      "siklar": {
+        "A": "Yeni sendika yönetim kurulunun başvuruyu onayladığı gün",
+        "B": "Okul müdürlüğünün çekilme bildirimini sendikaya ilettiği gün",
+        "C": "Çekilme bildiriminden on beş gün sonra olan 25 Nisan tarihinde",
+        "D": "Yeni başvurudan itibaren otuz gün sonra olan 18 Mayıs tarihinde",
+        "E": "İlk çekilme süresinin bitim tarihi olan otuzuncu günün sonunda"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'a göre üyelikten çekilme kamu işverenine başvurma tarihinden başlayarak otuz gün sonra geçerli olur; çekilenin bu otuz günlük süre içinde başka bir sendikaya üye olması hâlinde yeni sendikaya üyeliği bu sürenin bitim tarihinde kazanılır. En güçlü çeldirici olan D şıkkı, sürenin yeni başvurudan itibaren değil ilk çekilme başvurusundan hesaplandığını göz ardı etmektedir.",
+      "ilgili_kavramlar": [
+        "Çekilme Süresi",
+        "Sendika Değişikliği",
+        "Otuz Gün Kuralı"
+      ]
+    },
+    {
+      "id": "mev-4688-t2-s12",
+      "kazanim": "Genel kurul hükümlerine aykırı hareket eden yönetim kurulu için yargı yaptırımını belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir eğitim sendikasının yönetim kurulu, tüzükte belirtilen dört yıllık süre dolduğu hâlde olağan genel kurulu toplamamış ve kanunda öngörülen çağrı usullerine aykırı davranmıştır. Durumu tespit eden Çalışma ve Sosyal Güvenlik Bakanlığı, iş davalarına bakmakla görevli mahkemeye başvurmuştur. 4688 sayılı Kanun'a göre mahkemenin vereceği karar aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sendika yönetim kuruluna idari para cezası verilip görevde bırakılması",
+        "B": "Sendikanın mahkeme kararıyla derhâl ve kesin olarak kapatılması",
+        "C": "Bakanlık müfettişinin geçici başkan olarak altı ay atanması",
+        "D": "Yönetime işten el çektirilip genel kurul için kayyım tayin edilmesi",
+        "E": "Sendika üyelik ödentilerinin iki yıl süreyle Hazineye aktarılması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun uyarınca genel kurul hükümlerine aykırı hareket eden yönetim kuruluna, üye veya ÇSGB'nin başvurusu üzerine mahkeme kararı ile işten el çektirilir ve genel kurulu altmış günü geçmemek kaydıyla en kısa zamanda toplamak üzere Medenî Kanun hükümlerine göre bir veya üç kayyım tayin edilir. B şıkkındaki kapatma kararı ise Cumhuriyetin niteliklerine aykırılık gibi ağır hâllerde uygulanır.",
+      "ilgili_kavramlar": [
+        "İşten El Çektirme",
+        "Kayyım",
+        "Altmış Gün"
+      ]
+    },
+    {
+      "id": "mev-4688-t2-s13",
+      "kazanim": "Sendikadan çıkarılma kararına karşı yargı yolunu ve süreçteki üyelik durumunu uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Eğitim hizmet kolunda görev yapan Zeynep Öğretmen hakkında, üyesi olduğu sendikanın merkez genel kurulunca üyelikten çıkarılma kararı alınmış ve karar kendisine ile kurumuna yazılı olarak bildirilmiştir. 4688 sayılı Kanun'a göre Zeynep Öğretmen'in itiraz hakkı ve karar kesinleşinceye kadarki üyelik durumu aşağıdakilerden hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "On beş gün içinde iş mahkemesine itiraz edebilir; üyeliği sürer.",
+        "B": "Otuz gün içinde idare mahkemesine başvurabilir; üyeliği askıya alınır.",
+        "C": "On gün içinde Çalışma ve Sosyal Güvenlik Bakanlığına itiraz edebilir.",
+        "D": "Yedi iş günü içinde disiplin kuruluna başvurabilir; ödenti kesilir.",
+        "E": "İtiraz hakkı bulunmamaktadır; üyelik genel kurul karar gününde biter."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'a göre sendika merkez genel kurulunun çıkarma kararına karşı üye, bildirim tarihinden itibaren on beş gün içinde görevli iş mahkemesine itiraz edebilir; mahkeme iki ay içinde kesin karar verir ve çıkarılma kararı kesinleşinceye kadar üyelik sürer. B şıkkı ise üyeliğe kabul edilmeme davasındaki otuz günlük süreyle karıştırıldığı için güçlü bir çeldiricidir.",
+      "ilgili_kavramlar": [
+        "Üyelikten Çıkarılma",
+        "İş Mahkemesi",
+        "İki Ay Karar Süresi"
+      ]
+    },
+    {
+      "id": "mev-4688-t2-s14",
+      "kazanim": "Kamu Personeli Danışma Kurulu ile Kurum İdari Kurulunun yapı ve toplantı dönemlerini ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir bakanlık personel daire başkanı, hem kurum düzeyinde çalışma koşullarının değerlendirileceği Kurum İdari Kurulunun hem de ulusal düzeydeki Kamu Personeli Danışma Kurulunun toplantı takvimini planlamaktadır. 4688 sayılı Kanun'a göre aşağıdakilerden hangisi bu iki kurul için doğrudur?",
+      "siklar": {
+        "A": "Her iki kurul da yalnızca tek yıllarda ve ağustos ayında toplanır.",
+        "B": "Danışma Kurulu mart ve kasım aylarında; İdari Kurul yılda iki kez toplanır.",
+        "C": "İdari Kurul yılda bir kez toplanır; Danışma Kurulu her ay toplanır.",
+        "D": "Danışma Kurulu mayıs ve temmuz aylarında; İdari Kurul yılda dört kez toplanır.",
+        "E": "İdari Kurul sadece sendika temsilcilerinden oluşup yılda üç kez toplanır."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'a göre Kamu Personeli Danışma Kurulu her yıl mart ve kasım aylarında toplanır; kurum düzeyinde eşit sayıda işveren vekili ile en çok üyeye sahip sendika temsilcilerinden oluşan Kurum İdari Kurulları ise yılda iki kez toplanır. A şıkkı ise toplu sözleşme görüşmelerinin son rakamı tek olan yıllarda ve ağustos ayında yapılması kuralıyla karıştırıldığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Kamu Personeli Danışma Kurulu",
+        "Kurum İdari Kurulları",
+        "Toplantı Takvimi"
+      ]
+    },
+    {
+      "id": "mev-4688-t2-s15",
+      "kazanim": "Kamu Görevlileri Hakem Kurulunda oyların eşitliği, karar ve bildirim sürelerini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Toplu sözleşme görüşmelerinde uzlaşılamayan hizmet kolu bölümüne ilişkin olarak süresinde Kamu Görevlileri Hakem Kuruluna başvurulmuştur. Başkan dâhil sekiz üyenin katıldığı oylamada karar dört kabul ve dört ret oyuyla eşit çıkmıştır. 4688 sayılı Kanun'a göre bundan sonraki süreç hakkında aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "On bir üye eksiksiz toplanıncaya kadar oylama ertelenip yenilenir.",
+        "B": "Eşitlik nedeniyle teklif reddedilir; süreç genel hükümlere bırakılır.",
+        "C": "Başkanın bulunduğu taraf çoğunluğu sağlamış sayılır; karar kesindir.",
+        "D": "Karar taraflara on beş gün içinde bildirilir; iptal davası açılabilir.",
+        "E": "Başvuru tarihinden itibaren en geç otuz gün içinde ikinci oylama yapılır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'a göre Kamu Görevlileri Hakem Kurulu toplantıya katılanların çoğunluğu ile karar alır ve oyların eşitliği hâlinde Başkanın bulunduğu taraf çoğunluğu sağlamış sayılır; kurul kararları kesindir ve toplu sözleşme hükmündedir. Karar başvuru tarihinden itibaren beş gün içinde verilir, üç gün içinde taraflara yazılı bildirilir ve Resmî Gazete'de yayımlanır.",
+      "ilgili_kavramlar": [
+        "Hakem Kurulu Kararı",
+        "Oy Eşitliği",
+        "Başkanın Oyu"
+      ]
+    }
+  ]
+}

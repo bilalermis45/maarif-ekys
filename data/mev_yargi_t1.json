@@ -1,0 +1,265 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-anayasa",
+  "modul_adi": "T.C. Anayasası",
+  "test_no": 23,
+  "test_adi": "Yargı — Seri 1 (AYM, Danıştay, Yargıtay, Sayıştay, HSK ve Uyuşmazlık)",
+  "sorular": [
+    {
+      "id": "mev-yargi-t1-s01",
+      "kazanim": "1982 T.C. Anayasası'nda sayılan dört yüksek mahkemeyi ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'nın yargı bölümünde sayılan dört yüksek mahkeme arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Anayasa Mahkemesi (anayasal denetim mercii)",
+        "B": "Sayıştay (TBMM adına mali denetim yapan kurum)",
+        "C": "Yargıtay (adli yargıda son inceleme mercii)",
+        "D": "Danıştay (idari yargıda son inceleme mercii)",
+        "E": "Uyuşmazlık Mahkemesi (görev uyuşmazlığı mercii)"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1982 T.C. Anayasası'na göre dört yüksek mahkeme Anayasa Mahkemesi, Yargıtay, Danıştay ve Uyuşmazlık Mahkemesidir. Sayıştay, Anayasa'nın yargı bölümünde düzenlenip hesap ve işlemleri kesin hükme bağlasa da bir yüksek mahkeme olarak sayılmamıştır.",
+      "ilgili_kavramlar": ["Yüksek Mahkemeler", "Sayıştay", "Anayasa Mahkemesi", "Uyuşmazlık Mahkemesi"]
+    },
+    {
+      "id": "mev-yargi-t1-s02",
+      "kazanim": "Anayasa Mahkemesinin üye sayısını, seçilme yaşını ve görev süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre Anayasa Mahkemesinin kuruluşu, üye sayısı ve görev süresiyle ilgili olarak aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "On bir üyeden oluşur ve üyeler dokuz yıllığına seçilir",
+        "B": "On üç üyeden oluşur ve üyeler dört yıllığına seçilir",
+        "C": "On beş üyeden oluşur ve üyeler altmış yaşında emekli olur",
+        "D": "Yirmi bir üyeden oluşur ve üyeler on yıllığına seçilir",
+        "E": "On beş üyeden oluşur ve üyeler on iki yıllığına seçilir"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa Mahkemesi 15 üyeden oluşur; 3 üyesini TBMM, 12 üyesini Cumhurbaşkanı seçer ve üyeler 12 yıl görev yapar. En güçlü çeldirici olan 13 üye ve 4 yıl görev süresi ise Anayasa Mahkemesine değil Hâkimler ve Savcılar Kuruluna (HSK) aittir.",
+      "ilgili_kavramlar": ["Anayasa Mahkemesi", "15 Üye", "12 Yıl", "65 Yaş Emeklilik"]
+    },
+    {
+      "id": "mev-yargi-t1-s03",
+      "kazanim": "Yargıtay, Danıştay ve Uyuşmazlık Mahkemesinin temel görevlerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Adli ve idari yargı mercileri arasındaki görev ve hüküm uyuşmazlıklarını kesin olarak çözümlemeye yetkili yüksek mahkeme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İdari yargının son inceleme mercii olan Danıştay",
+        "B": "Adli yargının son inceleme mercii olan Yargıtay",
+        "C": "Yargı kolları uyuşmazlığında Uyuşmazlık Mahkemesi",
+        "D": "Anayasal uygunluk denetimi yapan Anayasa Mahkemesi",
+        "E": "Hâkim ve savcı özlük işlerine bakan HSK Kurulu"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Uyuşmazlık Mahkemesi, adli ve idari yargı mercileri arasındaki görev ve hüküm uyuşmazlıklarını kesin olarak çözümleyen yüksek mahkemedir. Yargıtay yalnızca adliye mahkemelerinin, Danıştay ise yalnızca idare mahkemelerinin kararlarının son inceleme merciidir.",
+      "ilgili_kavramlar": ["Uyuşmazlık Mahkemesi", "Görev Uyuşmazlığı", "Hüküm Uyuşmazlığı"]
+    },
+    {
+      "id": "mev-yargi-t1-s04",
+      "kazanim": "Hâkimler ve Savcılar Kurulunun (HSK) başkanını ve çalışma düzenini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre mahkemelerin bağımsızlığı ve hâkimlik teminatı esaslarına göre görev yapan Hâkimler ve Savcılar Kurulunun (HSK) başkanı kimdir?",
+      "siklar": {
+        "A": "Yürütme organında görev yapan Adalet Bakanı",
+        "B": "Yüce Divana başkanlık eden AYM Başkanı",
+        "C": "Adli yargının başında bulunan Yargıtay Başkanı",
+        "D": "Yasama organını temsil eden TBMM Başkanı",
+        "E": "Devlet başkanı sıfatıyla Cumhurbaşkanıdır"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'ya göre Hâkimler ve Savcılar Kurulu 13 üyeden oluşur, iki daire halinde çalışır ve Kurulun başkanı Adalet Bakanıdır. Adalet Bakanlığı Müsteşarı (ilgili bakan yardımcısı) da Kurulun tabii üyesidir; üyeler dört yıl için seçilir.",
+      "ilgili_kavramlar": ["HSK", "Adalet Bakanı", "13 Üye", "Hâkimlik Teminatı"]
+    },
+    {
+      "id": "mev-yargi-t1-s05",
+      "kazanim": "Anayasa Mahkemesinde doğrudan iptal davası açma yetkisini ve süresini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Kanunların, Cumhurbaşkanlığı kararnamelerinin ve TBMM İçtüzüğü'nün Anayasa'ya aykırılığı iddiasıyla Anayasa Mahkemesinde doğrudan doğruya iptal davası açılmasıyla ilgili olarak,\nI. Cumhurbaşkanı ile TBMM üye tamsayısının en az beşte biri (120 milletvekili) dava açabilir.\nII. TBMM'de en fazla üyeye sahip ilk iki siyasi parti grubu dava açma hakkına sahiptir.\nIII. İptal davası açma hakkı, ilgili normun Resmî Gazete'de yayımlanmasından başlayarak 90 gün sonra düşer.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'ya göre Cumhurbaşkanı, TBMM'de en fazla üyeye sahip iki siyasi parti grubu ve üye tamsayısının en az beşte biri (120 milletvekili) doğrudan iptal davası açabilir. III. öncül yanlıştır çünkü esas bakımından doğrudan iptal davası açma süresi 90 gün değil, Resmî Gazete'de yayımlanmasından başlayarak 60 gündür.",
+      "ilgili_kavramlar": ["İptal Davası", "60 Gün Süre", "Soyut Norm Denetimi", "Anayasa Mahkemesi"]
+    },
+    {
+      "id": "mev-yargi-t1-s06",
+      "kazanim": "Mahkemelerin bağımsızlığı ilkesinin sonuçlarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nda yer alan mahkemelerin bağımsızlığı ilkesine göre,\nI. Hiçbir organ, makam veya kişi yargı yetkisinin kullanılmasında hâkimlere emir, talimat veya tavsiye veremez.\nII. Görülmekte olan bir dava hakkında Yasama Meclisinde soru sorulamaz, görüşme yapılamaz ve beyanda bulunulamaz.\nIII. İdare, kamu yararı gördüğü durumlarda mahkeme kararlarının yerine getirilmesini bir yıla kadar geciktirebilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Hâkimlere hiçbir organ veya kişi talimat, genelge veya tavsiye veremez; ayrıca görülmekte olan bir dava hakkında TBMM'de soru sorulamaz ve görüşme yapılamaz. III. öncül yanlıştır çünkü yasama, yürütme organları ve idare mahkeme kararlarına uymak zorundadır; bu kararları değiştiremez ve yerine getirilmesini hiçbir suretle geciktiremez.",
+      "ilgili_kavramlar": ["Mahkemelerin Bağımsızlığı", "Yargı Kararlarına Uyma", "Yasama Meclisi"]
+    },
+    {
+      "id": "mev-yargi-t1-s07",
+      "kazanim": "Anayasa Mahkemesi iptal kararlarının niteliklerini ve sonuçlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Anayasa Mahkemesi tarafından verilen iptal kararlarının sonuçlarıyla ilgili olarak,\nI. İptal kararları geriye yürümez ve gerekçesi yazılmadan açıklanamaz.\nII. İptal hükmü kural olarak Resmî Gazete'de yayımlandığı tarihte yürürlükten kalkar; ertelenirse bu süre bir yılı geçemez.\nIII. Kararlar yasama, yürütme ve yargı organlarını, idare makamlarını, gerçek ve tüzel kişileri bağlar.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'ya göre Anayasa Mahkemesi kararları kesindir, iptal kararları gerekçesi yazılmadan açıklanamaz ve geriye yürümez. Gereken hallerde iptal hükmünün yürürlüğe girişi en fazla bir yıl ertelenebilir ve tüm kararlar devletin tüm organları ile gerçek ve tüzel kişileri bağlar.",
+      "ilgili_kavramlar": ["İptal Kararı", "Geriye Yürümezlik", "Bir Yıl Erteleme", "Bağlayıcılık"]
+    },
+    {
+      "id": "mev-yargi-t1-s08",
+      "kazanim": "Yüce Divan sıfatıyla yargılanacak kişileri belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'na göre Anayasa Mahkemesi, görevleriyle ilgili suçlardan dolayı aşağıda belirtilen kamu görevlilerinden,\nI. TBMM Başkanı ve Bakanlar,\nII. Genelkurmay Başkanı ile Kara, Deniz ve Hava Kuvvetleri Komutanları,\nIII. İl valileri ve belediye başkanları\nhangilerini Yüce Divan sıfatıyla yargılar?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Cumhurbaşkanı, TBMM Başkanı, Cumhurbaşkanı yardımcıları, bakanlar, yüksek yargı başkan ve üyeleri, HSK ve Sayıştay başkan ve üyeleri ile Genelkurmay Başkanı ve Kuvvet Komutanları görevleriyle ilgili suçlardan dolayı Yüce Divanda yargılanır. III. öncüldeki valiler ve belediye başkanları Yüce Divan kapsamında yer almaz.",
+      "ilgili_kavramlar": ["Yüce Divan", "Görev Suçları", "Genelkurmay Başkanı", "Bakanlar"]
+    },
+    {
+      "id": "mev-yargi-t1-s09",
+      "kazanim": "Sayıştayın anayasal görev ve yetkilerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'na göre Sayıştayla ilgili olarak,\nI. Merkezî yönetim bütçesi kapsamındaki kamu idareleri ile sosyal güvenlik kurumlarının gelir, gider ve mallarını TBMM adına denetler.\nII. Sorumluların hesap ve işlemlerini kesin hükme bağlar.\nIII. Genel uygunluk bildirimini, kesin hesap kanunu teklifinin verilmesinden başlayarak en geç yetmiş beş gün içinde TBMM'ye sunar.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Sayıştay, TBMM adına merkezî yönetim bütçesi kapsamındaki kamu idareleri ile sosyal güvenlik kurumlarını denetler ve sorumluların hesap ve işlemlerini kesin hükme bağlar. Ayrıca genel uygunluk bildirimini kesin hesap kanunu teklifinin sunulmasından itibaren en geç 75 gün içinde Meclise sunar.",
+      "ilgili_kavramlar": ["Sayıştay", "Genel Uygunluk Bildirimi", "75 Gün", "Mali Denetim"]
+    },
+    {
+      "id": "mev-yargi-t1-s10",
+      "kazanim": "Siyasi partilerin kapatılması davasında yetkili mercileri bilme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'na göre siyasi partilerin kapatılması süreciyle ilgili olarak,\nI. Kapatma davasını açmaya yetkili makam Yargıtay Cumhuriyet Başsavcısıdır.\nII. Kapatma davasını kesin olarak karara bağlayan merci Anayasa Mahkemesidir.\nIII. Hâkimler ve savcılar ile yüksek yargı mensupları siyasi partilere üye olabilirler.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Siyasi partilerin kapatılması, Yargıtay Cumhuriyet Başsavcısının açacağı dava üzerine Anayasa Mahkemesince kesin olarak karara bağlanır. III. öncül yanlıştır çünkü hâkimler ve savcılar ile Sayıştay dâhil yüksek yargı organları mensupları siyasi partilere kesinlikle üye olamazlar.",
+      "ilgili_kavramlar": ["Siyasi Parti Kapatma", "Yargıtay Cumhuriyet Başsavcısı", "Anayasa Mahkemesi"]
+    },
+    {
+      "id": "mev-yargi-t1-s11",
+      "kazanim": "AYM iptal kararının kanun koyucu gibi hareket etme yasağını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Anayasa Mahkemesi, Millî Eğitim teşkilatına ilişkin bir kanunun belirli bir maddesini Anayasa'ya aykırı bularak iptal etmiştir. Kararda, iptal hükmünün doğuracağı hukuki boşluk nedeniyle yeni bir yasal düzenleme yapılması gerektiği belirtilmiştir. 1982 T.C. Anayasası'na göre Anayasa Mahkemesinin bu süreçteki sınırı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kanun koyucu gibi hareket ederek yeni uygulamaya yol açacak hüküm tesis edemez",
+        "B": "İptal ettiği maddenin yerine doğrudan geçici bir Cumhurbaşkanlığı kararnamesi yazar",
+        "C": "TBMM'nin yeni kanun çıkarmasını beklemek yerine kendi yönetmeliğini yürürlüğe koyar",
+        "D": "İptal kararının yürürlüğe girişini beş yıl süreyle erteleyerek boşluğu kapatabilir",
+        "E": "Yalnızca kendi gerekçesinin bakanlıkça doğrudan kanun hükmünde uygulanmasını ister"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 153. maddesine göre Anayasa Mahkemesi bir kanun veya Cumhurbaşkanlığı kararnamesini iptal ederken kanun koyucu gibi hareketle yeni bir uygulamaya yol açacak biçimde hüküm tesis edemez. İptal kararının yürürlüğü en fazla bir yıl ertelenebilir; bu sürede oluşan hukuki boşluğu doldurmak TBMM'nin görevidir.",
+      "ilgili_kavramlar": ["Anayasa Mahkemesi", "Kanun Koyucu Gibi Hareket Etmeme", "Hukuki Boşluk"]
+    },
+    {
+      "id": "mev-yargi-t1-s12",
+      "kazanim": "Adli ve idari yargı ayrımını uygulamalı okul/memur uyuşmazlığında çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdür yardımcısı, il millî eğitim müdürlüğünün kendisi hakkında tesis ettiği disiplin cezasının iptali için idare mahkemesinde dava açmıştır. İlk derece idare mahkemesi ile bölge idare mahkemesi kararları sonrasında başvurulabilecek son inceleme mercii aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yargıtay hukuk dairesi nezdinde temyiz incelemesi",
+        "B": "Uyuşmazlık Mahkemesi nezdinde itiraz incelemesi",
+        "C": "Sayıştay temyiz kurulu nezdinde hesap incelemesi",
+        "D": "Danıştay nezdinde idari yargı son inceleme mercii",
+        "E": "Hâkimler ve Savcılar Kurulu nezdinde daire incelemesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Disiplin cezaları idari işlem niteliğindedir ve bunlara karşı açılan davalar idari yargıda görülür. Anayasa'ya göre Danıştay, idari mahkemelerce verilen ve kanunun başka bir idari yargı merciine bırakmadığı karar ve hükümlerin son inceleme merciidir.",
+      "ilgili_kavramlar": ["Danıştay", "İdari Yargı", "Disiplin Cezası İptali", "Son İnceleme Mercii"]
+    },
+    {
+      "id": "mev-yargi-t1-s13",
+      "kazanim": "Anayasa Mahkemesine üye seçimi kotasını uygulamalı örnekte analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Anayasa Mahkemesinde görev yapan bir üye 65 yaşını doldurduğu için emekliye ayrılmıştır. Boşalan üyeliğin TBMM kontenjanından seçilmiş bir üyeye ait olduğu tespit edilmiştir. 1982 T.C. Anayasası'na göre bu üyeliğin doldurulmasıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Yaş haddinden boşalan her üyeliği mutlaka Cumhurbaşkanı seçer",
+        "B": "TBMM kendi kontenjanındaki üç üyelik için yeni seçim yapar",
+        "C": "Boşalan üyelik için Hâkimler ve Savcılar Kurulu atama yapar",
+        "D": "Anayasa Mahkemesi Genel Kurulu kendi içinden yeni üye belirler",
+        "E": "Üye 70 yaşını doldurana dek görevine devam eder ve seçim yapılmaz"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa Mahkemesi üyeleri 65 yaşını doldurunca emekliye ayrılır; Mahkemenin 15 üyesinden 3'ü TBMM, 12'si Cumhurbaşkanı tarafından seçilir. TBMM kontenjanındaki üyelik boşaldığında yeni üyeyi kendi usulüyle TBMM seçer.",
+      "ilgili_kavramlar": ["Anayasa Mahkemesi Üye Seçimi", "65 Yaş Sınırı", "TBMM Kontenjanı"]
+    },
+    {
+      "id": "mev-yargi-t1-s14",
+      "kazanim": "Görülmekte olan bir dava hakkında yasama organının yetki sınırını uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde okul inşaatı ihalesindeki usulsüzlük iddiasıyla ilgili olarak adliye mahkemesinde ceza davası devam etmektedir. Bu sırada bir milletvekili, davanın içeriği ve hâkimin delilleri nasıl değerlendirdiği hakkında TBMM Başkanlığına yazılı soru önergesi sunmuştur. Anayasa'ya göre bu önergenin akıbeti aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Adalet Bakanı hâkimle görüşerek on beş gün içinde yazılı yanıt verir",
+        "B": "Hâkimler ve Savcılar Kurulu dava dosyasını incelemeye TBMM'ye gönderir",
+        "C": "Meclis Araştırma Komisyonu kurularak görevli hâkim ifadeye çağrılır",
+        "D": "Davanın sonucunu hızlandırmak için Genel Kurulda genel görüşme açılır",
+        "E": "Görülmekte olan dava hakkında Mecliste soru sorulamaz ve görüşülemez"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'nın 138. maddesine göre görülmekte olan bir dava hakkında Yasama Meclisinde yargı yetkisinin kullanılması ile ilgili soru sorulamaz, görüşme yapılamaz veya herhangi bir beyanda bulunulamaz. Bu kural mahkemelerin bağımsızlığını korumaya yönelik kesin bir anayasal yasaktır.",
+      "ilgili_kavramlar": ["Görülmekte Olan Dava", "Yasama Kısıtı", "Yargı Bağımsızlığı"]
+    },
+    {
+      "id": "mev-yargi-t1-s15",
+      "kazanim": "Adliye mahkemesi kararlarının temyiz merciini ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulda görev yapan öğretmen ile özel bir servis işletmesi arasında imzalanan taşıma sözleşmesinden doğan tazminat davası asliye hukuk mahkemesinde sonuçlanmıştır. Kanun yoluna gidildiğinde bu tür adli yargı kararlarının son inceleme mercii aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İdari uyuşmazlıklara bakan yüksek mahkeme Danıştaydır",
+        "B": "Kamu hesaplarını kesin hükme bağlayan Sayıştaydır",
+        "C": "Adliye mahkemelerinin son inceleme mercii Yargıtaydır",
+        "D": "Bireysel başvuruları inceleyen Anayasa Mahkemesidir",
+        "E": "Görev uyuşmazlığını çözen Uyuşmazlık Mahkemesidir"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Özel hukuk kişileri arasındaki sözleşme uyuşmazlıkları adli yargının görev alanına girer. Anayasa'ya göre Yargıtay, adliye mahkemelerince verilen ve kanunun başka bir adli yargı merciine bırakmadığı karar ve hükümlerin son inceleme merciidir.",
+      "ilgili_kavramlar": ["Yargıtay", "Adli Yargı", "Son İnceleme Mercii", "Özel Hukuk"]
+    }
+  ]
+}

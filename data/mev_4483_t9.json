@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4483",
+  "modul_adi": "4483 Sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+  "test_no": 9,
+  "test_adi": "4483 Sayılı Kanun — İtiraz Hakkı, 10 Günlük Süre, İtiraz Mercileri ve 3 Ay Kesin Karar (m.9)",
+  "sorular": [
+    {
+      "id": "mev-4483-t9-s01",
+      "kazanim": "4483 m.9 uyarınca soruşturma izni kararlarına karşı itiraz süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 9. maddesine göre yetkili merciin soruşturma izni verilmesine veya verilmemesine ilişkin kararına karşı itiraz süresi, kararın tebliğinden itibaren kaç gündür?",
+      "siklar": {
+        "A": "Yedi gün",
+        "B": "On gün",
+        "C": "On beş gün",
+        "D": "Otuz gün",
+        "E": "Altmış gün"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'un 9. maddesinin üçüncü fıkrasına göre itiraz süresi, yetkili merciin kararının tebliğinden itibaren on (10) gündür. En güçlü çeldirici olan A şıkkındaki yedi gün, 657 sayılı Kanun'daki disiplin cezalarına itiraz süresiyle sıkça karıştırıldığı için önemli bir sınav tuzağıdır; C şıkkındaki on beş gün ise 4483 m.7'deki karar uzatma süresidir.",
+      "ilgili_kavramlar": [
+        "4483 m.9/3",
+        "10 Günlük İtiraz Süresi",
+        "Tebliğden İtibaren Süre"
+      ]
+    },
+    {
+      "id": "mev-4483-t9-s02",
+      "kazanim": "İtirazların incelenme süresini ve verilen kararın hukuki niteliğini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 9. maddesinin son fıkrasına göre soruşturma izni kararlarına yapılan itirazlar en geç ne kadar sürede karara bağlanır ve bu kararların niteliği nedir?",
+      "siklar": {
+        "A": "En geç üç ay içinde karara bağlanır; verilen kararlar kesindir.",
+        "B": "En geç otuz gün içinde karara bağlanır; Yargıtay'da temyiz edilebilir.",
+        "C": "En geç iki ay içinde karara bağlanır; karar düzeltme yolu açıktır.",
+        "D": "En geç altı ay içinde karara bağlanır; Danıştay'a istinaf edilebilir.",
+        "E": "En geç kırk beş gün içinde karara bağlanır; idari yargıda dava açılabilir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 9. maddesinin son fıkrası 'İtirazlar, öncelikle incelenir ve en geç üç ay içinde karara bağlanır. Verilen kararlar kesindir.' hükmünü amirdir. En güçlü çeldirici olan B şıkkındaki otuz gün yetkili merciin ilk karar süresidir; ayrıca itiraz üzerine verilen kararlara karşı temyiz veya istinaf yolu kapalı olup karar kesindir.",
+      "ilgili_kavramlar": [
+        "4483 m.9/son",
+        "3 Aylık İnceleme Süresi",
+        "Kesin Karar"
+      ]
+    },
+    {
+      "id": "mev-4483-t9-s03",
+      "kazanim": "4483 m.9 uyarınca kararların kimlere bildirileceğini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 9. maddesinin birinci fıkrasına göre yetkili merci, soruşturma izni verilmesine veya verilmemesine ilişkin kararını aşağıdakilerden hangisine bildirmek zorunda **değildir**?",
+      "siklar": {
+        "A": "İlgili Cumhuriyet başsavcılığına",
+        "B": "Hakkında inceleme yapılan memura",
+        "C": "Hakkında inceleme yapılan diğer kamu görevlisine",
+        "D": "Olayla ilgili başvurusu bulunan şikâyetçiye",
+        "E": "İlgili memurun üyesi olduğu sendika şubesine"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'un 9. maddesinin birinci fıkrasına göre yetkili merci kararını Cumhuriyet başsavcılığına, hakkında inceleme yapılan memur veya diğer kamu görevlisine ve varsa şikâyetçiye bildirir. E şıkkındaki sendika şubesine bildirim zorunluluğu Kanun'da yer almaz; D şıkkındaki şikâyetçiye bildirim ise itiraz hakkını kullanabilmesi için zorunlu tutulmuştur.",
+      "ilgili_kavramlar": [
+        "4483 m.9/1",
+        "Kararın Tebliği",
+        "Bildirim Yapılacak Taraflar"
+      ]
+    },
+    {
+      "id": "mev-4483-t9-s04",
+      "kazanim": "Soruşturma izni verilmesi, verilmemesi ve işleme koymama kararlarına kimlerin itiraz edebileceğini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 9. maddesinin ikinci fıkrasına göre itiraz hakkına sahip olanlarla ilgili;\nI. Soruşturma izni verilmesine ilişkin karara karşı hakkında inceleme yapılan memur veya diğer kamu görevlisi itiraz edebilir.\nII. Soruşturma izni verilmemesine ilişkin karara karşı Cumhuriyet başsavcılığı veya şikâyetçi itiraz edebilir.\nIII. İzin vermeye yetkili mercilerce verilen işleme koymama kararına karşı şikâyetçi itiraz edebilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'un 9. maddesinin ikinci fıkrasına göre soruşturma izni verilmesine karşı hakkında inceleme yapılan memur veya diğer kamu görevlisi, soruşturma izni verilmemesine karşı Cumhuriyet başsavcılığı veya şikâyetçi, işleme koymama kararına karşı da şikâyetçi itiraz yoluna gidebilir. Üç öncülün tamamı Kanun'a uygundur; B şıkkı işleme koymama kararına karşı şikâyetçinin itiraz hakkını göz ardı ettiği için güçlü çeldiricidir.",
+      "ilgili_kavramlar": [
+        "4483 m.9/2",
+        "İtiraz Hakkı Sahipleri",
+        "İşleme Koymama Kararına İtiraz"
+      ]
+    },
+    {
+      "id": "mev-4483-t9-s05",
+      "kazanim": "Danıştay 2. Dairesi ile Bölge İdare Mahkemesinin itiraz yetki alanlarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 9. maddesine göre itirazı incelemeye yetkili mercilerle ilgili;\nI. Kaymakam veya vali tarafından ilçe ve il memurları hakkında verilen kararlara karşı itiraza Bölge İdare Mahkemesi bakar.\nII. İçişleri Bakanı tarafından ilçe belediye başkanı hakkında verilen karara karşı itiraza Danıştay İkinci Dairesi bakar.\nIII. TBMM Genel Sekreteri tarafından TBMM memuru hakkında verilen karara karşı itiraza Bölge İdare Mahkemesi bakar.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'un 9. maddesine göre 3. maddenin (e), (f), (g) (Cumhurbaşkanınca verilen izin hariç) ve (h) bentlerinde sayılanlar için itiraza Danıştay İkinci Dairesi; diğerleri için yetkili merciin yargı çevresinde bulunduğu Bölge İdare Mahkemesi bakar. Dolayısıyla I ve II doğrudur. III. öncül yanlıştır çünkü TBMM memurları 3/f bendinde yer aldığından itiraz mercii Bölge İdare Mahkemesi değil Danıştay İkinci Dairesidir.",
+      "ilgili_kavramlar": [
+        "4483 m.9/4",
+        "Danıştay İkinci Dairesi",
+        "Bölge İdare Mahkemesi"
+      ]
+    },
+    {
+      "id": "mev-4483-t9-s06",
+      "kazanim": "Danıştay 2. Dairesinin görev alanına giren bentleri (m.3/e, f, g, h) analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 9. maddesi uyarınca aşağıdakilerden hangileri hakkında verilen soruşturma izni kararlarına karşı itirazlar **Danıştay İkinci Dairesi** tarafından incelenir?\nI. Büyükşehir belediye başkanı (m.3/h)\nII. Cumhurbaşkanı kararıyla atanan ve ilgili bakanın izin verdiği kamu görevlisi (m.3/e)\nIII. Merkez ilçedeki bir ilkokulda görev yapan okul müdürü (m.3/b)",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 9. maddesi, 3. maddenin (e), (f), (g) (Cumhurbaşkanınca verilen izin hariç) ve (h) bentlerinde sayılanlar için itiraz merciini Danıştay İkinci Dairesi olarak belirlemiştir. Bu kapsamda I (m.3/h) ve II (m.3/e) numaralı öncüller Danıştay İkinci Dairesinin görev alanındadır. III. öncüldeki merkez ilçe okul müdürü (m.3/b) için ise itiraz mercii Bölge İdare Mahkemesidir.",
+      "ilgili_kavramlar": [
+        "4483 m.9/4",
+        "m.3/e-f-g-h Bentleri",
+        "Danıştay İkinci Dairesi"
+      ]
+    },
+    {
+      "id": "mev-4483-t9-s07",
+      "kazanim": "İtiraz sürecinde öncelikli inceleme, kesinlik ve taraf sınırlamasını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 9. maddesi hükümlerine göre;\nI. Soruşturma izni verilmesine ilişkin karara karşı Cumhuriyet başsavcılığı da itiraz edebilir.\nII. İtirazlar, yetkili yargı merciince öncelikle incelenir.\nIII. Bölge İdare Mahkemesinin itiraz üzerine verdiği kararlara karşı Danıştay'a temyiz başvurusu yapılamaz.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'un 9. maddesinin son fıkrası gereğince itirazlar öncelikle incelenir ve verilen kararlar kesindir; yani temyiz edilemez (II ve III doğru). I. öncül yanlıştır çünkü m.9/2'ye göre soruşturma izni verilmesine karşı yalnızca hakkında inceleme yapılan memur veya kamu görevlisi itiraz edebilir; Cumhuriyet başsavcılığı ise yalnızca soruşturma izni verilmemesi kararına itiraz edebilir.",
+      "ilgili_kavramlar": [
+        "Öncelikli İnceleme",
+        "Temyiz Yasağı",
+        "Başsavcılığın İtiraz Hakkı"
+      ]
+    },
+    {
+      "id": "mev-4483-t9-s08",
+      "kazanim": "Okul müdürünün kaymakam kararına itiraz edeceği mercii ve süreyi senaryoda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçedeki Anadolu lisesinde görevli okul müdürü hakkında kaymakam tarafından 'soruşturma izni verilmesine' karar verilmiş ve karar 5 Mayıs tarihinde müdüre tebliğ edilmiştir. Okul müdürü bu karara itiraz etmek istemektedir. 4483 sayılı Kanun m.9'a göre okul müdürünün itiraz süresi ve başvuracağı itiraz mercii aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "7 gün içinde — İl Valiliği",
+        "B": "10 gün içinde — Bölge İdare Mahkemesi",
+        "C": "10 gün içinde — Danıştay İkinci Dairesi",
+        "D": "15 gün içinde — İl İdare Mahkemesi",
+        "E": "30 gün içinde — Bölge İdare Mahkemesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'un 9. maddesine göre itiraz süresi kararın tebliğinden itibaren 10 gündür. İlçede görevli okul müdürü 3. maddenin (a) bendinde yer aldığından (e, f, g, h bentleri dışında kaldığından), kaymakamın kararına karşı itiraz mercii kaymakamlığın yargı çevresinde bulunduğu Bölge İdare Mahkemesidir. En güçlü çeldirici olan C şıkkı Danıştay İkinci Dairesini, A şıkkı ise 657'deki 7 günlük disiplin itiraz süresini yanlış uygulamaktadır.",
+      "ilgili_kavramlar": [
+        "10 Günlük Süre",
+        "Bölge İdare Mahkemesi",
+        "Kaymakam Kararına İtiraz"
+      ]
+    },
+    {
+      "id": "mev-4483-t9-s09",
+      "kazanim": "Belediye başkanı hakkında İçişleri Bakanı kararına itiraz merciini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe belediye başkanı hakkında görev sebebiyle işlediği iddia edilen suç nedeniyle İçişleri Bakanı tarafından 'soruşturma izni verilmemesine' karar verilmiştir. İlçe Cumhuriyet başsavcılığı, kararın kendisine tebliğinden itibaren 8. günde itiraz etmiştir. 4483 sayılı Kanun m.9'a göre bu itirazı incelemeye yetkili merci ve azami inceleme süresi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Bölge İdare Mahkemesi — En geç 30 gün",
+        "B": "Yargıtay ilgili ceza dairesi — En geç 3 ay",
+        "C": "Danıştay İkinci Dairesi — En geç 3 ay",
+        "D": "Danıştay İdari Dava Daireleri Kurulu — En geç 60 gün",
+        "E": "Ankara Bölge İdare Mahkemesi — En geç 45 gün"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'un 3. maddesinin (h) bendine göre ilçe belediye başkanı hakkında İçişleri Bakanı yetkilidir. Kanun'un 9. maddesi gereğince 3/h bendinde sayılanlar için itiraza Danıştay İkinci Dairesi bakar ve itirazı öncelikle inceleyerek en geç 3 ay içinde kesin olarak karara bağlar. Cumhuriyet başsavcılığı da soruşturma izni verilmemesi kararına 10 günlük süre içinde (8. günde) usulüne uygun itiraz etmiştir. A şıkkı ilçe düzeyinde görev yapması nedeniyle Bölge İdare Mahkemesini gösteren güçlü bir çeldiricidir.",
+      "ilgili_kavramlar": [
+        "4483 m.3/h ve m.9",
+        "Danıştay İkinci Dairesi",
+        "3 Aylık Kesin Karar"
+      ]
+    },
+    {
+      "id": "mev-4483-t9-s10",
+      "kazanim": "Soruşturma izni verilmesi kararına şikâyetçinin itiraz edemeyeceğini ve karar kesinliğini vaka üzerinden değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir merkez ilçe ortaokulunda görevli öğretmen hakkında vali tarafından 'soruşturma izni verilmemesine' karar verilmiş; şikâyetçi 10 günlük süre içinde Bölge İdare Mahkemesine itiraz etmiştir. Bölge İdare Mahkemesi 2 ay sonra itirazı reddederek valinin kararını onamıştır. Şikâyetçi bu ret kararına karşı Danıştay'a temyiz dilekçesi vermiştir. 4483 sayılı Kanun m.9'a göre doğru hukuki değerlendirme hangisidir?",
+      "siklar": {
+        "A": "Danıştay İkinci Dairesi, şikâyetçinin temyiz başvurusunu 3 ay içinde esastan incelemelidir.",
+        "B": "Şikâyetçinin temyiz hakkı yoktur; ancak Cumhuriyet başsavcılığı Danıştay'a temyiz edebilir.",
+        "C": "Bölge İdare Mahkemesi 3 aylık süreyi beklemeden karar verdiği için karar usulden bozulur.",
+        "D": "Bölge İdare Mahkemesinin itiraz üzerine verdiği karar kesindir; temyiz yolu kapalıdır.",
+        "E": "Şikâyetçi temyiz yerine aynı Bölge İdare Mahkemesine 10 gün içinde yeniden itiraz edebilir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'un 9. maddesinin son fıkrası gereğince itiraz mercilerinin (Bölge İdare Mahkemesi veya Danıştay İkinci Dairesi) itiraz üzerine en geç 3 ay içinde verdikleri kararlar kesindir. Kesin kararlara karşı Danıştay'a temyiz veya aynı mercie yeniden itiraz yolu kapalıdır; ayrıca 2 ay içinde karar verilmesi 'en geç 3 ay' kuralına tamamen uygundur. En güçlü çeldirici olan B şıkkı, başsavcılığa kanunda bulunmayan bir temyiz ayrıcalığı tanıdığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.9/son",
+        "İtiraz Kararının Kesinliği",
+        "Temyiz Yolunun Kapalılığı"
+      ]
+    }
+  ]
+}

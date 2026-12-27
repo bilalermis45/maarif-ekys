@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4688",
+  "modul_adi": "4688 Sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+  "test_no": 7,
+  "test_adi": "4688 Sayılı Kanun — Test 7 (Sendika Yöneticilerinin ve Üyelerinin Güvenceleri, Aylıksız İzin ve Haftalık İzin Hakları)",
+  "sorular": [
+    {
+      "id": "mev-4688-t7-s01",
+      "kazanim": "Sendika veya şube yönetim kurulu üyeliğine seçilenlerin kurumlarına bildirim süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 18'inci maddesine göre sendika, konfederasyon veya şube yönetim kurulu üyeliğine seçilen kamu görevlileri durumlarını seçildikleri tarihten itibaren en geç kaç gün içinde kurumlarına yazılı olarak bildirirler?",
+      "siklar": {
+        "A": "On beş iş günü içinde kurumlarına yazılı bildirirler",
+        "B": "Yedi iş günü içinde kurumlarına yazılı bildirirler",
+        "C": "Otuz gün içinde kurumlarına yazılı bildirirler",
+        "D": "On beş gün içinde kurumlarına yazılı bildirirler",
+        "E": "Kırk beş gün içinde kurumlarına yazılı bildirirler"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'un 18'inci maddesine göre sendika veya konfederasyonu ilk genel kurula kadar sevk ve idare edecek yönetim kurulu üyeleri, genel kurulda yönetim kuruluna seçilenler ile şube yönetim kurulu üyeleri seçildikleri tarihten itibaren durumlarını en geç otuz gün içinde kurumlarına yazılı olarak bildirirler. On beş günlük süre ise sendika üyelik formlarının işverene gönderilmesi gibi farklı işlemlere aittir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Madde 18",
+        "Yönetim Kurulu Bildirimi",
+        "Otuz Günlük Süre"
+      ]
+    },
+    {
+      "id": "mev-4688-t7-s02",
+      "kazanim": "Aylıksız izne ayrılmayan sendika yönetim kurulu üyelerinin haftalık izin hakkını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 18'inci maddesine göre aylıksız izne ayrılmayan sendika, konfederasyon ve şube yönetim kurulu üyeleri kurumlarından haftada ne kadar süreyle izinli sayılırlar?",
+      "siklar": {
+        "A": "Haftada bir gün izinli sayılırlar",
+        "B": "Haftada dört saat izinli sayılırlar",
+        "C": "Haftada iki iş günü izinli sayılırlar",
+        "D": "Haftada sekiz saat izinli sayılırlar",
+        "E": "Haftada yarım gün izinli sayılırlar"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'un 18'inci maddesi uyarınca yazılı talepte bulunarak aylıksız izne ayrılmayan sendika, konfederasyon ve şube yönetim kurulu üyeleri haftada bir gün kurumlarından izinli sayılırlar. En güçlü çeldirici olan haftada dört saatlik izin hakkı ise yönetim kurulu üyeleri için değil; işyeri sendika temsilcileri ile yeterli üye sayısına sahip il ve ilçe temsilcileri için öngörülmüştür.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Haftalık İzin Hakkı",
+        "Yönetim Kurulu Üyesi",
+        "Aylıksız İzin"
+      ]
+    },
+    {
+      "id": "mev-4688-t7-s03",
+      "kazanim": "Sendika şubesi kurulabilmesi ile il ve ilçe temsilcilerinin izin hakkı için aranan asgari üye sayılarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 18'inci maddesine göre sendika şubesi kurulabilmesi, il temsilcisinin ve ilçe temsilcisinin haftada dört saat izinli sayılabilmesi için gereken asgari üye sayıları sırasıyla kaçtır?",
+      "siklar": {
+        "A": "Beş yüz üye, yüz elli üye ve elli üye",
+        "B": "Dört yüz üye, iki yüz üye ve yüz üye",
+        "C": "İki yüz elli üye, yüz üye ve elli üye",
+        "D": "Dört yüz üye, yüz üye ve kırk üye",
+        "E": "Dört yüz üye, yüz üye ve elli üye"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'un 18'inci maddesine göre sendika şubeleri en az 400 üye ile kurulur. Sendika şubesi bulunmayan il ve ilçelerde ildeki üye sayısı 100 ve daha fazla olan sendikanın il temsilcisi ile ilçedeki üye sayısı 50 ve daha fazla olan sendikanın ilçe temsilcisi haftada dört saat izinli sayılır. Beş yüz veya iki yüz elli gibi eşikler kanunda şube kuruluşu için öngörülmemiştir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Sendika Şubesi",
+        "İl ve İlçe Temsilcisi",
+        "Asgari Üye Sayısı"
+      ]
+    },
+    {
+      "id": "mev-4688-t7-s04",
+      "kazanim": "Kamu işvereninin sendika temsilcileri ve yöneticilerinin işyerini değiştirme sınırlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 18'inci maddesine göre kamu işvereni aşağıdakilerden hangilerinin işyerini sebebini açık ve kesin şekilde belirtmedikçe değiştiremez?\n\nI. İşyeri sendika temsilcisi ve sendika işyeri temsilcisi\nII. Sendika il ve ilçe temsilcisi\nIII. Sendika ve sendika şube yöneticileri",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'un 18'inci maddesinin ikinci fıkrası uyarınca kamu işvereni; işyeri sendika temsilcisi, sendika işyeri temsilcisi, sendika il ve ilçe temsilcisi ile sendika ve sendika şube yöneticilerinin işyerini sebebini açık ve kesin şekilde belirtmedikçe değiştiremez. Güvence kapsamı hem yetkili sendika hem diğer sendika temsilcileri ile il-ilçe temsilcilerini ve yöneticileri kapsadığı için kısmi seçenekler eksiktir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "İşyeri Değiştirme Güvencesi",
+        "Açık ve Kesin Sebep",
+        "Sendika Temsilcisi"
+      ]
+    },
+    {
+      "id": "mev-4688-t7-s05",
+      "kazanim": "Aylıksız izne ayrılan sendika yöneticilerinin görev dönüşü ve kurumun atama yükümlülüğünü analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 18'inci maddesine göre kurumlarından aylıksız izinli sayılan sendika yöneticilerinin görevlerinin sona ermesi hâlinde uygulanacak esaslardan hangileri doğrudur?\n\nI. Görevleri sona erenler otuz gün içinde ayrıldıkları kurumlarına yazılı müracaat ederler.\nII. Kamu işvereni yazılı müracaat edenleri otuz gün içinde eski görevlerine ya da uygun diğer bir göreve atamak zorundadır.\nIII. Süresi içinde görevlerine başlamak için başvurmayanlar aylıksız izinli sayılmaya devam ederler.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'un 18'inci maddesine göre aylıksız izinli yöneticiler görevlerinin sona ermesinden itibaren otuz gün içinde kurumlarına yazılı başvurduklarında, kamu işvereni onları otuz gün içinde eski görevlerine veya uygun diğer bir göreve atamak zorundadır. Üçüncü öncül yanlıştır; çünkü otuz gün içinde başvurmayanlar aylıksız izinli sayılmaz, görevlerinden çekilmiş sayılırlar.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Göreve Dönüş",
+        "Çekilmiş Sayılma",
+        "Aylıksız İzin"
+      ]
+    },
+    {
+      "id": "mev-4688-t7-s06",
+      "kazanim": "Sendika ve konfederasyon yöneticilerinin aylıksız izin ve haftalık izin haklarından yararlanma koşullarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 18'inci maddesine göre sendika ve konfederasyon yöneticilerinin aylıksız izin ile haftalık izin haklarından yararlanabilmesine ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Sendika yönetim kurulu üyelerinin bu haklardan yararlanabilmesi için bağlı sendikanın şube kurulması için öngörülen üye sayısına ulaşması gerekir.\nII. Konfederasyon yönetim kurulu üyelerinin bu haklardan yararlanabilmesi için bağlı sendikaların toplam üye sayısının genel kurullarını delegelerle yapabilecek sendika üye sayısına ulaşması gerekir.\nIII. Aylıksız izinli yöneticilerin bu süreleri, emekli kesenekleri kurumlarınca ödenmek şartıyla emeklilik hizmetine sayılır.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'un 18'inci maddesine göre sendika yönetim kurulu üyelerinin izin haklarından yararlanması için sendikanın şube kurma eşiği olan 400 üyeye; konfederasyon yönetim kurulu üyelerinin ise bağlı sendikaların toplam üye sayısının genel kurulu delegelerle yapabilecek sendika üye sayısına (1000 üye) ulaşması gerekir. Üçüncü öncül yanlıştır; emekli kesenekleri ve karşılıkları kurumlarınca değil, yöneticisi oldukları sendikaları tarafından ödenir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Delege Genel Kurulu",
+        "Emekli Kesenekleri",
+        "Yönetici Hakları"
+      ]
+    },
+    {
+      "id": "mev-4688-t7-s07",
+      "kazanim": "Sendika üyelerinin ve yöneticilerinin genel güvenceleri ile istisnalarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 18'inci maddesi kapsamında sendika üyeleri ve yöneticilerine tanınan güvencelere ilişkin aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Kamu görevlileri iş saatleri dışında sendika faaliyetlerine katıldıkları için farklı işleme tabi tutulamazlar",
+        "B": "Kamu görevlileri işverenin izni ile iş saatleri içinde sendikal faaliyetlere katıldıklarında görevlerine son verilemez",
+        "C": "Aylıksız izne ayrılan yöneticilerin aile fertlerinin sağlık giderleri sendika bütçesinden karşılanır",
+        "D": "Mahalli idare veya milletvekili seçimlerinde aday olan yöneticilerin sendika görevleri adaylık süresince askıda kalır",
+        "E": "Seçimlerde milletvekili veya belediye başkanı seçilen yöneticilerin sendika organlarındaki görevleri son bulur"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'un 18'inci maddesi gereğince kurumlarından aylıksız izinli sayılan sendika, konfederasyon ve şube yönetim kurulu üyeleri ile bunların bakmakla yükümlü oldukları aile fertlerinin sağlık giderlerinin kurumlarınca karşılanmasına devam olunur; bu giderler sendika bütçesine yüklenmez. Seçim adaylığında görevin askıda kalması ve seçilince sona ermesi ise m.18'in açık hükmüdür.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Sağlık Giderleri",
+        "Seçim Adaylığı",
+        "Üye Güvencesi"
+      ]
+    },
+    {
+      "id": "mev-4688-t7-s08",
+      "kazanim": "Aylıksız izinden görevine dönmeyen sendika yöneticisi hakkında uygulanacak işlemi senaryoda çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede tarih öğretmeni iken eğitim hizmet kolundaki bir sendikanın genel merkez yönetim kurulu üyeliğine seçilerek aylıksız izne ayrılan Kemal Bey'in sendika yöneticiliği görevi olağan genel kurulda yeniden seçilememesi üzerine 10 Mayıs tarihinde sona ermiştir. Kemal Bey, geçerli bir mazereti olmaksızın 20 Haziran tarihine kadar eski kurumuna göreve başlama başvurusunda bulunmamıştır. 4688 sayılı Kanun'a göre Kemal Bey hakkında hangi hukuki sonuç doğar?",
+      "siklar": {
+        "A": "Kurumu tarafından otuz gün ek süre verilerek yazılı ihtar yapılır",
+        "B": "Aylıksız izni kendiliğinden altı ay daha uzamış kabul edilir",
+        "C": "Kınama cezası verilerek başka bir ildeki okula re'sen atanır",
+        "D": "Otuz gün içinde başvurmadığı için görevinden çekilmiş sayılır",
+        "E": "Sendika genel merkezinin bildirimiyle eski okuluna başlatılır"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'un 18'inci maddesine göre aylıksız izinli sendika yöneticilerinin görevleri sona erdiğinde otuz gün içinde ayrıldıkları kurum ve kuruluşa yazılı müracaat etmeleri gerekir; otuz gün içinde görevlerine başlamak için başvurmayanlar görevlerinden çekilmiş sayılırlar. 10 Mayıs ile 20 Haziran arasında otuz günlük süre aşıldığından ek süre verilmesi veya kınama cezasıyla atama yapılması söz konusu değildir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Otuz Günlük Başvuru",
+        "Görevden Çekilmiş Sayılma",
+        "Yönetici Güvencesi"
+      ]
+    },
+    {
+      "id": "mev-4688-t7-s09",
+      "kazanim": "Şube bulunmayan ilçede temsilcinin haftalık izin hakkı koşulunu vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede eğitim hizmet kolunda faaliyet gösteren sendikanın şubesi bulunmamaktadır. Sendikanın bu ilçedeki toplam üye sayısı 64'tür. İlçe temsilcisi olarak görevlendirilen okul müdür yardımcısı Ayşe Hanım, sendikal faaliyetlerini yürütmek için haftalık izin talebinde bulunmuştur. 4688 sayılı Kanun'un 18'inci maddesine göre Ayşe Hanım'ın bu talebi nasıl değerlendirilmelidir?",
+      "siklar": {
+        "A": "İlçede şube kurulmadığı için haftalık izin talebi tamamen reddedilir",
+        "B": "Müdür yardımcısı olduğu için haftalık izin hakkından yararlanamaz",
+        "C": "İlçe temsilcisi sıfatıyla haftada bir tam iş günü izinli sayılır",
+        "D": "İlçedeki üye sayısı yüzün altında kaldığı için haftada iki saat izin verilir",
+        "E": "Üye sayısı elli ve üzeri olduğu için haftada dört saat izinli sayılır"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'un 18'inci maddesi gereğince sendika şubesi bulunmayan ilçelerde, ilçedeki üye sayısı 50 ve daha fazla olan sendikanın ilçe temsilcisi haftada dört saat izinli sayılır. Ayşe Hanım'ın sendikasının ilçede 64 üyesi bulunduğundan haftada dört saat izin hakkı vardır. Yüz üye şartı ilçe değil il temsilcisi için, haftada bir gün izin ise yönetim kurulu üyeleri için öngörülmüştür.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "İlçe Temsilcisi",
+        "Haftada Dört Saat İzin",
+        "Elli Üye Eşiği"
+      ]
+    },
+    {
+      "id": "mev-4688-t7-s10",
+      "kazanim": "Sendika temsilcisinin gerekçesiz yer değişikliği işleminde kanuni güvenceyi vaka üzerinde değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda fen bilimleri öğretmeni ve aynı zamanda okulun işyeri sendika temsilcisi olan Murat Bey'in görev yeri, ilçe millî eğitim müdürlüğünce herhangi bir disiplin soruşturması, norm kadro fazlası durumu veya somut hizmet gereği gösterilmeksizin yalnızca 'görülen lüzum üzerine' ifadesiyle başka bir okula değiştirilmiştir. 4688 sayılı Kanun'un 18'inci maddesi bakımından bu işlem nasıl değerlendirilir?",
+      "siklar": {
+        "A": "İdarenin takdir yetkisi mutlak olduğundan işlem hukuka uygundur",
+        "B": "Sebebi açık ve kesin belirtilmediğinden işlem kanuna aykırıdır",
+        "C": "Yalnızca sendika genel başkanları yer değişikliği güvencesine sahiptir",
+        "D": "İlçe içinde yapılan görev yeri değişikliklerinde gerekçe aranmaz",
+        "E": "Sendika temsilciliği görevi sona ermedikçe hiçbir sebeple atama yapılamaz"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'un 18'inci maddesine göre kamu işvereni; işyeri sendika temsilcisinin işyerini sebebini açık ve kesin şekilde belirtmedikçe değiştiremez. 'Görülen lüzum üzerine' şeklindeki soyut ifade açık ve kesin sebep şartını karşılamaz. E seçeneği ise yanıltıcıdır; çünkü kanun işyeri değişikliğini mutlak biçimde yasaklamamakta, ancak sebebin açık ve kesin olarak belirtilmesi koşuluna bağlamaktadır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "İşyeri Sendika Temsilcisi",
+        "Açık ve Kesin Sebep",
+        "Yer Değişikliği Güvencesi"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "ders_id": "inkilap-tarihi",
+  "ders_adi": "Atatürk İlkeleri ve İnkılap Tarihi",
+  "modul_id": "ink-inkilaplar-ilkeler",
+  "modul_adi": "Atatürk İlkeleri, İnkılaplar ve Dış Politika",
+  "test_no": 2,
+  "test_adi": "Atatürk İlkeleri, Siyasi-Hukuk-Eğitim-Ekonomi İnkılapları ve Türk Dış Politikası",
+  "sorular": [
+    {
+      "id": "ink-t2-s01",
+      "kazanim": "Cumhuriyetin ilanıyla gelen yürütme modeli değişimini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "29 Ekim 1923 tarihinde Cumhuriyetin ilan edilmesiyle birlikte bakanların Meclisten tek tek seçildiği Meclis Hükûmeti sisteminden hangi yönetim sistemine geçilmiştir?",
+      "siklar": {
+        "A": "Kabine sistemi",
+        "B": "Meşrutiyet sistemi",
+        "C": "Mutlak teokrasi",
+        "D": "Konfederasyon modeli",
+        "E": "Saltanat şurası düzeni"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Cumhuriyetin ilanıyla Meclis Hükûmeti sistemindeki hükûmet kurma bunalımları aşılmış ve Cumhurbaşkanının başbakanı atayıp başbakanın da bakanları seçerek Meclis onayına sunduğu Kabine sistemine geçilmiştir. Meşrutiyet ise padişah otoritesi yanında meclisin bulunduğu Osmanlı dönemi rejimidir.",
+      "ilgili_kavramlar": ["Cumhuriyetin İlanı", "Kabine Sistemi", "Meclis Hükûmeti Sistemi"]
+    },
+    {
+      "id": "ink-t2-s02",
+      "kazanim": "Atatürk dönemi ekonomik bağımsızlık yasalarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1926 yılında kabul edilerek Türk karasularında ve limanları arasında yük ve yolcu taşıma hakkını yalnızca Türk gemilerine ve Türk vatandaşlarına tanıyan kanun aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Teşvik-i Sanayi Kanunu",
+        "B": "Kabotaj Kanunu",
+        "C": "Takrir-i Sükûn Kanunu",
+        "D": "Tevhid-i Tedrisat Kanunu",
+        "E": "Maarif Teşkilatı Kanunu"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1926'da kabul edilen Kabotaj Kanunu ile Türk denizlerinde yük ve yolcu taşımacılığı Türk gemicilerine verilmiş, böylece denizlerdeki yabancı tekeli sona erdirilerek Milliyetçilik ve ekonomik bağımsızlık pekiştirilmiştir. Teşvik-i Sanayi Kanunu ise 1927'de özel sanayi girişimlerini desteklemek için çıkarılmıştır.",
+      "ilgili_kavramlar": ["Kabotaj Kanunu", "Milliyetçilik", "Ekonomik İnkılaplar"]
+    },
+    {
+      "id": "ink-t2-s03",
+      "kazanim": "Atatürk dönemi Türk dış politikasında kurulan bölgesel paktları bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "İtalya'nın Akdeniz ve Ortadoğu'ya yönelik saldırgan tutumuna karşı Türkiye'nin doğu sınırlarını güvence altına almak amacıyla 8 Temmuz 1937'de İran, Irak ve Afganistan ile imzaladığı pakt aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Balkan Antantı",
+        "B": "Locarno Antlaşması",
+        "C": "Kellogg Paktı",
+        "D": "Sadabat Paktı",
+        "E": "Varşova Paktı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "8 Temmuz 1937'de Türkiye, İran, Irak ve Afganistan arasında imzalanan Sadabat Paktı, İtalya'nın Ortadoğu'ya dönük yayılmacı tehditlerine karşı Türkiye'nin doğu sınırlarını güvence altına almıştır. Balkan Antantı ise 1934'te batı sınırını korumak için Yunanistan, Romanya ve Yugoslavya ile imzalanmıştır.",
+      "ilgili_kavramlar": ["Sadabat Paktı", "Balkan Antantı", "Atatürk Dönemi Dış Politika"]
+    },
+    {
+      "id": "ink-t2-s04",
+      "kazanim": "3 Mart 1924 tarihli devrim kanunlarını ve sonuçlarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3 Mart 1924 tarihinde TBMM'de kabul edilen yasalar ve doğurduğu sonuçlarla ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Halifelik kaldırılmış ve Osmanlı hanedanı mensuplarının yurt dışına çıkarılması kararlaştırılmıştır.\nII. Şer'iyye ve Evkaf Vekâleti kaldırılarak yerine Diyanet İşleri Başkanlığı ile Vakıflar Genel Müdürlüğü kurulmuştur.\nIII. Erkan-ı Harbiye Vekâleti kaldırılarak Genelkurmay Başkanlığı ve Millî Savunma Bakanlığı oluşturulmuş, böylece askerî yetki ile siyasi yetki ayrılmıştır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "3 Mart 1924'te Tevhid-i Tedrisat Kanunu'nun yanı sıra Halifeliğin kaldırılması, Şer'iyye ve Evkaf Vekâletinin yerine Diyanet İşleri Başkanlığı ile Vakıflar Genel Müdürlüğünün kurulması ve Erkan-ı Harbiye Vekâletinin kaldırılarak ordunun siyasetten ayrılması aynı gün yasalaşmıştır. Bu nedenle üç öncülün tamamı doğrudur.",
+      "ilgili_kavramlar": ["3 Mart 1924 Kanunları", "Halifeliğin Kaldırılması", "Laiklik"]
+    },
+    {
+      "id": "ink-t2-s05",
+      "kazanim": "Türk Medeni Kanunu'nun kapsamı ile kadınlara verilen siyasal hakları ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "17 Şubat 1926 tarihinde İsviçre Medeni Kanunu örnek alınarak kabul edilen Türk Medeni Kanunu'nun getirdiği yenilikler arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Miras, boşanma ve tanıklık konularında kadın ile erkek arasında hukuki eşitliğin sağlanması",
+        "B": "Kadınlara belediye, muhtarlık ve milletvekili seçimlerinde seçme ve seçilme hakkının verilmesi",
+        "C": "Resmî nikâh zorunluluğu ile kadın ve erkek için tek eşle evlilik ilkesinin benimsenmesi",
+        "D": "Patrikhane ve yabancı konsoloslukların mahkeme kurma yetkisi ile azınlık hukuk özerkliğinin bitirilmesi",
+        "E": "Mecelle'nin yürürlükten kaldırılarak ülkede laik ve birleşik bir hukuk düzeninin oluşturulması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Türk Medeni Kanunu (1926) kadınlara toplumsal, ekonomik ve hukuki alanlarda (miras, boşanma, meslek seçme, resmî nikâh) eşitlik getirmiş ancak siyasal haklar vermemiştir. Kadınlara siyasal haklar daha sonra 1930'da belediye, 1933'te muhtarlık ve 1934'te milletvekili seçimleri için ayrı yasalarla tanınmıştır.",
+      "ilgili_kavramlar": ["Türk Medeni Kanunu", "Kadınlara Siyasal Haklar", "Hukuk İnkılabı"]
+    },
+    {
+      "id": "ink-t2-s06",
+      "kazanim": "Atatürk ilkelerinin ayırıcı özelliklerini ve dışladığı ideolojileri analiz etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "1937 yılında anayasaya giren altı Atatürk ilkesinin temel nitelikleri hakkında aşağıdaki yargılardan hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Milliyetçilik ilkesi ırkçılığı ve ümmetçiliği reddeder; benimsediği eşitlik anlayışıyla Faşizm ve Nazizm'den ayrılır.",
+        "B": "Halkçılık ilkesi sınıf mücadelesini değil sosyal dayanışmayı esas aldığı için Komünizm'den ayrılır.",
+        "C": "Devletçilik ilkesi özel mülkiyeti tamamen tasfiye ederek üretimin tümünü devlet tekeline bağlamayı öngörür.",
+        "D": "Laiklik ilkesi din-devlet işlerinin ayrılmasını, hukuk birliğini ve vatandaşların vicdan hürriyetini güvence altına alır.",
+        "E": "İnkılapçılık ilkesi durağanlığı reddederek çağın değişen koşullarına göre sürekli modernleşmeyi esas alır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Atatürk'ün Devletçilik ilkesi özel mülkiyeti tasfiye etmez; büyük sanayi yatırımlarını devletin üstlenirken özel teşebbüse de alan tanıyan 'karma ekonomi' modelini benimser ve tam da özel mülkiyeti korumasıyla Komünizm'den ayrılır. Milliyetçiliğin ırkçılığı reddetmesi ve Halkçılığın sosyal dayanışmaya dayanması doğru ilkelerdir.",
+      "ilgili_kavramlar": ["Devletçilik", "Karma Ekonomi", "Atatürk İlkeleri"]
+    },
+    {
+      "id": "ink-t2-s07",
+      "kazanim": "Atatürk dönemi çok partili hayata geçiş denemelerini ve sonuçlarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Cumhuriyetin ilk yıllarındaki çok partili hayata geçiş denemeleriyle ilgili aşağıdaki bilgilerden hangileri doğrudur?\n\nI. Terakkiperver Cumhuriyet Fırkası, Cumhuriyet döneminin ilk muhalefet partisi olup ekonomide liberalizmi savunmuştur.\nII. Şeyh Sait İsyanı sonrası Takrir-i Sükûn Kanunu çıkarılmış ve Terakkiperver Cumhuriyet Fırkası kapatılmıştır.\nIII. Serbest Cumhuriyet Fırkası, Ali Fethi Okyar tarafından rejime karşıt grupların partide toplanması endişesiyle feshedilmiştir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1924'te kurulan Terakkiperver Cumhuriyet Fırkası ilk muhalefet partisidir, liberal ekonomiyi savunmuş ve 1925 Şeyh Sait İsyanı'nın ardından çıkarılan Takrir-i Sükûn döneminde kapatılmıştır. 1930'da kurulan Serbest Cumhuriyet Fırkası ise bizzat kurucusu Ali Fethi Okyar tarafından rejime karşıt odakların toplanması üzerine kapatılmıştır; dolayısıyla üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["Terakkiperver Cumhuriyet Fırkası", "Serbest Cumhuriyet Fırkası", "Takrir-i Sükûn Kanunu"]
+    },
+    {
+      "id": "ink-t2-s08",
+      "kazanim": "Eğitim-kültür inkılapları ile Atatürk ilkelerini okul yönetimi senaryosunda ilişkilendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul müdürü, 24 Kasım Öğretmenler Günü konuşmasında şu tarihsel sürece dikkat çekmiştir: '1 Kasım 1928'de Yeni Türk Harflerinin kabulünün hemen ardından toplumun geniş kesimlerine okuma-yazma öğretmek için ülke genelinde yeni bir eğitim seferberliği başlatılmış ve Mustafa Kemal, 24 Kasım 1928'de bu kurumların Başöğretmenliğini üstlenmiştir.'\n\nOkul müdürünün konuşmasında söz ettiği eğitim seferberliği kurumu ile bu uygulamanın doğrudan desteklediği Atatürk ilkesi ikilisi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Millet Mektepleri – Halkçılık",
+        "B": "İstanbul Darülfünunu – Devletçilik",
+        "C": "Türk Tarih Kurumu – Cumhuriyetçilik",
+        "D": "Yüksek Ziraat Enstitüsü – Laiklik",
+        "E": "Sanayi-i Nefise Mektebi – İnkılapçılık"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1 Kasım 1928 Harf İnkılabı sonrasında halka yeni Türk alfabesini öğretmek amacıyla açılan kurum Millet Mektepleridir ve Mustafa Kemal 24 Kasım 1928'de bu okulların Başöğretmeni unvanını almıştır. Eğitim ve okuryazarlığı ayrıcalıklı bir azınlıktan alıp tüm halka yaydığı için bu seferberlik doğrudan Halkçılık ilkesini destekler.",
+      "ilgili_kavramlar": ["Millet Mektepleri", "Başöğretmen", "Harf İnkılabı", "Halkçılık"]
+    },
+    {
+      "id": "ink-t2-s09",
+      "kazanim": "Lozan'dan kalan Yabancı Okullar sorununda Türkiye'nin egemenlik yaklaşımını eğitim yöneticisi gözüyle analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Özel ve yabancı okulların denetimi seminerinde sunum yapan bir Millî Eğitim müfettişi, Cumhuriyetin ilk yıllarında Fransa ve Papalık'ın itirazlarına rağmen Türkiye'nin yabancı okullarla ilgili uluslararası pazarlıklara girmediğini; 1924–1926 düzenlemeleriyle bu okullarda Türkçe, Tarih ve Coğrafya derslerinin Türk öğretmenlerce okutulmasını ve Türk müfettişlerce denetlenmesini zorunlu kıldığını vurgulamıştır.\n\nTürkiye'nin Yabancı Okullar meselesinde izlediği bu kararlı politika, dış politikada hangi temel ilkenin doğrudan uygulamasıdır?",
+      "siklar": {
+        "A": "Sömürgeci devletlerle ekonomik ayrıcalık pazarlığı yapma",
+        "B": "Yabancı okullar konusunu yalnızca Milletler Cemiyetinin hakemliğine bırakma",
+        "C": "Eğitim denetimini iç mesele sayarak tam bağımsızlık ve ulusal egemenliği koruma",
+        "D": "Yabancı okulları kapatmadan önce Fransa ile yeni bir kapitülasyon sözleşmesi imzalama",
+        "E": "Eğitim programlarının belirlenmesini ilgili yabancı devletlerin büyükelçiliklerine devretme"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Türkiye, Lozan Antlaşması'nda ve sonrasında Yabancı Okullar meselesini başka devletlerle tartışılacak bir dış politika pazarlığı değil, doğrudan kendi iç hukukuna tabi bir ulusal egemenlik meselesi olarak görmüş; Tevhid-i Tedrisat ve Maarif Teşkilatı Kanunu çerçevesinde kendi yasalarını uygulamıştır. Milletler Cemiyetine taşınan sorun ise Yabancı Okullar değil, Musul ve Hatay meseleleridir.",
+      "ilgili_kavramlar": ["Yabancı Okullar Sorunu", "Tevhid-i Tedrisat", "Ulusal Egemenlik"]
+    },
+    {
+      "id": "ink-t2-s10",
+      "kazanim": "Hatay sorununun diplomatik çözüm sürecini ve tarihsel kronolojiyi eğitim projesi senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Sosyal Bilgiler zümresi, 'Atatürk'ün Dış Politika Öngörüsü: Hatay' konulu belgesel senaryosunda şu kronolojiyi hazırlamıştır:\n- 1921 Ankara Antlaşması'na 'Fransa bölgeden çekilirse Hatay'ı Suriye'ye bırakamaz' kaydının konulması,\n- 1936'da Fransa'nın Suriye'den çekilme kararı üzerine Türkiye'nin Milletler Cemiyetine başvurması,\n- 2 Eylül 1938'de bağımsız Hatay Devleti'nin kurulup Tayfur Sökmen'in devlet başkanı seçilmesi,\n- 29 Haziran 1939'da Hatay Meclisinin kararıyla Hatay'ın anavatana katılması.\n\nBu tarihsel süreçten çıkarılabilecek en doğru değerlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Hatay sorunu, Türkiye'nin Fransa'ya karşı yürüttüğü uzun süreli silahlı bir savaş sonunda çözülmüştür.",
+        "B": "Hatay, Misak-ı Millî doğrultusunda uluslararası hukuk ve barışçıl diplomasiyle Türkiye'ye katılan son toprak olmuştur.",
+        "C": "Hatay'ın anavatana katılması, Lozan Barış Antlaşması'nın imzalandığı 1923 yılında resmen tamamlanmıştır.",
+        "D": "Hatay Meclisinin Türkiye'ye katılma kararı, Sadabat Paktı'nın gizli maddeleri doğrultusunda Irak tarafından alınmıştır.",
+        "E": "Hatay'ın statüsünün belirlenmesinde 1926 Ankara Antlaşması'ndaki Musul petrol hükümleri esas alınmıştır."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Mustafa Kemal, 1921 Ankara Antlaşması'ndaki öngörülü kayıt ile II. Dünya Savaşı öncesi uluslararası konjonktürü ustaca kullanarak silaha başvurmaksızın barışçıl diplomasiyle Hatay'ın bağımsızlığını hazırlamış; 29 Haziran 1939'da Hatay Meclisi kararıyla Hatay, Misak-ı Millî yönünde atılan son adım olarak anavatana katılmıştır. 1926 Ankara Antlaşması ise Hatay'la değil Irak sınırı (Musul) ile ilgilidir.",
+      "ilgili_kavramlar": ["Hatay Sorunu", "Misak-ı Millî", "Tayfur Sökmen", "Atatürk Dönemi Dış Politika"]
+    }
+  ]
+}

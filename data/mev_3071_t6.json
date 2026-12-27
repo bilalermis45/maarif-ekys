@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-3071",
+  "modul_adi": "3071 Sayılı Dilekçe Hakkı Kanunu",
+  "test_no": 6,
+  "test_adi": "3071 Sayılı Kanun — Test 6 (İdari Makamların 30 Günlük Gerekçeli Cevap Süresi ve İşlem Safahatı Bildirimi — m.7)",
+  "sorular": [
+    {
+      "id": "mev-3071-t6-s01",
+      "kazanim": "Yetkili idari makamların dilekçelere cevap verme azami süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 7'nci maddesine göre yetkili makamlara yapılan dilek ve şikâyet başvurularının sonucu veya yapılmakta olan işlemin safahatı hakkında dilekçe sahiplerine en geç kaç gün içinde cevap verilir?",
+      "siklar": {
+        "A": "En geç on beş gün içinde cevap verilir",
+        "B": "En geç otuz gün içinde cevap verilir",
+        "C": "En geç kırk beş gün içinde cevap verilir",
+        "D": "En geç altmış gün içinde cevap verilir",
+        "E": "En geç doksan gün içinde cevap verilir"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "3071 sayılı Kanun'un 7'nci maddesine göre yetkili idari makamlara yapılan başvuruların sonucu veya yapılmakta olan işlemin safahatı hakkında dilekçe sahiplerine en geç 30 gün içinde gerekçeli olarak cevap verilir. A şıkkındaki 15 gün Bilgi Edinme Hakkı Kanunu'ndaki (4982) süreyle, D şıkkındaki 60 gün ise TBMM Dilekçe Komisyonunun karar süresiyle (m. 8) sıkça karıştırılan güçlü çeldiricilerdir.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Madde 7",
+        "Otuz Günlük Süre",
+        "İdari Makam Cevabı"
+      ]
+    },
+    {
+      "id": "mev-3071-t6-s02",
+      "kazanim": "Yetkili makamlarca dilekçe sahibine verilecek cevabın hukuki niteliğini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 7'nci maddesine göre yetkili makamların dilekçe sahiplerine en geç otuz gün içinde verecekleri cevabın hangi niteliği taşıması zorunludur?",
+      "siklar": {
+        "A": "Noter tasdikli resmî tebligat şeklinde olması zorunludur",
+        "B": "Yalnızca telefon veya kısa mesaj yoluyla bildirilmesi zorunludur",
+        "C": "Sadece olumlu veya olumsuz tek kelimelik karar içermesi yeterlidir",
+        "D": "Dilekçe sahibine gerekçeli olarak verilmesi zorunludur",
+        "E": "Üst amirin yanında valilik onayıyla birlikte verilmesi zorunludur"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "3071 sayılı Kanun'un 7'nci maddesine göre dilekçe sahiplerine en geç otuz gün içinde 'gerekçeli olarak' cevap verilir. Gerekçe şartı, idarenin keyfi davranmasını önlemek ve başvuru sahibinin karara karşı hak arama yollarını sağlıklı biçimde kullanabilmesini sağlamak amacıyla getirilmiştir. C şıkkındaki tek kelimelik gerekçesiz cevap m. 7'ye açıkça aykırıdır.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Gerekçeli Cevap",
+        "İdarenin Şeffaflığı",
+        "Madde 7"
+      ]
+    },
+    {
+      "id": "mev-3071-t6-s03",
+      "kazanim": "İşlem safahatının bildirilmesi hâlinde idarenin müteakip bildirim yükümlülüğünü bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 7'nci maddesine göre otuz gün içinde başvurunun nihai sonucu yerine yapılmakta olan işlemin safahatı dilekçe sahibine duyurulmuşsa, işlem tamamlandığında idarenin yükümlülüğü nedir?",
+      "siklar": {
+        "A": "Alınan nihai sonucun dilekçe sahibine ayrıca bildirilmesi gerekir",
+        "B": "Otuz gün içinde bildirim yapıldığı için artık ek bir bildirim gerekmez",
+        "C": "Dilekçe sahibinin sonucu öğrenmek için yeni bir dilekçe vermesi gerekir",
+        "D": "Alınan sonuç yalnızca kurumun internet sitesinde genel duyuruyla ilan edilir",
+        "E": "Sonucun bildirilmesi için dilekçe sahibinin TBMM'ye başvurması gerekir"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "3071 sayılı Kanun'un 7'nci maddesinin son cümlesine göre 'İşlem safahatının duyurulması halinde alınan sonuç ayrıca bildirilir.' Dolayısıyla idare 30 gün içinde işlemin henüz sürdüğünü (safahatını) bildirerek ilk yükümlülüğünü yerine getirmiş olsa bile, süreç tamamlanıp nihai karar alındığında sonucu dilekçe sahibine ayrıca bildirmek zorundadır. B şıkkı bu ikinci yükümlülüğü yok saydığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "İşlem Safahatı",
+        "Sonucun Ayrıca Bildirilmesi",
+        "Madde 7"
+      ]
+    },
+    {
+      "id": "mev-3071-t6-s04",
+      "kazanim": "3071 sayılı Kanun'un 7'nci maddesindeki cevap verme kurallarını bütüncül analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 7'nci maddesine göre yetkili makamlara yapılan başvuruların cevaplandırılmasına ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Başvurunun sonucu veya işlemin safahatı hakkında en geç otuz gün içinde cevap verilir.\nII. Dilekçe sahibine verilecek cevabın gerekçeli olması kanuni bir zorunluluktur.\nIII. Otuz gün içinde işlemin safahatı duyurulmuşsa, işlem bitiminde alınan sonuç ayrıca bildirilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "3071 sayılı Kanun'un 7'nci maddesi üç temel ilkeyi birlikte düzenler: en geç 30 gün içinde cevap verilmesi (I), cevabın gerekçeli olması (II) ve işlem safahatının duyurulması hâlinde alınan sonucun ayrıca bildirilmesi (III). Bu üç kural idari makamların dilekçe hakkına saygı yükümlülüğünün çekirdeğini oluşturur; dolayısıyla üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Madde 7",
+        "Gerekçeli Cevap",
+        "Safahat Bildirimi"
+      ]
+    },
+    {
+      "id": "mev-3071-t6-s05",
+      "kazanim": "Madde 7 kapsamındaki cevap yükümlülüğünün öznelerini ve sınırlarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 7'nci maddesi dikkate alındığında aşağıdakilerden hangileri doğrudur?\n\nI. Otuz günlük gerekçeli cevap süresi hem Türk vatandaşlarının hem de şartları taşıyan yabancıların başvurularında geçerlidir.\nII. İdare otuz gün içinde işlemin safahatını bildirmişse, süreç tamamlandığında nihai sonucu bildirme zorunluluğu ortadan kalkar.\nIII. İdare, ret kararlarını gerekçe göstermeksizin yalnızca 'uygun görülmemiştir' ibaresiyle bildirebilir.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız II",
+        "C": "Yalnız I",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "3071 sayılı Kanun'un 7'nci maddesi açıkça 'Türk vatandaşlarının ve Türkiye'de ikamet eden yabancıların' başvurularından söz ettiğinden I numaralı öncül doğrudur. İşlem safahatı duyurulduğunda alınan sonucun ayrıca bildirilmesi zorunlu olduğundan II yanlıştır. Cevabın gerekçeli olması kanuni şart olduğundan gerekçesiz ret bildirimini savunan III de yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Madde 7",
+        "Yabancı Başvuruları",
+        "Gerekçe Zorunluluğu"
+      ]
+    },
+    {
+      "id": "mev-3071-t6-s06",
+      "kazanim": "3071 sayılı Kanun'un 7'nci maddesine aykırı idari uygulamayı ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 7'nci maddesine göre yetkili idari makamların dilekçelere cevap verme yükümlülüğüyle ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Başvurunun sonucu en geç otuz gün içinde gerekçeli olarak dilekçe sahibine bildirilir",
+        "B": "İşlem otuz günde bitmemişse idare hiçbir bildirim yapmadan işlemin bitmesini bekler",
+        "C": "Otuz gün içinde henüz sonuçlanmayan işlemin safahatı dilekçe sahibine duyurulur",
+        "D": "Safahat bildirimi yapıldıktan sonra işlem sonuçlandığında nihai karar ayrıca bildirilir",
+        "E": "Kendileri veya kamu ile ilgili başvurularda aynı otuz günlük cevap süresi uygulanır"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "3071 sayılı Kanun'un 7'nci maddesine göre inceleme veya işlem 30 gün içinde tamamlanamamış olsa bile idare sessiz kalarak işlemin bitmesini bekleyemez; en geç 30 gün içinde 'yapılmakta olan işlemin safahatı' hakkında dilekçe sahibine gerekçeli bilgi vermek ve sonuç alındığında ayrıca bildirim yapmak zorundadır. Bu nedenle B şıkkı yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "İşlem Safahatı",
+        "Otuz Gün Sınırı",
+        "İdarenin Sessiz Kalma Yasağı"
+      ]
+    },
+    {
+      "id": "mev-3071-t6-s07",
+      "kazanim": "İdari makamların 30 günlük cevap süresi ile TBMM'nin 60 günlük inceleme süresini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 7 ve 8'inci maddelerindeki süre kuralları karşılaştırıldığında aşağıdakilerden hangileri doğrudur?\n\nI. Yetkili idari makamlar, kendilerine yapılan dilekçe başvurularını en geç otuz gün içinde gerekçeli olarak cevaplar.\nII. İdari makamların otuz gün içinde safahat bildirmesi hâlinde, işlem tamamlanınca nihai sonuç ayrıca bildirilir.\nIII. İdari makamlar, kendilerine doğrudan yapılan vatandaş dilekçelerini en geç altmış gün içinde cevaplamakla yükümlüdür.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "3071 sayılı Kanun'un 7'nci maddesine göre yetkili idari makamların cevap süresi en geç 30 gündür (I doğru) ve safahat bildirimi yapılmışsa sonuç ayrıca bildirilir (II doğru). III numaralı öncül yanlıştır; çünkü 60 günlük süre idari makamların değil, TBMM Dilekçe Komisyonunun kendisine gönderilen dilekçeleri inceleyip karara bağlama süresidir (m. 8).",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Otuz Gün ve Altmış Gün Ayrımı",
+        "Madde 7 ve 8",
+        "Süre Karşılaştırması"
+      ]
+    },
+    {
+      "id": "mev-3071-t6-s08",
+      "kazanim": "Otuz gün içinde tamamlanamayan teknik inceleme sürecinde safahat bildirimini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulun bahçe duvarının güçlendirilmesi talebiyle bir veli tarafından 5 Ekim tarihinde ilçe millî eğitim müdürlüğüne tüm şekil şartlarını taşıyan bir dilekçe verilmiştir. Konu inşaat mühendislerinin teknik raporunu gerektirdiğinden inceleme 30 gün içinde tamamlanamamıştır. 3071 sayılı Kanun'un 7'nci maddesine göre ilçe millî eğitim müdürlüğünün izlemesi gereken en doğru yol hangisidir?",
+      "siklar": {
+        "A": "Teknik raporun çıkması beklendiği için rapor gelene kadar veliye hiçbir yazı göndermez",
+        "B": "Otuz gün dolduğu için teknik rapor beklenmeden talebi doğrudan reddederek dosyayı kapatır",
+        "C": "Veliye yeniden dilekçe vermesini söyleyerek otuz günlük süreyi baştan başlatır",
+        "D": "Dilekçeyi teknik inceleme gerektirdiği gerekçesiyle TBMM Dilekçe Komisyonuna devreder",
+        "E": "En geç otuz günde işlemin safahatını bildirir, rapor sonrası sonucu ayrıca bildirir"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "3071 sayılı Kanun'un 7'nci maddesine göre yetkili makam, başvurunun sonucu veya yapılmakta olan işlemin safahatı hakkında en geç 30 gün içinde gerekçeli olarak cevap verir ve işlem safahatının duyurulması hâlinde alınan sonucu ayrıca bildirir. Somut olayda teknik rapor 30 günde yetişmediği için idare 30 gün içinde safahatı bildirmeli, rapor tamamlanınca da nihai sonucu veliye ayrıca tebliğ etmelidir. A şıkkı 30 günlük zorunlu bildirim süresini ihlal etmektedir.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Safahat Bildirimi",
+        "Nihai Sonuç Bildirimi",
+        "İlçe Millî Eğitim Uygulaması"
+      ]
+    },
+    {
+      "id": "mev-3071-t6-s09",
+      "kazanim": "Süresinde verilmiş ancak gerekçesiz olan idari cevabı senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda görev yapan sosyal bilgiler öğretmeni Deniz Hanım, ders programındaki çakışmanın düzeltilmesi talebiyle okul müdürlüğüne yazılı bir dilekçe vermiştir. Okul müdürlüğü 12 gün sonra Deniz Hanım'a yalnızca 'Talebiniz uygun görülmemiştir' ibaresinden oluşan, herhangi bir mevzuat veya fiili açıklama içermeyen bir cevap yazısı tebliğ etmiştir. 3071 sayılı Kanun'un 7'nci maddesine göre okul müdürlüğünün bu cevabı nasıl değerlendirilir?",
+      "siklar": {
+        "A": "Otuz günlük süreye uyulmuştur ancak gerekçeli cevap zorunluluğu ihlal edilmiştir",
+        "B": "On iki günde yazılı cevap verildiği için 7'nci maddenin tüm şartları eksiksiz sağlanmıştır",
+        "C": "Okul içi ders programı talepleri 3071 kapsamına girmediğinden gerekçe yazılması gerekmez",
+        "D": "Gerekçe yalnızca talebi kabul edilen dilekçelerde yazılır, ret kararlarında zorunlu değildir",
+        "E": "Otuz gün dolmadan cevap verildiği için işlem süresinden önce yapıldığından geçersizdir"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "3071 sayılı Kanun'un 7'nci maddesi yetkili makamın cevabını iki temel ölçüte bağlar: en geç 30 gün içinde verilmesi ve 'gerekçeli olması'. Okul müdürlüğü 12 gün içinde yanıt vererek süre şartına uymuştur; ancak yalnızca 'uygun görülmemiştir' demek suretiyle hiçbir fiili veya hukuki sebep göstermediğinden gerekçeli cevap şartını ihlal etmiştir. B şıkkı gerekçe unsurunu göz ardı ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Gerekçeli Cevap Şartı",
+        "Süreye Uygunluk",
+        "Okul Yönetimi"
+      ]
+    },
+    {
+      "id": "mev-3071-t6-s10",
+      "kazanim": "Safahat bildirimi sonrası nihai sonucun bildirilmemesini okul/ilçe senaryosunda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise velisi, okul servis güzergâhının güvenli bir noktaya alınması için ilçe millî eğitim müdürlüğüne dilekçe vermiştir. Müdürlük 24'üncü günde veliye 'Konu servis denetim komisyonuna havale edilmiş olup inceleme devam etmektedir' şeklinde yazılı bildirim yapmıştır. İki hafta sonra komisyon güzergâh değişikliğine karar vermiş; ancak müdürlük 'Daha önce 30 gün içinde cevap verdik' diyerek kararı veliye bildirmemiştir. 3071 sayılı Kanun'un 7'nci maddesine göre bu tutum nasıl değerlendirilir?",
+      "siklar": {
+        "A": "Doğrudur; 24'üncü günde verilen yazılı cevapla idarenin 3071 kapsamındaki yükümlülüğü bitmiştir",
+        "B": "Doğrudur; komisyon kararı velinin lehine olduğundan ayrıca yazılı bildirim yapılması gerekmez",
+        "C": "Hatalıdır; işlem safahatı bildirildiği için alınan nihai sonucun ayrıca bildirilmesi zorunludur",
+        "D": "Kısmen doğrudur; velinin kararın sonucunu öğrenmek için ikinci bir dilekçe vermesi gerekir",
+        "E": "Hatalıdır; çünkü idare 24'üncü günde safahat bildirmek yerine doğrudan kesin karar vermek zorundaydı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "3071 sayılı Kanun'un 7'nci maddesinin son cümlesi 'İşlem safahatının duyurulması halinde alınan sonuç ayrıca bildirilir' hükmünü amirdir. Müdürlük 24'üncü günde safahat bildirimi yaparak ilk 30 günlük yükümlülüğünü doğru biçimde yerine getirmiştir (bu yüzden E yanlıştır); ancak komisyon kararı çıktıktan sonra nihai sonucu veliye ayrıca bildirmemesi m. 7'nin açık ihlalidir.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "İşlem Safahatı",
+        "Nihai Sonuç Bildirimi",
+        "Madde 7"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-1",
+  "modul_adi": "Temel Yaklaşım ve Öğrenci Profili",
+  "test_no": 2,
+  "test_adi": "Genel Amaçlar, Başvuru Alanları ve Dört Bütünlük-Olgunluk Boyutu",
+  "sorular": [
+    {
+      "id": "m1-t2-s01",
+      "kazanim": "Öğretim programlarının yasal dayanağı ile Türkiye Yeterlilikler Çerçevesi bağını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'in 'Öğretim Programlarının Genel Amaçları' bölümüne göre öğretim programları aşağıdaki yasal ve ulusal referanslardan hangilerini esas alarak hazırlanmıştır?",
+      "siklar": {
+        "A": "1739 sayılı Kanun'un 2. maddesi ile Türkiye Yeterlilikler Çerçevesi",
+        "B": "Yalnızca 222 sayılı İlköğretim Kanunu ile bölgesel kalkınma planları",
+        "C": "Sadece uluslararası PISA standartları ile okul aile birliği yönetmeliği",
+        "D": "Yalnızca 657 sayılı Kanun hükümleri ile okul zümre kararları",
+        "E": "Sadece Mesleki Yeterlilik Kurumu sınav yönergeleri ile ders kitapları"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'in 1.2 bölümünde öğretim programlarının 1739 sayılı Millî Eğitim Temel Kanunu'nun 2. maddesindeki Genel Amaçlar ve Temel İlkeler esas alınarak hazırlandığı ve tüm programların Türkiye Yeterlilikler Çerçevesi'ndeki yetkinlikleri kazandırmaya yönelik olduğu belirtilir. Diğer seçeneklerdeki daraltıcı ifadeler metindeki yasal ve ulusal çerçeveyi karşılamaz.",
+      "ilgili_kavramlar": ["1739 Sayılı Kanun", "Türkiye Yeterlilikler Çerçevesi", "Genel Amaçlar"]
+    },
+    {
+      "id": "m1-t2-s02",
+      "kazanim": "Yetkinlik ve Erdem kavramlarının Ortak Metin'deki tanım farkını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nin nihai hedefi olan 'Yetkin ve Erdemli İnsan' profilinde 'yetkinlik' ve 'erdem' kavramlarının anlamları sırasıyla aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ruhsal olgunluk ve ahlaki meziyetler — Yalnızca mesleki diploma sahipliği",
+        "B": "Alanda gerekli bilgi ve becerilere sahip olma — Ruhsal olgunluk ve meziyetler",
+        "C": "Fiziksel dayanıklılık kazanma — Toplumsal kurallara yalnızca dışsal uyum gösterme",
+        "D": "Yalnızca akademik sınav başarısı — Sanat ve spor alanlarında özel yetenek geliştirme",
+        "E": "Bilgiyi ezberleyerek saklama — Yalnızca okul dışı sosyal kulüplere düzenli katılma"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 1.3 bölümünde yetkinlik belli bir alanda gerekli olan bilgi ve becerilere sahip olmayı, erdem ise ruhsal olgunluğu ve ahlaken övülen meziyetleri kapsayan iki birbirini tamamlayan değer olarak tanımlanır. A seçeneği iki kavramın sırasını ters çevirdiği ve yetkinliği diplomaya indirgediği için yanlıştır.",
+      "ilgili_kavramlar": ["Yetkinlik", "Erdem", "Yetkin ve Erdemli İnsan"]
+    },
+    {
+      "id": "m1-t2-s03",
+      "kazanim": "Öğrenci profiline temel teşkil eden dört bütünlük/olgunluk kavramını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'de öğrenci profiline temel teşkil eden insana, bilgiye, eğitim sürecine ve değerlere bakış kavramları aşağıdakilerden hangisinde doğru eşleştirilmiştir?",
+      "siklar": {
+        "A": "İnsana: Epistemolojik — Bilgiye: Ontolojik — Sürece: Aksiyolojik — Değerlere: Zamansal",
+        "B": "İnsana: Zamansal — Bilgiye: Aksiyolojik — Sürece: Ontolojik — Değerlere: Epistemolojik",
+        "C": "İnsana: Aksiyolojik — Bilgiye: Zamansal — Sürece: Epistemolojik — Değerlere: Ontolojik",
+        "D": "İnsana: Ontolojik — Bilgiye: Epistemolojik — Sürece: Zamansal — Değerlere: Aksiyolojik",
+        "E": "İnsana: Bilişsel — Bilgiye: Duyuşsal — Sürece: Davranışsal — Değerlere: Sosyolojik"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'in 5. sayfasında insana bakışta 'ontolojik bütünlük', bilgiye bakışta 'epistemolojik bütünlük', eğitim sürecine bakışta 'zamansal bütünlük', değerlere bakışta ise 'aksiyolojik olgunluk' kavramlarının öğrenci profiline temel teşkil ettiği açıkça yazılmıştır. Diğer seçenekler kavramların felsefi karşılıklarını yanlış eşleştirmektedir.",
+      "ilgili_kavramlar": ["Ontolojik Bütünlük", "Epistemolojik Bütünlük", "Zamansal Bütünlük", "Aksiyolojik Olgunluk"]
+    },
+    {
+      "id": "m1-t2-s04",
+      "kazanim": "Ortak Metin'in başvuru metni olarak kullanıldığı çalışma alanlarını analiz etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'in 1.2 bölümünde Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nin başvuru metni olarak kullanılacağı belirtilen çalışmalar arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Ders kitapları, eğitim araçları ve diğer öğretim materyallerinin hazırlanması",
+        "B": "Ölçme ve değerlendirme süreçlerinin bütüncül biçimde yapılandırılması",
+        "C": "Psikolojik danışmanlık ve rehberlik süreçlerinin planlanması ve yürütülmesi",
+        "D": "Okul bütçelerinin ve döner sermaye gelirlerinin mali olarak denetlenmesi",
+        "E": "Öğrenme ortamlarının tasarlanması ve öğretmenlerin mesleki gelişiminin desteklenmesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de bu belgenin; öğretim programlarının geliştirilmesi, ders kitapları ve materyallerin hazırlanması, ölçme-değerlendirme, PDR süreçleri, öğrenme ortamlarının tasarlanması ve öğretmenlerin mesleki gelişim süreçlerinde başvuru metni olarak kullanılacağı belirtilir. Mali bütçe ve döner sermaye denetimi bu pedagojik başvuru alanları arasında yer almaz.",
+      "ilgili_kavramlar": ["Başvuru Metni", "Genel Amaçlar", "Mesleki Gelişim", "PDR Süreçleri"]
+    },
+    {
+      "id": "m1-t2-s05",
+      "kazanim": "Ontolojik bütünlükte beden sağlığı ve ruh sağlığı faktörlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ortak Metin'deki 'Ontolojik Bütünlük: Ruh ve Beden Bütünlüğü' açıklamasına göre aşağıdaki yargılardan hangileri doğrudur?\n\nI. Ruh kavramı, kişinin benliğini meydana getiren entelektüel, ahlaki ve duygusal yetilerin tümünü ifade eder.\nII. Bütünlüğün korunmasında kişinin kendi kendini yönetme becerisine sahip olması temel koşuldur.\nIII. Akıl ve vicdanın birlikte hareket etmesi, kişinin iç dünyası ve çevresiyle dengeli uyumunu sağlar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'in 5. sayfasında ruhun benliği oluşturan entelektüel, ahlaki ve duygusal yetilerin tümünü ifade ettiği; bütünlüğün korunmasında kendi kendini yönetme becerisinin temel koşul olduğu ve bunun akıl ile vicdanın birlikte hareket etmesiyle mümkün olduğu belirtilir. Özellikle ruhun yalnızca duygusal değil entelektüel yetileri de kapsadığı detayı kritik bir ayrıntıdır.",
+      "ilgili_kavramlar": ["Ontolojik Bütünlük", "Ruh ve Beden", "Akıl ve Vicdan", "Öz Yönetim"]
+    },
+    {
+      "id": "m1-t2-s06",
+      "kazanim": "Epistemolojik bütünlük ile bilgelik kavramının ilişkisini çözümleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'de 'Epistemolojik Bütünlük: Bilgi ve Bilgelik' başlığı altında ele alınan özelliklere ilişkin aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Öğrencinin nasıl düşündüğü, bilgiye nasıl eriştiği ve onu nasıl öğrendiğiyle ilgilidir.",
+        "B": "Bilgiye ulaşmakla yetinmeyip günlük sorunları çözme ve ahlaki karar almada bilgiyi kullanmayı hedefler.",
+        "C": "Bilgelik, bilgi ve erdemin bir araya gelmesiyle oluşan olgunluk ve çok yönlü bakış açısıdır.",
+        "D": "Meraklı olma, eleştirel düşünme, analitiklik, esneklik ve problem çözme becerilerini destekler.",
+        "E": "Yalnızca teorik bilginin depolanmasını esas alır, ahlaki karar ve değer boyutunu dışarıda bırakır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'e göre epistemolojik bütünlük öğrencinin bilgiye ulaşmakla yetinmeyip ahlaki kararlar almak ve karmaşık durumları anlamlandırmak için bilgiyi kullanabilmesini gerektirir; bilgelik de bilgi ile erdemin bir araya gelmesidir. Bu nedenle ahlaki karar boyutunu dışarıda bıraktığı iddiası metinle doğrudan çelişir.",
+      "ilgili_kavramlar": ["Epistemolojik Bütünlük", "Bilgelik", "Çok Yönlü Düşünme"]
+    },
+    {
+      "id": "m1-t2-s07",
+      "kazanim": "Zamansal bütünlük ile Aksiyolojik olgunluk kavramlarının işlevlerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Zamansal bütünlük ve aksiyolojik olgunluk kavramlarına ilişkin aşağıdaki açıklamalardan hangileri doğrudur?\n\nI. Zamansal bütünlük, öğrencinin bireysel geçmişiyle sınırlı olmayıp toplumun tarihsel tecrübesini de kapsar.\nII. Aksiyolojik olgunluk, öğrencinin yalnızca ahlaki kuralları bilmesini değil estetik duyarlılıkla üretmesini de içerir.\nIII. Aksiyolojik olgunluk, Erdem-Değer-Eylem Çerçevesi'nin temelini oluşturan tamamlayıcı boyuttur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'in 6. sayfasında zamansal bütünlüğün bireysel geçmişle sınırlı olmayıp toplumun tarihsel tecrübesini sürece dâhil ettiği; aksiyolojik olgunluğun ise etik ve estetik değer yargılarının olgunlaşmasını kapsayarak Erdem-Değer-Eylem Çerçevesi'nin temelini oluşturduğu belirtilir. II. öncüldeki estetik duyarlılık boyutu sıklıkla gözden kaçırılan güçlü bir ayrıntıdır.",
+      "ilgili_kavramlar": ["Zamansal Bütünlük", "Aksiyolojik Olgunluk", "Estetik Duyarlılık"]
+    },
+    {
+      "id": "m1-t2-s08",
+      "kazanim": "Okul yönetiminde eğitim kademelerinin tamamlayıcılığı ve hayata hazırlık ilkesini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Aynı kampüste bulunan ilkokul ve ortaokulun müdürleri, 4. sınıftan 5. sınıfa geçen öğrencilerin bilgi ve beceri kopukluğu yaşamaması için ortak zümre toplantıları düzenlemiş; eğitim süreçlerini birbirinin devamı ve tamamlayıcısı olacak şekilde planlayarak öğrencilerin ilgi ve yeteneklerini üst öğrenime hazırlamayı hedeflemiştir. Bu uygulama Ortak Metin'deki hangi genel amaçla doğrudan örtüşür?",
+      "siklar": {
+        "A": "Her eğitim kademesinin diğer kademelerden bağımsız kendi hedeflerini belirlemesi",
+        "B": "Okul öncesi, ilköğretim ve ortaöğretim süreçlerinin birbirini tamamlaması",
+        "C": "Sadece ortaöğretim kademesinde Türkiye Yeterlilikler Çerçevesi'nin gözetilmesi",
+        "D": "İlköğretimde yalnızca temel becerilerin, lisede yalnızca değerlerin işlenmesi",
+        "E": "Öğrencilerin ilgi ve yeteneklerinin yalnızca üniversite sınavıyla belirlenmesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 1.2 Genel Amaçlar bölümünde okul öncesi, ilköğretim ve ortaöğretim seviyelerinde sürdürülen tüm çalışmaların birbirinin tamamlayıcısı olduğu ve öğrencilerin ilgi ve yetenekleri doğrultusunda bir mesleğe, yükseköğretime ve hayata hazır olmalarını sağlamaya yönelik olduğu belirtilir. C seçeneği yanlıştır çünkü TYÇ yalnızca ortaöğretimi değil tüm programları bütünüyle kapsar.",
+      "ilgili_kavramlar": ["Kademeler Arası Tamamlayıcılık", "Genel Amaçlar", "Hayata Hazırlık"]
+    },
+    {
+      "id": "m1-t2-s09",
+      "kazanim": "Sınıf içi senaryoda epistemolojik bütünlük ile zamansal bütünlüğü ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir tarih öğretmeni, öğrencilerine yalnızca geçmiş olayları kronolojik olarak ezberletmek yerine, milletin tarihsel tecrübesini, ortak kültürünü ve değer mirasını günümüzün toplumsal meselelerini anlamlandırma ve geleceğe yönelik bilinçli kararlar üretme sürecine dâhil etmektedir. Öğretmenin bu yaklaşımı öğrenci profilinin hangi temel boyutuna doğrudan hizmet eder?",
+      "siklar": {
+        "A": "Ontolojik bütünlük",
+        "B": "Zamansal bütünlük",
+        "C": "Aksiyolojik olgunluk",
+        "D": "Fiziksel yetkinlik",
+        "E": "İşlemsel bütünlük"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de zamansal bütünlük (Geçmişten Geleceğe Eğitim), eğitimin geçmişten geleceğe uzanan bir süreç olarak ele alınmasını ve toplumun tarihsel tecrübesi ile ortak bilinç, kültür ve değerlerinin sürece dâhil edilmesini ifade eder. Epistemolojik bütünlük ise daha çok bilgiye erişim yolları ve çok yönlü düşünme becerisine odaklanır.",
+      "ilgili_kavramlar": ["Zamansal Bütünlük", "Tarihsel Tecrübe", "Ortak Bilinç"]
+    },
+    {
+      "id": "m1-t2-s10",
+      "kazanim": "Okul etkinliğinde aksiyolojik olgunluk boyutunu tanıma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede öğrenciler, çevre dostu bir okul bahçesi tasarımı yaparken hem adalet ve dürüstlük gibi ahlaki ilkeleri gözetmiş hem de mekânı güzellik anlayışı ve estetik duyarlılıkla şekillendirerek edindikleri değerleri somut eylemlerine yansıtmıştır. Öğrencilerin sergilediği bu gelişim Ortak Metin'de hangi kavramla açıklanır?",
+      "siklar": {
+        "A": "Epistemolojik bütünlük",
+        "B": "Zamansal bütünlük",
+        "C": "Aksiyolojik olgunluk",
+        "D": "Ontolojik bütünlük",
+        "E": "Norm referanslı olgunluk"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de aksiyolojik olgunluk; öğrencinin değerleri ve ahlaki ilkeleri anlayıp değerlendirmesini, bunlara uygun davranma becerisiyle çevresini algılamada ve üretmede estetik duyarlılığa sahip olmasını ve edindiği değerleri eylemlerine yansıtmasını ifade eder. Ontolojik bütünlük ruh-beden sağlığı ve dengesine odaklandığı için bu senaryoyu doğrudan karşılamaz.",
+      "ilgili_kavramlar": ["Aksiyolojik Olgunluk", "Ahlaki Bilinç", "Estetik Bakış Açısı"]
+    }
+  ]
+}

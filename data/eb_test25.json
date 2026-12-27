@@ -1,0 +1,325 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-insan-kaynaklari",
+  "modul_adi": "Eğitimde İnsan Kaynakları Yönetimi",
+  "test_no": 25,
+  "test_adi": "İnsan Kaynakları — Seri 5 (Kariyer Planlama, Mentorluk, Çatışma ve İklim)",
+  "sorular": [
+    {
+      "id": "eb-t25-s01",
+      "kazanim": "Mentorluk kavramını benzer gelişim yaklaşımlarından ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Deneyimli bir yöneticinin veya öğretmenin göreve yeni başlayan çalışma arkadaşına kurumun işleyişi, çalışma stratejileri ve kariyer yönlendirmesi konularında tecrübelerini aktararak rehberlik etmesi aşağıdaki kavramlardan hangisiyle ifade edilir?",
+      "siklar": {
+        "A": "Yalnızca resmi sicil değerlendirme",
+        "B": "Mentorluk (yönderlik) uygulaması",
+        "C": "Kısa süreli konferans yöntemleri",
+        "D": "Bireysel disiplin cezası süreci",
+        "E": "Standart kadro planlama çalışması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Mentorluk, deneyimli bir çalışanın yeni veya daha az deneyimli meslektaşına kurum kültürü, işleyiş ve kariyer gelişimi alanlarında tecrübe aktararak yol göstermesidir. En güçlü çeldirici olan konferans yöntemi ise birebir kariyer rehberliği sağlamayan, tek yönlü bilgi aktarımına dayalı bir eğitim tekniğidir.",
+      "ilgili_kavramlar": [
+        "Mentorluk",
+        "Kariyer Geliştirme",
+        "Mesleki Rehberlik"
+      ]
+    },
+    {
+      "id": "eb-t25-s02",
+      "kazanim": "Kariyer yönetimi kavramını tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Örgütteki kariyer yollarını belirleyerek örgütün gereksinimini karşılayacak nitelikli personeli elde etmek amacıyla çalışanların uygun iş ve basamaklara yerleştirilmesini sağlayan süreç aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kısa vadeli bordro düzenleme işlemi",
+        "B": "Okul içi nöbet çizelgesi hazırlama",
+        "C": "Dış kaynaklı geçici personel alımı",
+        "D": "Örgütsel kariyer yönetimi süreci",
+        "E": "Günlük devam ve devamsızlık takibi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kariyer yönetimi, örgütün kariyer yollarını belirleyerek personel ihtiyacını karşılamak ve çalışanları yetkinliklerine uygun görev ve basamaklara yerleştirmek amacıyla yürütülen bütüncül süreçtir. En güçlü çeldirici olan dış kaynaklı geçici personel alımı ise kurum içi uzun vadeli kariyer ilerleyişi planlamasını kapsamaz.",
+      "ilgili_kavramlar": [
+        "Kariyer Yönetimi",
+        "Kariyer Planlama",
+        "İnsan Kaynakları"
+      ]
+    },
+    {
+      "id": "eb-t25-s03",
+      "kazanim": "İşlevsel ve işlevsiz çatışma kavramlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir okulda örgütsel amaçların gerçekleştirilmesine hizmet eden, kuruma canlılık ve dinamizm katarak örgütün etkililiğini artıran çatışma türü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İşlevsel (yapıcı) çatışma",
+        "B": "İşlevsiz ve yıkıcı çatışma",
+        "C": "Hiyerarşik baskı çatışması",
+        "D": "Kişisel husumet çatışması",
+        "E": "Kronik moral bozucu çatışma"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "İşlevsel çatışma, örgüte canlılık ve dinamizm kazandıran, alternatif fikirlerin üretilmesini teşvik ederek örgütsel etkililiğe katkı sağlayan çatışma türüdür. En güçlü çeldirici olan işlevsiz çatışma ise örgütsel başarıyı düşüren, stresi ve huzursuzluğu artıran olumsuz çatışmaları ifade eder.",
+      "ilgili_kavramlar": [
+        "İşlevsel Çatışma",
+        "İşlevsiz Çatışma",
+        "Çatışma Yönetimi"
+      ]
+    },
+    {
+      "id": "eb-t25-s04",
+      "kazanim": "İnsan kaynakları yönetiminde güvence (iş güvenliği) ilkesini tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Kamu ve eğitim yönetiminde çalışanın verimli olabilmesi için ağır bir kusur işlemedikçe işini ve buna bağlı haklarını kaybetmemesini öngören insan kaynakları ilkesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sıkı hiyerarşik denetim ilkesi",
+        "B": "Kısa dönemli sözleşme uygulaması",
+        "C": "İstihdam ve hizmet güvencesi ilkesi",
+        "D": "Yalnızca kıdem dışı ödül uygulaması",
+        "E": "Merkeziyetçi görev rotasyonu ilkesi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Güvence ilkesi, ağır bir kusur işlemediği sürece çalışanın işini ve buna bağlı haklarını kaybetmemesini teminat altına alarak verimliliği ve kariyer sisteminin sürekliliğini destekler. En güçlü çeldirici olan kısa dönemli sözleşme uygulaması ise istihdam güvenliğini zayıflatan farklı bir çalışma biçimidir.",
+      "ilgili_kavramlar": [
+        "Güvence İlkesi",
+        "Kariyer Sistemi",
+        "İKY İlkeleri"
+      ]
+    },
+    {
+      "id": "eb-t25-s05",
+      "kazanim": "Örgütlerde çatışmaların sınıflandırılmasını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitim örgütlerinde yaşanan çatışmaların özellikleri ve sınıflandırılmasıyla ilgili;\n\nI. Çatışmalar işlevine, taraflarına ve tarafların hiyerarşideki konumlarına göre sınıflandırılabilir.\nII. Birey ile üyesi olduğu grup arasındaki çatışmalarda genellikle bireyin grup normlarına uymayan davranışları etkilidir.\nIII. Klasik yönetim yaklaşımına göre örgütte yaşanan tüm çatışmalar dinamizm sağlayan olumlu fırsatlardır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Örgütsel çatışmalar işlevine, taraflarına ve hiyerarşik konumlarına göre sınıflandırılır; birey-grup çatışmalarında ise norm uyumsuzlukları önemli rol oynar. Üçüncü öncül yanlıştır; çünkü klasik yönetim yaklaşımını benimseyen yöneticiler bütün çatışmaları işlevsiz ve gereksiz olarak değerlendirir.",
+      "ilgili_kavramlar": [
+        "Çatışma Türleri",
+        "Grup Normları",
+        "Klasik Yaklaşım"
+      ]
+    },
+    {
+      "id": "eb-t25-s06",
+      "kazanim": "Eğitim örgütlerinde eşitlik ilkesinin etkilerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitim kurumlarında insan kaynakları yönetiminin eşitlik ilkesiyle ilgili;\n\nI. İşe alma, terfi, ödül ve ceza süreçlerinde ayrım gözetilmeden uygulanması çalışanlarda adalet duygusunu geliştirir.\nII. Dil, ırk, cinsiyet veya düşünce farklılığı nedeniyle hiçbir zümreye ayrıcalık tanınmamasını gerektirir.\nIII. Yalnızca öğrencilere yönelik olup öğretmenlerin özlük ve kariyer süreçlerini kapsamaz.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Eşitlik ilkesi, hiçbir kişi veya zümreye ayrıcalık tanınmamasını ve İK süreçlerinde tarafsız davranılarak çalışanlarda adalet duygusunun güçlendirilmesini amaçlar. Üçüncü öncül yanlıştır; çünkü eşitlik ilkesi öğretmen ve diğer eğitim çalışanlarının işe alım, terfi ve ödül süreçlerinin de vazgeçilmez temelidir.",
+      "ilgili_kavramlar": [
+        "Eşitlik İlkesi",
+        "Örgütsel Adalet",
+        "Kariyer"
+      ]
+    },
+    {
+      "id": "eb-t25-s07",
+      "kazanim": "İş başı eğitim yöntemlerinin temel mantığını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitim örgütlerinde uygulanan iş başı eğitim yöntemleriyle ilgili;\n\nI. Esası, çalışanları kurumdan ve görevlerinden uzaklaştırmadan eğitim verilmesidir.\nII. Personel bir yandan işini yürütürken diğer yandan mesleki bilgi ve becerilerini geliştirir.\nIII. Gözetimci nezaretinde eğitim, bu yaklaşım kapsamında kullanılmayan en yeni yöntemdir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "İş başı eğitimin temel özelliği çalışanın işinden ve kurumundan ayrılmadan çalışırken aynı zamanda öğrenme sürecine katılmasıdır. Üçüncü öncül yanlıştır; çünkü gözetimci nezaretinde eğitim iş başı eğitimin en eski ve en yaygın yöntemlerinden biridir.",
+      "ilgili_kavramlar": [
+        "İş Başı Eğitim",
+        "Personel Geliştirme",
+        "Gözetimci Eğitimi"
+      ]
+    },
+    {
+      "id": "eb-t25-s08",
+      "kazanim": "İnsan kaynakları yönetiminin okul iklimi ve kültürüne yönelik işlevlerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitimde insan kaynakları yönetiminin örgüt iklimi ve çalışanlara yönelik görevleri arasında;\n\nI. Personeli güdülemek, moral vermek ve iş tatminlerini artırmak,\nII. Örgüt sağlığını, iklimini ve kültürünü geliştirmeye dönük çalışmalar yürütmek,\nIII. Etik ilkelere uyumu ve insani ilişkilerin gelişimini desteklemek\n\nfaaliyetlerinden hangileri yer alır?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Çağdaş eğitimde insan kaynakları yönetimi; yalnızca özlük işleriyle sınırlı kalmayıp çalışan motivasyonunu artırmayı, olumlu örgüt iklimi ile kültürünü geliştirmeyi ve etik ile insani ilişkileri güçlendirmeyi birlikte kapsar. Bu nedenle her üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "Örgüt İklimi",
+        "Örgüt Kültürü",
+        "İş Tatmini"
+      ]
+    },
+    {
+      "id": "eb-t25-s09",
+      "kazanim": "Eğitim ve geliştirme programlarının planlama aşamalarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Personel geliştirme programlarının uygulanmasında ortam hazırlığıyla ilgili;\n\nI. Kim öğretecek sorusu kapsamında denetmen, rehber kişi, alan uzmanı ve çalışanlardan yararlanılabilir.\nII. Nasıl öğretecek sorusu, öğretim ortamının ve geliştirme yöntemlerinin planlanmasını kapsar.\nIII. Geliştirme ihtiyacı belirlenmeden doğrudan eğitim bütçesinin harcanması etkili bir başlangıçtır.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Personel geliştirme etkinlikleri planlanırken kim öğretecek ve nasıl öğretecek sorularına yanıt aranarak uzman/rehber kişiler ile uygun öğretim yöntemleri belirlenir. Üçüncü öncül yanlıştır; çünkü etkili geliştirme programları mutlaka önce eğitim ihtiyacının belirlenmesiyle başlamalıdır.",
+      "ilgili_kavramlar": [
+        "Eğitim Planlama",
+        "Personel Geliştirme",
+        "İhtiyaç Belirleme"
+      ]
+    },
+    {
+      "id": "eb-t25-s10",
+      "kazanim": "Çatışma yönetimi sürecinin temel ilkelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Örgütlerde yaşanan çatışmaları etkili biçimde yönetmek amacıyla;\n\nI. Çatışmanın sebeplerinin, taraflarının ve olası çözüm yollarının iyi analiz edilmesi gerekir.\nII. Her çatışmada tek bir standart kalıp uygulamak yerine duruma uygun strateji seçilmelidir.\nIII. Çatışma yönetiminde tek geçerli yöntem, taraflardan birini tamamen susturarak baskı kurmaktır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Etkili çatışma yönetimi, tarafların ve nedenlerin derinlemesine analiz edilmesini ve tek tip kalıplar yerine duruma özgü uygun yöntemlerin kullanılmasını gerektirir. Üçüncü öncül yanlıştır; çünkü baskı yoluyla tarafları susturmak çatışmayı çözmez, yalnızca bastırır ve iklimi olumsuz etkiler.",
+      "ilgili_kavramlar": [
+        "Çatışma Yönetimi",
+        "Durumsal Yaklaşım",
+        "Uzlaşma"
+      ]
+    },
+    {
+      "id": "eb-t25-s11",
+      "kazanim": "Okul müdürünün mentorluk rolüne ilişkin etik sınırları değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, göreve yeni başlayan müdür yardımcısına düzenli olarak kurum işleyişini aktarmakta, kariyer hedeflerini konuşmakta ve çalışma stratejileri konusunda öneriler sunmaktadır. Buna göre okul müdürünün bu mentorluk sürecinde aşağıdaki amaçlardan hangisini gütmesi **beklenmez**?",
+      "siklar": {
+        "A": "Okuldaki takım çalışmasını güçlendirmek",
+        "B": "Mesleki gelişimini doğrudan gözlemlemek",
+        "C": "Doğru iş alışkanlıkları geliştirmesini sağlamak",
+        "D": "Kendi yönetim tarzını sorgulamadan empoze etmek",
+        "E": "Gelişim sürecine etkin katılımını desteklemek"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Mentorluk süreci, danışanın kendi mesleki kimliğini geliştirmesine, takım çalışmasına uyum sağlamasına ve olumlu iş alışkanlıkları kazanmasına rehberlik etmeyi amaçlar; mentorun kendi anlayışını koşulsuz biçimde empoze etmesi mentorluğun doğasına aykırıdır. En güçlü çeldirici olan doğru iş alışkanlıkları geliştirmesini sağlamak ise mentorluğun temel hedefleri arasındadır.",
+      "ilgili_kavramlar": [
+        "Mentorluk",
+        "Yönetici Geliştirme",
+        "Kariyer Rehberliği"
+      ]
+    },
+    {
+      "id": "eb-t25-s12",
+      "kazanim": "Gruplar arası çatışmayı işlevsel çözüme kavuşturma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede eğitim-öğretime ilişkin yeni bir ders programı düzenlemesi yapılırken okul yönetimi ile bir zümre grubu arasında uygulama konusunda görüş ayrılığı ortaya çıkmıştır. Okul müdürü bu çatışmayı bastırmak yerine iki grubun ortak temsilcilerini bir araya getirerek nedenleri analiz etmiş ve öğrenci yararını merkeze alan ortak bir plan üzerinde anlaşma sağlamıştır. Müdürün bu yaklaşımı aşağıdakilerden hangisiyle açıklanır?",
+      "siklar": {
+        "A": "Yapıcı ve analiz temelli çatışma yönetimi",
+        "B": "Otoriter baskılama ve yok sayma stratejisi",
+        "C": "Bireysel sorumluluktan kaçınma davranışı",
+        "D": "Katı kuralcılıkla iletişimi kesme tutumu",
+        "E": "Yalnızca üst makama şikâyet bildirme yolu"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Gruplar arası anlaşmazlığı bastırmak yerine nedenlerini analiz edip ortak amaç olan öğrenci yararı etrafında uzlaşmaya dönüştürmek yapıcı ve analiz temelli çatışma yönetimidir. En güçlü çeldirici olan otoriter baskılama ise tarafları dinlemeden tek taraflı karar dayatma anlamına gelir.",
+      "ilgili_kavramlar": [
+        "Gruplar Arası Çatışma",
+        "Uzlaşma",
+        "Ortak Amaç"
+      ]
+    },
+    {
+      "id": "eb-t25-s13",
+      "kazanim": "Öğretmen kariyer basamakları ve mesleki gelişim ilişkisini yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulda görev yapan deneyimli öğretmenlerin uzman öğretmen ve başöğretmen kariyer basamaklarında ilerlemelerini desteklemek isteyen okul müdürü, hem çalışma ortamındaki güvenceyi korumakta hem de mesleki gelişim seminerleri ve adil görevlendirme politikaları uygulamaktadır. Bu yaklaşım öncelikle aşağıdaki ilkelerden hangisinin okul iklimine yansımasıdır?",
+      "siklar": {
+        "A": "Kısa vadeli geçici sözleşme düzeni",
+        "B": "Sadece dış denetime dayalı kontrol",
+        "C": "Kapalı ve iletişimsiz örgüt yapısı",
+        "D": "Ayrıcalıklı zümre oluşturma eğilimi",
+        "E": "Kariyer, eşitlik ve güvence ilkesi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Öğretmenlerin kariyer basamaklarında ilerlemesini adil görevlendirme ve hizmet güvencesiyle desteklemek; kariyer, eşitlik ve güvence ilkelerinin okul iklimine bütüncül yansımasını gösterir. En güçlü çeldirici olan ayrıcalıklı zümre oluşturma eğilimi ise eşitlik ilkesine tamamen aykırı bir durumdur.",
+      "ilgili_kavramlar": [
+        "Kariyer Basamakları",
+        "Eşitlik İlkesi",
+        "Güvence İlkesi"
+      ]
+    },
+    {
+      "id": "eb-t25-s14",
+      "kazanim": "Olumsuz örgüt ikliminde yöneticinin moral ve motivasyon hamlesini seçme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Arka arkaya yaşanan olumsuz olaylar nedeniyle personel moralinin düştüğü ve öğretmenler arasında güvenin zedelendiği bir okula yeni atanan müdür, ilk iş olarak açık iletişimi güçlendirmeye, adil iş bölümü yapmaya ve çalışanların başarılarını görünür kılmaya odaklanmıştır. Müdürün bu adımları öncelikle okulun hangi boyutunu iyileştirmeye yöneliktir?",
+      "siklar": {
+        "A": "Yalnızca bina dış cephe bakım planını",
+        "B": "Kısa süreli taşeron hizmet alımlarını",
+        "C": "Örgüt iklimi ve çalışan motivasyonunu",
+        "D": "Üst yönetim yasal denetim takvimini",
+        "E": "Derslik sayısı ve fiziksel metrekareyi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Açık iletişim, adil iş bölümü ve başarıların takdir edilmesi doğrudan öğretmenlerin moralini, güven algısını ve iş tatminini yükselterek olumlu bir örgüt iklimi oluşturulmasını sağlar. En güçlü çeldirici olan üst yönetim yasal denetim takvimi ise psikolojik güven ve iklim iyileştirme aracı değildir.",
+      "ilgili_kavramlar": [
+        "Örgüt İklimi",
+        "Motivasyon",
+        "Çalışan Güveni"
+      ]
+    },
+    {
+      "id": "eb-t25-s15",
+      "kazanim": "Takım çalışması temelli işgören geliştirme etkinliğini tanıma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okul müdürü, öğretmenler arasında yaşanan iletişim sorunlarını ve çatışmaları çözmek amacıyla grubun bir araya gelip sorunları birlikte tespit etmesini ve ortak çözüm yolları üretmesini sağlayan bir takım çalışması etkinliği düzenlemiştir. Bu etkinlik aşağıdaki işgören geliştirme yaklaşımlarından hangisinin temel amacına en uygundur?",
+      "siklar": {
+        "A": "Sorunu bireysel cezayla bastırma yöntemi",
+        "B": "Akran grubu yardımlaşma ve işbirliği",
+        "C": "Yalnızca yazılı mevzuat ezberletme",
+        "D": "Bireysel sessiz gözlem ve uzaklaştırma",
+        "E": "Tek taraflı yönetici bildirimi okuma"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Öğretmenlerin grup içinde bir araya gelerek var olan sorunları ortaya koyup birlikte çözüm geliştirmeleri akran grubu yardımlaşma ve işbirlikçi problem çözme yaklaşımını yansıtır. En güçlü çeldirici olan bireysel sessiz gözlem ise grup içi etkileşim ve ortak çözüm üretmeye dayalı değildir.",
+      "ilgili_kavramlar": [
+        "Akran Yardımlaşma",
+        "Takım Çalışması",
+        "Çatışma Çözme"
+      ]
+    }
+  ]
+}

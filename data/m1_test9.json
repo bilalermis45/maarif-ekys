@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-1",
+  "modul_adi": "Temel Yaklaşım ve Öğrenci Profili",
+  "test_no": 9,
+  "test_adi": "Öğrenci Profili Çapraz Analiz II: Merhametli, Sağlıklı, Sorgulayıcı, Üretken, Vatansever",
+  "sorular": [
+    {
+      "id": "m1-t9-s01",
+      "kazanim": "Merhametli profilindeki 'Affedici' alt bileşeninin tanımını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'de 'hataları affedebilme ve insanlara ikinci bir şans vermeye meyilli olma' şeklinde tanımlanan 'affedici' alt bileşeni hangi öğrenci profili özelliğinde yer almaktadır?",
+      "siklar": {
+        "A": "Ahlaklı",
+        "B": "Merhametli",
+        "C": "Estetik",
+        "D": "İradeli",
+        "E": "Sorgulayıcı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 9. sayfasında 'Affedici' alt bileşeni; şefkatli, iyiliksever, yardımsever, paylaşımcı ve sevecen bileşenleriyle birlikte 'Merhametli' profili altında yer alır. Ahlaklı profilinde adalet, doğruluk, dürüstlük ve saygı gibi bileşenler bulunurken affedicilik doğrudan Merhametli profilinin parçasıdır.",
+      "ilgili_kavramlar": ["Merhametli", "Affedici", "Ahlaklı"]
+    },
+    {
+      "id": "m1-t9-s02",
+      "kazanim": "Vatansever profilindeki 'Gelişmiş bir devlet bilincine sahip olan' bileşenini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'in Öğrenci Profili bölümünde 'devletin millet için anlamını bilme' şeklinde tanımlanan 'gelişmiş bir devlet bilincine sahip olan' alt bileşeni hangi profil özelliğine aittir?",
+      "siklar": {
+        "A": "Bilge",
+        "B": "Ahlaklı",
+        "C": "Sorgulayıcı",
+        "D": "Vatansever",
+        "E": "Üretken"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'in 10. sayfasında 'Gelişmiş bir devlet bilincine sahip olan' (devletin millet için anlamını bilen) alt bileşeni Vatansever profilinin yedi bileşeninden biridir. Ahlaklı profili toplumsal sorunlara duyarlılığı kapsasa da devlet bilinci, bayrak sevgisi ve ülke çıkarlarını üstün tutma doğrudan Vatansever profilindedir.",
+      "ilgili_kavramlar": ["Vatansever", "Devlet Bilinci", "Öğrenci Profili"]
+    },
+    {
+      "id": "m1-t9-s03",
+      "kazanim": "Sağlıklı profilindeki 'Temiz' alt bileşeninin tanım ve yerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'de 'kişisel temizlik kurallarına uyma, çevresini temiz ve düzenli tutma' biçiminde tanımlanan 'temiz' alt bileşeni hangi öğrenci profili özelliğinin kapsamındadır?",
+      "siklar": {
+        "A": "Sağlıklı",
+        "B": "Estetik",
+        "C": "Ahlaklı",
+        "D": "İradeli",
+        "E": "Vatansever"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'in 9. sayfasında 'Temiz' alt bileşeni; sağlıklı beslenen, düzenli uyuyan ve dinlenen, düzenli spor ve egzersiz yapan, bağımlılıktan kaçınan ve manevi sağlığını koruyan bileşenleriyle birlikte 'Sağlıklı' profili altında yer alır. Estetik profilinde zarif ve ölçülü yer alırken kişisel ve çevresel temizlik doğrudan Sağlıklı profiline aittir.",
+      "ilgili_kavramlar": ["Sağlıklı", "Temiz", "Estetik"]
+    },
+    {
+      "id": "m1-t9-s04",
+      "kazanim": "Merhametli profilinin alt bileşenlerindeki tanım ayrımlarını çözümleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'in 9. sayfasında açıklanan 'Merhametli' öğrenci profilinin alt bileşenlerine ilişkin aşağıdaki açıklamalardan hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Şefkatli: İnsanlara şefkatli bir yaklaşım sergiler, onların ihtiyaçlarına duyarlıdır.",
+        "B": "İyiliksever: İyilik yapmaktan mutluluk duyar ve topluma faydalı olmak için çalışır.",
+        "C": "Yardımsever: İhtiyaç sahibi olanlara yardım etmeye meyillidir, toplumsal sorumluluklarını yerine getirir.",
+        "D": "Sevecen: İnsanlarla olumlu ilişkiler kurar, onlara sevgi ve saygıyla yaklaşır.",
+        "E": "Destekleyici: Yeni girişimler için ilk adımı cesaretle atarak arkadaşlarına liderlik yapar."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de 'Destekleyici' alt bileşeni Merhametli değil, 'Cesaretli' profil özelliğine aittir; ayrıca ilk adımı cesurca atma tanımı da Cesaretli profilindeki 'Girişimci' bileşenine karşılık gelir. A, B, C ve D seçenekleri ise Merhametli profilinin alt bileşenlerini metindeki özgün tanımlarıyla yansıtmaktadır.",
+      "ilgili_kavramlar": ["Merhametli", "Şefkatli", "İyiliksever", "Yardımsever", "Sevecen"]
+    },
+    {
+      "id": "m1-t9-s05",
+      "kazanim": "Vatansever ve Üretken profillerindeki ülke ve toplum odaklı bileşenleri ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ortak Metin'in 10. sayfasında yer alan 'Vatansever' ve 'Üretken' öğrenci profillerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. 'Millî kültürüne ve manevi değerlere bağlı' bileşeni geleneklere ve tarihe saygı gösterip bu değerleri gelecek nesillere aktarmayı içerir ve Vatansever profilindedir.\nII. 'Hayal ve hedefleri olan' bileşeni ülkesi ve kendi geleceğiyle ilgili hayal kurup plan yapmayı ifade eder ve Üretken profilindedir.\nIII. 'Vatandaşlık hak ve sorumluluklarını bilen' bileşeni bu hakları kullanırken sorumlu davranmayı içerir ve Vatansever profilindedir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'in 10. sayfasında 'Millî kültürüne ve manevi değerlere bağlı' ve 'Vatandaşlık hak ve sorumluluklarını bilen' bileşenleri Vatansever profilinde; 'Hayal ve hedefleri olan' (ülkesi ve kendi geleceğiyle ilgili hayal kurup plan yapan) bileşeni ise Üretken profilinde yer alır. Özellikle 'ülkesi' kelimesi geçtiği için Vatansever sanılabilen II. öncül yüksek ayırt edicilik taşır.",
+      "ilgili_kavramlar": ["Vatansever", "Üretken", "Hayal ve Hedefleri Olan", "Millî Kültür"]
+    },
+    {
+      "id": "m1-t9-s06",
+      "kazanim": "Sorgulayıcı ve Üretken profillerindeki alt bileşenleri doğru eşleştirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ortak Metin'deki Sorgulayıcı ve Üretken öğrenci profillerinin alt bileşenlerine ilişkin aşağıdaki eşleştirmelerden hangileri doğrudur?\n\nI. Araştırmacı (araştırmacılığı bir tavır olarak edinme) — Sorgulayıcı\nII. Çalışkan (öğrenme sürecine aktif ve düzenli katılıp emek harcama) — Üretken\nIII. Problem çözen (problemleri tanımlayıp yaratıcı ve etkili biçimde çözme) — Üretken",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 10. sayfasında 'Araştırmacı' Sorgulayıcı profilinin, 'Çalışkan' ise Üretken profilinin alt bileşenidir. III. öncül yanlıştır çünkü tanımında 'yaratıcı' sözcüğü geçse de 'Problem çözen' alt bileşeni Üretken değil, Sorgulayıcı profili altında yer alır; Üretken profilinde yer alan bileşen 'Yaratıcı'dır.",
+      "ilgili_kavramlar": ["Sorgulayıcı", "Üretken", "Araştırmacı", "Çalışkan", "Problem Çözen"]
+    },
+    {
+      "id": "m1-t9-s07",
+      "kazanim": "On öğrenci profili özelliğindeki çapraz alt bileşenleri ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'deki 10 öğrenci profili özelliğinin alt bileşenleri incelendiğinde aşağıdaki 'alt bileşen — profil özelliği' eşleştirmelerinden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Bağımlılıktan kaçınan ve bağımlılıkla mücadele eden — Sağlıklı",
+        "B": "İş birliği yapan — Sorgulayıcı",
+        "C": "Hayal ve hedefleri olan — Vatansever",
+        "D": "İletişime ve dayanışmaya açık — Üretken",
+        "E": "Ülke çıkarlarını üstün tutan — Vatansever"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'in 10. sayfasında 'Hayal ve hedefleri olan' alt bileşeni Vatansever profilinde değil, 'Üretken' öğrenci profili özelliği altında yer alır. Ülke çıkarlarını üstün tutan Vatansever'de, iş birliği yapan Sorgulayıcı'da, iletişime ve dayanışmaya açık Üretken'de, bağımlılıkla mücadele eden ise Sağlıklı profilinde doğru biçimde eşleştirilmiştir.",
+      "ilgili_kavramlar": ["Üretken", "Vatansever", "Hayal ve Hedefleri Olan", "Sağlıklı"]
+    },
+    {
+      "id": "m1-t9-s08",
+      "kazanim": "Okul kültürü senaryosunda Merhametli profil özelliğinin bileşenlerini değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul müdürü, akran ilişkilerinde kırgınlık yaşandığında çocuklara hataları affedip ikinci bir şans verme kültürünü kazandıran; ihtiyaç sahibi ailelere yönelik dayanışma çalışmaları düzenleyen, öğrencilerin kaynak ve zamanlarını arkadaşlarıyla paylaşmasını ve birbirlerine sevgiyle yaklaşmasını teşvik eden bir okul iklimi oluşturmuştur. Müdürün geliştirdiği bu iklim Ortak Metin'deki hangi profil özelliğine doğrudan hizmet eder?",
+      "siklar": {
+        "A": "Sorgulayıcı profili",
+        "B": "Üretken profili",
+        "C": "Merhametli profili",
+        "D": "Vatansever profili",
+        "E": "Estetik profili"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'in 9. sayfasında Merhametli profili; affedici (ikinci bir şans vermeye meyilli), yardımsever (ihtiyaç sahiplerine yardım eden), paylaşımcı (bilgi, kaynak ve zamanını paylaşan), sevecen (sevgi ve saygıyla yaklaşan), şefkatli ve iyiliksever alt bileşenlerinden oluşur. Ahlaklı veya Estetik profillerinde affedicilik ve paylaşımcılık bu bütünlük içinde tanımlanmamıştır.",
+      "ilgili_kavramlar": ["Merhametli", "Affedici", "Yardımsever", "Paylaşımcı", "Sevecen"]
+    },
+    {
+      "id": "m1-t9-s09",
+      "kazanim": "Okul etkinliği senaryosunda Vatansever profil özelliğinin bileşenlerini tanıma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesinde düzenlenen 'Millî Kültür ve Tarih Haftası' etkinliklerinde; öğrencilerin bayrağına ve millî sembollere saygı duyması, Türkçeyi güzel konuşup yazarak geliştirmesi, devletin millet için anlamını kavraması, vatandaşlık haklarını sorumlu kullanması ve kültürel mirası gelecek nesillere aktarma bilinci kazanması hedeflenmiştir. Bu etkinlikler bütünüyle hangi öğrenci profili özelliğini desteklemektedir?",
+      "siklar": {
+        "A": "Vatansever",
+        "B": "Cesaretli",
+        "C": "Sağlıklı",
+        "D": "İradeli",
+        "E": "Merhametli"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'in 10. sayfasında Vatansever profilinin yedi alt bileşeni; bayrağını seven, Türkçeye sahip çıkan, vatanını-milletini seven ve savunan, gelişmiş bir devlet bilincine sahip olan, ülke çıkarlarını üstün tutan, vatandaşlık hak ve sorumluluklarını bilen ile millî kültürüne ve manevi değerlere bağlı olarak sayılmıştır. Senaryodaki tüm göstergeler doğrudan Vatansever profilini karşılar.",
+      "ilgili_kavramlar": ["Vatansever", "Bayrağını Seven", "Türkçeye Sahip Çıkan", "Vatandaşlık Bilinci"]
+    },
+    {
+      "id": "m1-t9-s10",
+      "kazanim": "Okul projesinde Sağlıklı profiline ait bileşenleri diğer profil bileşenlerinden ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda yürütülen 'Dengeli Hayat Projesi' kapsamında yalnızca 'Sağlıklı' öğrenci profili özelliğine ait davranış göstergelerini izlemek üzere bir gözlem formu hazırlanmıştır. Buna göre hazırlanan gözlem formunda aşağıdaki öğrenci davranışlarından hangisinin yer alması **beklenmez**?",
+      "siklar": {
+        "A": "Yeterli ve dengeli beslenme ile yeterli uyku süresine özen göstermesi",
+        "B": "Kişisel temizlik kurallarına uyup sınıfını temiz ve düzenli tutması",
+        "C": "Fiziksel aktiviteleri düzenli yapıp zararlı alışkanlıklardan uzak durması",
+        "D": "Zorlayıcı ve stresli anlarda öfkesini kontrol ederek tutarlı çalışması",
+        "E": "İçsel huzur ve dengesini sürdürmek için manevi gelişimine özen göstermesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'in 9. sayfasında 'Sağlıklı' profilinin altı alt bileşeni; sağlıklı beslenen, düzenli uyuyan ve dinlenen, düzenli spor ve egzersiz yapan, temiz, bağımlılıktan kaçınan ve bağımlılıkla mücadele eden ile manevi sağlığını koruyan olarak belirlenmiştir. Zorlayıcı ve stresli anlarda öfkesini kontrol edip tutarlı çalışmak ise Sağlıklı değil, 'İradeli' profil özelliğinin alt bileşenlerine aittir.",
+      "ilgili_kavramlar": ["Sağlıklı", "İradeli", "Temiz", "Manevi Sağlık", "Öfke Kontrolü"]
+    }
+  ]
+}

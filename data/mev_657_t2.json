@@ -1,0 +1,340 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-657",
+  "modul_adi": "657 Sayılı Devlet Memurları Kanunu",
+  "test_no": 40,
+  "test_adi": "657 DMK — Derinlik Testi 2 (Atama, Adaylık, Mali Haklar, Yurt Dışı ve Sınıflandırma)",
+  "sorular": [
+    {
+      "id": "mev-657-t2-s01",
+      "kazanim": "657 sayılı Devlet Memurları Kanunu'nun kapsamına dâhil olan ve olmayan kurum/personel gruplarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre aşağıda belirtilen görevli gruplarından hangisi özel kanunlarına tabi olmayıp doğrudan bu Kanun kapsamında yer alır?",
+      "siklar": {
+        "A": "İl özel idareleri ve belediyeler ile bunların birliklerinde çalışan memurlar",
+        "B": "Anayasa Mahkemesi üye ve yedek üyeleri ile bu mahkemede çalışan tüm raportörler",
+        "C": "Danıştay ve Sayıştay meslek mensupları ile Sayıştay savcı ve yardımcıları",
+        "D": "Devlet Tiyatrosu ile Devlet Opera ve Balesi bünyesindeki sanatkâr memurlar",
+        "E": "Emniyet Teşkilatı mensupları ile subay, astsubay ve uzman erbaş kadroları"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "657 sayılı Kanun genel ve katma bütçeli kurumlar yanında il özel idareleri, belediyeler ve bunların kurdukları birlikler ile bağlı döner sermayeli kuruluşlarda çalışan memurlar hakkında uygulanır. B, C, D ve E seçeneklerinde sayılan gruplar ise kendi özel kanunlarının hükümlerine tabi oldukları için Kanun kapsamı dışında tutulmuştur.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Kapsam",
+        "Özel Kanuna Tabi Personel",
+        "Belediye ve İl Özel İdaresi"
+      ]
+    },
+    {
+      "id": "mev-657-t2-s02",
+      "kazanim": "657 sayılı Kanun'un temel ilkelerinden sınıflandırma, kariyer ve liyakati birbirinden ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nda 'Devlet kamu hizmetleri görevlerini ve bu görevlerde çalışan Devlet memurlarını görevlerin gerektirdiği niteliklere ve mesleklere göre sınıflara ayırmak' biçiminde tanımlanan temel ilke aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kariyer ilkesi uygulaması",
+        "B": "Sınıflandırma ilkesi esası",
+        "C": "Liyakat ve güvenlik ilkesi",
+        "D": "Eşitlik ve tarafsızlık ilkesi",
+        "E": "Hizmette uzmanlık ilkesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "657 sayılı Kanun'un üç temel ilkesinden biri olan sınıflandırma, kamu hizmetleri görevlerini ve memurları görevlerin gerektirdiği nitelik ve mesleklere göre hizmet sınıflarına ayırmayı ifade eder. En güçlü çeldirici olan kariyer ilkesi sınıflar içinde en yüksek derecelere ilerleme imkânını, liyakat ilkesi ise hizmete giriş ve yükselmeyi ehliyete dayandırıp memura güvenlik sağlamayı kapsar.",
+      "ilgili_kavramlar": [
+        "Sınıflandırma",
+        "Kariyer",
+        "Liyakat",
+        "Temel İlkeler"
+      ]
+    },
+    {
+      "id": "mev-657-t2-s03",
+      "kazanim": "Memuriyete girişte aranan genel yaş ve öğrenim şartları ile istisnalarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre bir meslek veya sanat okulunu bitirenlerin on sekiz yaşını doldurmadan Devlet memurluklarına atanabilmeleri için gerekli yaş ve hukuki işlem ikilisi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "On dört yaşını doldurmuş olmak ve velisinin noter onaylı iznini almak",
+        "B": "On altı yaşını doldurmuş olmak ve il millî eğitim müdüründen onay almak",
+        "C": "On beş yaşını doldurmuş olmak ve mahkemeden kazai rüşt kararı almak",
+        "D": "On altı yaşını doldurmuş olmak ve Türk Medeni Kanunu'na göre vasi tayin etmek",
+        "E": "On yedi yaşını doldurmuş olmak ve kurumun disiplin kurulundan muvafakat almak"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı Kanun'da memuriyete girişte genel yaş sınırı 18 olmakla birlikte, bir meslek veya sanat okulunu bitirenler en az 15 yaşını doldurmuş olmak ve Türk Medeni Kanunu'nun 12. maddesine göre kazai rüşt kararı almak şartıyla atanabilirler. B ve D şıklarındaki 16 yaş ve vasi/onay ifadeleri kanunun öngördüğü ergin kılınma koşuluyla örtüşmediği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Memuriyete Giriş",
+        "Yaş Şartı",
+        "Kazai Rüşt",
+        "Meslek Okulu Mezunu"
+      ]
+    },
+    {
+      "id": "mev-657-t2-s04",
+      "kazanim": "Aday memurluğun süre sınırlarını ve adaylık sürecindeki nakil kısıtını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre aday olarak atanmış bir Devlet memuru hakkında aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Adaylık süresi hiçbir durumda bir yıldan daha az olarak belirlenemez",
+        "B": "Adaylık süresi hizmet şartlarına göre en çok iki yıl olarak uygulanır",
+        "C": "Asli memurluğa geçme tarihi belirlenen adaylık süresinin sonunu geçemez",
+        "D": "Adaylık süresi içinde diğer kamu kurumlarına nakil yoluyla atanabilir",
+        "E": "Temel ve hazırlayıcı eğitim devreleri aynı kurum bünyesinde yürütülür"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "657 sayılı Kanun uyarınca aday olarak atanmış Devlet memurunun adaylık süresi 1 yıldan az, 2 yıldan çok olamaz ve bu süre içinde aday memurun başka kurumlara nakli yapılamaz. Temel ve hazırlayıcı eğitimin aynı kurumda yürütülmesi ve asli memurluğa geçişin adaylık süresinin sonunu geçememesi ise kanunun açık hükümleridir.",
+      "ilgili_kavramlar": [
+        "Aday Memur",
+        "Adaylık Süresi",
+        "Nakil Yasağı",
+        "Asli Memurluğa Geçiş"
+      ]
+    },
+    {
+      "id": "mev-657-t2-s05",
+      "kazanim": "Sınıflandırma, engelli personel istihdam oranı ve azami derece uygulamasını öncüllü soruda analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun sınıflandırma ve kadro hükümlerine göre:\n\nI. Kurum ve kuruluşlar çalıştırdıkları personele ait kadrolarda %3 oranında engelli çalıştırmak zorundadır.\nII. Engelli personel kotasının hesaplanmasında yurt dışı teşkilatı dâhil toplam boş kadro sayısı esas alınır.\nIII. Öğrenim durumları itibarıyla azami yükselebilecekleri derecelerin 4. kademesinden aylık almaya hak kazanan ve son 8 yıl içinde disiplin cezası almayanların kazanılmış hak aylıkları kadro şartı aranmaksızın bir üst dereceye yükseltilir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı Kanun'a göre kurumlar %3 oranında engelli çalıştırmakla yükümlüdür ve öğrenim/sınıf itibarıyla azami derecelerinin 4. kademesine ulaşarak son 8 yılda disiplin cezası almayanların kazanılmış hak aylıkları kadro şartı aranmaksızın bir üst dereceye yükseltilir. II. öncül yanlıştır çünkü %3 oranının hesabında yurt dışı teşkilat hariç toplam dolu kadro sayısı dikkate alınır.",
+      "ilgili_kavramlar": [
+        "Engelli Personel %3",
+        "Dolu Kadro",
+        "Azami Derece",
+        "8 Yıl Disiplin Cezası Almama"
+      ]
+    },
+    {
+      "id": "mev-657-t2-s06",
+      "kazanim": "Aday memurların yetiştirilme aşamaları ve düzenleyici mevzuatını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nda aday memurların yetiştirilmesine ilişkin olarak;\n\nI. Önce bütün memurların ortak vasıfları ile ilgili temel eğitime, ardından sınıflarıyla ilgili hazırlayıcı eğitime ve staja tabi tutulurlar.\nII. Temel eğitim ile hazırlayıcı eğitimin aynı kurumda yapılması esastır.\nIII. Eğitim süreleri, programları ve değerlendirme esasları Cumhurbaşkanınca hazırlanacak yönetmelikle düzenlenir.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "Yalnız I"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "657 sayılı Kanun'a göre aday memurlar sırasıyla temel eğitim, hazırlayıcı eğitim ve staja tabi tutulur; temel ve hazırlayıcı eğitim aynı kurumda yapılır. Bu eğitimlerin süre, program ve değerlendirme esasları ile sorumlulukları Cumhurbaşkanınca hazırlanacak yönetmelikle düzenlendiğinden üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "Temel Eğitim",
+        "Hazırlayıcı Eğitim",
+        "Staj",
+        "Aday Yetiştirme Yönetmeliği"
+      ]
+    },
+    {
+      "id": "mev-657-t2-s07",
+      "kazanim": "Atamalarda görev yerine hareket, işe başlama ve yolluk ödeme esaslarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre ilk defa, yeniden veya yer değiştirme suretiyle atamalarda işe başlama süreleriyle ilgili:\n\nI. Aynı yerdeki görevlere atananlar, atama emirlerinin kendilerine tebliğ gününü izleyen iş günü içinde işe başlamak zorundadır.\nII. Başka yerdeki görevlere atananlar, tebliğ tarihinden itibaren 15 gün içinde hareket ederek belli yol süresini izleyen iş günü işe başlar.\nIII. Savaş ve olağanüstü hâllerde işe başlama süresi Cumhurbaşkanı Kararı ile kısaltılabilir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "I, II ve III",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "Yalnız II"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Kanun'a göre aynı yerdeki görevlere atananlar tebliğ gününü izleyen iş günü, başka yerdeki görevlere atananlar ise tebliğden itibaren 15 gün içinde hareket edip belli yol süresini izleyen iş günü göreve başlar. Savaş ve olağanüstü hâllerde bu sürenin Cumhurbaşkanı Kararı ile kısaltılabilmesi de kanuni bir hükümdür; bu nedenle tüm öncüller doğrudur.",
+      "ilgili_kavramlar": [
+        "İşe Başlama Süresi",
+        "15 Gün",
+        "Yol Süresi",
+        "Cumhurbaşkanı Kararı"
+      ]
+    },
+    {
+      "id": "mev-657-t2-s08",
+      "kazanim": "Kademe ilerlemesi ve derece yükselmesinin şartlarını ve istisnai ilerlemeyi karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nda kademe ilerlemesi ve derece yükselmesine ilişkin olarak;\n\nI. Kademe ilerlemesi için memurun bulunduğu kademede en az bir yıl çalışmış olması ve derecesinde ilerleyebileceği kademe bulunması gerekir.\nII. Kalkınmada birinci derecede öncelikli yörelerde fiilen çalışılan her iki yıl için bir kademe ilerlemesi daha verilir ve yıllık izinler fiilen çalışılmış sayılır.\nIII. Derece yükselmesine hak kazanabilmek için derecesi içinde en az üç yıl ve bu derecenin ikinci kademesinde bir yıl bulunmuş olmak şarttır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı Kanun'a göre kademe ilerlemesi için 1 yıl çalışma ve ilerleyebileceği kademe bulunması şarttır; kalkınmada birinci derecede öncelikli yörelerde geçirilen her 2 yıl için ayrıca 1 kademe verilir ve yıllık izinler fiilen çalışılmış sayılır. III. öncül yanlıştır çünkü derece yükselmesi için derecenin ikinci değil, üçüncü kademesinde 1 yıl bulunmuş olmak şartı aranır.",
+      "ilgili_kavramlar": [
+        "Kademe İlerlemesi",
+        "Derece Yükselmesi",
+        "Öncelikli Yöre",
+        "Üçüncü Kademe"
+      ]
+    },
+    {
+      "id": "mev-657-t2-s09",
+      "kazanim": "Yurt dışında yabancı kurum veya uluslararası kuruluşlarda görevlendirme izin sürelerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre yabancı bir memleketin resmî kurumlarında veya uluslararası kuruluşlarda görev alacak memurlarla ilgili:\n\nI. İzinler kurumlarının muvafakati ve ilgili Bakanın onayı ile her üç yılda bir onay yenilenmek kaydıyla aylıksız olarak verilir.\nII. Yabancı memleketlerin resmî kurumlarında memuriyeti süresince toplam en fazla on yıla kadar aylıksız izin verilebilir.\nIII. Uluslararası kuruluşlarda görev alacaklara verilecek aylıksız izin süresi memuriyeti süresince yirmi bir yıla kadar çıkabilir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kanun'un yurt dışı görevlendirme hükmüne göre kurum muvafakati ve ilgili Bakan onayı ile her üç yılda bir onay yenilenmek şartıyla yabancı devlet resmî kurumlarında 10 yıla, uluslararası kuruluşlarda ise 21 yıla kadar aylıksız izin verilebilir. Bu sürelerin bilgi artırmak amacıyla gönderilenlere verilen 2 yıllık (+1 kat) ayrılma müsaadesiyle karıştırılmaması gerekir.",
+      "ilgili_kavramlar": [
+        "Yurt Dışı Görev",
+        "Uluslararası Kuruluş",
+        "10 Yıl / 21 Yıl",
+        "Bakan Onayı"
+      ]
+    },
+    {
+      "id": "mev-657-t2-s10",
+      "kazanim": "Memurlara sağlanan aylık, aile yardımı ve ölüm yardımı ödeneği esaslarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nda düzenlenen mali ve sosyal haklara göre;\n\nI. Memurlara aylıkları her ayın başında peşin ödenir; emekliye ayrılma ve ölüm hâllerinde o aya ait peşin ödenen aylık geri alınmaz.\nII. Aile yardımı ödeneği hiçbir vergi ve kesintiye tabi tutulmaz ve borç için haczedilemez.\nIII. Memurun ölümü hâlinde ölüm yardımı ödeneği en yüksek Devlet memuru aylığının (ek gösterge dâhil) yarısı tutarında ödenir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "Yalnız II",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Aylıkların peşin ödenip emeklilik ve ölümde geri alınmaması ile aile yardımı ödeneğinin vergi ve kesintiden muaf olup haczedilememesi 657 sayılı Kanun'un açık hükümleridir. III. öncül yanlıştır çünkü memurun ölümü hâlinde ölüm yardımı en yüksek Devlet memuru aylığının (ek gösterge dâhil) yarısı değil, iki katı tutarında (eşi veya çocuğu ölürse bir katı) ödenir.",
+      "ilgili_kavramlar": [
+        "Peşin Aylık",
+        "Aile Yardımı",
+        "Ölüm Yardımı",
+        "Haczedilmezlik"
+      ]
+    },
+    {
+      "id": "mev-657-t2-s11",
+      "kazanim": "İlk defa atanan memurun yasal sürede göreve başlamamasının hukuki sonucunu senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Başka bir ildeki okula ilk defa ataması yapılan sınıf öğretmeni Kerem Bey, atama emrinin kendisine tebliğ edilmesinden sonra belge ile ispatı mümkün herhangi bir zorlayıcı sebep olmaksızın 15 günlük süre içinde hareket ederek belli yol süresini izleyen iş günü görevine başlamamıştır. 657 sayılı Kanun'a göre Kerem Bey hakkında uygulanacak işlem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ataması iptal edilir ve bir yıl süreyle Devlet memuru olarak istihdam edilemez",
+        "B": "Ataması iptal edilir ve altı ay süreyle Devlet memuru olarak istihdam edilemez",
+        "C": "Ataması iptal edilir ve üç yıl süreyle Devlet memuru olarak istihdam edilemez",
+        "D": "Ataması korunur ancak aylıksız on günlük ek süre verilerek göreve çağrılır",
+        "E": "Ataması iptal edilir ve bir daha hiçbir şekilde Devlet memurluğuna alınamaz"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "İlk defa veya yeniden atananlardan belge ile ispatlı zorlayıcı sebep olmaksızın yasal sürede işe başlamayanların atamaları iptal edilir ve bunlar 1 yıl süreyle Devlet memuru olarak istihdam edilemezler. En güçlü çeldirici olan D şıkkındaki 10 günlük aylıksız ek süre yalnızca mevcut görevinden başka yerdeki bir göreve naklen atanan memurlar için uygulanabilir.",
+      "ilgili_kavramlar": [
+        "İşe Başlamama",
+        "Atamanın İptali",
+        "1 Yıl Yasak",
+        "Zorlayıcı Sebep"
+      ]
+    },
+    {
+      "id": "mev-657-t2-s12",
+      "kazanim": "Adaylık süresi içinde disiplin cezası alınmasının sonucunu senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Adaylık süresinin sekizinci ayında bulunan bir memur, yürüttüğü soruşturma sonucunda özürsüz olarak iki gün göreve gelmediği sabit görülerek 'aylıktan kesme' disiplin cezası almıştır. 657 sayılı Kanun hükümleri uyarınca ilgili kurumun bu aday memur hakkında yapması gereken zorunlu işlem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Adaylık süresini bir yıl daha uzatarak hazırlayıcı eğitimi yeniden uygulatmak",
+        "B": "Disiplin amirinin teklifi ve atamaya yetkili amirin onayıyla ilişiğini kesmek",
+        "C": "Adayı yalnızca başka bir hizmet sınıfına naklederek denetim altında tutmak",
+        "D": "Yüksek Disiplin Kurulu kararıyla uyarma cezasına çevirip görevde bırakmak",
+        "E": "Aylıktan kesme cezasını uygulayıp adaylık sonunda sınavla karar vermek"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "657 sayılı Kanun'a göre adaylık süresi içinde aylıktan kesme veya kademe ilerlemesinin durdurulması cezası almış olanların disiplin amirlerinin teklifi ve atamaya yetkili amirin onayı ile ilişikleri kesilir ve ilgili personel kaydı için Çalışma ve Sosyal Güvenlik Bakanlığına derhâl bildirilir. Adaylık süresinin uzatılması veya başka sınıfa nakil gibi bir ara çözüm kanunda öngörülmemiştir.",
+      "ilgili_kavramlar": [
+        "Adaylıkta Disiplin",
+        "İlişik Kesme",
+        "Aylıktan Kesme",
+        "ÇSGB Bildirimi"
+      ]
+    },
+    {
+      "id": "mev-657-t2-s13",
+      "kazanim": "Vekâlet aylığının ödenme şartları ve oranlarını okul yönetimi senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğünde boşalan şube müdürlüğü kadrosuna, aynı kurumda görevli ve asilde aranan tüm nitelikleri taşıyan bir memur vekâleten görevlendirilmiştir. 657 sayılı Kanun'a göre bu memura ödenecek vekâlet aylığına ilişkin aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Vekâlet edilen görevin kadro derecesinin birinci kademe aylığı eksiksiz ödenir",
+        "B": "Vekâlet edilen görevin kadro derecesinin birinci kademesinin üçte ikisi ödenir",
+        "C": "Vekâlet edilen görevin kadro derecesinin birinci kademesinin üçte biri ödenir",
+        "D": "Asilde aranan şartlar taşınsa da kurum içi vekâletlerde aylık ödemesi yapılmaz",
+        "E": "Yalnızca kendi kadro aylığına ek olarak yüzde elli oranında tazminat ödenir"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı Kanun'a göre asilde aranan şartları taşıma kaydıyla bir göreve kurum içinden veya diğer kurumlardan vekâleten atanan memurlara vekâlet edilen görevin kadro derecesinin birinci kademesinin üçte biri ödenir. En güçlü çeldirici olan üçte iki oranı ise kurum içinden değil, açıktan vekâleten atananlar için uygulanan orandır.",
+      "ilgili_kavramlar": [
+        "Vekâlet Aylığı",
+        "Üçte Bir / Üçte İki",
+        "Asilde Aranan Şartlar",
+        "Mali Haklar"
+      ]
+    },
+    {
+      "id": "mev-657-t2-s14",
+      "kazanim": "Devlet hesabına yurt içi ve yurt dışında okutulanların mecburi hizmet süresini hesaplama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir bakanlık adına yurt dışında Devlet hesabına (tatiller dâhil) toplam üç yıl süren bir uzmanlık öğrenimini başarıyla tamamlayarak yurda dönen Selin Hanım'ın, 657 sayılı Kanun uyarınca üstlenmesi gereken mecburi hizmet süresi ne kadardır?",
+      "siklar": {
+        "A": "Öğrenim süresi kadar olmak üzere toplam üç yıl",
+        "B": "Öğrenim süresinin bir buçuk katı olan toplam dört buçuk yıl",
+        "C": "Öğrenim süresinden bağımsız olarak sabit beş yıl",
+        "D": "Öğrenim süresinin iki katı olmak üzere toplam altı yıl",
+        "E": "Yol ve tatil günleri düşülerek hesaplanan iki yıl"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "657 sayılı Kanun'a göre yurt dışındaki öğretim kurumlarında Devlet hesabına öğrenimlerini bitirenler, tatiller dâhil öğrenim sürelerinin iki katı kadar mecburi hizmetle yükümlüdür; dolayısıyla 3 yıllık eğitim karşılığında 6 yıl mecburi hizmet gerekir. A şıkkındaki öğrenim süresi kadar yükümlülük ise yurt içinde Devlet hesabına okutulan öğrenciler için geçerlidir.",
+      "ilgili_kavramlar": [
+        "Mecburi Hizmet",
+        "Yurt Dışı Öğrenim",
+        "İki Kat Süre",
+        "Devlet Hesabına Eğitim"
+      ]
+    },
+    {
+      "id": "mev-657-t2-s15",
+      "kazanim": "Doğum sonrası yarım zamanlı çalışma hakkının mali ve özlük sonuçlarını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Doğum sonrası analık izninin bitiminde çocuğunun mecburi ilköğretim çağının başladığı tarihi takip eden ay başına kadar yarım zamanlı çalışma talebinde bulunan bir memura bu hakkı tanınmıştır. 657 sayılı Kanun'a göre bu memurun yararlanma sürecine ilişkin aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Yarım zamanlı çalışma döneminde kendisine ayrıca süt izni tanımlanmaz",
+        "B": "Mali haklar ile sosyal yardımlarının her bir ödeme unsurunun yarısı ödenir",
+        "C": "Derece yükselmesi ve kademe ilerlemesinde hizmet süresi yarım sayılır",
+        "D": "Çalışma saatleri çocuğun yaşına göre ilgili kurum tarafından belirlenir",
+        "E": "İstediği zaman vazgeçerek aynı çocuk için bu haktan yeniden yararlanır"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı Kanun'a göre yarım zamanlı çalışmaya başlayan memur, normal zamanlı çalışmaya dönebilmekle birlikte aynı çocuk için bir daha yarım zamanlı çalışma hakkından yararlanamaz. Süt izni verilmemesi, mali haklar ile sosyal yardımların yarısının ödenmesi ve derece/kademe için geçen sürenin yarım dikkate alınması ise kanunun açık hükümleridir.",
+      "ilgili_kavramlar": [
+        "Yarım Zamanlı Çalışma",
+        "Süt İzni",
+        "Kademe ve Derece",
+        "Aynı Çocuk Kısıtı"
+      ]
+    }
+  ]
+}

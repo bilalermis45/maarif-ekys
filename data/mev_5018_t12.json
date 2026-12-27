@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5018",
+  "modul_adi": "5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+  "test_no": 12,
+  "test_adi": "5018 Sayılı Kanun — Test 12 (Dış Denetim, Kamu Zararı, Zamanaşımı ve İdari Para Cezaları)",
+  "sorular": [
+    {
+      "id": "mev-5018-t12-s01",
+      "kazanim": "5018 sayılı Kanun'da öngörülen para cezalarını vermeye yetkili mercii ve kesinti oranını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nda belirtilen idari para cezaları kim tarafından verilir ve ilgilinin bir aylık net ödemelerinden hangi oranda kesilerek tahsil olunur?",
+      "siklar": {
+        "A": "Harcama yetkilisi tarafından verilir; bir aylık net ödemelerin yarısı oranında kesilir.",
+        "B": "Üst yönetici tarafından verilir; bir aylık net ödemelerin dörtte biri oranında kesilir.",
+        "C": "Sayıştay dairesi tarafından verilir; bir aylık net ödemelerin üçte biri oranında kesilir.",
+        "D": "Muhasebe yetkilisi tarafından verilir; bir aylık net ödemelerin beşte biri oranında kesilir.",
+        "E": "Hazine ve Maliye Bakanı tarafından verilir; bir aylık net ödemelerin yarısından kesilir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'un 73'üncü maddesine göre bu Kanun'da belirtilen para cezaları ilgili kamu idaresinin üst yöneticisi tarafından verilir ve karar verilmesini izleyen aybaşından başlamak üzere herhangi bir hüküm almaya gerek kalmaksızın ilgililerine yapılan bir aylık net ödemelerin dörtte biri oranında kesilerek tahsil olunur. En güçlü çeldirici olan C şıkkı idari para cezası yetkisini yargısal tazmin kararı veren Sayıştay ile karıştırmaktadır.",
+      "ilgili_kavramlar": [
+        "Para Cezaları",
+        "Üst Yönetici",
+        "Dörtte Bir Kesinti",
+        "5018 Madde 73"
+      ]
+    },
+    {
+      "id": "mev-5018-t12-s02",
+      "kazanim": "Kamu zararı ve 5018 para cezalarında zamanaşımı süresini ve başlangıcını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre kamu zararı ile bu Kanun'da belirtilen para cezaları, fiilin işlendiği yılı izleyen malî yılın başından başlamak üzere kaçıncı yılın sonuna kadar tespit ve tahsil edilmezse zamanaşımına uğrar?",
+      "siklar": {
+        "A": "Beşinci yılın sonuna kadar tahsil edilmezse zamanaşımına uğrar.",
+        "B": "Yedinci yılın sonuna kadar tahsil edilmezse zamanaşımına uğrar.",
+        "C": "On beşinci yılın sonuna kadar tahsil edilmezse zamanaşımına uğrar.",
+        "D": "Onuncu yılın sonuna kadar tahsil edilmezse zamanaşımına uğrar.",
+        "E": "Sekizinci yılın sonuna kadar tahsil edilmezse zamanaşımına uğrar."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'un 74'üncü maddesi uyarınca kamu zararının meydana geldiği ve bu Kanun'da belirtilen para cezalarının verilmesini gerektiren fiilin işlendiği yılı izleyen malî yılın başından başlamak üzere, zamanaşımını kesen ve durduran genel hükümler saklı kalmak kaydıyla onuncu yılın sonuna kadar tespit ve tahsil edilemeyen kamu zararları ile para cezaları zamanaşımına uğrar. En güçlü çeldirici olan A şıkkındaki beş yıllık süre ise vergi ve kamu alacakları zamanaşımıyla karıştırılmaktadır.",
+      "ilgili_kavramlar": [
+        "Zamanaşımı",
+        "On Yıl",
+        "Kamu Zararı",
+        "5018 Madde 74"
+      ]
+    },
+    {
+      "id": "mev-5018-t12-s03",
+      "kazanim": "Sayıştayın kim tarafından ve nasıl denetlendiğini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre dış denetim organı olan Sayıştayın denetlenmesi her yıl kim tarafından görevlendirilen denetim elemanlarından oluşan bir komisyonca yapılır?",
+      "siklar": {
+        "A": "Türkiye Büyük Millet Meclisi Başkanlık Divanı tarafından",
+        "B": "Cumhurbaşkanlığı Devlet Denetleme Kurulu Başkanlığınca",
+        "C": "Hazine ve Maliye Bakanlığı Teftiş Kurulu Başkanlığınca",
+        "D": "Anayasa Mahkemesi Genel Kurulu ve Yargıtay Başkanlarınca",
+        "E": "İç Denetim Koordinasyon Kurulu ve Kamu Denetçiliği Kurumunca"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'un 69'uncu maddesine göre Sayıştayın denetlenmesi, her yıl Türkiye Büyük Millet Meclisi adına Türkiye Büyük Millet Meclisi Başkanlık Divanı tarafından görevlendirilen ve gerekli mesleki niteliklere sahip denetim elemanlarından oluşan bir komisyon tarafından hesaplar ve bunlara ilişkin belgeler esas alınarak yapılır. En güçlü çeldirici olan B şıkkındaki Devlet Denetleme Kurulu ise yürütme organına bağlı olup TBMM adına denetim yapan Sayıştayı denetlemez.",
+      "ilgili_kavramlar": [
+        "Sayıştayın Denetlenmesi",
+        "TBMM Başkanlık Divanı",
+        "Denetim Komisyonu",
+        "5018 Madde 69"
+      ]
+    },
+    {
+      "id": "mev-5018-t12-s04",
+      "kazanim": "Dış denetimin amacı, iç denetim raporlarının paylaşımı ve genel değerlendirme raporunu analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nda düzenlenen dış denetimle ilgili olarak:\nI. Sayıştay tarafından malî tabloların güvenilirliği, işlemlerin hukuka uygunluğu ile kamu kaynaklarının etkili, ekonomik ve verimli kullanılıp kullanılmadığını belirlemek amacıyla yapılır.\nII. Dış denetim sırasında kamu idarelerinin iç denetçileri tarafından düzenlenen raporlar, talep edilmesi hâlinde Sayıştay denetçilerinin bilgisine sunulur.\nIII. Sayıştay, denetim raporları ve bunlara verilen cevapları dikkate alarak düzenleyeceği dış denetim genel değerlendirme raporunu Cumhurbaşkanlığına sunar.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'un 68'inci maddesine göre dış denetim Sayıştay tarafından yapılır; malî denetim, uygunluk denetimi ve performans değerlendirmesini kapsar ve talep hâlinde iç denetim raporları Sayıştay denetçilerinin bilgisine sunulur. III. öncül yanlıştır; çünkü Sayıştay dış denetim genel değerlendirme raporunu Cumhurbaşkanlığına değil, Türkiye Büyük Millet Meclisine sunar.",
+      "ilgili_kavramlar": [
+        "Dış Denetim",
+        "Sayıştay",
+        "Dış Denetim Genel Değerlendirme Raporu",
+        "5018 Madde 68"
+      ]
+    },
+    {
+      "id": "mev-5018-t12-s05",
+      "kazanim": "5018 sayılı Kanun'da sayılan kamu zararının belirlenmesi ölçütlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre aşağıdakilerden hangileri kamu zararının belirlenmesinde esas alınan hâller arasında yer alır?\nI. İş, mal veya hizmetin rayiç bedelinden daha yüksek fiyatla alınması veya yaptırılması\nII. İdare gelirlerinin tarh, tahakkuk veya tahsil işlemlerinin mevzuata uygun bir şekilde yapılmaması\nIII. Transfer niteliğindeki giderlerde fazla veya yersiz ödemede bulunulması",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'un 71'inci maddesine göre kamu zararı kamu kaynağında artışa engel veya eksilmeye neden olunmasıdır; iş/mal/hizmetin rayiç bedelden yüksek fiyatla alınması, idare gelirlerinin tarh-tahakkuk-tahsilinin mevzuata uygun yapılmaması ve transfer giderlerinde fazla/yersiz ödeme yapılması kamu zararının belirlenmesinde açıkça esas alınan ölçütlerdir. D şıkkını seçtiren yanılgı, gelir tahsilatındaki ihmalin kamu zararı sayılmayacağını düşünmektir.",
+      "ilgili_kavramlar": [
+        "Kamu Zararı Ölçütleri",
+        "Rayiç Bedel",
+        "Transfer Giderleri",
+        "5018 Madde 71"
+      ]
+    },
+    {
+      "id": "mev-5018-t12-s06",
+      "kazanim": "Ödenek üstü harcama ile gerçek dışı belge düzenleme yaptırımlarını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun yaptırımlara ilişkin hükümlerine göre:\nI. Kamu zararı oluşturmamakla birlikte ödenek gönderme belgelerindeki ödenek miktarını aşan harcama talimatı veren harcama yetkililerine, bir aylık net ödemeler toplamının iki katı tutarına kadar para cezası verilir.\nII. Yapılmamış onarımı yapılmış gibi gösteren gerçek dışı belge düzenleyenler hakkında hem Türk Ceza Kanunu hükümleri hem de bir aylık net ödemelerin iki katı tutarına kadar para cezası uygulanır.\nIII. Tespit edilen kamu zararı, zararın tespit edildiği tarihten değil, zararın oluştuğu tarihten itibaren hesaplanacak faiziyle birlikte ilgililerden tahsil edilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "Yalnız I",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'un 70 ve 71'inci maddeleri uyarınca ödenek üstü harcama talimatı veren harcama yetkililerine bir aylık net ödemelerin iki katına kadar para cezası verilir; gerçek dışı belge düzenleyenler hakkında TCK hükümlerine ek olarak iki katına kadar para cezası uygulanır ve kamu zararı zararın oluştuğu tarihten itibaren hesaplanacak faiziyle tahsil edilir. C şıkkı faizin tespit tarihinden işleyeceği yanılgısına dayanır.",
+      "ilgili_kavramlar": [
+        "Ödenek Üstü Harcama",
+        "Gerçek Dışı Belge",
+        "Faiz Başlangıcı",
+        "5018 Madde 70-71"
+      ]
+    },
+    {
+      "id": "mev-5018-t12-s07",
+      "kazanim": "Mahallî idarelerin malî teftişi ile düzenleyici ve denetleyici kurumların gelir fazlalarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun mahallî idareler ve kurum hasılat payına ilişkin hükümlerine göre:\nI. Malî yönetim ve kontrol sisteminin zaafa uğradığı durumlarda belediye başkanının talebi veya doğrudan Cumhurbaşkanının onayı üzerine İçişleri Bakanı ilgili belediyenin malî işlemlerini teftiş ettirir.\nII. Bu teftiş sonucunda düzenlenen raporların bir örneği İç Denetim Koordinasyon Kuruluna, bir örneği de ilgili vali veya belediye başkanına gönderilir.\nIII. Düzenleyici ve denetleyici kurumların üçer aylık dönemler itibarıyla oluşacak gelir fazlaları, her üç ayda bir izleyen ayın on beşine kadar genel bütçeye aktarılır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'un 77 ve 78'inci maddeleri uyarınca mahallî idarelerde zaaf veya yolsuzluk emaresi hâlinde vali/belediye başkanının talebi veya Cumhurbaşkanı onayıyla İçişleri Bakanı teftiş ettirir; raporların birer örneği İDKK'ye ve ilgili vali/belediye başkanına gönderilir; düzenleyici ve denetleyici kurumların üçer aylık gelir fazlaları da izleyen ayın on beşine kadar genel bütçeye aktarılır. B şıkkı III. öncülü dışladığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "Mahallî İdare Teftişi",
+        "İçişleri Bakanı",
+        "Gelir Fazlası Aktarımı",
+        "5018 Madde 77-78"
+      ]
+    },
+    {
+      "id": "mev-5018-t12-s08",
+      "kazanim": "Ödenek üstü harcama talimatının yaptırımını kamu zararı oluşmasa dahi vaka senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe millî eğitim şube müdürü, harcama yetkilisi sıfatıyla acil kırtasiye ihtiyacını karşılamak amacıyla ödenek gönderme belgesindeki ödenek miktarını aşan bir harcama talimatı vermiştir. Yapılan incelemede alınan kırtasiyenin okulda eksiksiz kullanıldığı ve piyasa fiyatına uygun olduğu, dolayısıyla kamu zararı oluşmadığı saptanmıştır. 5018 sayılı Kanun'a göre bu harcama yetkilisi hakkında uygulanacak yaptırım nedir?",
+      "siklar": {
+        "A": "Kamu zararı oluşmadığı için herhangi bir idari para cezası uygulanmaz, yalnızca yazılı uyarı verilir.",
+        "B": "Üst yönetici tarafından bir aylık net ödemeleri toplamının iki katı tutarına kadar para cezası verilir.",
+        "C": "Sayıştay tarafından aşılan ödenek tutarının yüzde yüzü faiziyle birlikte tazmin edilmek üzere hükme bağlanır.",
+        "D": "Muhasebe yetkilisi tarafından bir aylık brüt maaşının yarısı oranında kesinti yapılarak genel bütçeye aktarılır.",
+        "E": "Hazine ve Maliye Bakanlığınca harcama yetkililiği sıfatı beş yıl süreyle iptal edilerek disiplin cezası istenir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'un 70 ve 73'üncü maddelerine göre kamu zararı oluşturmamakla birlikte bütçelere, ayrıntılı harcama programlarına, serbest bırakma oranlarına aykırı veya ödenek gönderme belgelerindeki ödenek miktarını aşan harcama talimatı veren harcama yetkililerine, ilgili kamu idaresinin üst yöneticisi tarafından bir aylık net ödemeler toplamının iki katı tutarına kadar para cezası verilir. En güçlü çeldirici olan A şıkkı kamu zararı olmamasını cezasızlık sebebi saydığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Ödenek Üstü Harcama",
+        "Kamu Zararı Oluşmaması",
+        "İki Kat Para Cezası",
+        "5018 Madde 70"
+      ]
+    },
+    {
+      "id": "mev-5018-t12-s09",
+      "kazanim": "Kamu zararının zamanaşımı başlangıç ve bitiş tarihini somut tarihli senaryoda hesaplama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir kamu idaresinde 14 Mayıs 2016 tarihinde mevzuatta öngörülmediği hâlde fazla ödeme yapılarak kamu zararına yol açıldığı, ancak bu durumun 2026 yılı içinde fark edildiği varsayılmıştır. Zamanaşımını kesen veya durduran herhangi bir genel sebebin bulunmadığı bu olayda, 5018 sayılı Kanun'a göre söz konusu kamu zararı hangi tarihin sonuna kadar tespit ve tahsil edilmezse zamanaşımına uğrar?",
+      "siklar": {
+        "A": "14 Mayıs 2021 tarihinin mesai bitiminde zamanaşımına uğrar.",
+        "B": "31 Aralık 2025 tarihinin sonuna kadar tahsil edilmezse zamanaşımına uğrar.",
+        "C": "31 Aralık 2026 tarihinin sonuna kadar tahsil edilmezse zamanaşımına uğrar.",
+        "D": "14 Mayıs 2026 tarihinin mesai bitiminde zamanaşımına uğrar.",
+        "E": "31 Aralık 2027 tarihinin sonuna kadar tahsil edilmezse zamanaşımına uğrar."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'un 74'üncü maddesine göre zamanaşımı, kamu zararının meydana geldiği yılı izleyen malî yılın başından başlamak üzere onuncu yılın sonuna kadar işler. 14 Mayıs 2016'da oluşan kamu zararını izleyen malî yılın başı 1 Ocak 2017'dir; bu tarihten itibaren onuncu yılın sonu 31 Aralık 2026 olur. En güçlü çeldirici olan D şıkkı 10 yılı doğrudan fiil tarihinden (14 Mayıs 2016) hesaplayarak izleyen malî yıl başı kuralını atladığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Zamanaşımı Hesabı",
+        "İzleyen Malî Yıl Başı",
+        "Onuncu Yılın Sonu",
+        "5018 Madde 74"
+      ]
+    },
+    {
+      "id": "mev-5018-t12-s10",
+      "kazanim": "Gerçek dışı belge düzenlenmesi durumunda hem ceza hem idari yaptırım uygulanmasını senaryoda çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulun çatı onarımı hiç yapılmadığı hâlde yapılmış ve teslim alınmış gibi gerçeğe aykırı muayene kabul tutanağı düzenleyerek imzalayan ve bu suretle yükleniciye ödeme yapılmasını sağlayan görevliler tespit edilmiştir. 5018 sayılı Kanun'un 71'inci maddesine göre bu fiili bilerek işleyen görevliler hakkında uygulanacak hukuki yaptırımlar aşağıdakilerden hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Yalnızca oluşan kamu zararı faizsiz olarak tahsil edilir, ayrıca adli veya idari ceza uygulanmaz.",
+        "B": "Sadece Türk Ceza Kanunu hükümleri uygulanır; 5018 sayılı Kanun'da ayrıca para cezası öngörülmemiştir.",
+        "C": "Sadece bir aylık net ödemelerinin dörtte biri oranında bir defaya mahsus idari para cezası verilir.",
+        "D": "Yalnızca Sayıştay tarafından disiplin cezası verilir ve kamu zararı okul aile birliği bütçesinden faizsiz karşılanır.",
+        "E": "Zarar faiziyle tahsil edilir; TCK hükümleri ile bir aylık net ödemelerin iki katına kadar para cezası verilir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'un 71'inci maddesine göre yapılmamış inşaat veya onarımı yapılmış gibi gösteren gerçek dışı belge düzenleyerek kamu zararına neden olanlar ile bu belgeleri bilerek imzalayan veya onaylayanlar hakkında Türk Ceza Kanunu hükümleri uygulanır; ayrıca bir aylık net ödemelerin iki katı tutarına kadar para cezası verilir ve kamu zararı oluştuğu tarihten itibaren faiziyle tahsil edilir. B şıkkı iki kat idari para cezasını dışladığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "Gerçek Dışı Belge",
+        "Türk Ceza Kanunu",
+        "İki Kat Para Cezası",
+        "5018 Madde 71"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-6",
+  "modul_adi": "Ölçme ve Değerlendirme",
+  "test_no": 5,
+  "test_adi": "Etkili, Yargılayıcı Olmayan, Bireyselleştirilmiş ve Çift Yönlü Geri Bildirim",
+  "sorular": [
+    {
+      "id": "m6-t5-s01",
+      "kazanim": "Beceri odaklı öğretim sürecinde geri bildirimin temel niteliğini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre beceri odaklı öğretim sürecinde kullanılacak ölçme ve değerlendirme uygulamalarının temel amaçlarından biri aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğrencilere açık ve anlaşılır geri bildirim vermek",
+        "B": "Öğrencilerin hatalarını sınıf panosunda sıralayarak rekabet ortamını sürekli canlı tutmak",
+        "C": "Sadece dönem sonunda sayısal not ilan ederek yıl içi bilgilendirme yükünü azaltmak",
+        "D": "Ölçme sonuçlarını yalnızca okul müdürlüğünün erişebileceği kapalı arşivlerde saklamak",
+        "E": "Öğrencileri aynı hızda ilerlemeye zorlayarak bireysel farklılıkları tamamen eşitlemek"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de beceri odaklı öğretim sürecinde kullanılacak ölçme ve değerlendirme uygulamalarının temel amaçlarından birinin öğrencilere açık ve anlaşılır geri bildirim vermek olduğu vurgulanır. Hataları sergileyerek rekabet yaratmak veya yalnızca dönem sonu sayısal notla yetinmek geliştirici geri bildirim anlayışıyla bağdaşmaz.",
+      "ilgili_kavramlar": ["Açık ve Anlaşılır Geri Bildirim", "Beceri Odaklı Öğretim", "Ölçme ve Değerlendirme"]
+    },
+    {
+      "id": "m6-t5-s02",
+      "kazanim": "Etkili geri bildirimin öğrenme-öğretme süreçlerine katkısını kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre etkili geri bildirim, öğrencinin mevcut durumu hakkında bilgi sağlamanın yanı sıra aşağıdakilerden hangisine doğrudan katkı sağlar?",
+      "siklar": {
+        "A": "Öğretim programındaki kazanım ve öğrenme çıktılarının sayısının okul bazında azaltılmasına",
+        "B": "Öğrenme-öğretme süreçlerinin iyileştirilmesine",
+        "C": "Sınav sonuçlarının yalnızca sınıf içi sıralama ölçütü olarak kullanılmasına",
+        "D": "Öğrencilerin grup çalışmalarından çıkarılıp bireysel sınavlara yönlendirilmesine",
+        "E": "Velilerin raporlama ve değerlendirme süreçlerinin dışında tutulmasına"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de etkili geri bildirimin, öğrencinin mevcut durumu hakkında bilgi sağlayarak öğrenme-öğretme süreçlerinin iyileştirilmesine de katkı sağladığı açıkça belirtilir. Kazanım sayısını azaltmak veya velileri dışlamak geri bildirimin pedagojik işleviyle uyuşmaz.",
+      "ilgili_kavramlar": ["Etkili Geri Bildirim", "Mevcut Durum Bilgisi", "Süreç İyileştirme"]
+    },
+    {
+      "id": "m6-t5-s03",
+      "kazanim": "Aktif öğrenmeyi destekleyen geri bildirim tutumunu tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde aktif bir öğrenme sürecini desteklemek amacıyla öğrencilere sağlanması gereken geri bildirimlerin taşıması gereken nitelik aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sadece sayısal puandan oluşan ve yorum içermeyen bir biçimde sunulması",
+        "B": "Öğrencinin eksiklerini sert biçimde eleştiren ve diğer arkadaşlarıyla kıyaslayan bir dil taşıması",
+        "C": "Yargılayıcı tutumdan uzak ve motive edici olması",
+        "D": "Yalnızca ünite tamamen bittikten ve notlar kesinleştikten sonra tek seferde iletilmesi",
+        "E": "Karmaşık akademik ölçme terimleriyle yalnızca uzmanlara hitap edecek biçimde yazılması"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de ölçme ve değerlendirme sürecinde yargılayıcı tutumdan uzak ve motive edici geri bildirimler sağlanmasının aktif bir öğrenme sürecini desteklediği açıkça belirtilir. Kıyaslayıcı eleştiri, karmaşık terimler veya sadece sonuç notu sunmak motive edici ve yapıcı geri bildirim ilkesine aykırıdır.",
+      "ilgili_kavramlar": ["Yargılayıcı Olmayan Geri Bildirim", "Motive Edici Geri Bildirim", "Aktif Öğrenme"]
+    },
+    {
+      "id": "m6-t5-s04",
+      "kazanim": "Çift yönlü geri bildirim ve öğretim tasarımının düzenlenmesi ilişkisini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre öğretim süreci devam ederken geri bildirim mekanizmasıyla ilgili olarak;\nI. Öğrencinin öğrenmesi sürekli olarak takip edilmeli ve öğrenciye geri bildirim verilmelidir.\nII. Öğrenciden geri bildirim alınarak öğretim tasarımında gerekli düzenlemeler yapılmalıdır.\nIII. Geri bildirim yalnızca öğretmenden öğrenciye doğru tek yönlü bir bilgilendirme olarak kurgulanmalıdır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de öğretim süreci devam ederken öğrencinin öğrenmesinin sürekli takip edilmesi, öğrenciye hem geri bildirim verilmesi hem de öğrenciden geri bildirim alınarak öğretim tasarımında düzenlemeler yapılması gerektiği belirtilir. III. öncül geri bildirimi tek yönlü sınırladığı için çift yönlü geri bildirim anlayışıyla çelişir.",
+      "ilgili_kavramlar": ["Çift Yönlü Geri Bildirim", "Öğretim Tasarımını Düzenleme", "Sürekli Takip"]
+    },
+    {
+      "id": "m6-t5-s05",
+      "kazanim": "Bireyselleştirilmiş geri bildirimin içeriğini ve paydaşlara katkısını ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'e göre paydaşların öğrencilerin durumlarını anlamalarına ve geliştirmelerine yardımcı olan 'bireyselleştirilmiş geri bildirimler' özellikle hangi bilgiyi içermelidir?",
+      "siklar": {
+        "A": "Sınıfın genel not ortalaması ile okulun önceki yıllardaki merkezi sınav başarı yüzdelerini",
+        "B": "Öğrencinin sınıf içi oturma düzenindeki yerini ve ders araç-gereçlerini eksiksiz getirme sayısını",
+        "C": "Sadece öğrencinin dönem sonu karne notu ile devamsızlık gün sayısının karşılaştırmalı dökümünü",
+        "D": "Hangi becerilerde gelişim gösterdikleri ve hangi beceri sürecinde zorlandıklarını",
+        "E": "Öğrencinin yalnızca zayıf yönlerini listeleyerek güçlü yönlerine yer vermeyen özet değerlendirmeyi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de öğretim programları kapsamında öğrencilerin hangi becerilerde gelişim gösterdikleri ve hangi becerinin hangi sürecinde zorlandıklarına ilişkin bireyselleştirilmiş geri bildirimlerin, paydaşların öğrencilerin durumlarını anlamalarına ve geliştirmelerine yardımcı olabileceği belirtilir. Sadece zayıf yönlere veya devamsızlık/not dökümüne odaklanmak gelişim odaklı bireyselleştirilmiş geri bildirim değildir.",
+      "ilgili_kavramlar": ["Bireyselleştirilmiş Geri Bildirim", "Beceri Süreçleri", "Paydaş Bilgilendirme"]
+    },
+    {
+      "id": "m6-t5-s06",
+      "kazanim": "Çoklu ortamlı geri bildirim ve sistematik süreç izleme ilişkisini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM Ortak Metni'nde yer alan geri bildirim ve bireyselleştirme ilkeleri birlikte düşünüldüğünde;\nI. Öğrencinin bir becerinin süreç bileşenlerindeki gelişiminin sistematik izlenmesi, öğretmenin etkili geri bildirim vermesini kolaylaştırır.\nII. Öğrenme İçin Evrensel Tasarım kapsamında geri bildirim ve değerlendirmelerde sözlü, yazılı, görsel gibi çoklu ortamlar kullanılabilir.\nIII. Raporlamalar, not verme amacı yanında öğrenciye geri bildirimlerle kendi durumları hakkında bilgi akışı sağlamalıdır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de süreç bileşenlerindeki gelişimin sistematik izlenmesinin etkili geri bildirim vermeyi kolaylaştırdığı, Öğrenme İçin Evrensel Tasarım ilkelerinde geri bildirim ve değerlendirmelerde çoklu ortamların (sözlü, yazılı, görsel vb.) kullanılması gerektiği ve raporlamaların not verme yanında öğrenciye geri bildirimle bilgi akışı sağlaması gerektiği belirtilir. Üç öncül de metinle birebir uyumludur.",
+      "ilgili_kavramlar": ["Sistematik İzleme", "Çoklu Ortamda Geri Bildirim", "Bilgi Akışı", "Evrensel Tasarım"]
+    },
+    {
+      "id": "m6-t5-s07",
+      "kazanim": "Paydaşlardan alınan geri bildirimlerin öğretmen yansıtmaları ve öğrenme kanıtlarındaki rolünü belirleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre öğretmenlerin zümredeki öğretmenler, okul yöneticileri, veliler veya akademisyenler gibi paydaşlardan geri bildirim almasının temel amacı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğretmenlerin sınıf içi ölçme yetkisini okul dışındaki paydaşlara tamamen devretmek",
+        "B": "Öğrencilerin sınav kâğıtlarının puanlanmasını veli onayına bağlayarak itirazları azaltmak",
+        "C": "Ders kitaplarındaki tüm etkinlikleri sınıf içi tartışma yapmadan paydaşların önerileriyle değiştirmek",
+        "D": "Öğrenme çıktılarına ulaşmayı desteklemek, öğretimi iyileştirmek ve yansıtmayı güçlendirmek",
+        "E": "Öğretmenlerin kendi öz değerlendirme yapma sorumluluğunu dışsal denetime dönüştürmek"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de öğrenme kanıtlarıyla ilgili zümredeki öğretmen, yönetici veya diğer paydaşlarla paylaşımlar yapılıp geri bildirim alınmasının öğrenme çıktılarına ulaşmada yararlı olacağı; Öğretmen Yansıtmaları bölümünde de bu geri bildirimlerin öğretmenin ve öğretimin gelişimini desteklediği vurgulanır. Yetki devri veya dışsal denetim anlayışı modelin yansıtıcı işbirliği felsefesine terstir.",
+      "ilgili_kavramlar": ["Paydaşlardan Geri Bildirim", "Öğretmen Yansıtmaları", "Zümre Paylaşımı", "Öğretim İyileştirme"]
+    },
+    {
+      "id": "m6-t5-s08",
+      "kazanim": "Yargılayıcı tutumdan uzak, beceri süreci odaklı bireyselleştirilmiş geri bildirim örneğini seçme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Fizik öğretmeni Emre Bey, öğrencisi Kerem'in deney raporunu incelemiş; Kerem'in verileri doğru topladığını ancak değişkenler arası ilişkiyi yorumlama basamağında eksiklik yaşadığını görmüştür. TYMM Ortak Metni'ndeki geri bildirim ilkelerine göre Emre Bey'in Kerem'e vereceği en uygun geri bildirim aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Raporun genel olarak zayıf olmuş, sınıfın yarısı senden daha yüksek puan aldı; bir dahaki sefere daha çok çalışmalısın.",
+        "B": "Verileri doğru toplamışsın; değişkenler arası ilişkiyi yorumlarken iki değişkeni grafikte eşleştirerek yeniden denemen gelişimini destekleyecektir.",
+        "C": "Deney raporundan 65 puan aldın; bu puan performans görevinin sonucudur ve dönem sonu not ortalamana doğrudan eklenecektir.",
+        "D": "Değişkenleri yorumlamada yine hata yapmışsın, bu konuyu anlaman zor görünüyor; bundan sonra grup arkadaşlarının raporlarını örnek al.",
+        "E": "Deney raporun fena değil ancak değerlendirme ölçütlerindeki akademik göstergelerin üst düzey sentez boyutunu karşılamada yetersiz kaldığı tespit edilmiştir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin; açık, anlaşılır, yargılayıcı tutumdan uzak, motive edici ve öğrencinin hangi beceride gelişim gösterdiğini ve hangi becerinin hangi sürecinde zorlandığını gösteren bireyselleştirilmiş geri bildirimi esas alır. Kıyaslayıcı, salt sayısal puan veren veya karmaşık terimlerle ifade edilen bildirimler öğrenciye gelişim yönü göstermediği için uygun değildir.",
+      "ilgili_kavramlar": ["Bireyselleştirilmiş Geri Bildirim", "Yargılayıcı Olmayan Dil", "Motive Edici Geri Bildirim", "Süreç Bileşenleri"]
+    },
+    {
+      "id": "m6-t5-s09",
+      "kazanim": "Çift yönlü geri bildirimle öğretim tasarımını güncelleme senaryosunu analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Matematik öğretmeni Seda Hanım, kesirlerle problem çözme konusunu işlerken hem öğrencilerin çalışmalarını inceleyip onlara bireysel geri bildirim vermekte hem de ders sonunda öğrencilerin 'Hangi adımda zorlandınız, hangi etkinlik anlamanızı kolaylaştırdı?' sorularına verdikleri yanıtları toplamaktadır. Seda Hanım ertesi ders görsel modelleme etkinliklerini artırma kararı almıştır. Bu uygulama TYMM'nin hangi ölçme-değerlendirme ilkesini doğrudan örneklendirir?",
+      "siklar": {
+        "A": "Öğrenciden geri bildirim alarak öğretim tasarımında düzenleme yapılması",
+        "B": "Ülke çapında boylamsal gelişimi izleyen norm referanslı raporlama sisteminin sınıf içi uygulanması",
+        "C": "Performans görevlerinin sınıf dışında veli denetiminde yürütülerek zamandan tasarruf edilmesi",
+        "D": "Sadece beceri odaklı sonuç değerlendirme yoluyla dönem sonu başarı puanlarının kesinleştirilmesi",
+        "E": "Ölçme araçlarının standartlaştırılması adına ders planında yıl boyunca hiçbir değişiklik yapılmaması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de öğretim süreci devam ederken öğrencinin öğrenmesinin sürekli takip edilmesi, öğrenciye hem geri bildirim verilmesi hem de öğrenciden geri bildirim alınarak öğretim tasarımında düzenlemeler yapılması açıkça vurgulanır. Norm referanslı raporlama ülke çapında karşılaştırma ve boylamsal izleme ile ilgili olduğundan bu sınıf içi çift yönlü etkileşimi açıklamaz.",
+      "ilgili_kavramlar": ["Çift Yönlü Geri Bildirim", "Öğretim Tasarımı", "Öğrenci Yansıtması"]
+    },
+    {
+      "id": "m6-t5-s10",
+      "kazanim": "Okul yöneticisinin çoklu ortamlı ve gelişim odaklı geri bildirim kültürünü yaygınlaştırmasını değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, veli toplantılarında öğretmenlerin yalnızca 'Çocuğunuzun notu iyi' veya 'Daha çok çalışmalı' gibi genel ve yüzeysel ifadeler kullandığını gözlemlemiştir. Müdür, öğretmenlerin TYMM Ortak Metni'ne uygun geri bildirim verebilmeleri için zümre çalışmalarında rehberlik yapmak istemektedir. Müdürün aşağıdaki önerilerinden hangisi Ortak Metin ilkeleriyle **uyuşmaz**?",
+      "siklar": {
+        "A": "Geri bildirimlerde öğrencinin hangi becerilerde geliştiğinin ve hangi süreç bileşeninde zorlandığının somutlaştırılması",
+        "B": "Sözlü, yazılı ve görsel gibi çoklu ortamlar kullanılarak öğrenci ve veliye anlaşılır bilgi akışı sağlanması",
+        "C": "Öğrencinin öğrenme deneyimleri hakkında yaptığı yansıtmaların bir bilgi kaynağı olarak değerlendirilmesi",
+        "D": "Öğrencileri motive etmek amacıyla yargılayıcı olmayan, geliştirici ve somut öneriler içeren bir dil benimsenmesi",
+        "E": "Geri bildirimlerin yalnızca yıl sonunda sınıf içi sıralama listesiyle sınırlandırılması"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de geri bildirimlerin süreç boyunca sürekli, açık, anlaşılır, yargılayıcı olmayan, çoklu ortamları kullanabilen ve öğrencinin hangi becerinin hangi sürecinde zorlandığını gösteren bireyselleştirilmiş bir yapıda olması gerektiği belirtilir. Yıl sonunda tek seferde ve sıralama listesiyle sınırlanan bir bildirim geliştirici geri bildirim anlayışıyla bağdaşmadığından uyuşmaz.",
+      "ilgili_kavramlar": ["Okul Yönetimi", "Bireyselleştirilmiş Geri Bildirim", "Çoklu Ortam", "Öğrenci Yansıtması"]
+    }
+  ]
+}

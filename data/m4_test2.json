@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-4",
+  "modul_adi": "Öğrenme-Öğretme Yaşantıları",
+  "test_no": 2,
+  "test_adi": "İçerik Çerçevesi, Yatay-Dikey Boyut ve Dört Bilgi Kümesi",
+  "sorular": [
+    {
+      "id": "m4-t2-s01",
+      "kazanim": "İçerik çerçevesinin tanımını ve yanıtladığı temel soruyu bilir.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde öğrenme sürecinde ele alınan bilgi kümesini temsil eden ve becerilerle bir araya gelerek öğrenme çıktılarını oluşturan içerik çerçevesi, temel olarak aşağıdaki sorulardan hangisine cevap verir?",
+      "siklar": {
+        "A": "Öğrenci hangi sınıf dışı öğrenme ortamlarına katılmalıdır?",
+        "B": "Öğretmen yansıtma sürecinde hangi paydaşlardan geri bildirim almalıdır?",
+        "C": "Öğrenci ne bilmeli?",
+        "D": "Ön değerlendirme sürecinde hangi rehberlik envanteri uygulanmalıdır?",
+        "E": "Program dışı etkinlikler okul bütçesiyle nasıl finanse edilmelidir?"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'e göre içerik çerçevesi, öğrenme sürecinde ele alınan bilgi kümesini temsil eder, becerilerin gerçekleşmesine zemin hazırlar ve 'Öğrenci ne bilmeli?' sorusuna cevap verir. Sınıf dışı ortam seçimi veya öğretmen yansıtma paydaşları içerik çerçevesinin değil, öğrenme ortamları ve öğretmen yansıtmaları başlıklarının konusudur.",
+      "ilgili_kavramlar": ["içerik çerçevesi", "bilgi kümesi", "öğrenme çıktıları"]
+    },
+    {
+      "id": "m4-t2-s02",
+      "kazanim": "İçerik çerçevesinde yatay ve dikey boyut ayrımını kavrar.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde öğretim programlarının içerik düzenlemesinde kullanılan yatay boyut ve dikey boyut kavramları sırasıyla aşağıdakilerden hangisini ifade eder?",
+      "siklar": {
+        "A": "Farklı konu alanları arasındaki ilişkiyi — Herhangi bir konu alanının farklı sınıf düzeylerine göre seviyesini",
+        "B": "Aynı sınıf düzeyindeki haftalık ders saati dağılımını — Okul yöneticilerinin öğretmenleri denetleme sıklığını ve yöntemini",
+        "C": "Öğrencilerin sosyoekonomik farklılıklarına göre gruplanmasını — Program dışı kulüp çalışmalarının dönemlere göre sıralamasını",
+        "D": "Sınıf içi yazılı sınavların soru sayılarını — Ölçme değerlendirme araçlarının yalnızca dönem sonu karnelerine yansıtılma oranını",
+        "E": "Bir konu alanının farklı sınıf düzeylerine göre seviyesini — Farklı okul türlerindeki öğretmenlerin mesleki gelişim saatlerini"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'e göre içerikte yatay boyut farklı konu alanları arasındaki ilişkiyi gösterirken, dikey boyut herhangi bir konu alanının farklı sınıf düzeylerine göre seviyesini ifade eder. Ders saati dağılımı veya okul türlerindeki mesleki gelişim saatleri yatay-dikey içerik boyutlarını tanımlamaz.",
+      "ilgili_kavramlar": ["yatay boyut", "dikey boyut", "içerik düzenleme"]
+    },
+    {
+      "id": "m4-t2-s03",
+      "kazanim": "Epistemik bilgi kümesinin temel özelliğini tanır.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde yer alan dört bilgi kümesinden hangisi, alan uzmanlarının nasıl çalıştığını ve düşündüğünü anlamaya yardımcı olan bilgi kümesidir?",
+      "siklar": {
+        "A": "Disipline özgü bilgi kümesi",
+        "B": "Epistemik bilgi",
+        "C": "Disiplinler arası bilgi kümesi",
+        "D": "İşlemsel bilgi kümesi",
+        "E": "Bağlamsal temel kabul bilgisi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'e göre epistemik bilgi, alan uzmanlarının nasıl çalıştığını ve düşündüğünü anlamaya yardımcı olan bilgi kümesidir; öğrencilerin öğrenmenin amacını bulmalarını, öğrenme uygulamalarını anlamalarını ve öğrenmeyi derinleştirmelerini amaçlar. İşlemsel bilgi ise bir şeyin yapılma sürecini ve eylem adımlarını anlamayı sağlar.",
+      "ilgili_kavramlar": ["epistemik bilgi", "bilgi kümeleri", "içerik çerçevesi"]
+    },
+    {
+      "id": "m4-t2-s04",
+      "kazanim": "İçerik çerçevesinin niteliklerini ve bilgi-beceri etkileşimini analiz eder.",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki içerik çerçevesi anlayışıyla ilgili,\nI. Öğrenilmesinin tek başına amaç olarak görüldüğü bir bilgi kataloğu değil; sağlam, güvenilir, dayanıklı ve geçerli bilgiye karşılık gelir.\nII. İçerik düzenlemesinde doğrusal bir yol izlemekten öte bir konuya ait alt konular birbirinin ön koşulu olacak şekilde tasarlanır.\nIII. Aynı beceri farklı konu alanları ile ele alınabileceği gibi aynı konu alanı da farklı becerilerin kazandırılması için kullanılabilir.\nIV. Dört bilgi kümesi, her ünitenin içerik çerçevesi bölümünde ayrı ayrı alt başlıklar hâlinde listelenmek zorundadır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "II ve IV",
+        "C": "I, II ve III",
+        "D": "I, III ve IV",
+        "E": "II, III ve IV"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de içerik çerçevesinin bilgi kataloğu değil sağlam-güvenilir-dayanıklı-geçerli bilgiye karşılık geldiği, alt konuların ön koşul ilişkisiyle tasarlandığı ve bilgi-beceri etkileşimi sayesinde aynı becerinin farklı konularla veya aynı konunun farklı becerilerle işlenebileceği belirtilir. Bilgi kümeleri ise ayrı bir başlık altında verilmeden kuramsal temeller ışığında yapılandırıldığı için IV. yargı yanlıştır.",
+      "ilgili_kavramlar": ["içerik çerçevesi", "ön koşulluluk", "bilgi-beceri etkileşimi", "bilgi kümeleri"]
+    },
+    {
+      "id": "m4-t2-s05",
+      "kazanim": "Disipline özgü bilgi ile disiplinler arası bilgi arasındaki farkı ve ilişkiyi ayırt eder.",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde tanımlanan disipline özgü bilgi ve disiplinler arası bilgi kümelerine ilişkin aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Disipline özgü bilgi, disipline özgü genelleme, ilke, anahtar kavramlar ve sembollere yönelik geliştirilen derin bir anlayışı kapsar.",
+        "B": "Disipline özgü bilgi, diğer bilgi türlerinin öğrenilmesi ve içselleştirilmesi için sağlam bir zemin sunar.",
+        "C": "Disiplinler arası bilgi, bir disiplinin konu ve kavramlarını farklı disiplinlerin konu ve kavramları ile ilişkilendirmeyi ifade eder.",
+        "D": "Disiplinler arası bilgi sayesinde öğrenciler bilgi ve becerilerini farklı disiplinlere transfer ederek bütüncül eğitim anlayışına hizmet eden bağlantılar kurarlar.",
+        "E": "Disiplinler arası bilgi, disipline özgü bilgiyi tamamen ortadan kaldırarak öğrencilerin yalnızca ortak genel kavramlarla yetinmesini hedefler."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'e göre disipline özgü bilgi diğer bilgi türlerinin öğrenilmesi için sağlam bir zemin sunar; disiplinler arası bilgi ise bir disiplinin konu ve kavramlarını farklı disiplinlerle ilişkilendirerek transferi sağlar. Dolayısıyla disiplinler arası bilginin disipline özgü bilgiyi ortadan kaldırması değil, onun üzerine inşa edilerek bütüncül anlayışa hizmet etmesi esastır.",
+      "ilgili_kavramlar": ["disipline özgü bilgi", "disiplinler arası bilgi", "transfer"]
+    },
+    {
+      "id": "m4-t2-s06",
+      "kazanim": "İşlemsel bilgi ile epistemik bilgi arasındaki ayrımı çözümler.",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki bilgi kümeleri kapsamında, işlemsel bilgi ile ilgili aşağıdakilerden hangisi söylenebilir?",
+      "siklar": {
+        "A": "Yalnızca laboratuvar deneylerinde geçerli olan ve diğer derslere kesinlikle aktarılamayan kuramsal tanımları kapsar.",
+        "B": "Öğrencilerin alan uzmanlarının düşünme biçimlerini ve bilimsel felsefeyi sorgulamasına dayanan bilgi türüdür.",
+        "C": "Bir şeyin yapılma sürecini ve bir hedefe ulaşmak için izlenen eylem adımlarını anlamayı sağlar; alana özgü ya da disiplinler arası olabilir.",
+        "D": "Öğretim programlarında yalnızca mesleki ve teknik ortaöğretim okullarının atölye dersleri için tasarlanmış olup temel eğitim programlarında yer almayan bilgi kümesidir.",
+        "E": "Sosyal-duygusal öğrenme becerileri ile millî ve manevi değerlerin öğrencilere kazandırılmasında yalnızca program dışı etkinliklerde kullanılan kavramsal çerçevedir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de işlemsel bilgi, bir şeyin yapılma sürecini ve bir hedefe ulaşmak için gerçekleştirilen eylem adımlarını anlamayı sağlayan bilgi türü olarak tanımlanır; bazı işlemsel bilgilerin alana özgü, bazılarının ise farklı disiplinlerde kullanılabilir yapıda olduğu belirtilir. Alan uzmanlarının nasıl düşündüğünü anlamak ise epistemik bilginin kapsamındadır.",
+      "ilgili_kavramlar": ["işlemsel bilgi", "eylem adımları", "epistemik bilgi"]
+    },
+    {
+      "id": "m4-t2-s07",
+      "kazanim": "İçeriğin programlar arası bileşenler için bağlam işlevini ve ünite-tema yapısını analiz eder.",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ne göre içerik çerçevesinin işlevi ve düzenlenmesiyle ilgili,\nI. Sosyal-duygusal öğrenme becerileri, değerler, okuryazarlık becerileri ve eğilimlerin olgunlaştırılmasında ilgili içerik bağlam olarak kabul edilir.\nII. Öğrenmenin anlamlı hâle getirilmesi için dersin özelliğine göre üniteler, temalar ya da öğrenme alanları belirlenir.\nIII. Alt konuların ön koşul olacak şekilde tasarlanmasıyla içerikte esneklik, sınıf düzeyine göre derinliğin artırılması ve süreklilik amaçlanır.\nIV. Bilgi, beceri kazanmak için temel oluştururken beceriler de bilgiye ulaşmada ve yeni bilgiyi üretmede kullanılır.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "II ve III",
+        "C": "I, III ve IV",
+        "D": "I, II ve III",
+        "E": "I, II, III ve IV"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de içeriğin SDÖB, değerler, okuryazarlık becerileri ve eğilimlerin olgunlaştırılmasında bağlam olarak kabul edildiği; ünite, tema ve öğrenme alanlarının aynı bağlamdan beslenen ilişkili bilgileri sistematik sunduğu; ön koşullu tasarımın esneklik, derinlik ve süreklilik sağladığı ve bilgi ile becerinin karşılıklı beslendiği belirtilir. Bu nedenle dört öncül de doğrudur.",
+      "ilgili_kavramlar": ["içerik bağlamı", "ünite-tema-öğrenme alanı", "derinlik ve süreklilik", "bilgi-beceri etkileşimi"]
+    },
+    {
+      "id": "m4-t2-s08",
+      "kazanim": "Sınıf içi senaryoda epistemik bilgi ve işlemsel bilgiyi ayırt eder.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir tarih öğretmeni, 10. sınıf dersinde öğrencilerine 'Bir tarihçi birincil kaynakları incelerken olası yanlılıkları nasıl sorgular ve tarihsel kanıtları nasıl yorumlayarak sonuca ulaşır?' sorusu etrafında çalışma yaptırmaktadır. Öğrenciler bu etkinlikte hem tarihsel bilginin doğasını hem de tarihçilerin düşünme ve çalışma biçimini kavramaktadır. Öğretmenin bu uygulamada öncelikle geliştirmeyi hedeflediği bilgi kümesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Disipline özgü kavram ve sembol ezberine dayanan yalnızca temel kronolojik bilgi kümesi",
+        "B": "Öğrencilerin farklı derslerdeki matematiksel formülleri tarihsel olaylara aktarmasını sağlayan disiplinler arası bilgi kümesi",
+        "C": "Bir tarihçi gibi alan uzmanlarının nasıl çalıştığını ve düşündüğünü anlamayı sağlayan epistemik bilgi",
+        "D": "Yalnızca sınav sorularını hızlı çözmeye yönelik teknik adımları içeren standart ölçme değerlendirme bilgisi",
+        "E": "Sınıf dışındaki topluluk tabanlı sosyal sorumluluk projelerinin yürütülmesine odaklanan kurumsal organizasyon bilgisi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'e göre epistemik bilgi, alan uzmanlarının (senaryoda tarihçilerin) nasıl çalıştığını ve düşündüğünü anlamaya yardımcı olan bilgi kümesidir; öğrencilerin öğrenmenin amacını bulmalarını ve öğrenmeyi derinleştirmelerini sağlar. Kronolojik terimler disipline özgü bilgiye, farklı disiplinlerle bağlantı kurma ise disiplinler arası bilgiye karşılık gelir.",
+      "ilgili_kavramlar": ["epistemik bilgi", "alan uzmanı düşünme biçimi", "derin öğrenme"]
+    },
+    {
+      "id": "m4-t2-s09",
+      "kazanim": "Okul yöneticisi gözüyle içerik çerçevesinde yatay ve dikey boyut uygulamasını çözümler.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, akademik yıl başı kurullarında iki farklı planlama çalışması başlatmıştır: İlk çalışmada 5, 6, 7 ve 8. sınıf matematik öğretmenleri bir araya gelerek 'veri işleme' öğrenme alanının sınıf düzeyleri arttıkça nasıl derinleştiğini ve ön koşul ilişkilerini haritalandırmıştır. İkinci çalışmada ise 7. sınıf fen bilimleri, sosyal bilgiler ve matematik öğretmenleri aynı dönemdeki konu alanları arasındaki bağlantıları planlamıştır. Müdürün yürüttüğü bu iki çalışma, içerik çerçevesinin hangi boyutlarına sırasıyla karşılık gelir?",
+      "siklar": {
+        "A": "Birinci çalışma dikey boyut; ikinci çalışma yatay boyut",
+        "B": "Birinci çalışma yatay boyut; ikinci çalışma yalnızca program dışı sosyal sorumluluk boyutu",
+        "C": "Birinci çalışma epistemik bilgi boyutu; ikinci çalışma yalnızca temel beceriler boyutu",
+        "D": "Birinci çalışma yatay boyut; ikinci çalışma dikey boyut",
+        "E": "Birinci çalışma işlemsel bilgi boyutu; ikinci çalışma yalnızca öğretmen yansıtması boyutu"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de dikey boyut herhangi bir konu alanının farklı sınıf düzeylerine göre seviyesini (5-8. sınıflar arası veri işleme derinleşmesi), yatay boyut ise farklı konu alanları arasındaki ilişkiyi (7. sınıfta fen, sosyal ve matematik bağlantısı) ifade eder. Bu iki boyutun tersine çevrilmesi veya bilgi kümeleriyle karıştırılması yanlıştır.",
+      "ilgili_kavramlar": ["dikey boyut", "yatay boyut", "ön koşulluluk", "zümre planlaması"]
+    },
+    {
+      "id": "m4-t2-s10",
+      "kazanim": "İçerik çerçevesinin bilgi kataloğu anlayışından farkını okul içi senaryoda değerlendirir.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede görev yapan kimya öğretmeni, Türkiye Yüzyılı Maarif Modeli'ne geçildikten sonra 'Yeni programda konu başlıkları sadeleşmiş, bu yüzden derslerde eksik kalmamak adına eski müfredattaki ayrıntılı formül listelerini de öğrencilere tek tek ezberletmeliyim.' görüşünü paylaşmıştır. Okul müdürünün Türkiye Yüzyılı Maarif Modeli'nin içerik çerçevesi anlayışına göre öğretmene sunması gereken en doğru yaklaşım aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğretmenin yaklaşımı doğrudur; çünkü içerik çerçevesi öğrencilerin ezberlemesi gereken kapsamlı bir bilgi kataloğu olarak kurgulanmıştır.",
+        "B": "Eski müfredattaki ayrıntılı listeler ders saatinde değil, yalnızca sosyal sorumluluk programları kapsamında öğrencilere ödev olarak verilmelidir.",
+        "C": "İçerik çerçevesi yalnızca öğrencilerin bilmesi gereken soyut teorileri içerdiğinden beceri ve değerlerle ilişkilendirilmeden tek başına aktarılmalıdır.",
+        "D": "İçerik çerçevesi bir bilgi kataloğu değil, sağlam, güvenilir, dayanıklı ve geçerli bilgidir; beceri ve değerlerle etkileşimli işlenir.",
+        "E": "Öğretim programındaki bilgi kümeleri ders kitaplarında ayrı başlıklar hâlinde yer almadığı için öğretmenin kendi bilgi kataloğunu oluşturması zorunludur."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'e göre Türkiye Yüzyılı Maarif Modeli'nde içerik çerçevesi öğrenilmesinin amaç olarak görüldüğü bir bilgi kataloğunu değil; sağlam, güvenilir, dayanıklı ve geçerli bilgiyi temsil eder ve becerilerle etkileşimli bir yapı içinde, değerler, okuryazarlık ve eğilimler için bağlam oluşturur. Bilgi kümelerinin ayrı başlık altında verilmemesi öğretmenin kendi bilgi kataloğunu oluşturacağı anlamına gelmez.",
+      "ilgili_kavramlar": ["içerik çerçevesi", "bilgi kataloğu eleştirisi", "dayanıklı ve geçerli bilgi", "bütüncül yapı"]
+    }
+  ]
+}

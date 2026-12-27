@@ -1,0 +1,180 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-yonetim-denetim",
+  "modul_adi": "Yönetim, Denetim, İKY ve Yeterlilikler",
+  "test_no": 1,
+  "test_adi": "Yönetim Kuramları, Denetim, İnsan Kaynakları ve Yönetici Yeterlilikleri",
+  "sorular": [
+    {
+      "id": "eb-t1-s01",
+      "kazanim": "Max Weber'in Bürokrasi yaklaşımının temel özelliklerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Max Weber tarafından geliştirilen ideal Bürokrasi Yaklaşımı'nın temel özellikleri arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Fonksiyonel uzmanlaşmaya dayanan açık bir iş bölümü bulunması",
+        "B": "Yöneticinin astlarıyla duygusal ve samimi bağlar kurması",
+        "C": "Teknik yetenek temeline dayalı personel seçimi ve terfi uygulanması",
+        "D": "Memur ile yürütülen örgütsel görevin birbirinden kesin olarak ayrılması",
+        "E": "Açık biçimde tanımlanmış hiyerarşik yapı ve soyut kurallar dizisi olması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Max Weber'in Bürokrasi Yaklaşımı'nda yöneticilerin astlarıyla duygusallığa dayalı ilişkilerden kaçınması ve tüm örgüt üyelerine kuralları tarafsızca uygulaması esastır; bu nedenle duygusal ve samimi bağlar kurulması bürokrasi ilkeleriyle çelişir. Fonksiyonel uzmanlaşma, teknik yeteneğe dayalı terfi, memur ile görevin ayrılması ve soyut kurallar dizisi ise Weber'in ideal bürokrasi özelliklerindendir.",
+      "ilgili_kavramlar": ["Klasik Yönetim Kuramları", "Bürokrasi Yaklaşımı", "Max Weber"]
+    },
+    {
+      "id": "eb-t1-s02",
+      "kazanim": "Eğitimde İnsan Kaynakları Yönetimi ilkelerinden kariyer ve liyakat kavramlarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Eğitimde insan kaynakları yönetiminin temel ilkelerinden biri olan 'bir görevi başarıyla yapabilme gücü, geniş anlamda etkili personel sistemi kurma ve dar anlamda belli bir göreve en uygun kişinin getirilmesi' şeklinde tanımlanan ilke aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İstihdam güvencesi ilkesi",
+        "B": "Siyasal tarafsızlık ilkesi",
+        "C": "Kişiye yönelik kariyer ilkesi",
+        "D": "Liyakat ilkesi",
+        "E": "Eşit işe eşit ücret ilkesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Sözcük anlamıyla uygunluk, elverişlilik ve yeterlilik olarak tanımlanan Liyakat İlkesi; dar anlamda belirli bir göreve en uygun kişinin getirilmesini, geniş anlamda ise yeterliğin kamu örgütlerine egemen kılınmasını ifade eder. İstihdam güvencesi çalışanın ağır kusuru olmadıkça işini yitirmemesini, kariyer ilkesi ise meslek basamaklarında ilerleme olanağını tanımlar.",
+      "ilgili_kavramlar": ["İnsan Kaynakları Yönetimi", "Liyakat İlkesi", "Kariyer İlkesi"]
+    },
+    {
+      "id": "eb-t1-s03",
+      "kazanim": "Katz'ın yönetici yeterlik alanlarını ve kapsamlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Katz'ın (1956) okul yöneticileri için tanımladığı üçlü yeterlik sınıflamasında; okul maliyesinin ilkeleri, bütçeleme-satın alma işlemleri ve okul binalarının bakımı ile planlanması hangi yeterlik alanı kapsamında yer alır?",
+      "siklar": {
+        "A": "Teknik yeterlikler",
+        "B": "Kavramsal yeterlikler",
+        "C": "İnsancıl yeterlikler",
+        "D": "Örgütsel iklim yeterlikleri",
+        "E": "Toplumsal iletişim yeterlikleri"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Katz'a göre teknik yeterlikler somut uzmanlık bilgisine dayalı prosedür, yöntem ve işlemleri kapsar; okul maliyesi, bütçeleme-muhasebe-satın alma, okul binalarının bakımı ve planlanması teknik yeterlik sorumluluğunun dört kategorisidir. İnsancıl yeterlikler birey ve gruplarla çalışma ve güdüleme becerisini, kavramsal yeterlikler ise okulu bir bütün ve kuramsal bağlam içinde görebilme yeteneğini ifade eder.",
+      "ilgili_kavramlar": ["Katz Yeterlikleri", "Teknik Yeterlik", "Okul Maliyesi"]
+    },
+    {
+      "id": "eb-t1-s04",
+      "kazanim": "Neo-Klasik kuramlardan McGregor X-Y, Ouchi Z ve Likert Sistem 4 yaklaşımlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Neo-Klasik (Davranışsal) yönetim kuramlarına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. McGregor'un Y teorisine göre insanlar için çalışmak oyun ve dinlenme kadar doğaldır ve uygun ortamda kendi kendilerini kontrol ederler.\nII. Rensis Likert'in Sistem 4 (Demokratik) modelinde haberleşme hem dikey hem yataydır ve biçimsel örgüt ile biçimsel olmayan örgüt birbiriyle örtüşür.\nIII. William Ouchi'nin Z kuramı, katı bireysel rekabeti ve kısa süreli sözleşmeli istihdamı örgüt kültürünün temeli sayar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "McGregor'un Y teorisi çalışanların sorumluluk almak isteyen, öz-denetimli ve yaratıcı bireyler olduğunu savunur; Likert'in Sistem 4 modeli ise çift yönlü (dikey-yatay) haberleşme ve biçimsel ile biçimsel olmayan örgütün bütünleşmesini öngörür. III. öncül yanlıştır çünkü William Ouchi'nin Z kuramı kısa süreli istihdamı değil, uzun süreli istihdamı, uzlaşmaya dayalı karar vermeyi ve problem çözmede takım çalışmasını esas alır.",
+      "ilgili_kavramlar": ["McGregor X ve Y Teorisi", "Likert Sistem 4", "Ouchi Z Kuramı"]
+    },
+    {
+      "id": "eb-t1-s05",
+      "kazanim": "Çağdaş eğitim denetimi modelleri arasındaki ayırt edici özellikleri çözümleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Çağdaş (modern-alternatif) eğitim denetimi modelleri ve temel odak noktalarıyla ilgili aşağıdaki açıklamalardan hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Sanatsal denetim, öğretmenin bireysel farklılıklarını ve başarılı yönlerini geliştirmeye odaklanır.",
+        "B": "Klinik denetimin en önemli özelliği, öğrenme-öğretme verilerinin gözlemle birinci elden toplanmasıdır.",
+        "C": "Gelişimsel denetim, öğretmenin bilişsel, kavramsal ve ahlaki gelişim düzeyine uygun davranış sergiler.",
+        "D": "Farklılaştırılmış denetim, denetim hizmetlerinin türleri konusunda öğretmene seçenekler sunar.",
+        "E": "Öğretimsel denetim, yalnızca evrak kontrolü ve hata raporlamayla sınırlı bir denetimdir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Öğretimsel denetim evrak kontrolü ve hata raporlamasıyla sınırlı değildir; aksine sınıf ortamında öğrenme-öğretme sürecini geliştirmek ve öğretmenle iş birliği içinde daha etkili bir öğrenme ortamı kurmak için tanışmadan gözlem sonrası görüşmeye uzanan beş aşamada yürütülür. Evrak odaklı, hata odaklı ve durum saptamayla sınırlı yaklaşım geleneksel (klasik) denetim modelinin özelliğidir.",
+      "ilgili_kavramlar": ["Çağdaş Eğitim Denetimi", "Öğretimsel Denetim", "Klinik Denetim", "Farklılaştırılmış Denetim"]
+    },
+    {
+      "id": "eb-t1-s06",
+      "kazanim": "Eğitimde İKY'yi etkileyen iç-dış çevresel etmenleri ve örgüt kültürünün etkilerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitimde insan kaynakları yönetimini etkileyen etmenler ve örgüt kültürü hakkında aşağıdaki ifadelerden hangileri doğrudur?\n\nI. İş yükü, çalışma ortamı, iletişim yoğunluğu ve yönetim biçimi örgütün yapısından kaynaklanan kontrol edilebilir iç çevresel etmenlerdir.\nII. Sendikalar, yasalar, teknoloji ve dış işgücü kaynakları örgütün doğrudan kontrol edemediği dış çevresel etmenler arasında yer alır.\nIII. Kapalı ve otoriter örgüt kültürünün egemen olduğu okullarda çalışanların kararlara aktif katılımı ve iş doyumu en üst düzeye çıkar.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Eğitimde İKY'de bireysel nitelikler, iş nitelikleri, kişiler arası ilişkiler ve örgütsel özellikler kontrol edilebilir iç çevresel etmenler; sendikalar, yasalar, teknoloji, halk, rakipler ve dış işgücü kaynakları ise kontrol edilemeyen dış çevresel etmenlerdir. III. öncül yanlıştır çünkü yüksek katılım ve sorumluluk demokratik kültürde görülürken, kapalı ve otoriter kültür kaygı, güvensizlik, düşük iş doyumu ve mesleki tükenmişliğe neden olur.",
+      "ilgili_kavramlar": ["İç Çevresel Etmenler", "Dış Çevresel Etmenler", "Örgüt Kültürü"]
+    },
+    {
+      "id": "eb-t1-s07",
+      "kazanim": "Personel geliştirmede kullanılan iş başı ve oryantasyon eğitim yöntemlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Karmaşık ve teknik eğitim gerektiren görevlerin eğitim formasyonu bulunmayan kişilere bırakılması yerine, kalifiye çalışanlar arasından seçilen kişilerin hem pedagojik hem teknik bilgilerle donatılarak personel eğitiminde görevlendirilmesi esasına dayanan iş başı eğitim yöntemi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İş değiştirme (rotasyon) eğitimi",
+        "B": "Gözetimci nezaretinde klasik eğitim",
+        "C": "İn basket (gelen kutusu) yöntemi",
+        "D": "Monitör (kılavuz) ile eğitim",
+        "E": "İşletme oyunları (benzetim) eğitim tekniği"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Monitör (kılavuz) aracılığıyla eğitim, karmaşık teknik işleri pedagojik formasyonu olmayan ustalara bırakmak yerine kalifiye çalışanların pedagojik ve teknik bilgilerle donatılarak eğitimde görevlendirilmesini ifade eder. Gözetimci nezaretinde eğitim yeni personelin doğrudan deneyimli bir çalışanın yanına verilmesine dayanırken, İn basket yöntemi hayali bir yöneticinin boşalan işlerini çözme temelli bir oryantasyon tekniğidir.",
+      "ilgili_kavramlar": ["İş Başı Eğitim", "Monitör Eğitimi", "İn Basket Yöntemi"]
+    },
+    {
+      "id": "eb-t1-s08",
+      "kazanim": "Okul yöneticisinin denetim ilkelerini ve çağdaş denetim uygulamalarını vaka üzerinde değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul müdürü, merkezdeki tam donanımlı bir şube ile köy okulundan yeni nakil gelen ve sınıf materyalleri henüz tamamlanmamış bir öğretmenin ders performansını aynı mutlak standartlarla yargılayarak düşük puan vermiştir. Öğretmen, farklı koşullar altında çalıştığının dikkate alınmadığını belirterek değerlendirmenin yol gösterici olmadığını ifade etmiştir.\n\nBu okul müdürü, eğitim denetiminin aşağıdaki ilkelerinden hangisini öncelikle ihlal etmiştir?",
+      "siklar": {
+        "A": "Süreklilik ilkesi",
+        "B": "Planlılık ilkesi",
+        "C": "Amaçlılık ilkesi",
+        "D": "Bütünlük ve sistem görüşü ilkesi",
+        "E": "Durumsallık ilkesi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Eğitim denetiminde durumsallık (görelilik) ilkesi mutlaklık karşıtıdır; farklı koşullar altında çalışan görevlilerden aynı mutlak sonuçları beklemenin yanıltıcı olacağını ve durumsal farklılıkların değerlendirmede dikkate alınması gerektiğini vurgular. Süreklilik ilkesi denetimin zamana yayılarak kesintisiz yapılmasını, amaçlılık ilkesi ise her denetim etkinliğinin belirli bir hedefe ve gerekçeye bağlanmasını ifade eder.",
+      "ilgili_kavramlar": ["Denetim İlkeleri", "Durumsallık İlkesi", "Nesnellik ve Bütünlük"]
+    },
+    {
+      "id": "eb-t1-s09",
+      "kazanim": "Drucker'ın etkin yöneticilik alışkanlıklarını ve çağdaş okul liderliği rollerini senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesi müdürü dönem başında tüm idari rutinleri tek tek üstlenmek yerine, zamanını nereye harcadığını sistematik biçimde kaydetmiş; okulun akademik başarısı ve rehberlik kalitesini doğrudan etkileyecek iki büyük öncelik alanı belirleyerek enerjisini bunlara yoğunlaştırmıştır. Karar alma süreçlerinde ise yalnızca aynı görüşte olanların uzlaşmasıyla yetinmeyip farklı ve çelişen görüşleri tartışmaya açarak yargıya varmıştır.\n\nBu okul müdürünün sergilediği davranışlar, aşağıdakilerden hangisiyle doğrudan örtüşmektedir?",
+      "siklar": {
+        "A": "Taylor'un işleri en küçük parçalara ayırarak sıkı kontrol kurmasıyla",
+        "B": "McGregor'un çalışanları otoriteyle yönlendiren X tipi yöneticiliğiyle",
+        "C": "Drucker'ın etkin yöneticilik için tanımladığı zihin alışkanlıklarıyla",
+        "D": "Likert'in inisiyatif tanımayan istismarcı-otokratik Sistem 1 modeliyle",
+        "E": "Geleneksel İK yaklaşımının yalnızca bordro ve özlük kaydı tutma rolüyle"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Peter Drucker'a göre etkin yöneticiler zamanlarını sistematik kullanır, sonuç odaklı hedefler koyar, yüksek performans getirecek birkaç kritik öncelik üzerinde yoğunlaşır ve etkili kararın olgular üzerinde kolay uzlaşmadan değil birbiriyle çelişen düşüncelere dayanan bir yargıdan doğduğunu bilir. Taylor'un Bilimsel Yönetimi ve McGregor'un X teorisi ise katılımcı tartışma ve stratejik önceliklendirmeden çok sıkı denetim ve standart görev tanımına odaklanır.",
+      "ilgili_kavramlar": ["Peter Drucker", "Etkin Yöneticilik", "Karar Alma Süreci"]
+    },
+    {
+      "id": "eb-t1-s10",
+      "kazanim": "Yönetim süreçlerinden koordinasyon ve iletişim engellerini okul yönetimi bağlamında analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda düzenlenen TÜBİTAK bilim fuarı hazırlıkları sırasında Fen Bilimleri, Matematik ve Görsel Sanatlar zümreleri aynı projede birlikte çalışırken görev dağılımında aksaklıklar yaşanmıştır. Okul müdürü, farklı branş öğretmenlerinin ve rehberlik servisinin proje ekseninde doğrudan birbirleriyle eşgüdüm içinde çalışmasını sağlamış; ancak bazı öğretmenlerin kullandıkları teknik kavramların diğer zümrelerce farklı algılandığını tespit ederek ortak bir terminoloji kılavuzu oluşturmuştur.\n\nMüdürün bilim fuarı projesinde giderdiği bu iletişim engeli aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Fiziksel iletişim engeli",
+        "B": "Anlam (semantik) engeli",
+        "C": "Sınırlama (bilgi gizleme) engeli",
+        "D": "Korunma (önceden verilen söz) engeli",
+        "E": "Hiyerarşik (ast-üst ilişkisi) engel"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Yönetim süreçlerinden iletişimde kullanılan kavram ve sembollerin alıcı ve verici tarafından farklı yorumlanması 'anlam (semantik) engeli' olarak adlandırılır; ortak terminoloji kılavuzu oluşturulması doğrudan bu engeli gidermeye yöneliktir. Fiziksel engel gürültü ve uzaklıktan, sınırlama engeli bilginin bilinçli olarak gizlenmesinden, hiyerarşik engel ise ast-üst ilişkileri ve denetim alanının yapısından kaynaklanır.",
+      "ilgili_kavramlar": ["Yönetim Süreçleri", "İletişim Engelleri", "Anlam (Semantik) Engeli", "Çapraz Eşgüdümleme"]
+    }
+  ]
+}

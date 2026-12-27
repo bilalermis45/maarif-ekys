@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-3071",
+  "modul_adi": "3071 Sayılı Dilekçe Hakkı Kanunu",
+  "test_no": 8,
+  "test_adi": "3071 Okul Müdürlüklerine Verilen Veli/Öğretmen Dilekçelerinde Kayıt, Havale, 30 Gün Takibi ve Yetkisiz Makama Sevk Senaryoları",
+  "sorular": [
+    {
+      "id": "mev-3071-t8-s01",
+      "kazanim": "Yetkili idari makama verilen dilekçeye cevap verme üst süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 7. maddesine göre, bir velinin okul müdürlüğüne verdiği dilekçenin sonucu veya yapılmakta olan işlemin safahatı hakkında dilekçe sahibine en geç kaç gün içinde gerekçeli cevap verilmelidir?",
+      "siklar": {
+        "A": "On beş iş günü içinde cevap verilir.",
+        "B": "Otuz gün içinde cevap verilir.",
+        "C": "Kırk beş takvim günü içinde cevap verilir.",
+        "D": "Altmış takvim günü içinde cevap verilir.",
+        "E": "Yirmi iş günü içinde cevap verilir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "3071 sayılı Kanun'un 7. maddesine göre Türk vatandaşlarının ve Türkiye'de ikamet eden yabancıların kendileri ve kamu ile ilgili dilek ve şikâyetleri konusunda yetkili makamlara yaptıkları başvuruların sonucu veya yapılmakta olan işlemin safahatı hakkında dilekçe sahiplerine en geç otuz gün içinde gerekçeli olarak cevap verilir. En güçlü çeldirici olan A şıkkındaki on beş iş günü, 4982 sayılı Bilgi Edinme Hakkı Kanunu'ndaki cevap süresidir.",
+      "ilgili_kavramlar": [
+        "3071 Madde 7",
+        "30 Günlük Süre",
+        "Gerekçeli Cevap"
+      ]
+    },
+    {
+      "id": "mev-3071-t8-s02",
+      "kazanim": "Konusuyla ilgili olmayan bir makama verilen dilekçede idarenin görevini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 5. maddesine göre, bir dilekçe konusuyla ilgili olmayan bir idari makama verildiğinde bu makamın yapması gereken işlem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Dilekçeyi hiç kayda almadan başvuru sahibine elden iade etmek",
+        "B": "Dilekçeyi beklemeye alıp başvuru sahibinden yeni dilekçe istemek",
+        "C": "Dilekçeyi yalnızca arşive kaldırıp herhangi bir bildirim yapmamak",
+        "D": "Yetkili idari makama göndermek ve dilekçe sahibine bilgi vermek",
+        "E": "Dilekçeyi doğrudan TBMM Dilekçe Komisyonuna havale edip beklemek"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "3071 sayılı Kanun'un 5. maddesi uyarınca dilekçe, konusuyla ilgili olmayan bir idari makama verilmesi durumunda, bu makam tarafından yetkili idari makama gönderilir ve ayrıca dilekçe sahibine de bilgi verilir. İdare, makamda hata yapıldığı gerekçesiyle dilekçeyi reddedemez veya geri çeviremez. En güçlü çeldirici olan A şıkkı, vatandaşın dilekçe hakkını fiilen engelleyeceği için 5. maddenin açık hükmüne aykırıdır.",
+      "ilgili_kavramlar": [
+        "3071 Madde 5",
+        "Gönderilen Makamda Hata",
+        "Yetkili Makama Sevk"
+      ]
+    },
+    {
+      "id": "mev-3071-t8-s03",
+      "kazanim": "İşlem safahatının bildirilmesi hâlinde nihai sonucun akıbetini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 7. maddesine göre, bir okul müdürlüğü 30 gün içinde dilekçeye ilişkin kesin sonuca ulaşamadığı için yalnızca yapılmakta olan işlemin safahatını bildirmişse, işlem tamamlandığında aşağıdakilerden hangisi yapılmalıdır?",
+      "siklar": {
+        "A": "Alınan nihai sonuç dilekçe sahibine ayrıca bildirilir.",
+        "B": "Safahat bildirildiği için ikinci bir yazılı bildirime gerek kalmaz.",
+        "C": "Dilekçe sahibinin yeni bir dilekçe ile sonucu tekrar sorması beklenir.",
+        "D": "Sonuç yalnızca okulun resmî duyuru panosunda on gün süreyle ilan edilir.",
+        "E": "Nihai karar sadece ilçe millî eğitim müdürlüğünün arşivinde saklanır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "3071 sayılı Kanun'un 7. maddesinin ikinci cümlesine göre, 30 gün içinde yapılmakta olan işlemin safahatının duyurulması hâlinde alınan nihai sonuç dilekçe sahibine ayrıca bildirilir. Bu hüküm, idarenin yalnızca ara bilgilendirme yaparak cevap yükümlülüğünden kurtulmasını önler. En güçlü çeldirici olan B şıkkı, safahat bildirimini nihai cevap yerine koyduğu için Kanun'un açık emrine aykırıdır.",
+      "ilgili_kavramlar": [
+        "3071 Madde 7",
+        "İşlem Safahatı",
+        "Nihai Sonucun Bildirilmesi"
+      ]
+    },
+    {
+      "id": "mev-3071-t8-s04",
+      "kazanim": "Okul müdürlüğüne verilen bir öğretmen dilekçesinde bulunması gereken zorunlu unsurları çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 4. maddesine göre, bir öğretmenin okul müdürlüğüne verdiği dilekçenin işleme alınabilmesi için aşağıdakilerden hangilerinin dilekçede bulunması zorunludur?\n\nI. Dilekçe sahibinin adı ve soyadı\nII. Dilekçe sahibinin imzası\nIII. Dilekçe sahibinin iş veya ikametgâh adresi",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "3071 sayılı Kanun'un 4. maddesine göre TBMM'ye veya yetkili makamlara verilen veya gönderilen dilekçelerde dilekçe sahibinin adı-soyadı (I), imzası (II) ile iş veya ikametgâh adresinin (III) bulunması zorunludur. Bu şartlardan herhangi birini taşımayan dilekçeler 6. madde uyarınca incelenemez. En güçlü çeldirici olan B şıkkı, adres unsurunu dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "3071 Madde 4",
+        "Zorunlu Şekil Şartları",
+        "İkametgâh veya İş Adresi"
+      ]
+    },
+    {
+      "id": "mev-3071-t8-s05",
+      "kazanim": "Okul yönetimlerinin dilekçe cevaplandırma sürecindeki usul kurallarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre okul müdürlüklerinin kendilerine verilen dilekçeleri cevaplandırma süreciyle ilgili aşağıdakilerden hangileri doğrudur?\n\nI. Cevaplar dilekçe sahibine en geç 30 gün içinde verilir.\nII. Verilen cevabın gerekçeli olması zorunludur.\nIII. Dilekçe okul müdürlüğünün görev alanına girmiyorsa yetkili makama sevk edilir ve sahibine bilgi verilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "3071 sayılı Kanun'un 7. maddesi gereğince yetkili makama yapılan başvurular en geç 30 gün içinde (I) ve gerekçeli olarak (II) cevaplandırılır. Ayrıca 5. madde gereğince dilekçe konusuyla ilgili olmayan bir idari makama verilmişse yetkili idari makama gönderilir ve dilekçe sahibine bilgi verilir (III). Dolayısıyla üç öncül de doğrudur; B şıkkı 5. maddedeki sevk yükümlülüğünü dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "3071 Madde 5",
+        "3071 Madde 7",
+        "Okul Yönetimi Sorumluluğu"
+      ]
+    },
+    {
+      "id": "mev-3071-t8-s06",
+      "kazanim": "Veli dilekçelerinin kayıt ve havale sürecinde okul müdürünün yapmaması gereken işlemleri ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre, şekil şartlarını eksiksiz taşıyan bir veli dilekçesini teslim alan okul müdürlüğü açısından aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Konusu ilçe millî eğitim müdürlüğünün yetkisinde ise dilekçeyi yetkili makama göndermelidir.",
+        "B": "Konusu okulun yetki alanı dışında ise dilekçeyi kayda almadan doğrudan reddedebilir.",
+        "C": "Dilekçeyi yetkili makama sevk ettiğinde bu durumu ayrıca veliye bildirmelidir.",
+        "D": "Kendi yetki alanındaki bir konuda en geç 30 gün içinde gerekçeli yazılı cevap vermelidir.",
+        "E": "30 gün içinde işlem sonuçlanmamışsa işlemin safahatını bildirip sonucu ayrıca iletmelidir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "3071 sayılı Kanun'un 5. maddesine göre dilekçenin konusuyla ilgili olmayan bir idari makama verilmesi hâlinde dilekçe reddedilmez veya iade edilmez; yetkili idari makama gönderilir ve dilekçe sahibine bilgi verilir. Bu nedenle okul müdürlüğünün yetki alanı dışında olduğu gerekçesiyle dilekçeyi kayda almadan reddetmesi Kanun'a aykırıdır. En güçlü çeldirici olan E şıkkı 7. maddedeki safahat ve nihai sonuç bildirimi kuralına tamamen uygundur.",
+      "ilgili_kavramlar": [
+        "3071 Madde 5",
+        "Makamda Hata",
+        "Dilekçeyi Reddetme Yasağı"
+      ]
+    },
+    {
+      "id": "mev-3071-t8-s07",
+      "kazanim": "Okul müdürlüğüne verilen dilekçelerde iş adresi ile ikametgâh adresi alternatifini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 4. ve 6. maddeleri dikkate alındığında, bir okul müdürlüğüne sunulan aşağıdaki dilekçelerden hangileri şekil şartları yönünden **incelenemez**?\n\nI. Adı-soyadı ve imzası bulunan ancak ne iş adresi ne de ikametgâh adresi yazılmış dilekçe\nII. Adı-soyadı, imzası ve yalnızca iş adresi yazılı olup ikametgâh adresi bulunmayan dilekçe\nIII. Adı-soyadı ve ikametgâh adresi yazılı olup ıslak veya geçerli imzası bulunmayan dilekçe",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "3071 sayılı Kanun'un 4. maddesi dilekçede adı-soyadı, imza ile 'iş veya ikametgâh adresi'nin bulunmasını aramaktadır. Dolayısıyla yalnızca iş adresinin yazılmış olması (II) Kanun'un aradığı adres şartını karşılar ve bu dilekçe incelenebilir. Buna karşılık hiç adres içermeyen (I) veya imzası bulunmayan (III) dilekçeler 6/c maddesi gereğince incelenemez. En güçlü çeldirici olan E şıkkı iş adresini yetersiz saydığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Madde 4",
+        "3071 Madde 6",
+        "İş veya İkametgâh Adresi"
+      ]
+    },
+    {
+      "id": "mev-3071-t8-s08",
+      "kazanim": "Yetkisiz makama verilen öğretmen dilekçesinde sevk ve bilgilendirme sürecini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede görev yapan bir öğretmen, il içi isteğe bağlı yer değiştirme puanının hesaplanmasında hata yapıldığı gerekçesiyle tüm şekil şartlarını taşıyan bir dilekçeyi okul müdürlüğüne vermiştir. Konunun karara bağlanması İl Millî Eğitim Müdürlüğünün yetki alanında olduğu hâlde okul müdürü dilekçeyi dosyasında bekletmiş ve 35 gün sonra öğretmene sözlü olarak 'Bizi ilgilendirmiyor' demiştir. 3071 sayılı Kanun'a göre okul müdürünün yapması gereken doğru işlem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Dilekçeyi yetkili İl Millî Eğitim Müdürlüğüne gönderip öğretmene bilgi vermeliydi.",
+        "B": "Dilekçeyi teslim aldığı gün kayda almadan öğretmene iade ederek süreci kapatmalıydı.",
+        "C": "Dilekçeyi 60 gün içinde doğrudan TBMM Dilekçe Komisyonuna sevk ederek beklemeliydi.",
+        "D": "Yetki alanı dışında olsa da puanı kendisi yeniden hesaplayıp öğretmene bildirmeliydi.",
+        "E": "Öğretmenden dilekçesini noter onaylı olarak tekrar düzenleyip il müdürlüğüne sunmasını istemeliydi."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "3071 sayılı Kanun'un 5. maddesine göre konusuyla ilgili olmayan bir idari makama verilen dilekçe, bu makam tarafından yetkili idari makama gönderilir ve ayrıca dilekçe sahibine de bilgi verilir. Okul müdürünün dilekçeyi 35 gün bekletip sözlü olarak reddetmesi hem 5. maddeye hem de 7. maddedeki yazılı/gerekçeli cevap ilkesine aykırıdır. En güçlü çeldirici olan B şıkkı iade usulünü önerdiği için Kanun'a aykırıdır.",
+      "ilgili_kavramlar": [
+        "3071 Madde 5",
+        "Makamda Hata",
+        "Okul Müdürü Sorumluluğu"
+      ]
+    },
+    {
+      "id": "mev-3071-t8-s09",
+      "kazanim": "30 günlük sürede işlemin safahatının bildirilmesi ve nihai sonucun takibini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul velisi, okul bahçesindeki drenaj ve su birikintisi sorununun giderilmesi talebiyle 1 Mart tarihinde okul müdürlüğüne usulüne uygun bir dilekçe vermiştir. Okul müdürlüğü teknik keşif ve ödenek yazışmalarını başlatmış ancak çalışma 28 Mart itibarıyla henüz tamamlanmamıştır. 3071 sayılı Kanun'un 7. maddesine göre okul müdürlüğünün izlemesi gereken en doğru yol aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Çalışma bitmediği için 30 günlük sürenin dolmasını bekleyip veliye hiçbir yazılı bildirim yapmamalıdır.",
+        "B": "Teknik keşif tamamlanıncaya kadar dilekçeyi reddetmeli, çalışma bitince veliden yeni dilekçe istemelidir.",
+        "C": "Yalnızca telefonla arayarak sözlü bilgi vermeli ve resmi yazışma yapmadan dosyayı arşivlemelidir.",
+        "D": "60 günlük yasal sürenin bitimine kadar bekleyip teknik inceleme bitince tek seferde bilgi vermelidir.",
+        "E": "30 gün dolmadan işlemin safahatını gerekçeli bildirip çalışma bitince sonucu ayrıca iletmelidir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "3071 sayılı Kanun'un 7. maddesine göre başvurunun sonucu veya yapılmakta olan işlemin safahatı hakkında dilekçe sahibine en geç 30 gün içinde gerekçeli olarak cevap verilir; işlem safahatının duyurulması hâlinde alınan sonuç ayrıca bildirilir. Somut olayda 28 Mart itibarıyla işlem sürmekte olduğundan okul müdürlüğü 30 gün dolmadan safahatı gerekçeli biçimde bildirmeli, çalışma tamamlandığında da nihai sonucu ayrıca iletmelidir. D şıkkındaki 60 gün TBMM içindir.",
+      "ilgili_kavramlar": [
+        "3071 Madde 7",
+        "Safahat Bildirimi",
+        "30 Gün Takibi"
+      ]
+    },
+    {
+      "id": "mev-3071-t8-s10",
+      "kazanim": "Okul müdürlüğüne verilen dilekçede gerekçeli cevap yükümlülüğünü senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda görevli bir öğretmen, nöbet gününün sağlık mazereti nedeniyle değiştirilmesi talebiyle okul müdürlüğüne usulüne uygun bir dilekçe vermiştir. Okul müdürü, 12 gün sonra öğretmene 'Talebiniz uygun görülmemiştir.' şeklinde tek cümlelik ve hiçbir neden belirtmeyen bir yazılı cevap vermiştir. 3071 sayılı Kanun'un 7. maddesi açısından bu cevap nasıl değerlendirilmelidir?",
+      "siklar": {
+        "A": "30 günlük süre içinde verildiği ve yazılı olduğu için Kanun'a tamamen uygundur.",
+        "B": "Öğretmen kamu personeli olduğundan 3071 sayılı Kanun kapsamında cevap alma hakkı yoktur.",
+        "C": "Süreye uyulmuş olsa da gerekçesiz olduğu için 7. maddeye aykırılık taşır.",
+        "D": "Nöbet düzenlemesi okul müdürünün takdirinde olduğundan gerekçe yazma zorunluluğu bulunmaz.",
+        "E": "Cevabın geçerli olabilmesi için mutlaka ilçe millî eğitim müdürünün de onay imzası gerekir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "3071 sayılı Kanun'un 7. maddesi, yetkili makamların dilekçe sahiplerine en geç 30 gün içinde 'gerekçeli olarak' cevap vermesini açıkça emretmektedir. Okul müdürü 12 günlük sürede yazılı cevap vererek süre şartına uymuş olsa da, talebin neden uygun görülmediğini açıklamayan tek cümlelik cevap gerekçeli cevap ilkesine aykırıdır. En güçlü çeldirici olan A şıkkı yalnızca süre ve yazılılık unsuruna bakıp gerekçe zorunluluğunu göz ardı ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Madde 7",
+        "Gerekçeli Cevap Zorunluluğu",
+        "İdari İşlemde Gerekçe"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4688",
+  "modul_adi": "4688 Sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+  "test_no": 12,
+  "test_adi": "4688 Sayılı Kanun — Test 12 (Sendikaların Denetimi, Faaliyetinin Durdurulması, Kapatma ve Okul İçi Sendikal Uygulamalar)",
+  "sorular": [
+    {
+      "id": "mev-4688-t12-s01",
+      "kazanim": "Cumhuriyetin niteliklerine ve demokratik esaslara aykırı faaliyetlerde bulunan sendikanın kapatılma usulünü bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 37'nci maddesine göre Anayasa'da belirtilen Cumhuriyetin niteliklerine ve demokratik esaslara aykırı faaliyetlerde bulunan sendika ve konfederasyonlar kimin istemi ve hangi mahkemenin kararıyla kapatılır?",
+      "siklar": {
+        "A": "İçişleri Bakanının istemi üzerine idare mahkemesi kararıyla kapatılır",
+        "B": "Valinin istemi üzerine ağır ceza mahkemesi kararıyla kapatılır",
+        "C": "Cumhuriyet Başsavcısının istemi üzerine iş mahkemesi kararıyla kapatılır",
+        "D": "Çalışma Bakanının istemi üzerine Danıştay kararıyla kapatılır",
+        "E": "Yargıtay Başsavcısının istemi üzerine Anayasa Mahkemesi kararıyla kapatılır"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'un 37'nci maddesine göre Anayasa'da belirtilen Cumhuriyetin niteliklerine ve demokratik esaslara aykırı faaliyetlerde bulunan sendika ve konfederasyonlar, merkezlerinin bulunduğu yer Cumhuriyet Başsavcısının istemi üzerine iş davalarına bakmakla görevli mahallî mahkeme (iş mahkemesi) kararı ile kapatılır. Anayasa Mahkemesi siyasi partilerin kapatılmasına bakar.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Sendika Kapatma",
+        "Cumhuriyet Başsavcısı",
+        "İş Mahkemesi"
+      ]
+    },
+    {
+      "id": "mev-4688-t12-s02",
+      "kazanim": "Faaliyeti durdurulan sendikanın mallarının idaresi için atanacak kayyım sayısını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 37'nci maddesine göre faaliyeti durdurulan sendika veya konfederasyonun mallarının idaresi, menfaatlerinin korunması ve yeniden genel kurul yapılması Türk Medeni Kanunu hükümleri gereğince tayin olunacak kaç kayyım tarafından sağlanır?",
+      "siklar": {
+        "A": "İki veya beş kayyım tarafından sağlanır",
+        "B": "Yalnızca beş kayyım tarafından sağlanır",
+        "C": "Üç veya beş kayyım tarafından sağlanır",
+        "D": "Bir veya üç kayyım tarafından sağlanır",
+        "E": "Dört veya altı kayyım tarafından sağlanır"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'un 37'nci maddesinin son fıkrasına göre faaliyeti durdurulan sendika veya konfederasyonun mallarının idaresi, menfaatlerinin korunması ve durdurma süresi sonunda yeniden faaliyete geçebilmesi için genel kurul yapılması, Medenî Kanun hükümleri gereğince tayin olunacak bir veya üç kayyım tarafından sağlanır. Üç veya beş kayyım gibi sayılar kanunda yer almaz.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Faaliyetin Durdurulması",
+        "Kayyım Atanması",
+        "Türk Medeni Kanunu"
+      ]
+    },
+    {
+      "id": "mev-4688-t12-s03",
+      "kazanim": "4688 sayılı Kanun'da hüküm bulunmayan hâllerde uygulanacak diğer kanunları bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 43'üncü maddesine göre bu Kanunda hüküm bulunmayan hâllerde sendika ve konfederasyonlar hakkında hangi kanunların hükümleri uygulanır?",
+      "siklar": {
+        "A": "Dernekler Kanunu ile Türk Medeni Kanunu hükümleri uygulanır",
+        "B": "Türk Ticaret Kanunu ile İş Kanunu hükümleri uygulanır",
+        "C": "Siyasi Partiler Kanunu ile Borçlar Kanunu hükümleri uygulanır",
+        "D": "Vakıflar Kanunu ile Kamu Mali Yönetimi Kanunu hükümleri uygulanır",
+        "E": "Kooperatifler Kanunu ile Devlet Memurları Kanunu hükümleri uygulanır"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'un 43'üncü maddesine göre bu Kanunda hüküm bulunmayan hâllerde sendika ve konfederasyonlar hakkında 5253 sayılı Dernekler Kanunu (mülga 2908 sayılı Kanun yerine) ile 4721 sayılı Türk Medeni Kanunu hükümleri uygulanır. Sendikalar ticari ortaklık veya siyasi parti olmadığından Türk Ticaret Kanunu veya Siyasi Partiler Kanunu genel tamamlayıcı kanun değildir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Madde 43",
+        "Dernekler Kanunu",
+        "Türk Medeni Kanunu"
+      ]
+    },
+    {
+      "id": "mev-4688-t12-s04",
+      "kazanim": "Fesih, infisah ve kapatma hâlinde sendika mal varlığının devri esaslarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 40'ıncı maddesine göre feshedilen veya kendiliğinden dağılan (infisah eden) bir sendikanın mal varlığına ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Para ve mal varlığı, tüzükte belirtilen aynı nitelikteki bir kuruluşa veya üyesi bulunduğu konfederasyona devredilir.\nII. Tüzükte devredilecek kuruluş gösterilmemişse veya devir imkânı yoksa mal varlığı Hazineye devredilir.\nIII. Feshedilen sendikanın para ve mal varlığı hiçbir suretle üyeleri arasında paylaştırılamaz.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'un 40'ıncı maddesine göre fesih, infisah ve kapatma hâllerinde sendika ve konfederasyonların mal varlığı tüzükte belirlenen aynı nitelikteki kuruluşa veya üst konfederasyona, bunun mümkün olmaması hâlinde Hazineye devredilir; para ve mal varlığı kesinlikle üyeleri arasında paylaştırılamaz. Dolayısıyla üç öncülün tümü doğrudur.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Fesih ve İnfisah",
+        "Mal Varlığının Devri",
+        "Hazineye Devir"
+      ]
+    },
+    {
+      "id": "mev-4688-t12-s05",
+      "kazanim": "Tüzük ve belgelerdeki kanuna aykırılık nedeniyle faaliyetin durdurulması sürecini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre kuruluş tüzük ve belgelerinde kanuna aykırılık tespit edilen sendika hakkında izlenecek yargısal sürece ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Valilik tespit edilen eksikliklerin giderilmesi için sendikaya süre verir.\nII. Verilen süre içinde eksiklikler giderilmezse iş mahkemesi kararıyla sendikanın faaliyeti durdurulabilir.\nIII. Faaliyetin durdurulması kararını doğrudan Çalışma ve Sosyal Güvenlik Bakanlığı tek taraflı olarak verir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'un 6 ve 37'nci maddeleri uyarınca tüzük veya belgelerde kanuna aykırılık tespit edildiğinde valilik eksikliklerin giderilmesi için süre verir; giderilmezse valiliğin veya Bakanlığın başvurusu üzerine iş mahkemesi faaliyetin durdurulmasına karar verebilir. Üçüncü öncül yanlıştır; çünkü idari makamlar (valilik veya Bakanlık) tek taraflı kararla sendika faaliyetini durduramaz, yargı kararı şarttır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Faaliyetin Durdurulması",
+        "Yargı Kararı Şartı",
+        "Tüzük Aykırılığı"
+      ]
+    },
+    {
+      "id": "mev-4688-t12-s06",
+      "kazanim": "Sendika üyeliğinden çekilen veya çıkarılan kamu görevlisinin sendika mal varlığı üzerindeki durumunu ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre sendika denetimi, birleşmesi ve sona ermesi süreçlerine ilişkin aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Sendika ve konfederasyonların yıllık hesapları bağımsız denetim raporuna bağlanır",
+        "B": "Katılan sendikanın bütün hak, borç ve menfaatleri devralan sendikaya kendiliğinden geçer",
+        "C": "Sendikadan çekilen üye ödediği aidat oranında mal varlığından pay isteyebilir",
+        "D": "Birleşen sendikaların üyeleri ayrı bir işleme gerek kalmadan yeni sendikanın üyesi olurlar",
+        "E": "Kapatılan sendikanın mal varlığı hiçbir şekilde üyeleri arasında paylaştırılamaz"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun ve tamamlayıcı nitelikteki Türk Medeni Kanunu ilkeleri gereğince sendika üyeliğinden çekilen veya çıkarılan kamu görevlileri, daha önce ödedikleri aidatlar oranında sendika mal varlığı üzerinde hiçbir hak iddia edemezler. Bağımsız denetim, birleşmede hakların kendiliğinden geçişi ve kapatmada mal varlığının paylaştırılamaması ise kanunun açık hükümleridir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Mal Varlığı Hakkı",
+        "Sendika Birleşmesi",
+        "Bağımsız Denetim"
+      ]
+    },
+    {
+      "id": "mev-4688-t12-s07",
+      "kazanim": "4688 sayılı Kanun'un uygulanmasında sorunların giderilmesine yetkili makamları analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 41'inci maddesinde düzenlenen uygulamanın izlenmesi hükümlerine göre aşağıdakilerden hangileri Çalışma ve Sosyal Güvenlik Bakanlığının görev ve yetki alanındadır?\n\nI. Sendika ve konfederasyonların kuruluşu ve yetkili organlarının oluşumunda karşılaşılan sorunları gidermek\nII. Sendika ve konfederasyonların tüzel kişi olarak hak, yükümlülük ve faaliyetlerine ilişkin sorunları çözmek\nIII. Sendika şubelerinin olağan genel kurullarında doğrudan başkan adayı belirlemek",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'un 41'inci maddesine göre kamu görevlileri sendika ve konfederasyonlarının kuruluşu, yetkili organlarının oluşumu, çalışma usulleri ile tüzel kişi olarak hak, yükümlülük ve faaliyetlerinde karşılaşılacak sorunları gidermeye Çalışma ve Sosyal Güvenlik Bakanlığı yetkilidir. Üçüncü öncül sendikal özerkliğe aykırıdır; Bakanlık şube genel kurullarında aday belirleyemez.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Uygulamanın İzlenmesi",
+        "Çalışma ve Sosyal Güvenlik Bakanlığı",
+        "Sendikal Özerklik"
+      ]
+    },
+    {
+      "id": "mev-4688-t12-s08",
+      "kazanim": "Okul müdürünün öğretmenlerin sendika tercihine müdahalesi ve sendika panosu uygulamasını senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesinin müdürü, okula yeni atanan aday öğretmenlere kendi üyesi olduğu sendikanın üyelik formlarını dağıtmış ve bu sendikaya üye olmayanların ders programında ve nöbet günlerinde zorluk yaşayabileceğini ima etmiştir. Ayrıca diğer sendikaların duyurularını öğretmenler odasındaki panodan kaldırmıştır. 4688 sayılı Kanun çerçevesinde okul müdürünün bu tutumu hakkında en doğru değerlendirme hangisidir?",
+      "siklar": {
+        "A": "Okul müdürü kurum amiri olduğundan öğretmenlerin sendika tercihini yönlendirebilir",
+        "B": "Aday öğretmenler sendikaya üye olamadığından işlem hukuki sonuç doğurmaz",
+        "C": "Sadece yetkili sendikanın duyurularını asmak idarenin zorunlu bir görevidir",
+        "D": "Sendikal özgürlüğe ve eşit işlem ilkesine aykırı olup idari sorumluluk doğurur",
+        "E": "Okul müdürü sendika üyesi olamayacağı için yalnızca disiplin uyarısı alır"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'un 14 ve 18'inci maddeleri uyarınca sendika üyeliği tamamen serbesttir ve kamu görevlileri sendikal tercih veya faaliyetlerinden dolayı farklı bir işleme tabi tutulamazlar. Okul müdürleri de 4688 m.15 kapsamındaki yasaklı unvanlar arasında olmadığından sendikaya üye olabilir (E yanlış), aday öğretmenler de sendikaya üye olabilir (B yanlış); ancak amirin baskı yapması ve ayrımcılık uygulaması hukuka açıkça aykırıdır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Sendikal Özgürlük",
+        "Ayrımcılık Yasağı",
+        "Okul Yönetimi"
+      ]
+    },
+    {
+      "id": "mev-4688-t12-s09",
+      "kazanim": "Okulda ders saatleri içinde izinsiz sendikal propaganda ve üyelik çalışması yapılmasını vaka üzerinde çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulda görevli olmayan bir sendika şube temsilcisi, okul müdürlüğüne bilgi vermeden ve izin almadan ders saatleri içinde sınıflara girerek öğretmenlerle sendika üyeliği konusunda görüşmek istemiştir. Okul müdürü bu durumu engellemiş ve görüşmenin ders saatleri dışında öğretmenler odasında yapılabileceğini bildirmiştir. 4688 sayılı Kanun'un 18'inci maddesi ışığında okul müdürünün yaklaşımı nasıl değerlendirilir?",
+      "siklar": {
+        "A": "Sendika yöneticileri her zaman ders saatinde sınıflara girebileceğinden hatalıdır",
+        "B": "Okul içine hiçbir sendika temsilcisi mesai sonrası dahi kabul edilemeyeceğinden eksiktir",
+        "C": "İlçe millî eğitim müdürünün yazılı izni olmadan öğretmenler odasına da alınmamalıdır",
+        "D": "Yalnızca okulda yetkili olan sendikanın temsilcisi ders saatinde sınıfa girebilir",
+        "E": "Eğitim-öğretimi aksatmadan ve iş saatleri dışına yönlendirdiği için hukuka uygundur"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'un 18'inci maddesine göre kamu görevlilerinin sendikal faaliyetlere katılma güvencesi 'iş saatleri dışında veya işverenin izni ile iş saatleri içinde' geçerlidir. Ders saatinde sınıfa girerek eğitim-öğretim hizmetini aksatmak sendikal güvence kapsamında değildir. Okul müdürünün kamu hizmetini koruyarak görüşmeyi ders dışı zamana ve öğretmenler odasına yönlendirmesi kanuna tam uygundur.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "İş Saatleri Dışında Faaliyet",
+        "Eğitim Hizmetinin Sürekliliği",
+        "Okul Müdürü Yetkisi"
+      ]
+    },
+    {
+      "id": "mev-4688-t12-s10",
+      "kazanim": "Sendika üyeliğinden çekilen öğretmenin başka bir sendikaya geçiş zamanını okul idaresi senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda görev yapan sosyal bilgiler öğretmeni Hakan Bey, üyesi olduğu K Sendikasından çekilme bildirimini 10 Mart tarihinde okul müdürlüğüne teslim etmiştir. Hakan Bey, 20 Mart tarihinde L Sendikasına üyelik başvuru formunu imzalayarak vermiştir. 4688 sayılı Kanun'un 16'ncı maddesine göre Hakan Bey'in L Sendikasına üyeliği ne zaman kazanılır?",
+      "siklar": {
+        "A": "20 Mart tarihinde formun imzalandığı anda hemen kazanılır",
+        "B": "K Sendikasından çekilmenin geçerli olduğu otuz günlük sürenin bitiminde kazanılır",
+        "C": "15 Mayıs üye sayısı tespit toplantısından sonraki ilk iş gününde kazanılır",
+        "D": "Aynı ay içinde ikinci sendikaya başvurduğu için yeni üyeliği tamamen geçersiz sayılır",
+        "E": "K Sendikasının genel merkez yönetim kurulu çekilmeyi onayladığı gün kazanılır"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'un 16'ncı maddesine göre sendika üyeliğinden çekilme, kamu işverenine başvurma tarihinden başlayarak otuz gün sonra geçerli olur. Çekilen kamu görevlisinin bu otuz günlük süre içinde başka bir sendikaya üye olması hâlinde yeni sendikaya üyeliği, bu otuz günlük sürenin bitim tarihinde kazanılır. Dolayısıyla L Sendikası üyeliği geçersiz olmaz, 30 günlük sürenin sonunda yürürlüğe girer.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Üyelikten Çekilme",
+        "Otuz Günlük Geçiş Süresi",
+        "Yeni Sendika Üyeliği"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5018",
+  "modul_adi": "5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+  "test_no": 8,
+  "test_adi": "5018 Sayılı Kanun — Harcama Yetkilisi, Harcama Talimatı, Gerçekleştirme, Ön Ödeme ve Giderler (m.31–35)",
+  "sorular": [
+    {
+      "id": "mev-5018-t8-s01",
+      "kazanim": "Bütçeyle ödenek tahsis edilen harcama biriminde harcama yetkilisinin kim olduğunu ve yetki devrinin etkisini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 31'inci maddesine göre bütçeyle ödenek tahsis edilen her bir harcama biriminin en üst yöneticisi kimdir ve harcama yetkisinin devredilmesi hâlinde yetkiyi devredenin idarî sorumluluğu nasıl etkilenir?",
+      "siklar": {
+        "A": "Harcama yetkilisidir – Yetkiyi devredenin idarî sorumluluğunu ortadan kaldırmaz.",
+        "B": "Gerçekleştirme görevlisidir – Yetkiyi devredenin idarî sorumluluğunu tamamen sona erdirir.",
+        "C": "Muhasebe yetkilisidir – Yetkiyi devredenin sorumluluğunu yarı oranında azaltarak paylaşır.",
+        "D": "Harcama yetkilisidir – Yetkiyi devredenin idarî sorumluluğunu tamamen ortadan kaldırır.",
+        "E": "Üst yöneticidir – Yetkiyi devredenin malî ve hukuki sorumluluğu devralana geçerek biter."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'un 31'inci maddesine göre bütçeyle ödenek tahsis edilen her bir harcama biriminin en üst yöneticisi harcama yetkilisidir. Aynı maddede, genel yönetim kapsamındaki kamu idarelerinde harcama yetkisinin devredilmesine ilişkin usul ve esasların Hazine ve Maliye Bakanlığınca belirleneceği ve harcama yetkisinin devredilmesinin yetkiyi devredenin idarî sorumluluğunu ortadan kaldırmayacağı açıkça hükme bağlanmıştır. En güçlü çeldirici olan D şıkkı sorumluluğun tamamen kalktığını belirttiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Harcama Yetkilisi",
+        "Yetki Devri",
+        "İdarî Sorumluluk",
+        "Harcama Birimi"
+      ]
+    },
+    {
+      "id": "mev-5018-t8-s02",
+      "kazanim": "Ön ödemelerde mutemetin kanıtlayıcı belgeleri verme ve artan tutarı iade etme sürelerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 35'inci maddesine göre her mutemet, ön ödemelerden harcadığı tutara ilişkin kanıtlayıcı belgeleri, ilgili kanunlarında belirtilmemiş olması hâlinde avanslarda ve kredilerde en geç ne kadar süre içinde muhasebe yetkilisine vermek ve artan tutarı iade etmekle yükümlüdür?",
+      "siklar": {
+        "A": "Avanslarda on beş gün – Kredilerde bir ay içinde",
+        "B": "Avanslarda bir ay – Kredilerde iki ay içinde",
+        "C": "Avanslarda bir ay – Kredilerde üç ay içinde",
+        "D": "Avanslarda iki ay – Kredilerde altı ay içinde",
+        "E": "Avanslarda otuz iş günü – Kredilerde doksan iş günü içinde"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'un 35'inci maddesi uyarınca her mutemet ön ödemelerden harcadığı tutara ilişkin kanıtlayıcı belgeleri, ilgili kanunlarında belirtilmemiş olması hâlinde avanslarda bir ay, kredilerde üç ay içinde muhasebe yetkilisine vermek ve artan tutarı iade etmekle yükümlüdür. En güçlü çeldirici olan E şıkkı takvim ayı yerine iş günü hesabı getirerek Kanun'daki kesin süreyi hatalı biçimde uzatmaktadır.",
+      "ilgili_kavramlar": [
+        "Ön Ödeme",
+        "Avans Mahsup Süresi",
+        "Kredi Mahsup Süresi",
+        "Mutemet"
+      ]
+    },
+    {
+      "id": "mev-5018-t8-s03",
+      "kazanim": "Emanet hesaplarındaki tutarların bütçeye gelir kaydedilme süresini ve borç zamanaşımı süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 34'üncü maddesine göre malın alındığı veya hizmetin yapıldığı malî yılı izleyen kaçıncı yılın sonuna kadar talep edilmeyen emanet hesaplarındaki tutarlar bütçeye gelir kaydedilir ve gelir kaydedilen bu tutarlar sonradan ancak hangi yolla ödenebilir?",
+      "siklar": {
+        "A": "Üçüncü yılın sonuna kadar – Üst yöneticinin yazılı onayı üzerine ödenir.",
+        "B": "Beşinci yılın sonuna kadar – Mahkeme kararı üzerine ödenir.",
+        "C": "Onuncu yılın sonuna kadar – Hazine ve Maliye Bakanlığı izniyle ödenir.",
+        "D": "Beşinci yılın sonuna kadar – Harcama yetkilisinin yeni talimatıyla ödenir.",
+        "E": "İkinci yılın sonuna kadar – Sayıştay Dairesinin uygun görüşüyle ödenir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'un 34'üncü maddesine göre ödeme emri belgesine bağlandığı hâlde ödenemeyen tutarlar bütçeye gider yazılarak emanet hesaplarına alınır; ancak malın alındığı veya hizmetin yapıldığı malî yılı izleyen beşinci yılın sonuna kadar talep edilmeyen emanet hesaplarındaki tutarlar bütçeye gelir kaydedilir ve gelir kaydedilen tutarlar ancak mahkeme kararı üzerine ödenir. En güçlü çeldirici olan D şıkkı süreyi doğru verip ödeme şartını harcama yetkilisinin talimatına bağladığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Emanet Hesapları",
+        "Beşinci Yıl Sonu",
+        "Bütçeye Gelir Kaydı",
+        "Mahkeme Kararı"
+      ]
+    },
+    {
+      "id": "mev-5018-t8-s04",
+      "kazanim": "Kurul veya komite kararıyla yapılan harcamalarda sorumluluk ile harcama yetkisinin istisnai kullanımını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 31'inci maddesinde düzenlenen harcama yetkisi ve yetkilisiyle ilgili olarak:\nI. Kanunların veya Cumhurbaşkanlığı kararnamelerinin verdiği yetkiye istinaden yönetim kurulu, icra komitesi veya komisyon kararıyla yapılan harcamalarda harcama yetkisinden doğan sorumluluk kurul, komite veya komisyona ait olur.\nII. Harcama yetkilileri bütçede öngörülen ödenekleri kadar, ödenek gönderme belgesiyle kendisine ödenek verilen harcama yetkilileri ise tahsis edilen ödenek tutarında harcama yapabilir.\nIII. Harcama yetkililerinin belirlenmesi, yetkinin bir üst yönetim kademesinde birleştirilmesi ve devredilmesine ilişkin usul ve esaslar Sayıştay Başkanlığınca belirlenir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'un 31'inci maddesine göre yönetim kurulu, icra komitesi veya komisyon kararıyla yapılan harcamalarda sorumluluk ilgili kurul, komite veya komisyona aittir; ayrıca harcama yetkilileri bütçede öngörülen veya ödenek gönderme belgesiyle kendilerine tahsis edilen ödenek tutarında harcama yapabilirler. III. öncül yanlıştır; çünkü harcama yetkililerinin belirlenmesi, yetkinin birleştirilmesi ve devrine ilişkin usul ve esaslar Sayıştay Başkanlığınca değil, Hazine ve Maliye Bakanlığınca belirlenir.",
+      "ilgili_kavramlar": [
+        "Kurul ve Komite Sorumluluğu",
+        "Ödenek Gönderme Belgesi",
+        "Hazine ve Maliye Bakanlığı",
+        "Harcama Yetkisi"
+      ]
+    },
+    {
+      "id": "mev-5018-t8-s05",
+      "kazanim": "Giderin gerçekleştirilmesi aşamalarını, elektronik veri girişini ve belge düzenleme yetkisini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 33'üncü maddesinde düzenlenen giderin gerçekleştirilmesiyle ilgili olarak:\nI. Giderlerin gerçekleştirilmesi; harcama yetkililerince belirlenen görevli tarafından düzenlenen ödeme emri belgesinin harcama yetkilisince imzalanması ve tutarın hak sahibine ödenmesiyle tamamlanır.\nII. Elektronik ortamda oluşturulan ortak bir veri tabanından yararlanmak suretiyle yapılacak harcamalarda, veri giriş işlemleri gerçekleştirme görevi sayılır.\nIII. Giderin çeşidine göre aranacak gerçekleştirme belgelerinin şekil ve türleri merkezî yönetim kapsamındaki kamu idareleri için Hazine ve Maliye Bakanlığınca çıkarılacak yönetmelikle belirlenir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'un 33'üncü maddesine göre giderlerin gerçekleştirilmesi ödeme emri belgesinin harcama yetkilisince imzalanması ve tutarın hak sahibine ödenmesiyle tamamlanır; elektronik ortamda ortak veri tabanından yararlanılarak yapılan harcamalarda veri giriş işlemleri gerçekleştirme görevi sayılır ve merkezî yönetim kapsamındaki kamu idareleri için gerçekleştirme belgelerinin şekil ve türleri Hazine ve Maliye Bakanlığınca çıkarılacak yönetmelikle belirlenir. Üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "Giderin Gerçekleştirilmesi",
+        "Ödeme Emri Belgesi",
+        "Elektronik Veri Girişi",
+        "Gerçekleştirme Belgeleri"
+      ]
+    },
+    {
+      "id": "mev-5018-t8-s06",
+      "kazanim": "Ön ödeme şartlarını, avans üst sınırını ve yüklenicilere verilecek bütçe dışı avans sınırını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 35'inci maddesinde düzenlenen ön ödeme esaslarına göre:\nI. Harcama yetkilisinin uygun görmesi ve karşılığı ödeneğin saklı tutulması kaydıyla ivedi veya zorunlu giderler için avans vermek veya kredi açmak suretiyle ön ödeme yapılabilir.\nII. Verilecek avansın üst sınırları merkezî yönetim bütçe kanununda gösterilir.\nIII. Sözleşmesinde belirtilmek ve yüklenme tutarının yüzde otuzunu geçmemek üzere yüklenicilere teminat karşılığında bütçe dışı avans ödenebilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'un 35'inci maddesine göre harcama yetkilisinin uygun görmesi ve karşılığı ödeneğin saklı tutulması kaydıyla ivedi veya zorunlu giderler için avans veya kredi şeklinde ön ödeme yapılabilir; verilecek avansın üst sınırları merkezî yönetim bütçe kanununda gösterilir; ayrıca sözleşmesinde belirtilmek ve yüklenme tutarının yüzde otuzunu geçmemek üzere yüklenicilere teminat karşılığında bütçe dışı avans ödenebilir. En güçlü çeldirici olan B şıkkı yüklenici bütçe dışı avansındaki %30 ve teminat şartını gözden kaçırmaktadır.",
+      "ilgili_kavramlar": [
+        "Ön Ödeme",
+        "Bütçe Dışı Avans",
+        "Yüzde Otuz Sınırı",
+        "Avans Üst Sınırı"
+      ]
+    },
+    {
+      "id": "mev-5018-t8-s07",
+      "kazanim": "Harcama talimatı, kamu borçlarında zamanaşımı ve ödenemeyen giderlerin hukuki sonucunu analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 32 ve 34'üncü maddelerine göre:\nI. Harcama talimatlarında hizmet gerekçesi, yapılacak işin konusu ve tutarı, süresi, kullanılabilir ödeneği, gerçekleştirme usulü ile gerçekleştirmeyle görevli olanlara ilişkin bilgiler yer alır.\nII. İlgili olduğu malî yılın sonundan başlayarak beş yıl içinde alacaklıları tarafından geçerli bir mazerete dayanmaksızın yazılı talep edilmediğinden veya belgeleri verilmediğinden ödenemeyen borçlar zamanaşımına uğrayarak kamu idareleri lehine düşer.\nIII. Ödeme emri belgesine bağlandığı hâlde ödenemeyen tutarlar bütçeye gider yazılmadan doğrudan izleyen yılın bütçesine devredilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'un 32'nci maddesinde harcama talimatında bulunması zorunlu unsurlar (hizmet gerekçesi, işin konusu-tutarı, süresi, kullanılabilir ödenek, gerçekleştirme usulü ve görevliler) tek tek sayılmıştır. 34'üncü maddeye göre de ilgili malî yıl sonundan başlayarak beş yıl içinde haklı mazeretsiz yazılı talep edilmeyen veya belgesi verilmeyen borçlar zamanaşımına uğrayarak kamu idaresi lehine düşer. III. öncül yanlıştır; çünkü ödeme emri belgesine bağlandığı hâlde ödenemeyen tutarlar bütçeye gider yazılarak emanet hesaplarına alınır.",
+      "ilgili_kavramlar": [
+        "Harcama Talimatı",
+        "Beş Yıllık Zamanaşımı",
+        "Emanet Hesapları",
+        "Bütçeleştirilmiş Borçlar"
+      ]
+    },
+    {
+      "id": "mev-5018-t8-s08",
+      "kazanim": "Nakit mevcudunun yetersiz olması durumunda 34'üncü maddedeki ödeme önceliği sırasını vaka senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir kamu idaresinin nakit mevcudu, muhasebe kayıtlarına alınmış tüm ödemeleri aynı anda karşılamaya yetmemektedir. Bekleyen ödemeler arasında (1) diğer kamu idarelerine ödenmesi gereken vergi ve prim kesintileri, (2) elektrik-su gibi tarifeye bağlı ödemeler, (3) kesinleşmiş mahkeme ilamına bağlı borçlar ve (4) ödenmemesi hâlinde gecikme cezası doğuracak borçlar bulunmaktadır. 5018 sayılı Kanun'un 34'üncü maddesine göre bu ödemelerde izlenmesi gereken doğru öncelik sırası hangisidir?",
+      "siklar": {
+        "A": "İlama bağlı borçlar – Vergi ve primler – Tarifeye bağlı ödemeler – Gecikme cezası doğuracaklar",
+        "B": "Tarifeye bağlı ödemeler – Gecikme cezası doğuracaklar – İlama bağlı borçlar – Vergi ve primler",
+        "C": "Gecikme cezası doğuracaklar – Vergi ve primler – İlama bağlı borçlar – Tarifeye bağlı ödemeler",
+        "D": "Vergi ve primler – Tarifeye bağlı ödemeler – İlama bağlı borçlar – Gecikme cezası doğuracaklar",
+        "E": "Vergi ve primler – İlama bağlı borçlar – Gecikme cezası doğuracaklar – Tarifeye bağlı ödemeler"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'un 34'üncü maddesine göre nakit mevcudunun tüm ödemeleri karşılayamaması hâlinde giderler muhasebe kayıtlarına alınma sırasına göre ödenir; ancak sırasıyla (1) kanunları gereğince diğer kamu idarelerine ödenmesi gereken vergi, resim, harç, prim, fon kesintisi, pay ve benzeri tutarlara, (2) tarifeye bağlı ödemelere, (3) ilama bağlı borçlara, (4) ödenmemesi hâlinde gecikme cezası veya faiz gibi ek yük getirecek borçlara ve (5) ödenmesi talep edilen emanet hesaplarındaki tutarlara öncelik verilir. En güçlü çeldirici olan E şıkkı ilama bağlı borçları tarifeye bağlı ödemelerin önüne koyduğu için sıralamayı bozmaktadır.",
+      "ilgili_kavramlar": [
+        "Nakit Yetersizliği",
+        "Ödeme Önceliği Sırası",
+        "Tarifeye Bağlı Ödemeler",
+        "İlama Bağlı Borçlar"
+      ]
+    },
+    {
+      "id": "mev-5018-t8-s09",
+      "kazanim": "Elektronik veri tabanında veri girişi yapan personelin gerçekleştirme görevlisi sorumluluğunu senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulda ek ders ücretlerinin hesaplanması ve ödenmesi süreci elektronik ortamda oluşturulan ortak bir veri tabanı (KBS) üzerinden yürütülmektedir. Veri girişini yapan okul müdür yardımcısı, bir öğretmenin fiilen girmediği ders saatlerini sisteme fazla girerek yersiz ödemeye yol açmış; savunmasında ise yalnızca bilgisayara veri girdiğini, fiziki belge imzalamadığı için gerçekleştirme görevlisi sayılamayacağını belirtmiştir. 5018 sayılı Kanun'un 33'üncü maddesine göre bu savunma nasıl değerlendirilir?",
+      "siklar": {
+        "A": "Geçerlidir; fiziki ödeme emri belgesini imzalamayan kişi gerçekleştirme görevlisi sayılmaz.",
+        "B": "Geçersizdir; elektronik ortamda ortak veri tabanına yapılan veri girişi gerçekleştirme görevidir.",
+        "C": "Geçerlidir; elektronik sistemlerde yapılan hatalardan yalnızca muhasebe yetkilisi sorumlu tutulur.",
+        "D": "Kısmen geçerlidir; veri girişi yapan personel yalnızca disiplin hukuku bakımından sorumlu olur.",
+        "E": "Geçerlidir; gerçekleştirme görevi yalnızca mal ve hizmet alımlarında olup personel giderinde aranmaz."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'un 33'üncü maddesinin dördüncü fıkrası uyarınca elektronik ortamda oluşturulan ortak bir veri tabanından yararlanmak suretiyle yapılacak harcamalarda, veri giriş işlemleri gerçekleştirme görevi sayılır. Dolayısıyla KBS gibi ortak sistemlere hatalı veri girerek fazla ödemeye yol açan görevli, fiziki belge imzalamasa dahi gerçekleştirme görevlisi sıfatıyla malî sorumluluk taşır. En güçlü çeldirici olan A şıkkı fiziki imza şartı aradığı için Kanun'un açık hükmüne aykırıdır.",
+      "ilgili_kavramlar": [
+        "Elektronik Veri Girişi",
+        "Gerçekleştirme Görevlisi",
+        "Ortak Veri Tabanı",
+        "Yersiz Ödeme"
+      ]
+    },
+    {
+      "id": "mev-5018-t8-s10",
+      "kazanim": "Ön ödeme (avans) verilen mutemetin kanıtlayıcı belgeleri teslim etme ve artan tutarı iade yükümlülüğünü senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, acil ve zorunlu bir bakım ihtiyacı için karşılığı ödeneği saklı tutarak görevlendirdiği bir memura avans verilmesini uygun görmüştür. Avans tutarının bir kısmını harcayan mutemet, avansın alındığı tarihten itibaren iki ay geçmesine rağmen harcamaya ilişkin kanıtlayıcı belgeleri muhasebe yetkilisine teslim etmemiş ve artan tutarı da okul kasasında bekletmiştir. 5018 sayılı Kanun'un 35'inci maddesine göre mutemetin bu işlemiyle ilgili doğru değerlendirme hangisidir?",
+      "siklar": {
+        "A": "Mevzuata uygundur; avanslarda belgelerin teslimi ve artan tutarın iadesi için üç aylık süre tanınır.",
+        "B": "Mevzuata uygundur; artan tutar yıl sonuna kadar okul kasasında başka acil işler için bekletilebilir.",
+        "C": "Mevzuata aykırıdır; avanslarda belgeler on beş gün içinde harcama yetkilisine teslim edilmelidir.",
+        "D": "Kısmen uygundur; kanıtlayıcı belgeler malî yılın bitimini izleyen mahsup dönemi sonuna kadar verilebilir.",
+        "E": "Aykırıdır; avanslarda bir ay içinde belgeler muhasebe yetkilisine verilir, artan iade edilir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'un 35'inci maddesine göre her mutemet ön ödemelerden harcadığı tutara ilişkin kanıtlayıcı belgeleri, ilgili kanunlarında belirtilmemiş olması hâlinde avanslarda bir ay, kredilerde üç ay içinde muhasebe yetkilisine vermek ve artan tutarı iade etmekle yükümlüdür. İki ay boyunca belgelerin verilmemesi ve artan tutarın iade edilmemesi açıkça mevzuata aykırıdır. En güçlü çeldirici olan A şıkkı krediler için öngörülen üç aylık süreyi avanslara uyguladığı için hatalıdır.",
+      "ilgili_kavramlar": [
+        "Ön Ödeme",
+        "Avans",
+        "Bir Ay Süre",
+        "Muhasebe Yetkilisi"
+      ]
+    }
+  ]
+}

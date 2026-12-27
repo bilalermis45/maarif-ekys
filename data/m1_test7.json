@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-1",
+  "modul_adi": "Temel Yaklaşım ve Öğrenci Profili",
+  "test_no": 7,
+  "test_adi": "Ontolojik, Epistemolojik, Zamansal Bütünlük ve Aksiyolojik Olgunluk Karşılaştırmaları",
+  "sorular": [
+    {
+      "id": "m1-t7-s01",
+      "kazanim": "Ontolojik bütünlük kapsamında sağlık kavramının bütüncül tanımını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'in 'Ontolojik Bütünlük: Ruh ve Beden Bütünlüğü' bölümüne göre 'sağlık' kavramı aşağıdakilerden hangisiyle tanımlanmaktadır?",
+      "siklar": {
+        "A": "Yalnızca fizyolojik hastalıkların ve bedensel engellerin bulunmaması durumu",
+        "B": "İnsanın bedenen, ruhen ve sosyal açıdan iyilik hâli içinde bulunması",
+        "C": "Sadece düzenli egzersiz yapma ve dengeli beslenme alışkanlığına sahip olma",
+        "D": "Bireyin sosyal çevresinden izole biçimde yalnızca içsel dengeye ulaşması",
+        "E": "Öğrencinin akademik stres yaşamadan sınavlarda yüksek başarı göstermesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 5. sayfasında sağlık; 'insanın bedenen, ruhen ve sosyal açıdan iyilik hâli' olarak tanımlanır ve kişinin hem kendisiyle hem de sosyal çevresiyle denge içinde olmasına bağlı olduğu vurgulanır. Sağlığı yalnızca fizyolojik hastalık yokluğuna veya beslenmeye indirgemek modelin ontolojik bütünlük anlayışıyla bağdaşmaz.",
+      "ilgili_kavramlar": ["Ontolojik Bütünlük", "Sağlık Tanımı", "Ruh ve Beden Bütünlüğü"]
+    },
+    {
+      "id": "m1-t7-s02",
+      "kazanim": "Ontolojik bütünlükte beden ve ruh kavramlarının kapsadığı yetileri ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde insanın ontolojik bütünlüğü açıklanırken 'ruh' kavramı aşağıdakilerden hangisini ifade edecek biçimde tanımlanmıştır?",
+      "siklar": {
+        "A": "Yalnızca insanın fizyolojik yapısını ve duyusal organlarının işleyişini",
+        "B": "Sadece estetik beğeni ve sanatsal üretim süreçlerindeki becerileri",
+        "C": "Benliği meydana getiren entelektüel, ahlaki ve duygusal yetilerin tümünü",
+        "D": "Yalnızca bireyin dini ve geleneksel ritüellere bağlılık düzeyini",
+        "E": "Toplumun tarihsel birikimi içinde oluşan hukuki ve idari kurallar bütününü"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'in 5. sayfasında bedenin insanın fizyolojik yapısını, ruhun ise kişinin benliğini meydana getiren entelektüel, ahlaki ve duygusal yetilerin tümünü ifade ettiği açıkça belirtilir. Ruh kavramının yalnızca duygusal veya inanç boyutuna indirgenmeyip entelektüel yetileri de kapsaması önemli bir ayrıntıdır.",
+      "ilgili_kavramlar": ["Ontolojik Bütünlük", "Ruh Kavramı", "Beden Kavramı"]
+    },
+    {
+      "id": "m1-t7-s03",
+      "kazanim": "Epistemolojik bütünlükte bilgelik kavramının tanımını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'in 'Epistemolojik Bütünlük' bölümünde 'bilgi ve erdemin bir araya gelmesiyle gerçekleşen olgunluk ile insanın öz varlığını tanımasıyla oluşan çok yönlü bakış açısı' şeklinde tanımlanan kavram aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Bilgelik",
+        "B": "Zamansal bütünlük",
+        "C": "Fiziksel yetkinlik",
+        "D": "Temel kabul",
+        "E": "İçerik çerçevesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'in 6. sayfasında bilgi ve erdemin bir araya gelmesiyle gerçekleşen olgunluk ile insanın öz varlığını tanımasıyla oluşan çok yönlü bakış açısının 'bilgelik' olarak tanımlandığı ve epistemolojik bütünlüğün diğer bir yönünü teşkil ettiği belirtilir. Zamansal bütünlük ise eğitimin geçmişten geleceğe uzanan tarihsel ve toplumsal boyutunu ifade eder.",
+      "ilgili_kavramlar": ["Bilgelik", "Epistemolojik Bütünlük", "Bilgi ve Erdem"]
+    },
+    {
+      "id": "m1-t7-s04",
+      "kazanim": "Ontolojik bütünlükte beden sağlığı ve ruh sağlığı ile ilişkilendirilen faktörleri ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'in 'Ontolojik Bütünlük: Ruh ve Beden Bütünlüğü' başlığında ruh sağlığı ile ilişkilendirilen iç dünyayı şekillendiren özellikler arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Sorumluluk duygusu, irade ve disiplin",
+        "B": "Ahlaki değerler, inanç ve vatanseverlik",
+        "C": "Merhamet, şefkat ve iyilikseverlik",
+        "D": "Sağlıklı beslenme, uyku ve egzersiz",
+        "E": "İç dünyayı şekillendiren seçicilik özelliği"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'in 5. sayfasında sağlıklı beslenme, uyku, egzersiz ve bağımlılıktan kaçınma 'beden sağlığı' faktörleri arasında sayılırken; sorumluluk duygusu, irade, disiplin, ahlaki değerler, inanç, vatanseverlik, merhamet, şefkat, iyilikseverlik ve seçicilik 'ruh sağlığı' ile ilişkilendirilmiştir. Özellikle 'seçicilik' özelliğinin ruh sağlığı bağlamında anılması dikkat edilmesi gereken bir ayrıntıdır.",
+      "ilgili_kavramlar": ["Beden Sağlığı", "Ruh Sağlığı", "Seçicilik", "Ontolojik Bütünlük"]
+    },
+    {
+      "id": "m1-t7-s05",
+      "kazanim": "Epistemolojik bütünlüğün geliştirdiği beceri-eğilim kümesi ile bilginin kullanım alanlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ortak Metin'deki 'Epistemolojik Bütünlük: Bilgi ve Bilgelik' açıklamasına göre aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Çok yönlü düşünme becerisinin geliştirilmesini amaçlar ve öğrencinin bilgiye nasıl erişip öğrendiğiyle ilgilidir.\nII. Meraklı olma, eleştirel düşünme, analitiklik, esneklik, iş birliği yapabilme ve problem çözme eğilim-becerilerini önemser.\nIII. Öğrencinin bilgiyi yalnızca akademik testlerde değil, günlük sorunlara çözüm bulma, ahlaki kararlar alma ve karmaşık durumları anlamlandırmada kullanabilmesini hedefler.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'in 5 ve 6. sayfalarında epistemolojik bütünlüğün çok yönlü düşünme becerisini amaçladığı; meraklı olma, eleştirel düşünme, analitiklik, esneklik, iş birliği yapabilme ve problem çözme gibi becerileri desteklediği; öğrencinin bilgiyi günlük sorunlara çözüm bulma, ahlaki kararlar alma ve karmaşık durumları anlamlandırma için kullanabilmesini hedeflediği açıkça yer alır. Üç öncül de metinle tam uyumludur.",
+      "ilgili_kavramlar": ["Epistemolojik Bütünlük", "Analitiklik", "Ahlaki Karar Alma"]
+    },
+    {
+      "id": "m1-t7-s06",
+      "kazanim": "Zamansal bütünlüğün bireysel ve toplumsal boyutlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ortak Metin'deki 'Zamansal Bütünlük: Geçmişten Geleceğe Eğitim' başlığına ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Öğrencinin yalnızca bireysel öğrenme geçmişiyle sınırlı bir gelişim izleme sürecini ifade eder.\nII. Toplumun sahip olduğu tarihsel tecrübeyi sürece dâhil etmek; milletçe sahip olunan ortak bilinç, kültür ve değerlerin kazandırılmasıyla mümkündür.\nIII. Öğrenci profili oluşturulurken akademik gelişimin yanı sıra birey ve toplum çerçevesinde başarı, deneyim ve öğrenme süreçleri dikkate alınmıştır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'in 6. sayfasında zamansal bütünlüğün öğrencinin bireysel geçmişiyle sınırlı olmayan bir kavram olduğu, toplumla ortak geçmişi ve tarihsel tecrübeyi eğitim sürecine dâhil ettiği; öğrenci profili oluşturulurken akademik gelişimin yanı sıra birey ve toplum çerçevesinde başarı, deneyim ve öğrenme süreçlerinin dikkate alındığı belirtilir. Bu nedenle I. öncül yanlıştır.",
+      "ilgili_kavramlar": ["Zamansal Bütünlük", "Tarihsel Tecrübe", "Ortak Bilinç"]
+    },
+    {
+      "id": "m1-t7-s07",
+      "kazanim": "Dört bütünlük/olgunluk boyutunun birlikte gözetilme işlevi ve öğrenci potansiyeli ilkesini çözümleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'in 1.3 bölümünde öğrenci profilinin dört temel boyutu (ontolojik, epistemolojik, zamansal bütünlük ve aksiyolojik olgunluk) ile öğrenci potansiyeline ilişkin aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Dört boyutun birlikte gözetilmesi, öğrencilerin nasıl geliştiklerinin anlaşılmasına yardımcı olur.",
+        "B": "Dört boyutun ele alınması, öğrencilerin topluma hangi yönlerden katkıda bulunduklarını anlamayı sağlar.",
+        "C": "Aksiyolojik olgunluk, Erdem-Değer-Eylem Çerçevesi'nin temelini oluşturan tamamlayıcı boyuttur.",
+        "D": "Her öğrencinin Türk Millî Eğitiminin amaçlarına ulaşabilecek potansiyeli bulunmaktadır.",
+        "E": "Çok yönlü gelişim hedefleri yalnızca akademik açıdan ileri düzeydeki öğrenciler için geçerlidir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'in 6. sayfasında her öğrencinin Türk Millî Eğitiminin amaçlarına ulaşabilecek potansiyele sahip olduğu, bu potansiyelin ortaya çıkarılmasında bütüncül eğitim anlayışının önemli katkılar sunduğu ve tüm öğrencilerin çok yönlü gelişiminin amaçlandığı açıkça belirtilir. Çok yönlü gelişimi belirli bir akademik grupla sınırlamak modelin temel felsefesine aykırıdır.",
+      "ilgili_kavramlar": ["Öğrenci Potansiyeli", "Aksiyolojik Olgunluk", "Çok Yönlü Gelişim"]
+    },
+    {
+      "id": "m1-t7-s08",
+      "kazanim": "Ontolojik bütünlükte kendi kendini yönetme ile akıl-vicdan birliğini okul senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede rehberlik birimi, öğrencilerin yoğun sınav ve sosyal çevre baskısı altında denge kaybı yaşadığını gözlemlemiştir. Bunun üzerine öğrencilerin dışsal denetime bağımlı olmadan kendi kendini yönetme becerisi kazanmaları, kararlarında akıl ve vicdanı birlikte harekete geçirerek hem iç dünyalarıyla hem de fiziki-sosyal çevreleriyle uyum kurmaları için çalışmalar düzenlemiştir. Bu yaklaşım Ortak Metin'deki hangi boyutun temel koşulunu doğrudan hayata geçirmektedir?",
+      "siklar": {
+        "A": "Ontolojik bütünlüğün korunması",
+        "B": "Zamansal bütünlüğün tarihsel boyutu",
+        "C": "Süreç detaylı program yapısı",
+        "D": "İçerik çerçevesinin sınırlandırılması",
+        "E": "Yalnızca mesleki yeterlik geliştirme"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'in 5. sayfasında insanın ontolojik bütünlüğünün korunmasında kişinin kendi kendini yönetme becerisine sahip olmasının temel koşul olduğu ve bunun da akıl ile vicdanın birlikte hareket etmesiyle mümkün olduğu ifade edilir. Zamansal bütünlük geçmişten geleceğe uzanan toplumsal-tarihsel tecrübeye odaklandığı için bu senaryoyu doğrudan karşılamaz.",
+      "ilgili_kavramlar": ["Ontolojik Bütünlük", "Akıl ve Vicdan", "Öz Yönetim"]
+    },
+    {
+      "id": "m1-t7-s09",
+      "kazanim": "Epistemolojik bütünlük ile Aksiyolojik olgunluğu sınıf içi uygulamada ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir sosyal bilgiler öğretmeni, su kaynaklarının adil paylaşımı konusunda öğrencilerin farklı veri kaynaklarını analitik biçimde incelemelerini, esnek ve eleştirel düşünerek iş birliği içinde karmaşık durumu anlamlandırmalarını ve elde ettikleri bilgiyi ahlaki bir karar üretmek üzere işe koşmalarını sağlamıştır. Öğretmenin bilgiyi erişimden bilgece kullanıma taşıyan bu yaklaşımı öncelikle hangi boyutla açıklanır?",
+      "siklar": {
+        "A": "Yalnızca fiziksel ve bedensel gelişim boyutuyla",
+        "B": "Epistemolojik bütünlük: Bilgi ve bilgelik boyutuyla",
+        "C": "Yalnızca program dışı okul içi sosyal etkinlik boyutuyla",
+        "D": "Sadece ders bilgi formlarının teknik uygulama boyutuyla",
+        "E": "Yalnızca norm referanslı akademik sıralama boyutuyla"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 5 ve 6. sayfalarında epistemolojik bütünlük; öğrencinin bilgiye erişim ve düşünme yollarıyla (eleştirel düşünme, analitiklik, esneklik, iş birliği) bilgiyi günlük sorunlara çözüm bulma, ahlaki kararlar alma ve karmaşık durumları anlamlandırmada kullanıp bilge birey olmasını kapsar. Bu senaryo salt kuramsal bilgiyi değil bilginin bilgece kullanımını doğrudan örneklemektedir.",
+      "ilgili_kavramlar": ["Epistemolojik Bütünlük", "Bilgelik", "Karmaşık Durumları Anlamlandırma"]
+    },
+    {
+      "id": "m1-t7-s10",
+      "kazanim": "Okul yönetiminde Ortak Metin'i başvuru metni olarak PDR, öğrenme ortamları ve mesleki gelişimde kullanma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yeni atanan bir okul müdürü; dönem başında öğretim materyallerinin seçiminde, ölçme-değerlendirme süreçlerinin yapılandırılmasında, okul PDR hizmetlerinin planlanmasında, öğrenme ortamlarının düzenlenmesinde ve öğretmenlerin mesleki gelişim çalışmalarında tüm kurulların aynı temel felsefede buluşması için ortak bir başvuru belgesi belirlemiştir. Müdürün bu altı alanın tamamı için esas alması gereken temel belge aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yalnızca ilgili dersin haftalık ders çizelgesi belgesi",
+        "B": "Sadece ilçe millî eğitim yıllık çalışma takvimi",
+        "C": "Yalnızca okul öğrenci ödül ve disiplin yönetmeliği",
+        "D": "TYMM Öğretim Programları Ortak Metni",
+        "E": "Sadece merkezi sınavlara hazırlık soru bankası kılavuzu"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'in 1.2 Genel Amaçlar bölümünde öğretim programlarının geliştirilmesi, ders kitapları ve materyallerin hazırlanması, ölçme-değerlendirme, PDR süreçlerinin planlanması ve yürütülmesi, öğrenme ortamlarının tasarlanması ve öğretmenlerin mesleki gelişim süreçlerinin desteklenmesinde 'Türkiye Yüzyılı Maarif Modeli Öğretim Programları Ortak Metni'nin başvuru metni olarak kullanılacağı açıkça belirtilir. Diğer belgeler bu altı pedagojik alanı bütüncül olarak yönlendiren üst çerçeve niteliği taşımaz.",
+      "ilgili_kavramlar": ["Ortak Metin", "Başvuru Metni", "PDR Süreçleri", "Mesleki Gelişim"]
+    }
+  ]
+}

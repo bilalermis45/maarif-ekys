@@ -1,0 +1,265 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-tarih",
+  "modul_adi": "Tarih (İslamiyet Öncesi, Türk-İslam ve Osmanlı)",
+  "test_no": 16,
+  "test_adi": "Tarih — Seri 6 (Türk Devletlerinde Hukuk, Ordu, Diplomasi ve Islahat Belgeleri)",
+  "sorular": [
+    {
+      "id": "gk-t16-s01",
+      "kazanim": "Türk-İslam devletlerinde adalet teşkilatı görevlilerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Büyük Selçuklu Devleti'nde şer'î mahkemelerin başında bulunan ve ülke genelindeki yargı işlerini en üst düzeyde yürüten görevli aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Örfî davalara bakan Emir-i Dad makamı",
+        "B": "Şer'î yargı başı Kadı'l-kudat makamı",
+        "C": "Askerî davalara bakan Kadıleşker makamı",
+        "D": "Devlet güvenliğini koruyan Hares Emiri",
+        "E": "Taşra güvenliğini sağlayan Subaşı görevi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Büyük Selçuklu Devleti'nde şer'î mahkemelerin başında bulunan en üst yargı görevlisi Kadı'l-kudat (Başkadı) olarak adlandırılmıştır. Emir-i Dad ise örfî mahkemelerin başında yer alıp toplum huzuru ve asayişine ilişkin örfî davalara bakmıştır. Kazasker (Kadıleşker) askerî yargıdan, Hares Emiri ise devlete ve sultana karşı işlenen suçlardan sorumludur.",
+      "ilgili_kavramlar": ["Kadı'l-kudat", "Şer'î Hukuk", "Emir-i Dad"]
+    },
+    {
+      "id": "gk-t16-s02",
+      "kazanim": "Osmanlı merkez teşkilatında hukuk ve yazışma görevlilerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Osmanlı Devleti'nde örfî hukukla ilgili padişah buyruklarını ferman biçiminde kaleme alıp üzerine padişah tuğrasını işleyerek resmiyet kazandıran Divan üyesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Mali kayıtları yürüten Defterdar",
+        "B": "Kadı ve müderris atayan Kazasker",
+        "C": "Dış yazışmaları yöneten Reisülküttab",
+        "D": "Fermanlara tuğra işleyen Nişancı",
+        "E": "Divana vekâlet eden Sadrazamlık"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Osmanlı Devleti'nde örfî konulardaki padişah buyrukları Nişancı tarafından ferman olarak kaleme alınır ve üzerine padişah tuğrası işlenerek resmiyet kazanırdı. Defterdar mali işlerden, Kazasker ise kadı ve müderrislerin atama ve yargı işlerinden sorumluydu. Reisülküttab ilerleyen dönemlerde dış yazışmaların başına geçmiştir.",
+      "ilgili_kavramlar": ["Nişancı", "Ferman", "Örfi Hukuk"]
+    },
+    {
+      "id": "gk-t16-s03",
+      "kazanim": "İslamiyet öncesi Türk ordu teşkilatına özgü kavramları bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "İslamiyet öncesi Türk devletlerinde savaş başlamadan önce düşmanın konumunu ve askerî gücünü öğrenmek amacıyla gönderilen keşif birliğine verilen ad aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öncü keşif birliği olan Yelme",
+        "B": "Savaşta dikilen taşlar Balbal",
+        "C": "Hükümdar danışma meclisi Toy",
+        "D": "Ordu komutanlığı unvanı Subaşı",
+        "E": "Yönetme yetkisi anlayışı Kut"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Eski Türk ordusunda savaş öncesinde düşmanın durumunu, geçiş yollarını ve askerî düzenini öğrenmek üzere gönderilen keşif birliklerine yelme adı verilmiştir. Subaşı ordunun genel komutanını, Toy ise devlet işlerinin görüşüldüğü meclisi ifade eder. Kut ise Gök Tanrı tarafından hükümdara verildiğine inanılan yönetme yetkisidir.",
+      "ilgili_kavramlar": ["Yelme", "Ordu-Millet", "Türk Ordu Teşkilatı"]
+    },
+    {
+      "id": "gk-t16-s04",
+      "kazanim": "Osmanlı'da 19. yüzyıl hukuk kodifikasyonlarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Osmanlı Devleti'nde 19. yüzyılda hukuk alanında yapılan düzenlemeler kapsamında 1876 yılında tamamlanan İslami temelli ilk medeni kanun derlemesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Fatih dönemi Kanunname-i Âli Osman",
+        "B": "Eğitim düzeni Maarif Nizamnamesi",
+        "C": "Kişi hakları Tanzimat Fermanı",
+        "D": "Yüksek yargı Divan-ı Ahkâm-ı Adliye",
+        "E": "Medeni hukuk derlemesi Mecelle"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Osmanlı Devleti'nde 19. yüzyılda sürdürülen hukuk düzenlemeleri içinde 1876'de yürürlüğe giren İslami temelli ilk medeni hukuk derlemesi Mecelle'dir. Kanunname-i Âli Osman Fatih Sultan Mehmet döneminde örfî hukukun bir araya getirildiği kanunnamedir. Divan-ı Ahkâm-ı Adliye ise Abdülaziz döneminde kurulan yüksek mahkemedir.",
+      "ilgili_kavramlar": ["Mecelle", "Osmanlı Hukuk Sistemi", "Medeni Hukuk"]
+    },
+    {
+      "id": "gk-t16-s05",
+      "kazanim": "Selçuklu yargı sistemindeki mahkeme türlerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türk-İslam devletleri ve Büyük Selçuklu mahkeme teşkilatıyla ilgili;\n\nI. Şer'î mahkemelerin başında Kadı'l-kudat görev yapmıştır.\nII. Örfî mahkemelerin başında bulunan Emir-i Dad, toplumun huzur ve asayişine yönelik davalara bakmıştır.\nIII. Divan-ı Mezalim, yalnızca askerî suçların yargılandığı yerel bir mahkeme niteliğindedir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Büyük Selçuklu yargı düzeninde şer'î mahkemelerin başında Kadı'l-kudat, örfî mahkemelerin başında ise Adalet Bakanlığı niteliğindeki Emir-i Dad bulunurdu. Divan-ı Mezalim ise yerel bir askerî mahkeme değil, hükümdar başkanlığında toplanan yüksek mahkemedir. Bu nedenle yalnızca birinci ve ikinci yargılar doğrudur.",
+      "ilgili_kavramlar": ["Divan-ı Mezalim", "Emir-i Dad", "Selçuklu Hukuku"]
+    },
+    {
+      "id": "gk-t16-s06",
+      "kazanim": "Osmanlı hukuk düzeninde şer'î ve örfî hukuk ilkelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Osmanlı Devleti'nde şer'î ve örfî hukuk uygulamalarına ilişkin;\n\nI. Şeyhülislam dinî konularda görüş bildirmekle birlikte yargılama yetkisine sahip değildi.\nII. İlk Osmanlı kadısı Karamanlı Dursun Fakih'tir.\nIII. Padişahın çıkardığı örfî kanunların İslam hukukuna aykırı olmasında bir sakınca görülmezdi.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Osmanlı Devleti'nde Şeyhülislam ilmiye sınıfının başı olup fetva makamıydı; doğrudan yargılama yetkisi yoktu ve ilk Osmanlı kadısı Karamanlı Dursun Fakih'tir. Örfî hukuk kuralları hazırlanırken İslamiyet'e ve şer'î hukuka aykırı olmamasına özellikle dikkat edilirdi. Dolayısıyla üçüncü yargı tarihsel gerçekle örtüşmez.",
+      "ilgili_kavramlar": ["Şeyhülislam", "Dursun Fakih", "Örfi Hukuk"]
+    },
+    {
+      "id": "gk-t16-s07",
+      "kazanim": "İslamiyet öncesi Türk ordusunun temel özelliklerini yorumlama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "İslamiyet öncesi Türk ordusunun yapısına ilişkin;\n\nI. Onlu ordu sistemi Asya Hun hükümdarı Mete Han tarafından oluşturulmuştur.\nII. Kural olarak ordu-millet anlayışı benimsenmiş olup ücretli askerlik yaygın **değildir**.\nIII. Türk ordusu çoğunlukla atlı birliklerden oluşmuş ve Hilal, Turan ile Sahte Ricat gibi taktikler uygulamıştır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Mete Han'ın kurduğu onlu ordu sistemi Türk kara kuvvetlerinin temelini oluşturmuş ve pek çok devleti etkilemiştir. Hazarlar, Peçenekler, Uzlar ve Kıpçaklar gibi istisnalar dışında ücretli askerlik yerine ordu-millet anlayışı egemendi. Atlı birliklere dayalı bu ordularda Hilal, Turan, Sahte Ricat ve Kurt Kapanı taktikleri başarıyla uygulanmıştır.",
+      "ilgili_kavramlar": ["Onlu Ordu Sistemi", "Ordu-Millet", "Turan Taktiği"]
+    },
+    {
+      "id": "gk-t16-s08",
+      "kazanim": "19. yüzyıl Osmanlı hukuk ve yargı reformlarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Osmanlı Devleti'nde 19. yüzyılda atılan hukuki adımlar hakkında;\n\nI. 1839 Tanzimat Fermanı ile herkesin temel hakları ilk kez güvence altına alınarak hukuk devleti anlayışı gelişti.\nII. 1856 Islahat Fermanı ile karma mahkemelerin kurulması kabul edildi.\nIII. Abdülaziz döneminde Yargıtay'ın temeli niteliğindeki Divan-ı Ahkâm-ı Adliye kuruldu.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1839 Tanzimat Fermanı can, mal ve namus güvenliği gibi temel hakları güvence altına alarak kanun üstünlüğünü güçlendirmiştir. 1856 Islahat Fermanı ile gayrimüslimleri de kapsayan karma mahkemeler kabul edilmiştir. Abdülaziz döneminde ise yüksek mahkeme niteliğinde Divan-ı Ahkâm-ı Adliye kurulmuştur.",
+      "ilgili_kavramlar": ["Tanzimat Fermanı", "Islahat Fermanı", "Divan-ı Ahkâm-ı Adliye"]
+    },
+    {
+      "id": "gk-t16-s09",
+      "kazanim": "Türk-İslam ordusunda Gulam ve İkta birliklerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "İlk Türk-İslam devletlerindeki Gulam-ı Saray askerleriyle ilgili;\n\nI. Gulam sistemini ilk uygulayan Türk-İslam devleti Karahanlılardır.\nII. Gulam-ı Saray askerleri hizmetleri karşılığında bistegani adı verilen maaş almıştır.\nIII. Gulam ordusu, denizlerde güçlü bir donanma oluşturmak amacıyla kurulmuştur.\n\nyargılarından hangileri **yanlıştır**?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Gulam sistemi ilk kez Karahanlılar tarafından uygulanmış, daha sonra Büyük Selçuklular, Harzemşahlar, Eyyübiler ve Memlükler tarafından sürdürülmüştür. Gulam-ı Saray askerleri bistegani denilen düzenli maaş alırdı. Ancak ilk Türk-İslam devletleri birer kara devleti olduğundan denizlerde askerî güç amaçlı bir Gulam yapılanması söz konusu değildir.",
+      "ilgili_kavramlar": ["Gulam Sistemi", "Bistegani", "Karahanlılar"]
+    },
+    {
+      "id": "gk-t16-s10",
+      "kazanim": "Tanzimat dönemi eğitim ve hukuk belgelerinin sonuçlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Tanzimat döneminde yayımlanan belgelerin eğitim düzenine etkilerine ilişkin;\n\nI. 1856 Islahat Fermanı azınlıklara cemaat olarak kendi okullarını açma ve geliştirme yetkisi tanıdı.\nII. 1869 Maarif-i Umumiye Nizamnamesi örgün eğitimi ilk, orta ve yükseköğretim olarak derecelendirdi.\nIII. Medreselerin tamamı 1869 Maarif-i Umumiye Nizamnamesi ile kapatıldı.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1856 Islahat Fermanı azınlık cemaatlerine okul açma hakkı getirmiş, 1869 Maarif-i Umumiye Nizamnamesi ise sıbyan, rüştiye, idadi, sultani ve Darülfünun kademelerini sistemli biçimde tanımlamıştır. Medreseler Tanzimat döneminde değil, 3 Mart 1924 tarihli Tevhid-i Tedrisat Kanunu ile kapatılmıştır.",
+      "ilgili_kavramlar": ["Maarif-i Umumiye Nizamnamesi", "Islahat Fermanı", "Tevhid-i Tedrisat"]
+    },
+    {
+      "id": "gk-t16-s11",
+      "kazanim": "Osmanlı anayasallaşma sürecindeki eğitim maddesini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesi müdürü, Tarih zümresinin hazırladığı 'Türk Eğitim ve Hukuk Tarihi' sergisinde 'İlköğretimin zorunlu olması ilk kez hangi belgeyle anayasaya girmiştir?' bilgi kartının boş bırakıldığını görür. Zümre başkanından bu kartı tarihsel olarak en doğru belge adıyla tamamlamasını ister. Kartta yer alması gereken belge aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Osmanlı ilk anayasası Kanun-i Esasi",
+        "B": "Kişi hakları belgesi Tanzimat Fermanı",
+        "C": "Azınlık hakları belgesi Islahat Fermanı",
+        "D": "Medeni hukuk derlemesi olan Mecelle",
+        "E": "Arazi düzenlemesi Arazi Kanunnamesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Osmanlı Devleti'nde ilköğretimin zorunlu olması ilk kez 1876 tarihli Kanun-i Esasi ile anayasal güvenceye kavuşmuştur. Tanzimat ve Islahat Fermanları birer anayasa olmayıp padişahın tek taraflı ilan ettiği ıslahat belgeleridir. Mecelle medeni hukuku, Arazi Kanunnamesi ise toprak mülkiyetini düzenlemiştir.",
+      "ilgili_kavramlar": ["Kanun-i Esasi", "Zorunlu İlköğretim", "Anayasallaşma"]
+    },
+    {
+      "id": "gk-t16-s12",
+      "kazanim": "Osmanlı'da örfî hukuk kodifikasyonunu bir senaryo içinde tanıma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir tarih öğretmeni dersinde şöyle bir kurgu sunar: 'Osmanlı'da Fatih döneminde bir devlet görevlisi, yönetim, maliye ve ceza alanlarında önceki padişahların koyduğu örfî kuralların tek bir çatı altında toplandığı yazılı belgeye başvurarak uygulamanın hukuka uygunluğunu denetlemiştir.' Öğretmenin söz ettiği bu temel belge aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İslami medeni kanun derlemesi Mecelle",
+        "B": "Eğitim sistemini kuran Maarif Nizamnamesi",
+        "C": "Azınlıklara hak veren Islahat Fermanı",
+        "D": "Halk haklarını sayan Tanzimat Fermanı",
+        "E": "Örfi hukuk belgesi Kanunname-i Âli Osman"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Fatih Sultan Mehmet döneminde hazırlanan Kanunname-i Âli Osman, Osmanlı örfî hukuk kurallarını bir araya getirip yazılı ve sistemli hâle getiren ilk kapsamlı kanunnamedir. Mecelle, Maarif-i Umumiye Nizamnamesi, Tanzimat ve Islahat Fermanları ise 19. yüzyılda hazırlanmış belgelerdir.",
+      "ilgili_kavramlar": ["Kanunname-i Âli Osman", "Fatih Dönemi", "Örfi Hukuk"]
+    },
+    {
+      "id": "gk-t16-s13",
+      "kazanim": "Türk-İslam ordusunda dengeleyici askeri birlikleri senaryoda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulun müze gezisinde rehber, öğrencilere şöyle bilgi verir: 'Büyük Selçuklu'da savaş esirleri ve küçük yaşta alınan çocuklar özel eğitim kurumlarında yetiştirilerek doğrudan sultana bağlı hâle getirilmiştir. Bu birlikler taşradaki ikta ordusuna karşı merkezî otoriteyi dengelemede önemli rol oynamıştır.' Rehberin tanıttığı askerî unsur aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Taşradaki ikta ordusu olan Sipahiler",
+        "B": "Saraydaki devşirme Gulam-ı Saray",
+        "C": "Savaşta katılan göçebe Türkmenler",
+        "D": "Bağlı beyliklerin Yardımcı Kuvvetleri",
+        "E": "Melik emrindeki Eyalet Askerleri"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Gulam-ı Saray askerleri, savaş esirleri ve küçük yaştaki çocukların Gulamhane adı verilen yerlerde İslam kültürüyle yetiştirilmesi sonucu oluşturulan saray ordusudur; hem hanedan otoritesini güçlendirir hem de ikta ordusuna karşı denge sağlardı. Sipahiler ise taşrada ikta sistemiyle yetiştirilen Türkmen birlikleridir.",
+      "ilgili_kavramlar": ["Gulam-ı Saray", "Gulamhane", "İkta Ordusu"]
+    },
+    {
+      "id": "gk-t16-s14",
+      "kazanim": "Osmanlı yargı kurumlarındaki modernleşmeyi senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okul kütüphanesinde 'Osmanlı'da Hukuk ve Yargı' panosu hazırlayan bir öğrenci, Abdülaziz döneminde kurulan yüksek mahkemeyi yanlışlıkla 'Divan-ı Mezalim' olarak yazar. Hatayı fark eden tarih öğretmeni, öğrenciden karttaki adı bugünkü Yargıtay'ın temeli olan yüksek mahkemeyle değiştirmesini ister. Öğrencinin yazması gereken kurum aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Şer'î mahkeme başkanı Kadı'l-kudat",
+        "B": "Ordu yargı mercii olan Kazaskerlik",
+        "C": "İlk hukuk okulu Mekteb-i Hukuk-ı Şahane",
+        "D": "Yüksek mahkeme Divan-ı Ahkâm-ı Adliye",
+        "E": "Örfî yargı makamı olan Emir-i Dad"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Abdülaziz döneminde kurulan Divan-ı Ahkâm-ı Adliye, Osmanlı Devleti'nde bugünkü Yargıtay'ın temelini oluşturan yüksek mahkemedir. Mekteb-i Hukuk-ı Şahane 1876'de hukukçu yetiştirmek amacıyla açılan fakültedir. Kadı'l-kudat ve Emir-i Dad ise Büyük Selçuklu dönemine ait yargı görevlileridir.",
+      "ilgili_kavramlar": ["Divan-ı Ahkâm-ı Adliye", "Abdülaziz Dönemi", "Yargıtay"]
+    },
+    {
+      "id": "gk-t16-s15",
+      "kazanim": "Osmanlı ıslahat belgelerinin hukuki dayanaklarını senaryoda analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir tarih kulübü etkinliğinde öğrenciler, 1857 yılında bir Ermeni cemaatinin kendi çocuklarının eğitimi için okul açma başvurusunu inceler. Kulüp danışman öğretmeni, bu başvurunun bir yıl önce ilan edilen resmî bir belgeye dayandırıldığını belirterek belgeyi öğrencilere sorar. Söz konusu cemaatin dayandığı belge aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "1839 tarihli Tanzimat Fermanı belgesi",
+        "B": "1876 tarihli Kanun-i Esasi anayasası",
+        "C": "1856 tarihli Islahat Fermanı belgesi",
+        "D": "1869 Maarif-i Umumiye Nizamnamesi",
+        "E": "1876 tarihli medeni kanun Mecelle"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1856 yılında ilan edilen Islahat Fermanı, azınlıklara cemaat olarak kendi okullarını açma ve geliştirme hakkını tanımıştır. Bu nedenle 1857 yılında yapılan bir cemaat okulu başvurusu doğrudan bir yıl önce yayımlanan Islahat Fermanı'na dayanmaktadır. Maarif-i Umumiye Nizamnamesi 1869'da, Kanun-i Esasi ise 1876'da yürürlüğe girmiştir.",
+      "ilgili_kavramlar": ["Islahat Fermanı", "Azınlık Okulları", "1856"]
+    }
+  ]
+}

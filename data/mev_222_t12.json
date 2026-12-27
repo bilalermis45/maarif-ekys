@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-222",
+  "modul_adi": "222 Sayılı İlköğretim ve Eğitim Kanunu",
+  "test_no": 12,
+  "test_adi": "222 Kayıt, Nakil, Devamsızlık, Muhtar/Mülki Amir Görevleri ve İdari Para Cezaları Vaka Karma",
+  "sorular": [
+    {
+      "id": "mev-222-t12-s01",
+      "kazanim": "222 sayılı Kanun m.46 uyarınca mecburi çağdaki çocukların çizelgesinin hazırlanma zamanı ve nüsha sayısını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 46'ncı maddesine göre her çocuk mecburi ilköğretim çağına girdiği öğretim yılı başında okula kayıt edilir; bu kapsamda muhtarlar okul müdürüyle iş birliği yaparak öğretim yılı başlamadan ne kadar süre önce ve kaç nüsha çizelge hazırlar?",
+      "siklar": {
+        "A": "Öğretim yılı başlamadan 30 gün önce, iki nüsha çizelge hazırlar.",
+        "B": "Öğretim yılı başlamadan 10 gün önce, dört nüsha çizelge hazırlar.",
+        "C": "Öğretim yılı başlamadan 20 gün önce, iki nüsha çizelge hazırlar.",
+        "D": "Öğretim yılı başlamadan 7 gün önce, üç nüsha çizelge hazırlar.",
+        "E": "Öğretim yılı başlamadan 15 gün önce, üç nüsha çizelge hazırlar."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 46'ncı maddesine göre muhtarlar, okul müdürüyle iş birliği yaparak köy ve mahallelerindeki her yıl mecburi ilköğretim çağına girecek çocukların künyelerini gösterir çizelgeleri öğretim yılı başlamadan 15 gün önce üç nüsha olarak hazırlarlar; birer nüshasını okul idarecilerine ve ilçe eğitim müdürlüğüne verir, diğer nüshasını yanlarında saklarlar. En güçlü çeldirici olan A şıkkı hem gün hem nüsha sayısını hatalı vermektedir.",
+      "ilgili_kavramlar": [
+        "Kayıt Çizelgesi",
+        "15 Gün Önce",
+        "Üç Nüsha",
+        "222 Madde 46"
+      ]
+    },
+    {
+      "id": "mev-222-t12-s02",
+      "kazanim": "222 sayılı Kanun m.56 uyarınca tebligata rağmen çocuğunu okula göndermeyen veliye verilecek günlük idari para cezasını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 56'ncı maddesine göre mülki amirin tebliğine rağmen çocuğunu okula göndermeyen veli veya vasiye, çocuğun okula devam etmediği her gün için ne kadar idari para cezası verilir?",
+      "siklar": {
+        "A": "Her gün için elli Türk lirası idari para cezası verilir.",
+        "B": "Her gün için yüz Türk lirası idari para cezası verilir.",
+        "C": "Her gün için on beş Türk lirası idari para cezası verilir.",
+        "D": "Her gün için beş yüz Türk lirası idari para cezası verilir.",
+        "E": "Her gün için yirmi beş Türk lirası idari para cezası verilir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 56'ncı maddesine göre muhtarlıkça veya mülki amirce yapılan tebliğe rağmen çocuğunu okula göndermeyen veli veya vasiye okul idaresince tespit edilen çocuğun okula devam etmediği beher gün için on beş Türk lirası idari para cezası verilir. En güçlü çeldirici olan D şıkkındaki beş yüz Türk lirası, bu para cezasına rağmen çocuğunu okula göndermeyen veya göndermeme sebeplerini okul idaresine bildirmeyenlere verilen cezadır.",
+      "ilgili_kavramlar": [
+        "İdari Para Cezası",
+        "Her Gün İçin 15 TL",
+        "Devamsızlık Yaptırımı",
+        "222 Madde 56"
+      ]
+    },
+    {
+      "id": "mev-222-t12-s03",
+      "kazanim": "222 sayılı Kanun m.56 uyarınca okul idaresi ve mülki amir sorularına cevap vermeyen veya gerçeğe aykırı beyanda bulunanlara verilecek cezayı bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 56'ncı maddesine göre okul idareleri ve mülki amirliklerce bu Kanun'a göre usulen sorulacak sorulara cevap vermekten kaçınanlar ile gerçeğe uymayan beyanda bulunanlara ne kadar idari para cezası verilir?",
+      "siklar": {
+        "A": "Yüz Türk lirası idari para cezası verilir.",
+        "B": "Beş yüz Türk lirası idari para cezası verilir.",
+        "C": "Dört yüz Türk lirası idari para cezası verilir.",
+        "D": "Bin Türk lirası idari para cezası verilir.",
+        "E": "On beş Türk lirası idari para cezası verilir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 56'ncı maddesinin son fıkrasına göre okul idareleri ve mülki amirliklerce bu Kanun'a göre usulen sorulacak sorulara cevap vermekten kaçınanlar ile gerçeğe uymayan beyanda bulunanlara yüz Türk lirası idari para cezası verilir. En güçlü çeldirici olan B şıkkındaki beş yüz Türk lirası, günlük para cezasına rağmen çocuğunu okula göndermemekte ısrar eden velilere uygulanan yaptırımdır.",
+      "ilgili_kavramlar": [
+        "Gerçeğe Aykırı Beyan",
+        "Yüz Türk Lirası",
+        "Mülki Amir Soruları",
+        "222 Madde 56"
+      ]
+    },
+    {
+      "id": "mev-222-t12-s04",
+      "kazanim": "222 sayılı Kanun m.52-55 uyarınca çocuğun okula devamını sağlama sorumluluğu ve devamsızlık bildirim zincirini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 52, 53 ve 55'inci maddelerine göre devamsızlık ve bildirim sürecine ilişkin:\nI. Her öğrenci velisi yahut vasisi veya aile başkanı, çocuğunun mecburi ilköğretim kurumuna düzenli devamını sağlamakla ve özrü yüzünden okula gidemeyen çocuğun durumunu en geç üç gün içinde okul idaresine bildirmekle yükümlüdür.\nII. Okula devam etmeyen öğrencilerin devamsızlık sebepleri okul idarelerince ve ilköğretim müfettişlerince araştırılarak devama engel olan maddi ve manevi sebeplerin giderilmesine çalışılır.\nIII. Okul idarelerince giderilemeyen devamsızlık hâlleri köylerde muhtara, diğer yerlerde mülki amirlere bildirilir; bu merciler en geç üç gün içinde çocuğun okula gönderilmesini veli veya vasiye tebliğ ederler.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 52'nci maddesi velinin özür bildirimini en geç üç gün içinde yapmasını; 53'üncü madde okul idareleri ve müfettişlerin devamsızlık sebeplerini araştırıp gidermesini; 55'inci madde ise giderilemeyen hâllerin köylerde muhtara, diğer yerlerde mülki amire bildirilmesini ve bu mercilerin en geç üç gün içinde veliye tebligat yapmasını düzenler. En güçlü çeldirici olan B şıkkı, 55'inci maddedeki muhtar ve mülki amir tebligat süresini göz ardı etmektedir.",
+      "ilgili_kavramlar": [
+        "Üç Gün İçinde Bildirim",
+        "Muhtar ve Mülki Amir",
+        "Devamsızlık Tebligatı",
+        "222 Madde 52–55"
+      ]
+    },
+    {
+      "id": "mev-222-t12-s05",
+      "kazanim": "222 sayılı Kanun m.59 uyarınca mecburi çağdaki çocukların çalıştırılması yasağı ve idari para cezası sınırlarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 59'uncu maddesine göre ilköğretim çağındaki çocukların çalıştırılmasıyla ilgili olarak:\nI. İlköğretim çağında olup da mecburi ilköğretim kurumlarına devam etmeyenler, hiçbir resmî ve özel işyerinde veya her ne surette olursa olsun çalışmayı gerektiren başka yerlerde ücretli veya ücretsiz çalıştırılamazlar.\nII. İlköğretim kurumlarına devam ettiklerini belgeleyenler ise çocukların çalıştırılmasını düzenleyen kanun hükümleri uygulanmak şartıyla ancak ders zamanları dışında bu gibi yerlerde çalıştırılabilirler.\nIII. İlköğretim çağında olup okula devam etmeyen çocukları çalıştıranlara dört yüz Türk lirasından bin Türk lirasına kadar idari para cezası verilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 59'uncu maddesi her üç hükmü de açıkça içermektedir: Okula devam etmeyen mecburi çağdaki çocuklar ücretli veya ücretsiz hiçbir işyerinde çalıştırılamaz; devam ettiğini belgeleyenler ilgili kanun hükümlerine uymak şartıyla yalnızca ders zamanları dışında çalıştırılabilir; bu yasağa aykırı davrananlara ise dört yüz Türk lirasından bin Türk lirasına kadar idari para cezası verilir. En güçlü çeldirici olan C şıkkı, 59'uncu maddedeki 400-1000 TL para cezası aralığını dışarıda bırakmaktadır.",
+      "ilgili_kavramlar": [
+        "Çocuk Çalıştırma Yasağı",
+        "Ders Zamanları Dışında",
+        "400-1000 TL Para Cezası",
+        "222 Madde 59"
+      ]
+    },
+    {
+      "id": "mev-222-t12-s06",
+      "kazanim": "222 sayılı Kanun m.51 ve m.57 uyarınca okul değiştirmede nakil ve idari para cezalarını vermeye yetkili mercii analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 51, 56 ve 57'nci maddelerine göre:\nI. Bir öğretim yılı içinde ikametgâhını değiştiren aileler, yeni yerleştikleri bölgedeki okul idaresine başvurarak çocuklarının naklini yaptırmakla yükümlüdürler.\nII. Bu Kanun'da yazılı olan idari para cezaları mahallî mülki amir tarafından verilir.\nIII. 222 sayılı Kanun kapsamında kesilen idari para cezaları okul müdürünün onayından geçmedikçe yürürlüğe girmez.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun nakil ve kayıt hükümlerine göre ikametgâh değiştiren veliler çocuğun naklini yeni okuluna yaptırmakla yükümlüdür; 57'nci maddeye göre de bu Kanun'da yazılı idari para cezaları mahallî mülki amir (vali veya kaymakam) tarafından verilir. III. öncül yanlıştır; çünkü idari para cezalarının yürürlüğe girmesi için okul müdürünün onayı aranmaz, okul idaresi yalnızca tespiti ve bildirimi yapar.",
+      "ilgili_kavramlar": [
+        "Mahallî Mülki Amir",
+        "İdari Para Cezası Yetkisi",
+        "Öğrenci Nakli",
+        "222 Madde 57"
+      ]
+    },
+    {
+      "id": "mev-222-t12-s07",
+      "kazanim": "222 sayılı Kanun'da mazeretli devamsızlık, kayıt erteleme ve geçici izin hükümlerini (m.48-55) ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun kayıt ve devam hükümlerine göre aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Nüfus cüzdanı bulunmayan veya yaş kaydı gerçeğe uymayan çocukların yaşları ihtiyar kurullarınca tayin ve tespit olunarak mecburi öğrenim çağında olanlar yazılır.",
+        "B": "Bir öğretim yılı içinde mazeretsiz olarak okula devam etmeyen öğrencilerin durumu okul idaresince araştırılır.",
+        "C": "Okul idaresi, çocuğunu okula göndermeyen veliye mülki amirce verilen günlük para cezası için devam etmediği günleri tespit eder.",
+        "D": "Köy muhtarları, mecburi çağdaki çocukların çizelgesini yalnızca kendi arşivlerinde saklayıp okul idaresine vermezler.",
+        "E": "İlköğretim çağındaki çocukların okula devamını sağlamada mülki amirler, ilköğretim müfettişleri ve zabıta teşkilatı görevlidir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 46'ncı maddesine göre muhtarlar, okul müdürüyle iş birliği yaparak üç nüsha olarak hazırladıkları çizelgenin birer nüshasını okul idarecilerine ve ilçe eğitim müdürlüğüne vermek, diğer nüshasını yanlarında saklamak zorundadırlar. Dolayısıyla çizelgeyi okul idaresine vermediklerini ileri süren D şıkkı yanlıştır. En güçlü çeldirici olan A şıkkı, 47'nci maddedeki ihtiyar kurulunun yaş tespiti görevini doğru aktarmaktadır.",
+      "ilgili_kavramlar": [
+        "Çizelge Teslimi",
+        "İhtiyar Kurulu Yaş Tespiti",
+        "Zabıta Teşkilatı Görevi",
+        "222 Madde 46–55"
+      ]
+    },
+    {
+      "id": "mev-222-t12-s08",
+      "kazanim": "222 m.55-56 uyarınca devamsızlıkta kademeli idari para cezası (15 TL/gün ve 500 TL) uygulamasını senaryoda çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda öğrenim gören öğrencinin mazeretsiz devamsızlığı okul idaresince giderilememiş, durum kaymakamlığa bildirilmiştir. Kaymakamlığın 3 gün içinde yaptığı tebligata rağmen veli çocuğunu 10 gün daha okula göndermemiş, günlük para cezası uygulanmasına karşın çocuğunu okula göndermemekte ısrar etmiş ve göndermeme sebebini de okul idaresine bildirmemiştir. 222 sayılı İlköğretim ve Eğitim Kanunu'nun 56'ncı maddesine göre bu veliye sırasıyla uygulanacak yaptırımlar hangisidir?",
+      "siklar": {
+        "A": "Önce her gün için 100 TL idari para cezası, ardından ısrar hâlinde 1000 TL idari para cezası uygulanır.",
+        "B": "Yalnızca okul müdürünün vereceği yazılı uyarma cezası uygulanır; mülki amir para cezası kesemez.",
+        "C": "Önce 500 TL sabit idari para cezası, ardından her devamsız gün için 50 TL idari para cezası verilir.",
+        "D": "Tebligata rağmen göndermediği için doğrudan adli para cezası ve hapis istemiyle savcılığa sevk edilir.",
+        "E": "Önce devam etmediği her gün için 15 TL, ısrar etmesi hâlinde ise 500 TL idari para cezası verilir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 56'ncı maddesine göre muhtarlıkça veya mülki amirce yapılan tebliğe rağmen çocuğunu okula göndermeyen veli veya vasiye çocuğun okula devam etmediği her gün için on beş Türk lirası idari para cezası verilir. Bu para cezasına rağmen çocuğunu okula göndermeyen veya göndermeme sebeplerini okul idaresine bildirmeyen çocuğun veli veya vasisine ise beş yüz Türk lirası idari para cezası verilir. En güçlü çeldirici olan C şıkkı yaptırımların sırasını ve günlük tutarı hatalı vermektedir.",
+      "ilgili_kavramlar": [
+        "Kademeli Para Cezası",
+        "15 TL Günlük Ceza",
+        "500 TL Israr Cezası",
+        "222 Madde 56"
+      ]
+    },
+    {
+      "id": "mev-222-t12-s09",
+      "kazanim": "222 m.59 uyarınca mecburi çağdaki çocuğun işyerinde çalıştırılması vakasını senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir oto sanayi sitesinde yapılan denetimde, 12 yaşında ve mecburi ilköğretim çağında olan iki çocuktan Ali'nin hiç okula devam etmediği hâlde ücretsiz çırak olarak çalıştırıldığı; Mehmet'in ise okula düzenli devam ettiğini belgelediği ve çocuk çalıştırma mevzuatına uygun biçimde yalnızca ders saatleri dışında babasına yardım ettiği tespit edilmiştir. 222 sayılı İlköğretim ve Eğitim Kanunu'nun 59'uncu maddesine göre bu iki durum hakkında doğru değerlendirme hangisidir?",
+      "siklar": {
+        "A": "Ali ücretsiz çalıştırıldığı için işverene ceza verilmez; Mehmet'in ders dışı çalışması ise tamamen yasaktır.",
+        "B": "Ali'yi çalıştırana 400 TL'den 1000 TL'ye kadar idari para cezası verilir; Mehmet'in durumu uygundur.",
+        "C": "Her iki çocuğun da işyerinde bulunması yasaktır; iki işverene de ayrı ayrı 500 TL idari para cezası uygulanır.",
+        "D": "Ali'yi çalıştıran işverene yalnızca 100 TL idari para cezası verilir; Mehmet'in durumu ise muhtar iznine tabidir.",
+        "E": "İlköğretim çağındaki çocukların çalıştırılması 222 sayılı Kanun'da düzenlenmediğinden mülki amir işlem yapamaz."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 59'uncu maddesine göre ilköğretim çağında olup okula devam etmeyen çocuklar hiçbir resmî ve özel işyerinde ücretli veya ücretsiz çalıştırılamaz; aksine hareket edenlere 400 TL'den 1000 TL'ye kadar idari para cezası verilir. İlköğretim kurumlarına devam ettiklerini belgeleyenler ise çocukların çalıştırılmasını düzenleyen kanun hükümlerine uymak şartıyla ders zamanları dışında çalıştırılabilirler. En güçlü çeldirici olan A şıkkı, ücretsiz çalıştırmayı yasağın dışında tutarak madde metnine aykırı düşmektedir.",
+      "ilgili_kavramlar": [
+        "Ücretli veya Ücretsiz Çalıştırma",
+        "400-1000 TL Cezası",
+        "Ders Zamanları Dışında",
+        "222 Madde 59"
+      ]
+    },
+    {
+      "id": "mev-222-t12-s10",
+      "kazanim": "222 m.52 ve m.56 kapsamında gerçeğe aykırı beyanda bulunma ve idari para cezasının yetkili merciini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir köy ilkokulu müdürü, okula kayıtlı olmayan 8 yaşındaki bir çocuğun durumunu araştırırken veliden bilgi istemiş; veli çocuğunun başka bir ildeki okula kayıtlı olduğunu söyleyerek gerçeğe aykırı beyanda bulunmuştur. Durum ilçe kaymakamlığına intikal ettirilmiştir. 222 sayılı İlköğretim ve Eğitim Kanunu'nun 56 ve 57'nci maddelerine göre bu olayda kim, hangi yaptırımı uygular?",
+      "siklar": {
+        "A": "Mahallî mülki amir olan kaymakam tarafından 100 TL idari para cezası verilir.",
+        "B": "Okul müdürü tarafından doğrudan 100 TL idari para cezası tahakkuk ettirilir.",
+        "C": "Köy muhtarı ve ihtiyar heyeti kararıyla 500 TL idari para cezası uygulanır.",
+        "D": "İlçe millî eğitim müdürü tarafından çocuğun yaşına göre 400 TL ceza kesilir.",
+        "E": "Cumhuriyet savcılığı tarafından her gün için 15 TL adli para cezasına hükmedilir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 56'ncı maddesine göre okul idareleri ve mülki amirliklerce usulen sorulacak sorulara cevap vermekten kaçınanlar ile gerçeğe uymayan beyanda bulunanlara yüz Türk lirası idari para cezası verilir. 57'nci madde uyarınca da bu Kanun'da yazılı idari para cezaları mahallî mülki amir (ilçede kaymakam) tarafından verilir. En güçlü çeldirici olan B şıkkı, ceza miktarını doğru bilse de ceza verme yetkisini mülki amir yerine okul müdürüne atfettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Gerçeğe Aykırı Beyan",
+        "100 TL İdari Para Cezası",
+        "Kaymakam Yetkisi",
+        "222 Madde 56–57"
+      ]
+    }
+  ]
+}

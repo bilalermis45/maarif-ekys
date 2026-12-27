@@ -1,0 +1,325 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-3071",
+  "modul_adi": "3071 Sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun",
+  "test_no": 48,
+  "test_adi": "3071 Dilekçe Hakkı — Derinlik Testi 2 (Uygulama Senaryoları, Yetki ve Komisyon İşleyişi)",
+  "sorular": [
+    {
+      "id": "mev-3071-t2-s01",
+      "kazanim": "3071 sayılı Kanun'da dilekçe hakkının başvuru biçimini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un amacı dikkate alındığında, dilek ve şikâyetlerin Türkiye Büyük Millet Meclisine ve yetkili makamlara hangi biçimde iletilmesi esas alınmıştır?",
+      "siklar": {
+        "A": "Yalnızca noter onaylı vekâletname aracılığıyla",
+        "B": "Doğrudan yazı ile başvurma yöntemiyle",
+        "C": "Sadece sözlü olarak kayda geçirilen beyanla",
+        "D": "Mutlaka bir sendika veya dernek aracılığıyla",
+        "E": "Yalnızca basın bildirisi ve kamuoyu duyurusuyla"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "3071 sayılı Kanun'un amacı, Türk vatandaşlarının ve Türkiye'de ikamet eden yabancıların kendileriyle veya kamu ile ilgili dilek ve şikâyetleri hakkında TBMM'ye ve yetkili makamlara yazı ile başvurma haklarının kullanılma biçimini düzenlemektir. Bu nedenle dilekçe hakkı yazılı başvuru esasına dayanır. A şıkkındaki noter onaylı vekâletname şartı Kanun'da aranan zorunlu bir başvuru koşulu değildir.",
+      "ilgili_kavramlar": [
+        "3071",
+        "Yazılı Başvuru",
+        "Dilekçe Hakkının Amacı"
+      ]
+    },
+    {
+      "id": "mev-3071-t2-s02",
+      "kazanim": "TBMM'ye gönderilen dilekçeleri inceleyen yetkili organı bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre, Türkiye Büyük Millet Meclisine gönderilen dilekçeleri inceleyip karara bağlayan görevli kurul aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Anayasa Uzlaşma ve Denetim Komisyonu",
+        "B": "Plan ve Bütçe Alt İnceleme Komisyonu",
+        "C": "İçişleri ve İdari Başvurular Kurulu",
+        "D": "Kamu Görevlileri Etik İnceleme Heyeti",
+        "E": "TBMM bünyesindeki Dilekçe Komisyonu"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "3071 sayılı Kanun'a göre Türkiye Büyük Millet Meclisine gönderilen dilekçeler, TBMM Dilekçe Komisyonu tarafından incelenir ve 60 gün içinde karara bağlanır. İnceleme ve karara bağlamanın esas ve usulleri ise TBMM İçtüzüğünde gösterilir. En güçlü çeldirici olan D şıkkındaki Etik Kurulu ise kamu görevlilerinin etik davranış ilkelerine aykırılık iddialarını inceleyen ayrı bir idari organdır.",
+      "ilgili_kavramlar": [
+        "3071",
+        "Dilekçe Komisyonu",
+        "TBMM"
+      ]
+    },
+    {
+      "id": "mev-3071-t2-s03",
+      "kazanim": "Yabancıların dilekçe hakkından yararlanmasında dil şartını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre Türkiye'de ikamet eden yabancıların yetkili makamlara verecekleri dilekçelerin hangi dilde yazılmış olması gerekir?",
+      "siklar": {
+        "A": "Türkçe olarak yazılması gerekir.",
+        "B": "İngilizce olarak yazılması yeterlidir.",
+        "C": "Kişinin kendi ana dilinde yazılır.",
+        "D": "Birleşmiş Milletler dillerinden birinde",
+        "E": "Yalnızca Latince terimlerle düzenlenir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "3071 sayılı Kanun uyarınca Türkiye'de ikamet eden yabancılar, karşılıklılık esası gözetilmek ve dilekçelerinin Türkçe yazılması kaydıyla dilekçe hakkından yararlanabilirler. Bu koşul, idari inceleme ve denetim sürecinin resmî dilde sağlıklı yürütülmesini sağlar. C şıkkındaki kendi ana dilinde başvuru seçeneği Kanun'da yer almayan bir hükümdür.",
+      "ilgili_kavramlar": [
+        "3071",
+        "Yabancıların Dilekçe Hakkı",
+        "Türkçe Şartı"
+      ]
+    },
+    {
+      "id": "mev-3071-t2-s04",
+      "kazanim": "Dilekçede bulunması zorunlu olmayan unsuru ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre TBMM'ye veya yetkili makamlara gönderilen bir dilekçede aşağıdakilerden hangisinin bulunması zorunlu **değildir**?",
+      "siklar": {
+        "A": "Başvuru sahibinin adı ve soyadı",
+        "B": "Başvuru sahibinin kendi ıslak imzası",
+        "C": "Başvuru sahibinin ikametgâh adresi",
+        "D": "Başvuru sahibinin mesleki sicil numarası",
+        "E": "Başvuru sahibinin ulaşılabilir iş adresi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "3071 sayılı Kanun'un 4. maddesine göre dilekçede dilekçe sahibinin adı-soyadı, imzası ile iş veya ikametgâh adresinin bulunması gerekir. Mesleki sicil numarası bu zorunlu şekil unsurları arasında yer almaz. En güçlü çeldirici olan E şıkkındaki iş adresi ise ikametgâh adresine alternatif olarak Kanun'da açıkça kabul edilen zorunlu bir iletişim bilgisidir.",
+      "ilgili_kavramlar": [
+        "3071",
+        "Şekil Şartları",
+        "Madde 4"
+      ]
+    },
+    {
+      "id": "mev-3071-t2-s05",
+      "kazanim": "Dilekçe Komisyonunun bilgi ve belge isteyebileceği kuruluşları çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre TBMM Dilekçe Komisyonu, görevleriyle ilgili olarak aşağıdakilerden hangilerinden her türlü bilgi ve belgeyi alma yetkisine sahiptir?\n\nI. Kamu kurum ve kuruluşları\nII. Kamu kurumu niteliğindeki meslek kuruluşları\nIII. Özel kuruluşlar",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "3071 sayılı Kanun uyarınca TBMM Dilekçe Komisyonu görevleriyle ilgili olarak kamu kurum ve kuruluşları (I), kamu kurumu niteliğindeki meslek kuruluşları (II) ile özel kuruluşlardan (III) her türlü bilgi ve belgeyi alma yetkisine sahiptir. Dolayısıyla Komisyonun bilgi toplama yetkisi yalnızca kamu kurumlarıyla sınırlı değildir. B şıkkı özel kuruluşları dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "3071",
+        "Dilekçe Komisyonu Yetkileri",
+        "Bilgi ve Belge Alma"
+      ]
+    },
+    {
+      "id": "mev-3071-t2-s06",
+      "kazanim": "Yetkili makamların dilekçeye cevap verme biçimi ve içeriğini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre yetkili makamlara yapılan dilekçe başvurularının cevaplandırılmasıyla ilgili aşağıdakilerden hangileri doğrudur?\n\nI. Başvurunun sonucu veya yapılmakta olan işlemin safahatı hakkında dilekçe sahibine en geç 30 gün içinde cevap verilir.\nII. Dilekçe sahibine verilen cevabın gerekçeli olması zorunludur.\nIII. İlgili kamu kurumları, TBMM Dilekçe Komisyonunca kendilerine gönderilen dilekçeleri en geç 60 gün içinde cevaplar.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "3071 sayılı Kanun'a göre yetkili makamlara yapılan başvuruların sonucu veya işlemin safahatı hakkında dilekçe sahiplerine en geç 30 gün içinde (I) ve gerekçeli olarak (II) cevap verilmelidir. TBMM Dilekçe Komisyonunun kendisi 60 gün içinde karar verir; ancak ilgili kamu kurumları Komisyonca gönderilen dilekçeleri 30 gün içinde cevaplamak zorundadır. Bu nedenle 60 gün diyen III numaralı öncül yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071",
+        "Gerekçeli Cevap",
+        "30 Günlük Süre"
+      ]
+    },
+    {
+      "id": "mev-3071-t2-s07",
+      "kazanim": "TBMM Dilekçe Komisyonunun denetim ve inceleme araçlarını belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre TBMM Dilekçe Komisyonu, kendisine ulaşan bir dilekçeyi incelerken aşağıdaki yetkilerden hangilerini kullanabilir?\n\nI. İdari denetimin yapılmasını istemek\nII. Bilirkişi görevlendirmek\nIII. Yerinde inceleme yapmak",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "3071 sayılı Kanun uyarınca TBMM Dilekçe Komisyonu, görevleriyle ilgili olarak bilgi ve belge almanın yanında idari denetimin yapılmasını istemek (I), bilirkişi görevlendirmek (II) ve yerinde inceleme yapmak (III) yetkilerinin tamamına sahiptir. Bu araçlar, dilekçedeki iddiaların maddi gerçekliğe uygun biçimde araştırılmasını sağlar. B şıkkı yerinde inceleme yetkisini dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "3071",
+        "İdari Denetim",
+        "Bilirkişi ve Yerinde İnceleme"
+      ]
+    },
+    {
+      "id": "mev-3071-t2-s08",
+      "kazanim": "Değerlendirmeye alınamayacak dilekçe türlerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre aşağıdakilerden hangileri TBMM'ye veya yetkili makamlara verilse dahi **incelenemez**?\n\nI. Yargı mercilerinin görevine giren konularla ilgili olan dilekçeler\nII. Dilekçe sahibinin adı-soyadı, imzası ve iş veya ikametgâh adresinden herhangi birini taşımayan dilekçeler\nIII. Konusuyla ilgili olmayan bir idari makama verilmiş ancak tüm şekil şartlarını taşıyan dilekçeler",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "3071 sayılı Kanun'a göre belli bir konuyu ihtiva etmeyenler, yargı mercilerinin görevine giren konularla ilgili olanlar (I) ve 4. maddedeki şartlardan herhangi birini taşımayanlar (II) incelenemez. Buna karşılık konusuyla ilgili olmayan bir idari makama verilse bile tüm şekil şartlarını taşıyan dilekçe (III) reddedilmez; yetkili idari makama gönderilir ve sahibine bilgi verilir. Bu nedenle E şıkkı yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071",
+        "İncelenemeyen Dilekçeler",
+        "Şekil Şartı Eksikliği"
+      ]
+    },
+    {
+      "id": "mev-3071-t2-s09",
+      "kazanim": "Yanlış makama verilen dilekçede idarenin yükümlülüklerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre, bir dilekçe konusuyla ilgili olmayan bir idari makama verildiğinde aşağıdakilerden hangileri gerçekleştirilir?\n\nI. Dilekçe, teslim alan makam tarafından iade edilip sahibinden yeniden yazması istenir.\nII. Dilekçe, teslim alan makam tarafından yetkili idari makama gönderilir.\nIII. Dilekçenin yetkili makama gönderildiğine dair dilekçe sahibine de ayrıca bilgi verilir.",
+      "siklar": {
+        "A": "Yalnız II",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "3071 sayılı Kanun'a göre gönderilen makamda hata yapılması hâlinde dilekçe, konusuyla ilgili olmayan idari makam tarafından yetkili idari makama gönderilir (II) ve ayrıca dilekçe sahibine de bilgi verilir (III). İdarenin dilekçeyi iade ederek yeniden yazılmasını isteme gibi bir usulü bulunmadığından I numaralı öncül yanlıştır. A şıkkı ise dilekçe sahibine bilgi verme yükümlülüğünü atladığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "3071",
+        "Yetkili Makama Sevk",
+        "Bilgi Verme Yükümlülüğü"
+      ]
+    },
+    {
+      "id": "mev-3071-t2-s10",
+      "kazanim": "Yabancıların dilekçe hakkı şartlarını birlikte çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre Türkiye'de ikamet eden bir yabancının dilekçe hakkını kullanabilmesi için aşağıdakilerden hangileri birlikte aranır?\n\nI. Karşılıklılık esasının gözetilmesi\nII. Dilekçenin Türkçe yazılması\nIII. Dilekçenin mutlaka noter tarafından tasdik edilmesi",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "3071 sayılı Kanun uyarınca Türkiye'de ikamet eden yabancılar, karşılıklılık esası gözetilmek (I) ve dilekçelerinin Türkçe yazılması (II) kaydıyla bu haktan yararlanabilirler. Kanun'da yabancıların dilekçeleri için noter tasdiki gibi ek bir şart öngörülmediğinden III numaralı öncül yanlıştır. Bu nedenle en güçlü çeldirici olan E şıkkı hatalıdır.",
+      "ilgili_kavramlar": [
+        "3071",
+        "Karşılıklılık Esası",
+        "Yabancı Başvurusu"
+      ]
+    },
+    {
+      "id": "mev-3071-t2-s11",
+      "kazanim": "İmzasız ve şekil eksikliği bulunan dilekçeye yapılacak işlemi senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürlüğüne elden bırakılan bir dilekçede, başvuru sahibinin adı-soyadı ve ikametgâh adresi eksiksiz yazılmış; ancak dilekçe imzalanmamış ve hangi konudan şikâyet edildiği belirtilmemiştir. 3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre bu dilekçeyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Adres bilgisi bulunduğu için doğrudan ilçe millî eğitim müdürlüğüne sevk edilerek soruşturma açılır.",
+        "B": "İdare, dilekçedeki imzayı resen tamamlayarak konuyu 30 gün içinde karara bağlamak zorundadır.",
+        "C": "Konusu belirsiz olsa bile okul müdürü her bir ihtimali araştırarak gerekçeli bir rapor hazırlar.",
+        "D": "İmza eksikliği ve belli bir konuyu içermemesi nedeniyle işlem dışı bırakılır ve incelenemez.",
+        "E": "Dilekçe doğrudan TBMM Dilekçe Komisyonuna gönderilerek Komisyonun 60 gün içinde karar vermesi beklenir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "3071 sayılı Kanun'a göre belli bir konuyu ihtiva etmeyenler ile adı-soyadı, imzası ve iş veya ikametgâh adresinden herhangi birini taşımayan dilekçeler değerlendirmeye alınamaz ve incelenemez. Somut olayda dilekçe hem imzasız olduğu hem de belli bir konuyu içermediği için iki ayrı incelememe nedeni bir arada gerçekleşmiştir. A şıkkındaki yetkili makama sevk kuralı ise yalnızca şekil şartlarını taşıyan dilekçeler için geçerlidir.",
+      "ilgili_kavramlar": [
+        "3071",
+        "İmzasız Dilekçe",
+        "Konusuz Dilekçe"
+      ]
+    },
+    {
+      "id": "mev-3071-t2-s12",
+      "kazanim": "Yargı mercilerinin görevine giren ve ceza kovuşturmasıyla ilgili dilekçeyi senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir vatandaş, adliyede görülmekte olan bir ceza kovuşturmasının kendi lehine sonuçlandırılması talebiyle tüm şekil şartlarını eksiksiz taşıyan bir dilekçeyi Türkiye Büyük Millet Meclisine göndermiştir. 3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre bu dilekçenin akıbeti ne olur?",
+      "siklar": {
+        "A": "Yargı mercilerinin görevine giren bir konu olduğundan dilekçe incelenemez.",
+        "B": "Şekil şartları tam olduğu için Komisyon mahkemeye bağlayıcı talimat gönderir.",
+        "C": "Dilekçe, Adalet Bakanlığına gönderilir ve 30 gün içinde davanın düşmesi istenir.",
+        "D": "TBMM Dilekçe Komisyonu yerinde inceleme yaparak savcılık dosyasını devralır.",
+        "E": "Komisyon 60 gün içinde davanın esasını görüşerek nihai yargı kararını verir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "3071 sayılı Kanun'a göre yargı mercilerinin görevine giren konularla ilgili olan dilekçeler, tüm şekil şartlarını taşısalar dahi incelenemezler. Bu nedenle yürütülmekte olan bir ceza kovuşturması hakkında TBMM'ye verilen dilekçenin incelenmesi hukuken mümkün değildir. B ve E şıkları yargı bağımsızlığına ve Kanun'un açık hükmüne aykırıdır.",
+      "ilgili_kavramlar": [
+        "3071",
+        "Ceza Kovuşturması",
+        "Yargı Görev Alanı"
+      ]
+    },
+    {
+      "id": "mev-3071-t2-s13",
+      "kazanim": "TBMM Dilekçe Komisyonunun özel kuruluştan bilgi isteme ve yerinde inceleme yetkisini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Özel bir eğitim kurumunun öğrencilere sunduğu servis hizmetiyle ilgili TBMM'ye ulaşan kapsamlı bir şikâyet dilekçesini inceleyen Dilekçe Komisyonu, ilgili özel kuruluştan belge istemiş ve bilirkişi eşliğinde yerinde inceleme kararı almıştır. 3071 sayılı Kanun'a göre Komisyonun bu kararı nasıl değerlendirilir?",
+      "siklar": {
+        "A": "Yetki aşımıdır; Komisyon yalnızca kamu kurumlarından belge isteyebilir ve yerinde inceleme yapamaz.",
+        "B": "Hukuka uygundur; özel kuruluşlardan belge alabilir, bilirkişi ve yerinde inceleme yaptırabilir.",
+        "C": "Eksik işlemdir; Komisyon özel kuruluşlardan belge almadan önce yalnızca ilçe idare kurulunun iznini almalıdır.",
+        "D": "Geçersizdir; bilirkişi görevlendirme yetkisi 3071 sayılı Kanun kapsamında sadece Danıştay'a tanınmıştır.",
+        "E": "Kısmen uygundur; bilgi istenebilir ancak özel sektörde hiçbir hâlde yerinde inceleme kararı alınamaz."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "3071 sayılı Kanun uyarınca TBMM Dilekçe Komisyonu görevleriyle ilgili olarak kamu kurumları, kamu kurumu niteliğindeki meslek kuruluşları ve özel kuruluşlardan her türlü bilgi ve belgeyi almak, idari denetimin yapılmasını istemek, bilirkişi görevlendirmek ve yerinde inceleme yapmak yetkisine sahiptir. Dolayısıyla Komisyonun attığı her üç adım da Kanun'a tamamen uygundur. A ve E şıkları Komisyonun yasal denetim yetkisini daralttığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071",
+        "Özel Kuruluşlardan Bilgi Alma",
+        "Yerinde İnceleme"
+      ]
+    },
+    {
+      "id": "mev-3071-t2-s14",
+      "kazanim": "Yanlış makama verilen tam şekilli dilekçede sevk, bilgilendirme ve süre kurallarını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir öğretmen, lojman tahsisine ilişkin tüm şekil şartlarını taşıyan bir dilekçeyi yanlışlıkla kendi okul müdürlüğü yerine görev yaptığı ilçedeki belediye başkanlığına teslim etmiştir. 3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre belediyenin ve yetkili makamın izleyeceği doğru süreç aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Belediye dilekçeyi hiç teslim almayıp öğretmenden baştan yeni bir dilekçe yazmasını ister.",
+        "B": "Belediye dilekçeyi arşivde saklar; öğretmene bilgi verme yükümlülüğü kesinlikle bulunmaz.",
+        "C": "Belediye konuyu kendi meclisinde görüşür; yetkili makama gönderme zorunluluğu yoktur.",
+        "D": "Yetkili makam dilekçeyi aldıktan sonra öğretmene en geç 60 gün içinde sözlü cevap verir.",
+        "E": "Belediye yetkili makama gönderip bilgi verir; yetkili makam 30 günde gerekçeli cevaplar."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "3071 sayılı Kanun'a göre konusuyla ilgili olmayan bir idari makama verilen dilekçe, bu makam tarafından yetkili idari makama gönderilir ve ayrıca dilekçe sahibine de bilgi verilir. Yetkili makam ise başvurunun sonucu veya işlemin safahatı hakkında dilekçe sahibine en geç 30 gün içinde gerekçeli olarak cevap vermekle yükümlüdür. D şıkkındaki 60 günlük süre TBMM'ye gönderilen dilekçeler için geçerli olduğundan yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071",
+        "Makamda Hata",
+        "30 Gün Gerekçeli Cevap"
+      ]
+    },
+    {
+      "id": "mev-3071-t2-s15",
+      "kazanim": "Yabancı uyruklu velinin dilekçe başvurusunda karşılıklılık ve dil şartlarını senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Türkiye'de yasal olarak ikamet eden yabancı uyruklu bir veli, çocuğunun okulundaki bir hizmetten şikâyet etmek için adını-soyadını, imzasını ve ikametgâh adresini içeren Türkçe bir dilekçeyi il millî eğitim müdürlüğüne vermiştir. İdare bu dilekçeyi işleme almadan önce 3071 sayılı Kanun'a göre hangi ek ölçütü kontrol etmelidir?",
+      "siklar": {
+        "A": "Velinin en az beş yıldır Türkiye'de kesintisiz sigortalı çalışıp çalışmadığını",
+        "B": "Dilekçenin ilgili ülke büyükelçiliği tarafından apostil şerhiyle onaylanıp onaylanmadığını",
+        "C": "Velinin ülkesi ile Türkiye arasında karşılıklılık esasının bulunup bulunmadığını",
+        "D": "Dilekçenin aynı zamanda okul aile birliği başkanı tarafından imzalanıp imzalanmadığını",
+        "E": "Velinin önce TBMM Dilekçe Komisyonundan yazılı ön izin belgesi alıp almadığını"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "3071 sayılı Kanun'a göre Türkiye'de ikamet eden yabancılar, karşılıklılık esası gözetilmek ve dilekçelerinin Türkçe yazılması kaydıyla dilekçe hakkından yararlanabilirler. Senaryoda ikamet, şekil şartları ve Türkçe yazım koşulları sağlandığına göre idarenin kontrol etmesi gereken tek ek yasal ölçüt karşılıklılık esasıdır. B şıkkındaki büyükelçilik onayı Kanun'da aranmayan bir koşuldur.",
+      "ilgili_kavramlar": [
+        "3071",
+        "Karşılıklılık",
+        "Yabancı Veli Başvurusu"
+      ]
+    }
+  ]
+}

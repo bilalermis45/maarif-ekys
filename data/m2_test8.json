@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-2",
+  "modul_adi": "Erdem-Değer-Eylem Çerçevesi",
+  "test_no": 8,
+  "test_adi": "Değer Alanları Çapraz Sınıflandırma, Programlar Arası Bileşen Olarak Değerler ve Döngüsel Örgü",
+  "sorular": [
+    {
+      "id": "m2-t8-s01",
+      "kazanim": "Erdem-Değer-Eylem Çerçevesi'ndeki 20 değerin alanlara göre sayısal dağılımını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Erdem-Değer-Eylem Çerçevesi'nde yer alan toplam 20 değerin 'Çatı Değerler — İnsan — Aile ve Sosyal Çevre — Fiziksel Çevre' alanlarına göre sayısal dağılımı aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "3 Çatı — 6 İnsan — 7 Aile ve Sosyal Çevre — 4 Fiziksel Çevre",
+        "B": "3 Çatı — 5 İnsan — 7 Aile ve Sosyal Çevre — 5 Fiziksel Çevre",
+        "C": "4 Çatı — 6 İnsan — 6 Aile ve Sosyal Çevre — 4 Fiziksel Çevre",
+        "D": "3 Çatı — 7 İnsan — 6 Aile ve Sosyal Çevre — 4 Fiziksel Çevre",
+        "E": "2 Çatı — 6 İnsan — 7 Aile ve Sosyal Çevre — 5 Fiziksel Çevre"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de 3 çatı değer (Saygı, Sorumluluk, Adalet), 6 İnsan alanı değeri (Tasarruf, Sabır, Mahremiyet, Mütevazılık, Sağlıklı Yaşam, Çalışkanlık), 7 Aile ve Sosyal Çevre alanı değeri (Sevgi, Dostluk, Özgürlük, Dürüstlük, Vatanseverlik, Yardımseverlik, Aile Bütünlüğü) ve 4 Fiziksel Çevre alanı değeri (Temizlik, Duyarlılık, Estetik, Merhamet) olmak üzere toplam 20 değer tanımlanmıştır. En sık yapılan hata Tasarruf'u Fiziksel Çevre'ye ekleyip 5-5 dağılımı sanmaktır.",
+      "ilgili_kavramlar": ["20 Değer Dağılımı", "Çatı Değerler", "Değer Alanları", "Erdem-Değer-Eylem Çerçevesi"]
+    },
+    {
+      "id": "m2-t8-s02",
+      "kazanim": "TYMM'deki üç programlar arası bileşeni ve Erdem-Değer-Eylem Çerçevesi'nin buradaki konumunu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde 'Programlar Arası Bileşenler' başlığı altında tanımlanan üç temel yapı aşağıdakilerin hangisinde eksiksiz olarak verilmiştir?",
+      "siklar": {
+        "A": "Kavramsal beceriler — Alan becerileri — Eğilimler",
+        "B": "Sosyal-duygusal öğrenme becerileri — Erdem-Değer-Eylem Çerçevesi — Sistem düşüncesi ve okuryazarlık becerileri",
+        "C": "Okul temelli planlama — Program dışı etkinlikler — Öğretmen yansıtmaları ve farklılaştırılmış öğretim uygulamaları",
+        "D": "Ölçme ve değerlendirme — Öğrenme yaşantıları — Farklılaştırılmış öğretim uygulamaları",
+        "E": "Huzurlu insan — Huzurlu aile ve toplum — Yaşanabilir çevre değer alanları"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 1.4.4 bölümünde üç programlar arası bileşen; (1) Sosyal-duygusal öğrenme becerileri, (2) Ahlaki pusula olarak millî ve manevi değerlerimiz: Erdem-Değer-Eylem Çerçevesi ve (3) Öğretim programlarını zenginleştiren sistem düşüncesi ve okuryazarlık becerileri olarak tanımlanır. Kavramsal beceriler, alan becerileri ve eğilimler ise Öğrenme Çıktıları Çerçevesi'nin (Beceriler Çerçevesi) bileşenleridir.",
+      "ilgili_kavramlar": ["Programlar Arası Bileşenler", "Ahlaki Pusula", "Sosyal-Duygusal Öğrenme", "Okuryazarlık Becerileri"]
+    },
+    {
+      "id": "m2-t8-s03",
+      "kazanim": "Sorumluluk kavramının TYMM'de hem değer hem sosyal eğilim olarak yer aldığını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nin bütüncül ve döngüsel yapısında, hem Erdem-Değer-Eylem Çerçevesi'nde üç çatı değerden biri (D16) hem de Eğilimler başlığı altında beş sosyal eğilimden biri (E2.2) olarak tanımlanan ortak kavram aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Adalet",
+        "B": "Saygı",
+        "C": "Sorumluluk",
+        "D": "Yardımseverlik",
+        "E": "Dürüstlük ve Güvenilirlik"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de 'Sorumluluk' kavramı hem Erdem-Değer-Eylem Çerçevesi'nde çatı değer (D16) hem de Eğilimler çerçevesinde Sosyal Eğilimler (E2.2) altında tanımlanır; ayrıca SDB3.3 'Sorumlu Karar Verme' becerisiyle de kesişir. Adalet ve Saygı çatı değer olmalarına karşın sosyal eğilimler listesinde (empati, sorumluluk, girişkenlik, güven, oyunseverlik) aynı adla yer almaz.",
+      "ilgili_kavramlar": ["D16 Sorumluluk", "E2.2 Sorumluluk Eğilimi", "Sosyal Eğilimler", "Döngüsel Örgü"]
+    },
+    {
+      "id": "m2-t8-s04",
+      "kazanim": "Değer alanları çapraz eşleştirmelerinde sık karıştırılan değerleri analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Aşağıdaki değer — değer alanı eşleştirmelerinden hangileri Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre doğrudur?\n\nI. Mahremiyet — İnsan (Huzurlu İnsan)\nII. Merhamet — Fiziksel Çevre (Yaşanabilir Çevre)\nIII. Dürüstlük — Aile ve Sosyal Çevre (Huzurlu Aile ve Toplum)",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'e göre Mahremiyet kişisel hayat boyutuyla İnsan (Huzurlu İnsan) alanında; Merhamet insan ve doğadaki canlılara şefkat boyutuyla Fiziksel Çevre (Yaşanabilir Çevre) alanında; Dürüstlük ise toplumsal güven boyutuyla Aile ve Sosyal Çevre (Huzurlu Aile ve Toplum) alanında yer alır. Bu üç eşleştirme, günlük sezgilerle en çok ters düşebilen ama Ortak Metin'de kesin olarak belirlenen sınıflandırmalardır.",
+      "ilgili_kavramlar": ["Mahremiyet", "Merhamet", "Dürüstlük", "Çapraz Sınıflandırma"]
+    },
+    {
+      "id": "m2-t8-s05",
+      "kazanim": "D16 Sorumluluk (Değer) ile E2.2 Sorumluluk (Eğilim) tanımlarının odak farkını ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'de 'E2.2. Sorumluluk' (Sosyal Eğilim) ile 'D16. Sorumluluk' (Çatı Değer) kavramlarının tanımları karşılaştırıldığında aşağıdaki yargılardan hangisi doğrudur?",
+      "siklar": {
+        "A": "E2.2 Sorumluluk, yalnızca vatandaşlık ödevleri olan vergi verme ve oy kullanma eylemlerine odaklanan bir değer kodudur.",
+        "B": "D16 Sorumluluk, doğuştan gelen mizaç özelliklerini ifade ettiği için öğretim programlarında eylem göstergesiyle desteklenmez.",
+        "C": "E2.2 Sorumluluk yalnızca ortaöğretim kademesinde işlenirken D16 Sorumluluk sadece ilkokul ve okul öncesi kademelerde ölçülür.",
+        "D": "E2.2 sonuç üstlenme ve hesap vermeye ilişkin zihinsel örüntüleri; D16 ise görevlerini tam ve zamanında yerine getirme eylemlerini kapsar.",
+        "E": "D16 Sorumluluk ile E2.2 Sorumluluk birbirinden tamamen kopuk alanlar olduğundan öğrenme-öğretme yaşantılarında birlikte ele alınması sakıncalıdır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de Sosyal Eğilimler altındaki E2.2 Sorumluluk, görev yerine getirilirken karar ve eylemlerin sonuçlarını üstlenerek gerektiğinde hesap verilmesine ilişkin 'zihinsel örüntüleri' ifade eder; Erdem-Değer-Eylem Çerçevesi'ndeki D16 Sorumluluk ise kendine, topluma karşı görevlerini tam ve zamanında yerine getirmeyi ve sonuçlarını kabul etmeyi kapsayan çatı değerdir. Modelin bütüncül yapısında bu iki yapı birbirinden kopuk değil, birbirini besleyen döngüsel ögelerdir.",
+      "ilgili_kavramlar": ["E2.2 Sorumluluk Eğilimi", "D16 Sorumluluk Değeri", "Zihinsel Örüntü", "Döngüsel Örgü"]
+    },
+    {
+      "id": "m2-t8-s06",
+      "kazanim": "Ek-12'deki benzer kavramların hangi ana değerlere bağlandığını çapraz olarak analiz etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ek-12 Erdem-Değer-Eylem Tabloları'ndaki alt değerler ve eylem göstergeleri dikkate alındığında aşağıdaki çapraz eşleştirmelerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Ödevlerini akademik dürüstlüğe uygun yerine getirmek — D3. Çalışkanlık",
+        "B": "Yardım yapılan kişilerin mahremiyetine önem vermek — D20. Yardımseverlik",
+        "C": "Aile içi mahremiyeti korumak — D2. Aile Bütünlüğü",
+        "D": "Ülkesindeki göçmen ve mültecilere konuksever davranmak — D20. Yardımseverlik",
+        "E": "Kişisel temizlik ve bakımın öz saygı göstergesi olduğunu bilmek — D18. Temizlik"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ek-12'de ülkesindeki turist, göçmen, mülteci, sığınmacı gibi diğer ülke vatandaşlarına konuksever davranmak (D15.5.3) D20. Yardımseverlik altında değil, D15. Sevgi değerinin 'Misafirperverlik' alt boyutunda yer alır. Akademik dürüstlük D3.3.7 (Çalışkanlık), yardımda mahremiyet D20.3.7 (Yardımseverlik), aile içi mahremiyet D2.1.6 (Aile Bütünlüğü) ve öz saygı göstergesi olarak temizlik D18.1.4 (Temizlik) kodlarıyla doğru eşleştirilmiştir.",
+      "ilgili_kavramlar": ["Çapraz Göstergeler", "D15.5 Misafirperverlik", "D3.3.7 Akademik Dürüstlük", "D20.3.7 Yardımda Mahremiyet"]
+    },
+    {
+      "id": "m2-t8-s07",
+      "kazanim": "Ortak Metin'de 'Ahlaki pusula' nitelemesi ve değer-beceri-okuryazarlık bütünlüğünü çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ortak Metin'in 1.4.4 Programlar Arası Bileşenler bölümü incelendiğinde aşağıdaki çıkarımlardan hangilerine ulaşılabilir?\n\nI. Erdem-Değer-Eylem Çerçevesi, programlar arası bileşenler içinde 'ahlaki pusula olarak millî ve manevi değerlerimiz' başlığıyla tanımlanır.\nII. Değerlerin kazandırılması tek bir derse veya üniteye bırakılmayıp tüm eğitim kademeleri boyunca sarmal bir yapıda ele alınır.\nIII. Programlar arası bileşenler; insanın kişisel, sosyal, entelektüel ve ahlaki açıdan bütüncül gelişimini hedefleyerek öğretim programlarının tamamlayıcısı olur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'in 1.4.4 bölümünde Erdem-Değer-Eylem Çerçevesi'nin 'Ahlaki pusula olarak millî ve manevi değerlerimiz' biçiminde tanımlandığı, bileşenlerin tek bir ünite/ders/kademede değil tüm süreç boyunca sarmal olarak geliştirildiği ve insanın kişisel, sosyal, entelektüel ve ahlaki açıdan bütüncül gelişimini hedeflediği açıkça yazılıdır.",
+      "ilgili_kavramlar": ["Ahlaki Pusula", "Sarmal Yapı", "Bütüncül Gelişim", "Programlar Arası Bileşenler"]
+    },
+    {
+      "id": "m2-t8-s08",
+      "kazanim": "Aynı kavramın değer, eğilim ve SDB boyutlarını okul içi senaryoda bütünleştirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen bilimleri öğretmeni, laboratuvar güvenlik kurallarını işlerken öğrencilerin hem görevlerini zamanında yerine getirip ortak araçları korumasını (D16), hem aldıkları kararların sonuçlarını üstlenip hesap verebilme zihinsel örüntüsü geliştirmesini (E2.2), hem de olası riskleri değerlendirerek ahlaki sorumluluk çerçevesinde sorumlu kararlar almasını (SDB3.3) desteklemiştir. Öğretmenin bu çok katmanlı tasarımı TYMM'nin hangi temel özelliğini en iyi örneklendirir?",
+      "siklar": {
+        "A": "Değerlerin yalnızca duyuşsal alana hapsedilip bilişsel ve sosyal becerilerden yalıtılmasını",
+        "B": "Beceri, eğilim, sosyal-duygusal öğrenme ve değer bileşenlerinin programa kaynaşık ve bütüncül bir örgü içinde birbirini desteklemesini",
+        "C": "Programlar arası bileşenlerin sadece fen bilimleri gibi uygulamalı derslerde zorunlu tutulup sözel derslerde isteğe bağlı bırakılmasını",
+        "D": "Eğilimlerin doğuştan gelen sabit mizaç özellikleri olarak değerlendirilip sınıf içi etkinliklerle geliştirilmesine gerek görülmemesini",
+        "E": "Çatı değerlerin alan içeriğinden ayrı tutularak yalnızca dönem sonu performans görevleriyle ölçülmesini"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de değerlerin programın diğer ögelerinden, becerilerden ve alan içeriğinden ayrık değil programa kaynaşık biçimde, programın diğer bileşenleriyle bütüncül olarak işlendiği vurgulanır. Sorumluluk kavramının D16 (çatı değer), E2.2 (sosyal eğilim) ve SDB3.3 (sorumlu karar verme) katmanlarında birlikte işe koşulması bu kaynaşık ve bütüncül örgünün tipik göstergesidir.",
+      "ilgili_kavramlar": ["Kaynaşık Yapı", "Bütüncül Örgü", "D16 Sorumluluk", "E2.2 Sorumluluk", "SDB3.3 Sorumlu Karar Verme"]
+    },
+    {
+      "id": "m2-t8-s09",
+      "kazanim": "Değer alanları sınıflandırma hatalarını okul zümre planı senaryosunda tespit etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulda 'Değerler Panosu' hazırlayan komisyon, 20 değeri üç değer alanı ve çatı değerler başlığı altında gruplamıştır. Panoyu inceleyen okul müdürü şu satırları görmüştür:\n- İnsan: Sabır, Çalışkanlık, Mütevazılık, Sağlıklı Yaşam, Mahremiyet, Dürüstlük\n- Aile ve Sosyal Çevre: Aile Bütünlüğü, Sevgi, Dostluk, Özgürlük, Vatanseverlik, Yardımseverlik, Merhamet\n- Fiziksel Çevre: Temizlik, Duyarlılık, Estetik, Tasarruf\n- Çatı Değerler: Saygı, Sorumluluk, Adalet\n\nOkul müdürünün panoyu Ortak Metin'e uygun hâle getirmesi için hangi üç değerin alanını değiştirmesi gerekir?",
+      "siklar": {
+        "A": "Mahremiyet, Özgürlük ve Estetik",
+        "B": "Sabır, Dostluk ve Duyarlılık",
+        "C": "Dürüstlük, Merhamet ve Tasarruf",
+        "D": "Sağlıklı Yaşam, Vatanseverlik ve Temizlik",
+        "E": "Çalışkanlık, Yardımseverlik ve Saygı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'e göre panoda üç değer yanlış alana yerleştirilmiştir: Dürüstlük 'İnsan' değil 'Aile ve Sosyal Çevre' alanında, Merhamet 'Aile ve Sosyal Çevre' değil 'Fiziksel Çevre' alanında, Tasarruf ise 'Fiziksel Çevre' değil 'İnsan' alanında yer almalıdır. Bu üç değer doğru alanlarına taşındığında 6 İnsan, 7 Aile ve Sosyal Çevre, 4 Fiziksel Çevre ve 3 Çatı Değer dağılımı eksiksiz sağlanır.",
+      "ilgili_kavramlar": ["Değer Alanları", "Dürüstlük", "Merhamet", "Tasarruf", "Çapraz Sınıflandırma"]
+    },
+    {
+      "id": "m2-t8-s10",
+      "kazanim": "Değerler ile okuryazarlık becerilerinin (OB1 Bilgi Okuryazarlığı vb.) program içi kesişimini senaryoda analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir sosyal bilgiler öğretmeni, 'Dijital Çağda Güvenilir Bilgi ve Etik' temasını işlerken öğrencilerin bilgi toplama-doğrulama ve eleştirel düşünme adımlarını (OB1 Bilgi Okuryazarlığı) kullanarak güvenilir bilgiye ulaşmalarını, ödevlerini akademik dürüstlükle hazırlamalarını (D3.3.7) ve dijital ortamdaki kişisel verilerin gizliliğini korumalarını (D8.2) birlikte kurgulamıştır. Bu öğretim tasarımı hakkında aşağıdakilerden hangisi en doğru değerlendirmedir?",
+      "siklar": {
+        "A": "Okuryazarlık becerileri ve değerler farklı programlar arası bileşenler olduğu için aynı ders saatinde birleştirilmemelidir.",
+        "B": "Programlar arası bileşenlerin bağlama uygun olarak alan içeriğiyle kaynaşık ve birbirini tamamlayan biçimde işlendiği örnek bir uygulamadır.",
+        "C": "Akademik dürüstlük yalnızca yükseköğretime özgü bir kavram olduğundan ilköğretim ve ortaöğretim yaşantılarına dâhil edilmemelidir.",
+        "D": "Dijital veri gizliliği yalnızca bilişim teknolojileri dersinin alan becerisi olduğundan sosyal bilgiler dersinde ele alınması program dışıdır.",
+        "E": "Öğrencilerin bilgiyi doğrulama süreçleri değer eğitimini zayıflattığı için bu iki bileşenin ayrı dönemlerde verilmesi zorunludur."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de programlar arası bileşenlerin (sosyal-duygusal öğrenme, Erdem-Değer-Eylem Çerçevesi ve sistem düşüncesi-okuryazarlık becerileri) her dersin ve kademenin doğasına uygun olarak azami ölçüde, ünite ve tema bağlamıyla tutarlı ve programa kaynaşık biçimde birlikte işlenmesi hedeflenir. Bilişim dışındaki derslerde dijital gizliliğin ele alınamayacağı düşüncesi ise programlar arası bütünlük ilkesine aykırıdır.",
+      "ilgili_kavramlar": ["Programlar Arası Bileşenler", "OB1 Bilgi Okuryazarlığı", "D3 Çalışkanlık", "D8 Mahremiyet", "Kaynaşık Yapı"]
+    }
+  ]
+}

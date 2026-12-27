@@ -1,0 +1,364 @@
+{
+  "kartlar": [
+    {
+      "id": "kk-gk-01",
+      "ders_id": "genel-kultur",
+      "modul_id": "gk-tarih",
+      "kavram": "Töre vs. Tüz",
+      "tanim": "Töre, İslamiyet öncesi Türk devletlerinde halk gelenekleri, Kurultay kararları ve hükümdar buyruklarından beslenen yazısız hukuk kurallarının bütünüdür; adalet (könilik), iyilik (uzluk) ve bağımsızlık (oksızlık) değişmez ilkeleridir.",
+      "karistirilan_kavram": "Tüz",
+      "farki": "Töre genel yazısız hukuk sistemini ifade ederken; Tüz, devlet (kağan) ile halk arasındaki karşılıklı hak ve ödevleri belirleyen yazısız toplumsal sözleşmedir."
+    },
+    {
+      "id": "kk-gk-02",
+      "ders_id": "genel-kultur",
+      "modul_id": "gk-tarih",
+      "kavram": "Kurgan ve Balbal vs. Yuğ",
+      "tanim": "Kurgan, İslamiyet öncesi Türklerde ölen kişinin değerli eşyalarıyla gömüldüğü mezar; Balbal ise ölen savaşçının öldürdüğü düşman sayısınca mezarı başına dikilen insan biçimli taş heykellerdir.",
+      "karistirilan_kavram": "Yuğ (Cenaze Töreni)",
+      "farki": "Kurgan'a eşya konulması ve Balbal dikilmesi doğrudan ölümden sonraki yaşam (ahiret) inancını kanıtlar; Yuğ töreni ve Sagu (ağıt) ise tek başına ahiretin değil, ölünün ardından tutulan yas geleneğinin göstergesidir."
+    },
+    {
+      "id": "kk-gk-03",
+      "ders_id": "genel-kultur",
+      "modul_id": "gk-tarih",
+      "kavram": "Şeyhülislam vs. Kazasker",
+      "tanim": "Osmanlı İlmiye sınıfının iki yüksek temsilcisidir. Kazasker Divan-ı Hümayun'un asıl üyesi olarak şer'î davalara bakar, kadı ve müderris atamalarını yürütür.",
+      "karistirilan_kavram": "Şeyhülislam (Müftü)",
+      "farki": "Şeyhülislam Divan'da alınan kararların ve kanunların dine uygunluğunu denetler (fetva verir) ancak yargılama yetkisi yoktur; yargılama ve adli teşkilatın başı Kazasker'dir."
+    },
+    {
+      "id": "kk-gk-04",
+      "ders_id": "genel-kultur",
+      "modul_id": "gk-tarih",
+      "kavram": "İkta / Dirlik vs. İltizam Sistemi",
+      "tanim": "Dirlik (Selçuklu'da İkta), devlete ait miri toprakların vergi gelirlerinin hizmet ve maaş karşılığı memur ve askerlere verilmesi, karşılığında cebelü adlı atlı asker yetiştirilmesidir.",
+      "karistirilan_kavram": "İltizam Sistemi (Mültezim)",
+      "farki": "Dirlik sisteminde toprak geliri karşılığında bölgede üretim, asayiş ve tımarlı sipahi sağlanır; İltizam sisteminde ise devlet acil nakit ihtiyacı için bir bölgenin vergi toplama hakkını açık artırmayla peşin bedel ödeyen Mültezim'e ihale eder."
+    },
+    {
+      "id": "kk-gk-05",
+      "ders_id": "genel-kultur",
+      "modul_id": "gk-tarih",
+      "kavram": "Dikey Hareketlilik vs. Yatay Hareketlilik",
+      "tanim": "Osmanlı toplum yapısında Dikey Hareketlilik, bireyin medrese eğitimi, kalemiye kâtipliği veya tımar sahibi olma gibi yollarla yönetilenlerden (reaya) yönetenler sınıfına geçmesidir.",
+      "karistirilan_kavram": "Yatay Hareketlilik",
+      "farki": "Dikey hareketlilik toplumsal sınıflar arası statü değişimini ifade ederken; Yatay hareketlilik ülke toprakları üzerinde coğrafi yer değiştirmeyi (Balkanlar'dan Anadolu'ya veya köyden kente göç) ifade eder."
+    },
+    {
+      "id": "kk-gk-06",
+      "ders_id": "genel-kultur",
+      "modul_id": "gk-cografya",
+      "kavram": "Fiyort-Skyer Yokluğu vs. Haliç-Watt Yokluğu",
+      "tanim": "Türkiye kıyılarında buzulların oluşturduğu Fiyort-Skyer kıyı tipleri ile okyanus gel-gitlerinin oluşturduğu Haliç (Estuar)-Watt kıyı tipleri görülmez.",
+      "karistirilan_kavram": "Matematik Konum vs. Özel Konum Nedeni",
+      "farki": "Fiyort ve Skyer kıyı tiplerinin görülmemesi orta kuşakta olmamızdan (Matematik Konum / enlem) kaynaklanır; Haliç ve Watt tiplerinin görülmemesi ise okyanuslara kıyımız olmaması ve güçlü gel-git yaşanmamasından (Özel Konum) kaynaklanır."
+    },
+    {
+      "id": "kk-gk-07",
+      "ders_id": "genel-kultur",
+      "modul_id": "gk-cografya",
+      "kavram": "Heyelan vs. Erozyon",
+      "tanim": "Heyelan, eğim, bol yağış, kar erimesi ve killi tabakaların etkisiyle toprağın alt tabakalarla birlikte kütlesel olarak kaymasıdır; Türkiye'de en çok Karadeniz'de ve ilkbaharda görülür.",
+      "karistirilan_kavram": "Erozyon",
+      "farki": "Heyelan ani ve kütlesel toprak kaymasıdır (ağaçlandırma tek başına önleyemez); Erozyon ise kurak iç bölgelerde verimli üst toprağın su ve rüzgârla yavaşça süpürülmesidir ve nöbetleşe ekim, eğime dik sürüm, ağaçlandırmayla önlenir."
+    },
+    {
+      "id": "kk-gk-08",
+      "ders_id": "genel-kultur",
+      "modul_id": "gk-cografya",
+      "kavram": "Tarımsal Nüfus Yoğunluğu vs. Aritmetik Nüfus Yoğunluğu",
+      "tanim": "Tarımsal Nüfus Yoğunluğu, tarım ve hayvancılıkla geçinen nüfusun bölgedeki tarım alanına bölünmesiyle bulunur; tarım alanı dar olan dağlık Karadeniz ve Doğu Anadolu'da yüksektir.",
+      "karistirilan_kavram": "Aritmetik Nüfus Yoğunluğu",
+      "farki": "Aritmetik yoğunluk toplam nüfusun yüzölçümüne bölünmesidir ve Marmara'da en yüksektir; Tarımsal yoğunlukta payda tarım alanı olduğu için geniş ovalı İç Anadolu'da düşük, engebeli ve dar tarım alanlı Doğu Karadeniz'de yüksektir."
+    },
+    {
+      "id": "kk-gk-09",
+      "ders_id": "genel-kultur",
+      "modul_id": "gk-guncel",
+      "kavram": "Türk Devletleri Teşkilatı (TDT) vs. TÜRKSOY",
+      "tanim": "Türk Devletleri Teşkilatı, 3 Ekim 2009 Nahçıvan Anlaşması ile kurulan, merkezi İstanbul'da bulunan siyasi ve ekonomik iş birliği örgütüdür (5 tam üye + Macaristan, Türkmenistan, KKTC gözlemci).",
+      "karistirilan_kavram": "TÜRKSOY (Uluslararası Türk Kültürü Teşkilatı)",
+      "farki": "TDT'nin merkezi İstanbul'dur ve Türkmenistan gözlemcidir; 1993'te kurulan TÜRKSOY'un merkezi ise Ankara'dadır, kültürel iş birliğine odaklanır ve Türkmenistan tam üyedir."
+    },
+    {
+      "id": "kk-gk-10",
+      "ders_id": "genel-kultur",
+      "modul_id": "gk-guncel",
+      "kavram": "Tuba Ağacı Nazariyesi vs. Kiraz Ağacı Teorisi",
+      "tanim": "Emrullah Efendi'nin savunduğu Tuba Ağacı Nazariyesi, eğitim reformunun yukarıdan aşağıya doğru yani önce yükseköğretimin (üniversitenin) güçlendirilmesiyle başlaması gerektiğini ileri sürer.",
+      "karistirilan_kavram": "Satı Bey'in Kiraz Ağacı Teorisi",
+      "farki": "Emrullah Efendi'nin Tuba Ağacı eğitimde tepeden (yükseköğretimden) başlamayı savunurken; Satı Bey'in Kiraz Ağacı Teorisi bunun tam tersine önce köklerin yani ilköğretimin sağlamlaştırılması gerektiğini savunur."
+    },
+    {
+      "id": "kk-gk-11",
+      "ders_id": "genel-kultur",
+      "modul_id": "gk-tarih",
+      "kavram": "Kut Anlayışı vs. Ülüş Sistemi",
+      "tanim": "Kut, İslamiyet öncesi Türk devletlerinde hükümdara devleti yönetme yetkisinin Gök Tanrı tarafından verildiğine inanılmasıdır; bu yetki kan yoluyla hükümdarın erkek çocuklarına geçer.",
+      "karistirilan_kavram": "Ülüş (Paylaşım) Sistemi",
+      "farki": "Kut yönetme yetkisinin ilahi kaynağını ifade ederken; Ülüş, ülke topraklarının ve ganimetin hanedan üyeleri ile boylar arasında paylaştırılması (ikili teşkilat ve taht kavgalarının ekonomik-siyasi zemini) anlamına gelir."
+    },
+    {
+      "id": "kk-gk-12",
+      "ders_id": "genel-kultur",
+      "modul_id": "gk-tarih",
+      "kavram": "Kümbet vs. Külliye",
+      "tanim": "Kümbet, Selçuklu ve erken Türk-İslam mimarisinde devlet adamları veya din büyükleri için inşa edilen, genellikle silindirik/çokgen gövdeli ve piramit/koni külahlı anıt mezardır.",
+      "karistirilan_kavram": "Külliye",
+      "farki": "Kümbet tek başına bir mezar yapısıyken; Külliye merkezinde cami bulunan ve etrafında medrese, şifahane, imarethane, hamam ve kervansaray gibi sosyal-eğitsel yapıların yer aldığı büyük mimari bütündür."
+    },
+    {
+      "id": "kk-gk-13",
+      "ders_id": "genel-kultur",
+      "modul_id": "gk-tarih",
+      "kavram": "Divan-ı Saltanat vs. Divan-ı Mezalim",
+      "tanim": "Türk-İslam devletlerinde Divan-ı Saltanat (Büyük Divan), vezir başkanlığında devletin günlük siyasi, mali ve askeri işlerinin görüşülüp karara bağlandığı yüksek yönetim organıdır.",
+      "karistirilan_kavram": "Divan-ı Mezalim",
+      "farki": "Divan-ı Saltanat yürütme ve yönetim organıyken; doğrudan sultanın başkanlık ettiği Divan-ı Mezalim, yüksek yargı kurulu niteliğindedir ve halkın idareciler hakkındaki şikâyetlerini ve ağır davaları çözer."
+    },
+    {
+      "id": "kk-gk-14",
+      "ders_id": "genel-kultur",
+      "modul_id": "gk-tarih",
+      "kavram": "Müsadere Sistemi vs. Gedik Sistemi",
+      "tanim": "Müsadere, Osmanlı Devleti'nde görevden alınan veya idam edilen devlet görevlilerinin haksız yollarla edindiği ya da görev gereği sahip olduğu mallarına devletçe el konulmasıdır.",
+      "karistirilan_kavram": "Gedik Sistemi",
+      "farki": "Müsadere özel mülkiyet birikimini ve feodal güç oluşumunu önlemeye yönelik idari-mali bir uygulamayken; Gedik, esnaf ve zanaatkârlara belirli bir mesleği veya dükkânı işletme hakkı tanıyan lonca tekel belgesidir."
+    },
+    {
+      "id": "kk-gk-15",
+      "ders_id": "genel-kultur",
+      "modul_id": "gk-tarih",
+      "kavram": "Tanzimat Fermanı (1839) vs. Islahat Fermanı (1856)",
+      "tanim": "Tanzimat Fermanı (Gülhane Hatt-ı Hümayunu), padişahın kendi iradesiyle ilan ettiği ve Müslüman-gayrimüslim ayrımı yapmaksızın tüm Osmanlı tebaasına can, mal, namus güvenliği ile kanun önünde eşitlik tanıyan belgedir.",
+      "karistirilan_kavram": "Islahat Fermanı (1856)",
+      "farki": "Tanzimat Fermanı tüm tebaayı kapsar ve dış baskıdan çok iç düzenleme kaygısıyla ilan edilmiştir; Islahat Fermanı ise Paris Antlaşması öncesi Avrupalı devletlerin baskısıyla özellikle gayrimüslimlere yeni hak ve imtiyazlar (devlet memurluğu, bedelli askerlik vb.) tanımıştır."
+    },
+    {
+      "id": "kk-gk-16",
+      "ders_id": "genel-kultur",
+      "modul_id": "gk-cografya",
+      "kavram": "Horst–Graben vs. Antiklinal–Senklinal",
+      "tanim": "Kırıklı dağ oluşumunda sert tabakaların fay hatları boyunca kırılıp yükselmesiyle oluşan bloklara Horst, çöken alanlara ise Graben denir (Ege Bölgesi'ndeki Kaz, Madra, Yunt, Bozdağlar ve Aydın dağları).",
+      "karistirilan_kavram": "Antiklinal ve Senklinal",
+      "farki": "Horst ve Graben kırıklı (faylı) yapıların yükselti ve çöküntü alanlarıdır; Antiklinal ve Senklinal ise esnek tabakaların yan basınçlarla kıvrılması sonucu oluşan kıvrım dağlarının yüksek (antiklinal) ve alçak (senklinal) kısımlarıdır (Kuzey Anadolu Dağları ve Toroslar)."
+    },
+    {
+      "id": "kk-gk-17",
+      "ders_id": "genel-kultur",
+      "modul_id": "gk-cografya",
+      "kavram": "Fön Rüzgârı vs. Meltem Rüzgârı",
+      "tanim": "Fön rüzgârı, bir dağ yamacı boyunca yükselip nemini bırakan hava kütlesinin diğer yamaçtan alçalırken her 100 metrede yaklaşık 1 °C ısınarak sıcak ve kuru esmesidir (Doğu Karadeniz ve Akdeniz kıyıları).",
+      "karistirilan_kavram": "Meltem Rüzgârları (Kara–Deniz, Dağ–Vadi)",
+      "farki": "Fön rüzgârı yer şekline bağlı alçalıcı ısınma etkisiyle ani kar erimesine ve mikroklima (Rize'de turunçgil, Iğdır'da pamuk) oluşumuna yol açar; Meltem rüzgârları ise günlük sıcaklık-basınç farkından doğan, yönünü gün içinde değiştiren yerel rüzgârlardır ve belirgin iklim değişikliği yaratmaz."
+    },
+    {
+      "id": "kk-gk-18",
+      "ders_id": "genel-kultur",
+      "modul_id": "gk-cografya",
+      "kavram": "Mutlak (Matematik) Konum vs. Göreceli (Özel) Konum",
+      "tanim": "Mutlak konum, Türkiye'nin 36°–42° kuzey paralelleri ile 26°–45° doğu meridyenleri arasındaki koordinatlarına (Ekvator ve Başlangıç Meridyeni'ne göre) bağlı özellikleridir.",
+      "karistirilan_kavram": "Göreceli (Özel) Konum",
+      "farki": "Dört mevsimin belirgin yaşanması, kuzeye gidildikçe gölge boyunun uzaması ve doğu-batı arası 76 dakikalık yerel saat farkı Mutlak Konum sonucudur; üç tarafın denizlerle çevrili olması, yükseltinin batıdan doğuya artması ve Boğazlara sahip olunması ise Göreceli Konum sonucudur."
+    },
+    {
+      "id": "kk-gk-19",
+      "ders_id": "genel-kultur",
+      "modul_id": "gk-cografya",
+      "kavram": "Delta Ovası vs. Karstik (Polye) Ova",
+      "tanim": "Delta ovası, akarsuların taşıdığı alüvyonları sığ ve gel-git etkisi az olan deniz kıyılarında biriktirmesiyle oluşan verimli kıyı ovalarıdır (Çukurova, Bafra, Çarşamba, Silifke).",
+      "karistirilan_kavram": "Karstik Ova (Polye)",
+      "farki": "Delta ovaları akarsu biriktirmesiyle kıyıda oluşur; Polyeler ise kalker (kireçtaşı) gibi çözünebilen kayaçların bulunduğu alanlarda (özellikle Batı Toroslar/Teke-Taşeli ve Göller Yöresi'nde) kimyasal çözünme sonucu oluşan geniş iç ovalardır (Tefenni, Acıpayam, Korkuteli, Elmalı)."
+    },
+    {
+      "id": "kk-gk-20",
+      "ders_id": "genel-kultur",
+      "modul_id": "gk-cografya",
+      "kavram": "Ekstansif Tarım vs. İntansif (Modern) Tarım",
+      "tanim": "İntansif (modern) tarım; sulama, gübreleme, kaliteli tohum ve makineleşme kullanılarak birim alandan yüksek verim alınan, iklim koşullarına bağımlılığın az olduğu tarım yöntemidir.",
+      "karistirilan_kavram": "Ekstansif (İlkel) Tarım",
+      "farki": "İntansif tarımda modern girdiler sayesinde her yıl düzenli ve yüksek verim alınırken; Ekstansif tarımda modern yöntemler sınırlıdır, verim yıllara ve yağış rejimine göre büyük dalgalanma gösterir ve nadas uygulaması yaygındır."
+    },
+    {
+      "id": "kk-ink-01",
+      "ders_id": "inkilap-tarihi",
+      "modul_id": "ink-milli-mucadele",
+      "kavram": "Islahat vs. İnkılap",
+      "tanim": "İnkılap, mevcut kurum ve düzeni kökten değiştirerek yerine çağdaş, ileri ve modern bir sistem kurmaktır; Atatürk inkılapları dış baskı olmaksızın, kararlı ve halkı da yücelten köklü dönüşümlerdir.",
+      "karistirilan_kavram": "Islahat (ve İhtilal)",
+      "farki": "Islahat mevcut düzeni yıkmadan belirli alanlarda yapılan kısmi iyileştirme ve düzeltmedir (Osmanlı ıslahatları gibi); İnkılap ise eski kurumu kaldırıp yerine tamamen yeni ve çağdaş bir sistem kurar."
+    },
+    {
+      "id": "kk-ink-02",
+      "ders_id": "inkilap-tarihi",
+      "modul_id": "ink-milli-mucadele",
+      "kavram": "Amasya Genelgesi vs. Amasya Görüşmeleri",
+      "tanim": "Amasya Genelgesi (22 Haziran 1919), Millî Mücadelenin gerekçesini, amacını ve yöntemini açıklayan, İstanbul Hükûmetine ilk kez tepki gösteren ihtilal bildirisidir.",
+      "karistirilan_kavram": "Amasya Görüşmeleri (20–22 Ekim 1919)",
+      "farki": "Amasya Genelgesi İstanbul Hükûmetine karşı bir başkaldırı ve ulusal çağrıdır; Amasya Görüşmeleri ise Damat Ferit'in istifası sonrası Ali Rıza Paşa Hükûmeti (Salih Paşa) ile Temsil Heyeti arasında yapılan ve Temsil Heyetinin hukuken tanındığı uzlaşma görüşmesidir."
+    },
+    {
+      "id": "kk-ink-03",
+      "ders_id": "inkilap-tarihi",
+      "modul_id": "ink-milli-mucadele",
+      "kavram": "Erzurum Kongresi vs. Sivas Kongresi",
+      "tanim": "Erzurum Kongresi (Temmuz-Ağustos 1919) toplanış bakımından bölgesel, aldığı kararlar bakımından ulusal bir kongredir; manda ilk kez reddedilmiş ve 9 kişilik Doğu Temsil Heyeti kurulmuştur.",
+      "karistirilan_kavram": "Sivas Kongresi (Eylül 1919)",
+      "farki": "Erzurum'da yalnızca Doğu cemiyetleri birleştirilip 9 kişilik bölgesel Temsil Heyeti kurulurken; Sivas hem toplanış hem kararlarıyla ulusaldır, tüm cemiyetler tek çatı altında birleşmiş, Temsil Heyeti 15 kişiyle tüm yurdu temsil etmiş ve manda kesin olarak reddedilmiştir."
+    },
+    {
+      "id": "kk-ink-04",
+      "ders_id": "inkilap-tarihi",
+      "modul_id": "ink-milli-mucadele",
+      "kavram": "Millî Bağımsızlık vs. Millî Egemenlik",
+      "tanim": "Millî Bağımsızlık, bir ulusun dış işgal, manda, himaye ve kapitülasyonlardan kurtularak özgür yaşamasıdır (Misak-ı Millî'nin temel ekseni).",
+      "karistirilan_kavram": "Millî Egemenlik (Ulusal İrade)",
+      "farki": "Millî Bağımsızlık dışa karşı tam özgürlükle (düşmanı yurttan atma, kapitülasyonları kaldırma) ilgilidir; Millî Egemenlik ise içte yönetim yetkisinin padişahtan alınıp millete verilmesiyle (TBMM, Saltanatın kaldırılması, Cumhuriyet) ilgilidir."
+    },
+    {
+      "id": "kk-ink-05",
+      "ders_id": "inkilap-tarihi",
+      "modul_id": "ink-milli-mucadele",
+      "kavram": "Osmanlı'nın Fiilen, Hukuken ve Resmen Sona Ermesi",
+      "tanim": "Osmanlı Devleti'nin tarih sahnesinden çekilişi üç ayrı hukuki-siyasi aşamada gerçekleşmiştir: Mondros Mütarekesi, Mudanya Mütarekesi ve Saltanatın Kaldırılması.",
+      "karistirilan_kavram": "Sona Erme Aşamalarının Karıştırılması",
+      "farki": "Osmanlı Devleti Mondros Mütarekesi (30 Ekim 1918) ile FİİLEN, Mudanya Mütarekesi (11 Ekim 1922 — İstanbul'un TBMM'ye devri) ile HUKUKEN, Saltanatın Kaldırılması (1 Kasım 1922) ile RESMEN sona ermiştir."
+    },
+    {
+      "id": "kk-ink-06",
+      "ders_id": "inkilap-tarihi",
+      "modul_id": "ink-inkilaplar-ilkeler",
+      "kavram": "Meclis Hükûmeti Sistemi vs. Kabine Sistemi",
+      "tanim": "I. TBMM döneminde uygulanan Meclis Hükûmeti sisteminde Meclis Başkanı aynı zamanda hükûmetin başkanıdır ve bakanlar Meclis içinden tek tek oylanarak seçilir.",
+      "karistirilan_kavram": "Kabine Sistemi (29 Ekim 1923)",
+      "farki": "Meclis Hükûmeti sisteminde bakanların tek tek seçilmesi hükûmet krizlerine yol açıyordu; Cumhuriyetin ilanıyla geçilen Kabine sisteminde ise Cumhurbaşkanı başbakanı atar, başbakan da uyumlu çalışacağı bakanları belirleyip Meclisin güvenoyuna sunar."
+    },
+    {
+      "id": "kk-ink-07",
+      "ders_id": "inkilap-tarihi",
+      "modul_id": "ink-inkilaplar-ilkeler",
+      "kavram": "Türk Medeni Kanunu (1926) vs. Kadınlara Siyasal Haklar (1930–1934)",
+      "tanim": "17 Şubat 1926 tarihli Türk Medeni Kanunu; resmî nikâh, tek eşlilik, mirasta-boşanmada eşitlik ve meslek seçme özgürlüğüyle kadını toplumsal ve hukuki alanda erkekle eşit konuma getirmiştir.",
+      "karistirilan_kavram": "Kadınlara Seçme ve Seçilme Hakları",
+      "farki": "Medeni Kanun (1926) kadınlara yalnızca medeni, sosyal ve ekonomik eşitlik tanımıştır; belediye (1930), muhtarlık (1933) ve milletvekili (1934) seçme-seçilme gibi siyasal haklar Medeni Kanun'la değil sonradan çıkarılan ayrı yasalarla verilmiştir."
+    },
+    {
+      "id": "kk-ink-08",
+      "ders_id": "inkilap-tarihi",
+      "modul_id": "ink-inkilaplar-ilkeler",
+      "kavram": "Halkçılık vs. Devletçilik",
+      "tanim": "Halkçılık, sınıfsız-imtiyazsız toplumu, kanun önünde eşitliği ve halk yararına sosyal dayanışmayı esas alır (Aşar'ın kaldırılması, Soyadı Kanunu, Medeni Kanun, Millet Mektepleri).",
+      "karistirilan_kavram": "Devletçilik",
+      "farki": "Halkçılık toplumsal eşitlik ve ayrıcalıkların kaldırılmasına odaklanırken; Devletçilik özel sermayenin yetersiz kaldığı büyük sanayi ve altyapı yatırımlarının planlı karma ekonomiyle devletçe yapılmasını (Sümerbank, Etibank, I. Beş Yıllık Plan) ifade eder."
+    },
+    {
+      "id": "kk-ink-09",
+      "ders_id": "inkilap-tarihi",
+      "modul_id": "ink-inkilaplar-ilkeler",
+      "kavram": "1921 Ankara Antlaşması vs. 1926 Ankara Antlaşması",
+      "tanim": "20 Ekim 1921 Ankara Antlaşması, Sakarya Zaferi sonrası Fransa ile imzalanarak Güney Cephesi'ni kapatan ve Hatay hariç Suriye sınırını çizen antlaşmadır.",
+      "karistirilan_kavram": "5 Haziran 1926 Ankara Antlaşması",
+      "farki": "1921 Ankara Antlaşması Fransa ile Suriye sınırı (Hatay) üzerine imzalanmıştır; 1926 Ankara Antlaşması ise İngiltere ile Irak sınırı (Musul Meselesi) üzerine imzalanmış ve Musul'un İngiliz mandasındaki Irak'a bırakılmasıyla bugünkü Irak sınırını çizmiştir."
+    },
+    {
+      "id": "kk-ink-10",
+      "ders_id": "inkilap-tarihi",
+      "modul_id": "ink-inkilaplar-ilkeler",
+      "kavram": "Balkan Antantı (1934) vs. Sadabat Paktı (1937)",
+      "tanim": "Balkan Antantı (9 Şubat 1934), İtalya'nın Balkanlar'a yönelik yayılmacılığına karşı Türkiye, Yunanistan, Yugoslavya ve Romanya arasında imzalanarak Türkiye'nin batı sınırını güvenceye almıştır.",
+      "karistirilan_kavram": "Sadabat Paktı (9 Temmuz 1937)",
+      "farki": "Balkan Antantı batı sınırlarımızı koruyan Avrupa/Balkan eksenli ittifaktır (TaYYaR); Sadabat Paktı ise İtalya'nın Ortadoğu tehdidine karşı Türkiye, İran, Irak ve Afganistan arasında imzalanarak doğu sınırlarımızı güvenceye alan ittifaktır."
+    },
+    {
+      "id": "kk-ink-11",
+      "ders_id": "inkilap-tarihi",
+      "modul_id": "ink-milli-mucadele",
+      "kavram": "Kuvay-ı Milliye vs. Düzenli Ordu",
+      "tanim": "Kuvay-ı Milliye, Mondros sonrası işgallere karşı halkın kendi imkânlarıyla oluşturduğu, bölgesel nitelikli, gönüllü silahlı direniş birlikleridir.",
+      "karistirilan_kavram": "Düzenli Ordu (Batı Cephesi)",
+      "farki": "Kuvay-ı Milliye düşmanı oyalayıp ulusal bilinci canlı tutmuş ancak disiplinsizlik ve tek merkezden yönetilmeme nedeniyle kesin zafer için yetersiz kalmıştır; TBMM'nin kurduğu Düzenli Ordu ise Gediz Muharebeleri sonrası oluşturulmuş ve Batı Cephesi'nde kesin zaferi kazanmıştır."
+    },
+    {
+      "id": "kk-ink-12",
+      "ders_id": "inkilap-tarihi",
+      "modul_id": "ink-milli-mucadele",
+      "kavram": "Havza Genelgesi (28 Mayıs 1919) vs. Amasya Genelgesi (22 Haziran 1919)",
+      "tanim": "Havza Genelgesi, Mustafa Kemal'in Samsun'a çıktıktan sonra yayınladığı ve işgallerin mitingler, telgraflar ve protestolarla kınanmasını, azınlıklara taşkınlık yapılmamasını isteyen ulusal uyanış bildirisidir.",
+      "karistirilan_kavram": "Amasya Genelgesi (22 Haziran 1919)",
+      "farki": "Havza Genelgesi halkı işgallere karşı bilinçlendirip protestoya çağırırken; Amasya Genelgesi 'Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır' maddesiyle Millî Mücadelenin amacını, gerekçesini ve yöntemini belirleyen ihtilal bildirisidir."
+    },
+    {
+      "id": "kk-ink-13",
+      "ders_id": "inkilap-tarihi",
+      "modul_id": "ink-milli-mucadele",
+      "kavram": "Teşkilat-ı Esasiye (1921) vs. 1924 Anayasası",
+      "tanim": "Teşkilat-ı Esasiye (20 Ocak 1921), Millî Mücadele yıllarında çıkarılan, olağanüstü koşullara uygun, yumuşak/kısa (23 madde + 1 geçici madde) bir çerçeve anayasadır.",
+      "karistirilan_kavram": "1924 Anayasası",
+      "farki": "1921 Anayasası güçler birliği ve Meclis Hükûmeti sistemini benimserken; 1924 Anayasası Cumhuriyetin ilanı sonrası yürürlüğe giren, sert ve uzun (105 madde) bir anayasadır, karma hükûmet sistemini benimsemiş ve 1928'de 'Devletin dini İslam'dır' ibaresi çıkarılarak 1937'de Atatürk ilkeleri eklenmiştir."
+    },
+    {
+      "id": "kk-ink-14",
+      "ders_id": "inkilap-tarihi",
+      "modul_id": "ink-milli-mucadele",
+      "kavram": "Gümrü Antlaşması (1920) vs. Kars Antlaşması (1921)",
+      "tanim": "Gümrü Antlaşması (3 Aralık 1920), TBMM'nin Ermenistan ile imzaladığı, Doğu Cephesi'ni kapatan ve TBMM'nin uluslararası alandaki ilk askerî-siyasi zaferi sayılan antlaşmadır.",
+      "karistirilan_kavram": "Kars Antlaşması (13 Ekim 1921)",
+      "farki": "Gümrü Antlaşması TBMM'yi ve Misak-ı Millî'yi tanıyan ilk antlaşmadır ancak Sovyet Rusya'nın Ermenistan'ı işgali üzerine yürürlüğe girememiştir; Sakarya Zaferi sonrası Kafkas Cumhuriyetleriyle (Azerbaycan, Ermenistan, Gürcistan) imzalanan Kars Antlaşması ise doğu sınırımıza bugünkü kesin şeklini vermiştir."
+    },
+    {
+      "id": "kk-ink-15",
+      "ders_id": "inkilap-tarihi",
+      "modul_id": "ink-milli-mucadele",
+      "kavram": "Moskova Antlaşması (16 Mart 1921) vs. Lozan Barış Antlaşması (24 Temmuz 1923)",
+      "tanim": "Moskova Antlaşması, I. İnönü Zaferi sonrası TBMM ile Sovyet Rusya arasında imzalanan, Sovyet Rusya'nın TBMM'yi ve Misak-ı Millî'yi tanıdığı ilk büyük Avrupalı devlet antlaşmasıdır (Batum Gürcistan'a bırakılmıştır).",
+      "karistirilan_kavram": "Lozan Barış Antlaşması (1923)",
+      "farki": "Moskova Antlaşması yalnızca iki yeni rejimin (TBMM ve Sovyet Rusya) ortak düşmana karşı imzaladığı ikili dostluk antlaşmasıdır; Lozan ise İtilaf Devletleri ve tüm dünyaya Türkiye'nin tam bağımsızlığını hukuken ve resmen kabul ettiren barış antlaşmasıdır."
+    },
+    {
+      "id": "kk-ink-16",
+      "ders_id": "inkilap-tarihi",
+      "modul_id": "ink-inkilaplar-ilkeler",
+      "kavram": "Tevhid-i Tedrisat Kanunu (3 Mart 1924) vs. Maarif Teşkilatı Hakkında Kanun (2 Mart 1926)",
+      "tanim": "Tevhid-i Tedrisat Kanunu, Türkiye'deki tüm bilim ve öğretim kurumlarını (medreseler, azınlık ve yabancı okullar dâhil) tek çatı altında Maarif Vekâletine bağlayarak eğitimde ikiliğe son veren yasadır.",
+      "karistirilan_kavram": "Maarif Teşkilatı Hakkında Kanun (1926)",
+      "farki": "Tevhid-i Tedrisat (1924) okulları tek bakanlık çatısında birleştirip laik-çağdaş eğitimin temelini atmıştır; Maarif Teşkilatı Kanunu (1926) ise bu çatı altındaki ilköğretim, ortaöğretim ve müfredatın esaslarını düzenleyerek devlet izni olmadan okul açılmasını yasaklamıştır."
+    },
+    {
+      "id": "kk-ink-17",
+      "ders_id": "inkilap-tarihi",
+      "modul_id": "ink-inkilaplar-ilkeler",
+      "kavram": "Cumhuriyetçilik vs. Milliyetçilik",
+      "tanim": "Cumhuriyetçilik, egemenliğin bir kişi, sınıf veya zümreye değil doğrudan millete ait olmasını ve devlet başkanının seçimle belirlenmesini esas alan yönetim ilkesidir.",
+      "karistirilan_kavram": "Milliyetçilik (Ulusçuluk)",
+      "farki": "Cumhuriyetçilik siyasal yönetim biçimi ve seçme-seçilme mekanizmasına (TBMM, Saltanatın kaldırılması, 1923 ilanı) odaklanırken; Milliyetçilik dil, tarih, kültür ve ülkü birliğine dayalı bağımsız ulus bilincini (TTK, TDK, Kabotaj Kanunu) esas alır."
+    },
+    {
+      "id": "kk-ink-18",
+      "ders_id": "inkilap-tarihi",
+      "modul_id": "ink-inkilaplar-ilkeler",
+      "kavram": "Laiklik vs. İnkılapçılık",
+      "tanim": "Laiklik, devlet ve hukuk düzeninin akıl ve bilime dayandırılması, din ve vicdan özgürlüğünün güvence altına alınması, din işlerinin siyaset ve devlet yönetiminden ayrılmasıdır.",
+      "karistirilan_kavram": "İnkılapçılık (Devrimcilik)",
+      "farki": "Laiklik akıl-bilim esaslı hukuk ve din-devlet ayrımını ifade ederken (Halifeliğin kaldırılması, Medeni Kanun, Şeriye Vekâletinin kaldırılması); İnkılapçılık bütün Atatürk ilkelerini dinamik tutan, çağdaşlaşmayı ve sürekli yenileşmeyi savunan kapsayıcı ilkedir."
+    },
+    {
+      "id": "kk-ink-19",
+      "ders_id": "inkilap-tarihi",
+      "modul_id": "ink-inkilaplar-ilkeler",
+      "kavram": "Aşar Vergisinin Kaldırılması (1925) vs. Teşvik-i Sanayi Kanunu (1927)",
+      "tanim": "Aşar (Öşür) vergisinin kaldırılması (17 Şubat 1925), köylünün ağır ürün vergisi yükünü ortadan kaldırarak tarımsal üretimi rahatlatan ve Halkçılık ilkesiyle doğrudan örtüşen ekonomik düzenlemedir.",
+      "karistirilan_kavram": "Teşvik-i Sanayi Kanunu (1927)",
+      "farki": "Aşar'ın kaldırılması köylüyü ve tarımı koruyan sosyal-ekonomik bir adımken; Teşvik-i Sanayi Kanunu özel girişimcileri sanayi yatırımlarına yönlendirmek amacıyla vergi muafiyeti ve arsa desteği sağlayan, ancak 1929 Dünya Ekonomik Bunalımı sonrası yetersiz kalıp Devletçiliğe geçişi hızlandıran yasadır."
+    },
+    {
+      "id": "kk-ink-20",
+      "ders_id": "inkilap-tarihi",
+      "modul_id": "ink-inkilaplar-ilkeler",
+      "kavram": "Millet Mektepleri (1928) vs. Halkevleri (1932)",
+      "tanim": "Millet Mektepleri (1928), Harf İnkılabı sonrasında 16–45 yaş arası vatandaşlara yeni Türk alfabesiyle okuma-yazma öğretmek amacıyla açılan yaygın eğitim kurumlarıdır.",
+      "karistirilan_kavram": "Halkevleri (1932)",
+      "farki": "Millet Mektepleri doğrudan yeni harflerle okuma-yazma seferberliğine odaklanırken; Halkevleri Cumhuriyetin ilke ve inkılaplarını halka benimsetmek, kültür, sanat, spor, tarih ve dil alanlarında toplumsal aydınlanma sağlamak amacıyla kurulmuştur."
+    }
+  ]
+}

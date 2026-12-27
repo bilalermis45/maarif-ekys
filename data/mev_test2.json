@@ -1,0 +1,180 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5018",
+  "modul_adi": "4483, 4688, 5018, 5442 ve 1 Sayılı CBK",
+  "test_no": 2,
+  "test_adi": "4483, 4688, 5018, 5442 ve 1 Sayılı CBK — ÖSYM Testi 2",
+  "sorular": [
+    {
+      "id": "mev-t2-s01",
+      "kazanim": "4483 sayılı Kanun'da soruşturma izni karar süresini ve uzatma sınırını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'a göre yetkili merci, soruşturma izni konusundaki kararını suçun öğrenilmesinden itibaren ön inceleme dâhil en geç kaç gün içinde verir ve bu süre zorunlu hâllerde bir defa en fazla kaç gün uzatılabilir?",
+      "siklar": {
+        "A": "En geç 30 gün — En fazla 15 gün",
+        "B": "En geç 15 gün — En fazla 15 gün uzatma süresi",
+        "C": "En geç 30 gün — En fazla 30 gün uzatma süresi",
+        "D": "En geç 45 gün — En fazla 15 gün uzatma süresi",
+        "E": "En geç 60 gün — En fazla 30 gün uzatma süresi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 'Süre' başlıklı hükmüne göre yetkili merci, soruşturma izni konusundaki kararını suçun öğrenilmesinden itibaren ön inceleme dâhil en geç 30 gün içinde verir; bu süre zorunlu hâllerde 15 günü geçmemek üzere bir defa uzatılabilir. İtiraz süresi ise tebliğden itibaren 10 gündür.",
+      "ilgili_kavramlar": ["4483 Sayılı Kanun", "Ön İnceleme Süresi", "Soruşturma İzni"]
+    },
+    {
+      "id": "mev-t2-s02",
+      "kazanim": "5442 sayılı İl İdaresi Kanunu'nda mülki idare kuruluş ve değişiklik usullerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre bir ilçenin başka bir ile bağlanması ile il ve ilçe kurulması aşağıdaki işlemlerden hangisiyle gerçekleştirilir?",
+      "siklar": {
+        "A": "İçişleri Bakanlığının tasvibi ile",
+        "B": "Kanun ile",
+        "C": "Cumhurbaşkanı onayı ile",
+        "D": "İl Genel Meclisi kararı ile",
+        "E": "Cumhurbaşkanlığı kararnamesi ile"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı Kanun'a göre il ve ilçe kurulması, kaldırılması, merkezlerinin belirtilmesi, adlarının değiştirilmesi ve bir ilçenin başka bir ile bağlanması kanun ile yapılır. İl-ilçe-bucak sınırlarının değiştirilmesi veya bir köyün başka il/ilçeye bağlanması Cumhurbaşkanı onayı ile; aynı ilçe içinde köy adlarının değiştirilmesi ve köylerin birleştirilmesi ise İçişleri Bakanlığının tasvibiyle gerçekleştirilir.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "İl ve İlçe Kurulması", "Cumhurbaşkanı Onayı", "İçişleri Bakanlığı Tasvibi"]
+    },
+    {
+      "id": "mev-t2-s03",
+      "kazanim": "1 Sayılı CBK'da Millî Eğitim Bakanlığı hizmet birimlerinin temel görevlerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi'ne göre Millî Eğitim Bakanlığının 'bilimsel danışma ve inceleme organı' olarak tanımlanan hizmet birimi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü",
+        "B": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü",
+        "C": "Talim ve Terbiye Kurulu Başkanlığı",
+        "D": "Strateji Geliştirme Başkanlığı",
+        "E": "Teftiş Kurulu Başkanlığı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1 Sayılı CBK'da Talim ve Terbiye Kurulu Başkanlığı doğrudan Bakanlığın bilimsel danışma ve inceleme organı olarak tanımlanmıştır; öğretim programlarını ve ders kitaplarını inceleyip görüşünü Bakana sunar ve yurt dışı denklik ilke kararlarını Bakan onayına arz eder. Teftiş Kurulu Başkanlığı ise Bakanın emri veya onayıyla rehberlik, denetim, inceleme ve soruşturma yürütür.",
+      "ilgili_kavramlar": ["1 Sayılı CBK", "Talim ve Terbiye Kurulu Başkanlığı", "Teftiş Kurulu Başkanlığı"]
+    },
+    {
+      "id": "mev-t2-s04",
+      "kazanim": "4688 sayılı Kanun'da sendika kuruluşu, organlar ve toplu sözleşme kurallarını ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Sendikalar meslek veya işyeri esasına göre değil, hizmet kolu esasına göre Türkiye çapında faaliyette bulunmak üzere kurulur.",
+        "B": "Değişik hizmet kollarında kurulmuş en az beş sendika bir araya gelerek tüzel kişiliği olan konfederasyon oluşturabilir.",
+        "C": "Sendika şubeleri en az 400 üye ile kurulur ve sendika genel kurulunda yönetim ile denetleme kurulu üyeleri delege sayılır.",
+        "D": "Toplu sözleşme görüşmeleri son rakamı çift olan yıllarda ağustos ayında yapılır ve bir mali yıl geçerlidir.",
+        "E": "Sendika üyeliğinden çekilme, kamu görevlisinin dilekçeyi kurumuna verdiği tarihten itibaren otuz gün sonra geçerli olur."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'a göre toplu sözleşme görüşmeleri son rakamı çift olan yıllarda değil, son rakamı tek olan yıllarda ağustos ayının ilk iş günü başlar ve sözleşme hükümleri takip eden iki malî yıl için geçerlidir. Konfederasyon için en az 5 sendika, şube için en az 400 üye ve çekilmenin 30 gün sonra geçerli olması ise kanunun açık hükümleridir.",
+      "ilgili_kavramlar": ["4688 Sayılı Kanun", "Toplu Sözleşme", "Konfederasyon", "Sendika Şubesi"]
+    },
+    {
+      "id": "mev-t2-s05",
+      "kazanim": "5018 sayılı Kanun'da harcama yetkilisi, muhasebe yetkilisi ve bütçe kontrol kurallarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre harcama süreci ve denetime ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Harcama yetkilisi ile muhasebe yetkilisi görevi aynı kişide birleşemez.\nII. Harcama yetkisinin devredilmesi hâlinde yetkiyi devredenin idari sorumluluğu tamamen ortadan kalkar.\nIII. Muhasebe yetkilisi, belgesi eksik veya hatalı ödeme emri belgelerini düzeltilmek üzere en geç bir iş günü içinde gerekçeli olarak harcama yetkilisine yazılı gönderir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'a göre harcama yetkilisi ile muhasebe yetkilisi görevi aynı kişide birleşemez ve muhasebe yetkilisi hatalı/eksik ödeme emri belgelerini en geç 1 iş günü içinde gerekçesiyle harcama yetkilisine yazılı olarak iade eder. II. öncül yanlıştır çünkü harcama yetkisinin devredilmesi, yetkiyi devredenin idari sorumluluğunu ortadan kaldırmaz.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Harcama Yetkilisi", "Muhasebe Yetkilisi", "Yetki Devri Sorumluluğu"]
+    },
+    {
+      "id": "mev-t2-s06",
+      "kazanim": "5442 sayılı Kanun'da vali ile kaymakamın yetki ve disiplin farklarını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre vali ve kaymakamın hukuki durumları ve yetkilerine ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Vali ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtası; kaymakam ise ilçede Cumhurbaşkanının idari yürütme vasıtasıdır.\nII. Vali savunma aldıktan sonra uyarma, kınama ve beş günlüğe kadar aylıktan kesme; kaymakam ise uyarma ve kınama cezası verebilir.\nIII. Olağanüstü hâllerde kaymakamlar İçişleri Bakanlığı ve diğer bakanlıklarla doğrudan muhabere edebilir ve bu muhaberelerden valiye bilgi verir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı Kanun'da vali ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtası, kaymakam ise ilçede idari yürütme vasıtası olarak tanımlanır. Vali uyarma, kınama ve 5 günlüğe kadar aylıktan kesme cezası verebilirken kaymakam yalnızca uyarma ve kınama verebilir; ayrıca kaymakamlar olağanüstü hâllerde bakanlıklarla doğrudan yazışıp valiye bilgi verebilirler. Üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "Vali Yetkileri", "Kaymakam Yetkileri", "Doğrudan Muhabere"]
+    },
+    {
+      "id": "mev-t2-s07",
+      "kazanim": "1 Sayılı CBK'da MEB genel müdürlüklerinin görev dağılımını ayrıştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi'nin Millî Eğitim Bakanlığı bölümüne göre aşağıdaki birim-görev eşleştirmelerinden hangileri doğrudur?\n\nI. Bilgi İşlem Genel Müdürlüğü — MEBBİS ve e-Okul uygulamaları ile elektronik imza ve belge uygulamalarını yürütmek\nII. Destek Hizmetleri Genel Müdürlüğü — Öğretmenevi, akşam sanat okulu ve sosyal tesisler ile ders kitaplarının temini işlerini yürütmek\nIII. Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü — 1416 sayılı Kanun kapsamında yurt dışına yükseköğrenime gönderileceklerin işlerini yürütmek",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1 Sayılı CBK'ya göre MEBBİS ve e-Okul uygulamaları Bilgi İşlem Genel Müdürlüğüne; ders kitaplarının temini, döner sermaye ve öğretmenevleri Destek Hizmetleri Genel Müdürlüğüne; 1416 sayılı Kanun kapsamındaki yurt dışı yükseköğrenim işlemleri ise Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğüne aittir. Bu nedenle üç eşleştirme de doğrudur.",
+      "ilgili_kavramlar": ["1 Sayılı CBK", "Bilgi İşlem GM", "Destek Hizmetleri GM", "Yükseköğretim ve Yurt Dışı Eğitim GM"]
+    },
+    {
+      "id": "mev-t2-s08",
+      "kazanim": "4483 sayılı Kanun'da suç tarihi, iştirak, ön inceleme ve itiraz kurallarını vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilin merkez ilçesindeki lisede görevli okul müdürü ile aynı ilin bir dış ilçesinde görevli şube müdürünün birlikte görevleri sebebiyle bir suça iştirak ettikleri iddia edilmiş; Cumhuriyet başsavcısı kaybolma ihtimali bulunan delilleri tespit ederek soruşturma izni istemiştir. Yapılan ön inceleme sonunda yetkili merci soruşturma izni verilmemesine karar vermiştir.\n\n4483 sayılı Kanun'a göre bu süreçte aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Soruşturma izni verilmemesi kararına karşı yalnızca hakkında inceleme yapılan kamu görevlileri ve vekilleri itiraz edebilir.",
+        "B": "İzin üst memurun merciinden istenir; izni vermeme kararına başsavcılık veya şikâyetçi 10 gün içinde itiraz edebilir.",
+        "C": "Cumhuriyet başsavcısı izin istemeden önce mutlaka şüphelilerin ifadesini alıp ön inceleme raporunu düzenlemek zorundadır.",
+        "D": "Soruşturma aşamasında suçun hukuki niteliğinin değişmesi durumunda yetkili merciden yeniden soruşturma izni alınması zorunludur.",
+        "E": "İtiraz üzerine yetkili Bölge İdare Mahkemesinin vereceği kararlara karşı Danıştay İkinci Dairesine temyiz yolu açıktır."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'a göre ast memur ile üst memurun aynı fiile iştiraki hâlinde soruşturma izni üst memurun bağlı olduğu merciden istenir; soruşturma izni verilmemesine ilişkin karara karşı ise Cumhuriyet başsavcılığı veya şikâyetçi tebliğden itibaren 10 gün içinde itiraz edebilir. Başsavcı izin istemeden memurun ifadesine başvuramaz, suçun hukuki niteliğinin değişmesi yeni izin gerektirmez ve itiraz mercii kararları kesindir.",
+      "ilgili_kavramlar": ["4483 Sayılı Kanun", "İştirak", "İtiraz Hakkı", "10 Günlük Süre"]
+    },
+    {
+      "id": "mev-t2-s09",
+      "kazanim": "4688 sayılı Kanun'da işyeri sendika temsilcisi sayısı, izin süresi ve yetki tespiti kurallarını uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bünyesinde 250 kamu görevlisinin çalıştığı bir eğitim kampüsünde A Sendikasının 130, B Sendikasının 80 üyesi bulunmaktadır. Her yıl mayıs ayında yapılan üye tespitinin ardından okul yönetimi ile sendika temsilcileri işyeri temsilcilerinin sayısı ve haftalık izin hakları konusunda görüş ayrılığına düşmüştür.\n\n4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "En çok üyeli A Sendikası en çok iki işyeri sendika temsilcisi seçebilir ve temsilciler haftada 4 saat izinli sayılır.",
+        "B": "A Sendikası en çok üç işyeri sendika temsilcisi seçebilir ve temsilciler haftada bir tam iş günü kurumlarından izinli sayılır.",
+        "C": "İşyerinde en çok üye kaydeden A Sendikasının seçtiği temsilciye 'sendika işyeri temsilcisi', B Sendikasının seçtiğine 'işyeri sendika temsilcisi' denir.",
+        "D": "Üye tespiti her yıl 15 Haziran itibarıyla yapılır ve sonuçlara itiraz süresi on beş iş günü içinde Ankara İdare Mahkemesine yapılır.",
+        "E": "Kamu işvereni, işyeri sendika temsilcisinin görev yerini hiçbir gerekçe göstermeden idari takdir yetkisiyle değiştirebilir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'a göre bir işyerinde en çok üyeye sahip sendika 'işyeri sendika temsilcisi' seçer; işyerindeki kamu görevlisi sayısı 201-600 arasında ise en çok 2 temsilci seçilebilir ve bu temsilciler görevlerini haftada 4 saat izinli sayılarak yürütürler. Haftada 1 gün izin aylıksız izne ayrılmayan yönetim kurulu üyelerine aittir; üye tespiti ise 15 Mayıs'ta yapılır ve itiraz 5 iş günü içinde Ankara İş Mahkemesine yöneltilir.",
+      "ilgili_kavramlar": ["4688 Sayılı Kanun", "İşyeri Sendika Temsilcisi", "Sendika İşyeri Temsilcisi", "15 Mayıs Tespiti"]
+    },
+    {
+      "id": "mev-t2-s10",
+      "kazanim": "5018 sayılı Kanun'da ödenek üstü harcama, ön ödeme ve MEB yüklenme istisnalarını vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir millî eğitim biriminde harcama yetkilisi, kamu zararı oluşturmamakla birlikte ödenek gönderme belgesindeki ödenek miktarını aşarak harcama talimatı vermiştir. Aynı dönemde bir mutemede acil gider için avans verilmiş ve ayrıca ertesi yıla geçen taşımalı eğitim ile yemek hizmeti sözleşmesi planlanmıştır.\n\n5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre bu durumlara ilişkin aşağıdaki değerlendirmelerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Ödenek üstü harcama talimatı kamu zararı doğurmadığı için harcama yetkilisine hiçbir mali yaptırım veya idari para cezası uygulanamaz.",
+        "B": "Mutemet avanstan harcadığı tutara ilişkin belgeleri üç ay içinde, kredilerde ise bir ay içinde muhasebe yetkilisine teslim etmek zorundadır.",
+        "C": "Üst yönetici harcama yetkilisine iki kat net ödeme tutarına kadar para cezası verir; MEB taşıma ve yemek yüklenmesinde %50 sınırı aranmaz.",
+        "D": "5018 sayılı Kanun'da düzenlenen para cezalarını vermeye yetkili merci Sayıştay olup, bu cezalar aylık net ödemenin yarısı oranında kesilerek tahsil edilir.",
+        "E": "Kamu zararları ile para cezalarının tespit ve tahsilinde zamanaşımı süresi ilgili mali yılın sonundan itibaren beş yıldır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'a göre kamu zararı oluşturmasa bile ödenek üstü harcama talimatı veren harcama yetkilisine ilgili idarenin üst yöneticisince bir aylık net ödemeler toplamının iki katına kadar para cezası verilir (net ödemenin 1/4'ü kesilerek tahsil edilir); ayrıca ertesi yıla geçen taşıma, koruma-güvenlik, temizlik ve yemek hizmetlerinde %50 ödenek sınırı MEB için aranmaz. Avans mahsup süresi 1 ay (kredilerde 3 ay), kamu zararı ve para cezası zamanaşımı ise 10 yıldır.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Ödenek Üstü Harcama", "Ertesi Yıla Geçen Yüklenme", "Avans ve Kredi Mahsubu"]
+    }
+  ]
+}

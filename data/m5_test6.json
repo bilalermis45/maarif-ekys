@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-5",
+  "modul_adi": "Farklılaştırma ve Kapsayıcılık (Zenginleştirme, Destekleme, Okul Temelli Planlama)",
+  "test_no": 6,
+  "test_adi": "Destekleme Yaklaşımı I — Temel Felsefe, Akranlarına Yetişme Hedefi ve SDB Benlik Becerileri İlişkisi",
+  "sorular": [
+    {
+      "id": "m5-t6-s01",
+      "kazanim": "Destekleme boyutunun hedef kitlesini ve uyarlama kapsamını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre farklılaştırılmış öğretimin destekleme boyutu hangi öğrenciler için ve hangi boyutlardaki uyarlamaları kapsar?",
+      "siklar": {
+        "A": "Akranlarından daha ileri düzeyde olan öğrenciler için yalnızca içerik ve ürün boyutlarındaki derinleştirme uygulamalarını",
+        "B": "Sadece özel eğitim okullarına devam eden öğrenciler için yalnızca fiziksel mekân düzenlemelerini",
+        "C": "Sınav kaygısı yaşayan tüm öğrenciler için yalnızca sonuç odaklı ölçme değişikliklerini",
+        "D": "Program dışı etkinliklere katılan öğrenciler için yalnızca sosyal sorumluluk planlamalarını",
+        "E": "Daha fazla zaman ve tekrara ihtiyaç duyan öğrenciler için içerik, süreç, ürün ve öğrenme ortamı uyarlamalarını"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de destekleme boyutu, öğrenme sürecinde daha fazla zaman ve tekrara ihtiyaç duyan öğrenciler için içerik, süreç, ürün ve öğrenme ortamındaki uyarlamaları kapsayan yaklaşım olarak tanımlanır. Akranlarından ileri düzeydeki öğrenciler için yapılan genişletilmiş ve derinlemesine düzenlemeler ise zenginleştirme kapsamındadır.",
+      "ilgili_kavramlar": ["Destekleme", "Zaman ve Tekrar İhtiyacı", "Dört Boyutlu Uyarlama"]
+    },
+    {
+      "id": "m5-t6-s02",
+      "kazanim": "Destekleme yaklaşımının temel hedefi olan akranlarına yetişme amacını kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre öğrencilerin bireysel ihtiyaçlarına ve öğrenme hızlarına uygun olarak içerik, süreç, ürün ve öğrenme ortamını destekleyen destekleme yaklaşımının temel amacı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğrencileri program dışındaki ileri disiplinlerle tanıştırarak hızlandırmak",
+        "B": "Öğrencileri sınıf içi ortak etkinliklerden ayırarak bağımsız özel müfredata geçirmek",
+        "C": "Öğrencilerin performans yönünden sınıftaki akranlarına yetişebilmelerini desteklemek",
+        "D": "Öğrencilerin yalnızca temel okuma ve hesaplama gibi tekil becerilerle yetinmesini sağlamak",
+        "E": "Öğretim programındaki öğrenme çıktılarının yarısını bu öğrenciler için iptal etmek"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de destekleme yaklaşımının amacı, 'öğrencilerin performans yönünden sınıftaki akranlarına yetişebilmelerinin desteklenmesidir' biçiminde açıkça belirtilir. Program dışı ileri disiplinlere açılmak zenginleştirmeye aittir; temel tekil becerilerle yetinmek ise metnin hedeflerin sürecin bütününü kapsayacak biçimde genişletilmesi ilkesiyle çelişir.",
+      "ilgili_kavramlar": ["Destekleme Amacı", "Akranlarına Yetişme", "Öğrenme Hızı"]
+    },
+    {
+      "id": "m5-t6-s03",
+      "kazanim": "Destekleme yaklaşımında geliştirilmesi vurgulanan SDB Benlik Becerilerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'in Destekleme bölümünde, içerik ve öğrenme ortamlarının geliştirmesi gereken önemli unsurlar arasında sayılan sosyal-duygusal öğrenme becerileri aşağıdakilerden hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Kendini tanıma (öz farkındalık), kendini düzenleme ve kendine uyarlama",
+        "B": "İletişim, iş birliği ve sosyal farkındalık sosyal yaşam becerileri",
+        "C": "Uyum, esneklik ve sorumlu karar verme ortak/birleşik becerileri",
+        "D": "Bilgi okuryazarlığı, dijital okuryazarlık, veri ve görsel okuryazarlık becerileri",
+        "E": "Merak, bağımsızlık, azim, kararlılık ve seçicilik benlik eğilimleri"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'in 1.4.9.2 Destekleme bölümünde içerik ve öğrenme ortamlarının sosyal-duygusal öğrenme becerilerinde yer alan kendini tanıma (öz farkındalık), kendini düzenleme (öz düzenleme) ve kendine uyarlama (öz yansıtma) becerilerini geliştirmesinin önemli bir unsur olduğu açıkça vurgulanır. İletişim-iş birliği-sosyal farkındalık (SDB2) ile uyum-esneklik-sorumlu karar verme (SDB3) diğer SDB gruplarıdır.",
+      "ilgili_kavramlar": ["SDB Benlik Becerileri", "Öz Farkındalık", "Öz Düzenleme", "Öz Yansıtma", "Destekleme"]
+    },
+    {
+      "id": "m5-t6-s04",
+      "kazanim": "Desteklemeye ihtiyaç duyan öğrencilere yönelik temel felsefi kabulleri analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nin Destekleme bölümündeki öğrenci bakış açısına ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Daha fazla zaman ve tekrara ihtiyaç duymak, öğrencilerin öğrenme becerilerinin düşük olduğu anlamına gelmez.\nII. Bu öğrenciler derinlemesine düşünme ve problem çözme konusunda yetenekli olabilir.\nIII. Önemli olan bu öğrencilerin kendi hızlarında ilerleyebilmeleri için gereken zamanı ve desteği almalarıdır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin, daha fazla zaman ve tekrar ihtiyacının öğrenme becerisinin düşük olduğu anlamına gelmediğini, bu öğrencilerin derinlemesine düşünme ve problem çözme konusunda yetenekli olabileceğini ve asıl önemli olanın kendi hızlarında ilerleyebilmeleri için gereken zaman ve desteği almaları olduğunu vurgular. Üç öncül de birebir doğrudur.",
+      "ilgili_kavramlar": ["Destekleme Felsefesi", "Derinlemesine Düşünme", "Kendi Hızında İlerleme"]
+    },
+    {
+      "id": "m5-t6-s05",
+      "kazanim": "Destekleme sürecinde öğretmenin rolünü ve eğitim hedeflerinin kapsamını ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'e göre destekleme sürecinde öğretmenlerin rolü ve ortalamanın gerisinde olan öğrenciler için eğitim hedeflerinin kapsamına ilişkin aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Öğretmenlerin rolü, bu öğrencilerin güçlü yönlerini ortaya çıkarmaktır.",
+        "B": "Eğitim hedefleri bu öğrenciler için yalnızca dar temel becerilerle sınırlandırılmalıdır.",
+        "C": "Öğretmenler, öğrencilerin öz güvenlerini inşa etmelerine yardımcı olmalıdır.",
+        "D": "Öğrencilerin mevcut bilgi ve becerileri temel alınarak yeni öğrenme deneyimleri sunulmalıdır.",
+        "E": "Süreç temelli ölçme ve değerlendirme faaliyetlerine yer verilmesi önemli bir unsurdur."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de eğitimdeki temel hedeflerin ortalamanın gerisinde olan öğrenciler için sadece belirli becerilerin kazanılmasına odaklanmaktan ziyade öğrenme sürecinin bütününü kapsayacak şekilde genişletilmesi gerektiği vurgulanır. Öğrencilerin güçlü yönlerini ortaya çıkarmak, öz güvenlerini inşa etmek ve süreç temelli değerlendirme yapmak ise metnin doğrudan ilkeleridir.",
+      "ilgili_kavramlar": ["Öğretmen Rolü", "Öz Güven İnşası", "Süreç Temelli Değerlendirme"]
+    },
+    {
+      "id": "m5-t6-s06",
+      "kazanim": "Destekleme sürecinde öğretim programının dört boyutlu amacını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ortak Metin'e göre destekleme sürecinde öğretim programının amaçları arasında aşağıdakilerden hangileri yer alır?\n\nI. Öğrencilere temel bilgi ve kavramları anlaşılır ve etkileşimli bir şekilde sunmak\nII. Öğrenme sürecini adım adım oluşturarak öğrenci merkezli hâle getirmek ve ürün bölümünde basit ve çeşitli yöntemlerle ifade etmelerini sağlamak\nIII. Dikkat dağıtıcı unsurları azaltıp öğrenme ortamına teknolojiyi entegre etmek",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de destekleme sürecinde öğretim programının amacı dört boyutla özetlenir: temel bilgi ve kavramları anlaşılır-etkileşimli sunmak (içerik), öğrenme sürecini adım adım öğrenci merkezli oluşturmak (süreç), üründe basit ve çeşitli yöntemlerle ifade sağlamak (ürün) ve dikkat dağıtıcı unsurları azaltıp öğrenme ortamına teknolojiyi entegre etmek (ortam). Üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["Destekleme Amaçları", "Dikkat Dağıtıcı Unsurlar", "Teknoloji Entegrasyonu"]
+    },
+    {
+      "id": "m5-t6-s07",
+      "kazanim": "Destekleme ve zenginleştirme yaklaşımlarının ortak amacını kavrama",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre 'destekleme' ve 'zenginleştirme' yaklaşımlarının birlikte hizmet ettiği ortak amaç aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Bireysel farklılıkları merkeze alarak her öğrencinin adil şartlarda en üst düzey gelişimini teşvik etmek",
+        "B": "Sınıftaki tüm öğrencileri dönem ortasında aynı standart sınav puanında eşitleyerek bireysel farklılıkları ortadan kaldırmak",
+        "C": "Yalnızca akademik başarı puanı en yüksek ve en düşük iki uç grubun ayrı okul türlerine yönlendirilmesini sağlamak",
+        "D": "Öğretim programındaki ortak öğrenme çıktılarını kaldırarak her öğretmen için farklı ulusal standartlar oluşturmak",
+        "E": "Öğrencilerin sosyal-duygusal gelişiminden ziyade yalnızca bilişsel hızlarını ölçmeye odaklanan sıralama düzeni kurmak"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin, destekleme ve zenginleştirme yaklaşımlarının bireysel farklılıkları merkeze alarak her öğrencinin özgün ihtiyaçları ve hedefleri doğrultusunda en üst düzeyde gelişmesini sağlamayı ve adil-eşit şartlarda akademik ve bireysel gelişimi teşvik etmeyi hedeflediğini belirtir. Farklılıkları ortadan kaldırmak veya öğrencileri ayrıştırmak bu yaklaşımla bağdaşmaz.",
+      "ilgili_kavramlar": ["Destekleme ve Zenginleştirme", "Adil ve Eşit Gelişim", "Bireysel Farklılıklar"]
+    },
+    {
+      "id": "m5-t6-s08",
+      "kazanim": "Desteklemeye ihtiyaç duyan öğrenciye yönelik ön yargıları yönetici bakışıyla değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Şube öğretmenler kurulunda bir öğretmen, matematik dersinde konuyu kavrayabilmek için ek süre ve tekrara ihtiyaç duyan bir öğrenci hakkında 'Bu öğrencinin öğrenme becerisi düşük olduğu için problem çözme etkinliklerine hiç katılmasın, yalnızca basit çarpma alıştırmaları yapsın' görüşünü savunmuştur.\n\nTürkiye Yüzyılı Maarif Modeli Ortak Metni'ni esas alan okul müdürünün bu görüşe vereceği en uygun yanıt aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Tekrara ihtiyaç duyan öğrencilerin gerçekten derin düşünme kapasitesi sınırlıdır; bu nedenle sadece ezber alıştırması yaptırılmalıdır.",
+        "B": "Bu öğrenciye ek zaman tanımak diğer öğrencilere haksızlık oluşturacağından herkesle aynı sürede aynı görevi bitirmesi istenmelidir.",
+        "C": "Tekrar ihtiyacı düşük öğrenme becerisi anlamına gelmez; öğrenci problem çözmede yetenekli olabilir ve öz güveni desteklenmelidir.",
+        "D": "Destekleme uygulaması yalnızca Türkçe ve okuma derslerine özgüdür; matematik dersinde destekleme uyarlaması yapılması gerekmez.",
+        "E": "Öğrenciyi dönem sonuna kadar sınıf etkinliklerinden muaf tutup sadece velisinin evde yaptıracağı ek çalışmalarla takip etmek daha uygundur."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin, daha fazla zaman ve tekrara ihtiyaç duymanın öğrenme becerilerinin düşük olduğu anlamına gelmediğini, bu öğrencilerin derinlemesine düşünme ve problem çözme konusunda yetenekli olabileceğini ve hedeflerin sadece belirli becerilerle sınırlandırılmayıp sürecin bütününe genişletilmesi gerektiğini vurgular. Öğrenciyi basit alıştırmalara hapsetmek bu felsefeye aykırıdır.",
+      "ilgili_kavramlar": ["Destekleme Felsefesi", "Problem Çözme Potansiyeli", "Güçlü Yönler ve Öz Güven"]
+    },
+    {
+      "id": "m5-t6-s09",
+      "kazanim": "Destekleme uygulamasında SDB Benlik Becerileri ile süreç temelli değerlendirmeyi bütünleştirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul öğretmeni, destekleme sürecindeki öğrencilerin yalnızca eksiklerini tamamlamakla yetinmeyip onların kendi güçlü yönlerini fark etmeleri, çalışma adımlarını planlayıp kontrol etmeleri ve her etkinlik sonunda öğrenme deneyimlerini gözden geçirerek yeni durumlara uyarlamaları için süreç temelli geri bildirim görüşmeleri yürütmektedir.\n\nBu öğretmenin çalışması Ortak Metin'in Destekleme bölümünde özellikle vurgulanan hangi beceri bütününü doğrudan desteklemektedir?",
+      "siklar": {
+        "A": "Yalnızca fiziksel hareket ve ritim becerilerini",
+        "B": "Kendini tanıma, kendini düzenleme ve kendine uyarlama benlik becerilerini",
+        "C": "Yalnızca finansal okuryazarlık ve veri okuryazarlığı becerilerini",
+        "D": "Sadece program dışı sosyal girişimcilik ve kariyer planlama becerilerini",
+        "E": "Yalnızca zenginleştirme kapsamındaki profesyonel ürün değerlendirme kriterlerini"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Öğrencilerin güçlü yönlerini fark etmesi kendini tanıma (öz farkındalık), çalışma adımlarını planlayıp kontrol etmesi kendini düzenleme (öz düzenleme), öğrenme deneyimlerini gözden geçirip yeni durumlara uyarlaması ise kendine uyarlama (öz yansıtma) benlik becerilerine karşılık gelir. Ortak Metin'de bu üç benlik becerisi desteklemenin temel unsurları olarak özellikle anılır.",
+      "ilgili_kavramlar": ["Kendini Tanıma", "Kendini Düzenleme", "Kendine Uyarlama", "Süreç Temelli Değerlendirme"]
+    },
+    {
+      "id": "m5-t6-s10",
+      "kazanim": "Destekleme sürecinin dört boyutlu program amacını sınıf içi senaryoda yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul fen bilimleri öğretmeni, destekleme grubundaki öğrencilerin sınıftaki akranlarına yetişebilmesi için sınıf içi görsel karmaşayı azaltıp dijital etkileşimli simülasyonları derse entegre etmiş; temel kavramları adım adım sunmuş ve öğrencilerin öğrendiklerini karmaşık yazılı raporlar yerine sözlü açıklama veya görsel kartlarla ifade etmelerini sağlamıştır.\n\nÖğretmenin bu dörtlü uygulaması Türkiye Yüzyılı Maarif Modeli'nin destekleme yaklaşımında aşağıdakilerden hangisiyle doğrudan örtüşmektedir?",
+      "siklar": {
+        "A": "Zenginleştirme kapsamında anlatımı kısaltıp profesyonel ürün kriterleriyle değerlendirme yapılmasıyla",
+        "B": "Okul temelli planlama kapsamında ders saatlerinin yerel saha gezisine ve incelemeye dönüştürülmesiyle",
+        "C": "Program dışı etkinlikler kapsamında sosyal sorumluluk ağı ve gönüllülük projesi oluşturulmasıyla",
+        "D": "Desteklemede dikkat dağıtıcıları azaltma, adım adım sunum, basit-çeşitli ifade ve teknoloji entegrasyonuyla",
+        "E": "Ön değerlendirme sürecinde yalnızca norm referanslı ulusal sınav raporlaması ve karne analizi hazırlanmasıyla"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de destekleme sürecinde öğretim programının amacı; temel bilgi ve kavramları anlaşılır-etkileşimli sunmak, süreci adım adım öğrenci merkezli kurmak, üründe basit ve çeşitli yöntemlerle ifade sağlamak ve dikkat dağıtıcı unsurları azaltıp öğrenme ortamına teknolojiyi entegre etmek olarak tanımlanır. Zenginleştirmede ise profesyonel ürün kriterleri ve kısa anlatım esas alınır.",
+      "ilgili_kavramlar": ["Destekleme Uygulaması", "Dikkat Dağıtıcı Unsurlar", "Adım Adım Öğrenme", "Teknoloji Entegrasyonu"]
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4483",
+  "modul_adi": "4483 Sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+  "test_no": 7,
+  "test_adi": "4483 Sayılı Kanun — Ön İnceleme, Ön İnceleme Yapanların Yetkileri ve Rapor (m.5–6)",
+  "sorular": [
+    {
+      "id": "mev-4483-t7-s01",
+      "kazanim": "4483 m.5 uyarınca ön incelemeyi kimin yapabileceğini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 5. maddesine göre izin vermeye yetkili merci, ön incelemeyi aşağıdakilerden hangisi aracılığıyla **yaptıramaz**?",
+      "siklar": {
+        "A": "Ön incelemeyi bizzat kendisi yürüterek",
+        "B": "Görevlendireceği bir veya birkaç denetim elemanı eliyle",
+        "C": "İnceleme yapılanın üst konumundaki bir memur eliyle",
+        "D": "Başka bir kamu kuruluşunun uygun gördüğü elemanıyla",
+        "E": "Hakkında inceleme yapılanın astı konumundaki memurla"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'un 5. maddesinin üçüncü fıkrasına göre ön inceleme, izin vermeye yetkili merci tarafından bizzat yapılabileceği gibi görevlendireceği bir veya birkaç denetim elemanı ya da hakkında inceleme yapılanın 'üst konumundaki' memur ve kamu görevlilerinden biri veya birkaçı eliyle yaptırılabilir; ayrıca başka bir kamu kuruluşundan da eleman istenebilir. Ast konumundaki memurun üstü hakkında ön inceleme yapması Kanun'a aykırıdır. D şıkkı ilgili kuruluşun takdirine bağlı olmak üzere Kanun'da açıkça öngörüldüğü için güçlü çeldiricidir.",
+      "ilgili_kavramlar": [
+        "4483 m.5/3",
+        "Ön İnceleme Görevlendirmesi",
+        "Üst Konum Şartı"
+      ]
+    },
+    {
+      "id": "mev-4483-t7-s02",
+      "kazanim": "Ön incelemede görevlendirilemeyecek kişileri ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 5. maddesinin beşinci fıkrasına göre aşağıdakilerden hangileri başka mercilerin ön incelemelerinde kesinlikle görevlendirilemez?",
+      "siklar": {
+        "A": "Bakanlık teftiş kurulu müfettişleri ve müfettiş yardımcıları",
+        "B": "Yargı mensupları, yargı kuruluşu çalışanları ve askerler",
+        "C": "İl millî eğitim müdürlüğünde görevli eğitim müfettişleri",
+        "D": "Üst konumda bulunan mülki idare amirleri ve daire başkanları",
+        "E": "Başka bakanlıkların merkez teşkilatındaki başmüfettişleri"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'un 5. maddesinin beşinci fıkrası açıkça 'Yargı mensupları ile yargı kuruluşlarında çalışanlar ve askerler, başka mercilerin ön incelemelerinde görevlendirilemez.' hükmünü koymuştur. En güçlü çeldirici olan E şıkkındaki başka bakanlık başmüfettişleri ise ilgili bakanlığın takdirine bağlı olarak başka mercilerin ön incelemelerinde görevlendirilebilir.",
+      "ilgili_kavramlar": [
+        "4483 m.5/5",
+        "Görevlendirme Yasağı",
+        "Yargı Mensupları ve Askerler"
+      ]
+    },
+    {
+      "id": "mev-4483-t7-s03",
+      "kazanim": "Ön inceleme yapanların yetkileri ve uygulayacakları usul kanununu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 6. maddesine göre ön inceleme ile görevlendirilen kişi veya kişiler, bu Kanun'da hüküm bulunmayan hususlarda hangi kanuna göre işlem yapabilirler?",
+      "siklar": {
+        "A": "657 sayılı Devlet Memurları Kanunu'na göre",
+        "B": "2577 sayılı İdari Yargılama Usulü Kanunu'na göre",
+        "C": "Ceza Muhakemesi Kanunu'na göre",
+        "D": "6100 sayılı Hukuk Muhakemeleri Kanunu'na göre",
+        "E": "5326 sayılı Kabahatler Kanunu'na göre"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'un 6. maddesinin birinci fıkrasına göre ön inceleme ile görevlendirilenler, bakanlık müfettişleri ile kendilerini görevlendiren merciin bütün yetkilerini haiz olup, bu Kanun'da hüküm bulunmayan hususlarda Ceza Muhakemeleri Usulü Kanunu'na (güncel adıyla Ceza Muhakemesi Kanunu — CMK) göre işlem yapabilirler. En güçlü çeldirici olan B şıkkındaki 2577 sayılı İYUK idari yargı davalarında uygulanır.",
+      "ilgili_kavramlar": [
+        "4483 m.6/1",
+        "Ceza Muhakemesi Kanunu",
+        "Ön İncelemecinin Yetkileri"
+      ]
+    },
+    {
+      "id": "mev-4483-t7-s04",
+      "kazanim": "Ön inceleme görevlendirmesindeki kurum içi esas ve başkan belirleme kuralını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 5. maddesinde yer alan ön inceleme görevlendirme esaslarıyla ilgili;\nI. İnceleme yapacakların, izin vermeye yetkili merciin bulunduğu kamu kurum veya kuruluşunun içerisinden belirlenmesi esastır.\nII. Başka bir kamu kuruluşundan ön inceleme elemanı istenmesi hâlinde bu isteğin yerine getirilmesi ilgili kuruluşun takdirine bağlıdır.\nIII. Ön inceleme ile görevlendirilen kişiler birden fazla ise içlerinden biri başkan olarak belirlenir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'un 5. maddesinin üçüncü, dördüncü ve son fıkraları incelendiğinde üç öncülün de Kanun'da açıkça düzenlendiği görülür: kurum içinden belirleme esastır, başka kurumdan eleman talebi o kurumun takdirine bağlıdır ve birden fazla görevli varsa içlerinden biri başkan belirlenir. C şıkkı başka kurumun talebi zorunlu olarak karşılayacağı yanılgısıyla II. öncülü dışladığı için güçlü çeldiricidir.",
+      "ilgili_kavramlar": [
+        "4483 m.5",
+        "Kurum İçi Belirleme Esası",
+        "Başkan Belirleme"
+      ]
+    },
+    {
+      "id": "mev-4483-t7-s05",
+      "kazanim": "Ön inceleme yapanların ifade alma, yetki ve rapor düzenleme kurallarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 6. maddesine göre ön inceleme yapan kişi veya kişilerin yetki ve görevleriyle ilgili;\nI. Bakanlık müfettişleri ile kendilerini görevlendiren merciin bütün yetkilerini haizdirler.\nII. Hakkında inceleme yapılan memur veya diğer kamu görevlisinin ifadesini almak suretiyle gerekli bilgi ve belgeleri toplarlar.\nIII. Ön inceleme sonunda doğrudan soruşturma izni verilmesi veya verilmemesi kararını bizzat imzalayıp kesinleştirirler.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 6. maddesinin birinci fıkrası gereğince ön incelemeciler bakanlık müfettişleri ile kendilerini görevlendiren merciin bütün yetkilerine sahiptir ve ilgili memurun ifadesini de alarak gerekli bilgi-belgeleri toplarlar (I ve II doğru). III. öncül yanlıştır çünkü ön incelemeciler yalnızca görüşlerini içeren bir rapor düzenleyip yetkili mercie sunarlar; izin kararını yetkili merci verir.",
+      "ilgili_kavramlar": [
+        "4483 m.6/1",
+        "İfade Alma",
+        "Ön İnceleme Raporu"
+      ]
+    },
+    {
+      "id": "mev-4483-t7-s06",
+      "kazanim": "Birden çok ön incelemeci bulunması ve gerekçeli karar zorunluluğunu değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 6. maddesinde düzenlenen rapor ve karar süreciyle ilgili;\nI. Ön inceleme birden çok kişi tarafından yapılmışsa farklı görüşler raporda gerekçeleriyle ayrı ayrı belirtilir.\nII. Yetkili merci, ön inceleme raporundaki görüşle hukuken mutlak surette bağlıdır.\nIII. Yetkili merciin soruşturma izni verilmesine veya verilmemesine ilişkin kararlarında gerekçe gösterilmesi zorunludur.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'un 6. maddesinin ikinci ve üçüncü fıkraları uyarınca ön inceleme birden çok kişi tarafından yapılmışsa farklı görüşler raporda gerekçeleriyle ayrı ayrı belirtilir ve yetkili merciin kararlarında gerekçe gösterilmesi zorunludur (I ve III doğru). II. öncül yanlıştır; ön inceleme raporu istişari niteliktedir, yetkili merci gerekçesini göstermek şartıyla raporun aksine karar verebilir.",
+      "ilgili_kavramlar": [
+        "4483 m.6/2",
+        "4483 m.6/3",
+        "Gerekçeli Karar Zorunluluğu"
+      ]
+    },
+    {
+      "id": "mev-4483-t7-s07",
+      "kazanim": "Cumhuriyet savcısı ile ön incelemecinin ifade alma yetkisini karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 4. ve 6. maddeleri birlikte değerlendirildiğinde;\nI. Cumhuriyet başsavcısı, soruşturma izni almadan önce hakkında ihbar bulunan memurun ifadesine başvuramaz.\nII. Ön inceleme ile görevlendirilen kişi, hakkında inceleme yapılan memurun ifadesini alarak raporunu düzenler.\nIII. İzin vermeye yetkili merci, ön incelemeyi kimseye devretmeden bizzat kendisi de yapabilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'un 4/1 maddesi Cumhuriyet başsavcısının memurun ifadesine başvurmaksızın evrakı yetkili mercie göndermesini emreder (I doğru). 6/1 maddesi ise ön incelemecinin memurun ifadesini de alarak rapor düzenlemesini öngörür (II doğru). 5/3 maddesi uyarınca yetkili merci ön incelemeyi bizzat kendisi de yapabilir (III doğru). Dolayısıyla üç öncülün üçü de doğrudur.",
+      "ilgili_kavramlar": [
+        "4483 m.4 ve m.6",
+        "İfade Alma Farkı",
+        "Bizzat Ön İnceleme"
+      ]
+    },
+    {
+      "id": "mev-4483-t7-s08",
+      "kazanim": "Okul müdürü hakkında astın ön incelemeci olarak görevlendirilmesini vaka üzerinden değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçedeki lise müdürü hakkında görev sebebiyle işlediği iddia edilen bir suçtan dolayı ön inceleme başlatılmıştır. Kaymakam, okulun yapısını yakından bildiği gerekçesiyle aynı lisede görev yapan bir müdür yardımcısını ön incelemeci olarak görevlendirmiştir. 4483 sayılı Kanun m.5'e göre bu görevlendirmenin hukuki durumu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kurum içinden belirleme esasına uygun olduğu için tamamen hukuka uygundur.",
+        "B": "Müdür yardımcısı başka bir okuldan seçilseydi kaymakamın onayıyla geçerli olurdu.",
+        "C": "İnceleme yapılanın üst konumunda olmadığı için Kanun'a açıkça aykırıdır.",
+        "D": "Okul müdürünün yazılı rızası alınırsa müdür yardımcısı ön inceleme yapabilir.",
+        "E": "Yalnızca ilçe millî eğitim müdürünün de komisyona eklenmesiyle geçerli hâle gelir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'un 5. maddesinin üçüncü fıkrası uyarınca ön inceleme, denetim elemanı dışında bir memura yaptırılacaksa bu kişinin mutlaka 'hakkında inceleme yapılanın üst konumundaki memur ve kamu görevlilerinden' olması şarttır. Müdür yardımcısı, okul müdürünün astı konumunda olduğundan ön incelemeci olarak görevlendirilemez. A şıkkı kurum içi belirleme kuralını üst konum şartının önüne geçirdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.5/3",
+        "Üst Konum Şartı",
+        "Hukuka Aykırı Görevlendirme"
+      ]
+    },
+    {
+      "id": "mev-4483-t7-s09",
+      "kazanim": "Çok kişili ön inceleme heyetinde görüş ayrılığı oluşmasını senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğü şube müdürü hakkında yürütülen ön inceleme için vali tarafından üç kişilik bir denetim heyeti görevlendirilmiştir. İnceleme sonunda heyet başkanı ile bir üye 'soruşturma izni verilmesi', diğer üye ise 'soruşturma izni verilmemesi' yönünde görüş bildirmiştir. 4483 sayılı Kanun m.6'ya göre heyet nasıl bir rapor düzenlemelidir?",
+      "siklar": {
+        "A": "Oy birliği sağlanana kadar inceleme yenilenir ve tek görüşlü rapor hazırlanır.",
+        "B": "Yalnızca çoğunluğun görüşü rapora yazılır; azınlık görüşü rapordan çıkarılır.",
+        "C": "Heyet başkanının oyu belirleyici olduğundan yalnızca başkanın görüşü valiye sunulur.",
+        "D": "Farklı görüşler raporda gerekçeleriyle ayrı ayrı belirtilerek valiye sunulur.",
+        "E": "Görüş ayrılığı çıktığı için karar verme yetkisi doğrudan bölge idare mahkemesine geçer."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'un 6. maddesinin ikinci fıkrası 'Ön inceleme birden çok kişi tarafından yapılmışsa, farklı görüşler raporda gerekçeleriyle ayrı ayrı belirtilir.' hükmünü amirdir. Dolayısıyla azınlıkta kalan üyenin görüşü de gerekçesiyle birlikte raporda yer alır ve nihai kararı gerekçeli olarak vali verir. B şıkkı yalnızca çoğunluk görüşünün yazılacağını savunduğu için güçlü ama hatalı bir çeldiricidir.",
+      "ilgili_kavramlar": [
+        "4483 m.6/2",
+        "Farklı Görüşlerin Belirtilmesi",
+        "Ön İnceleme Heyeti"
+      ]
+    },
+    {
+      "id": "mev-4483-t7-s10",
+      "kazanim": "Yetkili merciin ön inceleme raporunun aksine gerekçesiz karar vermesini vaka üzerinden değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçedeki okul müdürü hakkında görevlendirdiği müfettiş 'soruşturma izni verilmemesi' yönünde kapsamlı bir ön inceleme raporu sunmuştur. Kaymakam, raporun aksine 'soruşturma izni verilmesine' karar vermiş; ancak karar metninde hiçbir hukuki veya fiilî gerekçeye yer vermemiştir. 4483 sayılı Kanun m.6'ya göre kaymakamın işlemi nasıl değerlendirilmelidir?",
+      "siklar": {
+        "A": "Raporun aksine karar verebilir; ancak gerekçe göstermemesi Kanun'a aykırıdır.",
+        "B": "Kaymakam, ön inceleme raporundaki görüşle bağlı olduğu için aksi yönde karar veremez.",
+        "C": "Soruşturma izni verilmesi kararlarında gerekçe aranmaz; yalnızca vermeme kararında aranır.",
+        "D": "Müfettiş raporu dosyada bulunduğundan kaymakamın ayrıca gerekçe yazmasına gerek yoktur.",
+        "E": "Kaymakamın kararında gerekçe eksikliği, işlemin geçerliliğini etkileyen bir kural değildir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 6. maddesinin son fıkrasına göre 'Yetkili merci bu rapor üzerine soruşturma izni verilmesine veya verilmemesine karar verir. Bu kararlarda gerekçe gösterilmesi zorunludur.' Yetkili merci raporla bağlı değildir ve aksi yönde karar verebilir; ancak hem izin verilmesi hem de verilmemesi kararlarında gerekçe göstermek zorundadır. B şıkkı raporun bağlayıcı olduğu, C şıkkı ise yalnızca ret kararında gerekçe arandığı yanılgısını içerdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.6/3",
+        "Gerekçe Zorunluluğu",
+        "Raporun İstişari Niteliği"
+      ]
+    }
+  ]
+}

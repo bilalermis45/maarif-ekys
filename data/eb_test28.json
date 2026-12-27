@@ -1,0 +1,325 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-yonetim-denetim",
+  "modul_adi": "Eğitim Yönetimi ve Denetimi",
+  "test_no": 28,
+  "test_adi": "Eğitim Yönetimi — Seri 7 (Yönetim Süreçleri ve Mesleki Etik İlkeleri)",
+  "sorular": [
+    {
+      "id": "eb-t28-s01",
+      "kazanim": "Gregg'in eğitim yönetimi süreçlerinde karar vermenin yerini tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Russell Gregg'in sınıflandırdığı yedi temel eğitim yönetimi sürecinde (karar verme, planlama, örgütleme, iletişim, etkileme, eşgüdümleme, değerlendirme) tüm diğer süreçlere yön veren ve 'yönetimin kalbi' olarak nitelendirilen temel süreç aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yalnızca yıl sonunda yapılan mali değerlendirme",
+        "B": "Karar verme süreci",
+        "C": "Sadece fiziksel donanım sağlayan örgütleme",
+        "D": "Birimler arası çakışmaları gideren eşgüdümleme",
+        "E": "Resmî yazışmaları aktaran tek yönlü iletişim"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Eğitim yönetimi literatüründe (özellikle Gregg ve Griffiths yaklaşımlarında) karar verme, alternatifler arasından örgütsel amaçlara en uygun olanı seçme eylemi olarak planlamadan değerlendirmeye kadar bütün süreçlerin merkezinde yer alır ve yönetimin kalbi sayılır. En güçlü çeldirici olan eşgüdümleme ise alınan kararların ve kurulan yapının birimler arasında uyumlu yürütülmesini sağlar.",
+      "ilgili_kavramlar": [
+        "Yönetim Süreçleri",
+        "Karar Verme",
+        "Russell Gregg"
+      ]
+    },
+    {
+      "id": "eb-t28-s02",
+      "kazanim": "Eğitim yönetiminde eşgüdümleme (koordinasyon) sürecini tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir okulda eğitim-öğretim hedeflerine ulaşmak için farklı zümrelerin, rehberlik servisinin, idari birimlerin ve destek personelinin çabalarını zamanlama ve amaç bakımından uyumlu hâle getirip bütünleştiren yönetim süreci aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Personel seçimi ve adaylık kadrolaması",
+        "B": "Standart sapmaların ölçülmesi ve denetim",
+        "C": "Stratejik amaçların uzun vadeli tahmini",
+        "D": "Eşgüdümleme (koordinasyon) süreci",
+        "E": "Hiyerarşik yetki ve görev dağılımı kurma"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Eşgüdümleme (koordinasyon), okulda bölünmüş görevleri yürüten kişi ve birimlerin çalışmalarını ortak örgütsel amaç doğrultusunda senkronize etme ve birbiriyle uyumlu hâle getirme sürecidir. En güçlü çeldirici olan hiyerarşik yetki ve görev dağılımı kurma ise yapıyı ve görevleri tanımlayan örgütleme sürecinin kapsamındadır.",
+      "ilgili_kavramlar": [
+        "Eşgüdümleme",
+        "Koordinasyon",
+        "Yönetim Süreçleri"
+      ]
+    },
+    {
+      "id": "eb-t28-s03",
+      "kazanim": "İletişim sürecinde geri bildirimin (dönüt) işlevini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Okul yönetiminde iletişim sürecini tek yönlü bir bilgilendirmeden çıkarıp iki yönlü, etkileşimli ve etkili bir sürece dönüştüren, gönderilen mesajın alıcı tarafından doğru anlaşılıp anlaşılmadığını gösteren temel öge aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Geri bildirim (dönüt) ögesi",
+        "B": "Mesajın iletildiği fiziksel veya dijital kanal",
+        "C": "İletişimi başlatan kaynak ve kodlama aşaması",
+        "D": "Ortamdaki gürültü ve semantik engel unsurları",
+        "E": "Yalnızca üstten asta inen resmî duyuru metni"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "İletişim sürecinde geri bildirim (dönüt), alıcının mesaja verdiği tepkiyi kaynağa geri ileterek iletişim döngüsünü tamamlar ve mesajın amacına ulaşıp ulaşmadığının kontrol edilmesini sağlar. En güçlü çeldirici olan fiziksel veya dijital kanal ise mesajın taşındığı aracı ifade eder, ancak tek başına anlaşılıp anlaşılmadığını garanti etmez.",
+      "ilgili_kavramlar": [
+        "Örgütsel İletişim",
+        "Geri Bildirim",
+        "İki Yönlü İletişim"
+      ]
+    },
+    {
+      "id": "eb-t28-s04",
+      "kazanim": "Mesleki etik ilkelerinden çıkar çatışmasından kaçınmayı tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Kamu Görevlileri Etik Davranış İlkeleri kapsamında, bir okul yöneticisinin görevini tarafsız ve nesnel biçimde yürütmesini etkileyebilecek veya etkiliyor gibi görünebilecek her türlü kişisel, ailevi ya da maddi menfaat durumundan uzak durması aşağıdaki ilkelerden hangisiyle doğrudan ilgilidir?",
+      "siklar": {
+        "A": "Hizmet standartlarına uygun hızlı işlem yapma",
+        "B": "Okul kaynaklarını tasarruflu ve verimli kullanma",
+        "C": "Yönetici ve çalışanların nezaket kurallarına uyması",
+        "D": "Velilere karşı bilgilendirme ve saydamlık sağlama",
+        "E": "Çıkar çatışmasından kaçınma ilkesi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Çıkar çatışmasından kaçınma ilkesi, kamu görevlisinin kendisine, yakınlarına, arkadaşlarına veya ilişkide bulunduğu kişi ya da kuruluşlara herhangi bir kişisel veya mali yarar sağlayabilecek durumlardan uzak durmasını ve olası çatışmaları amirine bildirmesini zorunlu kılar. En güçlü çeldirici olan saydamlık ise kamu işlemlerinin erişilebilir ve açık yürütülmesine odaklanır.",
+      "ilgili_kavramlar": [
+        "Mesleki Etik",
+        "Çıkar Çatışması",
+        "Kamu Görevlileri Etiği"
+      ]
+    },
+    {
+      "id": "eb-t28-s05",
+      "kazanim": "Eğitimde planlama sürecinin temel ilkelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul yönetiminde etkili bir planlama sürecinin taşıması gereken ilkelerle ilgili;\n\nI. Plan, okulun belirlenmiş eğitsel ve örgütsel amaçlarına doğrudan hizmet etmeli ve her girdinin hedefe katkısını gözetmelidir.\nII. Plan, değişen iç ve dış koşullara uyum sağlayabilecek biçimde esnek ve geliştirilebilir nitelikte hazırlanmalıdır.\nIII. Plan bir kez onaylandıktan sonra hiçbir koşulda gözden geçirilmemeli ve katı biçimde aynen uygulanmalıdır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Eğitimde planlamanın temel ilkeleri arasında amaca uygunluk, bütünlük, ölçülebilirlik, tutumluluk, yalınlık ve geliştirilebilirlik (esneklik) yer alır; bu nedenle I ve II. öncüller doğrudur. Üçüncü öncül yanlıştır; çünkü planlama statik ve değişmez bir belge değil, çevresel ve kurumsal değişimlere göre sürekli güncellenebilen dinamik bir süreçtir.",
+      "ilgili_kavramlar": [
+        "Planlama Süreci",
+        "Amaca Uygunluk",
+        "Esneklik İlkesi"
+      ]
+    },
+    {
+      "id": "eb-t28-s06",
+      "kazanim": "Örgütleme sürecinin temel ilkelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitim kurumlarında örgütleme süreci ve ilkeleriyle ilgili;\n\nI. Komuta birliği ilkesi, bir çalışanın görev ve sorumluluk bakımından yalnızca tek bir üstten emir almasını ve ona rapor vermesini öngörür.\nII. Yetki ve sorumluluk denkliği ilkesine göre, bir personele verilen sorumluluk düzeyi ile o görevi yerine getirmesi için tanınan yetki birbirine denk olmalıdır.\nIII. Denetim alanı ilkesi, bir yöneticinin etkili biçimde izleyebileceği ast sayısının sınırsız olabileceğini savunur.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Örgütleme ilkelerinden komuta birliği rol karmaşasını önlemek için tek üstten emir almayı, yetki-sorumluluk denkliği ise verilen görevle orantılı yetki tanınmasını gerektirir. Üçüncü öncül yanlıştır; çünkü denetim alanı (kontrol alanı) ilkesi, bir yöneticinin etkili biçimde yönlendirip denetleyebileceği ast sayısının işin karmaşıklığına göre sınırlı bir kapasiteye sahip olduğunu vurgular.",
+      "ilgili_kavramlar": [
+        "Örgütleme İlkesi",
+        "Komuta Birliği",
+        "Denetim Alanı"
+      ]
+    },
+    {
+      "id": "eb-t28-s07",
+      "kazanim": "Etkileme (yöneltme) süreci ve yönetici güç kaynaklarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul yönetiminde etkileme (yöneltme) süreci ve kullanılan güç kaynaklarıyla ilgili;\n\nI. Etkileme süreci, okul çalışanlarını örgütsel amaçlar doğrultusunda istekli ve uyumlu biçimde harekete geçirmeyi amaçlar.\nII. Yöneticinin yalnızca yasal ve zorlayıcı güce dayanması kısa vadeli itaat sağlasa da uzun vadede öğretmen bağlılığını ve içsel motivasyonu zayıflatır.\nIII. Uzmanlık gücü ve karizmatik (referans) güç, öğretmenlerde gönüllü iş birliği ve örgütsel adanmışlık oluşturmada daha etkilidir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Etkileme (yöneltme), yöneticinin astlarını örgütsel hedeflere doğru güdüleme ve yönlendirme sürecidir. French ve Raven'ın güç kaynakları araştırmalarına göre zorlayıcı ve salt yasal güç yüzeysel uyuma yol açarken, mesleki bilgiye dayalı uzmanlık gücü ile kişilik ve güvene dayalı referans güç yüksek bağlılık üretir; dolayısıyla üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "Etkileme Süreci",
+        "Güç Kaynakları",
+        "Örgütsel Bağlılık"
+      ]
+    },
+    {
+      "id": "eb-t28-s08",
+      "kazanim": "Değerlendirme ve denetleme sürecinin işlevlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitim yönetiminde değerlendirme ve denetleme süreciyle ilgili aşağıdaki ifadelerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Temel amacı çalışanların kusurlarını yakalayıp disiplin cezası vermektir.",
+        "B": "Belirlenen standartlar ile gerçekleşen performans arasındaki farkı ortaya koyar.",
+        "C": "Elde edilen sonuçlar bir sonraki dönemin planlama ve karar sürecine girdi sağlar.",
+        "D": "Ölçüt koyma, ölçme, karşılaştırma ve düzeltici önlem alma aşamalarını içerir.",
+        "E": "Okulun amaçlarına ne düzeyde ulaştığını nesnel kanıtlarla belirlemeye hizmet eder."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Çağdaş eğitim yönetiminde değerlendirme ve denetleme süreci, amaçlara ulaşma derecesini nesnel ölçütlerle belirleyip aksaklıkları gidermeyi ve sistemi geliştirmeyi hedefler; sonuçları yeni planlamalara veri sağlar. Çalışanların kusurlarını arayıp cezalandırmayı temel amaç sayan anlayış ise çağdaş değerlendirme ilkeleriyle çelişen geleneksel ve baskıcı bir yaklaşımdır.",
+      "ilgili_kavramlar": [
+        "Değerlendirme Süreci",
+        "Çağdaş Denetim",
+        "Düzeltici Önlem"
+      ]
+    },
+    {
+      "id": "eb-t28-s09",
+      "kazanim": "Eğitimciler için mesleki etik ilkelerini yorumlama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "MEB tarafından yayımlanan Eğitimciler İçin Mesleki Etik İlkeleri kapsamında öğretmen ve yöneticilerden beklenen davranışlarla ilgili;\n\nI. Mesleki bilgi ve becerilerini sürekli güncel tutarak profesyonellik ilkesinin gereklerini yerine getirmek.\nII. Öğrenciler arasında dil, din, cinsiyet, sosyoekonomik düzey veya başarı farklılığı gözetmeksizin adalet ve eşitlik içinde davranmak.\nIII. Öğrencilere ve velilere ait kişisel ve mahrem bilgileri yasal zorunluluklar dışında üçüncü kişilerle paylaşmamak.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Eğitimciler İçin Mesleki Etik İlkeleri; profesyonellik (mesleki gelişimi sürdürme), hizmette sorumluluk, adalet, eşitlik, sağlıklı ve güvenli ortam sağlama, yolsuzluk yapmama, dürüstlük-doğruluk-güven, tarafsızlık, mesleki bağlılık ve gizlilik/mahremiyet ilkelerini kapsar. Bu nedenle verilen üç ifade de eğitimcilerin uyması gereken temel etik yükümlülüklerdir.",
+      "ilgili_kavramlar": [
+        "Eğitimde Etik İlkeler",
+        "Profesyonellik",
+        "Mahremiyet"
+      ]
+    },
+    {
+      "id": "eb-t28-s10",
+      "kazanim": "Etik ikilem ve etik karar verme basamaklarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul yönetiminde karşılaşılan etik ikilem ve etik karar verme süreciyle ilgili;\n\nI. Etik ikilem, yöneticinin iki ya da daha fazla haklı etik değer veya ilkenin birbiriyle çatıştığı bir durumda seçim yapmak zorunda kalmasıdır.\nII. Etik karar verme sürecinde yöneticinin yalnızca kişisel sezgisini değil, mevzuatı, mesleki ilkeleri ve kararın paydaşlar üzerindeki sonuçlarını birlikte değerlendirmesi gerekir.\nIII. Etik ikilem yaşandığında yöneticinin kararı süresiz ertelemesi her zaman en doğru etik çözüm yoludur.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Etik ikilem, örneğin bir öğrencinin gizliliğini koruma ile okul güvenliğini sağlama gibi iki olumlu değerin çatışmasından doğar; çözümde mevzuat, etik ilkeler ve olası sonuçlar sistematik biçimde analiz edilir. Üçüncü öncül yanlıştır; çünkü kararı süresiz ertelemek sorunu çözmez, aksine ihmale ve daha büyük hak kayıplarına yol açabilir.",
+      "ilgili_kavramlar": [
+        "Etik İkilem",
+        "Etik Karar Verme",
+        "Değer Çatışması"
+      ]
+    },
+    {
+      "id": "eb-t28-s11",
+      "kazanim": "Karar verme sürecinin aşamalarını okul senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okulda öğrenci devamsızlıklarının son iki ayda belirgin biçimde arttığını fark eden Müdür Hasan Bey; önce devamsızlık verilerini sınıf ve neden bazında incelemiş, ardından rehberlik servisi ve velilerle görüşerek olası çözüm seçeneklerini listelemiştir. Her seçeneğin maliyetini ve etkisini tarttıktan sonra 'erken uyarı ve veli iletişim planı'nı yürürlüğe koymuş, bir ay sonra devamsızlık oranlarını yeniden ölçmüştür. Hasan Bey'in izlediği bu sistematik yol aşağıdaki süreçlerden hangisini eksiksiz biçimde örneklendirir?",
+      "siklar": {
+        "A": "Rasyonel karar verme sürecinin tüm aşamalarını",
+        "B": "Yalnızca kriz anında uygulanan acil tahliye prosedürünü",
+        "C": "Sadece personel performansını puanlayan yıllık denetimi",
+        "D": "Üst makamlardan gelen emirlerin doğrudan aktarım sürecini",
+        "E": "Birimler arası hiyerarşiyi yeniden çizen kadrolama aşamasını"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Rasyonel karar verme süreci; sorunun tanımlanması, bilgi toplanması, alternatiflerin geliştirilmesi, alternatiflerin değerlendirilmesi, en uygun seçeneğin seçilip uygulanması ve sonucun değerlendirilmesi adımlarından oluşur; Hasan Bey bu adımların her birini sırayla uygulamıştır. En güçlü çeldirici olan yıllık denetim ise sadece sonuç kontrolüne odaklanır.",
+      "ilgili_kavramlar": [
+        "Rasyonel Karar Verme",
+        "Veri Temelli Yönetim",
+        "Süreç Değerlendirme"
+      ]
+    },
+    {
+      "id": "eb-t28-s12",
+      "kazanim": "Yatay eşgüdümleme ve iletişim engellerini aşma stratejisini değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede Türkçe ve Tarih zümrelerinin aynı haftaya yoğun proje teslimi ve ortak sınav koyması nedeniyle öğrencilerin zorlandığını gören müdür yardımcısı, iki zümrenin başkanlarını bir araya getirerek ortak sınav ve proje takvimi oluşturmalarını sağlamış; ayrıca toplantıda yanlış anlaşılmaları önlemek için her zümrenin beklentisini özetleyip teyit ettirmiştir. Müdür yardımcısının bu uygulaması hangi iki yönetim sürecini etkili biçimde bütünleştirmektedir?",
+      "siklar": {
+        "A": "Hiyerarşik denetim ve disiplin yaptırımı uygulama",
+        "B": "Dikey emir-komuta zinciri ve tek yönlü resmî yazılı bilgilendirme",
+        "C": "Personel kadrolama ve uzun vadeli bütçe planlaması",
+        "D": "Kriz yönetimi ve dış çevreyle halkla ilişkiler kurma",
+        "E": "Yatay eşgüdümleme ve geri bildirime dayalı etkili iletişim"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Aynı hiyerarşik düzeydeki iki zümrenin takvim çakışmasını gidermek üzere bir araya getirilmesi 'yatay eşgüdümleme', beklentilerin özetlenip teyit ettirilmesi ise yanlış anlamaları (iletişim engellerini) önleyen 'geri bildirime dayalı etkili iletişim' uygulamasıdır. En güçlü çeldirici olan dikey emir-komuta ise üstten asta tek yönlü direktif vermeyi içerir.",
+      "ilgili_kavramlar": [
+        "Yatay Eşgüdümleme",
+        "İletişim Engelleri",
+        "Etkin Dinleme"
+      ]
+    },
+    {
+      "id": "eb-t28-s13",
+      "kazanim": "Örgütlemede yetki devri ve sorumluluk ilkesini senaryoda yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okul müdürü Filiz Hanım, okulun TÜBİTAK bilim fuarı hazırlıklarını yürütme yetkisini bir müdür yardımcısına devretmiştir. Ancak hazırlık sürecinde güvenlik ve bütçe harcamalarında ciddi bir aksaklık ortaya çıktığında Filiz Hanım, 'Yetkiyi müdür yardımcısına devrettiğim için benim hiçbir yönetsel sorumluluğum kalmadı.' şeklinde savunma yapmıştır. Örgütleme ilkelerine göre Filiz Hanım'ın bu yaklaşımıyla ilgili en doğru değerlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Doğrudur; yetki resmen devredildiğinde üst yöneticinin görevle ilgili sorumluluğu otomatik olarak sona erer.",
+        "B": "Yanlıştır; yetki devredilebilir ancak üst yöneticinin nihai sorumluluğu ve izleme görevi sürer.",
+        "C": "Doğrudur; komuta birliği ilkesi gereği devredilen işlerde müdürün sürece karışması yasaktır.",
+        "D": "Yanlıştır; okul yöneticisi hiçbir koşulda yardımcısına herhangi bir görev veya yetki devredemez.",
+        "E": "Doğrudur; yetki devri yapılan konularda hesap verebilirlik yalnızca görevi alan personele aittir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Yönetim biliminin temel örgütleme ilkelerinden biri 'yetki devredilir, ancak nihai sorumluluk devredilemez' kuralıdır. Üst yönetici belirli görevleri ve karar yetkisini astına devretse bile işin amaca ve mevzuata uygun yürütülmesini izlemekten ve genel sonuçtan sorumlu olmaya devam eder; bu nedenle A ve E seçenekleri yönetim kuramıyla çelişir.",
+      "ilgili_kavramlar": [
+        "Yetki Devri",
+        "Sorumluluk İlkesi",
+        "Örgütleme"
+      ]
+    },
+    {
+      "id": "eb-t28-s14",
+      "kazanim": "Mesleki etik ikilemini okul yönetimi bağlamında çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okulun kırtasiye ve laboratuvar malzemesi alımı için kurulan satın alma komisyonuna başkanlık eden müdür yardımcısı Murat Bey, teklif veren üç firmadan birinin kendi kayınbiraderine ait olduğunu ve en düşük fiyatı sunduğunu görmüştür. Mesleki etik ilkeleri ve kamu görevlileri etik davranış esaslarına göre Murat Bey'in yapması gereken en doğru davranış aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "En düşük fiyatı verdiği için akrabalık bağını gizleyerek ihaleyi doğrudan bu firmaya onaylamak",
+        "B": "Diğer iki firmayla gizlice görüşerek fiyatlarını düşürmelerini istemek ve komisyonda kalmak",
+        "C": "Akrabasının firmasını hiçbir gerekçe göstermeden doğrudan elenmiş sayarak komisyonu sürdürmek",
+        "D": "Çıkar çatışması durumunu resmen bildirerek bu alım sürecindeki komisyon görevinden çekilmek",
+        "E": "Karar sorumluluğunu paylaşmak için yalnızca sözlü olarak okul müdürüne bilgi verip oylamaya katılmak"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kamu Görevlileri Etik Davranış İlkeleri'ndeki 'çıkar çatışmasından kaçınma' ve 'tarafsızlık' ilkelerine göre, bir yakınının taraf olduğu değerlendirme veya satın alma sürecinde yer alan yönetici, şaibe ve güven kaybını önlemek için durumu üst amirine bildirip karar mekanizmasından çekilmelidir. En güçlü çeldirici olan en düşük fiyat gerekçesiyle oylamaya katılmak ise görünüşte dahi çıkar çatışması yarattığı için etik ihlaldir.",
+      "ilgili_kavramlar": [
+        "Çıkar Çatışması",
+        "Tarafsızlık İlkesi",
+        "Etik Karar Verme"
+      ]
+    },
+    {
+      "id": "eb-t28-s15",
+      "kazanim": "Etkileme sürecinde güç kaynaklarının doğru kullanımını değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yeni öğretim programına geçiş sürecinde bazı öğretmenlerin değişime direnç gösterdiğini fark eden Okul Müdürü Derya Hanım, yönetmelik maddeleriyle soruşturma açma tehdidinde bulunmak yerine; yeni programın sınıf içi uygulamalarına dair örnek ders tasarımları hazırlamış, zümrelere rehberlik etmiş ve öğretmenlerin kaygılarını dinleyerek güven ortamı oluşturmuştur. Derya Hanım'ın etkileme sürecinde ağırlıklı olarak harekete geçirdiği güç kaynakları aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Zorlayıcı güç ve katı bürokratik makam gücü",
+        "B": "Yalnızca maddi ödül ve disiplin yaptırımı gücü",
+        "C": "Uzmanlık gücü ve karizmatik (referans) güç",
+        "D": "Sadece resmî atama belgesinden doğan yasal güç",
+        "E": "Hiyerarşik statüye dayalı cezalandırma gücü"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Derya Hanım'ın örnek ders tasarımları hazırlayıp mesleki rehberlik sunması bilgi ve yeterliğe dayalı 'uzmanlık gücünü'; öğretmenlerin kaygılarını empatik biçimde dinleyerek güven ve saygı kazanması ise 'karizmatik (referans) gücü' yansıtır. En güçlü çeldirici olan yasal güç ise yalnızca makamın resmî otoritesine dayanır ve gönüllü değişim direncini aşmada tek başına yetersiz kalır.",
+      "ilgili_kavramlar": [
+        "Uzmanlık Gücü",
+        "Referans Güç",
+        "Etkileme Süreci"
+      ]
+    }
+  ]
+}

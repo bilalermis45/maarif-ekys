@@ -1,0 +1,325 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-uygulamalar",
+  "modul_adi": "Eğitim ve Öğretim Uygulamaları",
+  "test_no": 16,
+  "test_adi": "Eğitim-Öğretim Uygulamaları — Seri 3 (Program Geliştirme, Öğrenme Kuramları ve Sınıf İçi)",
+  "sorular": [
+    {
+      "id": "eb-t16-s01",
+      "kazanim": "Carroll'ın Okulda Öğrenme Modelinde temel belirleyici değişkeni kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Carroll'ın Okulda Öğrenme Modeli'ne göre her öğrencinin belirlenen öğrenme düzeyine ulaşabilmesinde en temel belirleyici değişken aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğrencinin hazırbulunuşluk düzeyi",
+        "B": "Sınıf içindeki grup rekabeti",
+        "C": "Kullanılan görsel araç sayısı",
+        "D": "Öğrenme için ayrılan ek zaman",
+        "E": "Öğretmenin sözel anlatım hızı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Carroll'ın Okulda Öğrenme Modeli'nde hızlı ve yavaş öğrenen öğrenciler olduğu kabul edilir; her öğrenciye gereksinim duyduğu ek zaman verildiğinde belirlenen öğrenme düzeyine ulaşabilir. En güçlü çeldirici olan öğrencinin hazırbulunuşluk düzeyi ise modelin temel değişkeni olan zamanın yerini almaz.",
+      "ilgili_kavramlar": [
+        "Carroll Modeli",
+        "Okulda Öğrenme",
+        "Ek Zaman"
+      ]
+    },
+    {
+      "id": "eb-t16-s02",
+      "kazanim": "Skinner'ın Programlı Öğrenme modelinin temel ilkelerini ve ögelerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Skinner'ın Programlı Öğrenme modelinde öğretilecek içeriğin mümkün olduğu kadar küçük parçalara ayrılarak öğrenciye sunulmasını ifade eden ilke aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Bireysel hızla ilerleme ilkesi",
+        "B": "İçerikte küçük adımlar ilkesi",
+        "C": "Anında düzeltme ve dönüt ilkesi",
+        "D": "Etkin katılım ve soru ilkesi",
+        "E": "İpucu vererek başarı ilkesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Programlı öğrenmenin küçük adımlar ilkesi, öğretilecek içeriğin olabildiğince küçük parçalara bölünerek adım adım sunulmasını öngörür. En güçlü çeldirici olan bireysel hız ilkesi ise içeriğin bölünmesini değil, öğrenciye zaman sınırlaması koymadan kendi hızında ilerleme olanağı tanınmasını ifade eder.",
+      "ilgili_kavramlar": [
+        "Programlı Öğrenme",
+        "Skinner",
+        "Küçük Adımlar İlkesi"
+      ]
+    },
+    {
+      "id": "eb-t16-s03",
+      "kazanim": "Bloom'un Tam Öğrenme modelinin temel varsayımını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bloom'un Tam Öğrenme modeline göre olumlu öğrenme koşulları sağlandığında hemen hemen herkesin öğrenebilmesi ve öğrencilerin başarılı olması temel olarak aşağıdakilerden hangisine bağlıdır?",
+      "siklar": {
+        "A": "Öğrencilerin doğuştan getirdiği yetenek düzeyine",
+        "B": "Okul dışındaki rekabetçi kurs katılımına",
+        "C": "Sınıf mevcudunun sabit ve standart olmasına",
+        "D": "Ders kitabındaki bilgi yoğunluğunun artmasına",
+        "E": "Süreçte sunulan öğretim hizmetinin niteliğine"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Tam öğrenme modeline göre öğrencilerin başarılı olmaları yeteneklerine değil, planlı ve olumlu öğrenme koşulları içinde sunulan öğretim niteliğine bağlıdır. En güçlü çeldirici olan doğuştan yetenek düzeyi ise Bloom'un 'hemen hemen herkes öğrenebilir' ilkesiyle doğrudan çelişmektedir.",
+      "ilgili_kavramlar": [
+        "Tam Öğrenme",
+        "Bloom",
+        "Öğretim Niteliği"
+      ]
+    },
+    {
+      "id": "eb-t16-s04",
+      "kazanim": "Gagne'nin beş öğrenme ürününden bilişsel stratejileri ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Gagne'ye göre öğretimin sonunda elde edilen beş öğrenme ürününden biri olan ve dikkat toplama, öğrenme, hatırlama ile düşünmeye rehberlik eden öğrenme ürünü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Bilişsel stratejiler",
+        "B": "Sözel bilgi edinimleri",
+        "C": "Psikomotor el becerileri",
+        "D": "Zihinsel kural uygulamaları",
+        "E": "Duyuşsal içsel tutumlar"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Gagne'nin sınıflamasında bilişsel stratejiler; öğrencinin dikkatini toplamasına, öğrenmesine, hatırlamasına ve düşünmesine rehberlik eden içsel süreçleri ifade eder. En güçlü çeldirici olan zihinsel beceriler ise beceriyi açık biçimde gösterme, bilgiyi kullanma ve uygulamaya odaklanır.",
+      "ilgili_kavramlar": [
+        "Gagne",
+        "Bilişsel Stratejiler",
+        "Öğrenme Ürünleri"
+      ]
+    },
+    {
+      "id": "eb-t16-s05",
+      "kazanim": "Formal ve informal eğitimin ayırt edici özelliklerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Planlılık açısından formal ve informal eğitimle ilgili;\nI. Formal eğitim belli bir plan, program ve profesyonel eğitimci rehberliğinde yürütülür.\nII. İnformal eğitim plansız ve programsız olup yaşantılar aracılığıyla kendiliğinden oluşur.\nIII. İnformal eğitim süreçlerinin sonunda düzenli ve sistematik bir değerlendirme yapılır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Formal eğitim planlı, amaçlı ve değerlendirmeli bir süreçtir; informal eğitim ise plansız, denetimsiz ve yaşantılarla oluşan bir öğrenme biçimidir. Üçüncü öncül yanlıştır çünkü informal eğitim herhangi bir sistematik değerlendirme içermez.",
+      "ilgili_kavramlar": [
+        "Formal Eğitim",
+        "İnformal Eğitim",
+        "Program Türleri"
+      ]
+    },
+    {
+      "id": "eb-t16-s06",
+      "kazanim": "Eğitim programının esneklik, çerçeve ve değişmezlik özelliklerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitim programının taşıması gereken temel özelliklerle ilgili;\nI. Esneklik özelliği, programın yörenin koşullarına ve öğrenci ilgi-ihtiyaçlarına göre düzenlenebilmesini sağlar.\nII. Değişmez ve genel olma özelliği, tüm ülkede aynı biçimde işlenmesi gereken ortak konuları güvence altına alır.\nIII. Çerçeve program özelliği, öğretmenin kullanacağı her cümleyi ve ayrıntıyı tek tek belirler.\n\nifadelerinden hangileri **yanlıştır**?",
+      "siklar": {
+        "A": "Yalnız III",
+        "B": "Yalnız I",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Esneklik yöresel ve bireysel uyarlamayı, değişmez ve genel olma ise ülke çapındaki ortak konuları (örneğin Atatürk İlke ve İnkılapları) ifade ettiğinden ilk iki ifade doğrudur. Üçüncü öncül yanlıştır; çerçeve program ayrıntıya inmeden etkinlik ve konuların genel hatlarıyla verilmesi anlamına gelir.",
+      "ilgili_kavramlar": [
+        "Esneklik",
+        "Çerçeve Program",
+        "Değişmez ve Genel Olma"
+      ]
+    },
+    {
+      "id": "eb-t16-s07",
+      "kazanim": "Yapılandırmacı öğrenme yaklaşımında öğretmen ve öğrenci rollerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Yapılandırmacı öğrenme yaklaşımıyla ilgili;\nI. Öğretmen, öğrencinin ne öğrendiğinden çok nasıl öğrendiğine önem verir.\nII. Öğrenci, önbilgileri üzerine yeni deneyimlerini ekleyerek bilgisini zihninde yapılandırır.\nIII. Bilgi, öğretmen tarafından doğrudan ezberletilmesi gereken hazır bir paket olarak görülür.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Yapılandırmacılıkta öğrenmeyi öğrenme esastır; öğretmen soru sorarak düşündüren ve bilgiyle öğrenci arasında arabuluculuk yapan kişidir, öğrenci ise bilgisini aktif biçimde oluşturur. Üçüncü öncül ise bilginin hazır verilmemesi ve ezberlenmemesi gerektiği temel ilkesiyle çeliştiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Yapılandırmacılık",
+        "Öğretmen Rolü",
+        "Aktif Öğrenme"
+      ]
+    },
+    {
+      "id": "eb-t16-s08",
+      "kazanim": "Proje tabanlı öğrenmenin temel ilkelerini ve değerlendirme odağını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Proje tabanlı öğrenme yaklaşımı hakkında;\nI. Farklı disiplinlerle bağlantı kurularak gerçek hayat problemlerinin çözümüne odaklanır.\nII. Değerlendirmede yalnızca ortaya çıkan nihai ürün dikkate alınır, süreç göz ardı edilir.\nIII. Raporlama, sunu ve belirlenmiş bir işlem zaman çizelgesi içerir.\n\nyargılarından hangileri **söylenemez**?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "Yalnız II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Proje tabanlı öğrenme disiplinler arasıdır, gerçek hayat problemlerine yönelir ve çalışma takvimi ile sunum içerir. İkinci öncül söylenemez, çünkü proje tabanlı öğrenmede yalnızca ürün değil, süreç ve ürün birlikte değerlendirilir; hatta asıl önemli olan ürünün ortaya konulma sürecidir.",
+      "ilgili_kavramlar": [
+        "Proje Tabanlı Öğrenme",
+        "Süreç Değerlendirme",
+        "Disiplinler Arası"
+      ]
+    },
+    {
+      "id": "eb-t16-s09",
+      "kazanim": "İşbirlikli öğrenmenin temel özelliklerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "İşbirlikli (kubaşık) öğrenme ortamlarının özellikleriyle ilgili;\nI. Birbirinden öğrenmeyi sağlamak için gruplar heterojen biçimde oluşturulur.\nII. Rekabet grup içindeki öğrenciler arasında değil, farklı gruplar arasındadır.\nIII. Grup içinde tek bir lider belirlenip sorumluluk yalnızca ona bırakılır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "İşbirlikli öğrenmede heterojen gruplar oluşturulur, başarı ve başarısızlık tüm grupça paylaşılır ve rekabet bireyler arasında değil gruplar arasındadır. Üçüncü öncül yanlıştır çünkü işbirlikli öğrenmede tek kişilik otorite değil paylaşılmış liderlik anlayışı esastır.",
+      "ilgili_kavramlar": [
+        "İşbirlikli Öğrenme",
+        "Heterojen Grup",
+        "Paylaşılmış Liderlik"
+      ]
+    },
+    {
+      "id": "eb-t16-s10",
+      "kazanim": "Gagne'nin öğrenme hiyerarşisindeki aşamaları ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Gagne'nin öğrenme hiyerarşisindeki aşamalarla ilgili;\nI. İşaret öğrenme, klasik koşullanma ile aynı mantığa dayanan en temel aşamadır.\nII. İlke öğrenme, kavramlar arası ve neden-sonuç ilişkilerinin kavrandığı aşamadır.\nIII. Problem çözme, hiyerarşide en üst düzey öğrenme aşamasını oluşturur.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Gagne'nin sekiz basamaklı öğrenme hiyerarşisinde işaret öğrenme klasik koşullanmaya karşılık gelir, ilke öğrenme neden-sonuç ve kavramlar arası ilişkileri kapsar, problem çözme ise en üst düzey basamaktır. Üç öncülün tamamı doğru eşleştirilmiştir.",
+      "ilgili_kavramlar": [
+        "Gagne Hiyerarşisi",
+        "İşaret Öğrenme",
+        "Problem Çözme"
+      ]
+    },
+    {
+      "id": "eb-t16-s11",
+      "kazanim": "İşbirlikli öğrenme tekniklerinden ayrılıp birleşme tekniğini senaryoda teşhis etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir sosyal bilgiler öğretmeni, sınıfı dört kişilik gruplara ayırır ve her üyeye konunun farklı bir alt bölümünü verir. Aynı alt bölümü alan öğrenciler uzman gruplarında toplanıp konuyu tartışır; ardından asıl gruplarına dönerek uzmanlaştıkları bölümü arkadaşlarına öğretirler. Süreç sonunda sınav yapılıp grup puanı hesaplanır.\n\nÖğretmenin uyguladığı işbirlikli öğrenme tekniği aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Takım turnuva yarışma tekniği",
+        "B": "Ayrılıp birleşme (uzman grup) tekniği",
+        "C": "Öğretmen liderliğinde karşılıklı sorgulama",
+        "D": "Bireysel hız odaklı programlı öğretim",
+        "E": "Kısa süreli ikili akran öğretimi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ayrılıp birleşme tekniğinde öğrenciler aldıkları alt konulara göre uzman gruplarında bir araya gelip derinleşir ve ardından asıl gruplarına dönerek arkadaşlarına öğretirler. En güçlü çeldirici olan takım turnuva tekniğinde ise uzman gruplarına ayrılma yerine haftalık turnuva sınavlarıyla yarışma süreci uygulanır.",
+      "ilgili_kavramlar": [
+        "Ayrılıp Birleşme Tekniği",
+        "Uzman Grup",
+        "İşbirlikli Öğrenme"
+      ]
+    },
+    {
+      "id": "eb-t16-s12",
+      "kazanim": "İşbirlikli öğrenme tekniklerinden karşılıklı sorgulamayı sınıf içi senaryoda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Türkçe öğretmeni, konu anlatımını tamamladıktan sonra öğrencileri ikili ve üçlü gruplara ayırır. Önce öğrencilere etkili soruların nasıl sorulacağını açıklar; ardından grup üyelerinin birbirlerine konuyla ilgili soru yöneltmelerini ve arkadaşlarının yanıtlarını değerlendirmelerini ister.\n\nBu sınıf içi etkinlik aşağıdaki tekniklerden hangisine örnek oluşturur?",
+      "siklar": {
+        "A": "Haftalık takım turnuva uygulaması",
+        "B": "Disiplinler arası proje çalışması",
+        "C": "Bireysel çalışma yaprağı etkinliği",
+        "D": "Karşılıklı sorgulama tekniği",
+        "E": "Merkeziyetçi soru-cevap anlatımı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Karşılıklı sorgulama tekniğinde konu anlatımından sonra ikili ya da üçlü gruplara ayrılan öğrencilere soruların nasıl sorulacağı öğretilir ve öğrenciler birbirlerine soru sorup yanıt verirler. En güçlü çeldirici olan merkeziyetçi soru-cevap anlatımında ise sorular yalnızca öğretmen tarafından sorulduğu için akran etkileşimi bu biçimde kurulmaz.",
+      "ilgili_kavramlar": [
+        "Karşılıklı Sorgulama",
+        "Akran Etkileşimi",
+        "Soru Sorma Becerisi"
+      ]
+    },
+    {
+      "id": "eb-t16-s13",
+      "kazanim": "Akran öğretimi tekniğinin hedef kitlesini ve işleyişini senaryoda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Sınıfında yetişkinlerle iletişim kurmakta ve öğretmenle birebir çalışmakta güçlük çeken bir öğrencisi olduğunu fark eden sınıf öğretmeni, matematik konusunu iyi kavramış başka bir öğrenciyi gönüllü olarak görevlendirir. İki öğrenci birlikte çalışarak eksik kazanımları tamamlar.\n\nÖğretmenin başvurduğu bu uygulama aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Akran öğretimi tekniği",
+        "B": "Programlı öğretim yazılımı",
+        "C": "Geleneksel sunuş stratejisi",
+        "D": "Uzman gruplu ayrılıp birleşme",
+        "E": "Öğrenci takımları başarı bölümleri"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Akran öğretimi özellikle yetişkinlerle iletişim kurmakta ve çalışmakta güçlük çeken öğrencilere uygulanır; her iki taraf da öğrencidir ve daha iyi bilen öğrenci az bilen öğrenciyi çalıştırır. En güçlü çeldirici olan öğrenci takımları başarı bölümleri ise bireysel önceki puanlarla karşılaştırma ve grup ödülüne dayanır.",
+      "ilgili_kavramlar": [
+        "Akran Öğretimi",
+        "İşbirlikli Öğrenme",
+        "İletişim Desteği"
+      ]
+    },
+    {
+      "id": "eb-t16-s14",
+      "kazanim": "Programlı öğrenme ilkelerinin dijital öğrenme ortamındaki yansımasını teşhis etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen bilimleri öğretmeni, öğrencilerine tablet üzerinden kullandıkları bir öğretim yazılımı önerir. Yazılım; üniteyi küçük bilgi birimlerine ayırır, her birim sonunda öğrencinin yanıtlayabileceği düzeyde ipuçlu soru sorar, doğru-yanlış bilgisini anında ekrana yansıtır ve zaman sınırı koymadan öğrencinin kendi temposunda ilerlemesine izin verir.\n\nBu yazılımın temel aldığı öğrenme modeli aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Geleneksel sunuş stratejisi",
+        "B": "Sosyal yapılandırmacı öğrenme",
+        "C": "Takım destekli işbirlikli öğrenme",
+        "D": "Disiplinler arası proje tabanlı model",
+        "E": "Skinner'ın programlı öğrenme modeli"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Küçük adımlar, etkin katılım, anında düzeltme, bireysel hız ve ipucu vererek başarı ilkelerinin tamamı Skinner'ın programlı öğrenme modelinin beş temel ilkesidir. En güçlü çeldirici olan sosyal yapılandırmacı öğrenme ise yazılımsal küçük adımlardan ziyade grup içi sosyal etkileşim ve anlam oluşturmaya odaklanır.",
+      "ilgili_kavramlar": [
+        "Programlı Öğrenme",
+        "Anında Düzeltme",
+        "Bireysel Hız"
+      ]
+    },
+    {
+      "id": "eb-t16-s15",
+      "kazanim": "Posner'in ihmal edilen program türünü okul fiziki koşulları senaryosunda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda kapalı spor salonu bulunmadığı için kış aylarında resmî öğretim programında yer alan beden eğitimi ve spor dersinin uygulama kazanımları atlanmakta, dersler yüzeysel sohbetlerle geçiştirilmektedir.\n\nPosner'in program sınıflamasına göre resmî programın bu şekilde eksik bırakılan bölümü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Standart resmî ve yazılı eğitim programı",
+        "B": "Okul iklimine dayalı örtük program",
+        "C": "İhmal edilen (görmezden gelinen) program",
+        "D": "Gönüllülüğe dayalı fazladan etkinlik programı",
+        "E": "Sınıf içi uygulanan öğretilen program"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Posner'e göre ihmal edilen program, resmî programın okul olanakları ya da öğretmen tutumları nedeniyle atlanan, eksik bırakılan veya üstünkörü geçiştirilen yönlerini oluşturur. En güçlü çeldirici olan örtük program ise resmî programın atlanması değil, okul kültürü ve sosyal etkileşimle oluşan yazılı olmayan yan öğrenmelerdir.",
+      "ilgili_kavramlar": [
+        "İhmal Edilen Program",
+        "Posner",
+        "Örtük Program"
+      ]
+    }
+  ]
+}

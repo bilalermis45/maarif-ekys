@@ -1,0 +1,1971 @@
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import {
+  AlertCircle,
+  ArrowLeft,
+  ArrowRight,
+  Award,
+  Bookmark,
+  CheckCircle2,
+  Clock,
+  FileText,
+  Filter,
+  Flag,
+  KeyRound,
+  Loader2,
+  Play,
+  RotateCcw,
+  Sparkles,
+  Wand2,
+  XCircle,
+} from 'lucide-react';
+import { requestAiTest, requestQuestionAudit } from '../api/aiClient';
+import { MODULE_MAP, SUBJECT_MAP, SUBJECTS } from '../data/dataLoader';
+import {
+  buildMockExam,
+  computeEkysScore,
+  EKYS_2027_BLUEPRINT,
+  type MockExamPreset,
+} from '../data/examBlueprint';
+import type { AnswerOutcome } from '../state/useStudyStore';
+import type {
+  ActiveQuizConfig,
+  AiHealthStatus,
+  DifficultyFilter,
+  EnrichedQuestion,
+  LoadedTest,
+  OptionKey,
+  QuestionAuditReport,
+  QuizMode,
+  StudyState,
+  SubjectId,
+  TestSessionRecord,
+} from '../types';
+import { RichStem } from './RichStem';
+
+export type EngineSubTab = 'bank' | 'ai-factory' | 'mock-exam';
+
+export interface AiFactoryPrefill {
+  subjectId: SubjectId;
+  unitId: string;
+  unitTitle: string;
+  topicFocus: string;
+}
+
+interface TestEngineViewProps {
+  state: StudyState;
+  aiHealth: AiHealthStatus | null;
+  allTests: LoadedTest[];
+  allQuestions: EnrichedQuestion[];
+  initialSubTab: EngineSubTab;
+  initialSubjectFilter: SubjectId | 'all';
+  initialModulFilter?: string;
+  aiPrefill: AiFactoryPrefill | null;
+  onClearAiPrefill: () => void;
+  externalQuiz: ActiveQuizConfig | null;
+  onClearExternalQuiz: () => void;
+  onRecordAnswer: (
+    questionId: string,
+    selected: OptionKey,
+    isCorrect: boolean,
+    durationDeltaSec?: number
+  ) => AnswerOutcome;
+  onToggleUnsure: (questionId: string) => void;
+  onRecordSession: (session: TestSessionRecord, addStudySeconds?: number) => void;
+  onSaveCustomAiTest: (test: LoadedTest) => void;
+  onGoToErrorPool: () => void;
+  onOpenAiConfig: () => void;
+}
+
+const OPTION_KEYS: OptionKey[] = ['A', 'B', 'C', 'D', 'E'];
+
+const DIFFICULTY_META: Record<number, { label: string; badge: string }> = {
+  1: { label: 'Seviye 1 • Kavrama', badge: 'bg-sky-50 text-sky-800 border-sky-200' },
+  2: { label: 'Seviye 2 • Analiz', badge: 'bg-[#EEF2F7] text-[#1E3A5F] border-[#1E3A5F]/20' },
+  3: { label: 'Seviye 3 • Senaryo', badge: 'bg-[#FBF6E6] text-[#8E6F10] border-[#E8D595]' },
+  4: { label: 'Seviye 4 • Sentez', badge: 'bg-purple-50 text-purple-800 border-purple-200' },
+};
+
+const TYPE_LABELS: Record<string, string> = {
+  kavram: 'Kavram',
+  oncul: 'Öncüllü',
+  senaryo: 'Senaryo',
+  pekistirme: 'Pekiştirme',
+};
+
+function formatClock(seconds: number): string {
+  const safe = Math.max(0, seconds);
+  const h = Math.floor(safe / 3600);
+  const m = Math.floor((safe % 3600) / 60);
+  const s = safe % 60;
+  if (h > 0) {
+    return `${h}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+  }
+  return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+}
+
+export const TestEngineView: React.FC<TestEngineViewProps> = ({
+  state,
+  aiHealth,
+  allTests,
+  allQuestions,
+  initialSubTab,
+  initialSubjectFilter,
+  initialModulFilter,
+  aiPrefill,
+  onClearAiPrefill,
+  externalQuiz,
+  onClearExternalQuiz,
+  onRecordAnswer,
+  onToggleUnsure,
+  onRecordSession,
+  onSaveCustomAiTest,
+  onGoToErrorPool,
+  onOpenAiConfig,
+}) => {
+  const [subTab, setSubTab] = useState<EngineSubTab>(initialSubTab || 'bank');
+
+  // Bank Setup states — default to 'tymm' when 'all' to prevent 200+ tests dumping at once
+  const [selectedSubject, setSelectedSubject] = useState<SubjectId>(
+    initialSubjectFilter && initialSubjectFilter !== 'all' ? initialSubjectFilter : 'tymm'
+  );
+  const [selectedUnit, setSelectedUnit] = useState<string>(initialModulFilter || 'all');
+  const [selectedTestKey, setSelectedTestKey] = useState<string>('all');
+  const [difficulty, setDifficulty] = useState<DifficultyFilter>('mixed');
+  const [mode, setMode] = useState<QuizMode>('study');
+
+  // AI Factory states
+  const [aiSubject, setAiSubject] = useState<SubjectId>('mevzuat');
+  const [aiUnit, setAiUnit] = useState<string>('all');
+  const [aiFocus, setAiFocus] = useState<string>('');
+  const [aiCount, setAiCount] = useState<number>(10);
+  const [aiDiff, setAiDiff] = useState<'mixed' | 1 | 2 | 3>('mixed');
+  const [aiType, setAiType] = useState<'karma' | 'kavram' | 'oncul' | 'senaryo'>('karma');
+  const [aiMode, setAiMode] = useState<QuizMode>('study');
+  const [aiSaveDisk, setAiSaveDisk] = useState<boolean>(true);
+  const [aiGenerating, setAiGenerating] = useState<boolean>(false);
+  const [aiError, setAiError] = useState<string | null>(null);
+
+  // Active quiz states
+  const [activeQuiz, setActiveQuiz] = useState<ActiveQuizConfig | null>(null);
+  const [currentIndex, setCurrentIndex] = useState<number>(0);
+  const [answers, setAnswers] = useState<Record<string, OptionKey>>({});
+  const [outcomes, setOutcomes] = useState<Record<string, AnswerOutcome>>({});
+  const [elapsedSeconds, setElapsedSeconds] = useState<number>(0);
+  const [isFinished, setIsFinished] = useState<boolean>(false);
+  const [auditReport, setAuditReport] = useState<QuestionAuditReport | null>(null);
+  const [auditing, setAuditing] = useState<boolean>(false);
+  const [auditError, setAuditError] = useState<string | null>(null);
+  const recordedExamRef = useRef<boolean>(false);
+
+  const handleRunQualityAudit = async () => {
+    if (!activeQuiz || auditing) return;
+    setAuditError(null);
+    setAuditing(true);
+    try {
+      const res = await requestQuestionAudit({
+        questions: activeQuiz.questions.slice(0, 20),
+        subjectName: activeQuiz.title,
+        unitTitle: activeQuiz.subtitle,
+      });
+      setAuditReport(res.audit);
+    } catch (err) {
+      setAuditError(err instanceof Error ? err.message : 'Kalite denetimi başarısız oldu.');
+    } finally {
+      setAuditing(false);
+    }
+  };
+
+  useEffect(() => {
+    if (!activeQuiz) {
+      setSubTab(initialSubTab || 'bank');
+      if (initialSubjectFilter && initialSubjectFilter !== 'all') {
+        setSelectedSubject(initialSubjectFilter);
+      }
+      setSelectedUnit(initialModulFilter || 'all');
+      setSelectedTestKey('all');
+    }
+  }, [initialSubTab, initialSubjectFilter, initialModulFilter, activeQuiz]);
+
+  useEffect(() => {
+    if (aiPrefill) {
+      setActiveQuiz(null);
+      setSubTab('ai-factory');
+      setAiSubject(aiPrefill.subjectId);
+      setAiUnit(aiPrefill.unitId || 'all');
+      setAiFocus(aiPrefill.topicFocus || aiPrefill.unitTitle || '');
+      setAiError(null);
+      onClearAiPrefill();
+    }
+  }, [aiPrefill, onClearAiPrefill]);
+
+  useEffect(() => {
+    if (externalQuiz) {
+      startQuizConfig(externalQuiz);
+      onClearExternalQuiz();
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [externalQuiz]);
+
+  useEffect(() => {
+    if (!activeQuiz || isFinished) return;
+    const interval = window.setInterval(() => {
+      setElapsedSeconds((prev) => prev + 1);
+    }, 1000);
+    return () => window.clearInterval(interval);
+  }, [activeQuiz, isFinished]);
+
+  useEffect(() => {
+    if (activeQuiz && !isFinished) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  }, [currentIndex, activeQuiz, isFinished]);
+
+  const availableTests = useMemo(() => {
+    return allTests
+      .filter((t) => {
+        if (t.ders_id !== selectedSubject) return false;
+        if (selectedUnit !== 'all' && t.modul_id !== selectedUnit) return false;
+        return true;
+      })
+      .sort((a, b) => {
+        if (a.modul_id !== b.modul_id) return a.modul_id.localeCompare(b.modul_id);
+        return (a.test_no || 0) - (b.test_no || 0);
+      });
+  }, [allTests, selectedSubject, selectedUnit]);
+
+  const previewQuestions = useMemo(() => {
+    let pool: EnrichedQuestion[] = [];
+    if (selectedTestKey !== 'all') {
+      const found = availableTests.find((t) => t.fileKey === selectedTestKey);
+      pool = found ? found.sorular : [];
+    } else {
+      pool = availableTests.flatMap((t) => t.sorular);
+    }
+    if (difficulty !== 'mixed') {
+      pool = pool.filter((q) => q.zorluk === difficulty);
+    }
+    return pool;
+  }, [availableTests, selectedTestKey, difficulty]);
+
+  function startQuizConfig(config: ActiveQuizConfig) {
+    setActiveQuiz(config);
+    setCurrentIndex(0);
+    setAnswers({});
+    setOutcomes({});
+    setElapsedSeconds(0);
+    setIsFinished(false);
+    recordedExamRef.current = false;
+  }
+
+  const handleStartSelectedTest = () => {
+    if (previewQuestions.length === 0) return;
+    const subjTitle = SUBJECT_MAP[selectedSubject]?.name ?? selectedSubject;
+    const testObj = availableTests.find((t) => t.fileKey === selectedTestKey);
+    const title = testObj
+      ? `${SUBJECT_MAP[testObj.ders_id]?.code ?? ''} • ${
+          MODULE_MAP[testObj.modul_id]
+            ? `Modül ${MODULE_MAP[testObj.modul_id].no}`
+            : testObj.modul_adi
+        } — Test ${testObj.test_no}`
+      : `${subjTitle} — Karma Test`;
+    const diffLabel =
+      difficulty === 'mixed' ? 'Karışık Zorluk' : `Seviye ${difficulty}`;
+
+    startQuizConfig({
+      title,
+      subtitle: `${testObj?.test_adi ?? subjTitle} • ${diffLabel}`,
+      dersId: selectedSubject,
+      modulId: selectedUnit,
+      mode,
+      isReinforcement: false,
+      questions: previewQuestions,
+    });
+  };
+
+  const handleGenerateAiTest = async () => {
+    setAiError(null);
+    if (!aiHealth?.aiConfigured) {
+      onOpenAiConfig();
+      return;
+    }
+
+    const subjObj = SUBJECT_MAP[aiSubject];
+    const unitObj = subjObj.units.find((u) => u.id === aiUnit);
+
+    setAiGenerating(true);
+    try {
+      const res = await requestAiTest({
+        subjectId: aiSubject,
+        subjectName: subjObj.name,
+        unitId: aiUnit,
+        unitTitle: unitObj?.title ?? `${subjObj.name} Genel`,
+        topicFocus: aiFocus.trim(),
+        count: aiCount,
+        difficulty: aiDiff,
+        questionType: aiType,
+        saveToDisk: aiSaveDisk,
+      });
+
+      const customTest: LoadedTest = {
+        ders_id: aiSubject,
+        ders_adi: subjObj.name,
+        modul_id: aiUnit === 'all' ? aiSubject : aiUnit,
+        modul_adi: unitObj?.title ?? subjObj.name,
+        test_no: state.customAiTests.length + 1,
+        test_adi: res.testTitle,
+        fileKey: `custom-ai-${Date.now()}`,
+        isAiGenerated: true,
+        sorular: res.questions,
+      };
+      onSaveCustomAiTest(customTest);
+
+      startQuizConfig({
+        title: res.testTitle,
+        subtitle: `Canlı Gemini AI (${res.modelUsed}) • ${res.questions.length} ÖSYM Sorusu`,
+        dersId: aiSubject,
+        modulId: customTest.modul_id,
+        mode: aiMode,
+        isReinforcement: false,
+        questions: res.questions,
+      });
+    } catch (err) {
+      setAiError(err instanceof Error ? err.message : 'AI test üretimi başarısız oldu.');
+    } finally {
+      setAiGenerating(false);
+    }
+  };
+
+  const handleStartMockExam = (preset: MockExamPreset) => {
+    const exam = buildMockExam(preset, allQuestions, state.attempts);
+    if (exam.questions.length === 0) return;
+
+    startQuizConfig({
+      title: exam.title,
+      subtitle: exam.subtitle,
+      dersId: preset.kind === 'subject' ? preset.subjectId : 'all',
+      modulId: preset.kind === 'subject' ? `brans-${preset.subjectId}` : 'ekys-deneme',
+      mode: 'exam',
+      isReinforcement: false,
+      isMockExam: true,
+      timeLimitSeconds: exam.timeLimitSeconds,
+      questions: exam.questions,
+    });
+  };
+
+  const currentQuestion = activeQuiz?.questions[currentIndex] ?? null;
+
+  const handleSelectOption = (opt: OptionKey) => {
+    if (!activeQuiz || !currentQuestion || isFinished) return;
+    if (activeQuiz.mode === 'study' && answers[currentQuestion.id]) return;
+
+    setAnswers((prev) => ({ ...prev, [currentQuestion.id]: opt }));
+
+    if (activeQuiz.mode === 'study') {
+      const isCorrect = opt === currentQuestion.dogru_cevap;
+      const outcome = onRecordAnswer(currentQuestion.id, opt, isCorrect, 0);
+      setOutcomes((prev) => ({ ...prev, [currentQuestion.id]: outcome }));
+    }
+  };
+
+  const handleFinishQuiz = () => {
+    if (!activeQuiz || isFinished) return;
+
+    let correct = 0;
+    let wrong = 0;
+    let blank = 0;
+    const nextOutcomes: Record<string, AnswerOutcome> = { ...outcomes };
+
+    for (const q of activeQuiz.questions) {
+      const chosen = answers[q.id];
+      if (!chosen) {
+        blank += 1;
+        continue;
+      }
+      const isCorrect = chosen === q.dogru_cevap;
+      if (isCorrect) correct += 1;
+      else wrong += 1;
+
+      if (activeQuiz.mode === 'exam' && !recordedExamRef.current) {
+        nextOutcomes[q.id] = onRecordAnswer(q.id, chosen, isCorrect, 0);
+      }
+    }
+
+    if (activeQuiz.mode === 'exam') {
+      recordedExamRef.current = true;
+      setOutcomes(nextOutcomes);
+    }
+
+    const accuracy =
+      activeQuiz.questions.length > 0
+        ? Math.round((correct / activeQuiz.questions.length) * 100)
+        : 0;
+
+    onRecordSession(
+      {
+        id: `sess-${Date.now()}`,
+        title: activeQuiz.title,
+        dersId: activeQuiz.dersId,
+        modulId: activeQuiz.modulId,
+        mode: activeQuiz.mode,
+        isReinforcement: activeQuiz.isReinforcement,
+        isMockExam: activeQuiz.isMockExam,
+        total: activeQuiz.questions.length,
+        correct,
+        wrong,
+        blank,
+        accuracy,
+        durationSeconds: elapsedSeconds,
+        completedAt: new Date().toISOString(),
+      },
+      elapsedSeconds
+    );
+
+    setIsFinished(true);
+  };
+
+  useEffect(() => {
+    if (!activeQuiz || isFinished || !currentQuestion) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (
+        e.target instanceof HTMLInputElement ||
+        e.target instanceof HTMLTextAreaElement ||
+        e.target instanceof HTMLSelectElement
+      ) {
+        return;
+      }
+      const upper = e.key.toUpperCase();
+      if (OPTION_KEYS.includes(upper as OptionKey)) {
+        handleSelectOption(upper as OptionKey);
+      } else if (['1', '2', '3', '4', '5'].includes(e.key)) {
+        handleSelectOption(OPTION_KEYS[Number(e.key) - 1]);
+      } else if (e.key === 'ArrowRight') {
+        setCurrentIndex((i) => Math.min(activeQuiz.questions.length - 1, i + 1));
+      } else if (e.key === 'ArrowLeft') {
+        setCurrentIndex((i) => Math.max(0, i - 1));
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [activeQuiz, isFinished, currentQuestion, answers]);
+
+  // =========================================================================
+  // 1. SETUP VIEW (3 Sub-Tabs: Bank / AI Factory / Mock Exam)
+  // =========================================================================
+  if (!activeQuiz) {
+    const selectedSubjectObj = SUBJECT_MAP[selectedSubject] ?? SUBJECTS[0];
+    const aiSubjectObj = SUBJECT_MAP[aiSubject];
+
+    return (
+      <div className="space-y-6">
+        {/* Sub-tab Switcher */}
+        <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between rounded-xl border border-slate-200 bg-white p-3.5 sm:p-4">
+          <div className="flex flex-nowrap overflow-x-auto no-scrollbar gap-1.5 pb-0.5 sm:flex-wrap sm:pb-0">
+            <button
+              onClick={() => setSubTab('bank')}
+              className={`shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-bold transition cursor-pointer ${
+                subTab === 'bank'
+                  ? 'bg-[#1E3A5F] text-white'
+                  : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+              }`}
+            >
+              <FileText className="h-4 w-4" />
+              Hazır Testler ({allTests.length})
+            </button>
+            <button
+              onClick={() => setSubTab('ai-factory')}
+              className={`shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-bold transition cursor-pointer ${
+                subTab === 'ai-factory'
+                  ? 'bg-[#C9A227] text-slate-950'
+                  : 'bg-[#FBF6E6] text-[#8E6F10] border border-[#E8D595] hover:bg-[#F3DE9A]/50'
+              }`}
+            >
+              <Sparkles className="h-4 w-4" />
+              AI Soru Fabrikası
+            </button>
+            <button
+              onClick={() => setSubTab('mock-exam')}
+              className={`shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-bold transition cursor-pointer ${
+                subTab === 'mock-exam'
+                  ? 'bg-[#1E3A5F] text-white'
+                  : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+              }`}
+            >
+              <Award className="h-4 w-4" />
+              EKYS Deneme
+            </button>
+          </div>
+          <span className="text-xs font-semibold text-slate-500">
+            Banka: <strong className="text-[#1E3A5F]">{allQuestions.length}</strong>{' '}
+            özgün ÖSYM sorusu
+          </span>
+        </div>
+
+        {/* SUB-TAB A: READY TEST SERIES (Clean 3-Tier Hierarchical Categorization) */}
+        {subTab === 'bank' && (() => {
+          const subjectTests = allTests.filter((t) => t.ders_id === selectedSubject);
+          const standardTests = availableTests.filter((t) => !t.isAiGenerated);
+          const aiTests = availableTests.filter((t) => t.isAiGenerated);
+          const selectedTestObj = availableTests.find((t) => t.fileKey === selectedTestKey);
+          const selectedUnitObj = selectedSubjectObj.units.find((u) => u.id === selectedUnit);
+
+          const unitsWithStats = selectedSubjectObj.units
+            .map((u) => {
+              const uTests = subjectTests.filter((t) => t.modul_id === u.id && !t.isAiGenerated);
+              const uQs = uTests.flatMap((t) => t.sorular);
+              const solved = uQs.filter((q) => Boolean(state.attempts[q.id])).length;
+              return { unit: u, tests: uTests.length, questions: uQs.length, solved };
+            })
+            .filter((x) => x.questions > 0);
+
+          const getTestProgress = (t: LoadedTest) => {
+            const total = t.sorular.length;
+            let solved = 0;
+            let correct = 0;
+            for (const q of t.sorular) {
+              const a = state.attempts[q.id];
+              if (a) {
+                solved++;
+                if (a.lastResult === 'correct') correct++;
+              }
+            }
+            return { total, solved, correct, pct: total > 0 ? Math.round((solved / total) * 100) : 0 };
+          };
+
+          return (
+            <div className="space-y-5">
+              {/* STEP 1: 5 VISUAL SUBJECT CARDS */}
+              <div className="rounded-2xl border border-slate-200 bg-white p-4 sm:p-5">
+                <div className="flex items-center justify-between mb-3">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500">
+                    1. Ders Alanı Seçimi
+                  </span>
+                  <span className="text-[11px] font-semibold text-slate-400">
+                    5 Ders • {allTests.length} Test • {allQuestions.length} Soru
+                  </span>
+                </div>
+                <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-5">
+                  {SUBJECTS.map((s) => {
+                    const sTests = allTests.filter((t) => t.ders_id === s.id);
+                    const sQs = allQuestions.filter((q) => q.ders_id === s.id);
+                    const sSolved = sQs.filter((q) => Boolean(state.attempts[q.id])).length;
+                    const sPct = sQs.length > 0 ? Math.round((sSolved / sQs.length) * 100) : 0;
+                    const active = selectedSubject === s.id;
+                    return (
+                      <button
+                        key={s.id}
+                        onClick={() => {
+                          setSelectedSubject(s.id);
+                          setSelectedUnit('all');
+                          setSelectedTestKey('all');
+                        }}
+                        className={`group flex flex-col justify-between rounded-xl border p-3 text-left transition cursor-pointer ${
+                          active
+                            ? 'border-[#1E3A5F] bg-[#1E3A5F] text-white shadow-sm'
+                            : 'border-slate-200 bg-slate-50/60 text-slate-800 hover:border-[#1E3A5F]/40 hover:bg-white'
+                        }`}
+                      >
+                        <div className="flex items-center justify-between gap-1.5">
+                          <span
+                            className={`rounded-md px-1.5 py-0.5 text-[10px] font-extrabold tracking-wide ${
+                              active
+                                ? 'bg-[#C9A227] text-slate-950'
+                                : 'bg-[#EEF2F7] text-[#1E3A5F]'
+                            }`}
+                          >
+                            {s.code}
+                          </span>
+                          <span
+                            className={`text-[10px] font-bold tabular-nums ${
+                              active ? 'text-[#F3DE9A]' : 'text-slate-400'
+                            }`}
+                          >
+                            %{s.examWeightPercent}
+                          </span>
+                        </div>
+                        <div className="mt-2">
+                          <div className="text-xs font-bold leading-snug line-clamp-1">
+                            {s.shortName}
+                          </div>
+                          <div
+                            className={`mt-0.5 text-[11px] tabular-nums ${
+                              active ? 'text-slate-200' : 'text-slate-500'
+                            }`}
+                          >
+                            {sTests.length} test • {sQs.length} soru
+                          </div>
+                        </div>
+                        <div className="mt-2.5 h-1.5 w-full overflow-hidden rounded-full bg-black/10">
+                          <div
+                            className={`h-full rounded-full transition-all ${
+                              active ? 'bg-[#C9A227]' : 'bg-[#1E3A5F]'
+                            }`}
+                            style={{ width: `${sPct}%` }}
+                          />
+                        </div>
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+
+              {/* STEP 2 & 3 + STICKY LAUNCHER */}
+              <div className="grid grid-cols-1 gap-5 lg:grid-cols-12 items-start">
+                {/* LEFT 8 COLS: UNIT/LAW CARDS + ORDERED TEST GRID */}
+                <div className="lg:col-span-8 space-y-5">
+                  {/* MIXED MEVZUAT PACKAGES */}
+                  {selectedSubject === 'mevzuat' && (() => {
+                    const shuffle = <T,>(arr: T[]): T[] => {
+                      const a = [...arr];
+                      for (let i = a.length - 1; i > 0; i--) {
+                        const j = Math.floor(Math.random() * (i + 1));
+                        [a[i], a[j]] = [a[j], a[i]];
+                      }
+                      return a;
+                    };
+                    const mevQs = allQuestions.filter((q) => q.ders_id === 'mevzuat' && !q.isAiGenerated);
+                    const buildBalanced = (mods: string[] | null, total: number, weakOnly = false) => {
+                      let pool = mods ? mevQs.filter((q) => mods.includes(q.modul_id)) : mevQs;
+                      if (weakOnly) {
+                        const weak = pool.filter((q) => {
+                          const a = state.attempts[q.id];
+                          return !a || a.lastResult === 'wrong';
+                        });
+                        if (weak.length >= total) pool = weak;
+                      }
+                      const groups: Record<string, EnrichedQuestion[]> = {};
+                      for (const q of shuffle(pool)) (groups[q.modul_id] ||= []).push(q);
+                      const keys = shuffle(Object.keys(groups));
+                      const picked: EnrichedQuestion[] = [];
+                      let round = 0;
+                      while (picked.length < total && keys.some((k) => groups[k].length > round)) {
+                        for (const k of keys) {
+                          if (picked.length >= total) break;
+                          const q = groups[k][round];
+                          if (q) picked.push(q);
+                        }
+                        round++;
+                      }
+                      return shuffle(picked);
+                    };
+                    const packs = [
+                      { id: 'all20', title: 'Karma Mevzuat 20', desc: '10 kanundan dengeli karışık', mods: null, n: 20, min: 25, tone: 'navy' },
+                      { id: 'all40', title: 'Büyük Mevzuat Denemesi', desc: '40 soru • tüm kanunlar • 50 dk', mods: null, n: 40, min: 50, tone: 'navy' },
+                      { id: 'personel', title: 'Personel Paketi', desc: '657 • 4483 • 4688 • 3071', mods: ['mev-657', 'mev-4483', 'mev-4688', 'mev-3071'], n: 20, min: 25, tone: 'gold' },
+                      { id: 'egitim', title: 'Eğitim Mevzuatı Paketi', desc: '1739 • 222 • 1 Sayılı CBK', mods: ['mev-1739', 'mev-222', 'mev-cbk1'], n: 20, min: 25, tone: 'gold' },
+                      { id: 'idare', title: 'Devlet & Mali Yönetim', desc: 'Anayasa • 5018 • 5442', mods: ['mev-anayasa', 'mev-5018', 'mev-5442'], n: 20, min: 25, tone: 'gold' },
+                      { id: 'weak', title: 'Eksiklerim Paketi', desc: 'Çözülmemiş + yanlış yaptıklarım', mods: null, n: 20, min: 25, tone: 'rose', weak: true },
+                    ];
+                    return (
+                      <div className="rounded-2xl border border-[#E8D595] bg-gradient-to-br from-[#FBF6E6] to-white p-4 sm:p-5 space-y-3">
+                        <div className="flex items-center justify-between gap-2">
+                          <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-[#8E6F10]">
+                            <Sparkles className="h-3.5 w-3.5" /> Karışık Mevzuat Paketleri
+                          </span>
+                          <span className="text-[10px] font-semibold text-slate-500">Her açılışta yeni karışım</span>
+                        </div>
+                        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
+                          {packs.map((p) => {
+                            const toneCls =
+                              p.tone === 'navy'
+                                ? 'border-[#1E3A5F]/25 hover:border-[#1E3A5F]'
+                                : p.tone === 'rose'
+                                ? 'border-rose-200 hover:border-rose-500'
+                                : 'border-[#E8D595] hover:border-[#C9A227]';
+                            const badgeCls =
+                              p.tone === 'navy'
+                                ? 'bg-[#1E3A5F] text-white'
+                                : p.tone === 'rose'
+                                ? 'bg-rose-600 text-white'
+                                : 'bg-[#C9A227] text-slate-950';
+                            return (
+                              <button
+                                key={p.id}
+                                onClick={() => {
+                                  const qs = buildBalanced(p.mods, p.n, Boolean(p.weak));
+                                  if (qs.length === 0) return;
+                                  const isExam = p.id === 'all40';
+                                  startQuizConfig({
+                                    title: `MEV • ${p.title}`,
+                                    subtitle: `${p.desc} • ${qs.length} soru`,
+                                    dersId: 'mevzuat',
+                                    modulId: `mev-paket-${p.id}`,
+                                    mode: isExam ? 'exam' : mode,
+                                    isReinforcement: Boolean(p.weak),
+                                    timeLimitSeconds: isExam ? p.min * 60 : undefined,
+                                    questions: qs,
+                                  });
+                                }}
+                                className={`flex flex-col gap-1 rounded-xl border bg-white px-3.5 py-2.5 text-left transition cursor-pointer ${toneCls}`}
+                              >
+                                <div className="flex items-center justify-between gap-2">
+                                  <span className="text-xs font-extrabold text-[#1E3A5F]">{p.title}</span>
+                                  <span className={`shrink-0 rounded-md px-1.5 py-0.5 text-[10px] font-bold ${badgeCls}`}>
+                                    {p.n} soru
+                                  </span>
+                                </div>
+                                <span className="text-[11px] text-slate-500">{p.desc}</span>
+                              </button>
+                            );
+                          })}
+                        </div>
+                      </div>
+                    );
+                  })()}
+
+                  {/* STEP 2: VISUAL UNIT / LAW CARDS */}
+                  {unitsWithStats.length > 0 && (
+                    <div className="rounded-2xl border border-slate-200 bg-white p-4 sm:p-5 space-y-3">
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500">
+                          2. {selectedSubject === 'mevzuat' ? 'Kanun / Mevzuat Seçimi' : 'Konu / Modül Seçimi'} ({unitsWithStats.length})
+                        </span>
+                        {selectedUnit !== 'all' && (
+                          <button
+                            onClick={() => {
+                              setSelectedUnit('all');
+                              setSelectedTestKey('all');
+                            }}
+                            className="text-[11px] font-bold text-[#1E3A5F] hover:underline cursor-pointer"
+                          >
+                            Tümünü Göster
+                          </button>
+                        )}
+                      </div>
+
+                      <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+                        {unitsWithStats.map(({ unit, tests, questions, solved }) => {
+                          const active = selectedUnit === unit.id;
+                          const pct = questions > 0 ? Math.round((solved / questions) * 100) : 0;
+                          return (
+                            <button
+                              key={unit.id}
+                              onClick={() => {
+                                setSelectedUnit(active ? 'all' : unit.id);
+                                setSelectedTestKey('all');
+                              }}
+                              className={`flex flex-col justify-between rounded-xl border px-3.5 py-2.5 text-left transition cursor-pointer ${
+                                active
+                                  ? 'border-[#1E3A5F] bg-[#EEF2F7] ring-1 ring-[#1E3A5F]'
+                                  : 'border-slate-200 bg-slate-50/40 hover:border-[#1E3A5F]/40 hover:bg-white'
+                              }`}
+                            >
+                              <div className="flex items-start justify-between gap-2">
+                                <span className="text-xs font-bold text-[#1E3A5F] leading-snug line-clamp-2">
+                                  {unit.title}
+                                </span>
+                                <span
+                                  className={`shrink-0 rounded-md px-1.5 py-0.5 text-[10px] font-bold tabular-nums ${
+                                    active
+                                      ? 'bg-[#1E3A5F] text-white'
+                                      : 'bg-white text-slate-600 border border-slate-200'
+                                  }`}
+                                >
+                                  {tests} test
+                                </span>
+                              </div>
+                              <div className="mt-2 flex items-center justify-between gap-2">
+                                <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-slate-200/80">
+                                  <div
+                                    className="h-full rounded-full bg-[#C9A227] transition-all"
+                                    style={{ width: `${pct}%` }}
+                                  />
+                                </div>
+                                <span className="text-[10px] font-semibold text-slate-500 tabular-nums shrink-0">
+                                  {questions} soru {solved > 0 ? `• %${pct}` : ''}
+                                </span>
+                              </div>
+                            </button>
+                          );
+                        })}
+                      </div>
+                    </div>
+                  )}
+
+                  {/* STEP 3: CLEAN NUMBERED TEST GRID */}
+                  <div className="rounded-2xl border border-slate-200 bg-white p-4 sm:p-5 space-y-3">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <div>
+                        <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500">
+                          3. Test Seçimi
+                        </span>
+                        <p className="text-xs font-bold text-[#1E3A5F] mt-0.5">
+                          {selectedUnitObj ? selectedUnitObj.title : `${selectedSubjectObj.name} — Tüm Konular`}
+                        </p>
+                      </div>
+                      <button
+                        onClick={() => setSelectedTestKey('all')}
+                        className={`rounded-lg px-3 py-1.5 text-[11px] font-bold transition cursor-pointer ${
+                          selectedTestKey === 'all'
+                            ? 'bg-[#1E3A5F] text-white'
+                            : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+                        }`}
+                      >
+                        Tümünü Karma Çöz ({availableTests.reduce((a, t) => a + t.sorular.length, 0)} soru)
+                      </button>
+                    </div>
+
+                    {selectedUnit === 'all' && unitsWithStats.length > 1 ? (
+                      /* Grouped cleanly by unit when "All" is shown */
+                      <div className="space-y-4 max-h-[420px] overflow-y-auto pr-1">
+                        {unitsWithStats.map(({ unit }) => {
+                          const groupTests = standardTests.filter((t) => t.modul_id === unit.id);
+                          if (groupTests.length === 0) return null;
+                          return (
+                            <div key={unit.id} className="space-y-2">
+                              <div className="flex items-center justify-between border-b border-slate-100 pb-1">
+                                <button
+                                  onClick={() => {
+                                    setSelectedUnit(unit.id);
+                                    setSelectedTestKey('all');
+                                  }}
+                                  className="text-xs font-bold text-[#1E3A5F] hover:underline cursor-pointer text-left"
+                                >
+                                  {unit.title}
+                                </button>
+                                <span className="text-[10px] font-semibold text-slate-400">
+                                  {groupTests.length} test
+                                </span>
+                              </div>
+                              <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-4">
+                                {groupTests.map((t, idx) => {
+                                  const active = selectedTestKey === t.fileKey;
+                                  const prog = getTestProgress(t);
+                                  return (
+                                    <button
+                                      key={t.fileKey}
+                                      onClick={() => setSelectedTestKey(t.fileKey)}
+                                      className={`flex flex-col gap-1 rounded-xl border px-3 py-2 text-left transition cursor-pointer ${
+                                        active
+                                          ? 'border-[#1E3A5F] bg-[#EEF2F7] ring-1 ring-[#1E3A5F]'
+                                          : 'border-slate-200 bg-white hover:border-[#1E3A5F]/40 hover:bg-slate-50/70'
+                                      }`}
+                                    >
+                                      <div className="flex items-center justify-between gap-1">
+                                        <span className="text-xs font-extrabold text-[#1E3A5F]">
+                                          Test {idx + 1}
+                                        </span>
+                                        <span className="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-bold text-slate-600 tabular-nums">
+                                          {t.sorular.length}s
+                                        </span>
+                                      </div>
+                                      <div className="flex items-center justify-between text-[10px] text-slate-400">
+                                        <span className="truncate">{prog.solved > 0 ? `${prog.correct}/${prog.total} doğru` : 'Çözülmedi'}</span>
+                                        {prog.solved === prog.total && prog.total > 0 && (
+                                          <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600 shrink-0" />
+                                        )}
+                                      </div>
+                                    </button>
+                                  );
+                                })}
+                              </div>
+                            </div>
+                          );
+                        })}
+                      </div>
+                    ) : (
+                      /* Single selected unit: ultra-clean numbered test tiles */
+                      <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 md:grid-cols-4 max-h-[420px] overflow-y-auto pr-1">
+                        {standardTests.map((t, idx) => {
+                          const active = selectedTestKey === t.fileKey;
+                          const prog = getTestProgress(t);
+                          return (
+                            <button
+                              key={t.fileKey}
+                              onClick={() => setSelectedTestKey(t.fileKey)}
+                              className={`flex flex-col gap-1 rounded-xl border px-3 py-2.5 text-left transition cursor-pointer ${
+                                active
+                                  ? 'border-[#1E3A5F] bg-[#EEF2F7] ring-1 ring-[#1E3A5F]'
+                                  : 'border-slate-200 bg-white hover:border-[#1E3A5F]/40 hover:bg-slate-50/70'
+                              }`}
+                            >
+                              <div className="flex items-center justify-between gap-1">
+                                <span className="text-xs font-extrabold text-[#1E3A5F]">
+                                  Test {idx + 1}
+                                </span>
+                                <span className="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-bold text-slate-600 tabular-nums">
+                                  {t.sorular.length} soru
+                                </span>
+                              </div>
+                              <div className="h-1 w-full overflow-hidden rounded-full bg-slate-100">
+                                <div
+                                  className="h-full rounded-full bg-emerald-500"
+                                  style={{ width: `${prog.pct}%` }}
+                                />
+                              </div>
+                              <div className="flex items-center justify-between text-[10px] text-slate-500">
+                                <span>{prog.solved > 0 ? `${prog.correct}/${prog.total} doğru` : 'Hazır'}</span>
+                                {prog.solved === prog.total && prog.total > 0 && (
+                                  <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600 shrink-0" />
+                                )}
+                              </div>
+                            </button>
+                          );
+                        })}
+                      </div>
+                    )}
+
+                    {aiTests.length > 0 && (
+                      <div className="space-y-2 pt-3 border-t border-slate-100">
+                        <div className="text-[10px] font-bold uppercase tracking-wider text-[#8E6F10]">
+                          Yapay Zekâ ile Üretilen Testler ({aiTests.length})
+                        </div>
+                        <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+                          {aiTests.map((t) => {
+                            const active = selectedTestKey === t.fileKey;
+                            return (
+                              <button
+                                key={t.fileKey}
+                                onClick={() => setSelectedTestKey(t.fileKey)}
+                                className={`flex flex-col gap-0.5 rounded-xl border px-3.5 py-2.5 text-left transition cursor-pointer ${
+                                  active
+                                    ? 'border-[#C9A227] bg-[#FBF6E6] ring-1 ring-[#C9A227]'
+                                    : 'border-[#E8D595] bg-[#FBF6E6]/35 hover:bg-[#FBF6E6]/70'
+                                }`}
+                              >
+                                <div className="flex items-center justify-between gap-2">
+                                  <span className="text-xs font-bold text-[#7D610C] truncate">
+                                    {t.test_adi || t.modul_adi}
+                                  </span>
+                                  <span className="shrink-0 rounded-md bg-[#C9A227]/20 px-1.5 py-0.5 text-[10px] font-bold text-[#7D610C]">
+                                    AI • {t.sorular.length}
+                                  </span>
+                                </div>
+                                <span className="text-[11px] text-slate-500 truncate">
+                                  {t.modul_adi}
+                                </span>
+                              </button>
+                            );
+                          })}
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                </div>
+
+                {/* RIGHT COLUMN: Compact Sticky Launch Card (Zero Empty Gap) */}
+                <div className="lg:col-span-4 lg:sticky lg:top-20 rounded-2xl border border-slate-200 bg-white p-4 sm:p-5 space-y-4 shadow-xs">
+                  {/* Compact Mode Segmented Control */}
+                  <div className="space-y-1.5">
+                    <div className="text-[11px] font-bold uppercase tracking-wider text-slate-500">
+                      Uygulama Modu
+                    </div>
+                    <div className="grid grid-cols-2 gap-1.5 rounded-xl bg-slate-200/70 p-1">
+                      <button
+                        onClick={() => setMode('study')}
+                        className={`rounded-lg py-2 text-xs font-bold transition cursor-pointer ${
+                          mode === 'study'
+                            ? 'bg-white text-[#1E3A5F] shadow-xs'
+                            : 'text-slate-600 hover:text-slate-900'
+                        }`}
+                      >
+                        Çalışma Modu
+                      </button>
+                      <button
+                        onClick={() => setMode('exam')}
+                        className={`rounded-lg py-2 text-xs font-bold transition cursor-pointer ${
+                          mode === 'exam'
+                            ? 'bg-white text-[#1E3A5F] shadow-xs'
+                            : 'text-slate-600 hover:text-slate-900'
+                        }`}
+                      >
+                        Sınav Modu
+                      </button>
+                    </div>
+                    <p className="text-[11px] text-slate-500 leading-relaxed">
+                      {mode === 'study'
+                        ? 'Her soruda anında doğru/yanlış ve kaynak gerekçeli açıklama açılır.'
+                        : 'Süre tutulur; tüm çözümler sınav bitiminde topluca gösterilir.'}
+                    </p>
+                  </div>
+
+                  {/* Compact Difficulty Dropdown */}
+                  <div className="space-y-1.5">
+                    <label className="flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider text-slate-500">
+                      <Filter className="h-3 w-3" /> Zorluk Seviyesi
+                    </label>
+                    <select
+                      value={String(difficulty)}
+                      onChange={(e) => {
+                        const v = e.target.value;
+                        setDifficulty(v === 'mixed' ? 'mixed' : (Number(v) as DifficultyFilter));
+                      }}
+                      className="w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-800 focus:border-[#1E3A5F] focus:outline-none cursor-pointer"
+                    >
+                      <option value="mixed">Karışık (ÖSYM %30 / %40 / %30)</option>
+                      <option value="1">Seviye 1 — Kavrama</option>
+                      <option value="2">Seviye 2 — Öncüllü / Analiz</option>
+                      <option value="3">Seviye 3 — Yönetici Senaryosu</option>
+                    </select>
+                  </div>
+
+                  {/* Selection Summary */}
+                  <div className="rounded-xl border border-slate-200 bg-white p-3.5 space-y-1.5 text-xs">
+                    <div className="flex items-center justify-between text-slate-500">
+                      <span>Seçili Kapsam</span>
+                      <span className="font-bold text-[#1E3A5F] truncate max-w-[170px]">
+                        {selectedTestObj
+                          ? selectedTestObj.modul_adi
+                          : selectedUnitObj
+                            ? selectedUnitObj.title
+                            : selectedSubjectObj
+                              ? selectedSubjectObj.shortName
+                              : 'Tüm Dersler'}
+                      </span>
+                    </div>
+                    <div className="flex items-center justify-between border-t border-slate-100 pt-1.5">
+                      <span className="text-slate-500">Hazırlanan Soru</span>
+                      <span className="rounded-md bg-[#EEF2F7] px-2 py-0.5 font-bold text-[#1E3A5F] tabular-nums">
+                        {previewQuestions.length} soru
+                      </span>
+                    </div>
+                  </div>
+
+                  <button
+                    onClick={handleStartSelectedTest}
+                    disabled={previewQuestions.length === 0}
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#1E3A5F] px-5 py-3 text-sm font-bold text-white shadow-xs transition hover:bg-[#162C49] disabled:opacity-45 cursor-pointer"
+                  >
+                    <Play className="h-4 w-4 fill-current" />
+                    {mode === 'exam' ? 'Sınavı Başlat' : 'Çalışmaya Başla'}
+                  </button>
+                </div>
+              </div>
+            </div>
+          );
+        })()}
+
+        {/* SUB-TAB B: UNLIMITED AI ÖSYM QUESTION FACTORY */}
+        {subTab === 'ai-factory' && (
+          <div className="rounded-xl border border-[#E8D595] bg-white p-6 space-y-6">
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between border-b border-slate-100 pb-4">
+              <div>
+                <div className="inline-flex items-center gap-1.5 rounded-full bg-[#FBF6E6] border border-[#E8D595] px-3 py-0.5 text-[11px] font-bold text-[#8E6F10]">
+                  <Sparkles className="h-3.5 w-3.5" />
+                  PDF HAFIZASINDAN CANLI ÖSYM SORU ÜRETİCİ
+                </div>
+                <h2 className="mt-1.5 font-academic text-2xl font-bold text-[#1E3A5F]">
+                  Yapay Zekâ Test Fabrikası
+                </h2>
+                <p className="text-sm text-slate-600">
+                  İstediğin ders, ünite, kanun veya özel kazanımdan resmî PDF hafızasına
+                  %100 sadık, 5 şıklı özgün ÖSYM testini saniyeler içinde üret.
+                </p>
+              </div>
+              {!aiHealth?.aiConfigured && (
+                <button
+                  onClick={onOpenAiConfig}
+                  className="shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-[#1E3A5F] px-4 py-2 text-xs font-bold text-white hover:bg-[#162C49] cursor-pointer"
+                >
+                  <KeyRound className="h-4 w-4 text-[#F3DE9A]" />
+                  Gemini API Anahtarı Gir
+                </button>
+              )}
+            </div>
+
+            {aiError && (
+              <div className="rounded-lg border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-semibold text-rose-800">
+                {aiError}
+              </div>
+            )}
+
+            <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
+              <div className="space-y-1.5">
+                <label className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                  1. Ders
+                </label>
+                <select
+                  value={aiSubject}
+                  onChange={(e) => {
+                    setAiSubject(e.target.value as SubjectId);
+                    setAiUnit('all');
+                  }}
+                  className="w-full rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 text-sm font-medium text-slate-800 focus:border-[#1E3A5F] focus:outline-none"
+                >
+                  {SUBJECTS.map((s) => (
+                    <option key={s.id} value={s.id}>
+                      {s.name}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div className="space-y-1.5">
+                <label className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                  2. Ünite / Kanun / Modül
+                </label>
+                <select
+                  value={aiUnit}
+                  onChange={(e) => setAiUnit(e.target.value)}
+                  className="w-full rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 text-sm font-medium text-slate-800 focus:border-[#1E3A5F] focus:outline-none"
+                >
+                  <option value="all">Tüm Üniteler (Karma)</option>
+                  {aiSubjectObj.units.map((u) => (
+                    <option key={u.id} value={u.id}>
+                      {u.title}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div className="space-y-1.5 md:col-span-2">
+                <label className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                  3. Özel Konu / Kazanım Odağı (İsteğe Bağlı)
+                </label>
+                <input
+                  type="text"
+                  value={aiFocus}
+                  onChange={(e) => setAiFocus(e.target.value)}
+                  placeholder="Örn: 657 DMK disiplin cezaları ve zamanaşımı süreleri, 4483 ön inceleme süresi, Lozan Antlaşması..."
+                  className="w-full rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-800 placeholder:text-slate-400 focus:border-[#1E3A5F] focus:outline-none"
+                />
+              </div>
+
+              <div className="space-y-1.5">
+                <label className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                  4. Soru Sayısı
+                </label>
+                <div className="flex gap-2">
+                  {[5, 10, 15, 20].map((n) => (
+                    <button
+                      key={n}
+                      onClick={() => setAiCount(n)}
+                      className={`flex-1 rounded-lg border py-2 text-xs font-bold cursor-pointer ${
+                        aiCount === n
+                          ? 'border-[#1E3A5F] bg-[#1E3A5F] text-white'
+                          : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
+                      }`}
+                    >
+                      {n} Soru
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <div className="space-y-1.5">
+                <label className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                  5. Zorluk & Soru Türü
+                </label>
+                <div className="grid grid-cols-2 gap-2">
+                  <select
+                    value={String(aiDiff)}
+                    onChange={(e) =>
+                      setAiDiff(
+                        e.target.value === 'mixed'
+                          ? 'mixed'
+                          : (Number(e.target.value) as 1 | 2 | 3)
+                      )
+                    }
+                    className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-800"
+                  >
+                    <option value="mixed">Karışık (%30/%40/%30)</option>
+                    <option value="1">Seviye 1 — Kavrama</option>
+                    <option value="2">Seviye 2 — Öncüllü/Analiz</option>
+                    <option value="3">Seviye 3 — Yönetici Senaryosu</option>
+                  </select>
+                  <select
+                    value={aiType}
+                    onChange={(e) =>
+                      setAiType(
+                        e.target.value as 'karma' | 'kavram' | 'oncul' | 'senaryo'
+                      )
+                    }
+                    className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-800"
+                  >
+                    <option value="karma">Karma Tür</option>
+                    <option value="kavram">Kavram Odaklı</option>
+                    <option value="oncul">I-II-III Öncüllü</option>
+                    <option value="senaryo">Okul Yönetimi Senaryosu</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap items-center justify-between gap-4 border-t border-slate-100 pt-4">
+              <div className="flex flex-wrap items-center gap-4 text-xs">
+                <label className="inline-flex items-center gap-2 font-semibold text-slate-700 cursor-pointer">
+                  <input
+                    type="checkbox"
+                    checked={aiSaveDisk}
+                    onChange={(e) => setAiSaveDisk(e.target.checked)}
+                    className="rounded border-slate-300 text-[#1E3A5F]"
+                  />
+                  Üretilen testi kalıcı soru bankasına da kaydet (`data/ai_tests/`)
+                </label>
+                <div className="inline-flex rounded-lg border border-slate-200 bg-slate-50 p-0.5 font-semibold">
+                  <button
+                    onClick={() => setAiMode('study')}
+                    className={`rounded px-2.5 py-1 cursor-pointer ${
+                      aiMode === 'study' ? 'bg-[#1E3A5F] text-white' : 'text-slate-600'
+                    }`}
+                  >
+                    Çalışma Modu
+                  </button>
+                  <button
+                    onClick={() => setAiMode('exam')}
+                    className={`rounded px-2.5 py-1 cursor-pointer ${
+                      aiMode === 'exam' ? 'bg-[#1E3A5F] text-white' : 'text-slate-600'
+                    }`}
+                  >
+                    Sınav Modu
+                  </button>
+                </div>
+              </div>
+
+              <button
+                onClick={handleGenerateAiTest}
+                disabled={aiGenerating}
+                className="inline-flex items-center gap-2 rounded-xl bg-[#C9A227] px-6 py-3 text-sm font-bold text-slate-950 transition hover:bg-[#D8B238] disabled:opacity-50 cursor-pointer"
+              >
+                {aiGenerating ? (
+                  <>
+                    <Loader2 className="h-4 w-4 animate-spin" />
+                    Gemini AI ÖSYM Testini Üretiyor...
+                  </>
+                ) : (
+                  <>
+                    <Wand2 className="h-4 w-4" />
+                    AI ile {aiCount} Soruluk Test Üret ve Başlat
+                  </>
+                )}
+              </button>
+            </div>
+          </div>
+        )}
+
+        {/* SUB-TAB C: FULL EKYS GENERAL MOCK EXAM */}
+        {subTab === 'mock-exam' && (
+          <div className="rounded-xl border border-slate-200 bg-white p-6 space-y-6">
+            <div className="space-y-1.5 border-b border-slate-100 pb-4">
+              <h2 className="font-academic text-2xl font-bold text-[#1E3A5F]">
+                2027 MEB-EKYS Deneme Sınavları
+              </h2>
+              <p className="text-sm text-slate-600">
+                Tüm denemeler 2027 EKYS dağılımına göre üretilir: {EKYS_2027_BLUEPRINT.totalQuestions} soru •{' '}
+                {EKYS_2027_BLUEPRINT.durationMinutes} dakika • yanlış doğruyu götürmez. Her dersin
+                kotası üniteler arasında dengeli, zorlukta %30 / %40 / %30 olarak ve öncelikle henüz
+                çözmediğiniz sorulardan seçilir.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+              <div className="rounded-xl border-2 border-[#1E3A5F]/20 bg-[#EEF2F7]/35 p-6 flex flex-col justify-between space-y-4">
+                <div className="space-y-2">
+                  <span className="rounded-full bg-[#1E3A5F] px-3 py-1 text-xs font-bold text-[#F3DE9A]">
+                    2027 RESMÎ FORMAT • 150 DAKİKA
+                  </span>
+                  <h3 className="font-academic text-xl font-bold text-[#1E3A5F]">
+                    Tam EKYS Genel Denemesi (80 Soru)
+                  </h3>
+                  <p className="text-xs leading-relaxed text-slate-700">
+                    24 TYMM • 16 Genel Kültür • 16 Mevzuat • 12 İnkılap • 12 Eğitim Bilimleri.
+                    Yanlışlarınız otomatik olarak Hata Defteri&apos;ne aktarılır.
+                  </p>
+                </div>
+                <button
+                  onClick={() => handleStartMockExam({ kind: 'full' })}
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#1E3A5F] px-5 py-3 text-sm font-bold text-white hover:bg-[#162C49] cursor-pointer"
+                >
+                  <Play className="h-4 w-4 fill-current" />
+                  80 Soruluk Tam Denemeyi Başlat
+                </button>
+              </div>
+
+              <div className="rounded-xl border border-[#E8D595] bg-[#FBF6E6]/40 p-6 flex flex-col justify-between space-y-4">
+                <div className="space-y-2">
+                  <span className="rounded-full bg-[#C9A227] px-3 py-1 text-xs font-bold text-slate-950">
+                    YARIM DENEME • 75 DAKİKA
+                  </span>
+                  <h3 className="font-academic text-xl font-bold text-[#1E3A5F]">
+                    Yarım EKYS Denemesi (40 Soru)
+                  </h3>
+                  <p className="text-xs leading-relaxed text-slate-700">
+                    Aynı 2027 oranlarıyla: 12 TYMM • 8 Genel Kültür • 8 Mevzuat • 6 İnkılap • 6
+                    Eğitim Bilimleri.
+                  </p>
+                </div>
+                <button
+                  onClick={() => handleStartMockExam({ kind: 'half' })}
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#C9A227] px-5 py-3 text-sm font-bold text-slate-950 hover:bg-[#D8B238] cursor-pointer"
+                >
+                  <Play className="h-4 w-4 fill-current" />
+                  40 Soruluk Yarım Denemeyi Başlat
+                </button>
+              </div>
+            </div>
+
+            <div className="rounded-xl border border-slate-200 bg-slate-50/60 p-4 space-y-3">
+              <div className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                2027 Ders Dağılımı • Branş Denemeleri
+              </div>
+              <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-5 text-xs">
+                {EKYS_2027_BLUEPRINT.distribution.map((d) => {
+                  const s = SUBJECT_MAP[d.subjectId];
+                  const bankCount = allQuestions.filter((q) => q.ders_id === d.subjectId).length;
+                  const minutes = Math.round(
+                    (d.questions * EKYS_2027_BLUEPRINT.durationMinutes) /
+                      EKYS_2027_BLUEPRINT.totalQuestions
+                  );
+                  return (
+                    <div
+                      key={d.subjectId}
+                      className="rounded-lg border border-slate-200 bg-white p-3 flex flex-col gap-2"
+                    >
+                      <div>
+                        <div className="font-bold text-[#1E3A5F] truncate">{s.shortName}</div>
+                        <div className="text-slate-600 mt-0.5">
+                          %{d.percent} • <strong>{d.questions} soru</strong> • {minutes} dk
+                        </div>
+                        <div className="text-[11px] text-slate-400">Bankada {bankCount} soru</div>
+                      </div>
+                      <button
+                        onClick={() =>
+                          handleStartMockExam({ kind: 'subject', subjectId: d.subjectId })
+                        }
+                        className="mt-auto inline-flex items-center justify-center gap-1 rounded-md border border-[#1E3A5F]/25 px-2 py-1.5 text-[11px] font-bold text-[#1E3A5F] hover:bg-[#EEF2F7] cursor-pointer"
+                      >
+                        <Play className="h-3 w-3 fill-current" />
+                        Branş Denemesi
+                      </button>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
+        )}
+      </div>
+    );
+  }
+
+  // =========================================================================
+  // 2. SUMMARY / RESULTS VIEW
+  // =========================================================================
+  if (isFinished) {
+    const total = activeQuiz.questions.length;
+    let correct = 0;
+    let wrong = 0;
+    let blank = 0;
+    let clearedNow = 0;
+
+    for (const q of activeQuiz.questions) {
+      const chosen = answers[q.id];
+      if (!chosen) blank += 1;
+      else if (chosen === q.dogru_cevap) correct += 1;
+      else wrong += 1;
+      if (outcomes[q.id]?.clearedFromPool) clearedNow += 1;
+    }
+
+    const accuracy = total > 0 ? Math.round((correct / total) * 100) : 0;
+    const hitTarget = accuracy >= 85;
+    const ekysScore = computeEkysScore(correct, total);
+    const passedEkys = ekysScore >= EKYS_2027_BLUEPRINT.passingScore;
+
+    // Subject breakdown for multi-subject tests / mock exams
+    const subjectBreakdown = SUBJECTS.map((s) => {
+      const qs = activeQuiz.questions.filter((q) => q.ders_id === s.id);
+      if (qs.length === 0) return null;
+      let c = 0;
+      let w = 0;
+      for (const q of qs) {
+        const ch = answers[q.id];
+        if (!ch) continue;
+        if (ch === q.dogru_cevap) c += 1;
+        else w += 1;
+      }
+      return {
+        subj: s,
+        total: qs.length,
+        correct: c,
+        wrong: w,
+        acc: Math.round((c / qs.length) * 100),
+      };
+    }).filter((x): x is NonNullable<typeof x> => x !== null);
+
+    return (
+      <div className="space-y-6">
+        <div className="rounded-xl border border-slate-200 bg-white p-6 space-y-5">
+          <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between border-b border-slate-100 pb-5">
+            <div>
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-[#EEF2F7] px-3 py-1 text-xs font-semibold text-[#1E3A5F]">
+                {activeQuiz.isMockExam
+                  ? 'EKYS Genel Deneme'
+                  : activeQuiz.isReinforcement
+                    ? 'Pekiştirme Oturumu'
+                    : activeQuiz.title}{' '}
+                • {activeQuiz.mode === 'exam' ? 'Sınav Modu' : 'Çalışma Modu'}
+              </span>
+              <h1 className="mt-2 font-academic text-2xl font-bold text-[#1E3A5F]">
+                Oturum Değerlendirme Raporu
+              </h1>
+              <p className="text-sm text-slate-600">{activeQuiz.subtitle}</p>
+            </div>
+
+            <div className="flex flex-wrap gap-2.5">
+              <button
+                onClick={handleRunQualityAudit}
+                disabled={auditing}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-[#E8D595] bg-[#FBF6E6] px-4 py-2 text-xs font-bold text-[#8E6F10] hover:bg-[#F3DE9A]/60 disabled:opacity-60 cursor-pointer"
+              >
+                {auditing ? (
+                  <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                ) : (
+                  <Sparkles className="h-3.5 w-3.5" />
+                )}
+                AI Kalite Denetle
+              </button>
+              <button
+                onClick={() => startQuizConfig(activeQuiz)}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer"
+              >
+                <RotateCcw className="h-3.5 w-3.5" />
+                Tekrar Çöz
+              </button>
+              <button
+                onClick={() => setActiveQuiz(null)}
+                className="inline-flex items-center gap-1.5 rounded-lg bg-[#1E3A5F] px-4 py-2 text-xs font-semibold text-white hover:bg-[#162C49] cursor-pointer"
+              >
+                Test Merkezine Dön
+              </button>
+            </div>
+          </div>
+
+          {auditError && (
+            <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-2.5 text-xs text-rose-800">
+              {auditError}
+            </div>
+          )}
+
+          {auditReport && (
+            <div className="rounded-xl border border-[#E8D595] bg-[#FBF6E6]/45 p-4 space-y-2.5 text-xs">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center gap-2 font-bold text-[#1E3A5F]">
+                  <Sparkles className="h-4 w-4 text-[#C9A227]" />
+                  AI ÖSYM Kalite Kontrol Raporu
+                </div>
+                <div className="flex items-center gap-2">
+                  <span className="rounded-full bg-[#1E3A5F] px-2.5 py-0.5 font-bold text-[#F3DE9A]">
+                    {auditReport.overallScore}/100
+                  </span>
+                  <span className="rounded-full bg-emerald-100 px-2 py-0.5 font-semibold text-emerald-800">
+                    ✓ {auditReport.passedCount}
+                  </span>
+                  {auditReport.warnCount > 0 && (
+                    <span className="rounded-full bg-amber-100 px-2 py-0.5 font-semibold text-amber-800">
+                      ! {auditReport.warnCount}
+                    </span>
+                  )}
+                  {auditReport.failCount > 0 && (
+                    <span className="rounded-full bg-rose-100 px-2 py-0.5 font-semibold text-rose-800">
+                      × {auditReport.failCount}
+                    </span>
+                  )}
+                </div>
+              </div>
+              <p className="text-slate-700 leading-relaxed">{auditReport.summary}</p>
+            </div>
+          )}
+
+          <div className="grid grid-cols-2 gap-4 sm:grid-cols-5">
+            <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-4 text-center">
+              <div className="text-xs font-semibold text-slate-500">Başarı</div>
+              <div
+                className={`mt-1 text-2xl font-bold ${
+                  hitTarget ? 'text-emerald-700' : 'text-[#1E3A5F]'
+                }`}
+              >
+                %{accuracy}
+              </div>
+              <div className="text-[11px] text-slate-500">
+                {hitTarget ? '✓ %85 Hedef Geçildi' : 'Hedef: %85'}
+              </div>
+            </div>
+            <div className="rounded-xl border border-emerald-200 bg-emerald-50/50 p-4 text-center">
+              <div className="text-xs font-semibold text-emerald-700">Doğru</div>
+              <div className="mt-1 text-2xl font-bold text-emerald-800">{correct}</div>
+            </div>
+            <div className="rounded-xl border border-rose-200 bg-rose-50/50 p-4 text-center">
+              <div className="text-xs font-semibold text-rose-700">Yanlış</div>
+              <div className="mt-1 text-2xl font-bold text-rose-800">{wrong}</div>
+            </div>
+            <div className="rounded-xl border border-slate-200 bg-white p-4 text-center">
+              <div className="text-xs font-semibold text-slate-500">Boş</div>
+              <div className="mt-1 text-2xl font-bold text-slate-700">{blank}</div>
+            </div>
+            <div className="rounded-xl border border-slate-200 bg-white p-4 text-center col-span-2 sm:col-span-1">
+              <div className="text-xs font-semibold text-slate-500">Süre</div>
+              <div className="mt-1 text-2xl font-bold text-[#1E3A5F]">
+                {formatClock(elapsedSeconds)}
+              </div>
+            </div>
+          </div>
+
+          {activeQuiz.isMockExam && (
+            <div
+              className={`flex flex-col gap-1 rounded-xl border px-4 py-3 sm:flex-row sm:items-center sm:justify-between ${
+                passedEkys
+                  ? 'border-emerald-200 bg-emerald-50 text-emerald-900'
+                  : 'border-amber-200 bg-amber-50 text-amber-900'
+              }`}
+            >
+              <div className="text-sm font-bold">
+                Tahmini EKYS Puanı: {ekysScore} / 100
+              </div>
+              <div className="text-xs">
+                {passedEkys
+                  ? `✓ ${EKYS_2027_BLUEPRINT.passingScore} puan barajı geçildi`
+                  : `${EKYS_2027_BLUEPRINT.passingScore} puan barajı için ${Math.max(
+                      0,
+                      Math.ceil((EKYS_2027_BLUEPRINT.passingScore / 100) * total) - correct
+                    )} doğru daha gerekli`}{' '}
+                • Yanlışlar doğruları götürmez
+              </div>
+            </div>
+          )}
+
+          {subjectBreakdown.length > 1 && (
+            <div className="rounded-xl border border-slate-200 bg-slate-50/60 p-4 space-y-2.5">
+              <div className="text-xs font-bold uppercase tracking-wider text-[#1E3A5F]">
+                Ders Bazlı Performans Karnesi
+              </div>
+              <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-5">
+                {subjectBreakdown.map((item) => (
+                  <div
+                    key={item.subj.id}
+                    className="rounded-lg border border-slate-200 bg-white p-3 text-xs"
+                  >
+                    <div className="font-bold text-[#1E3A5F] truncate">
+                      {item.subj.shortName}
+                    </div>
+                    <div className="mt-1 flex items-baseline justify-between">
+                      <span className="text-slate-600">
+                        {item.correct}/{item.total} D
+                      </span>
+                      <span
+                        className={`font-bold ${
+                          item.acc >= 85 ? 'text-emerald-700' : 'text-amber-700'
+                        }`}
+                      >
+                        %{item.acc}
+                      </span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {clearedNow > 0 && (
+            <div className="flex items-center justify-between rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-900">
+              <div className="flex items-center gap-2 font-semibold">
+                <Sparkles className="h-4 w-4 text-emerald-700" />
+                Tebrikler! {clearedNow} soru 2/2 seri ile Pekiştirme Havuzu&apos;ndan
+                temizlendi.
+              </div>
+              <button
+                onClick={onGoToErrorPool}
+                className="text-xs font-bold underline cursor-pointer"
+              >
+                Havuzu Gör
+              </button>
+            </div>
+          )}
+        </div>
+
+        <div className="space-y-4">
+          <h2 className="font-academic text-xl font-bold text-[#1E3A5F]">
+            Soru Bazlı Çözüm İncelemesi
+          </h2>
+          {activeQuiz.questions.map((q, idx) => {
+            const chosen = answers[q.id];
+            const isCorrect = chosen === q.dogru_cevap;
+            const isUnsure = Boolean(state.errorPool[q.id]?.reasons.includes('unsure'));
+
+            return (
+              <div
+                key={q.id}
+                className={`rounded-xl border bg-white p-5 space-y-3 ${
+                  !chosen
+                    ? 'border-slate-200'
+                    : isCorrect
+                      ? 'border-emerald-200'
+                      : 'border-rose-200'
+                }`}
+              >
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="inline-flex h-6 w-6 items-center justify-center rounded-md bg-[#1E3A5F] text-xs font-bold text-white">
+                      {idx + 1}
+                    </span>
+                    <span className="rounded bg-[#EEF2F7] px-2 py-0.5 text-[11px] font-bold text-[#1E3A5F]">
+                      {SUBJECT_MAP[q.ders_id]?.code}
+                    </span>
+                    <span
+                      className={`rounded border px-2 py-0.5 text-[11px] font-semibold ${
+                        DIFFICULTY_META[q.zorluk]?.badge ?? ''
+                      }`}
+                    >
+                      {DIFFICULTY_META[q.zorluk]?.label}
+                    </span>
+                    {chosen ? (
+                      isCorrect ? (
+                        <span className="inline-flex items-center gap-1 text-xs font-bold text-emerald-700">
+                          <CheckCircle2 className="h-4 w-4" /> Doğru ({chosen})
+                        </span>
+                      ) : (
+                        <span className="inline-flex items-center gap-1 text-xs font-bold text-rose-700">
+                          <XCircle className="h-4 w-4" /> Yanlış (Seçiminiz: {chosen} •
+                          Doğru: {q.dogru_cevap})
+                        </span>
+                      )
+                    ) : (
+                      <span className="text-xs font-semibold text-slate-500">
+                        Boş Bırakıldı (Doğru: {q.dogru_cevap})
+                      </span>
+                    )}
+                  </div>
+
+                  <button
+                    onClick={() => onToggleUnsure(q.id)}
+                    className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 text-xs font-semibold transition cursor-pointer ${
+                      isUnsure
+                        ? 'border-amber-300 bg-amber-50 text-amber-800'
+                        : 'border-slate-200 text-slate-600 hover:bg-slate-50'
+                    }`}
+                  >
+                    <Bookmark className="h-3.5 w-3.5" />
+                    {isUnsure ? 'Tekrar Listesinde' : 'Tekrar Et İşaretle'}
+                  </button>
+                </div>
+
+                <div className="text-sm font-medium text-slate-900">
+                  <RichStem text={q.soru_metni} />
+                </div>
+
+                <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-2">
+                  {OPTION_KEYS.map((k) => {
+                    const isRight = k === q.dogru_cevap;
+                    const isWrongChosen = chosen === k && !isRight;
+                    return (
+                      <div
+                        key={k}
+                        className={`rounded-lg border px-3 py-2 text-xs ${
+                          isRight
+                            ? 'border-emerald-300 bg-emerald-50 font-semibold text-emerald-900'
+                            : isWrongChosen
+                              ? 'border-rose-300 bg-rose-50 font-semibold text-rose-900'
+                              : 'border-slate-200 bg-slate-50/40 text-slate-700'
+                        }`}
+                      >
+                        <span className="font-bold mr-1.5">{k})</span>
+                        {q.siklar[k]}
+                      </div>
+                    );
+                  })}
+                </div>
+
+                <div className="rounded-lg border border-[#1E3A5F]/15 bg-[#EEF2F7]/50 p-3.5 text-xs leading-relaxed text-slate-800">
+                  <span className="font-bold text-[#1E3A5F]">Kaynak Gerekçeli Çözüm: </span>
+                  {q.aciklama}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    );
+  }
+
+  // =========================================================================
+  // 3. ACTIVE QUIZ RUNNER
+  // =========================================================================
+  if (!currentQuestion) return null;
+
+  const selectedOpt = answers[currentQuestion.id];
+  const isRevealed = activeQuiz.mode === 'study' && Boolean(selectedOpt);
+  const isUnsure = Boolean(state.errorPool[currentQuestion.id]?.reasons.includes('unsure'));
+  const poolEntry = state.errorPool[currentQuestion.id];
+  const currentOutcome = outcomes[currentQuestion.id];
+  const answeredCount = Object.keys(answers).length;
+  const remainingSec = activeQuiz.timeLimitSeconds
+    ? Math.max(0, activeQuiz.timeLimitSeconds - elapsedSeconds)
+    : null;
+
+  return (
+    <div className="space-y-5">
+      <div className="rounded-xl border border-slate-200 bg-white px-5 py-3.5 flex flex-wrap items-center justify-between gap-3">
+        <div className="flex items-center gap-3">
+          <button
+            onClick={() => setActiveQuiz(null)}
+            className="inline-flex items-center gap-1 rounded-lg border border-slate-200 px-2.5 py-1.5 text-xs font-semibold text-slate-600 hover:bg-slate-50 cursor-pointer"
+          >
+            <ArrowLeft className="h-3.5 w-3.5" />
+            Çık
+          </button>
+          <div>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-sm font-bold text-[#1E3A5F]">
+                {activeQuiz.title}
+              </span>
+              <span className="rounded bg-[#FBF6E6] border border-[#E8D595] px-2 py-0.5 text-[11px] font-semibold text-[#8E6F10]">
+                {activeQuiz.mode === 'exam' ? 'Sınav Modu' : 'Çalışma Modu'}
+              </span>
+            </div>
+            <p className="text-xs text-slate-500">
+              Soru {currentIndex + 1} / {activeQuiz.questions.length} •{' '}
+              {answeredCount} yanıtlandı
+            </p>
+          </div>
+        </div>
+
+        <div className="flex items-center gap-3">
+          <div className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-bold text-[#1E3A5F] tabular-nums">
+            <Clock className="h-3.5 w-3.5 text-[#C9A227]" />
+            {remainingSec !== null
+              ? `Kalan: ${formatClock(remainingSec)}`
+              : formatClock(elapsedSeconds)}
+          </div>
+          <button
+            onClick={handleFinishQuiz}
+            className="inline-flex items-center gap-1.5 rounded-lg bg-[#1E3A5F] px-3.5 py-1.5 text-xs font-bold text-white hover:bg-[#162C49] cursor-pointer"
+          >
+            <Flag className="h-3.5 w-3.5" />
+            {activeQuiz.mode === 'exam' ? 'Sınavı Bitir' : 'Oturumu Bitir'}
+          </button>
+        </div>
+      </div>
+
+      <div className="rounded-xl border border-slate-200 bg-white p-6 sm:p-7 space-y-6 shadow-2xs">
+        <div className="flex flex-wrap items-start justify-between gap-3 border-b border-slate-100 pb-4">
+          <div className="space-y-1.5">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="rounded bg-[#1E3A5F] px-2.5 py-0.5 text-xs font-bold text-white">
+                {SUBJECT_MAP[currentQuestion.ders_id]?.shortName}
+              </span>
+              <span
+                className={`rounded border px-2.5 py-0.5 text-xs font-semibold ${
+                  DIFFICULTY_META[currentQuestion.zorluk]?.badge ?? ''
+                }`}
+              >
+                {DIFFICULTY_META[currentQuestion.zorluk]?.label}
+              </span>
+              <span className="rounded bg-slate-100 px-2.5 py-0.5 text-xs font-medium text-slate-700">
+                {TYPE_LABELS[currentQuestion.tur] ?? currentQuestion.tur}
+              </span>
+              {poolEntry && (
+                <span className="rounded bg-amber-50 border border-amber-200 px-2.5 py-0.5 text-xs font-semibold text-amber-800">
+                  Havuz Serisi: {poolEntry.streak}/2
+                </span>
+              )}
+            </div>
+            <p className="text-xs text-slate-500">
+              <strong>Kazanım:</strong> {currentQuestion.kazanim}
+            </p>
+          </div>
+
+          <button
+            onClick={() => onToggleUnsure(currentQuestion.id)}
+            className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-semibold transition cursor-pointer ${
+              isUnsure
+                ? 'border-amber-400 bg-amber-50 text-amber-900 shadow-2xs'
+                : 'border-slate-200 bg-white text-slate-600 hover:border-amber-300 hover:bg-amber-50/50 hover:text-amber-900'
+            }`}
+          >
+            <Bookmark
+              className={`h-3.5 w-3.5 ${isUnsure ? 'fill-amber-500 text-amber-600' : ''}`}
+            />
+            {isUnsure ? 'Emin Değilim İşaretlendi' : 'Emin Değilim / Tekrar Et'}
+          </button>
+        </div>
+
+        <div className="text-base sm:text-[17px] font-medium text-slate-900">
+          <RichStem text={currentQuestion.soru_metni} />
+        </div>
+
+        <div className="space-y-2.5">
+          {OPTION_KEYS.map((key) => {
+            const isSelected = selectedOpt === key;
+            const isCorrectOpt = key === currentQuestion.dogru_cevap;
+
+            let styleClass =
+              'border-slate-200 bg-white hover:border-[#1E3A5F]/50 hover:bg-[#EEF2F7]/35 text-slate-800';
+            let badgeClass = 'bg-slate-100 text-slate-700 border-slate-200';
+
+            if (isRevealed) {
+              if (isCorrectOpt) {
+                styleClass =
+                  'border-emerald-500 bg-emerald-50/80 text-emerald-950 font-medium';
+                badgeClass = 'bg-emerald-600 text-white border-emerald-600';
+              } else if (isSelected && !isCorrectOpt) {
+                styleClass = 'border-rose-400 bg-rose-50/80 text-rose-950';
+                badgeClass = 'bg-rose-600 text-white border-rose-600';
+              } else {
+                styleClass = 'border-slate-200 bg-slate-50/40 text-slate-500';
+              }
+            } else if (isSelected) {
+              styleClass =
+                'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F] font-semibold ring-1 ring-[#1E3A5F]';
+              badgeClass = 'bg-[#1E3A5F] text-white border-[#1E3A5F]';
+            }
+
+            return (
+              <button
+                key={key}
+                onClick={() => handleSelectOption(key)}
+                disabled={isRevealed}
+                className={`flex w-full items-start gap-3 sm:gap-3.5 rounded-xl border p-3.5 sm:p-4 min-h-[54px] text-left text-sm sm:text-[15px] leading-snug transition active:scale-[0.99] ${styleClass} ${
+                  isRevealed ? 'cursor-default' : 'cursor-pointer'
+                }`}
+              >
+                <span
+                  className={`mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border text-xs font-bold ${badgeClass}`}
+                >
+                  {key}
+                </span>
+                <span className="flex-1 pt-0.5">{currentQuestion.siklar[key]}</span>
+                {isRevealed && isCorrectOpt && (
+                  <CheckCircle2 className="h-5 w-5 shrink-0 text-emerald-600 mt-0.5" />
+                )}
+                {isRevealed && isSelected && !isCorrectOpt && (
+                  <XCircle className="h-5 w-5 shrink-0 text-rose-600 mt-0.5" />
+                )}
+              </button>
+            );
+          })}
+        </div>
+
+        {isRevealed && (
+          <div
+            className={`rounded-xl border p-5 space-y-3 ${
+              selectedOpt === currentQuestion.dogru_cevap
+                ? 'border-emerald-200 bg-emerald-50/60'
+                : 'border-rose-200 bg-rose-50/60'
+            }`}
+          >
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-2 text-sm font-bold">
+                {selectedOpt === currentQuestion.dogru_cevap ? (
+                  <>
+                    <CheckCircle2 className="h-5 w-5 text-emerald-700" />
+                    <span className="text-emerald-900">Doğru Yanıt!</span>
+                  </>
+                ) : (
+                  <>
+                    <AlertCircle className="h-5 w-5 text-rose-700" />
+                    <span className="text-rose-900">
+                      Yanlış Yanıt — Doğru Cevap: {currentQuestion.dogru_cevap} (Hata
+                      Defteri&apos;ne eklendi)
+                    </span>
+                  </>
+                )}
+              </div>
+
+              {currentOutcome?.clearedFromPool && (
+                <span className="inline-flex items-center gap-1 rounded-full bg-emerald-700 px-3 py-1 text-xs font-bold text-white">
+                  <Sparkles className="h-3.5 w-3.5" />
+                  2/2 Seri — Havuzdan Temizlendi!
+                </span>
+              )}
+              {currentOutcome &&
+                !currentOutcome.clearedFromPool &&
+                currentOutcome.wasInPool &&
+                currentOutcome.newStreak === 1 && (
+                  <span className="rounded-full bg-[#FBF6E6] border border-[#E8D595] px-3 py-1 text-xs font-bold text-[#8E6F10]">
+                    Pekiştirme Serisi: 1/2 (1 doğru daha temizler)
+                  </span>
+                )}
+            </div>
+
+            <p className="text-sm leading-relaxed text-slate-800">
+              <strong className="text-[#1E3A5F]">Kaynak Çözümü: </strong>
+              {currentQuestion.aciklama}
+            </p>
+
+            <div className="flex flex-wrap gap-1.5 pt-1">
+              {currentQuestion.ilgili_kavramlar.map((tag) => (
+                <span
+                  key={tag}
+                  className="rounded-full border border-[#1E3A5F]/15 bg-white px-2.5 py-0.5 text-xs font-medium text-[#1E3A5F]"
+                >
+                  {tag}
+                </span>
+              ))}
+            </div>
+          </div>
+        )}
+
+        <div className="flex items-center justify-between border-t border-slate-100 pt-4">
+          <button
+            onClick={() => setCurrentIndex((i) => Math.max(0, i - 1))}
+            disabled={currentIndex === 0}
+            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-40 cursor-pointer"
+          >
+            <ArrowLeft className="h-4 w-4" />
+            Önceki Soru
+          </button>
+
+          <span className="hidden sm:inline text-xs text-slate-400">
+            Kısayollar: A–E şık seçimi • ← / → gezinme
+          </span>
+
+          {currentIndex < activeQuiz.questions.length - 1 ? (
+            <button
+              onClick={() =>
+                setCurrentIndex((i) => Math.min(activeQuiz.questions.length - 1, i + 1))
+              }
+              className="inline-flex items-center gap-1.5 rounded-lg bg-[#1E3A5F] px-4 py-2 text-xs font-semibold text-white hover:bg-[#162C49] cursor-pointer"
+            >
+              Sonraki Soru
+              <ArrowRight className="h-4 w-4" />
+            </button>
+          ) : (
+            <button
+              onClick={handleFinishQuiz}
+              className="inline-flex items-center gap-1.5 rounded-lg bg-[#C9A227] px-5 py-2 text-xs font-bold text-slate-950 hover:bg-[#D8B238] cursor-pointer"
+            >
+              Sonuçları Gör
+              <CheckCircle2 className="h-4 w-4" />
+            </button>
+          )}
+        </div>
+      </div>
+
+      <div className="rounded-xl border border-slate-200 bg-white p-4">
+        <div className="flex flex-wrap items-center gap-1.5">
+          {activeQuiz.questions.map((q, idx) => {
+            const ans = answers[q.id];
+            const flagged = Boolean(state.errorPool[q.id]?.reasons.includes('unsure'));
+            const isCurrent = idx === currentIndex;
+
+            let pillClass = 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50';
+            if (ans) {
+              if (activeQuiz.mode === 'study') {
+                pillClass =
+                  ans === q.dogru_cevap
+                    ? 'border-emerald-300 bg-emerald-50 text-emerald-800 font-bold'
+                    : 'border-rose-300 bg-rose-50 text-rose-800 font-bold';
+              } else {
+                pillClass = 'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F] font-bold';
+              }
+            }
+
+            return (
+              <button
+                key={q.id}
+                onClick={() => setCurrentIndex(idx)}
+                className={`relative inline-flex h-8 w-8 items-center justify-center rounded-lg border text-xs transition cursor-pointer ${pillClass} ${
+                  isCurrent ? 'ring-2 ring-[#C9A227] ring-offset-1' : ''
+                }`}
+              >
+                {idx + 1}
+                {flagged && (
+                  <span className="absolute -top-1 -right-1 h-2.5 w-2.5 rounded-full bg-amber-500 border border-white" />
+                )}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
+};

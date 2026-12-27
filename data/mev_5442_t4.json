@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5442",
+  "modul_adi": "5442 Sayılı İl İdaresi Kanunu",
+  "test_no": 4,
+  "test_adi": "5442 İl İdaresi ve Valinin Hukuki Durumu, Atanması ve Yetki Genişliği (m.4-9)",
+  "sorular": [
+    {
+      "id": "mev-5442-t4-s01",
+      "kazanim": "İllerin idaresinde esas alınan temel anayasal ve yasal ilkeyi bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre illerin idaresi aşağıdaki ilkelerden hangisine dayanır?",
+      "siklar": {
+        "A": "Yerinden yönetim ve mali özerklik esasına",
+        "B": "Merkezi idare adına yetki genişliği esasına",
+        "C": "İdari vesayet ve tam bağımsızlık esasına",
+        "D": "Sadece belediye meclislerinin denetim esasına",
+        "E": "Bölgesel federatif özerklik paylaşımı esasına"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 126. maddesi ve 5442 sayılı İl İdaresi Kanunu'nun il idaresine ilişkin temel hükmü uyarınca illerin idaresi yetki genişliği esasına dayanır. Yetki genişliği, valinin merkeze danışmadan merkezi idare adına karar alıp uygulayabilmesini ifade eder. En güçlü çeldirici olan A şıkkındaki yerinden yönetim esası il özel idaresi, belediye ve köyler için geçerlidir.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Yetki Genişliği",
+        "İl İdaresi"
+      ]
+    },
+    {
+      "id": "mev-5442-t4-s02",
+      "kazanim": "Valinin ildeki hukuki sıfatını güncel mevzuata göre bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 9. maddesine göre valinin ildeki hukuki konumu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İlde yalnızca İçişleri Bakanının özel görevli temsilcisidir.",
+        "B": "İlde Türkiye Büyük Millet Meclisinin yerel yürütme organıdır.",
+        "C": "İlde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtasıdır.",
+        "D": "İlde yalnızca il genel meclisinin seçilmiş yürütme başkanıdır.",
+        "E": "İlde yargı organları ile yürütme arasındaki ortak koordinatördür."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "703 sayılı KHK ile güncellenen 5442 sayılı Kanun'un 9. maddesine göre vali, ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtasıdır. Valiler, ilin genel idaresinden Cumhurbaşkanına karşı sorumludur. En güçlü çeldirici olan A şıkkı, valiyi yalnızca İçişleri Bakanına indirgediği için yanlıştır; vali tüm bakanlıkların ildeki genel idare yürütme merciidir.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 9",
+        "Valinin Hukuki Durumu"
+      ]
+    },
+    {
+      "id": "mev-5442-t4-s03",
+      "kazanim": "Valinin bulunmadığı zamanlarda vekillik yapacak ve valilik yazı işlerini düzenleyecek görevliyi bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 5. maddesine göre illerde valinin tayin ve tespit ettiği işlerde yardımcılığını yapmak, bulunmadığı zamanlarda vekilliğini üstlenmek ve valiliğin yazı işlerinin düzenlenmesinden sorumlu olmak üzere kimler bulunur?",
+      "siklar": {
+        "A": "İl hukuk işleri müdürleri ile defterdar yardımcıları",
+        "B": "İl genel meclisi başkan vekilleri ile encümen üyeleri",
+        "C": "Merkez ilçe kaymakamı ile il jandarma komutanı",
+        "D": "Valinin emrinde görev yapan vali yardımcıları",
+        "E": "İl özel idaresi genel sekreteri ile yazı işleri şefi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı Kanun'un 5. maddesine göre illerde, valilerin tayin ve tespit ettiği işlerde yardımcılığını ve valinin bulunmadığı zamanlarda vekilliğini yapmak üzere vali muavinleri (vali yardımcıları) bulunur; valiliğin yazı işlerinin düzenlenmesinden de vali muavini sorumludur. En güçlü çeldirici olan E şıkkındaki genel sekreter ise 5302 sayılı İl Özel İdaresi Kanunu kapsamındaki farklı bir görevlidir.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 5",
+        "Vali Muavini"
+      ]
+    },
+    {
+      "id": "mev-5442-t4-s04",
+      "kazanim": "Valinin bakanlıklarla yazışma ve imza yetkisi devri kurallarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 9. maddesine göre valinin merkezi idareyle ilişkileri ve imza yetkisine dair aşağıdakilerden hangileri doğrudur?\n\nI. Cumhurbaşkanı yardımcıları ve bakanlar, görevlerine ait işler için valilere re'sen emir ve talimat verebilirler.\nII. Bakanlıklar ve tüzel kişiliği haiz genel müdürlükler, il genel idare teşkilatına ait bütün işleri doğrudan doğruya valiliklere yazarlar.\nIII. Valiler hesabata ve teknik hususlara ait işlerde idare şube başkanlarına vali adına imza yetkisi verebilirler.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı Kanun'un 9. maddesi uyarınca Cumhurbaşkanı yardımcıları ve bakanlar görevlerine ait işler için valilere re'sen emir ve talimat verirler (I). Bakanlıklar ve tüzel kişiliği haiz genel müdürlükler il genel idare teşkilatına ait işleri doğrudan valiliklere yazar, valilikler de bunlarla doğrudan muhabere eder (II). Ancak valiler hesabata ve teknik hususlara ait işlerde idare şube başkanlarına vali adına imza yetkisi verebilirler (III). Dolayısıyla üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "5442",
+        "İmza Yetkisi",
+        "Doğrudan Muhabere"
+      ]
+    },
+    {
+      "id": "mev-5442-t4-s05",
+      "kazanim": "Birden çok ili içine alan kuruluşlar ve il genel idaresinin yapısını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 4. maddesine göre il genel idaresinin kuruluşuna ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Belli kamu hizmetlerinin görülmesi amacıyla birden çok ili içine alan çevrede yetki genişliğine sahip kuruluşlar meydana getirilebilir.\nII. İl genel idaresinin başı ve mercii validir; bakanlıkların il teşkilatlarının başında bulunanlar il idare şube başkanlarıdır.\nIII. İl idare şube başkanlarının emri altında çalışanlar da ilin birinci derece memurları arasında sayılır.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı Kanun'un il idaresi esaslarına göre belli kamu hizmetlerinin görülmesi amacıyla birden çok ili kapsayan çevrede yetki genişliğine sahip kuruluşlar kurulabilir (I). 4. maddeye göre il genel idaresinin başı ve mercii validir ve bakanlık teşkilatlarının başında il idare şube başkanları bulunur (II). Ancak bu başkanların emri altında çalışanlar birinci derece değil, ilin ikinci derecede memurlarıdır; bu nedenle III yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 4",
+        "İkinci Derece Memurlar"
+      ]
+    },
+    {
+      "id": "mev-5442-t4-s06",
+      "kazanim": "Valinin emir ve yetki alanı dışında tutulan adli ve askeri kurumları ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 4. maddesine göre il genel idaresi teşkilatı içinde yer alıp valinin emri altında bulunmayan birimler arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Hâkimler Kanunu kapsamında görev yapan yargıçlar ve savcılar",
+        "B": "İl millî eğitim müdürlüğü ile buna bağlı merkez birimleri",
+        "C": "İcra ve İflas Kanunu'nda yazılı adalet teşkilatı memurları",
+        "D": "İl sınırları içinde konuşlu bulunan askeri birlik ve müesseseler",
+        "E": "İl merkezinde faaliyet gösteren askerlik daire ve şubeleri"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı Kanun'un 4. maddesinin son fıkrasına göre Hâkimler Kanunu ile İcra ve İflas Kanunu'nda yazılı yargıç, Cumhuriyet savcısı, yargıç sınıfında bulunanlarla bu kanunlarda yazılı adalet memurları, askeri birlikler, askeri fabrika ve müesseseler ile askerlik daire ve şubeleri valinin emri altında olan teşkilat kapsamının dışındadır. İl millî eğitim müdürlüğü ise bakanlık il teşkilatı olarak doğrudan valinin emri altındadır. En güçlü çeldirici olan E şıkkındaki askerlik şubeleri açıkça istisna kapsamındadır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Adli ve Askeri İstisna",
+        "Valinin Emir Yetkisi"
+      ]
+    },
+    {
+      "id": "mev-5442-t4-s07",
+      "kazanim": "Valinin atanması, Cumhuriyet Bayramı töreni ve teşkilatı olmayan işler hakkındaki hükümleri çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre valilerin statüsü ve görevleriyle ilgili aşağıdakilerden hangileri doğrudur?\n\nI. Vali, Cumhuriyet Bayramı'nda ilde yapılacak resmî törenlere başkanlık yapar ve tebrikleri kabul eder.\nII. Vali, ilde teşkilatı veya görevli memuru bulunmayan işlerin yürütülmesini konuyla yakın ilgisi bulunan herhangi bir idare şube başkanından isteyebilir.\nIII. Valinin teşkilatı bulunmayan bir işi yakın ilgili idare şubesine vermesi hâlinde ilgili müdürlük bu işi kabul edip etmemekte serbesttir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı Kanun'un 9. maddesine göre vali Cumhuriyet Bayramı'nda ilde yapılacak resmî törenlere başkanlık yapar ve tebrikleri kabul eder (I). Yine 9. maddeye göre vali, ilde teşkilatı veya görevli memuru bulunmayan işlerin yürütülmesini yakın ilgisi bulunan herhangi bir idare şube veya daire başkanından isteyebilir (II). Bu suretle verilen işlerin yapılması kanunen mecburi olduğundan ilgili müdürlüğün takdir serbestisi yoktur; dolayısıyla III yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Cumhuriyet Bayramı",
+        "Teşkilatı Bulunmayan İşler"
+      ]
+    },
+    {
+      "id": "mev-5442-t4-s08",
+      "kazanim": "Valinin teknik ve mali işlerde imza yetkisi devrini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde yeni okul binalarının ihale ve hakediş süreçlerindeki teknik yazışmaların hızlandırılması amacıyla vali, hesap işleri ve teknik hususlara ilişkin belirli yazıları kendi adına imzalaması için il millî eğitim müdürüne yetki vermek istemektedir. 5442 sayılı Kanun'un 9. maddesine göre bu uygulama hakkında hangisi doğrudur?",
+      "siklar": {
+        "A": "Vali, il genel idare teşkilatına ait hiçbir konuda imza yetkisini şube başkanına devredemez.",
+        "B": "İmza yetkisi devri ancak il idare kurulunun oy birliği kararıyla geçerlilik kazanabilir.",
+        "C": "Bu yetki yalnızca vali yardımcılarına verilebilir; il müdürlerine kesinlikle tanınamaz.",
+        "D": "Vali, hesabata ve teknik hususlara ait işlerde şube başkanına adına imza yetkisi verebilir.",
+        "E": "İmza yetkisi verilmesi için ilgili bakanlıktan her evrak öncesi ayrıca yazılı izin alınmalıdır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı Kanun'un 9/B maddesi uyarınca bakanlıklar il teşkilatına ait işleri doğrudan valiliklere yazarlar; ancak valiler hesabata ve teknik hususlara ait işlerde idare şube başkanlarına vali adına imza yetkisi verebilirler. En güçlü çeldirici olan C şıkkı, 9. maddenin açıkça idare şube başkanlarına tanıdığı bu istisnai imza yetkisini yalnızca vali yardımcılarına hasrettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Hesabat ve Teknik İşler",
+        "Vali Adına İmza"
+      ]
+    },
+    {
+      "id": "mev-5442-t4-s09",
+      "kazanim": "İlde teşkilatı bulunmayan bir kamu hizmetinin yürütülmesi sürecini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde henüz ayrı bir il müdürlüğü teşkilatı kurulmamış olan bir kamu hizmeti alanında acil bir koordinasyon ihtiyacı doğmuştur. Vali, bu işin yürütülmesini konuyla yakın ilgisi bulunan il müdürlüğünden yazılı olarak istemiştir. 5442 sayılı İl İdaresi Kanunu'nun 9. maddesine göre ilgili il müdürünün tutumu nasıl olmalıdır?",
+      "siklar": {
+        "A": "Kendi bakanlığının kuruluş yönetmeliğinde yer almadığı gerekçesiyle görevi iade etmelidir.",
+        "B": "İşi yürütebilmek için önce il genel meclisinden ek görevlendirme kararı çıkarılmasını beklemelidir.",
+        "C": "Valinin bu talebini reddederek konuyu doğrudan Cumhurbaşkanlığı İdari İşler Başkanlığına iletmelidir.",
+        "D": "Konuyu ilçe kaymakamlıklarına devredip il merkezindeki yürütme sorumluluğundan tamamen çekilmelidir.",
+        "E": "Vali tarafından bu suretle verilen işin yapılması kanunen mecburi olduğundan görevi yürütmelidir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı Kanun'un 9/E maddesine göre vali, ilde teşkilatı veya görevli memuru bulunmayan işlerin yürütülmesini, bu işlerin görülmesiyle yakın ilgisi bulunan herhangi bir idare şube veya daire başkanından isteyebilir ve bu suretle verilen işlerin yapılması mecburidir. En güçlü çeldirici olan A şıkkı, kanunun valiye tanıdığı yetki genişliği ve genel idare bütünlüğü kuralını göz ardı ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 9/E",
+        "Görev Yürütme Mecburiyeti"
+      ]
+    },
+    {
+      "id": "mev-5442-t4-s10",
+      "kazanim": "Valinin adli yargı personeli üzerindeki yetki sınırını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde görev yapan okul müdürü, adliyede görülen bir dosyanın hızlandırılması için valiliğe başvurarak valinin ilgili mahkeme hâkimine ve icra müdürüne yazılı talimat vermesini talep etmiştir. 5442 sayılı İl İdaresi Kanunu'nun 4. maddesi çerçevesinde bu talebe verilecek hukuki yanıt aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yargıçlar ve İcra İflas Kanunu memurları valinin emri dışında olduğundan talimat verilemez.",
+        "B": "Vali, ilin en büyük mülki amiri sıfatıyla icra müdürüne emir verebilir ancak hâkime veremez.",
+        "C": "Vali, kamu yararı bulunan eğitim dosyalarında adalet memurlarına doğrudan yazılı talimat verebilir.",
+        "D": "Vali, il idare kurulu kararıyla adli personelin dosya inceleme süresini idari olarak kısaltabilir.",
+        "E": "Vali, Cumhuriyet savcısına yazılı talimat vererek mahkeme sürecinin hızlandırılmasını emredebilir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı Kanun'un 4. maddesinin son fıkrasına göre Hâkimler Kanunu ile İcra ve İflas Kanunu'nda yazılı yargıç, Cumhuriyet savcısı, yargıç sınıfında bulunanlarla bu kanunlarda yazılı adalet memurları valinin emri altında olan teşkilat hükmünün dışındadır. En güçlü çeldirici olan B şıkkı, icra müdürünü valinin emri altındaymış gibi gösterdiği için 4. maddenin açık metnine aykırıdır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Yargı Bağımsızlığı",
+        "İcra ve İflas Memurları"
+      ]
+    }
+  ]
+}

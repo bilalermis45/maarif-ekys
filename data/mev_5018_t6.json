@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5018",
+  "modul_adi": "5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+  "test_no": 6,
+  "test_adi": "5018 Sayılı Kanun — Bütçe Türleri, Bütçe İlkeleri, OVP ve Merkezî Yönetim Bütçe Süreci (m.12–19)",
+  "sorular": [
+    {
+      "id": "mev-5018-t6-s01",
+      "kazanim": "5018 sayılı Kanun'da yer alan bütçe türlerini ve sınıflandırmasını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 12'nci maddesine göre genel yönetim kapsamındaki kamu idarelerinin bütçeleri üç ana türde düzenlenir ve bunlar dışında herhangi bir ad altında bütçe oluşturulamaz. Aşağıdakilerden hangisi bu üç ana bütçe türünden biri **değildir**?",
+      "siklar": {
+        "A": "Merkezî yönetim bütçesi",
+        "B": "Sosyal güvenlik kurumları bütçesi",
+        "C": "Mahallî idareler bütçesi",
+        "D": "Kamu iktisadi teşebbüsleri bütçesi",
+        "E": "Genel, özel ve düzenleyici kurum bütçelerini içeren merkezî bütçe"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'un 12'nci maddesine göre genel yönetim kapsamındaki idarelerin bütçeleri; merkezî yönetim bütçesi (genel bütçe, özel bütçe, düzenleyici ve denetleyici kurum bütçesi), sosyal güvenlik kurumları bütçesi ve mahallî idareler bütçesi olarak hazırlanır ve uygulanır; kamu idarelerince bunlar dışında herhangi bir ad altında bütçe oluşturulamaz. Kamu iktisadi teşebbüsleri (KİT) Kanun kapsamı dışında olduğundan 5018 bütçe türleri arasında yer almaz. En güçlü çeldirici olan E şıkkı merkezî yönetim bütçesinin alt bileşenlerini doğru şekilde tanımlamaktadır.",
+      "ilgili_kavramlar": [
+        "Bütçe Türleri",
+        "Merkezî Yönetim Bütçesi",
+        "Sosyal Güvenlik Bütçesi",
+        "Mahallî İdareler Bütçesi"
+      ]
+    },
+    {
+      "id": "mev-5018-t6-s02",
+      "kazanim": "Orta Vadeli Programın yayımlanma zamanını ve yetkili mercii bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 16'ncı maddesine göre merkezî yönetim bütçesinin hazırlanma süreci, Orta Vadeli Programın (OVP) Resmî Gazete'de yayımlanması ile başlar. Orta Vadeli Program kim tarafından ve en geç ne zaman Resmî Gazete'de yayımlanır?",
+      "siklar": {
+        "A": "Hazine ve Maliye Bakanlığınca en geç Ağustos ayının sonuna kadar",
+        "B": "Cumhurbaşkanınca en geç Eylül ayının ilk haftası sonuna kadar",
+        "C": "Cumhurbaşkanlığınca en geç Eylül ayının on beşine kadar Resmî Gazete'de",
+        "D": "Türkiye Büyük Millet Meclisince en geç Ekim ayının on yedisine kadar",
+        "E": "Strateji ve Bütçe Başkanlığınca en geç Haziran ayının sonuna kadar"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'un 16'ncı maddesi uyarınca merkezî yönetim bütçesinin hazırlanma süreci, Cumhurbaşkanı tarafından en geç Eylül ayının ilk haftası sonuna kadar Orta Vadeli Programın Resmî Gazete'de yayımlanması ile başlar. En güçlü çeldirici olan C şıkkındaki Eylül ayının on beşi ise OVP'nin değil, Bütçe Çağrısı ve eki Bütçe Hazırlama Rehberi ile Yatırım Genelgesi ve eki Yatırım Programı Hazırlama Rehberinin Resmî Gazete'de yayımlanma son tarihidir.",
+      "ilgili_kavramlar": [
+        "Orta Vadeli Program",
+        "Eylül Ayının İlk Haftası",
+        "Cumhurbaşkanı",
+        "Bütçe Hazırlık Süreci"
+      ]
+    },
+    {
+      "id": "mev-5018-t6-s03",
+      "kazanim": "Gelir ve giderleri etkileyecek kanun tekliflerinde öngörülen malî yük ve aktüeryal hesap sürelerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 14'üncü maddesine göre kamu gelirlerinin azalmasına veya giderlerinin artmasına neden olacak kanun tekliflerinin getireceği malî yük en az kaç yıllık dönem için hesaplanır; sosyal güvenliğe yönelik tekliflerde ise en az kaç yıllık aktüeryal hesaplara yer verilir?",
+      "siklar": {
+        "A": "En az iki yıllık malî yük – En az on yıllık aktüeryal hesap",
+        "B": "En az beş yıllık malî yük – En az on beş yıllık aktüeryal hesap",
+        "C": "En az üç yıllık malî yük – En az yirmi yıllık aktüeryal hesap",
+        "D": "En az üç yıllık malî yük – En az otuz yıllık aktüeryal hesap",
+        "E": "En az dört yıllık malî yük – En az yirmi beş yıllık aktüeryal hesap"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'un 14'üncü maddesine göre merkezî yönetim kapsamındaki kamu idareleri; kamu gelirlerinin azalmasına veya giderlerinin artmasına neden olacak ve kamu idarelerini yükümlülük altına sokacak kanun tekliflerinin getireceği malî yükü orta vadeli program çerçevesinde en az üç yıllık dönem için hesaplar; sosyal güvenliğe yönelik tekliflerde ise en az yirmi yıllık aktüeryal hesaplara yer verilir. En güçlü çeldirici olan D şıkkı üç yıllık malî yük süresini doğru verip aktüeryal hesap süresini otuz yıl olarak hatalı göstermektedir.",
+      "ilgili_kavramlar": [
+        "Malî Yük Hesabı",
+        "Üç Yıllık Dönem",
+        "Aktüeryal Hesap",
+        "Yirmi Yıl"
+      ]
+    },
+    {
+      "id": "mev-5018-t6-s04",
+      "kazanim": "Merkezî yönetim bütçe kanununun kapsamını ve içeriğini öncüllü yapıda çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 15'inci maddesine göre Merkezî Yönetim Bütçe Kanununda yer alan hususlarla ilgili olarak:\nI. Yılı ve izleyen iki yılın gelir ve gider tahminleri ile varsa bütçe açığının veya fazlasının tutarı yer alır.\nII. Vergi muafiyeti, istisnası ve indirimleri ile benzeri uygulamalar nedeniyle vazgeçilen vergi gelirleri gösterilir.\nIII. Borçlanma ve garanti sınırları ile bütçelerin uygulanmasında tanınacak yetkiler ve bağlı cetveller yer alır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "Yalnız I",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'un 15'inci maddesine göre merkezî yönetim bütçe kanununda; yılı ve izleyen iki yılın gelir-gider tahminleri, bütçe açığı veya fazlasının tutarı ile açığın nasıl kapatılacağı veya fazlanın nasıl kullanılacağı, vergi muafiyeti-istisnası-indirimleri nedeniyle vazgeçilen vergi gelirleri, borçlanma ve garanti sınırları, bütçelerin uygulanmasında tanınacak yetkiler, bağlı cetveller ve malî yıl içinde gelir-giderlere yönelik uygulanacak hükümler yer alır. Dolayısıyla üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "Merkezî Yönetim Bütçe Kanunu",
+        "Vazgeçilen Vergi Gelirleri",
+        "Borçlanma ve Garanti Sınırları",
+        "Bağlı Cetveller"
+      ]
+    },
+    {
+      "id": "mev-5018-t6-s05",
+      "kazanim": "TBMM, Sayıştay ve düzenleyici-denetleyici kurumların bütçe gönderim usulünü ve ek belgeleri analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 18'inci maddesi uyarınca merkezî yönetim bütçe kanun teklifinin sunulmasıyla ilgili olarak:\nI. Türkiye Büyük Millet Meclisi ve Sayıştay ile düzenleyici ve denetleyici kurumlar, bütçelerini Eylül ayı sonuna kadar doğrudan Türkiye Büyük Millet Meclisine, bir örneğini de Cumhurbaşkanlığına gönderirler.\nII. Merkezî yönetim bütçe kanun teklifine eklenen belgeler arasında yıllık ekonomik rapor ve kamu borç yönetimi raporu bulunur.\nIII. Genel yönetim kapsamındaki kamu idarelerinin son beş yıla ait bütçe gerçekleşmeleri teklif ekinde zorunlu olarak yer alır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'un 18'inci maddesine göre TBMM, Sayıştay ile düzenleyici ve denetleyici kurumlar bütçelerini Eylül ayı sonuna kadar doğrudan TBMM'ye, bir örneğini de Cumhurbaşkanlığına gönderirler; ayrıca bütçe kanun teklifine OVP'yi içeren bütçe gerekçesi, yıllık ekonomik rapor, kamu borç yönetimi raporu, vazgeçilen kamu gelirleri cetveli gibi belgeler eklenir. III. öncül yanlıştır; çünkü ekte son beş yıla ait değil, son iki yıla ait bütçe gerçekleşmeleri ile izleyen iki yıla ait gelir-gider tahminleri yer alır.",
+      "ilgili_kavramlar": [
+        "Bütçe Kanun Teklifi Ekleri",
+        "TBMM ve Sayıştay Bütçesi",
+        "Yıllık Ekonomik Rapor",
+        "Son İki Yıl Gerçekleşmesi"
+      ]
+    },
+    {
+      "id": "mev-5018-t6-s06",
+      "kazanim": "Merkezî yönetim bütçesinin TBMM'de görüşülmesi, geçici bütçe ve ek bütçe esaslarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 19'uncu maddesinde düzenlenen bütçenin görüşülmesi, geçici bütçe ve ek bütçe hükümlerine göre:\nI. Türkiye Büyük Millet Meclisi, merkezî yönetim bütçe kanun teklifinin metnini maddeler, gider ve gelir cetvellerini kamu idareleri itibarıyla görüşür ve bölümler halinde oylar.\nII. Merkezî yönetim bütçe kanununun süresinde yürürlüğe konulamaması ve geçici bütçe kanununun da çıkarılamaması durumunda, yeni bütçe kabul edilinceye kadar bir önceki yılın bütçesi yeniden değerleme oranına göre artırılarak uygulanır.\nIII. Ödeneklerin yetersiz kalması hâlinde ek bütçe, karşılığı gelir gösterilmeksizin Cumhurbaşkanı kararıyla yürürlüğe konulabilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'un 19'uncu maddesine göre TBMM bütçe kanun teklifinin metnini maddeler, gelir-gider cetvellerini kamu idareleri itibarıyla görüşür ve bölümler halinde oylar; bütçenin süresinde yürürlüğe konulamaması hâlinde geçici bütçe çıkarılır, o da çıkarılamazsa bir önceki yıl bütçesi yeniden değerleme oranına göre artırılarak uygulanır. III. öncül yanlıştır; çünkü ek bütçe Cumhurbaşkanı kararıyla değil, karşılığı gelir gösterilmek kaydıyla kanunla yapılabilir.",
+      "ilgili_kavramlar": [
+        "Geçici Bütçe",
+        "Yeniden Değerleme Oranı",
+        "Ek Bütçe",
+        "Bölümler Halinde Oylama"
+      ]
+    },
+    {
+      "id": "mev-5018-t6-s07",
+      "kazanim": "5018 sayılı Kanun'un 13'üncü maddesindeki bütçe ilkelerini (denklik, önceden izin, genellik) analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 13'üncü maddesinde sayılan bütçe ilkeleriyle ilgili olarak:\nI. Bütçelerde gelir ve gider denkliğinin sağlanması esastır.\nII. Bütçeler, ait olduğu yıl başlamadan önce Türkiye Büyük Millet Meclisi veya yetkili organlarca kabul edilmedikçe veya onaylanmadıkça uygulanamaz.\nIII. Kamu idarelerinin tüm gelir ve giderleri bütçelerinde gösterilir ve ödenekler belirli amaçları gerçekleştirmek üzere tahsis edilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'un 13'üncü maddesinde bütçe ilkeleri ayrıntılı biçimde düzenlenmiştir. Buna göre bütçelerde gelir-gider denkliğinin sağlanması (denklik ilkesi), ait olduğu yıl başlamadan önce TBMM veya yetkili organlarca kabul veya onay edilmeden uygulanamaması (önceden izin ilkesi), kamu idarelerinin tüm gelir ve giderlerinin bütçelerinde gösterilmesi (genellik ilkesi) ve ödeneklerin belirli amaçları gerçekleştirmek üzere tahsis edilmesi (tahsis ilkesi) esastır. Bu nedenle üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "Bütçe İlkeleri",
+        "Denklik İlkesi",
+        "Önceden İzin İlkesi",
+        "Genellik İlkesi"
+      ]
+    },
+    {
+      "id": "mev-5018-t6-s08",
+      "kazanim": "Geçici bütçe ve cari yıl bütçesine geçiş hükümlerini vaka senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir malî yılda merkezî yönetim bütçe kanunu süresinde yürürlüğe konulamamış, bunun üzerine çıkarılan geçici bütçe kanunu ile ilk üç ay boyunca harcamalar yapılmış, yüklenmelere girişilmiş ve gelirler tahsil edilmiştir. Nisan başında ise cari yıl merkezî yönetim bütçe kanunu yürürlüğe girmiştir. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 19'uncu maddesine göre geçici bütçe döneminde yapılan bu işlemlerin hukuki akıbeti nedir?",
+      "siklar": {
+        "A": "Geçici bütçe sona erer; yapılan harcama, yüklenme ve gelirler cari yıl bütçesine dâhil edilir.",
+        "B": "Geçici bütçe uygulaması yıl sonuna kadar cari yıl bütçesiyle birlikte ayrı hesaplarda yürütülür.",
+        "C": "Geçici bütçe döneminde girişilen tüm yüklenmeler hükümsüz sayılır ve yeni sözleşmeler imzalanır.",
+        "D": "Geçici bütçe döneminde tahsil edilen gelirler doğrudan ertesi yılın özel ödenek hesabına devredilir.",
+        "E": "Geçici bütçe harcamaları ayrı bir kesin hesap kanunuyla onaylanmadıkça cari yıl bütçesi uygulanamaz."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'un 19'uncu maddesine göre cari yıl bütçesinin yürürlüğe girmesiyle geçici bütçe (veya yeniden değerleme oranına göre artırılarak belirlenen bütçe) uygulaması sona erer ve o tarihe kadar yapılan harcamalar ve girişilen yüklenmeler ile tahsil olunan gelirler cari yıl bütçesine dâhil edilir. En güçlü çeldirici olan B şıkkı geçici bütçe hesaplarının yıl sonuna kadar ayrı tutulacağını öne sürdüğü için bütçe birliği ve m.19 hükmüne aykırıdır.",
+      "ilgili_kavramlar": [
+        "Geçici Bütçe",
+        "Cari Yıl Bütçesi",
+        "Yüklenmelerin Devri",
+        "Bütçe Birliği"
+      ]
+    },
+    {
+      "id": "mev-5018-t6-s09",
+      "kazanim": "Merkezî yönetim bütçe hazırlık takvimini Eylül-Ekim ayları sırasıyla vaka senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir bakanlığın Strateji Geliştirme Başkanlığı, gelecek yılın bütçe hazırlık takvimini üç aşama hâlinde planlamıştır: (1) Orta Vadeli Programın Resmî Gazete'de yayımlanması, (2) Bütçe Hazırlama Rehberinin Resmî Gazete'de yayımlanması, (3) Bakanlığın gerekçeli ve imzalı bütçe teklifinin Cumhurbaşkanlığına gönderilmesi. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre bu üç aşamanın en geç tamamlanması gereken tarihler sırasıyla aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ağustos ayı sonu – Eylül ayının ilk haftası sonu – Ekim ayının on yedisi",
+        "B": "Eylül ilk haftası sonu – Eylül ayının on beşi – Eylül ayı sonu",
+        "C": "Eylül ayının on beşi – Eylül ayı sonu – Ekim ayının on yedisi",
+        "D": "Temmuz sonu – Ağustos ayının on beşi – Eylül ayının ilk haftası",
+        "E": "Eylül ayının ilk haftası sonu – Ekim ayının ilk haftası – Kasım başı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'un 16 ve 17'nci maddelerine göre bütçe hazırlık takvimi sırasıyla şöyledir: (1) Orta Vadeli Program en geç Eylül ayının ilk haftası sonuna kadar Cumhurbaşkanınca Resmî Gazete'de yayımlanır; (2) Bütçe Çağrısı ve eki Bütçe Hazırlama Rehberi ile Yatırım Genelgesi ve eki Rehber en geç Eylül ayının on beşine kadar Cumhurbaşkanlığınca Resmî Gazete'de yayımlanır; (3) Kamu idareleri bütçe tekliflerini en geç Eylül ayı sonuna kadar Cumhurbaşkanlığına gönderirler. En güçlü çeldirici olan C şıkkı tüm aşamaları bir kademe ileri kaydırarak Ekim ayının 17'sini (TBMM'ye sunuş tarihi) teklif gönderim tarihi gibi göstermektedir.",
+      "ilgili_kavramlar": [
+        "Bütçe Takvimi",
+        "Orta Vadeli Program",
+        "Bütçe Hazırlama Rehberi",
+        "Eylül Ayı Sonu"
+      ]
+    },
+    {
+      "id": "mev-5018-t6-s10",
+      "kazanim": "Ek bütçe yapılmasının hukuki şartlarını ve yetkili mercii vaka senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Malî yılın sekizinci ayında meydana gelen büyük bir doğal afet nedeniyle Millî Eğitim Bakanlığı ve diğer bazı genel bütçeli idarelerin ödeneklerinin yetersiz kalacağı ve öngörülmeyen acil okul yapım hizmetlerinin ortaya çıktığı anlaşılmıştır. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 19'uncu maddesine göre bu durumda ek bütçe yapılabilmesinin zorunlu şartı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sayıştay Genel Kurulunun uygun görüşü alınarak Hazine ve Maliye Bakanlığı genelgesiyle yapılır.",
+        "B": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığının onayıyla karşılık aranmadan ek ödenek açılır.",
+        "C": "İlgili bakanların müşterek kararıyla ertesi yılın bütçe ödeneklerinden avans olarak karşılanır.",
+        "D": "Önceki yılın kullanılmayıp iptal edilen ödenekleri Cumhurbaşkanı kararıyla yeniden canlandırılır.",
+        "E": "Karşılığı gelir gösterilmek kaydıyla Türkiye Büyük Millet Meclisince çıkarılacak kanunla yapılır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'un 19'uncu maddesinin son fıkrasına göre merkezî yönetim kapsamındaki kamu idarelerinin bütçelerindeki ödeneklerin yetersiz kalması hâlinde veya öngörülmeyen hizmetlerin yerine getirilmesi amacıyla, karşılığı gelir gösterilmek kaydıyla kanunla ek bütçe yapılabilir. Bütçe hakkı TBMM'ye ait olduğundan yürütme organı kararıyla ek bütçe yapılamaz. En güçlü çeldirici olan D şıkkı yıl sonunda iptal edilen ödeneklerin yeniden canlandırılabileceğini iddia ettiği için m.20 ve m.19'a aykırıdır.",
+      "ilgili_kavramlar": [
+        "Ek Bütçe",
+        "Karşılığı Gelir Gösterme",
+        "Kanunla Yapılma",
+        "TBMM Bütçe Hakkı"
+      ]
+    }
+  ]
+}

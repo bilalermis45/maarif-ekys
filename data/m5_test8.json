@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-5",
+  "modul_adi": "Farklılaştırma ve Kapsayıcılık (Zenginleştirme, Destekleme, Okul Temelli Planlama)",
+  "test_no": 8,
+  "test_adi": "Destekleme Yaklaşımı III — Ürün ve Öğrenme Ortamı Uyarlamaları",
+  "sorular": [
+    {
+      "id": "m5-t8-s01",
+      "kazanim": "Destekleme Ürün tablosundaki Öğrenme İçin Evrensel Tasarım İlkelerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'deki destekleme **Ürün** tablosunun **Öğrenme İçin Evrensel Tasarım İlkeleri** sütununda 'Uygun değerlendirme yöntemleri kullanın' maddesine örnek olarak verilen uygulama aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Uzatılmış zaman ve alternatif ölçme ve değerlendirme biçimleri",
+        "B": "Profesyonel ürün kriterlerine dayalı dış jüri değerlendirmesi",
+        "C": "Yalnızca süreli çoktan seçmeli ulusal deneme sınavları",
+        "D": "Öğrencilerin kendi ilerlemelerini görselleştirdikleri portfolyolar",
+        "E": "Öğrencilerin sınıf dışında yerel kurumlara sundukları gerçek kitle projeleri"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Destekleme Ürün tablosunun Öğrenme İçin Evrensel Tasarım İlkeleri sütununda 'Uygun değerlendirme yöntemleri kullanın (uzatılmış zaman, alternatif ölçme ve değerlendirme biçimleri vb.)' ifadesi yer alır. Portfolyo oluşturma aynı tablonun Bireyselleştirme Ögeleri sütununda, profesyonel ürün kriterleri ise Zenginleştirme Ürün boyutundadır.",
+      "ilgili_kavramlar": ["Uzatılmış Zaman", "Alternatif Ölçme ve Değerlendirme", "Ürün Evrensel Tasarım İlkeleri"]
+    },
+    {
+      "id": "m5-t8-s02",
+      "kazanim": "Destekleme Öğrenme Ortamı tablosundaki erişilebilir teknoloji örneklerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'deki destekleme **Öğrenme Ortamı** tablosunun Öğrenme İçin Evrensel Tasarım İlkeleri sütununda 'Erişilebilir teknoloji araçları sağlayın' önerisine doğrudan örnek gösterilen araçlar aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sanal gerçeklik gözlükleri ve üç boyutlu yazıcılar",
+        "B": "Robotik kodlama setleri ve laboratuvar mikroskopları",
+        "C": "Akıllı tahta yazılımları ve çevrim içi yarışma platformları",
+        "D": "Kütüphane veri tabanları ve profesyonel tasarım programları",
+        "E": "Ekran okuyucular ve özel klavyeler"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'deki destekleme Öğrenme Ortamı tablosunun Öğrenme İçin Evrensel Tasarım İlkeleri sütununda 'Erişilebilir teknoloji araçları (ekran okuyucular, özel klavyeler vb.) sağlayın' maddesi yer alır. Sanal gerçeklik ve artırılmış gerçeklik ortamları ise öğrenme ortamlarının genel sınıflamasında yer alan farklı bir başlıktır.",
+      "ilgili_kavramlar": ["Erişilebilir Teknoloji Araçları", "Ekran Okuyucular", "Özel Klavyeler", "Öğrenme Ortamı"]
+    },
+    {
+      "id": "m5-t8-s03",
+      "kazanim": "Destekleme Ürün tablosundaki portfolyo uygulamasının amacını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'deki destekleme **Ürün** tablosunun Bireyselleştirme Ögeleri sütununda öğrencilerin öğrenme sürecinde kendi ilerlemelerini görselleştirebilmeleri için oluşturmalarına yardımcı olunması önerilen araç aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Norm referanslı karne raporları",
+        "B": "Standartlaştırılmış kontrol sınavları",
+        "C": "Portfolyolar",
+        "D": "Sınıf sıralama çizelgeleri",
+        "E": "Haftalık ders programları"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Destekleme Ürün tablosunun Bireyselleştirme Ögeleri sütununda 'Öğrenme sürecinde kendi ilerlemelerini görselleştirebilecekleri portfolyolar oluşturmalarına yardımcı olun' önerisi yer alır. Norm referanslı raporlar ise ölçme-değerlendirme raporlama bölümüne ait olup öğrencinin kendi ilerlemesini görselleştirdiği bireysel ürün dosyası değildir.",
+      "ilgili_kavramlar": ["Portfolyo", "İlerlemenin Görselleştirilmesi", "Ürün Bireyselleştirme Ögeleri"]
+    },
+    {
+      "id": "m5-t8-s04",
+      "kazanim": "Destekleme Öğrenme Ortamı tablosundaki Bireyselleştirme Ögelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ortak Metin'deki destekleme **Öğrenme Ortamı** tablosunun **Bireyselleştirme Ögeleri** sütununda aşağıdakilerden hangileri yer alır?\n\nI. Sınıf içinde belirli görev ve etkinlikler için açık ve düzenli alanlar oluşturmak\nII. Grup çalışmaları ve akran öğrenimi için alanlar oluşturarak sosyal etkileşimi teşvik etmek\nIII. Yapılandırılmış günlük bir rutin oluşturmak",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'deki destekleme Öğrenme Ortamı tablosunun Bireyselleştirme Ögeleri sütunu; belirli görev ve etkinlikler için açık-düzenli alanlar oluşturma, grup çalışmaları ve akran öğrenimi için alanlar oluşturarak sosyal etkileşimi teşvik etme ve yapılandırılmış günlük bir rutin oluşturma maddelerinden oluşur. Üç öncül de birebir doğrudur.",
+      "ilgili_kavramlar": ["Yapılandırılmış Günlük Rutin", "Açık ve Düzenli Alanlar", "Akran Öğrenimi Alanları"]
+    },
+    {
+      "id": "m5-t8-s05",
+      "kazanim": "Destekleme Ürün tablosundaki Evrensel Tasarım İlkeleri ile Bireyselleştirme Ögelerini ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'deki destekleme **Ürün** tablosuna göre aşağıdakilerden hangisi **Öğrenme İçin Evrensel Tasarım İlkeleri** sütununda **yer almaz**?",
+      "siklar": {
+        "A": "Öğrencilere proje, sunum veya sözlü sınav gibi farklı görev tamamlama seçenekleri sunmak",
+        "B": "Uzatılmış zaman ve alternatif ölçme-değerlendirme biçimleri gibi uygun değerlendirme yöntemleri kullanmak",
+        "C": "Geri bildirim ve değerlendirmelerde sözlü, yazılı, görsel gibi çoklu ortamlar kullanmak",
+        "D": "Öğrencilere kendi hedeflerini belirleme ve kendi çalışmalarını değerlendirme fırsatları sunmak",
+        "E": "Sözlü sınav, proje veya sunum seçenekleriyle görev tamamlama yollarını çeşitlendirmek"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Destekleme Ürün tablosunda öğrencilere kendi hedeflerini belirleme ve kendi çalışmalarını değerlendirme fırsatları sunmak, Öğrenme İçin Evrensel Tasarım İlkeleri sütununda değil Bireyselleştirme Ögeleri sütununda yer alır. Farklı görev tamamlama seçenekleri, uzatılmış zaman ve çoklu ortam geri bildirimi ise Evrensel Tasarım İlkeleri sütunundadır.",
+      "ilgili_kavramlar": ["Kendi Hedeflerini Belirleme", "Öz Değerlendirme", "Ürün Evrensel Tasarım İlkeleri"]
+    },
+    {
+      "id": "m5-t8-s06",
+      "kazanim": "Destekleme Öğrenme Ortamı tablosundaki Evrensel Tasarım İlkelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ortak Metin'deki destekleme **Öğrenme Ortamı** tablosunun **Öğrenme İçin Evrensel Tasarım İlkeleri** sütununda aşağıdakilerden hangileri yer alır?\n\nI. Ekran okuyucular ve özel klavyeler gibi erişilebilir teknoloji araçları sağlamak\nII. Sınıf içinde öğrencilerin rahat edebilecekleri bir düzen oluşturmak\nIII. Sessiz çalışma alanları ve bireysel çalışma seçenekleri sunmak",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Destekleme Öğrenme Ortamı tablosunun Öğrenme İçin Evrensel Tasarım İlkeleri sütunu tam olarak erişilebilir teknoloji araçları sağlama, sınıf içinde rahat edebilecekleri bir düzen oluşturma ve sessiz çalışma alanları ile bireysel çalışma seçenekleri sunma maddelerini içerir. Üç öncülün hepsi doğru olduğundan kısmi seçenekler eksiktir.",
+      "ilgili_kavramlar": ["Sessiz Çalışma Alanları", "Rahat Sınıf Düzeni", "Erişilebilir Teknoloji"]
+    },
+    {
+      "id": "m5-t8-s07",
+      "kazanim": "Zenginleştirme ve Destekleme yaklaşımlarının Ürün boyutlarını karşılaştırma",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'deki Zenginleştirme ve Destekleme tablolarının **Ürün** boyutları karşılaştırıldığında aşağıdakilerden hangisi iki yaklaşım arasındaki farkı doğru yansıtır?",
+      "siklar": {
+        "A": "Zenginleştirmede yalnızca sözlü sınav kullanılırken desteklemede yalnızca yazılı rapor değerlendirilir.",
+        "B": "Zenginleştirmede ürün çeşitliliğine hiç yer verilmezken desteklemede ürünlerin profesyonel dış jüriye sunulması istenir.",
+        "C": "Desteklemede mevcut ürünler yeni bağlamlara dönüştürülürken zenginleştirmede uzatılmış zaman uygulanır.",
+        "D": "Her iki yaklaşımda da değerlendirme yalnızca dönem sonundaki standart sınav puanına indirgenir.",
+        "E": "Zenginleştirmede profesyonel kriterler ve gerçek alıcı kitle, desteklemede uzatılmış zaman ve portfolyo öne çıkar."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'e göre Zenginleştirme Ürün boyutunda gerçek hayat problemleri, gerçek alıcı kitle, profesyonel ürün kriterleriyle değerlendirme, sentez ürün ve dönüşümler öne çıkarken; Destekleme Ürün boyutunda proje/sunum/sözlü sınav seçenekleri, uzatılmış zaman, çoklu ortam geri bildirimi ve ilerlemeyi görselleştiren portfolyo yer alır. İki yaklaşımın özelliklerini ters çeviren seçenek güçlü çeldiricidir.",
+      "ilgili_kavramlar": ["Zenginleştirme Ürün Boyutu", "Destekleme Ürün Boyutu", "Profesyonel Kriterler", "Uzatılmış Zaman"]
+    },
+    {
+      "id": "m5-t8-s08",
+      "kazanim": "Öğrenme Ortamı Evrensel Tasarım İlkelerini okul yönetimi uygulamasında değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, destekleme gereksinimi bulunan öğrencilerin derslere etkin katılımını artırmak amacıyla bilgi teknolojileri sınıfına ve dersliklere ekran okuyucu yazılımlar ile özel klavyeler kazandırmıştır. Ayrıca sınıflarda öğrencilerin kendilerini rahat hissedebilecekleri oturma düzenleri kurulmasını ve gürültüden etkilenen öğrenciler için sessiz çalışma alanları oluşturulmasını sağlamıştır.\n\nOkul müdürünün bu düzenlemeleri destekleme tablolarındaki hangi boyut ve sütuna birebir karşılık gelmektedir?",
+      "siklar": {
+        "A": "İçerik boyutu — Bireyselleştirme Ögeleri sütununa",
+        "B": "Öğrenme Ortamı — Evrensel Tasarım İlkeleri sütununa",
+        "C": "Öğrenme Ortamı boyutu — Bireyselleştirme Ögeleri sütununa",
+        "D": "Ürün boyutu — Öğrenme İçin Evrensel Tasarım İlkeleri sütununa",
+        "E": "Süreç boyutu — Öğrenme İçin Evrensel Tasarım İlkeleri sütununa"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ekran okuyucular ve özel klavyeler gibi erişilebilir teknoloji araçları sağlamak, sınıf içinde rahat edebilecekleri bir düzen oluşturmak ve sessiz çalışma alanları sunmak Destekleme Öğrenme Ortamı tablosunun Öğrenme İçin Evrensel Tasarım İlkeleri sütunundaki üç maddenin tamamıdır. Aynı tablonun Bireyselleştirme Ögeleri sütunu ise açık-düzenli etkinlik alanları, akran öğrenimi alanları ve yapılandırılmış günlük rutini kapsar.",
+      "ilgili_kavramlar": ["Erişilebilir Teknoloji", "Sessiz Çalışma Alanı", "Öğrenme Ortamı Evrensel Tasarım"]
+    },
+    {
+      "id": "m5-t8-s09",
+      "kazanim": "Öğrenme Ortamı Bireyselleştirme Ögelerini ilkokul sınıf yönetimi senaryosunda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul sınıf öğretmeni, dikkatini toplamakta ve geçişlerde zorlanan destekleme grubu öğrencileri için her sabah ders akışını gösteren yapılandırılmış bir günlük rutin çizelgesi oluşturmuştur. Ayrıca sınıf içinde okuma, uygulama ve grup çalışmaları ile akran öğrenimi için belirgin, açık ve düzenli etkinlik alanları tanımlamıştır.\n\nÖğretmenin bu ortam düzenlemesi destekleme tablolarındaki hangi boyut ve sütunu doğrudan örneklemektedir?",
+      "siklar": {
+        "A": "Ürün boyutu — Öğrenme İçin Evrensel Tasarım İlkeleri sütununu",
+        "B": "İçerik boyutu — Öğrenme İçin Evrensel Tasarım İlkeleri sütununu",
+        "C": "Öğrenme Ortamı boyutu — Bireyselleştirme Ögeleri sütununu",
+        "D": "Öğrenme Ortamı boyutu — Öğrenme İçin Evrensel Tasarım İlkeleri sütununu",
+        "E": "Zenginleştirme — Öğrenme Ortamı boyutundaki Tercihler alt bölümünü"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Sınıf içinde belirli görev ve etkinlikler için açık ve düzenli alanlar oluşturma, grup çalışmaları ve akran öğrenimi için alanlar düzenleyerek sosyal etkileşimi teşvik etme ve yapılandırılmış günlük bir rutin oluşturma, Destekleme Öğrenme Ortamı tablosunun Bireyselleştirme Ögeleri sütununa aittir. Evrensel Tasarım sütunu ise erişilebilir teknoloji, rahat düzen ve sessiz çalışma alanlarını içerir.",
+      "ilgili_kavramlar": ["Yapılandırılmış Günlük Rutin", "Açık ve Düzenli Alanlar", "Öğrenme Ortamı Bireyselleştirme"]
+    },
+    {
+      "id": "m5-t8-s10",
+      "kazanim": "Ürün boyutundaki Evrensel Tasarım ve Bireyselleştirme uygulamalarını ölçme senaryosunda yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul tarih öğretmeni, yazılı sınavlarda süreyi yetiştiremeyen destekleme grubu öğrencilerine uzatılmış zaman tanımış; dileyen öğrencilerin ünite görevini sözlü sunum veya uygulamalı poster çalışması olarak tamamlamasına olanak vermiştir. Öğrencilere sözlü, yazılı ve görsel geri bildirimler sunmuş; dönem boyunca gelişimlerini görebilecekleri portfolyolar hazırlayarak kendi çalışmalarını değerlendirmelerini desteklemiştir.\n\nBu öğretmenin değerlendirme uygulamaları hakkında aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Farklı görev tamamlama seçenekleri ve uzatılmış zaman ile Ürün Evrensel Tasarım İlkelerini uygulamıştır.",
+        "B": "Geri bildirimlerde sözlü, yazılı ve görsel çoklu ortamlar kullanarak anlaşılırlığı artırmıştır.",
+        "C": "Portfolyo ve öz değerlendirme fırsatlarıyla Ürün Bireyselleştirme Ögelerini işe koşmuştur.",
+        "D": "Değerlendirmeyi yalnızca tek tip yazılı sınav ve profesyonel dış ölçütlerle sınırlandırmıştır.",
+        "E": "Uygulamalı görevlerle değerlendirmelerde çeşitliliği sağlayarak destekleme yaklaşımına uygun davranmıştır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Öğretmen uzatılmış zaman, farklı görev tamamlama seçenekleri, çoklu ortam geri bildirimi, portfolyo ve öz değerlendirme fırsatlarıyla Destekleme Ürün tablosunun her iki sütununu bütüncül biçimde uygulamıştır. Profesyonel ürün kriterleri ve gerçek alıcı kitle Zenginleştirme Ürün boyutuna aittir; ayrıca öğretmen tek tip yazılı sınavla yetinmemiştir.",
+      "ilgili_kavramlar": ["Uzatılmış Zaman", "Çoklu Ortam Geri Bildirimi", "Portfolyo", "Değerlendirmede Çeşitlilik"]
+    }
+  ]
+}

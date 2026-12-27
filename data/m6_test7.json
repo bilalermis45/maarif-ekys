@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-6",
+  "modul_adi": "Ölçme ve Değerlendirme",
+  "test_no": 7,
+  "test_adi": "Norm Referanslı Raporlama Sistemi ve Boylamsal Gelişim İzleme",
+  "sorular": [
+    {
+      "id": "m6-t7-s01",
+      "kazanim": "Norm referanslı raporlama sisteminin Ortak Metin'de belirtilen iki temel işlevini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre 'norm referanslı raporlama sistemi' eğitimin paydaşlarına aşağıdaki hangi iki boyutta objektif bilgi sunacaktır?",
+      "siklar": {
+        "A": "Öğrencinin ülke çapında diğer öğrencilere göre durumu ve kişisel olarak yıllara göre gelişimi",
+        "B": "Okul bütçesinin yıllara göre artış oranı ve derslik başına düşen öğrenci sayısının bölgesel dağılımı",
+        "C": "Öğretmenlerin kıdem yılı sıralaması ve okulların fiziksel laboratuvar donanımlarının ilçe ortalaması",
+        "D": "Sadece öğrencinin tek bir dersteki yazılı sınav notu ile sınıf içi devamsızlık günlerinin dönemlik dökümü",
+        "E": "Velilerin eğitim düzeylerinin okul bazlı dağılımı ve öğrencilerin ders dışı kurslara katılım oranları"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'in 1.4.7 bölümünde norm referanslı raporlama sistemiyle yapılacak raporlamaların hem öğrencinin ülke çapında diğer öğrencilere göre durumu hem de öğrencinin kişisel olarak yıllara göre gelişimi hakkında eğitimin tüm paydaşlarına objektif bilgi vereceği açıkça belirtilir. Fiziksel donanım, kıdem veya okul bütçesi bu sistemin kapsamı dışındadır.",
+      "ilgili_kavramlar": ["Norm Referanslı Raporlama Sistemi", "Ülke Çapında Durum", "Yıllara Göre Gelişim", "Objektif Bilgi"]
+    },
+    {
+      "id": "m6-t7-s02",
+      "kazanim": "Norm referanslı raporlama sistemine duyulan ihtiyacın mevcut durumdaki gerekçesini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre hâlihazırdaki uygulamada veli ve öğretmenlerin öğrencinin durumuna ilişkin objektif bir durum tespiti yapabilmeleri çoğunlukla hangi koşula bağlı kalmaktadır?",
+      "siklar": {
+        "A": "Öğrencilerin her hafta aynı okul içindeki farklı şubelerle ortak sözlü yoklamalara katılmasına",
+        "B": "Öğrencilerin geniş ölçekli bir sınava girmelerine",
+        "C": "Okul aile birliğinin dönem sonunda yazılı bir memnuniyet raporu hazırlayıp onaylamasına",
+        "D": "Her öğrencinin kendi portfolyosunu başka bir okuldaki akran grubuna puanlatmasına",
+        "E": "Zümre öğretmenlerinin dönem başında temel kabulleri içeren tek bir gözlem formu doldurmasına"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de hâlihazırda veli ve öğretmenlerin öğrencilerin durumunu sadece sınıf bazında görebildiği ve objektif bir durum tespitinin ancak öğrenciler geniş ölçekli bir sınava girdiklerinde yapılabildiği ifade edilir. Norm referanslı raporlama sistemi bu sınırlılığı aşmak için öngörülmüştür.",
+      "ilgili_kavramlar": ["Geniş Ölçekli Sınav", "Sınıf Bazlı Değerlendirme", "Objektif Durum Tespiti", "Norm Referanslı Raporlama"]
+    },
+    {
+      "id": "m6-t7-s03",
+      "kazanim": "Mevcut değerlendirme yapısında yaşanan temel sınırlılıkları ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'de norm referanslı raporlama sisteminin gerekçesi açıklanırken hâlihazırdaki sistemde yaşandığı belirtilen iki temel zorluk aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Öğretmenlerin soru hazırlamakta güçlük çekmesi ve sınıf içi performans görevlerinin yapılamaması",
+        "B": "Sınav kâğıtlarının okunmasında zaman yetersizliği ve ders kitaplarındaki etkinliklerin eksikliği",
+        "C": "Okul yöneticilerinin zümre raporlarına ulaşamaması ve velilerin karne günlerinde okula gelememesi",
+        "D": "Dijital platformların yalnızca lise kademesinde kullanılması ve ilkokullarda internet erişiminin olmaması",
+        "E": "Durumun sadece sınıf bazında görülebilmesi ve yıllara göre gelişimin izlenmesindeki zorluk"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de hâlihazırda veli ve öğretmenlerin öğrencilerin durumunu sadece sınıf bazında görebildiği, objektif durum tespitinin ancak geniş ölçekli sınavlarla yapılabildiği ve benzer bir zorluğun öğrencinin yıllara göre gelişiminin izlenmesinde yaşandığı belirtilir. Zümre raporlarına ulaşamama veya soru hazırlama güçlüğü bu başlık altında yer almaz.",
+      "ilgili_kavramlar": ["Sınıf Bazlı Görme", "Yıllara Göre Gelişim İzleme", "Norm Referanslı Raporlama"]
+    },
+    {
+      "id": "m6-t7-s04",
+      "kazanim": "Norm referanslı raporlamanın muhataplarını ve sağladığı katkıları analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde tanımlanan norm referanslı raporlama sistemiyle ilgili olarak;\nI. Öğrencinin ülke çapında diğer öğrencilere göre durumu hakkında objektif bilgi sağlar.\nII. Öğrencinin kişisel olarak yıllara göre boylamsal gelişimini izlemeye imkân verir.\nIII. Sağladığı veriler yalnızca bakanlık merkez teşkilatına kapalı olarak raporlanır, veli ve öğretmenlerle paylaşılmaz.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de norm referanslı raporlama sisteminin hem öğrencinin ülke çapında diğer öğrencilere göre durumu hem de kişisel olarak yıllara göre gelişimi hakkında eğitimin bütün paydaşlarına objektif bilgi vereceği vurgulanır. III. öncül yanlıştır; çünkü sistem özellikle mevcut durumda sadece sınıf bazında bilgi görebilen veli ve öğretmenler dâhil tüm eğitim paydaşlarını bilgilendirmeyi amaçlar.",
+      "ilgili_kavramlar": ["Norm Referanslı Raporlama", "Eğitim Paydaşları", "Boylamsal İzleme", "Objektif Bilgi"]
+    },
+    {
+      "id": "m6-t7-s05",
+      "kazanim": "Norm referanslı raporlama ile ölçüt temelli süreç değerlendirmesi arasındaki farkı ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "TYMM Ortak Metni'nin ölçme-değerlendirme bütünlüğü dikkate alındığında, norm referanslı raporlama sistemi ile sınıf içi geliştirici (biçimlendirici) değerlendirme arasındaki ilişkiyi en doğru açıklayan ifade aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Norm referanslı raporlama sistemi, sınıf içi geliştirici değerlendirme ve performans görevlerinin yerini tamamen alır.",
+        "B": "Geliştirici değerlendirme sınıf içi öğrenmeyi desteklerken norm referanslı raporlama ülke çapında konum ve boylamsal gelişim sunar.",
+        "C": "Norm referanslı raporlama yalnızca öğrencinin sınıf arkadaşları içindeki sırasını verir, yıllara göre kişisel gelişimi kapsamaz.",
+        "D": "Sınıf içi geliştirici değerlendirme yalnızca ilkokulda, norm referanslı raporlama ise yalnızca mezuniyet aşamasında uygulanmaktadır.",
+        "E": "İki yaklaşım birbiriyle çeliştiği için bir okulda aynı öğretim yılında birlikte kullanılmaları programca yasaklanmıştır."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de süreç içi geliştirici (biçimlendirici) değerlendirme anlık öğrenme düzeylerini izleyip geri bildirimle öğrenmeyi iyileştirirken; norm referanslı raporlama sistemi sınıf bazlı sınırın ötesine geçerek ülke çapında durum ve kişisel yıllara göre gelişim hakkında objektif bilgi sunar. Bu iki yaklaşım birbirini dışlamaz, çok boyutlu ölçme sistemini bütünler.",
+      "ilgili_kavramlar": ["Norm Referanslı Raporlama", "Geliştirici Değerlendirme", "Bütüncül Ölçme Sistemi"]
+    },
+    {
+      "id": "m6-t7-s06",
+      "kazanim": "Yıllara göre kişisel gelişim izleme ile sınıf bazlı anlık gözlem arasındaki farkı kavrama",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Bir öğrencinin 5. sınıftan 8. sınıfa kadar matematik okuryazarlığı ve problem çözme becerisindeki kişisel ilerleme seyrinin objektif biçimde izlenebilmesi, Ortak Metin'de özellikle hangi mekanizmanın sağlayacağı kazanım olarak vurgulanmaktadır?",
+      "siklar": {
+        "A": "Her yıl yalnızca şube içi yazılı yoklama ortalamalarının sınıf öğretmenince karşılaştırılması",
+        "B": "Öğrencilerin sadece dönem sonu karne notlarının kâğıt arşivlerde ayrı ayrı saklanması",
+        "C": "Norm referanslı raporlama sistemiyle yıllara göre kişisel gelişimin objektif raporlanması",
+        "D": "Sınıf içi akran değerlendirme formlarının başka bir okulun zümresine gönderilerek puanlanması",
+        "E": "Öğretmenlerin kendi mesleki yansıtma günlüklerini okul panosunda velilerle paylaşması"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de mevcut uygulamada öğrencinin yıllara göre gelişiminin izlenmesinde zorluk yaşandığı ve norm referanslı raporlama sistemiyle yapılacak raporlamaların öğrencinin kişisel olarak yıllara göre gelişimi hakkında eğitimin tüm paydaşlarına objektif bilgi vereceği belirtilir. Yalnızca şube içi yazılı ortalamaları veya kâğıt karne arşivleri bu standart ve boylamsal izlemeyi sağlamaz.",
+      "ilgili_kavramlar": ["Yıllara Göre Kişisel Gelişim", "Norm Referanslı Raporlama", "Objektif İzleme"]
+    },
+    {
+      "id": "m6-t7-s07",
+      "kazanim": "Norm referanslı raporlama ile şeffaf ve anlaşılır raporlama ilkelerini birlikte çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM Ortak Metni'ndeki raporlama ilkeleri ve norm referanslı raporlama sistemi birlikte ele alındığında;\nI. Raporlar, eğitim paydaşlarının sonuçları doğru bir şekilde yorumlayabilmelerine faydalı olabilecek imkânlar sağlamalıdır.\nII. Elektronik platformlar, interaktif grafikler ve veri analizleri raporlanan bilgiye erişimi kolaylaştırır.\nIII. Norm referanslı raporlama sistemi, veli ve öğretmenlerin öğrenci durumunu yalnızca sınıf bazında görme sınırlılığını aşmaya yardımcı olur.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de raporların paydaşların sonuçları doğru yorumlamasına imkân tanıması, elektronik platformlar, interaktif grafikler ve veri analizleriyle erişimin kolaylaştırılması ve norm referanslı raporlama sisteminin sınıf bazlı görme sınırlılığını aşarak ülke çapında durum ve yıllara göre gelişim bilgisi sunması birlikte yer alır. Üç öncül de metne tam uyumludur.",
+      "ilgili_kavramlar": ["Norm Referanslı Raporlama", "Doğru Yorumlama", "Veri Analizleri", "İnteraktif Grafikler"]
+    },
+    {
+      "id": "m6-t7-s08",
+      "kazanim": "Sınıf bazlı değerlendirmenin yanıltıcılığını norm referanslı raporlama bağlamında okul yöneticisi gözüyle analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda başarı düzeyi görece düşük bir şubede en yüksek notu alan öğrenci ve velisi, çocuğun ülke genelinde de çok ileri düzeyde olduğunu düşünmüş; ancak 8. sınıf sonunda girilen geniş ölçekli sınavda beklentilerinin çok altında bir sonuçla karşılaşmıştır. Okul müdürü bu durumu TYMM Ortak Metni çerçevesinde değerlendirirken sorunun kaynağını ve çözümünü en doğru biçimde nasıl ifade etmelidir?",
+      "siklar": {
+        "A": "Sınıf bazlı değerlendirme yetersiz kaldığından ülke çapında durum ve yıllara göre gelişim için norm referanslı raporlama gereklidir.",
+        "B": "Öğretmenlerin sınıf içi yazılı sınavları çok daha zor hazırlayıp sınıf ortalamasını sürekli elli puanın altında tutması tek çözümdür.",
+        "C": "Veliye sınıf içi notların hiçbir zaman bildirilmemesi, yalnızca 8. sınıf sonundaki geniş ölçekli sınav sonuçlarının paylaşılması gerekir.",
+        "D": "Sınıf içi performans görevleri ve öz değerlendirmeler kaldırılıp her hafta okul genelinde yalnızca deneme sınavı sıralaması yapılmalıdır.",
+        "E": "Öğrencilerin başarı düzeylerine göre homojen şubelere ayrılması sayesinde norm referanslı raporlama sistemine gerek kalmayacaktır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de hâlihazırda veli ve öğretmenlerin öğrenci durumunu sadece sınıf bazında görebildiği ve objektif durum tespitinin ancak geniş ölçekli bir sınava girildiğinde yapılabildiği belirtilmekte; norm referanslı raporlama sisteminin ülke çapında durum ve kişisel yıllara göre gelişim hakkında objektif bilgi sunacağı vurgulanmaktadır. Sınıf içi değerlendirmeleri kaldırmak ya da homojen şubeler kurmak TYMM yaklaşımıyla bağdaşmaz.",
+      "ilgili_kavramlar": ["Sınıf Bazlı Sınırlılık", "Geniş Ölçekli Sınav", "Norm Referanslı Raporlama", "Okul Yönetimi"]
+    },
+    {
+      "id": "m6-t7-s09",
+      "kazanim": "Boylamsal gelişim verilerinin okul ve öğretmen tarafından öğrenciyi desteklemek için kullanılmasını yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü, norm referanslı raporlama sistemi üzerinden 9. sınıftan 11. sınıfa kadar öğrencilerin kişisel gelişim eğilimlerini incelemiş; bir öğrencinin ülke genelindeki konumunun sabit görünmesine karşın kişisel boylamsal grafiğinde okuduğunu anlama becerisinde istikrarlı bir yükseliş, veri yorumlama becerisinde ise duraklama olduğunu fark etmiştir. Müdür ve zümrenin bu veriyi TYMM anlayışıyla en etkili kullanma biçimi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğrenciyi yalnızca ülke genelindeki sabit konumuna göre değerlendirip kişisel gelişim eğilimini dikkate almamak",
+        "B": "Öğrencinin bu verilerini gizli tutup sadece yıl sonu karne notunun ortalamaya etkisini takip etmekle yetinmek",
+        "C": "Öğrencinin okuduğunu anlama becerisindeki yükselişini göz ardı ederek diğer öğrencilerle kıyaslayıcı bir uyarı mektubu göndermek",
+        "D": "Veri yorumlama becerisi için bireyselleştirilmiş geri bildirim, destekleme ve gelişim önerileri sunmak",
+        "E": "Sadece norm referanslı puanlara bakarak öğrencinin sınıf içi performans görevleri ve portfolyo çalışmalarını iptal etmek"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'e göre raporlamalar öğrencinin güçlü ve zayıf yönlerini, gelişim gösterdiği alanları ve potansiyelini yansıtmalı; hangi becerinin hangi sürecinde zorlandığına ilişkin bireyselleştirilmiş geri bildirim ve gelişim önerileriyle destekleyici kararlar alınmasını sağlamalıdır. Norm referanslı boylamsal veri etiketleme için değil, gelişimi izlemek ve desteklemek için kullanılmalıdır.",
+      "ilgili_kavramlar": ["Boylamsal Gelişim", "Bireyselleştirilmiş Geri Bildirim", "Gelişim Önerileri", "Norm Referanslı Raporlama"]
+    },
+    {
+      "id": "m6-t7-s10",
+      "kazanim": "Veli toplantısında norm referanslı raporlamanın amacını doğru aktarma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulda veli toplantısı yapan sınıf öğretmeni Serkan Bey'e bir veli, 'Norm referanslı raporlama sistemi çocuklar arasında sürekli yarış yaratmak için mi getirildi?' diye sormuştur. Serkan Bey'in TYMM Ortak Metni'ne sadık kalarak veliye vermesi gereken en doğru yanıt aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Evet, sistemin temel amacı öğrencileri erken yaşta başarı sırasına dizip düşük puanlıları tespit ederek sınıf içi rekabeti artırmaktır.",
+        "B": "Hayır, bu sistem sadece okul yöneticilerinin bakanlığa göndereceği yıllık istatistik tablolarını doldurması için tasarlanmıştır.",
+        "C": "Sistem yalnızca sınıf içi değerlendirmelerin yerine geçmek üzere kurulmuştur; artık ünite bazlı gelişim raporları hazırlanmayacaktır.",
+        "D": "Sistem yarış yaratmak değil, ülke çapındaki durumu ve yıllara göre kişisel gelişimi objektif görüp öğrenciyi desteklemek içindir.",
+        "E": "Norm referanslı raporlama sadece geniş ölçekli merkezi sınavlara hazırlanan son sınıf öğrencilerine yönelik özel bir deneme uygulamasıdır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de raporlama sürecinin öğrencilerin öğrenme süreçlerini anlamaları, desteklemeleri ve geliştirmelerine yardımcı olmak için tasarlandığı; norm referanslı raporlamanın ise hem ülke çapındaki durum hem de kişisel olarak yıllara göre gelişim hakkında tüm paydaşlara objektif bilgi vereceği belirtilir. Sistem rekabet yaratma veya ünite bazlı raporları kaldırma amacı taşımaz.",
+      "ilgili_kavramlar": ["Norm Referanslı Raporlama", "Objektif Bilgi", "Destekleyici Raporlama", "Veli İletişimi"]
+    }
+  ]
+}

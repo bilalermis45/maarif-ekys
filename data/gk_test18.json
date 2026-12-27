@@ -1,0 +1,265 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-guncel",
+  "modul_adi": "Güncel Olaylar ve Genel Kültür Bilgileri",
+  "test_no": 18,
+  "test_adi": "Güncel & Kültür — Seri 5 (Millî Teknoloji, Edebiyat, Sanat, Spor ve Küresel Gündem)",
+  "sorular": [
+    {
+      "id": "gk-t18-s01",
+      "kazanim": "Türkiye'nin millî savunma ve teknoloji alanındaki ilklerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türk Denizcilik Sicili'ne kayıtlı ilk yüzer doğal gaz depolama ve sıvılaştırma (FSRU) gemisi olma özelliğini taşıyan gemi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İlk istihbarat gemisi TCG Ufuk gemisi",
+        "B": "Sismik gemi MTA Oruç Reis gemisi",
+        "C": "İlk FSRU gemisi Ertuğrul Gazi gemisi",
+        "D": "Acil müdahale gemisi Nene Hatun gemisi",
+        "E": "İlk yerli sondaj gemisi Fatih gemisi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ertuğrul Gazi gemisi, Türk Denizcilik Sicili'ne kayıtlı ilk yüzer doğal gaz depolama ve sıvılaştırma (FSRU) gemisidir. TCG Ufuk Türkiye'nin ilk istihbarat gemisi, Nene Hatun ilk yerli acil müdahale gemisidir. MTA Oruç Reis ise denizlerde sismik veri toplayan araştırma gemisidir.",
+      "ilgili_kavramlar": ["Ertuğrul Gazi", "FSRU Gemisi", "Millî Teknoloji"]
+    },
+    {
+      "id": "gk-t18-s02",
+      "kazanim": "Dünya sanat tarihinin önemli eserlerini ve sanatçılarını eşleştirme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Sanat tarihinde tarihî kayıtlarda 'Kuzeyin Mona Lisa'sı' olarak da anılan 'İnci Küpeli Kız' tablosu aşağıdaki hangi sanatçıya aittir?",
+      "siklar": {
+        "A": "İspanyol ressam Pablo Picasso",
+        "B": "İtalyan ressam Sandro Botticelli",
+        "C": "Usta sanatçı Michelangelo Buonarroti",
+        "D": "Ünlü ressam Leonardo da Vinci",
+        "E": "Hollandalı ressam Johannes Vermeer"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "İnci Küpeli Kız tablosu Hollandalı ressam Johannes Vermeer'in en bilinen eseri olup Kuzeyin Mona Lisa'sı olarak da nitelendirilir. Sandro Botticelli Venüs'ün Doğuşu ile, Pablo Picasso Guernica ile, Michelangelo ise Adem'in Yaratılışı ve Davut Heykeli ile tanınır.",
+      "ilgili_kavramlar": ["Johannes Vermeer", "İnci Küpeli Kız", "Sanat Tarihi"]
+    },
+    {
+      "id": "gk-t18-s03",
+      "kazanim": "Çağdaş Türk edebiyatının önemli isim ve eserlerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "'Gül Yetiştiren Adam' adlı eseriyle tanınan ve 'Yedi Güzel Adam' olarak anılan edebiyatçılar arasında yer alan öykü ve deneme yazarı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Usta öykü yazarı Rasim Özdenören",
+        "B": "Yazar ve düşünür şair Sezai Karakoç",
+        "C": "Psikolog ve yazar Doğan Cüceloğlu",
+        "D": "Ünlü Türk romancı Adalet Ağaoğlu",
+        "E": "Büyük şair ve düşünür Tevfik Fikret"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Rasim Özdenören, Gül Yetiştiren Adam adlı eseriyle tanınan ve Cahit Zarifoğlu, Erdem Bayazıt, Nuri Pakdil, Mehmet Akif İnan, Alaeddin Özdenören ve Ali Kutlay ile birlikte Yedi Güzel Adam arasında yer alan yazardır. Sezai Karakoç Diriliş Dergisi ve Mona Roza şiiriyle, Doğan Cüceloğlu ise İçimizdeki Çocuk eseriyle bilinir.",
+      "ilgili_kavramlar": ["Rasim Özdenören", "Yedi Güzel Adam", "Türk Edebiyatı"]
+    },
+    {
+      "id": "gk-t18-s04",
+      "kazanim": "Küresel farkındalık ve çevre günlerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Cumhurbaşkanlığı tarafından yayımlanan kararnameyle Türkiye'de 'Millî Ağaçlandırma Günü' olarak kabul edilen tarih aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Uluslararası farkındalık günü 3 Aralık",
+        "B": "İstiklal Marşı kabul günü 12 Mart",
+        "C": "Çanakkale Deniz Zaferi günü 18 Mart",
+        "D": "Ağaçlandırma seferberliği 11 Kasım",
+        "E": "Cumhuriyetin ilan yıldönümü 29 Ekim"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Cumhurbaşkanlığı kararnamesi uyarınca her yıl 11 Kasım tarihi Türkiye'de Millî Ağaçlandırma Günü olarak kutlanmaktadır. 3 Aralık ise Birleşmiş Milletler tarafından Dünya Engelliler Günü olarak kabul edilmiştir. 12 Mart İstiklal Marşı'nın kabulünü, 18 Mart ise Çanakkale Deniz Zaferi'ni simgeler.",
+      "ilgili_kavramlar": ["Millî Ağaçlandırma Günü", "11 Kasım", "Çevre Farkındalığı"]
+    },
+    {
+      "id": "gk-t18-s05",
+      "kazanim": "Millî savunma sanayisi projelerini ve işlevlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'nin millî savunma ve havacılık projelerine ilişkin;\n\nI. ATMACA, Türkiye'nin ilk gemisavar deniz füzesidir.\nII. GÖKBEY, yerli imkânlarla geliştirilen ilk genel maksat helikopteridir.\nIII. Bayraktar Kızılelma, yalnızca su altında görev yapan insansız bir araştırma aracıdır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "ATMACA Türkiye'nin ilk deniz (gemisavar) füzesi, GÖKBEY ise yerli imkânlarla geliştirilen ilk genel maksat helikopteridir. Bayraktar Kızılelma bir su altı aracı değil, Baykar Teknoloji tarafından geliştirilen turbofan motorlu insansız savaş uçağıdır (MİUS).",
+      "ilgili_kavramlar": ["ATMACA", "GÖKBEY", "Bayraktar Kızılelma"]
+    },
+    {
+      "id": "gk-t18-s06",
+      "kazanim": "Türkiye'nin küresel ulaştırma ve mühendislik projelerini yorumlama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "18 Mart 2022 tarihinde hizmete açılan 1915 Çanakkale Köprüsü'ne ilişkin;\n\nI. 2 bin 23 metrelik orta açıklığı Cumhuriyet'in 100. kuruluş yıl dönümünü simgelemektedir.\nII. 318 metrelik çelik kuleleri Çanakkale Deniz Zaferi'nin kazanıldığı 18 Mart 1915 tarihini simgelemektedir.\nIII. Toplam uzunluğu 4 bin 608 metre olup dünyanın en uzun orta açıklıklı köprüsü unvanına sahiptir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "18 Mart 2022'de açılan 1915 Çanakkale Köprüsü 4 bin 608 metre toplam uzunluğuyla dünyanın en uzun orta açıklıklı asma köprüsüdür. 2 bin 23 metrelik orta açıklık Cumhuriyet'in 100. yılını, 318 metrelik çelik kule yüksekliği ise 18 Mart 1915 zaferini simgelemektedir.",
+      "ilgili_kavramlar": ["1915 Çanakkale Köprüsü", "Mühendislik", "Güncel Projeler"]
+    },
+    {
+      "id": "gk-t18-s07",
+      "kazanim": "Türkiye'nin dış yardım ve diaspora kurumlarını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'nin uluslararası kültürel ve insani diplomasi kurumlarıyla ilgili;\n\nI. Türk İş Birliği ve Koordinasyon Ajansı Başkanlığı (TİKA), 1992 yılında kurulmuş olup merkezi Ankara'dadır.\nII. Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı (YTB), 2010 yılında kurulmuş olup uluslararası burslu öğrenciler ve diaspora çalışmalarını koordine eder.\nIII. TİKA yalnızca Avrupa Birliği üyesi ülkelerin savunma bütçelerini denetlemek amacıyla kurulmuştur.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "TİKA, 1991 sonrası bağımsızlığını kazanan Türk devletlerine sosyal, ekonomik ve kültürel destek sağlamak amacıyla 1992'de Ankara'da kurulmuştur. YTB ise 2010 yılında yurt dışındaki Türkler, akraba topluluklar ve uluslararası burslu öğrencilere yönelik faaliyetleri yürütmek üzere oluşturulmuştur. Üçüncü ifade TİKA'nın kuruluş amacını yansıtmaz.",
+      "ilgili_kavramlar": ["TİKA", "YTB", "Kamu Diplomasisi"]
+    },
+    {
+      "id": "gk-t18-s08",
+      "kazanim": "Uluslararası ekonomi ve eğitim değerlendirme kavramlarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Uluslararası ekonomi ve eğitim gündeminde sık kullanılan kavramlara ilişkin;\n\nI. Bir ülke parasının diğer ülke paralarına veya kıymetli madenlere kolayca dönüştürülebilme özelliğine konvertibilite denir.\nII. Sabit kur rejiminde ulusal paranın yabancı paralar karşısındaki değerinin resmî kararla azaltılmasına devalüasyon adı verilir.\nIII. Uluslararası Öğrenci Değerlendirme Programı (PISA) 3 yılda bir uygulanmaktadır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Konvertibilite ulusal paranın diğer para birimlerine veya kıymetli madenlere rahatça çevrilebilmesini, devalüasyon ise sabit kur rejiminde ulusal paranın değerinin düşürülmesini ifade eder. OECD tarafından yürütülen PISA değerlendirmesi de her 3 yılda bir gerçekleştirilmektedir.",
+      "ilgili_kavramlar": ["Konvertibilite", "Devalüasyon", "PISA"]
+    },
+    {
+      "id": "gk-t18-s09",
+      "kazanim": "İlk Türk kadın öncülerin alan ve tarih eşleştirmelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Cumhuriyeti ve Türk kültür tarihinde öncü kadınlara ilişkin;\n\nI. İlk kadın tiyatro oyuncusu Afife Jale, ilk kadın doktor ise Safiye Ali'dir.\nII. İlk kadın savaş pilotu Sabiha Gökçen, ilk kadın büyükelçi ise Filiz Dinçmen'dir.\nIII. İlk kadın romancı, 1991 yılında göreve başlayan Lale Aytaman'dır.\n\nyargılarından hangileri **yanlıştır**?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Afife Jale ilk kadın tiyatro oyuncusu, Safiye Ali ilk kadın doktor, Sabiha Gökçen ilk kadın savaş pilotu ve Filiz Dinçmen ilk kadın büyükelçidir. İlk kadın romancı Fatma Aliye Hanım'dır; 1991 yılında göreve başlayan Lale Aytaman ise Türkiye'nin ilk kadın valisidir.",
+      "ilgili_kavramlar": ["İlk Türk Kadınları", "Lale Aytaman", "Fatma Aliye"]
+    },
+    {
+      "id": "gk-t18-s10",
+      "kazanim": "Türk ve dünya kültür-sanatındaki eser ve kişi ilişkilerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Kültür ve edebiyat dünyasına ilişkin aşağıdaki yargılardan;\n\nI. Şair ve düşünür Sezai Karakoç, 1960 yılında Diriliş Dergisi'ni yayımlamaya başlamıştır.\nII. Müzisyen Timur Selçuk, 'Ayrılanlar İçin' ve 'İspanyol Meyhanesi' gibi eserleriyle tanınır.\nIII. 'Çanlar Kimin İçin Çalıyor' ve 'Yaşlı Adam ve Deniz' eserleri Johannes Vermeer tarafından kaleme alınmıştır.\n\nhangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Sezai Karakoç 1960'ta Diriliş Dergisi'ni çıkarmış ve Mona Roza ile Hızırla Kırk Saat gibi eserler vermiştir. Timur Selçuk da Ayrılanlar İçin, Sen Nerdesin ve İspanyol Meyhanesi adlı eserleriyle bilinir. Çanlar Kimin İçin Çalıyor ile Yaşlı Adam ve Deniz ise Amerikalı yazar Ernest Hemingway'in eserleridir.",
+      "ilgili_kavramlar": ["Sezai Karakoç", "Timur Selçuk", "Ernest Hemingway"]
+    },
+    {
+      "id": "gk-t18-s11",
+      "kazanim": "Spor ve uluslararası kültür gündemini bir okul etkinliği senaryosunda kullanma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulun Beden Eğitimi zümresi, 'Olimpiyat Ruhu' temalı panoda dünyaca ünlü Brezilyalı yazar Paulo Coelho'nun Türkçeye 'Okçu'nun Yolu' adıyla çevrilen kitabını adadığı millî sporcumuzun yaşam öyküsüne yer vermek istemektedir. 2020 Tokyo Olimpiyatları'nda altın madalya kazanan bu sporcumuz aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Millî atletimiz Mizgin Ay",
+        "B": "Başarılı güreşçi Murat Fırat",
+        "C": "Genç bilim insanı Elif Ada Güneş",
+        "D": "İlk kadın pilot Bedriye Tahir",
+        "E": "Olimpiyat şampiyonu Mete Gazoz"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Millî okçu Mete Gazoz, 2020 Tokyo Olimpiyatları'nda altın madalya kazanarak tarihî bir başarı elde etmiş ve Brezilyalı yazar Paulo Coelho Okçu'nun Yolu adlı kitabını kendisine adamıştır. Murat Fırat güreş, Mizgin Ay ise atletizm branşlarında millî başarılarıyla öne çıkmaktadır.",
+      "ilgili_kavramlar": ["Mete Gazoz", "2020 Tokyo Olimpiyatları", "Okçuluk"]
+    },
+    {
+      "id": "gk-t18-s12",
+      "kazanim": "Millî teknoloji etkinliklerini ve mekânlarını senaryo içinde tanıma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen lisesi müdürü, robotik ve havacılık kulübü öğrencilerini 17-21 Eylül 2025 tarihlerinde düzenlenen TEKNOFEST Havacılık, Uzay ve Teknoloji Festivali'ne götürmek üzere görevlendirme yazısı hazırlar. Yazıda festivalin düzenlendiği şehir ve havalimanı olarak aşağıdakilerden hangisi belirtilmelidir?",
+      "siklar": {
+        "A": "Bursa Gemlik Bilişim Vadisi alanı",
+        "B": "Ankara Hipodromu etkinlik meydanı",
+        "C": "İstanbul Atatürk Havalimanı alanı",
+        "D": "Malatya Battalgazi höyük çevresi",
+        "E": "İzmir Adnan Menderes Havalimanı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "TEKNOFEST Havacılık, Uzay ve Teknoloji Festivali, 17-21 Eylül 2025 tarihleri arasında İstanbul Atatürk Havalimanı'nda gerçekleştirilmiştir. Bursa Gemlik TOGG üretim fabrikasının kurulduğu yer, Ankara Hipodromu ise Onuncu Yıl Nutku'nun okunduğu mekândır.",
+      "ilgili_kavramlar": ["TEKNOFEST 2025", "İstanbul", "Millî Teknoloji"]
+    },
+    {
+      "id": "gk-t18-s13",
+      "kazanim": "Türkiye'nin ilk yerli elektrikli otomobil projesini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir meslek lisesinde 'Yerli Üretim ve Otomotiv Teknolojileri' semineri düzenleyen müdür yardımcısı, öğrencilere Türkiye'nin ilk yerli elektrikli otomobili TOGG'un üretim tesisinin bulunduğu ili ve ilçeyi sorar. Seminer sunumunda doğru olarak yer alması gereken yer aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Bursa ili Gemlik ilçesi tesisi",
+        "B": "Kocaeli ili Gebze ilçesi bölgesi",
+        "C": "Sakarya ili Arifiye ilçesi merkezi",
+        "D": "Manisa ili Akhisar ilçesi sahası",
+        "E": "İstanbul ili Tuzla ilçesi bölgesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Türkiye'nin yüksek teknolojili ilk yerli elektrikli otomobili TOGG'un fabrika temeli 18 Temmuz 2020 tarihinde Bursa'nın Gemlik ilçesinde atılmış ve araç 3 Nisan 2023 tarihinde resmî olarak yollara çıkmıştır. Kocaeli, Sakarya ve İstanbul otomotiv yan sanayisiyle bilinse de TOGG'un üretim üssü Gemlik'tir.",
+      "ilgili_kavramlar": ["TOGG", "Gemlik", "Yerli Otomobil"]
+    },
+    {
+      "id": "gk-t18-s14",
+      "kazanim": "Türkiye'nin enerji ve sismik araştırma filosunu senaryo içinde ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir enerji okuryazarlığı atölyesinde coğrafya ve teknoloji öğretmenleri, denizlerde hidrokarbon arama faaliyetlerini yürütürken sondaj ve sismik araştırma gemilerinin görevlerinin karıştırıldığını fark eder. Öğrencilere yalnızca sismik veri toplama amacıyla denizlerimizde görev yapan gemi çifti sorulduğunda aşağıdaki hangi ikili verilmelidir?",
+      "siklar": {
+        "A": "Fatih ve Yavuz sondaj gemileri",
+        "B": "Barbaros Hayreddin ve Oruç Reis",
+        "C": "TCG Ufuk ile Nene Hatun gemisi",
+        "D": "Ertuğrul Gazi ve Heybeliada gemisi",
+        "E": "Kanuni ile Sultan Abdülhamit Han"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Türkiye'de Barbaros Hayreddin Paşa ve MTA Oruç Reis, deniz araştırma ve ruhsat alanlarında sismik veri toplama görevi yürüten iki sismik araştırma gemisidir. Fatih, Yavuz, Kanuni ve Abdülhamit Han sondaj gemileridir. TCG Ufuk istihbarat, Nene Hatun acil müdahale, Ertuğrul Gazi ise FSRU gemisidir.",
+      "ilgili_kavramlar": ["MTA Oruç Reis", "Barbaros Hayreddin Paşa", "Sismik Araştırma"]
+    },
+    {
+      "id": "gk-t18-s15",
+      "kazanim": "Çağdaş edebiyat ve düşünce eserlerini okul kütüphanesi senaryosunda önerme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul rehber öğretmeni ve kütüphane kulübü, öğrencilere kişisel gelişim ve aile içi iletişim bilinci kazandırmak amacıyla 'İçimizdeki Çocuk', 'Öğretmenim Bir Bakar Mısın?' ve 'Geliştiren Anne-Baba' kitaplarından oluşan bir okuma köşesi hazırlar. Bu okuma köşesindeki eserler aşağıdaki hangi yazara aittir?",
+      "siklar": {
+        "A": "Deneme yazarı Rasim Özdenören",
+        "B": "Düşünür ve şair Sezai Karakoç",
+        "C": "Ünlü Türk romancı Adalet Ağaoğlu",
+        "D": "Psikolog ve yazar Doğan Cüceloğlu",
+        "E": "Büyük şair ve öğretmen Tevfik Fikret"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "İçimizdeki Çocuk, Öğretmenim Bir Bakar Mısın?, Geliştiren Anne-Baba, Var Mısın? ve Savaşçı gibi eğitim ve kişisel gelişim eserleri psikolog ve yazar Doğan Cüceloğlu'na aittir. Adalet Ağaoğlu Fikrimin İnce Gülü ve Bir Düğün Gecesi romanlarıyla, Rasim Özdenören ise Gül Yetiştiren Adam eseriyle tanınır.",
+      "ilgili_kavramlar": ["Doğan Cüceloğlu", "Eğitim ve İletişim", "İçimizdeki Çocuk"]
+    }
+  ]
+}

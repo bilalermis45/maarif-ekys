@@ -1,0 +1,340 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-anayasa",
+  "modul_adi": "T.C. Anayasası",
+  "test_no": 24,
+  "test_adi": "Yasama — Seri 2 (Dokunulmazlık, Üyelik Düşmesi, Kanun Teklifi ve Anayasa Değişikliği)",
+  "sorular": [
+    {
+      "id": "mev-yasama-t2-s01",
+      "kazanim": "Yasama dokunulmazlığının anayasal istisnalarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre aşağıdakilerden hangisi yasama dokunulmazlığı kapsamı dışında kalan istisnai hâllerden biridir?",
+      "siklar": {
+        "A": "Seçimden sonra işlenen basit hakaret iddiasının araştırılması",
+        "B": "Ağır cezayı gerektiren suçüstü hâlinde yakalama yapılması",
+        "C": "Görev süresi içinde yürütülen disiplin soruşturmasının açılması",
+        "D": "Seçimden önce açılmış bulunan özel hukuk tazminat davası",
+        "E": "Komisyon toplantılarında ileri sürülen siyasi eleştiri beyanları"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 83. maddesine göre ağır cezayı gerektiren suçüstü hâli ile seçimden önce soruşturmasına başlanılmış olmak kaydıyla Anayasa'nın 14. maddesindeki durumlar yasama dokunulmazlığının dışındadır. En güçlü çeldirici olan komisyon toplantılarındaki siyasi eleştiriler ise dokunulmazlıkla değil mutlak koruma sağlayan yasama sorumsuzluğu ile güvence altına alınmıştır.",
+      "ilgili_kavramlar": [
+        "Yasama Dokunulmazlığı",
+        "Suçüstü Hâli",
+        "Anayasa m. 14",
+        "Yasama Sorumsuzluğu"
+      ]
+    },
+    {
+      "id": "mev-yasama-t2-s02",
+      "kazanim": "Milletvekili ödenek ve yolluklarının anayasal üst sınırlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre milletvekillerinin aylık ödenek ve yolluklarının düzenlenmesinde esas alınan temel üst sınır aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ödenek en yüksek yargıç maaşını, yolluk ise ödeneğin eşit tutarını aşamaz",
+        "B": "Ödenek bakan maaşını, yolluk ise ödeneğin üçte birini aşamaz",
+        "C": "Ödenek asgari ücretin on katını, yolluk ise beşte birini aşamaz",
+        "D": "Ödenek en yüksek Devlet memuru aylığını, yolluk ise yarısını aşamaz",
+        "E": "Ödenek genel müdür aylığını, yolluk ise ödeneğin dörtte üçünü aşamaz"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'nın 86. maddesi uyarınca milletvekillerinin ödenek ve yollukları kanunla düzenlenir; ödeneğin aylık tutarı en yüksek Devlet memurunun almakta olduğu miktarı, yolluk da ödenek miktarının yarısını aşamaz. En güçlü çeldirici olan bakan maaşı ve üçte bir oranı Anayasa metninde yer alan ölçütler değildir.",
+      "ilgili_kavramlar": [
+        "Milletvekili Ödeneği",
+        "Yolluk",
+        "En Yüksek Devlet Memuru",
+        "Anayasa m. 86"
+      ]
+    },
+    {
+      "id": "mev-yasama-t2-s03",
+      "kazanim": "TBMM'nin yıllık toplanma, tatil ve ara verme sürelerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre TBMM'nin bir yasama yılı içindeki tatil ve ara verme sürelerinin üst sınırı aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "En fazla üç ay tatil yapabilir, ara verme on beş günü geçemez",
+        "B": "En fazla iki ay tatil yapabilir, ara verme otuz günü geçemez",
+        "C": "En fazla dört ay tatil yapabilir, ara verme on günü geçemez",
+        "D": "En fazla üç ay tatil yapabilir, ara verme otuz günü geçemez",
+        "E": "En fazla iki ay tatil yapabilir, ara verme on beş günü geçemez"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "TBMM her yıl 1 Ekim'de kendiliğinden toplanır; bir yasama yılında en fazla üç ay tatil yapabilir ve ara verme süresi on beş günü geçemez. En güçlü çeldirici olan üç ay tatil ve otuz gün ara verme seçeneği, ara verme üst sınırının tatille karıştırılmasına dayanır.",
+      "ilgili_kavramlar": [
+        "Yasama Yılı",
+        "Meclis Tatili",
+        "Ara Verme",
+        "1 Ekim"
+      ]
+    },
+    {
+      "id": "mev-yasama-t2-s04",
+      "kazanim": "Milletvekili seçilme yeterliliği şartlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre milletvekili seçilme yeterliliği şartları arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "En az on sekiz yaşını doldurmuş Türk vatandaşı olmak",
+        "B": "Kamu hizmetlerinden yasaklılık durumunun bulunmaması",
+        "C": "Kısıtlı olmamak ve en az ilkokul mezunu bulunmak",
+        "D": "Askerlikle herhangi bir yasal ilişiğinin bulunmaması şartı",
+        "E": "Dört yıllık bir yükseköğretim kurumundan mezun olmak"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'nın 76. maddesine göre milletvekili seçilebilmek için en az ilkokul mezunu olmak yeterlidir; yükseköğretim şartı yalnızca Cumhurbaşkanı adaylığı için aranır. En güçlü çeldirici olan askerlikle ilişiğinin bulunmaması şartı ise 2017 Anayasa değişikliği ile 'askerlik yapmış olma' ifadesi değiştirilerek yürürlükte bırakılmıştır.",
+      "ilgili_kavramlar": [
+        "Seçilme Yeterliliği",
+        "Anayasa m. 76",
+        "İlkokul Mezunu",
+        "18 Yaş"
+      ]
+    },
+    {
+      "id": "mev-yasama-t2-s05",
+      "kazanim": "Dokunulmazlığın kaldırılması veya üyeliğin düşürülmesi kararına itiraz usulünü analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Yasama dokunulmazlığının kaldırılması veya milletvekilliğinin düşürülmesi kararının Anayasa Mahkemesinde denetlenmesiyle ilgili;\nI. İptal istemi yalnızca kararı alınan milletvekili tarafından yapılabilir.\nII. Başvuru, TBMM karar tarihinden itibaren yedi gün içinde yapılmalıdır.\nIII. Anayasa Mahkemesi bu iptal istemini on beş gün içinde kesin olarak karara bağlar.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anayasa'nın 85. maddesine göre dokunulmazlığın kaldırılması veya üyeliğin düşürülmesi kararlarına karşı ilgili milletvekili veya bir başka milletvekili, karar tarihinden itibaren yedi gün içinde Anayasa Mahkemesine iptal başvurusunda bulunabilir ve Mahkeme on beş gün içinde kesin kararını verir. Dolayısıyla başvurunun yalnızca ilgili milletvekili tarafından yapılabileceğini söyleyen I. öncül yanlıştır.",
+      "ilgili_kavramlar": [
+        "Anayasa m. 85",
+        "7 Gün",
+        "15 Gün",
+        "İptal Başvurusu"
+      ]
+    },
+    {
+      "id": "mev-yasama-t2-s06",
+      "kazanim": "Milletvekilliğinin düşmesi hâllerinde uygulanan prosedürü karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Milletvekilliğinin kesin hüküm giyme veya kısıtlanma nedeniyle düşmesi ile istifa nedeniyle düşmesi karşılaştırıldığında;\nI. Kesin hüküm giyme ve kısıtlanmada üyelik, bu husustaki kesin mahkeme kararının Genel Kurula bildirilmesiyle düşer.\nII. İstifa hâlinde milletvekilliğinin düşmesi, istifanın geçerli olduğu Başkanlık Divanınca tespit edildikten sonra TBMM Genel Kurulunun kararıyla gerçekleşir.\nIII. Kesin hüküm giyme durumunda üyeliğin düşmesi için TBMM Genel Kurulunda salt çoğunluk oylaması yapılması zorunludur.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 84. maddesi uyarınca kesin hüküm giyme veya kısıtlanma hâlinde üyelik, kesin mahkeme kararının Genel Kurula bildirilmesiyle oylamaya gerek olmaksızın düşer. İstifa hâlinde ise Genel Kurul kararı şarttır; III. öncülde oylama zorunluluğu ileri sürüldüğünden yanlıştır.",
+      "ilgili_kavramlar": [
+        "Milletvekilliğinin Düşmesi",
+        "Kesin Hüküm",
+        "İstifa",
+        "Anayasa m. 84"
+      ]
+    },
+    {
+      "id": "mev-yasama-t2-s07",
+      "kazanim": "Kanun tekliflerinin görüşülmesi ve yürürlüğe girmesi sürecini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'na göre kanunların teklif edilmesi, kabulü ve yürürlüğe girmesiyle ilgili;\nI. Bir kanun teklifinin TBMM'ye sunulabilmesi için en az bir milletvekilinin imzası yeterlidir.\nII. Genel Kurulda kabul için aranan salt çoğunluk, hiçbir hâlde üye tam sayısının dörtte birinin bir fazlasından az olamaz.\nIII. Kanunlarda yürürlük tarihi ayrıca belirtilmemişse Resmî Gazete'de yayımlandığı gün yürürlüğe girer.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "2017 değişikliği sonrasında kanun önerme yetkisi yalnızca milletvekillerine aittir ve bir milletvekili dahi teklif verebilir. Anayasa'nın 96. maddesi gereği karar yeter sayısı toplantıya katılanların salt çoğunluğudur ancak bu sayı 151'in (600/4+1) altına düşemez; aksi belirtilmedikçe kanunlar yayımlandığı gün yürürlüğe girer.",
+      "ilgili_kavramlar": [
+        "Kanun Teklifi",
+        "Karar Yeter Sayısı",
+        "151 Milletvekili",
+        "Yürürlük"
+      ]
+    },
+    {
+      "id": "mev-yasama-t2-s08",
+      "kazanim": "Anayasa değişikliğinde kabul yeter sayılarına göre izlenecek yolları analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Anayasa değişikliği tekliflerinin TBMM'de görüşülmesi ve kabulü süreciyle ilgili;\nI. Teklif, Genel Kurulda kırk sekiz saat aralıkla iki defa görüşülür.\nII. Üye tam sayısının beşte üçü ile üçte ikisi arasında oy alan teklif, Cumhurbaşkanınca geri gönderilmezse halkoyuna sunulması zorunludur.\nIII. Üye tam sayısının üçte iki çoğunluğuyla kabul edilen bir değişikliği Cumhurbaşkanının halkoyuna sunma yetkisi yoktur.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız II",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 175. maddesine göre teklif ivedilikle görüşülemez, iki defa görüşülür (48 saat ara ile) ve 360-399 arası oy alırsa geri gönderilmediği takdirde zorunlu halkoylamasına gider. III. öncül yanlıştır çünkü 400 ve üzeri oyla kabul edilen değişiklikleri de Cumhurbaşkanı isterse halkoyuna sunma (ihtiyari referandum) yetkisine sahiptir.",
+      "ilgili_kavramlar": [
+        "Anayasa Değişikliği",
+        "Anayasa m. 175",
+        "Zorunlu Referandum",
+        "İhtiyari Referandum"
+      ]
+    },
+    {
+      "id": "mev-yasama-t2-s09",
+      "kazanim": "Meclis araştırması ve genel görüşme isteme yeter sayılarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TBMM'nin bilgi edinme ve denetim yollarından genel görüşme ve meclis araştırması hakkında;\nI. Her iki yol da siyasi parti grupları veya en az yirmi milletvekili tarafından istenebilir.\nII. Meclis araştırması, belli bir konuda bilgi edinmek amacıyla yapılan incelemeden ibarettir.\nIII. Genel görüşme sonucunda yürütme organı aleyhine güvensizlik oylaması yapılarak görevden düşürme kararı alınır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Hem genel görüşme hem de meclis araştırması siyasi parti grupları veya en az 20 milletvekilinin önergesiyle açılabilir ve meclis araştırması belli bir konuda bilgi edinmeye yönelik incelemedir. III. öncül yanlıştır çünkü 2017 Anayasa değişikliği ile gensoru ve güven oylaması mekanizması kaldırılmıştır.",
+      "ilgili_kavramlar": [
+        "Genel Görüşme",
+        "Meclis Araştırması",
+        "20 Milletvekili",
+        "Siyasi Parti Grubu"
+      ]
+    },
+    {
+      "id": "mev-yasama-t2-s10",
+      "kazanim": "TBMM'nin anayasal görev ve yetkilerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 87. maddesi kapsamında aşağıdakilerden hangileri TBMM'nin doğrudan görev ve yetkileri arasında yer alır?\nI. Para basılmasına ve savaş ilanına karar vermek\nII. Milletlerarası antlaşmaların onaylanmasını uygun bulmak\nIII. Üniversite rektörlerini doğrudan atayarak görevlendirmek",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Para basılmasına ve savaş ilanına karar vermek ile milletlerarası antlaşmaların onaylanmasını uygun bulmak doğrudan TBMM'nin anayasal görevlerindendir. III. öncülde belirtilen üniversite rektörlerini atama yetkisi ise yasama organına değil Cumhurbaşkanına aittir.",
+      "ilgili_kavramlar": [
+        "TBMM Görevleri",
+        "Anayasa m. 87",
+        "Para Basılması",
+        "Milletlerarası Antlaşma"
+      ]
+    },
+    {
+      "id": "mev-yasama-t2-s11",
+      "kazanim": "Yasama dokunulmazlığının kaldırılması sürecini ve sonuçlarını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesinde vatandaşlık kulübü öğrencilerinin hazırladığı canlandırmada, seçimden önce işlediği ileri sürülen bir dolandırıcılık suçu nedeniyle yargılanmak istenen milletvekili X hakkında TBMM tarafından dokunulmazlığın kaldırılması kararı alınmıştır. Ancak milletvekili X'in partisinden başka bir üye, dokunulmazlığın kaldırılmasıyla milletvekilliğinin de kendiliğinden düştüğünü ileri sürmüştür. Anayasa hükümlerine göre bu değerlendirmeyle ilgili en doğru tespit aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Dokunulmazlığın kaldırılması yalnızca yargılamaya engel olur, üyelik düşmez",
+        "B": "Dokunulmazlık kaldırıldığında milletvekili görevinden otomatik olarak azledilir",
+        "C": "Bu durumda karar, Anayasa Mahkemesi denetimine hiçbir biçimde götürülemez",
+        "D": "Söz konusu suç seçimden önce işlendiği için dokunulmazlık kapsamı dışındadır",
+        "E": "Dokunulmazlığın kaldırılması yargılamanın önünü açar, ancak üyeliği düşürmez"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Yasama dokunulmazlığının kaldırılması yalnızca ilgili milletvekilinin tutulma, sorgulama, tutuklama ve yargılanma engelini ortadan kaldırır; milletvekilliği sıfatını kendiliğinden sona erdirmez. En güçlü çeldirici olan A şıkkı yargılamaya engel olduğunu iddia ederek kavramı tersine çevirdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Yasama Dokunulmazlığı",
+        "Milletvekilliğinin Devamı",
+        "Yargılama Engeli",
+        "TBMM Kararı"
+      ]
+    },
+    {
+      "id": "mev-yasama-t2-s12",
+      "kazanim": "Milletvekilliğini sona erdiren ve erdirmeyen hâlleri uygulamalı olayda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okul müdürü Hakan Bey, öğretmenler odasındaki mevzuat sohbetinde şu iki örnekten söz etmiştir: Birinci örnekte milletvekili K kendi siyasi partisinden istifa ederek bağımsız kalmış; ikinci örnekte ise milletvekili L seçildiği partinin Anayasa Mahkemesince kapatılmasına beyan ve eylemleriyle sebep olmuştur. 1982 T.C. Anayasası'na göre K ve L'nin milletvekilliklerinin durumu aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "K'nin de L'nin de milletvekilliği sıfatı devam eder",
+        "B": "K'nin milletvekilliği sıfatı devam eder, L'nin ise düşer",
+        "C": "K'nin milletvekilliği düşer, L'nin ise devam eder",
+        "D": "K'nin de L'nin de milletvekilliği doğrudan düşer",
+        "E": "Her ikisi için de ara seçim yapılması zorunlu olur"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "2010 Anayasa değişikliği ile partisinin kapatılmasına beyan veya eylemleriyle sebep olan milletvekilinin üyeliğinin düşmesi hükmü kaldırılmıştır; aynı şekilde partiden istifa etmek de milletvekilliğini sona erdirmez. En güçlü çeldirici olan B şıkkı, 2010 öncesi eski düzenlemeyi yansıttığı için güncel Anayasa'ya aykırıdır.",
+      "ilgili_kavramlar": [
+        "Partiden İstifa",
+        "Parti Kapatma",
+        "2010 Değişikliği",
+        "Milletvekilliğinin Devamı"
+      ]
+    },
+    {
+      "id": "mev-yasama-t2-s13",
+      "kazanim": "Cumhurbaşkanının kanunları geri gönderme yetkisinin istisnasını uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "TBMM Genel Kurulunda kabul edilerek Cumhurbaşkanına sunulan iki metinden ilki olan Millî Eğitim Teşkilatına ilişkin kanun teklifi ile ikincisi olan Merkezi Yönetim Bütçe Kanunu teklifi incelenmektedir. Cumhurbaşkanı her iki metni de bazı maddeleri yeniden görüşülmek üzere 15 günlük süre içinde TBMM'ye geri göndermek istemektedir. Anayasa'ya göre bu durumda nasıl bir hukuki sonuç doğar?",
+      "siklar": {
+        "A": "Cumhurbaşkanı her iki kanunu da aynı usulle Meclise geri gönderebilir",
+        "B": "Cumhurbaşkanı bütçe kanununu geri gönderebilir, diğerini ise yayımlar",
+        "C": "Her iki metin de TBMM'ye geri gönderilemez, hemen yayımlanmalıdır",
+        "D": "Teşkilat kanununu geri gönderebilir, ancak bütçe kanununu gönderemez",
+        "E": "Geri gönderilen bütçe kanunu ancak 400 oyla yeniden kabul edilebilir"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'nın 89. maddesine göre Cumhurbaşkanı, TBMM'ce kabul edilen kanunları on beş gün içinde yayımlar veya kısmen/tamamen geri gönderir; ancak bütçe kanunları bu geri gönderme yetkisinin kesin istisnasıdır ve geri gönderilemez. En güçlü çeldirici olan A şıkkı bütçe kanununa tanınan anayasal istisnayı göz ardı ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Geri Gönderme Yetkisi",
+        "Bütçe Kanunu",
+        "Anayasa m. 89",
+        "15 Günlük Süre"
+      ]
+    },
+    {
+      "id": "mev-yasama-t2-s14",
+      "kazanim": "Ara seçim şartları ve zorunluluk takvimini uygulamalı olayda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir genel seçimden henüz 18 ay geçmişken, istifa ve vefat gibi nedenlerle TBMM'de toplam 36 milletvekilliği boşalmıştır (üye tam sayısının yüzde altısı). Ayrıca bu boşalmalar sonucunda iki milletvekili çıkaran A ilinde TBMM'de temsil edilecek hiç milletvekili kalmamıştır. 1982 T.C. Anayasası'na göre A ilindeki boşalmayla ilgili olarak uygulanacak zorunlu kural aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Otuz aylık sürenin dolması beklendikten sonra seçim yapılmalıdır",
+        "B": "Doksan günü izleyen ilk pazar günü zorunlu ara seçim yapılır",
+        "C": "Ara seçim yalnızca Meclis Başkanı takdir ederse gerçekleştirilir",
+        "D": "Bir sonraki genel seçim tarihine kadar boşluk doldurulmadan beklenir",
+        "E": "Cumhurbaşkanlığı seçimiyle birleştirilerek altı ay içinde yapılır"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 78. maddesine göre bir il veya seçim çevresinin TBMM'de hiç üyesi kalmaması hâlinde, 30 ay şartına ve genel seçime 1 yıl kalma yasağına bakılmaksızın boşalmayı takip eden doksan günden sonraki ilk pazar günü zorunlu ara seçim yapılır. En güçlü çeldirici olan A şıkkı, yüzde beşten az boşalma durumuna ait 30 ay şartını temsilcisiz kalan ile yanlış biçimde uygulamaktadır.",
+      "ilgili_kavramlar": [
+        "Ara Seçim",
+        "90 Günü İzleyen İlk Pazar",
+        "Anayasa m. 78",
+        "Temsilcisiz İl"
+      ]
+    },
+    {
+      "id": "mev-yasama-t2-s15",
+      "kazanim": "Anayasa değişikliğinde 360-399 oy aralığının doğurduğu sonuçları senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "TBMM Genel Kurulunda görüşülen bir Anayasa değişikliği teklifi, ikinci tur gizli oylaması sonucunda 380 milletvekilinin kabul oyuyla benimsenerek Cumhurbaşkanına sunulmuştur. Cumhurbaşkanı, söz konusu değişikliğin yürürlüğe girmesini uygun bulmakla birlikte TBMM'ye geri göndermeyi düşünmemektedir. Anayasa'nın 175. maddesine göre Cumhurbaşkanının yapması gereken işlem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Değişikliği doğrudan Resmî Gazete'de yayımlayarak yürürlüğe sokmalıdır",
+        "B": "Değişikliği onaylayarak Anayasa Mahkemesinin esas denetimine sunmalıdır",
+        "C": "Değişikliği halkoyuna sunulmak üzere Resmî Gazete'de yayımlamalıdır",
+        "D": "Değişikliği iki hafta içinde TBMM'de üçüncü kez oylatmalıdır",
+        "E": "Değişikliği iptal ederek önceki anayasal hükmü yeniden yürütmelidir"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "TBMM üye tam sayısının beşte üçü (360) ile üçte ikisinden azı (399) arasındaki oyla kabul edilen Anayasa değişikliği tekliflerini Cumhurbaşkanı geri göndermezse halkoyuna sunulmak üzere Resmî Gazete'de yayımlar (zorunlu halkoylaması). En güçlü çeldirici olan A şıkkı yalnızca 400 ve üzeri oyla kabul edilen değişiklikler için mümkün olan bir seçenektir.",
+      "ilgili_kavramlar": [
+        "Anayasa Değişikliği",
+        "380 Kabul Oyu",
+        "Zorunlu Halkoylaması",
+        "Anayasa m. 175"
+      ]
+    }
+  ]
+}

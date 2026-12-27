@@ -1,0 +1,340 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-anayasa",
+  "modul_adi": "T.C. Anayasası",
+  "test_no": 54,
+  "test_adi": "Yargı — Seri 4 (AYM İptal/İtiraz/Bireysel Başvuru, Danıştay ve HSK)",
+  "sorular": [
+    {
+      "id": "mev-yargi-t4-s01",
+      "kazanim": "Anayasa Mahkemesinin üye sayısını, görev süresini ve yeniden seçilememe kuralını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'nın 146. ve 147. maddelerine göre Anayasa Mahkemesinin üye sayısı ve bir üyenin görev süresi aşağıdakilerden hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "11 üye, görev süresi 9 yıl",
+        "B": "13 üye, görev süresi 4 yıl",
+        "C": "17 üye, görev süresi 10 yıl",
+        "D": "15 üye, görev süresi 12 yıl",
+        "E": "15 üye, görev süresi 6 yıl"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'nın 146. maddesine göre Anayasa Mahkemesi 15 üyeden kurulur ve 147. maddeye göre üyeler 12 yıl için seçilir; bir kimse iki defa üye seçilemez. On üç üye ve dört yıl görev süresi ise Hâkimler ve Savcılar Kuruluna (HSK) aittir.",
+      "ilgili_kavramlar": [
+        "Anayasa Mahkemesi",
+        "On Beş Üye",
+        "On İki Yıl",
+        "Madde 146"
+      ]
+    },
+    {
+      "id": "mev-yargi-t4-s02",
+      "kazanim": "Danıştay üyelerinin HSK ve Cumhurbaşkanı arasındaki seçim kotasını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'nın 155. maddesine göre Danıştay üyelerinin Hâkimler ve Savcılar Kurulu ile Cumhurbaşkanı tarafından seçilme oranları aşağıdakilerden hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Yarısı HSK, yarısı Cumhurbaşkanı",
+        "B": "Dörtte üçü HSK, dörtte biri Cumhurbaşkanı",
+        "C": "Üçte ikisi HSK, üçte biri Cumhurbaşkanı",
+        "D": "Dörtte biri HSK, dörtte üçü Cumhurbaşkanı",
+        "E": "Beşte dördü HSK, beşte biri TBMM"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 155. maddesine göre Danıştay üyelerinin dörtte üçü birinci sınıf idari yargı hâkim ve savcıları arasından Hâkimler ve Savcılar Kurulu tarafından, dörtte biri ise nitelikleri kanunda belirtilen görevliler arasından Cumhurbaşkanı tarafından seçilir. Bu düzenleme yüksek idare yargısında yargı ve yürütme dengesini gözetir.",
+      "ilgili_kavramlar": [
+        "Danıştay Üyeleri",
+        "Dörtte Üç",
+        "Dörtte Bir",
+        "Madde 155"
+      ]
+    },
+    {
+      "id": "mev-yargi-t4-s03",
+      "kazanim": "Yargıtay Cumhuriyet Başsavcısı ve Vekilinin atanma usulünü bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'nın 154. maddesine göre Yargıtay Cumhuriyet Başsavcısı ve Başsavcıvekili hangi usulle atanır?",
+      "siklar": {
+        "A": "Yargıtay Genel Kurulunun göstereceği beşer aday arasından Cumhurbaşkanınca seçilir.",
+        "B": "Hâkimler ve Savcılar Kurulu Genel Kurulunca doğrudan dört yıl için görevlendirilir.",
+        "C": "Türkiye Büyük Millet Meclisi tarafından gizli oylamayla üç tur sonunda seçilir.",
+        "D": "Anayasa Mahkemesi Genel Kurulunun önerisiyle Adalet Bakanı tarafından atanır.",
+        "E": "Danıştay İdari Dava Daireleri Kurulunun kararıyla doğrudan göreve başlatılır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 154. maddesine göre Yargıtay Cumhuriyet Başsavcısı ve Başsavcıvekili, Yargıtay Genel Kurulunun kendi üyeleri arasından gizli oyla belirleyeceği beşer aday arasından Cumhurbaşkanı tarafından dört yıl için seçilir. Süresi bitenler yeniden seçilebilir.",
+      "ilgili_kavramlar": [
+        "Yargıtay Cumhuriyet Başsavcısı",
+        "Beşer Aday",
+        "Cumhurbaşkanı",
+        "Madde 154"
+      ]
+    },
+    {
+      "id": "mev-yargi-t4-s04",
+      "kazanim": "2017 Anayasa değişikliği sonrası HSK'nin tabii üyelerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'nın 159. maddesine göre Hâkimler ve Savcılar Kurulunun (HSK) Başkanı ile diğer tabii üyesi aşağıdakilerden hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Adalet Bakanı ile Anayasa Mahkemesi Başkanı",
+        "B": "Cumhurbaşkanı ile Adalet Bakanı yardımcısı",
+        "C": "Adalet Bakanı ile Yargıtay Cumhuriyet Başsavcısı",
+        "D": "İçişleri Bakanı ile Cumhurbaşkanlığı Genel Sekreteri",
+        "E": "Adalet Bakanı ile ilgili Adalet Bakan Yardımcısı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'nın 159. maddesine göre Hâkimler ve Savcılar Kurulunun Başkanı Adalet Bakanıdır ve Adalet Bakanının görevlendirdiği Adalet Bakan Yardımcısı (2017 uyum düzenlemesiyle müsteşar yerine) Kurulun tabii üyesidir. Yargıtay Cumhuriyet Başsavcısı veya Cumhurbaşkanlığı Genel Sekreteri HSK üyesi değildir.",
+      "ilgili_kavramlar": [
+        "HSK",
+        "Adalet Bakanı",
+        "Adalet Bakan Yardımcısı",
+        "Tabii Üye"
+      ]
+    },
+    {
+      "id": "mev-yargi-t4-s05",
+      "kazanim": "AYM'de esas bakımından iptal davası açma yetkisini ve süresini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 150. ve 151. maddelerine göre kanunların ve Cumhurbaşkanlığı kararnamelerinin esas bakımından iptali davası açmaya aşağıdakilerden hangileri yetkilidir?\nI. Cumhurbaşkanı\nII. TBMM'de en fazla üyeye sahip iki siyasi parti grubu\nIII. TBMM üye tamsayısının en az beşte biri tutarındaki üyeler",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anayasa'nın 150. maddesine göre esas bakımından iptal davası açma yetkisi Cumhurbaşkanına, TBMM'de en fazla üyeye sahip iki siyasi parti grubuna ve TBMM üye tamsayısının en az beşte biri (120 milletvekili) tutarındaki üyelere aittir. Dava süresi Resmî Gazete'de yayımlanmalarından başlayarak altmış gündür.",
+      "ilgili_kavramlar": [
+        "İptal Davası",
+        "Esas Denetimi",
+        "Altmış Gün",
+        "Madde 150"
+      ]
+    },
+    {
+      "id": "mev-yargi-t4-s06",
+      "kazanim": "Somut norm denetiminde (itiraz yolu) süre ve 10 yıl yasağını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 152. maddesine göre itiraz yoluyla (somut norm denetimi) Anayasa Mahkemesine başvuru süreciyle ilgili olarak aşağıdakilerden hangileri doğrudur?\nI. Anayasa Mahkemesi işin kendisine gelişinden başlamak üzere beş ay içinde kararını verir ve açıklar.\nII. AYM'nin işin esasına girerek verdiği ret kararının Resmî Gazete'de yayımlanmasından sonra beş yıl geçmedikçe yeniden başvurulamaz.\nIII. Beş ay içinde karar verilmezse mahkeme davayı yürürlükteki kanun hükümlerine göre sonuçlandırır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 152. maddesine göre AYM beş ay içinde kararını verir; bu sürede karar çıkmazsa davaya bakan mahkeme yürürlükteki kanun hükmüne göre davayı sonuçlandırır. Esastan ret kararının Resmî Gazete'de yayımlanmasından sonra aynı hüküm için yeniden itiraz yasağı süresi beş yıl değil on yıldır.",
+      "ilgili_kavramlar": [
+        "İtiraz Yolu",
+        "Somut Norm Denetimi",
+        "Beş Ay",
+        "On Yıl Yasağı"
+      ]
+    },
+    {
+      "id": "mev-yargi-t4-s07",
+      "kazanim": "Anayasa Mahkemesine bireysel başvurunun kapsamı ve kısıtlarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 148. maddesine göre Anayasa Mahkemesine bireysel başvuruyla ilgili olarak aşağıdakilerden hangileri doğrudur?\nI. Avrupa İnsan Hakları Sözleşmesi kapsamındaki temel hak ve özgürlüklerin kamu gücü tarafından ihlali iddiasıyla yapılabilir.\nII. Başvuruda bulunabilmek için olağan kanun yollarının tüketilmiş olması şarttır.\nIII. Yasama işlemleri ile düzenleyici idari işlemler aleyhine doğrudan bireysel başvuru yapılabilir.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 148. maddesi uyarınca bireysel başvuru, Anayasa'daki ve AİHS kapsamındaki hakların kamu gücüyle ihlal edildiği iddiasıyla olağan kanun yolları tüketildikten sonra yapılabilir. Yasama işlemleri ile düzenleyici idari işlemler aleyhine doğrudan bireysel başvuru yapılamaz.",
+      "ilgili_kavramlar": [
+        "Bireysel Başvuru",
+        "AİHS",
+        "Olağan Kanun Yolları",
+        "Madde 148"
+      ]
+    },
+    {
+      "id": "mev-yargi-t4-s08",
+      "kazanim": "Anayasa Mahkemesinin nitelikli karar yeter sayılarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 149. maddesine göre Anayasa Mahkemesinin aşağıda belirtilen kararlardan hangilerinde toplantıya katılan üyelerin **üçte iki** oy çokluğu aranır?\nI. Anayasa değişikliklerinin iptaline karar verilmesi\nII. Siyasi partilerin kapatılmasına karar verilmesi\nIII. Siyasi partilerin Devlet yardımından yoksun bırakılmasına karar verilmesi",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'nın 149. maddesine göre AYM'de kural olarak toplantıya katılanların salt çoğunluğuyla karar alınır. Ancak Anayasa değişikliklerinin iptalinde, siyasi partilerin kapatılmasına ya da Devlet yardımından yoksun bırakılmasına karar verilmesinde toplantıya katılan üyelerin üçte iki oy çokluğu şarttır.",
+      "ilgili_kavramlar": [
+        "Üçte İki Oy Çokluğu",
+        "Parti Kapatma",
+        "Devlet Yardımı",
+        "Madde 149"
+      ]
+    },
+    {
+      "id": "mev-yargi-t4-s09",
+      "kazanim": "2017 Anayasa değişikliği sonrası Danıştayın görev ve yetkilerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 155. maddesine göre 2017 Anayasa değişikliği sonrasında Danıştayın anayasal görevleri arasında aşağıdakilerden hangileri yer alır?\nI. İdari mahkemelerce verilen ve kanunun başka bir idari yargı merciine bırakmadığı kararların son inceleme mercii olmak\nII. Kamu hizmetleri ile ilgili imtiyaz şartlaşma ve sözleşmeleri hakkında iki ay içinde düşüncesini bildirmek\nIII. Bakanlar Kurulunca gönderilen tüzük tasarılarını incelemek",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "2017 Anayasa değişikliğiyle tüzük çıkarma yetkisi kaldırıldığı için Danıştayın tüzük tasarılarını inceleme görevi de sona ermiştir. Danıştay idari uyuşmazlıkların son inceleme mercii olarak görev yapar ve kamu hizmetleri ile ilgili imtiyaz şartlaşma ve sözleşmeleri hakkında iki ay içinde düşüncesini bildirir.",
+      "ilgili_kavramlar": [
+        "Danıştay Görevleri",
+        "İmtiyaz Sözleşmeleri",
+        "İki Ay",
+        "Tüzük"
+      ]
+    },
+    {
+      "id": "mev-yargi-t4-s10",
+      "kazanim": "HSK'nin 2017 sonrası üye dağılımını ve görev süresini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 159. maddesine göre Hâkimler ve Savcılar Kurulunun (HSK) oluşumuyla ilgili olarak aşağıdakilerden hangileri doğrudur?\nI. Kurul on üç üyeden oluşur ve iki daire hâlinde çalışır.\nII. Kurulun yedi üyesi Türkiye Büyük Millet Meclisi tarafından seçilir.\nIII. Kurulun dört üyesi Cumhurbaşkanı tarafından seçilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anayasa'nın 159. maddesine göre HSK 13 üyeden oluşur ve iki daire hâlinde çalışır. Adalet Bakanı ve Adalet Bakan Yardımcısı tabii üyelerdir; kalan 11 üyenin 4'ü Cumhurbaşkanı tarafından, 7'si ise TBMM tarafından 4 yıl için seçilir.",
+      "ilgili_kavramlar": [
+        "HSK Yapısı",
+        "On Üç Üye",
+        "İki Daire",
+        "Madde 159"
+      ]
+    },
+    {
+      "id": "mev-yargi-t4-s11",
+      "kazanim": "AYM esastan ret kararı sonrası 10 yıl yasağını uygulamalı davada çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Anayasa Mahkemesi, bir kanun maddesinin Anayasa'ya aykırılığı iddiasıyla açılan iptal davasında işin esasına girerek ret kararı vermiş ve bu karar Resmî Gazete'de yayımlanmıştır. Yayım tarihinden dört yıl sonra başka bir ildeki idare mahkemesinde görülen bir memur davasında taraflar, aynı kanun hükmünün Anayasa'ya aykırı olduğu gerekçesiyle AYM'ye itiraz yoluyla başvurulmasını talep etmiştir. Anayasa'nın 152. maddesine göre mahkeme nasıl karar vermelidir?",
+      "siklar": {
+        "A": "Başvuru talebini kabul ederek davayı en az bir yıl süreyle geri bırakmalıdır.",
+        "B": "Beş yıllık süre dolmak üzere olduğu için dosyayı doğrudan Danıştaya devretmelidir.",
+        "C": "Kendi başına kanun maddesini ihmal ederek yalnızca yönetmeliği uygulamalıdır.",
+        "D": "Önceki ret kararı yalnızca iptal davasına özgü olduğundan hemen AYM'ye gitmelidir.",
+        "E": "Esastan ret kararının yayımından sonra on yıl geçmediği için talebi reddetmelidir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'nın 152. maddesinin son fıkrasına göre Anayasa Mahkemesinin işin esasına girerek verdiği ret kararının Resmî Gazete'de yayımlanmasından sonra on yıl geçmedikçe aynı kanun hükmünün Anayasa'ya aykırılığı iddiasıyla tekrar başvuruda bulunulamaz. Olayda yalnızca dört yıl geçtiği için mahkeme talebi reddetmelidir.",
+      "ilgili_kavramlar": [
+        "On Yıl Yasağı",
+        "Esastan Ret",
+        "İtiraz Yolu",
+        "Somut Norm Denetimi"
+      ]
+    },
+    {
+      "id": "mev-yargi-t4-s12",
+      "kazanim": "Düzenleyici idari işlem ve kanuna karşı doğrudan bireysel başvuru yasağını uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir öğretmen sendikası üyesi, Millî Eğitim Bakanlığınca yayımlanan yeni bir yönetmeliğin çalışma haklarını ihlal ettiğini ileri sürerek idari yargıda hiçbir dava açmaksızın doğrudan Anayasa Mahkemesine bireysel başvuruda bulunmak istemektedir. Anayasa'nın 148. maddesine göre bu başvurunun akıbeti ne olur?",
+      "siklar": {
+        "A": "Düzenleyici idari işlemlere doğrudan bireysel başvuru yapılamayacağından reddedilir.",
+        "B": "Sendika üyeliği söz konusu olduğu için AYM yönetmeliği doğrudan iptal eder.",
+        "C": "Bireysel başvuru kanun ve yönetmeliklere karşı ilk derece davası olarak görülür.",
+        "D": "Olağan kanun yolu tüketilmeden yapılan başvurular yalnızca Genel Kurula havale edilir.",
+        "E": "Bu başvuruyu kabul etme yetkisi Uyuşmazlık Mahkemesine devredilir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 148. maddesi uyarınca bireysel başvuruda bulunabilmek için olağan kanun yollarının tüketilmiş olması şarttır; ayrıca yasama işlemleri ile düzenleyici idari işlemler (yönetmelikler gibi) aleyhine doğrudan bireysel başvuru yapılamaz. Bu nedenle başvuru usulden reddedilir.",
+      "ilgili_kavramlar": [
+        "Bireysel Başvuru",
+        "Düzenleyici İdari İşlem",
+        "Yönetmelik",
+        "Usulden Ret"
+      ]
+    },
+    {
+      "id": "mev-yargi-t4-s13",
+      "kazanim": "Siyasi parti kapatma davasında yetkili savcı ve AYM nitelikli çoğunluğunu hesaplama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yargıtay Cumhuriyet Başsavcısı tarafından bir siyasi parti hakkında Anayasa'ya aykırı eylemlerin odağı hâline geldiği iddiasıyla kapatma davası açılmıştır. Anayasa Mahkemesi Genel Kurulunda yapılan nihai oylamaya 15 üyenin tamamı katılmıştır. Anayasa'nın 149. maddesine göre bu siyasi partinin kapatılmasına karar verilebilmesi için en az kaç üyenin oyu gerekir?",
+      "siklar": {
+        "A": "Sekiz üyenin kabul oyu",
+        "B": "Dokuz üyenin kabul oyu",
+        "C": "On iki üyenin kabul oyu",
+        "D": "On üyenin kabul oyu",
+        "E": "On bir üyenin kabul oyu"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'nın 149. maddesine göre siyasi partilerin kapatılmasına ya da Devlet yardımından yoksun bırakılmasına karar verilebilmesi için toplantıya katılan üyelerin üçte iki oy çokluğu şarttır. Toplantıya 15 üye katıldığına göre üçte iki çoğunluk en az 10 üye oyudur.",
+      "ilgili_kavramlar": [
+        "Siyasi Parti Kapatma",
+        "On Üye",
+        "Üçte İki Çoğunluk",
+        "AYM Genel Kurulu"
+      ]
+    },
+    {
+      "id": "mev-yargi-t4-s14",
+      "kazanim": "Şekil bakımından iptal davasında süre ve yetkili kişi sınırını uygulamalı olayda çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "TBMM'de kabul edilip Resmî Gazete'de yayımlanan bir kanunun son oylamasının öngörülen çoğunlukla yapılmadığı iddiasıyla şekil bakımından iptal davası açılmak istenmektedir. Anayasa'nın 148. maddesine göre bu davayı kim ve hangi süre içinde açabilir?",
+      "siklar": {
+        "A": "TBMM'de en fazla üyeye sahip iki parti grubu 60 gün içinde",
+        "B": "Cumhurbaşkanı veya en az 120 milletvekili 10 gün içinde",
+        "C": "Cumhurbaşkanı veya Adalet Bakanı 30 gün içinde",
+        "D": "Herhangi bir siyasi parti genel başkanı 15 gün içinde",
+        "E": "Yalnızca TBMM Başkanı veya Danıştay 45 gün içinde"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 148. maddesine göre kanunların şekil bakımından Anayasa'ya aykırılığı iddiasıyla iptal davası, yayımlandıkları tarihten başlayarak on gün içinde yalnızca Cumhurbaşkanı veya TBMM üye tamsayısının beşte biri (120 milletvekili) tarafından açılabilir. Siyasi parti grupları şekil bakımından iptal davası açma yetkisine sahip değildir.",
+      "ilgili_kavramlar": [
+        "Şekil Denetimi",
+        "On Gün",
+        "120 Milletvekili",
+        "İptal Davası"
+      ]
+    },
+    {
+      "id": "mev-yargi-t4-s15",
+      "kazanim": "HSK kararlarına karşı yargı yolu istisnasını ve Bakanın daire çalışmalarına katılamamasını uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Hâkimler ve Savcılar Kurulunda görev yapan bir hâkim hakkında verilen uyarma disiplin cezası ile bir başka hâkim hakkında verilen meslekten çıkarma cezası kesinleşmiştir. Her iki hâkim de Kurul kararlarına karşı yargı yoluna başvurmak istemektedir. Anayasa'nın 159. maddesine göre bu başvurular nasıl değerlendirilir?",
+      "siklar": {
+        "A": "Hem uyarma hem meslekten çıkarma kararları için Danıştayda dava açılabilir.",
+        "B": "HSK kararlarına karşı Anayasa gereği kesin olarak yargı yoluna başvurulamaz.",
+        "C": "Yalnızca meslekten çıkarma kararına karşı yargı yoluna başvurulabilir.",
+        "D": "Uyarma cezasına karşı yargı yolu açıkken meslekten çıkarma kararı kesindir.",
+        "E": "Her iki karara karşı da doğrudan Anayasa Mahkemesinde iptal davası açılır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anayasa'nın 159. maddesinin 10. fıkrasına göre Hâkimler ve Savcılar Kurulunun meslekten çıkarma cezasına ilişkin olanlar dışındaki kararlarına karşı yargı mercilerine başvurulamaz. Dolayısıyla yalnızca meslekten çıkarma cezasına karşı yargı yolu açıktır.",
+      "ilgili_kavramlar": [
+        "HSK Kararları",
+        "Meslekten Çıkarma",
+        "Yargı Yolu",
+        "Madde 159"
+      ]
+    }
+  ]
+}

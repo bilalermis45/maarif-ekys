@@ -1,0 +1,489 @@
+{
+  "ders_id": "genel-kultur",
+  "konular": [
+    {
+      "id": "konu-gk-01",
+      "ders_id": "genel-kultur",
+      "unit_id": "gk-tarih",
+      "baslik": "İslamiyet Öncesi Türk Tarihi ve Medeniyeti",
+      "alt_baslik": "Orta Asya Bozkır Kültürü, Devlet Yönetimi, Ordu, İnanç, Hukuk ve Yazılı Eserler",
+      "sure_dk": 9,
+      "ozet": "Orta Asya'da şekillenen İslamiyet öncesi Türk devlet geleneği; bozkır hayatına dayalı ordu-millet anlayışı, ikili teşkilat, Gök Tanrı kaynaklı kut inancı ve yazısız hukuk olan töre etrafında kurulmuştur. Mete Han'ın oluşturduğu Onlu Sistem askerî teşkilatlanmanın temelini atarken, Göktürkler 'Türk' adını ilk kez siyasi olarak kullanmış ve Orhun Yazıtları ile Türkçenin ilk yazılı belgelerini bırakmıştır. Uygurlar ise Manihaizm'in etkisiyle yerleşik hayata geçerek şehir mimarisi, matbaa, fresk ve kâtiplik alanlarında Türk kültürünü yeni bir aşamaya taşımıştır.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Türk Adının Anlamları ve Göçler",
+          "icerik": "Türk adı Çin kaynaklarında 'miğfer', Uygur metinlerinde 'güç-kuvvet', Kaşgarlı Mahmut'ta 'olgunluk çağı', Ziya Gökalp'te 'töre sahibi', Wambery'de 'türük (türemek)' ve Doerfer'de 'devlete bağlı halk' anlamında kullanılmıştır. Türk adından ilk kez Çin yıllıklarında bahsedilmiş, siyasi ad olarak ilk kez Kök Türkler kullanmıştır. Kuraklık, otlak daralması, nüfus artışı, boylar arası mücadele, Çin-Moğol baskısı ve bağımsız yaşama arzusu göçlere yol açmış; göçler Kavimler Göçü'nü tetikleyerek İlk Çağ'ı kapatıp Orta Çağ'ı başlatmıştır."
+        },
+        {
+          "baslik": "Devlet Yönetimi, Kut ve Kurultay (Toy)",
+          "icerik": "Devlet; oguş (aile), urug (soy), boy (bod), budun (millet) ve il (devlet) sıralamasıyla örgütlenirdi. Hükümdar (Han, Kağan, Şanyü, İdikut) yönetme yetkisini Gök Tanrı'dan (Kut) alırdı; kutun kan bağıyla hanedana geçmesi taht kavgalarına ve devletlerin kısa ömürlü olmasına yol açmıştır. Ülke doğu-batı diye ikiye ayrılır (İkili Teşkilat), batıyı Yabgu yönetirdi. Boy beylerinden oluşan Toy (Kurultay) danışma organıydı; Hatun kurultaya katılır, elçi kabul eder ve kağana vekillik yapardı.",
+          "kodlama": {
+            "kod": "OĞUL UYUR, BOY BÜYÜR, İL OLUR",
+            "acilim": "İslamiyet öncesi toplumsal yapı küçükten büyüğe: Oguş (Aile) → Urug (Soy) → Boy (Bod) → Budun (Millet) → İl (Devlet)."
+          }
+        },
+        {
+          "baslik": "Ordu-Millet Anlayışı ve Onlu Sistem",
+          "icerik": "Türklerde askerlik özel bir meslek sayılmaz, kadın-erkek eli silah tutan herkes asker kabul edilirdi; paralı askerlik yoktu (Hazarlar, Peçenekler, Uzlar ve Kıpçaklar hariç). Mete Han tarafından kurulan Onlu Sistem (Onbaşı, Yüzbaşı, Binbaşı, Tümenbaşı) dünya ordularını etkilemiş; Mete Han'ın tahta çıkış tarihi Kara Kuvvetleri Komutanlığının kuruluşu kabul edilmiştir. Savaşlarda Hilal (Turan), Sahte Ricat ve Kurt Kapanı taktikleri uygulanır, keşif birliklerine 'Yelme' denirdi.",
+          "kodlama": {
+            "kod": "PEK HUZURLU (Paralı Asker İstisnaları)",
+            "acilim": "Türklerde genel olarak paralı askerlik yoktur; istisna olan dört topluluk: Peçenekler, Kıpçaklar, Hazarlar ve Uzlar."
+          }
+        },
+        {
+          "baslik": "İnanç Dünyası ve Ahiret Kanıtları",
+          "icerik": "En yaygın inanç tek yaratıcı esasına dayalı Gök Tanrı dinidir; Şamanizm din adamlarına 'Kam', 'Baksı' veya 'Şaman' denirdi. Ölenlerin eşyalarıyla gömüldüğü mezarlara 'Kurgan', öldürdüğü düşman sayısınca dikilen taş heykellere 'Balbal', cenaze törenine 'Yuğ', cennete 'Uçmağ' ve cehenneme 'Tamu' denilmesi ahiret inancının kesin kanıtlarıdır. Uygurlarda Manihaizm yerleşik hayatı ve sanatı geliştirmiş, Hazarlarda Musevilik benimsenmiştir.",
+          "kodlama": {
+            "kod": "KURGAN'DA BALBAL, GÖKTE UÇMAĞ",
+            "acilim": "Ahiret inancının somut kanıtları: Eşyalarla gömülen mezar (Kurgan), taş heykel (Balbal), cennet (Uçmağ) ve cehennem (Tamu). Yuğ (cenaze töreni) tek başına yas geleneğidir."
+          }
+        },
+        {
+          "baslik": "Hukuk (Töre-Tüz) ve Toplumsal Eşitlik",
+          "icerik": "Göçebe yaşam nedeniyle yazılı hukuk geç gelişmiş, ilişkiler yazısız hukuk kuralları olan 'Töre' ile düzenlenmiştir. Töre; halk gelenekleri, Kurultay kararları ve hükümdar buyruklarından beslenir; törede adalet (könilik), iyilik (uzluk) ve bağımsızlık (oksızlık) değişmez ilkelerdir. Devlet ile halk arasındaki karşılıklı görevleri belirleyen yazısız sözleşmeye 'Tüz', yargıçlara 'Yargucı' denir. Toprağın boyun ortak malı sayılması sınıf ayrımını engellemiştir.",
+          "kodlama": {
+            "kod": "ADALETLE İYİ VE ÖZGÜR TÖRE",
+            "acilim": "Törenin değişmez üç ilkesi: Könilik (Adalet), Uzluk (İyilik) ve Oksızlık (Bağımsızlık). Devlet ile halk arasındaki yazısız sözleşme ise Tüz'dür."
+          }
+        },
+        {
+          "baslik": "Yazı, Edebiyat, Bilim ve Sanat",
+          "icerik": "Sözlü edebiyat ürünleri Sav (atasözü), Sagu (ağıt), Koşuk (doğa-aşk şiiri) ve Destanlardır (Oğuz Kağan, Alp Er Tunga, Ergenekon, Türeyiş, Göç, Manas). Türkçenin ilk yazılı belgeleri 38 harfli Göktürk alfabesiyle yazılan Orhun Yazıtlarıdır: Tonyukuk (720-725, ilk Türk tarihçisi), Kül Tigin (732) ve Bilge Kağan (735, yazan Yolluğ Tigin). Uygurlardan Altun Yaruk ve Sekiz Yükmek kalmış, 'fresk' duvar resimleri ve 'stupa' tapınakları gelişmiştir. On İki Hayvanlı Türk Takvimi astronomideki ilerlemenin, Esik Kurganı'ndaki Altın Elbiseli Adam ise Hun maden sanatının kanıtıdır.",
+          "kodlama": {
+            "kod": "TONYUKUK KÜLÜ BİLGEYE BIRAKTI",
+            "acilim": "Orhun Yazıtlarının dikiliş sırası: 1. Tonyukuk (720-725, ilk Türk tarihçisi) → 2. Kül Tigin (732) → 3. Bilge Kağan (735, Yolluğ Tigin)."
+          }
+        }
+      ],
+      "sinav_tuzagi": "ÖSYM sorularında 'Balbal' ve 'Kurgan'ın ahiret inancını kanıtladığı sık sorulur; ancak 'Yuğ' (cenaze töreni) veya 'Sagu' (ağıt) tek başına ölümden sonraki yaşamın değil, yas geleneğinin göstergesidir. Ayrıca 'Kurultay' son söz kağanda olduğu için bir danışma meclisidir, yasama üstünlüğü olan modern parlamento ile karıştırılmamalıdır.",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Okul Kurulları ve Onlu Teşkilatlanma",
+        "senaryo": "Bir okul müdürünün öğretmenler kurulunu (Toy/Kurultay) toplayıp görüş alması, okul içi görev dağılımında zümre başkanlıkları oluşturması ve yazılı yönetmelik yanında yerleşmiş okul kültürüne (Töre) göre hareket etmesi, İslamiyet öncesi Türk yönetim mantığının günümüz kurumlarındaki yansıması gibidir. Aynı şekilde bugün Türk Kara Kuvvetlerinin onbaşı-yüzbaşı-binbaşı rütbe zinciri doğrudan Mete Han'ın Onlu Sisteminden gelmektedir."
+      },
+      "hafiza_sifresi": {
+        "kod": "ATABAY'IN KUTLU TÖRESİ",
+        "acilim": "Yönetim görevlileri ATABAY: Ayuki (Hükûmet), Tutuk (Askerî Vali), Aygucı (Kurultay Başkanı/Vezir), Bitikçi (Yazı İşleri), Ağılıg (Hazine), Yabgu (Batı Kanadı Yöneticisi). Devletin üç temeli ise KUT (yönetme yetkisi), TOY (Kurultay danışması) ve TÖRE (yazısız hukuk) üzerine kuruludur.",
+        "sembol": "🏹"
+      },
+      "basit_anlatim": {
+        "ozet": "İslamiyet öncesi Türkler bozkırda at sırtında yaşadıkları için devletlerini hızlı hareket edebilecek, herkesin asker olduğu ve töreye bağlı bir düzenle kurdular. Uygurlarla birlikte şehirleşip yerleşik kültüre geçtiler.",
+        "adimlar": [
+          "1. Adım — Yönetim: Kağan yetkisini Gök Tanrı'dan (Kut) alır, doğu-batı ikili teşkilatla ülkeyi yönetir, önemli işleri Kurultay'da (Toy) danışır.",
+          "2. Adım — Ordu ve Hukuk: Mete Han'ın Onlu Sistemiyle düzenli ordu kurulur; toplumsal düzen yazısız Töre ile sağlanır ve sınıf ayrımı olmaz.",
+          "3. Adım — İnanç ve Kültür: Gök Tanrı inancı yaygındır, Kurgan ve Balbal ahirete inanıldığını gösterir; Orhun Yazıtları ilk Türkçe yazılı belgelerdir."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "İslamiyet öncesi Türk devletlerinde hükümdarlık yetkisinin Gök Tanrı tarafından verildiğine inanılması ve bunun kan bağıyla hanedana geçmesi hangi kavramla ifade edilir?",
+        "secenekler": [
+          "Tüz",
+          "Kut",
+          "Yelme",
+          "Oksızlık"
+        ],
+        "dogru_index": 1,
+        "aciklama": "Yönetme yetkisinin Gök Tanrı tarafından hükümdara verildiğine ve kan bağıyla hanedan üyelerine geçtiğine inanılması 'Kut' anlayışıdır. Tüz devlet-halk sözleşmesi, Yelme keşif birliği, Oksızlık ise bağımsızlık demektir."
+      }
+    },
+    {
+      "id": "konu-gk-02",
+      "ders_id": "genel-kultur",
+      "unit_id": "gk-tarih",
+      "baslik": "Türk-İslam ve Osmanlı Kültür-Medeniyeti",
+      "alt_baslik": "Talas'tan Selçuklu'ya, Osmanlı Merkez-Taşra Teşkilatı, Dirlik, Ordu, Hukuk ve Bilim",
+      "sure_dk": 10,
+      "ozet": "751 Talas Savaşı ile başlayan Türk-İslam tarihi, Karahanlılarda Türkçe resmî dil ve ilk medreselerle, Büyük Selçuklularda ise Nizamiye Medreseleri ve askerî İkta sistemiyle kurumsallaşmıştır. Osmanlı Devleti bu mirası; veraset düzenlemeleri (I. Murat, Fatih Kanunnamesi, I. Ahmet Ekber ve Erşed), Divan-ı Hümayun, Dirlik (Has-Zeamet-Tımar), Kapıkulu-Tımarlı Sipahi ordusu ve Seyfiye-İlmiye-Kalemiye sınıflarıyla imparatorluk ölçeğine taşımıştır. Millet sistemi, vakıf-külliye kültürü ve zengin bilim-sanat geleneği Osmanlı medeniyetinin temel sütunlarıdır.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Talas Savaşı (751) ve İlk Türk-İslam Eserleri",
+          "icerik": "Karlukların Abbasilere yardımıyla kazanılan Talas Savaşı Türk-İslam tarihini başlatmış, kâğıt-matbaa-pusula-barut Müslümanlara geçmiştir. Karahanlılarda resmî dil Türkçe (Hakaniye) olmuş ve ilk yazılı Türk-İslam eserleri verilmiştir: Yusuf Has Hacip'in Kutadgu Bilig'i (ilk siyasetname), Kaşgarlı Mahmut'un Divanü Lügati't-Türk'ü (ilk sözlük ve ilk Türk dünya haritası), Hoca Ahmet Yesevi'nin Divan-ı Hikmet'i (ilk tasavvuf eseri) ve Edip Ahmet Yükneki'nin Atabetü'l-Hakayık'ı.",
+          "kodlama": {
+            "kod": "KUTLU DİVAN, HİKMETLİ HAKİKAT",
+            "acilim": "Karahanlı döneminin dört büyük yazılı eseri: Kutadgu Bilig (ilk siyasetname), Divanü Lügati't-Türk (ilk sözlük-harita), Divan-ı Hikmet (ilk tasavvuf eseri) ve Atabetü'l-Hakayık."
+          }
+        },
+        {
+          "baslik": "Selçuklu Devlet, Toprak ve Hukuk Yapısı",
+          "icerik": "Büyük Selçuklularda hükümet görevi Divan-ı Saltanat'ta yürütülür, ağır siyasi suçlar ve halk şikâyetleri hükümdar başkanlığındaki Divan-ı Mezalim'de (yüksek mahkeme) görüşülürdü. Hukuk Şer'î (Kadi'l-Kudat) ve Örfî (Emir-i Dad) diye ikiye ayrılırdı. Askerî İkta sistemi ilk kez Nizamülmülk tarafından uygulandı. Bağdat'ta açılan Nizamiye Medreseleri dinî bilimlerle pozitif bilimleri birlikte okutarak dünyanın ilk üniversitesi sayıldı."
+        },
+        {
+          "baslik": "Osmanlı Veraset Anlayışı ve Merkez Teşkilatı",
+          "icerik": "I. Murat 'Ülke padişah ve oğullarının malıdır' kuralını getirdi; Fatih Kanunnamesi merkezi otorite için kardeş katlini yasalaştırdı; I. Ahmet ise taht kavgalarını önlemek için Ekber ve Erşed (en yaşlı ve akıllı) sistemini başlattı. III. Mehmet ile Sancak sisteminden Kafes usulüne geçildi. Orhan Bey'in kurduğu Divan-ı Hümayun'a Fatih'ten itibaren Sadrazam başkanlık etti; II. Mahmut Divan'ı kaldırıp Nazırlıkları (Bakanlıkları) kurdu.",
+          "kodlama": {
+            "kod": "MURAT OĞULLARA, FATİH KARDEŞE, AHMET EN BÜYÜĞE",
+            "acilim": "Osmanlı veraset sisteminin üç aşaması: I. Murat (padişah ve oğulları) → Fatih Kanunnamesi (kardeş katli) → I. Ahmet (Ekber ve Erşed: en yaşlı ve akıllı)."
+          }
+        },
+        {
+          "baslik": "Yönetenler (Seyfiye-İlmiye-Kalemiye) ve Millet Sistemi",
+          "icerik": "Osmanlı toplumu yönetenler ve yönetilenler (Reaya) olarak ikiye ayrılırdı. Yönetenler; Seyfiye (askerî-yürütme: Sadrazam, Vezirler, Kaptan-ı Derya, Yeniçeri Ağası), İlmiye (din-hukuk-eğitim: Şeyhülislam, Kazasker, Kadı, Müderris) ve Kalemiye (bürokrasi-maliye: Nişancı, Defterdar, Reisü'l-Küttab) sınıflarından oluşurdu. Millet sistemi ırka değil din ve mezhebe dayanırdı. Sınıflar arası geçişe dikey hareketlilik, göçlere yatay hareketlilik denirdi.",
+          "kodlama": {
+            "kod": "KILIÇ SEYFİYE, KİTAP İLMİYE, KALEM KALEMİYE",
+            "acilim": "Seyfiye kılıç/yürütme (Sadrazam, Vezirler, Kaptan-ı Derya, Yeniçeri Ağası); İlmiye din-hukuk-eğitim (Şeyhülislam, Kazasker, Kadı, Müderris); Kalemiye yazı-maliye (Nişancı, Defterdar, Reisü'l-Küttab)."
+          }
+        },
+        {
+          "baslik": "Dirlik Toprak Sistemi, Vergiler ve Ordu",
+          "icerik": "Geliri maaş karşılığı verilen Miri arazilere Dirlik denirdi: Has (100.000 akçe üstü), Zeamet (20.000–100.000), Tımar (3.000–20.000). Dirlik sahipleri vergi toplar ve 'Cebelü' adlı atlı asker (Tımarlı Sipahi) yetiştirirdi. Kapıkulu Ocakları (Yeniçeriler) devşirme kökenli olup 3 ayda bir Ulufe, cülusta Cülus Bahşişi alırdı; II. Mahmut 1826'da Vaka-i Hayriye ile Yeniçeri Ocağı'nı kaldırdı. Öşür (Müslüman ürün vergisi), Haraç (gayrimüslim ürün vergisi), Cizye (askerlik muafiyeti), Avarız (olağanüstü hâl) ve Çiftbozan (toprağı boş bırakma) başlıca vergilerdir.",
+          "kodlama": {
+            "kod": "HAS BÜYÜK, ZEAMET ORTA, TIMAR KÜÇÜK DİRLİK",
+            "acilim": "Dirlik toprakları büyükten küçüğe: Has (100.000+ akçe) → Zeamet (20.000–100.000) → Tımar (3.000–20.000). Temel vergilerde Öşür Müslüman ürünü, Haraç gayrimüslim ürünü, Cizye ise askerlik muafiyetidir."
+          }
+        },
+        {
+          "baslik": "Türk-İslam ve Osmanlı Bilim İnsanları",
+          "icerik": "Farabi (Muallim-i Sani, El-Medinetü'l-Fazıla), İbn-i Sina (Avicenna, El-Kanun fi't-Tıp), El-Harezmi (sıfır ve cebir), El-Biruni (Asarü'l-Bakiye), İbn-i Rüşd (Averroes), İbn-i Haldun (Mukaddime) ve Uluğ Bey (Semerkant Rasathanesi) Türk-İslam biliminin öncüleridir. Osmanlı'da Ali Kuşçu (matematik-astronomi), Piri Reis (Kitab-ı Bahriye, dünya haritası), Takiyüddin Mehmet (ilk Osmanlı rasathanesi), Kâtip Çelebi (Cihannüma, Keşfü'z-Zünun), Evliya Çelebi (Seyahatname), Sabuncuoğlu Şerafettin (tıp) ve Ahmet Cevdet Paşa (Mecelle) öne çıkar."
+        }
+      ],
+      "sinav_tuzagi": "ÖSYM, Şeyhülislam ile Kazasker'in görevlerini sıkça çeldirici yapar: Şeyhülislam kararların dine uygunluğuna (fetva) bakar ama yargılama yapmaz; şer'î yargı ve kadı/müderris atamalarından sorumlu yüksek divan üyesi Kazasker'dir. Ayrıca Müsadere özel mülkiyete ters düşen el koyma uygulamasıdır (Tanzimat'la kalktı), İltizam ise vergi toplama hakkının peşin bedelle Mültezim'e ihalesidir.",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Külliye ve Vakıf Kültürünün Modern Kampüs Mantığı",
+        "senaryo": "Bugün bir üniversite kampüsünde kütüphane, yemekhane, hastane, yurt ve ibadethanenin bir arada bulunması Osmanlı'daki 'Külliye' anlayışının devamıdır. Aynı şekilde devletin el koyamadığı ve geliriyle imaret (aşevi), darüşşifa (hastane) ve medrese yaşatan 'Vakıf' sistemi, günümüzdeki kamu yararına çalışan vakıfların ve sosyal devlet hizmetlerinin tarihsel temelini oluşturur."
+      },
+      "hafiza_sifresi": {
+        "kod": "KILIÇ, İLİM, KALEM — HAS ZEAMET TIMAR",
+        "acilim": "Osmanlı yöneten sınıfları üç sütundur: Seyfiye (Kılıç: Askerî-Yönetim), İlmiye (İlim: Din-Hukuk-Eğitim), Kalemiye (Kalem: Bürokrasi-Maliye). Dirlik toprakları ise büyükten küçüğe Has (>100 bin akçe) → Zeamet (20–100 bin) → Tımar (3–20 bin) diye sıralanır.",
+        "sembol": "🕌"
+      },
+      "basit_anlatim": {
+        "ozet": "Türkler İslamiyet'i benimsedikten sonra eski devlet geleneklerini İslam kurumlarıyla birleştirdi. Selçuklunun başlattığı İkta ve Medrese düzenini Osmanlı, Dirlik, Divan-ı Hümayun ve üçlü yönetim sınıfıyla kusursuz bir sisteme dönüştürdü.",
+        "adimlar": [
+          "1. Adım — Başlangıç: 751 Talas Savaşı ile İslamiyet yayıldı; Karahanlılar ilk Türkçe İslami eserleri (Kutadgu Bilig, Divanü Lügati't-Türk) verdi.",
+          "2. Adım — Osmanlı Yönetimi: Padişah yetkisi Divan-ı Hümayun ve Seyfiye-İlmiye-Kalemiye sınıflarıyla yürütüldü; I. Ahmet Ekber ve Erşed ile taht kavgalarını azalttı.",
+          "3. Adım — Toprak ve Ordu: Dirlik (Has-Zeamet-Tımar) sistemi hazineden para çıkmadan hem üretimi hem Tımarlı Sipahi ordusunu sağladı; merkezde maaşlı Kapıkulu (Yeniçeriler) bulundu."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "Osmanlı Devleti'nde Divan-ı Hümayun üyesi olup devletlerarası yazışmaları yapan, padişah fermanlarına tuğra çeken ve tahrir defterlerini tutan Kalemiye sınıfı görevlisi aşağıdakilerden hangisidir?",
+        "secenekler": [
+          "Kazasker",
+          "Defterdar",
+          "Nişancı",
+          "Şeyhülislam"
+        ],
+        "dogru_index": 2,
+        "aciklama": "Fermanları kaleme alan, padişah tuğrasını çeken ve dirlik-arazi kayıtlarını (tahrir) yöneten Kalemiye üyesi Nişancı'dır. Defterdar maliye işlerine, Kazasker hukuk-eğitime, Şeyhülislam ise kararların dine uygunluğuna bakar."
+      }
+    },
+    {
+      "id": "konu-gk-03",
+      "ders_id": "genel-kultur",
+      "unit_id": "gk-cografya",
+      "baslik": "Türkiye Fiziki Coğrafyası",
+      "alt_baslik": "Yer Şekilleri, Dağlar, Ovalar, Platolar, Akarsular, Göller, Kıyılar, İklim ve Afetler",
+      "sure_dk": 10,
+      "ozet": "Türkiye genç oluşumlu (3. ve 4. jeolojik zaman), ortalama yükseltisi fazla (1132 m), batıdan doğuya yükselen ve deprem riski yüksek bir ülkedir. Dağların kuzey ve güneyde kıyıya paralel, Ege'de ise kıyıya dik uzanması iklimden ulaşıma, kıyı tiplerinden delta oluşumuna kadar bütün fiziki yapıyı belirler. Akarsuların hızlı akışı ve düzensiz rejimi hidroelektrik potansiyeli artırırken; Türkiye'de Akdeniz, Karadeniz ve Karasal olmak üzere üç ana iklim tipi ile 6 yerel rüzgâr etkili olur.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Dağlar: Kıvrım, Kırık (Horst-Graben) ve Volkanik",
+          "icerik": "3. zamanda Alp orojeneziyle oluşan kıvrım dağları Kuzey Anadolu (Karadeniz) Dağları, Doğu Anadolu Dağları ve Toroslardır. Kırıklı dağlar (Horst) Ege'de Kaz, Madra, Yunt, Boz, Aydın, Menteşe ve Akdeniz'de Nur (Amanos) Dağlarıdır; aralarındaki çöküntüler (Graben) Bakırçay, Gediz, Küçük Menderes, Büyük Menderes ve Amik Ovası'dır. Volkanik dağlar İç Anadolu'da Erciyes, Hasan, Melendiz, Karadağ, Karacadağ; Doğu'da Ağrı, Süphan, Tendürek, Nemrut; Güneydoğu'da Karacadağ; Marmara'da krateri olmayan Uludağ'dır.",
+          "kodlama": {
+            "kod": "KAZMA YUTMUŞ BOZ AYI MELEMİŞ",
+            "acilim": "Ege'nin kırıklı (Horst) dağları kuzeyden güneye: Kaz, Madra, Yunt, Boz, Aydın ve Menteşe Dağları (Akdeniz'de ise Nur/Amanos Dağları)."
+          }
+        },
+        {
+          "baslik": "Ovalar, Platolar ve Karstik Şekiller",
+          "icerik": "Delta ovaları: Çukurova (Seyhan-Ceyhan, en büyük), Silifke (Göksu), Bafra (Kızılırmak), Çarşamba (Yeşilırmak) ve Ege deltaları (Dikili, Menemen, Selçuk, Balat). Karstik ovalara (Polye) Akdeniz'de Tefenni, Acıpayam, Korkuteli, Kestel, Elmalı (TAKKE) örnektir. Platolar en çok İç Anadolu'dadır (Cihanbeyli, Haymana, Bozok, Obruk, Uzunyayla); Erzurum-Kars volkanik plato (çernozyom), Taşeli-Teke karstik plato, Çatalca-Kocaeli en gelişmiş aşınım platosudur.",
+          "kodlama": {
+            "kod": "TAKKE (Akdeniz Karstik Ovaları)",
+            "acilim": "Akdeniz'in başlıca karstik (polye) ovaları: Tefenni, Acıpayam, Korkuteli, Kestel ve Elmalı."
+          }
+        },
+        {
+          "baslik": "Akarsular, Kapalı Havzalar ve Göl Çeşitleri",
+          "icerik": "Türkiye'nin en uzun akarsuyu Kızılırmak (yurt dışı dâhil Fırat). Dışarıdan gelip bizden dökülenler Meriç ve Asi; bizden doğup dışarı dökülenler Fırat, Dicle, Çoruh, Aras ve Kura'dır. Kapalı havzalar: İç Anadolu (Tuz Gölü-Konya), Göller Yöresi, Van Gölü ve Aras-Kura (Hazar). Volkanik set gölleri tümü Doğu Anadolu'daki Balık, Haçlı, Çıldır, Erçek, Van, Nazik'tir (BA-H-Ç-E-V-A-N). Heyelan set gölleri Tortum, Sera, Abant, Yedigöller; lagün (kıyı set) gölleri Büyükçekmece, Küçükçekmece, Terkos'tur.",
+          "kodlama": {
+            "kod": "BAHÇEVAN (Volkanik Set Gölleri)",
+            "acilim": "Tümü Doğu Anadolu'da bulunan volkanik set gölleri: Balık, Haçlı, Çıldır, Erçek, Van ve Nazik gölleri."
+          }
+        },
+        {
+          "baslik": "Kıyı Tipleri: Bulunanlar ve Bulunmayanlar",
+          "icerik": "Türkiye'de Boyuna (Karadeniz-Akdeniz, falez çok), Enine (Ege, girinti-çıkıntı ve delta çok), Ria (İstanbul-Çanakkale Boğazları, Haliç, Güneybatı Muğla), Dalmaçya (Antalya-Kaş) ve Limanlı (Büyükçekmece-Küçükçekmece) kıyı tipleri görülür. Fiyort ve Skyer matematik konumdan (buzul), Mercan ılıman iklimden, Haliç (Estuar) ve Watt ise özel konumdan (okyanusa kıyımız olmadığı için gel-git yok) dolayı Türkiye'de görülmez."
+        },
+        {
+          "baslik": "İklim Tipleri ve Türkiye'yi Etkileyen Yerel Rüzgârlar",
+          "icerik": "Akdeniz ikliminde en fazla yağış kışın (cephesel), bitki örtüsü kızılçam ve maki; Karadeniz ikliminde her mevsim yağışlı, en fazla sonbaharda (orografik/yamaç), geniş yapraklı orman; Karasal iklimde en fazla yağış ilkbaharda (konveksiyonel/yükselim), bitki örtüsü bozkırdır. Kuzeyden esen soğuk rüzgârlar Karayel (KB), Yıldız (K), Poyraz (KD); güneyden esen sıcak rüzgârlar Samyeli (GD), Kıble (G), Lodos (GB)'tur.",
+          "kodlama": {
+            "kod": "KAYIP SAKAL (Yerel Rüzgârlar)",
+            "acilim": "Kuzeyden esen soğuk rüzgârlar KAYIP: Karayel (KB), Yıldız (K), Poyraz (KD). Güneyden esen sıcak rüzgârlar SAKAL: Samyeli (GD), Kıble (G), Lodos (GB)."
+          }
+        },
+        {
+          "baslik": "Doğal Afetler: Heyelan vs. Erozyon ve Fay Hatları",
+          "icerik": "Heyelan, eğim + yağış + killi tabaka etkisiyle toprağın kütlesel kaymasıdır; en çok Karadeniz'de ve %65 oranında kar erimesiyle ilkbaharda görülür (ağaçlandırma heyelanı tamamen önleyemez). Erozyon ise verimli üst toprağın su-rüzgârla süpürülmesidir; en çok İç, Doğu ve Güneydoğu Anadolu'da etkilidir ve nadas yerine nöbetleşe ekim, eğime dik sürüm ve ağaçlandırmayla önlenir. Türkiye'de üç büyük deprem kuşağı vardır: Kuzey Anadolu (KAF, en uzun), Doğu Anadolu (DAF) ve Batı Anadolu (BAF)."
+        }
+      ],
+      "sinav_tuzagi": "ÖSYM'nin en sevdiği tuzak: 'Türkiye'de Fiyort/Skyer neden görülmez?' cevabı Matematik Konum (enlem/buzul yokluğu); 'Haliç ve Watt neden görülmez?' cevabı Özel Konum (okyanusa kıyımız olmadığı için güçlü gel-git yokluğu) şeklindedir. Ayrıca İstanbul'daki Haliç adı 'haliç' olsa da oluşum bakımından Ria tipi kıyıdır!",
+      "gunluk_hayat_ornegi": {
+        "baslik": "İstanbul'dan Antalya'ya ve İzmir'e Yolculuk Farkı",
+        "senaryo": "İzmir'den iç kesimlere (Manisa-Aydın) araba sürerken yollar düz graben ovalarından rahatça ilerler; oysa Antalya veya Trabzon'dan iç Anadolu'ya geçerken tüneller ve dağ geçitleri aşmak zorunda kalırsınız. Bunun tek nedeni Ege'de dağların denize dik, Akdeniz ve Karadeniz'de ise denize paralel uzanmasıdır."
+      },
+      "hafiza_sifresi": {
+        "kod": "KAYIP SAKAL & KAZMA YUTMUŞ BOZ AYI",
+        "acilim": "Yerel rüzgârlar saat yönünde KAYIP (Soğuk: Karayel-KB, Yıldız-K, Poyraz-KD) ve SAKAL (Sıcak: Samyeli-GD, Kıble-G, Lodos-GB). Ege kırıklı dağları (Horst) kuzeyden güneye KAZMA YUTMUŞ BOZ AYI (Menteşe): Kaz, Madra, Yunt, Boz, Aydın, Menteşe. Karstik ovalar ise TAKKE (Tefenni, Acıpayam, Korkuteli, Kestel, Elmalı).",
+        "sembol": "🧭"
+      },
+      "basit_anlatim": {
+        "ozet": "Türkiye genç, yüksek ve dağlık bir ülkedir. Dağların uzanış biçimi hem deniz etkisinin içlere girip girmemesini hem de kıyıların şeklini belirler.",
+        "adimlar": [
+          "1. Adım — Dağlar: Kuzey ve güneyde kıvrım dağları kıyıya paralel, Ege'de kırık dağları (Horst-Graben) kıyıya dik uzanır.",
+          "2. Adım — Sular ve Kıyılar: Akarsular hızlı akar, hidroelektrik gücü yüksektir; okyanus olmadığı için Haliç/Watt, kutba uzak olduğu için Fiyort/Skyer yoktur.",
+          "3. Adım — İklim ve Afet: Karayel-Yıldız-Poyraz soğutur, Samyeli-Kıble-Lodos ısıtır; heyelan Karadeniz'de (kütle kayması), erozyon kurak iç bölgelerde (üst toprak süpürülmesi) baskındır."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "Türkiye kıyılarında Haliç (Estuar) ve Watt tipi kıyıların görülmemesinin temel nedeni aşağıdakilerden hangisidir?",
+        "secenekler": [
+          "Türkiye'nin orta kuşakta yer alması (matematik konum)",
+          "Okyanuslara kıyısının olmaması nedeniyle güçlü gel-git görülmemesi (özel konum)",
+          "Dağların kıyıya paralel uzanması",
+          "Türkiye'nin ortalama yükseltisinin 1132 metre olması"
+        ],
+        "dogru_index": 1,
+        "aciklama": "Haliç ve Watt tipi kıyılar okyanus kıyılarındaki güçlü gel-git genliği sonucunda oluşur. Türkiye'nin okyanuslara kıyısı olmaması özel konum sonucudur; Fiyort ve Skyer ise enlem (matematik konum) nedeniyle görülmez."
+      }
+    },
+    {
+      "id": "konu-gk-04",
+      "ders_id": "genel-kultur",
+      "unit_id": "gk-cografya",
+      "baslik": "Türkiye Ekonomik Coğrafyası",
+      "alt_baslik": "Tarım, Hayvancılık, Ormancılık, Madenler, Enerji Kaynakları, Sanayi, Ulaşım ve Ticaret",
+      "sure_dk": 9,
+      "ozet": "Türkiye'nin ekonomik coğrafyası iklim ve yer şekli çeşitliliğine bağlı olarak zengin bir tarım, hayvancılık ve maden profili sunar. Tarımda en büyük sorun olan sulamanın çözülmesi nadası azaltıp ürün çeşitliliğini artırırken; madenlerde Türkiye dünya bor rezervinin yaklaşık %80'ine sahiptir. Sanayi kolları hammaddeye veya enerji kaynağına (Karabük-Ereğli'de taşkömürü gibi) yakın kurulmuş, ulaşım hatları dağların doğu-batı uzanışına paralel gelişmiştir.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Tarım Yöntemleri ve Temel Sorunlar",
+          "icerik": "Türkiye tarımının en büyük sorunu sulamadır (en çok ihtiyaç Güneydoğu Anadolu'da, en az Karadeniz'de). İntansif (yoğun/modern) tarım sulama-gübre-tohum ıslahıyla birim alandan yüksek verim alır; Ekstansif (yaygın) tarım iklime bağımlıdır; Nadaslı (kuru) tarım toprağı bir yıl boş bırakır ve erozyonu artırır (yerine nöbetleşe ekim önerilir). Topraklarımız potasyumca zengin, azot ve fosforca fakirdir.",
+          "kodlama": {
+            "kod": "İNTANSİF İLERİ, EKSTANSİF ESKİ TARIM",
+            "acilim": "İntansif (yoğun/ileri) tarım sulama-gübre-ıslahla yüksek verim alır; Ekstansif (yaygın/eski) tarım iklime bağımlıdır; Nadas yerine nöbetleşe ekim erozyonu önler."
+          }
+        },
+        {
+          "baslik": "Tarım Ürünleri ve Bölgesel Dağılımı",
+          "icerik": "Tahıllarda buğday (%70 pay) ve arpa İç Anadolu'da, mısır son yıllarda sulamayla Akdeniz'de (Çukurova), çeltik (pirinç) Edirne-Meriç/Ergene boylarında öne çıkar. Baklagillerde kırmızı mercimek Güneydoğu, yeşil mercimek İç Anadolu'dadır. Sanayi bitkilerinde çay (%100 Karadeniz-Rize), fındık (%76 Karadeniz), pamuk (%48 Güneydoğu Anadolu), tütün (%50 Ege), şeker pancarı (İç Anadolu), haşhaş (Afyon-İç Ege, devlet denetiminde) ve zeytin (%60 Ege) öne çıkar. Ayçiçeğinin %78'i Marmara'da (Tekirdağ-Edirne), turunçgilin %91'i ve muzun tamamı Akdeniz kıyısındadır.",
+          "kodlama": {
+            "kod": "ÇELTİK SITMA, TÜTÜN KALİTE, HAŞHAŞ GÜVENLİK",
+            "acilim": "Devlet denetimindeki tarım ürünleri ve gerekçeleri: Pirinç/Çeltik (sıtma), Tütün (kaliteyi koruma), Haşhaş ve Kenevir (uyuşturucu denetimi)."
+          }
+        },
+        {
+          "baslik": "Hayvancılık ve Ormancılık",
+          "icerik": "Mera hayvancılığı iklime bağımlıdır; Besi ve Ahır hayvancılığı büyükbaşlarda yüksek verim sağlar ve Marmara, Ege, İç Anadolu ile şeker fabrikaları çevresinde yaygındır. Küçükbaşta koyun İç ve Doğu Anadolu'da, kıl keçisi Taşeli-Teke'de; büyükbaş mera sığırcılığı yaz yağışlı Erzurum-Kars ve Doğu Karadeniz'de gelişmiştir. Kümes hayvancılığı Marmara'da, ipek böcekçiliği Bursa-Güney Marmara'da, deniz balıkçılığı (%90 pay) yaygındır. Ormanların %25'i Karadeniz, %24'ü Akdeniz'dedir (en az %3 ile Güneydoğu Anadolu)."
+        },
+        {
+          "baslik": "Türkiye'nin Başlıca Madenleri",
+          "icerik": "Madencilik 1935'te kurulan MTA ve özel sektörce yürütülür. Bor (dünya rezervinin %80'i: Balıkesir Bigadiç-Susurluk, Bursa M.Kemalpaşa, Kütahya Emet, Eskişehir Seyitgazi), Demir (Sivas Divriği, Malatya Hekimhan-Hasan Çelebi), Krom (Elazığ Guleman, Muğla Fethiye-Köyceğiz; dışarıya en çok satılan madenlerden), Bakır (Artvin Murgul, Kastamonu Küre, Elazığ Maden, Rize Çayeli), Boksit/Alüminyum (Konya Seydişehir), Fosfat (Mardin Mazıdağı), Cıva (tek sıvı maden: İzmir Ödemiş, Konya Sarayönü), Volfram (Bursa Uludağ), Lületaşı (Eskişehir), Oltutaşı (Erzurum).",
+          "kodlama": {
+            "kod": "KADER'DE BAKIR, BEBEK'TE BOR",
+            "acilim": "Bakır çıkarılan yerler KADER: Kastamonu (Küre), Artvin (Murgul), Diyarbakır/Elazığ (Ergani-Maden), Rize (Çayeli). Bor yatakları BEBEK: Balıkesir, Eskişehir, Bursa, Emet (Kütahya)."
+          }
+        },
+        {
+          "baslik": "Enerji Kaynakları ve Sanayi Kuruluş Yerleri",
+          "icerik": "Taşkömürü Zonguldak-Amasra-Ereğli'de çıkarılır; Karabük ve Ereğli demir-çelik fabrikaları enerji kaynağına yakınlık nedeniyle buradadır (İskenderun liman-ulaşım). Linyit 3. jeolojik zamandan kalmadır ve tüm bölgelerde yaygındır (Afşin-Elbistan, Soma, Yatağan, Seyitömer). Petrolün %98'i Güneydoğu'dadır (Raman, Garzan, Adıyaman); rafineriler Batman, İzmit (İPRAŞ), İzmir (Aliağa), Mersin (ATAŞ) ve Kırıkkale'dedir. Jeotermal elektrik Denizli Sarayköy ve Aydın Germencik'te üretilir; hidroelektrik elektrik üretiminde önemli paya sahiptir.",
+          "kodlama": {
+            "kod": "BAKIM (5 Petrol Rafinerisi)",
+            "acilim": "Türkiye'nin petrol rafinerileri BAKIM: Batman, Aliağa (İzmir), Kırıkkale, İzmit (İPRAŞ) ve Mersin (ATAŞ). Karabük-Ereğli demir-çelik fabrikaları ise hammaddeye değil taşkömürüne (enerjiye) yakın kurulmuştur."
+          }
+        },
+        {
+          "baslik": "Ulaşım ve Dış Ticaret",
+          "icerik": "Türkiye'de yolcu taşımacılığının %90'ı, yük taşımacılığının %70'i karayoluyladır; ilk demiryolu 1866'da İzmir-Aydın arasında açılmıştır. Dağların doğu-batı uzanışı kuzey-güney ulaşım maliyetini artırır. Başlıca ihracat ürünlerimiz giyim-tekstil, motorlu kara taşıtları, makine, demir-çelik, tarım ürünleri ve madenler; en çok ihracat yaptığımız ülkeler Almanya, ABD, İngiltere, Irak, İtalya; en çok ithalat yaptığımız ülkeler Çin, Rusya, Almanya, ABD, İtalya'dır."
+        }
+      ],
+      "sinav_tuzagi": "ÖSYM sıklıkla 'Karabük ve Ereğli demir-çelik fabrikalarının kuruluş nedeni nedir?' diye sorar; cevap hammadde değil 'enerji kaynağına (taşkömürü) yakınlık'tır! Bakırın Samsun'da işlenmesi ise hammadde değil 'ulaşım (liman)' nedeniyledir. Ayrıca pirinç (sıtma), tütün (kalite), haşhaş ve kenevir (uyuşturucu) devlet denetimi altındaki tarım ürünleridir.",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Market Raftaki Ürünlerin Coğrafya Haritası",
+        "senaryo": "Kahvaltı masasında içtiğiniz çay Rize'den (her mevsim yağış), zeytin Ege-Gemlik'ten (ılık kış), ayçiçek yağı Trakya'dan (yaz güneşi), fındık Ordu-Giresun'dan ve şeker İç Anadolu'daki şeker fabrikası çevresinden gelir. Şeker fabrikasının hemen yanındaki besi çiftliğinden çıkan süt ise şeker pancarı küspesinin hayvan yemi olarak kullanılmasının ekonomik sonucudur."
+      },
+      "hafiza_sifresi": {
+        "kod": "KADER (Bakır) & BEBEK (Bor) & BAKIM (Rafineriler)",
+        "acilim": "Bakır çıkarılan yerler KADER: Kastamonu (Küre), Artvin (Murgul), Diyarbakır/Elazığ (Ergani-Maden), Rize (Çayeli). Bor yatakları BEBEK: Balıkesir, Eskişehir, Bursa, Emet (Kütahya). Petrol rafinerileri BAKIM: Batman, Aliağa (İzmir), Kırıkkale, İzmit (İPRAŞ), Mersin (ATAŞ).",
+        "sembol": "⚙️"
+      },
+      "basit_anlatim": {
+        "ozet": "Türkiye'de hangi ürünün nerede yetiştiğini iklim, hangi fabrikanın nerede kurulduğunu ise hammadde, enerji kaynağı ve ulaşım belirler.",
+        "adimlar": [
+          "1. Adım — Tarım: Sulama artarsa nadas biter, verim ve çeşitlilik artar; kıyılar hassas ürünleri (çay, zeytin, muz), iç bölgeler tahıl ve şeker pancarını üretir.",
+          "2. Adım — Maden ve Enerji: Bor rezervinde dünya lideriyiz; taşkömürü Batı Karadeniz'de, linyit her bölgede, petrol Güneydoğu Anadolu'da çıkar.",
+          "3. Adım — Sanayi ve Ticaret: Demir-çelik taşkömürüne (Karabük-Ereğli) veya limana (İskenderun), şeker ve çay çabuk bozulduğu için doğrudan hammaddeye yakın kurulur."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "Karabük ve Ereğli'de demir-çelik fabrikalarının kurulmasında etkili olan temel coğrafi faktör aşağıdakilerden hangisidir?",
+        "secenekler": [
+          "Demir madeninin bölgede çıkarılması",
+          "Enerji kaynağı olan taşkömürü yataklarına yakınlık",
+          "Bölgenin yaz mevsiminde kurak geçmesi",
+          "Tarımsal nüfus yoğunluğunun düşük olması"
+        ],
+        "dogru_index": 1,
+        "aciklama": "Karabük ve Ereğli çevresinde demir madeni çıkarılmaz; demir Sivas (Divriği) ve Malatya'dan taşınır. Fabrikaların buraya kurulmasının temel nedeni demiri eritmek için gereken yüksek kalorili taşkömürü (enerji kaynağı) yataklarına yakınlıktır."
+      }
+    },
+    {
+      "id": "konu-gk-05",
+      "ders_id": "genel-kultur",
+      "unit_id": "gk-cografya",
+      "baslik": "Türkiye Beşerî Coğrafyası",
+      "alt_baslik": "Nüfus Sayımları, Yoğunluk Türleri, Yaş-Cinsiyet Yapısı, Göçler ve Yerleşme Tipleri",
+      "sure_dk": 8,
+      "ozet": "Türkiye'de ilk nüfus sayımı 1927'de yapılmış, 2000 yılından sonra Adrese Dayalı Nüfus Kayıt Sistemine (ADNKS) geçilmiştir. Nüfusun dağılışında iklim ve yer şekilleri gibi fiziki etkenlerin yanında sanayileşme, ulaşım ve turizm gibi beşerî etkenler belirleyicidir. Kırdan kente yoğun iç göçler kent nüfusunu hızla artırırken, kırsal yerleşmeler su ve yer şekillerine göre toplu (İç-Güneydoğu-Doğu Anadolu) veya dağınık (Karadeniz) dokuda şekillenmiştir.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Nüfus Sayımları ve Artış Hızı Dönüm Noktaları",
+          "icerik": "1927'de 13,6 milyon olan nüfus sürekli artmıştır. Nüfus artış hızının en düşük olduğu dönem II. Dünya Savaşı seferberliği ve kıtlık nedeniyle 1940–1945 arası, en yüksek olduğu dönem ise savaşların bitimi ve sağlık hizmetlerinin iyileşmesiyle 1955–1960 arasıdır. 2000 yılı son genel nüfus sayımı olup ardından ADNKS'ye geçilmiştir. En kalabalık beş ilimiz İstanbul, Ankara, İzmir, Bursa ve Antalya'dır.",
+          "kodlama": {
+            "kod": "KIRKTA DÜŞTÜ, ELLİ BEŞTE COŞTU",
+            "acilim": "Nüfus artış hızı II. Dünya Savaşı nedeniyle 1940–1945 arasında en düşük seviyeye indi; savaş sonrası sağlık ve refah artışıyla 1955–1960 arasında zirveye çıktı."
+          }
+        },
+        {
+          "baslik": "Üç Nüfus Yoğunluğu Türü",
+          "icerik": "1) Aritmetik Nüfus Yoğunluğu = Toplam Nüfus / Yüzölçümü (kaba dağılışı verir). 2) Tarımsal Nüfus Yoğunluğu = Tarım ve hayvancılıkla geçinen nüfus / Tarım alanı (dağlık ve tarım alanı dar olan Karadeniz ve Doğu Anadolu'da yüksek; geniş ovalı İç Anadolu ve Çukurova'da düşüktür). 3) Fizyolojik Nüfus Yoğunluğu = Toplam Nüfus / Ekili-dikili alan.",
+          "kodlama": {
+            "kod": "ALAN DARSA TARIMSAL YOĞUNLUK ARTAR",
+            "acilim": "Aritmetik = Nüfus / Yüzölçümü; Fizyolojik = Nüfus / Ekili Alan; Tarımsal = Çiftçi / Tarım Alanı. Tarım alanı dar olan dağlık Karadeniz ve Doğu Anadolu'da tarımsal yoğunluk yüksektir."
+          }
+        },
+        {
+          "baslik": "Nüfusun Yaş, Cinsiyet ve İşgücü Yapısı",
+          "icerik": "0–14 yaş (genç/bağımlı), 15–64 yaş (olgun/çalışan-etkin), 65+ yaş (yaşlı/bağımlı) olarak gruplanır. Göç veren bölgelerde kadın nüfusu, göç alan sanayi kentlerinde erkek nüfusu fazladır. 1927'de %82 olan tarımda çalışan oranı sanayi ve hizmet sektörlerinin gelişmesiyle hızla düşmüştür. Uzmanlığı olmayanlara 'kaba işgücü', eğitimli ve uzmanlaşmış kişilere 'kalifiye işgücü' denir."
+        },
+        {
+          "baslik": "Hızlı Nüfus Artışının Olumlu ve Olumsuz Sonuçları",
+          "icerik": "Olumsuz sonuçlar: Kalkınma hızı yavaşlar, kişi başına millî gelir azalır, işsizlik, konut sıkıntısı ve gecekondulaşma artar, demografik yatırımlar (okul, hastane, yol) artar ve tasarruflar düşer. Olumlu sonuçlar: Mal ve hizmetlere talep artar, ekonomide çeşitlilik artar, işçi ücretleri düşerek üretim maliyeti azalır ve ülke savunmasına katkı sağlanır."
+        },
+        {
+          "baslik": "İç ve Dış Göçler ile Önleme Yolları",
+          "icerik": "İç göç ülke toplam nüfusunu değiştirmez, yalnızca bölgesel dağılımı değiştirir; sürekli ve mevsimlik (tarım, turizm, yaylacılık) olarak ikiye ayrılır. En çok göç veren bölgeler Karadeniz ve Doğu Anadolu; en çok göç alanlar İstanbul, Ankara, İzmir, Bursa, Adana, Antalya gibi sanayi-turizm merkezleridir. İç göçü önlemek için sulamalı tarım, besi hayvancılığı, tarıma dayalı sanayinin kıra kaydırılması ve eğitim-altyapı yatırımları şarttır. Dış göçte 1950 sonrası (özellikle 1961'den itibaren) Almanya başta olmak üzere Avrupa'ya işçi göçü önemlidir.",
+          "kodlama": {
+            "kod": "İÇ GÖÇ NÜFUSU DEĞİL, DAĞILIMI DEĞİŞTİRİR",
+            "acilim": "İç göç ülke toplam nüfusunu etkilemez, yalnızca bölgesel dağılımı değiştirir; göç veren bölgelerde kadın, göç alan sanayi kentlerinde erkek nüfus oranı fazladır."
+          }
+        },
+        {
+          "baslik": "Kırsal ve Kentsel Yerleşmeler ile Mesken Tipleri",
+          "icerik": "Nüfusu 10.000'in altı kır, üstü kent sayılır; kentleşme oranı en yüksek Marmara, en düşük Karadeniz'dir. Su kaynaklarının kıt, arazinin düz olduğu İç, Doğu ve Güneydoğu Anadolu'da 'Toplu Yerleşme'; yağışın bol ve arazinin engebeli olduğu Karadeniz'de 'Dağınık Yerleşme' yaygındır. Köy altı yerleşmeleri çiftlik, mezra, kom, divan, oba ve yayladır. Doğal çevreye bağlı olarak ormanlık bölgelerde (Karadeniz) ahşap, kurak iç bölgelerde kerpiç, Akdeniz-Ege-Doğu Anadolu'da taş meskenler yaygındır.",
+          "kodlama": {
+            "kod": "ORMAN AHŞAP, KURAK KERPİÇ, KAYALIK TAŞ",
+            "acilim": "Kırsal meskenler doğal çevreye göre şekillenir: Ormanlık Karadeniz'de ahşap, kurak iç bölgelerde kerpiç, Akdeniz-Ege-Doğu Anadolu'da taş evler yaygındır."
+          }
+        }
+      ],
+      "sinav_tuzagi": "ÖSYM'nin en sık kullandığı yanıltmaca 'Tarımsal Nüfus Yoğunluğu'dur: Adaylar tarımın çok yapıldığı Çukurova veya Konya'da tarımsal yoğunluğun yüksek olduğunu sanır. Oysa formülde paydada 'tarım alanı' vardır; tarım alanı dar olan dağlık Doğu Karadeniz'de tarımsal nüfus yoğunluğu yüksek, geniş ovalı İç Anadolu'da düşüktür!",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Bir Okul Müdürünün Nüfus ve Göç Okuması",
+        "senaryo": "Sanayi bölgesindeki bir ilçede görev yapan okul müdürü her yıl sınıf mevcutlarının artmasıyla (demografik yatırım ihtiyacı) karşılaşırken, Doğu Karadeniz'deki bir dağ köyü okulunda öğrenciler birbirinden uzak dağınık evlerden taşımalı eğitimle gelir. İki okul arasındaki bu fark doğrudan iç göç ve dağınık yerleşme coğrafyasının sonucudur."
+      },
+      "hafiza_sifresi": {
+        "kod": "DAĞDA SU BOLSA DAĞINIK, DÜZDE SU AZSA TOPLU",
+        "acilim": "Kırsal yerleşme altın kuralı: Dağlık (engebeli) + Su (yağış) bol = Dağınık yerleşme (Karadeniz); Düz arazi + Su kıt = Toplu yerleşme (İç, Doğu ve Güneydoğu Anadolu). Nüfus yoğunluğunda ise dağlık ve tarım alanı dar yerlerde Tarımsal Nüfus Yoğunluğu YÜKSEK çıkar.",
+        "sembol": "🏘️"
+      },
+      "basit_anlatim": {
+        "ozet": "İnsanlar iş, iklim ve ulaşım imkânlarının iyi olduğu yerlerde toplanır. Bu hareketlilik hem şehirlerin büyümesine hem de kırsal yerleşmelerin biçimine yön verir.",
+        "adimlar": [
+          "1. Adım — Nüfus Artışı: 1940-45 savaşta en düşük, 1955-60 en yüksek artış yaşandı; hızlı artış demografik yatırım ihtiyacını artırır.",
+          "2. Adım — Yoğunluk ve Göç: İç göç toplam nüfusu değiştirmez; tarımsal nüfus yoğunluğu tarım alanı dar olan dağlık yerlerde yüksektir.",
+          "3. Adım — Yerleşme: Su az ve arazi düzse evler su başında toplanır (toplu); su her yerde bol ve arazi engebeliyse evler bahçelere dağılır (dağınık)."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "Karadeniz Bölgesi'nde kırsal yerleşmelerin ağırlıklı olarak 'dağınık yerleşme' özelliği göstermesinin iki temel nedeni aşağıdakilerden hangisidir?",
+        "secenekler": [
+          "Su kaynaklarının kıt ve arazinin düz olması",
+          "Su kaynaklarının bol ve yer şekillerinin engebeli olması",
+          "Sanayi tesislerinin kırsal alanlarda yoğunlaşması",
+          "Bölgenin aritmetik nüfus yoğunluğunun çok yüksek olması"
+        ],
+        "dogru_index": 1,
+        "aciklama": "Dağınık yerleşme, suyun (yağışın) bol ve yer şekillerinin engebeli-parçalı olduğu alanlarda (özellikle Karadeniz) görülür. Suyun az ve arazinin düz olduğu İç, Doğu ve Güneydoğu Anadolu'da ise toplu yerleşme yaygındır."
+      }
+    },
+    {
+      "id": "konu-gk-06",
+      "ders_id": "genel-kultur",
+      "unit_id": "gk-guncel",
+      "baslik": "2025-2026 Güncel Olaylar, Millî Teknoloji ve Uluslararası Kuruluşlar",
+      "alt_baslik": "Güncel Ödüller, UNESCO Mirasları, Yerli İlkler, İlk Kadınlar ve Türk Dünyası Kurumları",
+      "sure_dk": 9,
+      "ozet": "EKYS Genel Kültür bölümünde güncel ödüller (2025 Cumhurbaşkanlığı Kültür ve Sanat Büyük Ödülleri, 2025 Nobel Barış Ödülü, 97. Oscar Ödülleri), Türkiye'nin millî teknoloji hamlesi (TOGG, İMECE, TCG Anadolu, Bayraktar Kızılelma, 1915 Çanakkale Köprüsü), UNESCO Dünya Mirası Listesi'ne giren son varlıklarımız ve uluslararası/Türk dünyası kuruluşları öne çıkar. Kurumların kuruluş amacı, merkezi ve üye yapıları ile Türk tarihindeki ilk kadın öncüler sınavda yüksek soru potansiyeli taşır.",
+      "kilit_maddeler": [
+        {
+          "baslik": "2025 Öne Çıkan Güncel Olaylar ve Ödüller",
+          "icerik": "TEKNOFEST 17–21 Eylül 2025'te İstanbul Atatürk Havalimanı'nda düzenlendi. 2025 Cumhurbaşkanlığı Kültür ve Sanat Büyük Ödülleri: Bilim ve Kültür Prof. Dr. Süleyman Seyfi Öğün, Resim Yalçın Gökçebağ, Müzik Yalçın Tura, Anadolu Arkeolojisi Prof. Dr. Fahri Işık, Fotoğraf Ali Jadallah; Atatürk Uluslararası Barış Ödülü ise BM Genel Sekreteri António Guterres'e verildi. 2025 Nobel Barış Ödülü Venezuelalı Maria Corina Machado'ya (2024 Nihon Hidankyo), 2025 (97.) Oscar En İyi Film 'Anora'ya, En İyi Yönetmen Sean Baker'a verildi."
+        },
+        {
+          "baslik": "Türkiye'nin Millî Teknoloji Hamlesi ve İlkleri",
+          "icerik": "İlk yerli elektrikli otomobil TOGG (3 Nisan 2023'te yollara çıktı, fabrika Bursa Gemlik), metre altı çözünürlüklü ilk yerli gözlem uydusu İMECE (15 Nisan 2023), dünyanın ilk SİHA gemisi TCG Anadolu (10 Nisan 2023), ilk istihbarat gemisi TCG Ufuk, ilk yüzer doğal gaz depolama gemisi (FSRU) Ertuğrul Gazi, sondaj gemileri Fatih-Yavuz-Kanuni-Abdülhamid Han, sismik araştırma gemileri Barbaros Hayreddin Paşa ve MTA Oruç Reis'tir. İlk uzay yolcularımız Alper Gezeravcı ve Tuva Cihangir Atasever'dir. 1915 Çanakkale Köprüsü'nün 2023 m orta açıklığı Cumhuriyetin 100. yılını, 318 m kuleleri 18 Mart'ı simgeler.",
+          "kodlama": {
+            "kod": "DÖRT PADİŞAH SONDAJDA, İKİ KAPTAN SİSMİKTE",
+            "acilim": "Sondaj gemilerimiz dört Osmanlı padişahının adını taşır: Fatih, Yavuz, Kanuni ve Abdülhamid Han. Sismik araştırma gemilerimiz ise iki denizci adını taşır: Barbaros Hayreddin Paşa ve MTA Oruç Reis."
+          }
+        },
+        {
+          "baslik": "UNESCO Dünya Mirası ve Kültürel İlkler",
+          "icerik": "Türkiye'den UNESCO Dünya Mirası Listesi'ne son katılanlar: Ankara Gordion (2023), Anadolu'nun Ortaçağ Dönemi Ahşap Hipostil Camileri (2023 — Afyonkarahisar Ulu Cami ve Konya Beyşehir Eşrefoğlu Camii dâhil), Malatya Arslantepe Höyüğü (2021) ve Şanlıurfa Göbeklitepe (2018). 2023 UNESCO tarafından Âşık Veysel Yılı ilan edildi. 100. Yıl Marşı bestecisi İlker Kömürcü; Türkiye Cumhuriyeti tarihinde inşa edilen ilk kilise Mor Efrem Süryani Kilisesi'dir (2023).",
+          "kodlama": {
+            "kod": "GÖBEKLİTEPE'DEN ARSLANTEPE'YE, GORDİON'DAN AHŞAP CAMİLERE",
+            "acilim": "UNESCO Dünya Mirası Listesi'ne son katılan varlıklarımız kronolojik sırayla: Göbeklitepe (2018) → Arslantepe Höyüğü (2021) → Gordion ve Anadolu'nun Ahşap Hipostil Camileri (2023)."
+          }
+        },
+        {
+          "baslik": "Türk Dünyası Kuruluşları ve Uluslararası Örgütler",
+          "icerik": "TİKA (1992, Ankara): Türkiye'nin dış kalkınma yardımlarını koordine eder. TÜRKSOY (1993, Ankara): Uluslararası Türk Kültürü Teşkilatı (Türkiye, Azerbaycan, Kazakistan, Kırgızistan, Özbekistan, Türkmenistan). Yunus Emre Enstitüsü (2007): Türk dili ve kültürünü yurt dışında tanıtır. Türk Devletleri Teşkilatı (3 Ekim 2009 Nahçıvan Anlaşması, merkez İstanbul): Üyeler Türkiye, Azerbaycan, Kazakistan, Kırgızistan, Özbekistan; gözlemciler Macaristan, Türkmenistan, KKTC. YTB (2010, Ankara): Yurt dışı Türkler ve uluslararası burslu öğrenciler. Ayrıca BM Güvenlik Konseyi New York, Uluslararası Adalet Divanı Lahey, AB Brüksel, FAO Roma merkezlidir.",
+          "kodlama": {
+            "kod": "TDT İSTANBUL'DA BEŞ ÜYE, ÜÇ GÖZLEMCİ",
+            "acilim": "Türk Devletleri Teşkilatı (2009, merkez İstanbul) 5 tam üye (Türkiye, Azerbaycan, Kazakistan, Kırgızistan, Özbekistan) ve 3 gözlemciden (Macaristan, Türkmenistan, KKTC) oluşur; TÜRKSOY (1993) Ankara merkezlidir ve Türkmenistan tam üyedir."
+          }
+        },
+        {
+          "baslik": "Tarihimizde Öncü İlk Kadınlarımız",
+          "icerik": "İlk kadın romancı Fatma Aliye Hanım, tiyatro oyuncusu Afife Jale, doktor Safiye Ali, avukat Süreyya Ağaoğlu, seçilmiş muhtar Gül Esin, belediye başkanı Sadiye Hanım, pilot Bedriye Tahir Gökmen, opera sanatçısı Semiha Berksoy, savaş pilotu Sabiha Gökçen, arkeolog Jale İnan, jet pilotu Leman Altınçekiç, bakan Türkan Akyol, büyükelçi Filiz Dinçmen, vali Lale Aytaman, başbakan Tansu Çiller, Anayasa Mahkemesi Başkanı Tülay Tuğcu, olimpiyatlara katılan ilk kadın sporcu ve ilk açık hava müzesi kurucusu Halet Çambel, dünya şampiyonu ilk kadın güreşçi Yasemin Adar."
+        },
+        {
+          "baslik": "Seçilmiş Genel Kültür ve Sanat Bilgileri",
+          "icerik": "Prof. Dr. Aziz Sancar 2015 Nobel Kimya Ödülü'nü DNA Onarımı çalışmasıyla aldı. BioNTech kurucuları Uğur Şahin ve Özlem Türeci COVID-19 aşısını geliştirdi. Eğitim tarihinde Emrullah Efendi 'Tuba Ağacı' (yukarıdan aşağıya/üniversiteden), Satı Bey 'Kiraz Ağacı' (temelden/ilkokuldan) kuramını savundu. Osman Hamdi Bey Sanayi-i Nefise Mektebini ve İstanbul Arkeoloji Müzesini kurdu (Kaplumbağa Terbiyecisi). Dünya sanatında Leonardo da Vinci (Mona Lisa, Son Akşam Yemeği), Vermeer (İnci Küpeli Kız), Picasso (Guernica), Salvador Dali (Belleğin Azmi) öne çıkar.",
+          "kodlama": {
+            "kod": "TUBA TEPEDEN, KİRAZ KÖKTEN",
+            "acilim": "Emrullah Efendi'nin TUBA Ağacı kuramı eğitimi tepeden (üniversiteden) başlatmayı; Satı Bey'in KİRAZ Ağacı kuramı ise kökten (ilkokuldan) başlatmayı savunur."
+          }
+        }
+      ],
+      "sinav_tuzagi": "ÖSYM Türk Devletleri Teşkilatı (TDT) ile TÜRKSOY'un merkezini ve üyelerini sıkça karıştırır: TDT'nin merkezi İSTANBUL'dur ve Türkmenistan gözlemcidir (5 tam üye); TÜRKSOY'un merkezi ANKARA'dır ve Türkmenistan tam üyedir (6 tam üye). Ayrıca ilk kadın pilot Bedriye Tahir Gökmen ile ilk kadın savaş pilotu Sabiha Gökçen ayrımına dikkat edilmelidir!",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Okul Kültür Panosu ve Uluslararası Farkındalık",
+        "senaryo": "Bir okul yöneticisinin 11 Kasım Millî Ağaçlandırma Günü, 3 Aralık Dünya Engelliler Günü veya 3 yılda bir yapılan PISA sınavı için öğretmenlerle bilgilendirme toplantısı yapması; ayrıca MEB ile AB ortaklığındaki PICTES projesini yürütmesi, EKYS güncel kültür başlıklarının doğrudan okul yaşamının parçası olduğunu gösterir."
+      },
+      "hafiza_sifresi": {
+        "kod": "TUBA TEPEDEN, KİRAZ KÖKTEN — TDT İSTANBUL, TÜRKSOY ANKARA",
+        "acilim": "Eğitim kuramlarında Emrullah Efendi'nin TUBA Ağacı (kökü gökte = tepeden/üniversiteden başla), Satı Bey'in KİRAZ Ağacı (kökten/ilköğretimden başla). Türk dünyası kuruluşlarında Türk Devletleri Teşkilatı (2009) İSTANBUL'da (5 tam üye + 3 gözlemci); TİKA (1992), TÜRKSOY (1993) ve YTB (2010) ANKARA'dadır.",
+        "sembol": "🛰️"
+      },
+      "basit_anlatim": {
+        "ozet": "Güncel kültür konuları dört ana sütunda ezberlenir: 2025 ödülleri, yerli teknoloji ilkleri, UNESCO mirasları ve uluslararası/Türk dünyası kuruluşları.",
+        "adimlar": [
+          "1. Adım — 2025 Ödülleri: Nobel Barış Maria Corina Machado, Atatürk Barış Ödülü António Guterres, Oscar En İyi Film Anora, TEKNOFEST 2025 İstanbul Atatürk Havalimanı.",
+          "2. Adım — Yerli İlkler ve UNESCO: İMECE (uydu), TCG Anadolu (SİHA gemisi), TCG Ufuk (istihbarat), Ertuğrul Gazi (FSRU); UNESCO 2023 Gordion ve Ahşap Hipostil Camiler.",
+          "3. Adım — Kurumlar: TDT merkezi İstanbul (5 üye + 3 gözlemci), TÜRKSOY ve TİKA Ankara, BM Güvenlik Konseyi New York, Adalet Divanı Lahey, FAO Roma."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "2009 Nahçıvan Anlaşması ile kurulan ve merkezi İstanbul'da bulunan Türk Devletleri Teşkilatının gözlemci üyeleri aşağıdakilerin hangisinde doğru verilmiştir?",
+        "secenekler": [
+          "Azerbaycan, Kazakistan, Özbekistan",
+          "Macaristan, Türkmenistan, Kuzey Kıbrıs Türk Cumhuriyeti",
+          "Kırgızistan, Tacikistan, Gürcistan",
+          "Bulgaristan, Romanya, Ukrayna"
+        ],
+        "dogru_index": 1,
+        "aciklama": "Türk Devletleri Teşkilatının tam üyeleri Türkiye, Azerbaycan, Kazakistan, Kırgızistan ve Özbekistan'dır; gözlemci ülkeleri ise Macaristan, Türkmenistan ve KKTC'dir."
+      }
+    }
+  ]
+}

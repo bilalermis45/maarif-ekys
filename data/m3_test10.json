@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-3",
+  "modul_adi": "Beceriler Çerçevesi (Kavramsal Beceriler, Eğilimler, SDB, Okuryazarlık)",
+  "test_no": 10,
+  "test_adi": "Beceriler Çerçevesi Bütüncül Sentez ve Karma EKYS Denemesi",
+  "sorular": [
+    {
+      "id": "m3-t10-s01",
+      "kazanim": "Beceriler Çerçevesindeki ana kategorilerin sayısal ve yapısal bütünlüğünü tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ndeki Beceriler Çerçevesi bileşenlerine ilişkin aşağıdaki sayısal eşleştirmelerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Kavramsal Bütünleşik Beceriler (KB2): 20 beceri",
+        "B": "Üst Düzey Düşünme Becerileri (KB3): 3 beceri",
+        "C": "Sosyal-Duygusal Öğrenme Becerileri (SDB): 3 ana bileşende toplam 9 beceri",
+        "D": "Eğilimler (Benlik, Sosyal, Entelektüel): toplam 15 eğilim",
+        "E": "Sistem Düşüncesi Bağlamında Okuryazarlık Becerileri: 9 okuryazarlık türü"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de eğilimler; 6 Benlik Eğilimi (E1), 5 Sosyal Eğilim (E2) ve 10 Entelektüel Eğilim (E3) olmak üzere toplam 21 eğilimden oluşur; 15 eğilim ifadesi yanlıştır. Diğer tüm eşleştirmeler (20 bütünleşik beceri, 3 üst düzey düşünme becerisi, 3×3=9 SDB ve 9 okuryazarlık türü) Ortak Metin'le birebir uyumludur.",
+      "ilgili_kavramlar": ["Beceriler Çerçevesi", "21 Eğilim", "20 Bütünleşik Beceri", "9 Okuryazarlık"]
+    },
+    {
+      "id": "m3-t10-s02",
+      "kazanim": "Sistem okuryazarlığı bütünleşik becerileri ile dokuz okuryazarlık türü arasındaki ilişkilendirmeyi bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde, Bilgi Okuryazarlığının bütünleşik becerisi olan 'Bilgi ihtiyacını fark etme', Sistem Okuryazarlığının hangi bütünleşik becerisi ile ilişkilendirilerek yapılandırıldığına örnek olarak verilmiştir?",
+      "siklar": {
+        "A": "Sistemin parçalarını belirleme",
+        "B": "Çözüm önerilerini eyleme dönüştürme",
+        "C": "Sistem davranışlarını tahmin eden araçları kullanma",
+        "D": "Sistemdeki problemleri yapılandırıp çözme",
+        "E": "Sistemi ve bileşenlerini çözümleme"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'in 37. sayfasında dokuz okuryazarlık türünün bütünleşik becerilerinin sistem düşüncesi bütünleşik becerileriyle ilişkilendirilerek belirlendiği açıklanmış ve doğrudan örnek olarak Bilgi Okuryazarlığının 'Bilgi ihtiyacını fark etme' becerisinin Sistem Okuryazarlığının 'Sistemi ve bileşenlerini çözümleme' bütünleşik becerisiyle ilişkilendirildiği ifade edilmiştir. Sistemin parçalarını belirleme ise farkındalık aşamasında parçaları tanımaya karşılık gelir.",
+      "ilgili_kavramlar": ["Sistem Okuryazarlığı", "Bilgi Okuryazarlığı (OB1)", "Sistemi ve Bileşenlerini Çözümleme"]
+    },
+    {
+      "id": "m3-t10-s03",
+      "kazanim": "SDB ve Okuryazarlık becerilerinin programlara nüfuz etme ve sarmallık ortaklığını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde hem Sosyal-Duygusal Öğrenme Becerileri (SDB) hem de Okuryazarlık Becerileri için ortak olan temel program tasarım özelliği aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Tüm kademelerde sarmal bir yapıda programlara nüfuz ettirilerek kazandırılması",
+        "B": "Yalnızca ortaöğretim kademesinde bağımsız seçmeli dersler olarak okutulması",
+        "C": "Öğrenme çıktılarının dışında tutularak yalnızca ders dışı etkinliklere bırakılması",
+        "D": "Kavramsal beceriler ve alan becerilerinden tamamen bağımsız doğrusal sırada işlenmesi",
+        "E": "Yalnızca sözel ders programlarına yerleştirilip fen ve matematikten ayrıştırılması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de hem SDB'nin ayrı bir içerik veya öğrenme çıktısı olmadan öğretim programlarının tamamına nüfuz ederek tüm kademelerde sarmal yapıda geliştirildiği, hem de okuryazarlık becerilerinin öğrenme çıktılarında vurgulanmayan örtük yapıda okul öncesinden başlayarak sarmal biçimde sınıf içi ve dışındaki etkinliklere nüfuz ettirildiği vurgulanır. Doğrusal sıra veya tek kademeye hapsetme anlayışı modelle bağdaşmaz.",
+      "ilgili_kavramlar": ["Sarmal Yapı", "Programlara Nüfuz Etme", "SDB", "Okuryazarlık Becerileri"]
+    },
+    {
+      "id": "m3-t10-s04",
+      "kazanim": "Benzer adlı beceri ve eğilim çiftleri arasındaki kuramsal ayrımı analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Beceriler Çerçevesindeki benzer adlı kavramlara ilişkin aşağıdaki açıklamalardan hangileri doğrudur?\n\nI. KB3.1 Karar Verme üst düzey bir düşünme becerisi iken SDB3.3 Sorumlu Karar Verme ahlaki sorumluluk çerçevesinde özenli ve yapıcı seçimler yapmayı içeren ortak/birleşik bir sosyal-duygusal beceridir.\nII. KB2.16 Muhakeme tümevarım, tümdengelim ve analojiyle çıkarım yapma becerisini; E3.1 Muhakeme ise bu zihinsel süreçleri farkındalık, bakış açısı, tutum ve davranışa dönüştürme eğilimini ifade eder.\nIII. SDB1.3 Kendine Uyarlama (Öz Yansıtma) becerisi, benlik becerileri arasından alınarak Türkçe Alan Becerilerinin son işlemi olarak alana özgü biçimde sunulmuştur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de KB3.1 Karar Verme bilişsel süreç bileşenleriyle (amaç, bilgi toplama, alternatif, mantıksal denetleme, seçim, yansıtma), SDB3.3 Sorumlu Karar Verme ise ahlaki sorumluluk temelli özenli seçimler olarak ayrışır. Benzer şekilde KB2.16 Muhakeme bir bütünleşik beceri, E3.1 Muhakeme bir entelektüel eğilimdir; SDB1.3 Kendine Uyarlama (öz yansıtma) ise Türkçe Alan Becerilerinde öğrencinin dinleyici-okuyucu-konuşmacı-yazar kimliğini oluşturması için alana özgü son işlem olarak konumlandırılmıştır.",
+      "ilgili_kavramlar": ["Karar Verme vs Sorumlu Karar Verme", "Muhakeme Becerisi vs Muhakeme Eğilimi", "Kendine Uyarlama ve TAB"]
+    },
+    {
+      "id": "m3-t10-s05",
+      "kazanim": "Farklı beceri ve eğilim ögelerini ait oldukları çerçevelerle doğru biçimde eşleştirme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Aşağıdaki kavram ve ait olduğu çerçeve kategorisi eşleştirmelerinden hangisi Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre **yanlıştır**?",
+      "siklar": {
+        "A": "Seçicilik – Benlik Eğilimleri (E1)",
+        "B": "Oyunseverlik – Sosyal Eğilimler (E2)",
+        "C": "Mantıksal Denetleme – Üst Düzey Düşünme Becerileri (KB3)",
+        "D": "Esneklik – Ortak/Birleşik Beceriler (SDB3)",
+        "E": "Tefekkür – Din Eğitimi ve Öğretimi Alan Becerileri (DAB)"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de Mantıksal Denetleme (KB2.19) Üst Düzey Düşünme Becerileri (KB3) arasında değil, yirmi Bütünleşik Beceri (KB2) arasında yer alır; ancak KB3.1 Karar Verme Becerisinin dördüncü süreç bileşeninde işe koşulur. Seçicilik (E1.6), Oyunseverlik (E2.5), Esneklik (SDB3.2) ve Tefekkür (DAB) eşleştirmelerinin tamamı doğrudur.",
+      "ilgili_kavramlar": ["Mantıksal Denetleme (KB2.19)", "Seçicilik (E1.6)", "Esneklik (SDB3.2)", "Tefekkür (DAB)"]
+    },
+    {
+      "id": "m3-t10-s06",
+      "kazanim": "Alan becerilerinin süreç modellemesi, ardışık olmama ve ölçme-değerlendirme rehberliği niteliklerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde Alan Becerilerinin kuramsal yapısına ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Alan becerileri, kavramsal becerileri ve/veya alana özgü bütünleşik becerileri kapsayacak şekilde yapılandırılmıştır.\nII. Sosyal Bilimler Alan Becerilerinde her beceri, kendi içerisinde birbirini etkileyen/şekillendiren ve ardışık olmayan süreçlerin modellenmesiyle açıklanmıştır.\nIII. Süreç bileşenleri yalnızca öğrenme-öğretme kılavuzu olup ölçme ve değerlendirme aracı geliştirme açısından herhangi bir yol göstericilik taşımaz.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de alan becerilerinin kavramsal becerileri ve/veya alana özgü bütünleşik becerileri kapsadığı ve Sosyal Bilimler Alan Becerilerinde her becerinin birbirini etkileyen/şekillendiren ve ardışık olmayan süreçlerin modellenmesiyle açıklandığı belirtilir. III. öncül yanlıştır çünkü metin (özellikle SBAB ve DAB bölümlerinde) süreç bileşenlerinin hem öğrenme-öğretme uygulamaları hem de ölçme-değerlendirme araçları geliştirme açısından yol gösterici olduğunu açıkça vurgular.",
+      "ilgili_kavramlar": ["Alan Becerileri", "Süreç Modellemesi", "Ölçme ve Değerlendirme Yol Göstericiliği"]
+    },
+    {
+      "id": "m3-t10-s07",
+      "kazanim": "Beceriler Çerçevesindeki etkileşimli sistem anlayışına aykırı önermeleri ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki kavramsal beceriler, fiziksel beceriler, eğilimler, alan becerileri, SDB ve okuryazarlık becerileri arasındaki bütüncül ilişkiye dair aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Modelde yer alan tüm ögeler bütünün mekanik parçaları olmaktan öte birbiriyle ilişkili bir sistem oluşturur.",
+        "B": "Eğilimler, kavramsal, sosyal-duygusal, okuryazarlık ve alana özgü becerileri hem bağımsız hem ilişkisel destekler.",
+        "C": "Sistem düşüncesi yalnızca fen ve veri okuryazarlığına özgü olup sanat ve kültür okuryazarlığını kapsamaz.",
+        "D": "Türkçe alan becerileri tüm beceri alanlarının, eğilimlerin ve değerlerin temel bileşeni olarak konumlandırılmıştır.",
+        "E": "Yabancı dil alan becerileri ile destek becerileri arasında sarmal, bütüncül ve etkileşimli bir ilişki bulunur."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de sistem düşüncesi dokuz okuryazarlık türünün tamamı (bilgi, dijital, finansal, görsel, kültür, vatandaşlık, veri, sürdürülebilirlik ve sanat okuryazarlığı) ile ilişkilendirilerek yapılandırılmıştır; dolayısıyla sanat ve kültür okuryazarlığını kapsamadığı söylenemez. Türkçe alan becerilerinin tüm beceri alanları, eğilimler ve değerlerin temel bileşeni olması ve tüm ögelerin ilişkili bir sistem oluşturması metnin temel vurgularıdır.",
+      "ilgili_kavramlar": ["İlişkili Sistem Anlayışı", "Sistem Düşüncesi", "Türkçe Alan Becerileri", "Eğilim Desteği"]
+    },
+    {
+      "id": "m3-t10-s08",
+      "kazanim": "Okul yöneticisinin ders gözlemlerindeki farklı öğretmen uygulamalarını doğru beceri ve eğilim kategorileriyle eşleştirmesi",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdür yardımcısı, ders gözlem raporunda üç farklı sınıf uygulamasını şöyle kaydetmiştir:\n• 1. Uygulama: Öğrenciler bir metindeki olayı bağlamından koparmadan kendi ifadeleriyle nesnel ve anlamı değiştirmeden yeniden açıklamıştır.\n• 2. Uygulama: Öğrenciler bir problemin çözümünde oluşabilecek durumları öngörerek nesnel kanıtlar kullanma ve akıl yürütmeyle çözüme ulaşma tutumu sergilemiştir.\n• 3. Uygulama: Öğrenciler beklenmedik yeni bir durum karşısında katı düşünmekten kaçınarak mevcut çözümlerini güncellemiş ve farklı çözüm yolları üretmiştir.\n\nBu üç uygulama sırasıyla aşağıdaki hangi kavramlarla eşleşmektedir?",
+      "siklar": {
+        "A": "Yorumlama (KB2.14) – Analitiklik (E3.6) – Esneklik (SDB3.2)",
+        "B": "Yansıtma (KB2.15) – Sistematiklik (E3.7) – Uyum (SDB3.1)",
+        "C": "Özetleme (KB2.3) – Şüphe Duyma (E3.9) – Kendini Düzenleme (SDB1.2)",
+        "D": "Yapılandırma (KB2.13) – Gerçeği Arama (E3.4) – Sorumlu Karar Verme (SDB3.3)",
+        "E": "Değerlendirme (KB2.17) – Eleştirel Bakma (E3.10) – Kendine Uyarlama (SDB1.3)"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Birinci uygulama bağlamı koruyarak nesnel biçimde yeniden ifade etmeyi tanımlayan KB2.14 Yorumlama Becerisine; ikinci uygulama olası durumları öngörerek nesnel kanıt ve akıl yürütmeyle çözüme ulaşma örüntüsünü ifade eden E3.6 Analitiklik Entelektüel Eğilimine; üçüncü uygulama ise yeni durumlarda katı düşünmekten kaçınarak mevcut çözümleri güncelleyip farklı çözümler üretmeyi tanımlayan SDB3.2 Esneklik Becerisine karşılık gelir. Yansıtma deneyim değerlendirmesine, Uyum ise benlik-çevre dengesine odaklandığı için ikinci seçenek yanlıştır.",
+      "ilgili_kavramlar": ["Yorumlama (KB2.14)", "Analitiklik (E3.6)", "Esneklik (SDB3.2)", "Ders Gözlemi"]
+    },
+    {
+      "id": "m3-t10-s09",
+      "kazanim": "Disiplinler arası okul projesinde yer alan çoklu beceri bileşenlerini doğru çerçevelerle sentezleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda yürütülen 'Okulumuzda Akıllı Yağmur Suyu Hasadı' disiplinler arası projesinde öğrenciler; (I) sensörlerden gelen yağış verilerini toplayıp istatistiksel olarak yorumlayarak veriye dayalı karar vermiş, (II) canlıların su depolama yapılarından esinlenerek özgün ve işlevsel bir depo maketi üretmiş, (III) proje bütçesini planlarken bilinçli harcama ve tasarruf ilkelerini uygulamış, (IV) proje grubunda ortak hedef için görev paylaşımı yapıp sosyal etkileşim çıktılarını eyleme dönüştürmüştür. Bu dört çalışma sırasıyla hangi alan/beceri setleriyle doğrudan ilişkilidir?",
+      "siklar": {
+        "A": "Fen Bilimleri – Sanat – Kültür Okuryazarlığı – SDB2.1 İletişim",
+        "B": "Matematik – Tasarım – Finansal Okuryazarlık – SDB2.2 İş Birliği",
+        "C": "Bilişim Teknolojileri – Fen Bilimleri – Veri Okuryazarlığı – SDB3.1 Uyum",
+        "D": "Sosyal Bilimler – Tasarım – Vatandaşlık Okuryazarlığı – SDB2.3 Sosyal Farkındalık",
+        "E": "Matematik – Bilişim Teknolojileri – Sürdürülebilirlik Okuryazarlığı – SDB1.2 Kendini Düzenleme"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Veri ile çalışma ve veriye dayalı karar verme Matematik Alan Becerisi (MAB), doğa ve canlılardan esinlenerek özgün ürün oluşturma Tasarım Alan Becerisi (TSRMAB), bilinçli harcama ve tasarruf ilkelerini uygulama OB3 Finansal Okuryazarlık, ortak hedef için görev paylaşımı yapıp sosyal etkileşim çıktılarını eyleme dönüştürme ise SDB2.2 İş Birliği Becerisidir. Diğer seçeneklerdeki Sanat, Kültür Okuryazarlığı veya SDB3.1 Uyum senaryodaki adımlarla doğrudan örtüşmemektedir.",
+      "ilgili_kavramlar": ["MAB", "TSRMAB", "OB3 Finansal Okuryazarlık", "SDB2.2 İş Birliği"]
+    },
+    {
+      "id": "m3-t10-s10",
+      "kazanim": "Okul yöneticisinin hazırladığı TYMM Beceriler Çerçevesi uygulama kılavuzundaki kuramsal hatayı tespit etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, sene başı öğretmenler kurulu için hazırladığı 'TYMM Beceriler Çerçevesi Uygulama Kılavuzu'na aşağıdaki beş ilkeyi eklemiştir. Bu ilkelerden hangisi Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne **aykırıdır**?",
+      "siklar": {
+        "A": "Temel ve bütünleşik kavramsal beceriler arasında katı bir aşamalılık aranmadan üst düzey düşünmeye altyapı oluşturulmalıdır.",
+        "B": "Fiziksel beceriler diğer beceri setlerinden bağımsız görülmemeli, öğrenme yaşantıları ve farklılaştırmaya nüfuz ettirilmelidir.",
+        "C": "Ünitelerde hangi eğilimlerin seçileceğine, öğrenme çıktılarındaki kavramsal ve alan becerileriyle kuramsal ilişkisine göre karar verilmelidir.",
+        "D": "Okuryazarlık süreçlerinin her etkinlikte mutlaka eylemsellik aşamasına ulaşması zorunlu tutulmalıdır.",
+        "E": "Sosyal-duygusal öğrenme becerileri tüm paydaşların rol modelliği ve dayanışmasıyla sarmal yapıda tüm derslerle harmanlanmalıdır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'in 37. sayfasında okuryazarlık becerilerinde sarmal sürecin farkındalıkla başlayıp eylemsellikle tamamlanmasının beklendiği, ancak bazı durumlarda eylemsellik aşamasına gelmeden işlevsellikte kalabileceği ve buradan daha ileri düzey, kapsamı daha geniş bir farkındalığa dönüşerek devam edebileceği açıkça belirtilir. Dolayısıyla her etkinlikte eylemselliğe ulaşılmasını zorunlu tutan ilke kaynak metne aykırıdır; diğer dört ilke ise metinle birebir uyumludur.",
+      "ilgili_kavramlar": ["Okuryazarlık Düzeyleri", "İşlevsellikten Farkındalığa Dönüşüm", "Okul Yönetimi Kılavuzu"]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-2",
+  "modul_adi": "Erdem-Değer-Eylem Çerçevesi",
+  "test_no": 9,
+  "test_adi": "Ek-12 Erdem-Değer-Eylem Göstergeleri ve Eyleme Dönüştürme Senaryoları",
+  "sorular": [
+    {
+      "id": "m2-t9-s01",
+      "kazanim": "Ek-12 tablolarındaki değer kodlama sistemini ve sıralama mantığını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ek-12 Erdem-Değer-Eylem Tabloları'nda D1'den D20'ye kadar numaralandırılan değerlerin sıralama düzeni ile tablo sütun yapısı hakkında aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Değerler önce çatı değerler sonra değer alanlarına göre sıralanmış; tabloda yalnızca değer adı ve tanımı verilmiştir.",
+        "B": "Değerler alfabetik sırayla (D1 Adalet'ten D20 Yardımseverlik'e) kodlanmış; erdem, değer, eylem ve yaklaşım/yöntem sütunları verilmiştir.",
+        "C": "Değerler okul öncesinden ortaöğretime doğru hiyerarşik zorluk sırasına göre dizilmiş ve her kademeye dört değer ayrılmıştır.",
+        "D": "Değerler yalnızca eylem göstergelerinden oluşmakta olup öğretim yaklaşım ve yöntemlerine Ek-12 tablolarında yer verilmemiştir.",
+        "E": "Değerler önem sırasına göre kodlanmış olup D1'den D10'a kadar olanlar zorunlu, D11'den D20'ye kadar olanlar ise isteğe bağlı olarak tutulmuştur."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ek-12 Erdem-Değer-Eylem Tabloları'nda 20 değer D1. Adalet ile başlayıp D20. Yardımseverlik ile bitecek biçimde alfabetik sırayla kodlanmıştır; her tablo Erdem, Değer, Eylem ve Yaklaşım/Yöntem sütunlarını içerir. Değerlerin hiyerarşik sırayla dizildiği veya bazılarının isteğe bağlı olduğu yargıları modelin birikimli ve sade yapısıyla çelişir.",
+      "ilgili_kavramlar": ["Ek-12 Tabloları", "D1-D20 Kodlaması", "Erdem-Değer-Eylem Sütunları", "Yaklaşım ve Yöntem"]
+    },
+    {
+      "id": "m2-t9-s02",
+      "kazanim": "Ek-12 tablolarında önerilen değer eğitimi yaklaşım ve yöntemlerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ek-12 Erdem-Değer-Eylem Tabloları'nın 'Yaklaşım/Yöntem' sütununda yer alan değer eğitimi yaklaşım ve yöntemleri arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Değer belirginleştirme (Açıklama)",
+        "B": "Ahlaki muhakeme/ikilem",
+        "C": "Değer analizi yaklaşımı",
+        "D": "Sıralayıcı eleme yaklaşımı",
+        "E": "Eylem öğrenme ve karakter eğitimi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ek-12 tablolarının Yaklaşım/Yöntem sütununda değer telkini, davranış değiştirme, gözlem yoluyla öğrenme, değer belirginleştirme (açıklama), değer analizi yaklaşımı, ahlaki muhakeme/ikilem, eylem öğrenme, karakter eğitimi, drama, örnek olay, proje tabanlı öğrenme gibi 19 yaklaşım ve yöntem listelenmiştir. Bireysel puanlama ve sıralayıcı eleme yaklaşımı tabloda yer almayan, modelin bütüncül yaklaşımıyla bağdaşmayan bir ifadedir.",
+      "ilgili_kavramlar": ["Değer Belirginleştirme", "Değer Analizi", "Ahlaki Muhakeme", "Eylem Öğrenme"]
+    },
+    {
+      "id": "m2-t9-s03",
+      "kazanim": "Ek-12'deki ayırt edici kavram ikililerini ilgili değerle eşleştirme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ek-12 Erdem-Değer-Eylem Tabloları'nda yer alan 'Hırs ve azim arasındaki farkı ayırt eder' (D3.1.1) ile 'Kibir ile öz güven ayrımını yapar' (D10.2.3) eylem göstergeleri sırasıyla hangi iki değere aittir?",
+      "siklar": {
+        "A": "Sabır — Saygı",
+        "B": "Çalışkanlık — Mütevazılık",
+        "C": "Özgürlük — Dürüstlük",
+        "D": "Çalışkanlık — Sorumluluk ve Öz Denetim",
+        "E": "Adalet — Mütevazılık ve Kendini Tanıma"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ek-12'de 'Hırs ve azim arasındaki farkı ayırt eder' göstergesi D3.1.1 koduyla Çalışkanlık (Azimli olmak) altında, 'Kibir ile öz güven ayrımını yapar' göstergesi ise D10.2.3 koduyla Mütevazılık (Gösteriş ve övünmekten kaçınmak) altında yer alır. Sabır daha çok metanet, sebat ve duygu kontrolüyle ilgilidir.",
+      "ilgili_kavramlar": ["Hırs ve Azim", "Kibir ile Öz Güven", "D3 Çalışkanlık", "D10 Mütevazılık"]
+    },
+    {
+      "id": "m2-t9-s04",
+      "kazanim": "Ek-12'deki şiddete karşı çıkma ve altın kural göstergelerini doğru değerle eşleştirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ek-12'deki 'D5.1. İnsana ve topluma değer vermek' (Duyarlılık) alt boyutunda yer alan eylem göstergeleri arasında aşağıdakilerden hangileri bulunmaktadır?\n\nI. Şiddetin her türüne karşı çıkar ve şiddetin önlenmesinde sorumluluk alır.\nII. Kendisine yapılmasını istemediği davranışları başkalarına yapmaz.\nIII. Yaşlıların ve özel gereksinimli kişilerin toplumsal hayata etkin katılımını destekler.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ek-12'de D5.1. İnsana ve topluma değer vermek alt boyutu; yaşlıların ve özel gereksinimli kişilerin toplumsal hayata etkin katılımını destekleme (D5.1.4), şiddetin önlenmesinde sorumluluk alma (D5.1.6), şiddetin her türüne karşı çıkma (D5.1.7) ve kendisine yapılmasını istemediği davranışları başkalarına yapmama (D5.1.8) göstergelerinin tümünü kapsar. Bu göstergeler sıklıkla yalnızca Adalet veya Merhamet altında sanılsa da doğrudan Duyarlılık altındadır.",
+      "ilgili_kavramlar": ["D5.1 İnsana ve Topluma Değer Vermek", "Şiddetin Önlenmesi", "D5 Duyarlılık"]
+    },
+    {
+      "id": "m2-t9-s05",
+      "kazanim": "Ek-12'deki 'sürdürülebilirlik' ve 'temiz enerji' göstergelerinin geçtiği değerleri ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ek-12 Erdem-Değer-Eylem Tabloları'ndaki göstergeler incelendiğinde aşağıdaki değer — eylem göstergesi eşleştirmelerinden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "D5. Duyarlılık — Tüketim tercihlerini sürdürülebilirliğe katkıda bulunacak şekilde yapar.",
+        "B": "D18. Temizlik — Temiz enerji kaynaklarının çevre ve toplum sağlığı için önemini bilir.",
+        "C": "D19. Vatanseverlik — Ülke kaynaklarını sürdürülebilir bir şekilde kullanmanın gerekliliğini fark eder.",
+        "D": "D7. Estetik — Çevresel sürdürülebilirlik için kimyasal atık yönetim planı hazırlar.",
+        "E": "D17. Tasarruf — Aynı nitelikteki ürünler arasından yerli ve sürdürülebilirliğe katkısı olanı tercih eder."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ek-12'de atık yönetimi göstergeleri D5.2.3 (Duyarlılık) ve D18.3.4-D18.3.7 (Temizlik) değerleri altında yer alır; D7. Estetik değerinde kimyasal atık yönetim planı hazırlama biçiminde bir gösterge bulunmaz. Duyarlılık (D5.2.4), Temizlik (D18.3.5), Vatanseverlik (D19.4.1) ve Tasarruf (D17.1.4) eşleştirmeleri ise Ek-12 ile birebir örtüşmektedir.",
+      "ilgili_kavramlar": ["Sürdürülebilirlik", "Atık Yönetimi", "D5 Duyarlılık", "D18 Temizlik", "D7 Estetik"]
+    },
+    {
+      "id": "m2-t9-s06",
+      "kazanim": "Ek-12'deki hukuki ve yasal farkındalık göstergelerini ilgili değerlerle analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ek-12 Erdem-Değer-Eylem Tabloları'nda öğrencilerin yasal hak, sorumluluk ve başvuru mercilerini tanımasına yönelik aşağıdaki eşleştirmelerden hangileri doğrudur?\n\nI. Özel hayatın korunmasını güvence altına alan yasaları araştırmak ve dijital mahremiyet ihlalinin yasal sorumluluğunu bilmek — D8. Mahremiyet\nII. Tüketici haklarını araştırmak ve satın aldığı ürünle ilgili sorun yaşadığında başvurabileceği mercileri bilmek — D17. Tasarruf\nIII. Hakkını aramanın meşru yollarını bilmek ve insan davranışlarını hukuki-ahlaki açıdan değerlendirmek — D1. Adalet",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ek-12'de özel hayat yasaları ve dijital mahremiyetin yasal sorumluluğu D8.1.2 ve D8.2.5 (Mahremiyet); tüketici hakları ve başvuru mercileri D17.1.1 ve D17.1.5 (Tasarruf); hakkını aramanın meşru yolları ve davranışları hukuki-ahlaki açıdan değerlendirme ise D1.1.2 ve D1.3.3 (Adalet) göstergeleri olarak açıkça yer alır.",
+      "ilgili_kavramlar": ["Tüketici Hakları", "Dijital Mahremiyet Sorumluluğu", "Meşru Hak Arama", "Ek-12 Göstergeleri"]
+    },
+    {
+      "id": "m2-t9-s07",
+      "kazanim": "Ek-12'deki 'öz bakım' ve 'inanç gerekleri' gibi çapraz göstergeleri doğru değerlerle ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ek-12'de yer alan 'Sahip olduğu inancın gereklerini yerine getirir' (D16.3.6) ile 'Her insanın kendi inancına uygun yaşama hakkı olduğunu kabul eder' (D14.3.5) eylem göstergeleri sırasıyla hangi iki çatı değerin altındadır?",
+      "siklar": {
+        "A": "Adalet — Sorumluluk",
+        "B": "Saygı — Adalet",
+        "C": "Sorumluluk — Saygı",
+        "D": "Adalet — Saygı ve Nezaket",
+        "E": "Sorumluluk — Adalet ve Hakkaniyet"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ek-12'de 'Sahip olduğu inancın gereklerini yerine getirir' göstergesi D16.3.6 koduyla Sorumluluk (Görev bilincine sahip olmak) altında; 'Her insanın kendi inancına uygun yaşama hakkı olduğunu kabul eder' göstergesi ise D14.3.5 koduyla Saygı (Çevresine, millî ve manevi değerlerine saygı duymak) altında yer alır. Din ve vicdan hürriyetinin temel bir hak olduğunu kabul etme ise D1.1.1 koduyla Adalet değerindedir.",
+      "ilgili_kavramlar": ["D16 Sorumluluk", "D14 Saygı", "D1 Adalet", "Din ve Vicdan Hürriyeti"]
+    },
+    {
+      "id": "m2-t9-s08",
+      "kazanim": "Ahlaki muhakeme/ikilem yaklaşımını Ek-12 göstergesiyle birleştirerek sınıf içi uygulama tasarlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul öğretmeni, 'Ahlaki muhakeme/ikilem' ve 'Örnek olay' yöntemlerini kullanarak sınıfa şu durumu sunmuştur: 'Sınıf arkadaşının haksız yere suçlandığını biliyorsun; ancak gerçeği söylersen en yakın arkadaşın disiplin cezası alacak.' Öğretmen, öğrencilerin kişisel çıkar ve yakınlık gözetmeksizin tarafsız karar vermesini, ikilem durumunda iyi niyetli ve doğru sözlü davranmasını ve haksızlık karşısında haklıyı savunmasını tartışmaya açmıştır. Bu derste eyleme dönüştürülmesi hedeflenen temel değer ikilisi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "D1. Adalet ve D6. Dürüstlük",
+        "B": "D12. Sabır ve D10. Mütevazılık",
+        "C": "D17. Tasarruf ve D3. Çalışkanlık",
+        "D": "D7. Estetik ve D18. Temizlik",
+        "E": "D2. Aile Bütünlüğü ve D13. Sağlıklı Yaşam"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "İnsan ilişkilerinde yakınlık ve menfaat gözetmeksizin tarafsız davranmak (D1.2.4) ve haksızlıkların düzeltilmesi konusunda kararlı olmak (D1.2.3) D1. Adalet değerinin; karşılaştığı ikilem durumlarında iyi niyetli ve doğru sözlü davranmak (D6.1.5) ile kişisel çıkar gözetmeksizin doğruları söylemek (D6.1.6) ise D6. Dürüstlük değerinin doğrudan eylem göstergeleridir. Diğer seçeneklerdeki değerler bu ahlaki ikilemle doğrudan ilişkili değildir.",
+      "ilgili_kavramlar": ["Ahlaki Muhakeme", "Örnek Olay", "D1 Adalet", "D6 Dürüstlük"]
+    },
+    {
+      "id": "m2-t9-s09",
+      "kazanim": "Ek-12'deki zorbalıkla baş etme ve yardım isteme göstergelerini okul rehberlik senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede siber zorbalığa uğrayan bir öğrenci, yaşadığı durumu arkadaşlarıyla alay konusu olmaktan çekindiği için uzun süre gizlemiştir. Durumu fark eden okul rehberlik servisi, sınıflarda drama ve rol oynama yöntemleriyle öğrencilerin siber zorbalık içeren davranışlardan kaçınmalarını, başkalarının görüntülerini izinsiz paylaşmamalarını, zorbalığa maruz kaldıklarında yardım istemelerini ve bu durumla baş etme yollarını öğrenmelerini sağlayan bir çalışma yürütmüştür. Bu çalışmadaki göstergeler Ek-12'de hangi değer ve alt boyutu altında yer alır?",
+      "siklar": {
+        "A": "D4. Dostluk — Arkadaşlarına destek olmak",
+        "B": "D5. Duyarlılık — İnsana ve topluma değer vermek",
+        "C": "D8. Mahremiyet — Sosyal ilişkilerde kişisel alanları korumak",
+        "D": "D11. Özgürlük — Cesaretli ve girişimci olmak ve kararlı davranmak",
+        "E": "D14. Saygı — Kendisine saygı duymak ve öz saygı geliştirmek"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ek-12'de başkalarının görüntülerini izinsiz paylaşmama (D8.4.4), siber zorbalık içeren davranışlardan kaçınma (D8.4.5), zorbalığa maruz kaldığında yardım isteme (D8.4.6) ve zorbalığa uğradığında bu durumla baş etmenin yollarını bilme (D8.4.7) göstergelerinin tamamı doğrudan D8. Mahremiyet değerinin 'Sosyal ilişkilerde kişisel alanları korumak' alt boyutunda yer alır. Şiddete karşı çıkma D5.1'de olsa da siber zorbalık ve zorbalıkla baş etme maddeleri D8.4 kapsamındadır.",
+      "ilgili_kavramlar": ["D8.4 Sosyal İlişkilerde Kişisel Alanları Korumak", "Siber Zorbalık", "Zorbalıkla Baş Etme", "Drama"]
+    },
+    {
+      "id": "m2-t9-s10",
+      "kazanim": "Eylem öğrenme ve proje tabanlı öğrenme yöntemleriyle D20 Yardımseverlik ve D9 Merhamet göstergelerini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulun doğa ve hayvanları koruma kulübü, kış aylarında sokak hayvanları için okul atölyesinde geri dönüştürülmüş ahşaptan barınak yapıp besleme noktaları kurmuş; öğrenciler aynı zamanda doğal yaşamı koruma etkinliklerine gönüllü katılarak canlıların yaşam haklarını savunmuş ve insanlara olduğu gibi diğer canlılara yardım etmekten mutluluk duyduklarını paylaşmıştır. Proje tabanlı öğrenme ve eylem öğrenme ile yürütülen bu etkinlik Ek-12'deki hangi değerin 'İnsanı ve doğayı sevmek' alt boyutunu doğrudan görünür kılar?",
+      "siklar": {
+        "A": "D15. Sevgi",
+        "B": "D9. Merhamet",
+        "C": "D18. Temizlik",
+        "D": "D17. Tasarruf",
+        "E": "D19. Vatanseverlik ve Doğa Koruma"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ek-12'de 'İnsanı ve doğayı sevmek' (D9.3) alt boyutu D9. Merhamet değerine aittir; doğayı koruma (D9.3.1), doğadaki tüm canlıların yaşam haklarını savunma (D9.3.2), hayvanlara karşı duyarlı olma (D9.3.3), insan ve diğer canlılara yardım etmekten mutluluk duyma (D9.3.4) ve doğal yaşamı korumaya yönelik etkinliklere gönüllü katılma (D9.3.5) bu başlık altındadır. 'Sevmek' sözcüğü D15. Sevgi değerini çağrıştırsa da bu alt boyut Merhamet'e aittir ve Merhamet'in Fiziksel Çevre alanında bulunmasının da temel gerekçesidir.",
+      "ilgili_kavramlar": ["D9.3 İnsanı ve Doğayı Sevmek", "D9 Merhamet", "Eylem Öğrenme", "Proje Tabanlı Öğrenme"]
+    }
+  ]
+}

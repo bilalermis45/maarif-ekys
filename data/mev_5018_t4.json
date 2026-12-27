@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5018",
+  "modul_adi": "5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+  "test_no": 4,
+  "test_adi": "5018 Sayılı Kanun — Amaç, Kapsam, Kamu İdareleri Cetvelleri ve Malî Saydamlık (m.1–8)",
+  "sorular": [
+    {
+      "id": "mev-5018-t4-s01",
+      "kazanim": "5018 sayılı Kanun'a ekli II sayılı cetvelde yer alan özel bütçeli idareleri diğer cetvellerden ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na ekli cetvellere göre aşağıdakilerden hangisi (II) sayılı cetvelde yer alan özel bütçeli kamu idarelerinden biri **değildir**?",
+      "siklar": {
+        "A": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu",
+        "B": "Karayolları Genel Müdürlüğü ile Orman Genel Müdürlüğü",
+        "C": "Devlet Su İşleri Genel Müdürlüğü ve Vakıflar Genel Müdürlüğü",
+        "D": "Afet ve Acil Durum Yönetimi Başkanlığı",
+        "E": "Yükseköğretim Kurulu ve devlet üniversiteleri"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'a ekli (I) sayılı cetvel genel bütçe kapsamındaki kamu idarelerini, (II) sayılı cetvel ise özel bütçeli idareleri gösterir. Afet ve Acil Durum Yönetimi Başkanlığı (AFAD) (I) sayılı cetvelde yer alan genel bütçeli bir kamu idaresidir. En güçlü çeldirici olan B ve C şıklarındaki Karayolları, Orman, DSİ ve Vakıflar genel müdürlükleri ile A şıkkındaki TÜBİTAK ve E şıkkındaki YÖK ile devlet üniversiteleri (II) sayılı cetveldeki özel bütçeli idarelerdendir.",
+      "ilgili_kavramlar": [
+        "I Sayılı Cetvel",
+        "II Sayılı Cetvel",
+        "Özel Bütçeli İdareler",
+        "AFAD"
+      ]
+    },
+    {
+      "id": "mev-5018-t4-s02",
+      "kazanim": "5018 sayılı Kanun'a ekli III sayılı cetveldeki düzenleyici ve denetleyici kurumları tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre aşağıdakilerden hangisi (III) sayılı cetvelde yer alan düzenleyici ve denetleyici kurumlardan biridir?",
+      "siklar": {
+        "A": "Türk Standartları Enstitüsü ve Türk Patent Kurumu",
+        "B": "Kamu İhale Kurumu",
+        "C": "Küçük ve Orta Ölçekli İşletmeleri Geliştirme Başkanlığı",
+        "D": "Türkiye İstatistik Kurumu ve Türkiye Uzay Ajansı",
+        "E": "Kamu Denetçiliği Kurumu ile Helal Akreditasyon Kurumu"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'a ekli (III) sayılı cetvelde RTÜK, BTK, SPK, BDDK, EPDK, Kamu İhale Kurumu, Rekabet Kurumu, KGK, KVKK, Nükleer Düzenleme Kurumu ve SEDDK olmak üzere düzenleyici ve denetleyici kurumlar yer alır. En güçlü çeldirici olan E şıkkındaki Kamu Denetçiliği Kurumu ile A, C ve D şıklarındaki TSE, KOSGEB ve TÜİK (III) sayılı cetvelde değil, (II) sayılı cetvelde yer alan özel bütçeli idarelerdir.",
+      "ilgili_kavramlar": [
+        "III Sayılı Cetvel",
+        "Düzenleyici ve Denetleyici Kurumlar",
+        "Kamu İhale Kurumu",
+        "Özel Bütçeli İdareler"
+      ]
+    },
+    {
+      "id": "mev-5018-t4-s03",
+      "kazanim": "5018 sayılı Kanun'da Hazine birliği ilkesinin kapsam ve gereğini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 6'ncı maddesinde düzenlenen Hazine birliği ilkesine göre, merkezî yönetim kapsamındaki kamu idarelerinin gelir, gider, tahsilat, ödeme, nakit planlaması ve borç yönetimi Hazine birliğini sağlayacak şekilde yürütülür. Bu ilke gereğince genel bütçe kapsamındaki kamu idarelerinin tüm gelirleri nereye girer ve giderleri nereden ödenir?",
+      "siklar": {
+        "A": "İlgili bakanlığın kendi strateji geliştirme hesabı üzerinden yürütülür",
+        "B": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığının özel fonunda toplanır",
+        "C": "Hazine veznelerine girer ve giderleri bu veznelerden ödenir",
+        "D": "Sayıştay Başkanlığının denetimindeki merkezî emanet hesabından ödenir",
+        "E": "Türkiye Cumhuriyet Merkez Bankasının ayrı kurum hesaplarından karşılanır"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'un 6'ncı maddesine göre merkezî yönetim kapsamındaki kamu idarelerinin gelir, gider, tahsilat, ödeme, nakit planlaması ve borç yönetimi Hazine birliğini sağlayacak şekilde yürütülür; genel bütçe kapsamındaki idarelerin tüm gelirleri Hazine veznelerine girer ve giderleri bu veznelerden ödenir. En güçlü çeldirici olan E şıkkı kurumların ayrı banka hesapları tutmasını öngördüğü için Hazine birliği ilkesiyle bağdaşmaz.",
+      "ilgili_kavramlar": [
+        "Hazine Birliği",
+        "Genel Bütçe",
+        "Hazine Vezneleri",
+        "Nakit Planlaması"
+      ]
+    },
+    {
+      "id": "mev-5018-t4-s04",
+      "kazanim": "5018 sayılı Kanun'un 1 ve 2'nci maddelerindeki amaç ve kapsam hükümlerini öncüllü yapıda çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun amaç ve kapsam hükümlerine göre:\nI. Kanun, kamu kaynaklarının etkili, ekonomik ve verimli elde edilmesini ve kullanılmasını, hesap verebilirliği ve malî saydamlığı sağlamayı amaçlar.\nII. Avrupa Birliği fonları ile yurt içi ve yurt dışından kamu idarelerine sağlanan kaynakların kullanımı ve kontrolü, uluslararası anlaşmaların hükümleri saklı kalmak kaydıyla bu Kanuna tabidir.\nIII. Düzenleyici ve denetleyici kurumlar Kanun'un yalnızca muhasebe ve dış denetim hükümlerine tabi olup bütçe ilkelerinin dışında bırakılmıştır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'un 1'inci maddesinde Kanun'un amacı kamu kaynaklarının etkili, ekonomik ve verimli elde edilmesi ve kullanılması ile hesap verebilirlik ve malî saydamlığın sağlanması olarak belirtilmiştir. 2'nci maddeye göre AB fonları ile yurt içi ve yurt dışından sağlanan kaynaklar da uluslararası anlaşma hükümleri saklı kalmak kaydıyla bu Kanun'a tabidir. III. öncül yanlıştır; çünkü düzenleyici ve denetleyici kurumlar merkezî yönetim kapsamında olup 5018'in ilgili birçok maddesine (bütçe ilkeleri, malî saydamlık, hesap verme vb.) tabidir.",
+      "ilgili_kavramlar": [
+        "Kanunun Amacı",
+        "Kanunun Kapsamı",
+        "Avrupa Birliği Fonları",
+        "Düzenleyici ve Denetleyici Kurumlar"
+      ]
+    },
+    {
+      "id": "mev-5018-t4-s05",
+      "kazanim": "5018 sayılı Kanun'un 5'inci maddesinde yer alan kamu maliyesinin temel ilkelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 5'inci maddesinde düzenlenen kamu maliyesinin temel ilkeleriyle ilgili olarak:\nI. Kamu malî yönetimi, Türkiye Büyük Millet Meclisinin bütçe hakkına uygun şekilde yürütülür.\nII. Kamu idarelerinin mal ve hizmet üretimi ile ihtiyaçlarının karşılanmasında, maliyet-fayda veya maliyet-etkinlik analizlerinin yapılması esastır.\nIII. Maliye politikası, makroekonomik ve sosyal hedeflerle uyumlu biçimde oluşturulur ve yürütülür.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'un 5'inci maddesinde kamu maliyesinin temel ilkeleri sıralanmıştır. Buna göre kamu malî yönetimi TBMM'nin bütçe hakkına uygun şekilde yürütülür, malî disiplini sağlar, maliye politikası makroekonomik ve sosyal hedeflerle uyumlu yürütülür ve kamu idarelerinin mal-hizmet üretiminde ekonomik veya sosyal verimlilik ilkelerine uygun olarak maliyet-fayda veya maliyet-etkinlik analizlerinin yapılması esastır. Bu nedenle üç öncülün tamamı doğrudur.",
+      "ilgili_kavramlar": [
+        "Kamu Maliyesinin Temel İlkeleri",
+        "TBMM Bütçe Hakkı",
+        "Maliyet-Fayda Analizi",
+        "Malî Disiplin"
+      ]
+    },
+    {
+      "id": "mev-5018-t4-s06",
+      "kazanim": "5018 sayılı Kanun'un 7'nci maddesindeki malî saydamlık ilkelerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nda düzenlenen malî saydamlık ilkesine göre:\nI. Görev, yetki ve sorumlulukların açık olarak tanımlanması zorunludur.\nII. Hükümet politikaları, kalkınma planları, yıllık programlar, stratejik planlar ile bütçelerin hazırlanması ve uygulama sonuçlarının kamuoyuna açık ve ulaşılabilir olması gerekir.\nIII. Kamu idarelerince sağlanan teşvik ve desteklemelerin bir yılı geçmemek üzere belirli dönemler itibarıyla kamuoyuna duyurulması zorunludur.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'un 7'nci maddesi uyarınca her türlü kamu kaynağının elde edilmesi ve kullanılmasında denetimin sağlanması amacıyla kamuoyunun zamanında bilgilendirilmesi esastır. Bu kapsamda görev, yetki ve sorumlulukların açıkça tanımlanması, plan-program-bütçe ve raporların kamuoyuna açık ve ulaşılabilir olması ile kamu idarelerince sağlanan teşvik ve desteklemelerin bir yılı geçmemek üzere belirli dönemler itibarıyla kamuoyuna duyurulması zorunludur. En güçlü çeldirici olan B şıkkı teşvik ve desteklerin ilan zorunluluğunu gözden kaçırmaktadır.",
+      "ilgili_kavramlar": [
+        "Malî Saydamlık",
+        "Kamuoyunu Bilgilendirme",
+        "Teşvik ve Destekler",
+        "Erişilebilirlik"
+      ]
+    },
+    {
+      "id": "mev-5018-t4-s07",
+      "kazanim": "5018 sayılı Kanun'un 3'üncü maddesindeki temel malî kavramları (kamu kaynağı, bütçe, harcama birimi) çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 3'üncü maddesindeki tanımlara göre:\nI. Harcama birimi, kamu idaresi bütçesinde ödenek tahsis edilen ve harcama yetkisi bulunan birimi ifade eder.\nII. Kamu kaynakları; borçlanma suretiyle elde edilen imkânlar dâhil kamuya ait gelirler, taşınır ve taşınmazlar, hesaplarda bulunan para, alacak ve haklar ile her türlü değerlerdir.\nIII. Malî kontrol, yalnızca yıl sonunda Sayıştay tarafından yürütülen dış denetim faaliyetlerini kapsar.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'un 3'üncü maddesine göre harcama birimi, kamu idaresi bütçesinde ödenek tahsis edilen ve harcama yetkisi bulunan birimi; kamu kaynakları ise borçlanma yoluyla elde edilen imkânlar dâhil kamuya ait gelirler, taşınır-taşınmazlar, para, alacak, hak ve her türlü değerleri ifade eder. III. öncül yanlıştır; çünkü malî kontrol yalnızca yıl sonu dış denetimi değil, kamu kaynaklarının belirlenmiş amaçlar doğrultusunda ve mevzuata uygun kullanılmasını sağlamak üzere oluşturulan kontrol sistemini ifade eder.",
+      "ilgili_kavramlar": [
+        "Harcama Birimi",
+        "Kamu Kaynakları",
+        "Malî Kontrol",
+        "5018 Tanımlar"
+      ]
+    },
+    {
+      "id": "mev-5018-t4-s08",
+      "kazanim": "Genel yönetim kapsamındaki kamu idarelerinin cetvel sınıflandırmasını vaka senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğünde düzenlenen mevzuat seminerinde, dört farklı kurumun 5018 sayılı Kanun'daki bütçe sınıflandırması örneklenmiştir: (1) Millî Eğitim Bakanlığı, (2) Yükseköğretim Kurulu, (3) Bankacılık Düzenleme ve Denetleme Kurumu ve (4) Türkiye İş Kurumu Genel Müdürlüğü. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na ekli cetvellere göre bu dört kurumun sırasıyla yer aldığı cetveller aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "I sayılı – II sayılı – III sayılı – IV sayılı cetvel",
+        "B": "I sayılı – I sayılı – III sayılı – II sayılı cetvel",
+        "C": "I sayılı – II sayılı – II sayılı – IV sayılı cetvel",
+        "D": "II sayılı – I sayılı – III sayılı – IV sayılı cetvel",
+        "E": "I sayılı – III sayılı – II sayılı – IV sayılı cetvel"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'a ekli cetvellere göre Millî Eğitim Bakanlığı (I) sayılı cetvelde (genel bütçe kapsamındaki kamu idareleri), Yükseköğretim Kurulu (II) sayılı cetvelde (özel bütçeli idareler), Bankacılık Düzenleme ve Denetleme Kurumu (III) sayılı cetvelde (düzenleyici ve denetleyici kurumlar) ve Türkiye İş Kurumu Genel Müdürlüğü (IV) sayılı cetvelde (sosyal güvenlik kurumları) yer alır. En güçlü çeldirici olan B şıkkı YÖK'ü genel bütçeli, İŞKUR'u ise özel bütçeli göstererek cetvel sırasını karıştırmaktadır.",
+      "ilgili_kavramlar": [
+        "I-IV Sayılı Cetveller",
+        "Millî Eğitim Bakanlığı",
+        "YÖK",
+        "BDDK ve İŞKUR"
+      ]
+    },
+    {
+      "id": "mev-5018-t4-s09",
+      "kazanim": "Hesap verme sorumluluğu ilkesini kamu kaynağının kötüye kullanımına karşı önlem alma bağlamında uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulda bakım-onarım ödeneğinin kullanımında görevli olan yönetici, yalnızca harcamanın belgelerinin muhasebeleştirilmesinden sorumlu olduğunu, kaynağın kötüye kullanılmaması için önlem almanın ve etkili-verimli kullanılıp kullanılmadığını gözetmenin kendi sorumluluğunda olmadığını ileri sürmüştür. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 8'inci maddesindeki hesap verme sorumluluğu ilkesine göre bu savunma nasıl değerlendirilir?",
+      "siklar": {
+        "A": "Doğrudur; hesap verme sorumluluğu yalnızca muhasebe yetkilileri ile iç denetçileri kapsar.",
+        "B": "Kısmen doğrudur; okul yöneticileri yalnızca harcama belgelerinin saklanmasından sorumludur.",
+        "C": "Doğrudur; kamu kaynağının kötüye kullanılmaması için önlem almak yalnızca üst yöneticinin görevidir.",
+        "D": "Yanlıştır; görevli olanlar verimlilik, hukuka uygunluk ve önlem almadan sorumludur.",
+        "E": "Kısmen doğrudur; etkili ve ekonomik kullanım yalnızca yatırım projeleri için aranır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'un 8'inci maddesine göre her türlü kamu kaynağının elde edilmesi ve kullanılmasında görevli ve yetkili olanlar, kaynakların etkili, ekonomik, verimli ve hukuka uygun olarak elde edilmesinden, kullanılmasından, muhasebeleştirilmesinden, raporlanmasından ve kötüye kullanılmaması için gerekli önlemlerin alınmasından sorumludur ve yetkili kılınmış mercilere hesap vermek zorundadır. En güçlü çeldirici olan C şıkkı önlem alma sorumluluğunu yalnızca üst yöneticiye indirgediği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Hesap Verme Sorumluluğu",
+        "Etkili Ekonomik Verimli Kullanım",
+        "Kötüye Kullanımı Önleme",
+        "Kamu Kaynağı"
+      ]
+    },
+    {
+      "id": "mev-5018-t4-s10",
+      "kazanim": "5018 sayılı Kanun'un kapsam sınırlarını kamu iktisadi teşebbüsleri ve mahallî idareler üzerinden vaka senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde kamu kaynaklarını kullanan üç ayrı kuruluşun malî yönetimi incelenmektedir: (1) İl Özel İdaresi, (2) Devlet Demiryolları gibi bir Kamu İktisadi Teşebbüsü ve (3) Belediyelerin kurduğu bir mahallî idare birliği. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 2'nci maddesine göre bu kuruluşlardan hangileri Kanun'un kapsamına girer?",
+      "siklar": {
+        "A": "Yalnızca İl Özel İdaresi bu Kanun kapsamına girer; diğer iki kuruluş kapsam dışındadır.",
+        "B": "Üç kuruluş da genel yönetim kapsamında sayıldığı için Kanun hükümlerine tam tabidir.",
+        "C": "Yalnızca Kamu İktisadi Teşebbüsü ile İl Özel İdaresi Kanun kapsamı içinde değerlendirilir.",
+        "D": "Yalnızca mahallî idare birliği ile Kamu İktisadi Teşebbüsü bu Kanun'a tabi tutulmuştur.",
+        "E": "İl Özel İdaresi ile mahallî idare birliği kapsama girer; Kamu İktisadi Teşebbüsü girmez."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'un 2'nci ve 3'üncü maddelerine göre Kanun, genel yönetim kapsamındaki kamu idarelerini (merkezî yönetim kapsamındaki kamu idareleri, sosyal güvenlik kurumları ve mahallî idareler) kapsar. Mahallî idareler; yetkileri belirli bir coğrafi alan ve hizmetlerle sınırlı olarak kamusal faaliyet gösteren belediye, il özel idaresi ile bunlara bağlı veya bunların kurdukları birlik ve idarelerdir. Kamu İktisadi Teşebbüsleri (KİT) ise kapsam dışındadır. En güçlü çeldirici olan A şıkkı mahallî idare birliklerini kapsam dışı bıraktığı için hatalıdır.",
+      "ilgili_kavramlar": [
+        "Genel Yönetim Kapsamı",
+        "Mahallî İdare Birliği",
+        "İl Özel İdaresi",
+        "Kamu İktisadi Teşebbüsü"
+      ]
+    }
+  ]
+}

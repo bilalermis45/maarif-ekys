@@ -1,0 +1,326 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-cbk1",
+  "modul_adi": "1 Sayılı Cumhurbaşkanlığı Kararnamesi (MEB)",
+  "test_no": 38,
+  "test_adi": "1 Sayılı CBK (MEB) — Derinlik Testi 1 (Görevler, Hizmet Birimleri, Talim ve Terbiye Kurulu)",
+  "sorular": [
+    {
+      "id": "mev-cbk1-t1-s01",
+      "kazanim": "1 Sayılı CBK'de MEB'in mevcut ve mülga hizmet birimlerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Aşağıdaki birimlerden hangisi, 1 Sayılı Cumhurbaşkanlığı Kararnamesi'nin Millî Eğitim Bakanlığı hükümlerine göre yürürlükten kaldırılmış (mülga) hizmet birimleri arasında **yer almaz**?",
+      "siklar": {
+        "A": "Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü",
+        "B": "Bilgi İşlem Dairesi Başkanlığı hizmet birimi",
+        "C": "Bilgi İşlem Genel Müdürlüğü hizmet birimi",
+        "D": "İnşaat ve Emlak Dairesi Başkanlığı birimi",
+        "E": "Yurt Dışı Eğitim Genel Müdürlüğü"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1 Sayılı CBK'nin güncel Millî Eğitim Bakanlığı hizmet birimleri listesinde Bilgi İşlem Genel Müdürlüğü aktif hizmet birimi olarak yer almaktadır. Buna karşılık Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü, Bilgi İşlem Dairesi Başkanlığı ve İnşaat ve Emlak Dairesi Başkanlığı mülga hâle getirilmiştir. En güçlü çeldirici olan B şıkkı, Genel Müdürlük ile Daire Başkanlığı unvanlarının karıştırılmasını hedeflemektedir.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "Hizmet Birimleri",
+        "Bilgi İşlem Genel Müdürlüğü"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t1-s02",
+      "kazanim": "Özel Kalem Müdürlüğünün 1 Sayılı CBK'deki görevlerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Millî Eğitim Bakanı'nın çalışma programını, resmî ve özel yazışmalarını, protokol ve tören işlerini düzenleyip yürütmekle görevli birim aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Basın ve Halkla İlişkiler Müşavirliği birimi",
+        "B": "Strateji Geliştirme Başkanlığı birimi",
+        "C": "Hukuk Hizmetleri Genel Müdürlüğü birimi",
+        "D": "Destek Hizmetleri Genel Müdürlüğü birimi",
+        "E": "Özel Kalem Müdürlüğü hizmet birimi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1 Sayılı CBK'ye göre Özel Kalem Müdürlüğünün görevleri; Bakanın çalışma programını düzenlemek, Bakanın resmî ve özel yazışmalarını, protokol ve tören işlerini düzenlemek ve yürütmektir. En güçlü çeldirici olan Basın ve Halkla İlişkiler Müşavirliği ise basın faaliyetlerini planlamak ve 4982 sayılı Bilgi Edinme Hakkı Kanunu başvurularını sonuçlandırmakla görevlidir.",
+      "ilgili_kavramlar": [
+        "Özel Kalem Müdürlüğü",
+        "Protokol ve Tören",
+        "Hizmet Birimleri"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t1-s03",
+      "kazanim": "Öğretmenlerin aylık karşılığı okutacağı derslerin düzenlenme biçimini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre öğretmenlerin alanlarına göre aylık karşılığı okutacağı dersler aşağıdakilerden hangisi ile belirlenir?",
+      "siklar": {
+        "A": "Türkiye Büyük Millet Meclisi genel kurul kararıyla",
+        "B": "Bakanlık tarafından yürürlüğe konulan yönetmelikle",
+        "C": "Cumhurbaşkanlığı Strateji ve Bütçe genelgesiyle",
+        "D": "Talim ve Terbiye Kurulunun bağlayıcı tüzüğüyle",
+        "E": "İl millî eğitim müdürlüklerinin ortak yönergesiyle"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1 Sayılı CBK'nin açık hükmüne göre öğretmenlerin alanlarına göre aylık karşılığı okutacağı dersler Millî Eğitim Bakanlığı tarafından yürürlüğe konulan yönetmelikle belirlenir. En güçlü çeldirici olan D şıkkında geçen Talim ve Terbiye Kurulu ise eğitim-öğretim programlarını, ders kitaplarını ve yurt dışı diploma denklik ilkelerini inceleyip Bakana sunar; tüzük çıkarma yetkisi yoktur.",
+      "ilgili_kavramlar": [
+        "Aylık Karşılığı Ders",
+        "Bakanlık Yönetmeliği",
+        "1 Sayılı CBK"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t1-s04",
+      "kazanim": "Talim ve Terbiye Kurulu Başkanlığının çalışma esaslarını düzenleyen mercii bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Talim ve Terbiye Kurulu Başkanlığının oluşumu, çalışma usul ve esasları ile diğer hususlar 1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre aşağıdakilerden hangisiyle düzenlenir?",
+      "siklar": {
+        "A": "Yükseköğretim Kurulu tarafından yayımlanan tebliğle",
+        "B": "Millî Eğitim Şûrasının alacağı tavsiye kararıyla",
+        "C": "Millî Eğitim Bakanının çıkardığı iç genelgeyle",
+        "D": "Cumhurbaşkanı tarafından çıkarılan yönetmelikle",
+        "E": "Teftiş Kurulu Başkanlığının düzenlediği yönergeyle"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1 Sayılı CBK'ye göre Bakanlığın bilimsel danışma ve inceleme organı olan Talim ve Terbiye Kurulu Başkanlığının oluşumu, çalışma usul ve esasları ile diğer hususlar Cumhurbaşkanı tarafından çıkarılan yönetmelikle düzenlenir. C şıkkındaki Bakanlık iç genelgesi veya D şıkkı dışındaki kurul kararları bu düzenleme düzeyini karşılamamaktadır.",
+      "ilgili_kavramlar": [
+        "Talim ve Terbiye Kurulu",
+        "Cumhurbaşkanı Yönetmeliği",
+        "Bilimsel Danışma"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t1-s05",
+      "kazanim": "MEB'in genel görev ve yetkilerinin sınırlarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Millî Eğitim Bakanlığının görev ve yetkileri hakkında aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Yükseköğretim kurumları dışındaki eğitim kurumlarını açmak, açılmasına izin vermek ve denetlemek ile diğer kurumlarca açılanların denklik derecelerini belirlemek Bakanlığın görevidir.\nII. Yurt dışında çalışan veya ikamet eden Türk vatandaşlarının eğitim ihtiyaçları, diğer kurumlarla iş birliği yapılmaksızın yalnızca Bakanlıkça yürütülür.\nIII. Devlet ve vakıf üniversitelerinin rektörlerini doğrudan atamak Bakanlığın temel görevleri arasındadır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1 Sayılı CBK'ye göre MEB, yükseköğretim kurumları dışındaki eğitim ve öğretim kurumlarını açmak, açılmasına izin vermek ve denetlemekle ve diğer kurumlarca açılan örgün/yaygın eğitim kurumlarının denklik derecelerini belirlemekle görevlidir. II. öncül yanlıştır çünkü yurt dışındaki vatandaşların eğitim ihtiyaçlarına yönelik çalışmalar ilgili kurum ve kuruluşlarla iş birliği içinde yürütülür. III. öncül de üniversite rektörü atamasının MEB'in görevi olmaması nedeniyle yanlıştır.",
+      "ilgili_kavramlar": [
+        "MEB Görevleri",
+        "Denklik",
+        "Yurt Dışı Eğitim"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t1-s06",
+      "kazanim": "Din Öğretimi Genel Müdürlüğünün görev alanlarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Din Öğretimi Genel Müdürlüğünün görev ve yetkilerine ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Görev alanı yalnızca meslekî ve teknik ortaöğretim kurumlarıyla sınırlı olup yaygın eğitimi kapsamaz.\nII. İmam hatip ortaokulları ve imam hatip liselerinde hafızlık eğitimine yönelik çalışmalar yürütmek görevleri arasındadır.\nIII. İlköğretim, ortaöğretim ve yaygın eğitim kurumlarında din kültürü ve ahlak eğitimi ile bu alandaki seçmeli derslerin program ve ders kitaplarını hazırlayıp Talim ve Terbiye Kuruluna sunar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1 Sayılı CBK'ye göre Din Öğretimi Genel Müdürlüğü; ilköğretim, ortaöğretim ve yaygın eğitim kurumlarındaki din kültürü ve ahlak eğitimi ile bu alandaki seçmeli derslerin program, ders kitabı ve araç-gereçlerini hazırlayıp Talim ve Terbiye Kuruluna sunar ve imam hatip okullarında hafızlık eğitimine yönelik çalışmalar yürütür. Dolayısıyla görev alanını yalnızca meslek liseleriyle sınırlayan I. öncül yanlıştır.",
+      "ilgili_kavramlar": [
+        "Din Öğretimi GM",
+        "Hafızlık Eğitimi",
+        "İmam Hatip Okulları"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t1-s07",
+      "kazanim": "Özel Öğretim Kurumları Genel Müdürlüğünün görevlerini Hayat Boyu Öğrenmeden ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Özel Öğretim Kurumları Genel Müdürlüğünün görevleri arasında aşağıdakilerden hangileri yer alır?\n\nI. 5580 sayılı Özel Öğretim Kurumları Kanunu ile Bakanlığa verilen görevleri yerine getirmek.\nII. Dernek, vakıf, gerçek ve diğer tüzel kişilerce açılacak öğrenci yurt ve pansiyonlarının açılması, devri, nakli ve kapatılması esaslarını belirlemek ve denetlemek.\nIII. Zorunlu eğitim dışında açık öğretim hizmetlerini ve yaygın eğitim kurumlarının programlarını yürütmek.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1 Sayılı CBK'ye göre 5580 sayılı Kanun kapsamındaki görevler ile özel yurt, pansiyon ve benzeri barınma kurumlarının açılma, devir, nakil ve kapatılma esaslarını belirleyip denetlemek Özel Öğretim Kurumları Genel Müdürlüğüne aittir. III. öncüldeki açık öğretim ve yaygın eğitim hizmetleri ise Hayat Boyu Öğrenme Genel Müdürlüğünün görevidir. Bu nedenle doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": [
+        "Özel Öğretim Kurumları GM",
+        "5580 Sayılı Kanun",
+        "Hayat Boyu Öğrenme GM"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t1-s08",
+      "kazanim": "Destek Hizmetleri Genel Müdürlüğünün kapsamlı görevlerini belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre aşağıdakilerden hangileri Destek Hizmetleri Genel Müdürlüğünün görev ve yetkileri arasındadır?\n\nI. 5018 sayılı Kanun çerçevesinde kiralama, satın alma, temizlik, güvenlik, aydınlatma, ısınma, onarım ve taşıma hizmetlerini yapmak veya yaptırmak.\nII. Bakanlığın genel evrak ve arşiv faaliyetlerini düzenlemek ve yürütmek.\nIII. Bakanlığa ait öğretmenevi ve akşam sanat okulu, misafirhane ve benzeri sosyal tesislere ilişkin usul ve esasları belirlemek.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1 Sayılı CBK'ye göre Destek Hizmetleri Genel Müdürlüğü; 5018 sayılı Kanun kapsamında kiralama, satın alma, temizlik, güvenlik ve taşıma işlerini yürütür, genel evrak ve arşiv faaliyetlerini düzenler ve öğretmenevi, akşam sanat okulu, misafirhane gibi sosyal tesislere ilişkin her türlü iş ve işlemi yapar. Üç öncülün tamamı doğrudan bu genel müdürlüğün görevleri arasında sayılmıştır.",
+      "ilgili_kavramlar": [
+        "Destek Hizmetleri GM",
+        "Genel Evrak ve Arşiv",
+        "Öğretmenevi"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t1-s09",
+      "kazanim": "Bilgi İşlem Genel Müdürlüğünün görevlerini ÖDSGM'den ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Bilgi İşlem Genel Müdürlüğüne ilişkin aşağıdaki görevlerden hangileri doğrudur?\n\nI. MEBBİS, e-okul uygulamaları, elektronik imza ve elektronik belge uygulamaları ile yapay zekâ, büyük veri ve makine öğrenmesi çalışmalarını yürütmek.\nII. Bakanlığın mevcut bilişim altyapısının kurulumu, bakımı, geliştirilmesi ve haberleşme güvenliğini sağlamak.\nIII. Merkezî sistemle yürütülen yerleştirme ve bitirme sınavlarının sorularını hazırlamak ve itirazları incelemek.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1 Sayılı CBK'ye göre MEBBİS, e-okul, elektronik imza, büyük veri ve bilişim altyapısının kurulumu ile haberleşme güvenliği Bilgi İşlem Genel Müdürlüğünün görevidir. III. öncüldeki merkezî sınav sorularını hazırlamak ve sınav itirazlarını incelemek ise Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğüne aittir. Bu nedenle I ve II doğrudur.",
+      "ilgili_kavramlar": [
+        "Bilgi İşlem GM",
+        "MEBBİS",
+        "e-Okul",
+        "ÖDSGM"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t1-s10",
+      "kazanim": "Ortak görevler, geçici çalışma grupları ve uzman istihdamı hükümlerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'nin Millî Eğitim Bakanlığına ilişkin genel hükümleri hakkında aşağıdakilerden hangileri doğrudur?\n\nI. Bakanlık, görev alanına giren konularda diğer bakanlıklar, STK'lar, özel sektör temsilcileri ve uzmanların katılımıyla geçici çalışma grupları oluşturabilir.\nII. Bakanlık merkez teşkilatında 657 sayılı Kanun'un ek 41. maddesine göre Millî Eğitim Uzmanı ve Yardımcısı istihdam edilemez.\nIII. Eğitim ve öğretim kurumlarının öğretime açılması ve kapatılmasına ilişkin usul ve esasları belirlemek ortak görevler kapsamına dâhil **değildir**.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1 Sayılı CBK'ye göre Bakanlık diğer bakanlıklar, kamu kurumları, sivil toplum kuruluşları, özel sektör temsilcileri ve uzmanlarla geçici çalışma grupları oluşturabilir; bu nedenle I. öncül doğrudur. Merkez teşkilatında 657 sayılı Kanun'un ek 41. maddesine göre Millî Eğitim Uzmanları ve Uzman Yardımcıları istihdam edildiğinden II. öncül yanlıştır. Eğitim kurumlarının öğretime açılması ve kapatılmasına ilişkin usul ve esasları belirlemek ortak görevler içinde açıkça sayıldığından III. öncül de yanlıştır.",
+      "ilgili_kavramlar": [
+        "Çalışma Grupları",
+        "Ortak Görevler",
+        "Millî Eğitim Uzmanı"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t1-s11",
+      "kazanim": "Bilgi İşlem GM ile Yenilik ve Eğitim Teknolojileri GM görevlerini senaryoda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü, iki ayrı konuda merkez teşkilatından destek istemektedir: (1) Okulun kullandığı elektronik belge ve e-okul modüllerindeki teknik altyapı güncellemesinin yapılması, (2) Eğitimde siber güvenlik ile bilgi ve iletişim teknolojilerinin etik ve güvenli kullanımı konusunda öğrenci, öğretmen ve velilerin bilinçlendirilmesi. 1 Sayılı CBK'ye göre bu iki talep sırasıyla hangi genel müdürlüklerin görev alanına girer?",
+      "siklar": {
+        "A": "Yenilik ve Eğitim Teknolojileri GM — Bilgi İşlem GM",
+        "B": "Bilgi İşlem GM — Yenilik ve Eğitim Teknolojileri GM",
+        "C": "Destek Hizmetleri GM — Bilgi İşlem Genel Müdürlüğü",
+        "D": "Strateji Geliştirme Bşk. — Özel Eğitim ve Rehberlik GM",
+        "E": "Bilgi İşlem GM — Ölçme, Değerlendirme ve Sınav Hiz. GM"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1 Sayılı CBK'ye göre e-okul, MEBBİS, elektronik belge uygulamaları ve bilişim altyapısı güncellemesi Bilgi İşlem Genel Müdürlüğünün görevidir. Eğitim ve öğretimde siber güvenlik, bilişim teknolojilerinin etik ve güvenli kullanımı konularında strateji geliştirmek ile öğrenci, eğitim çalışanı ve velileri bilinçlendirmek ise Yenilik ve Eğitim Teknolojileri Genel Müdürlüğünün görevidir. En güçlü çeldirici olan A şıkkı iki genel müdürlüğün sırasını ters vermektedir.",
+      "ilgili_kavramlar": [
+        "Bilgi İşlem GM",
+        "Yenilik ve Eğitim Teknolojileri GM",
+        "Siber Güvenlik"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t1-s12",
+      "kazanim": "İnşaat ve Emlak GM ile Destek Hizmetleri GM arasındaki görev ayrımını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde yeni bir eğitim yerleşkesinin arsa imar durumu incelemesi ve kamulaştırma işlemleri yapılırken; mevcut okullar için 5018 sayılı Kanun kapsamında temizlik, güvenlik, ısınma hizmeti alımı ile ders kitapları ve laboratuvar araç-gereçlerinin temini yürütülmektedir. 1 Sayılı CBK'ye göre bu iki işlem grubu sırasıyla hangi hizmet birimleri tarafından yürütülür?",
+      "siklar": {
+        "A": "Destek Hizmetleri GM — Strateji Geliştirme Başkanlığı",
+        "B": "Temel Eğitim GM — İnşaat ve Emlak GM",
+        "C": "Strateji Geliştirme Başkanlığı — İnşaat ve Emlak GM",
+        "D": "İnşaat ve Emlak GM — Destek Hizmetleri GM",
+        "E": "İnşaat ve Emlak GM — Talim ve Terbiye Kurulu Bşk."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1 Sayılı CBK'ye göre arsa, bina ve tesislerin imar durumu incelemesi ve kamulaştırma işlemleri İnşaat ve Emlak Genel Müdürlüğünün görevidir. Temizlik, güvenlik, ısınma, taşıma hizmetleri ile ders kitapları ve laboratuvar araç-gereçlerinin temini ise Destek Hizmetleri Genel Müdürlüğüne aittir. En güçlü çeldirici olan A şıkkı, 5018 sayılı Kanun ifadesi nedeniyle Strateji Geliştirme Başkanlığını hatalı biçimde öne çıkarmaktadır.",
+      "ilgili_kavramlar": [
+        "İnşaat ve Emlak GM",
+        "Destek Hizmetleri GM",
+        "Kamulaştırma"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t1-s13",
+      "kazanim": "Talim ve Terbiye Kurulunun denklik ilke kararları ve dayandığı ilkeleri senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdür yardımcısı, yurt dışındaki bir okuldan nakil gelen öğrencinin öğrenim belgesinin derece ve denkliğine ilişkin ilke kararının nasıl oluşturulduğunu araştırmaktadır. 1 Sayılı CBK'ye göre bu ilke kararlarını Bakanın onayına sunan birim ile bu birimin görevlerini yerine getirirken esas aldığı ilkeler aşağıdakilerden hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Talim ve Terbiye Kurulu Bşk.; kalite, eşitlik ve etkililik ilkeleri",
+        "B": "Yükseköğretim ve Yurt Dışı Eğitim GM; liyakat ve merkezîyet ilkeleri",
+        "C": "AB ve Dış İlişkiler GM; uluslararası rekabet ve şeffaflık ilkeleri",
+        "D": "Hukuk Hizmetleri GM; yargısal bağımsızlık ve yerindelik ilkeleri",
+        "E": "Teftiş Kurulu Başkanlığı; hesap verebilirlik ve tarafsızlık ilkeleri"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1 Sayılı CBK'ye göre yurt dışı eğitim ve öğretim kurumlarından alınmış ilköğretim ve ortaöğretim diploma ve öğrenim belgelerinin derece ve denkliklerine ilişkin ilke kararlarını Bakanın onayına sunmak Talim ve Terbiye Kurulu Başkanlığının görevidir. Kurul bu görevlerini evrensel değer ve standartları göz önünde bulundurarak kalite, eşitlik ve etkililik ilkeleri ile millî ve toplumsal değerlere dayalı olarak yerine getirir. En güçlü çeldirici olan B şıkkı, yurt dışı okulların programlarını hazırlayıp TTK görüşüne sunan birimi denklik ilke kararı merciiyle karıştırmaktadır.",
+      "ilgili_kavramlar": [
+        "Talim ve Terbiye Kurulu",
+        "Denklik İlke Kararları",
+        "Kalite ve Eşitlik"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t1-s14",
+      "kazanim": "Taşra teşkilatındaki denetim unvanını ve Acil Durumlar Dairesinin görevini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğünde iki resmi işlem yürütülmektedir: (1) 375 sayılı KHK'nın ek 24. maddesi uyarınca il millî eğitim müdürlüğünde istihdam edilecek denetim kadrosu planlaması, (2) Afet ve acil durumlarda Bakanlığı AFAD Afet ve Acil Durum Yönetim Merkezinde temsil edecek merkez birimiyle koordinasyon kurulması. 1 Sayılı CBK'ye göre bu iki işlemdeki doğru unvan ve birim eşleştirmesi hangisidir?",
+      "siklar": {
+        "A": "Maarif müfettişi — Strateji Geliştirme Başkanlığı birimi",
+        "B": "Bakanlık başmüfettişi — Destek Hizmetleri Genel Müdürlüğü",
+        "C": "Eğitim müfettişi — Basın ve Halkla İlişkiler Müşavirliği",
+        "D": "Denetim uzmanı — Hukuk Hizmetleri Genel Müdürlüğü birimi",
+        "E": "Eğitim müfettişi — Acil Durumlar ve Savunma Dairesi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1 Sayılı CBK'ye göre il millî eğitim müdürlüklerinde 375 sayılı KHK'nın ek 24. maddesi uyarınca eğitim müfettişi ve eğitim müfettiş yardımcısı istihdam edilebilir (eski Maarif Müfettişi unvanı Eğitim Müfettişi olmuştur). Afet ve acil durumlarda Bakanlığı AFAD Afet ve Acil Durum Yönetim Merkezinde temsil etmek ise Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığının görevidir. A şıkkındaki 'Maarif müfettişi' unvanı geçiş hükümleriyle değiştirilmiştir.",
+      "ilgili_kavramlar": [
+        "Eğitim Müfettişi",
+        "Acil Durumlar ve Savunma Planlaması",
+        "AFAD Temsili"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t1-s15",
+      "kazanim": "Norm kadro boş kadro devri ile telif/inceleme ödemeleri esaslarını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde öğrenci sayısı düşen bir okulun norm kadro fazlası boş öğretmen kadroları yeniden planlanmakta; ayrıca Bakanlıkça dışarıdaki uzmanlara hazırlatılan taslak ders kitaplarının inceleme ve telif ücretleri ödenecektir. 1 Sayılı CBK'ye göre bu iki işlemin yürütülmesine ilişkin aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Boş kadrolar doğrudan iptal edilir; telif ödemeleri özel bağış hesabından yapılır",
+        "B": "Boş kadrolar ilçelere eşit bölünür; telif ödemeleri il özel idaresinden karşılanır",
+        "C": "Boş kadrolar il MEM'e aktarılır; telif ödemeleri döner sermaye hesabından yapılır",
+        "D": "Boş kadrolar YÖK'e devredilir; telif ödemeleri Hazine ve Maliye Bakanlığınca re'sen dağıtılır",
+        "E": "Boş kadrolar okulda dondurulur; telif ödemeleri yalnızca Cumhurbaşkanı izniyle ödenir"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1 Sayılı CBK'ye göre kapatılan veya norm kadro sayısı azalan okul ve kurumların ihtiyaç fazlası boş öğretmen kadroları il millî eğitim müdürlüklerine aktarılır. Bakanlıkça hazırlatılan veya inceletilen taslak ders kitapları, eğitim araç-gereçleri ve sınav soruları karşılığı ödenecek telif ve inceleme ücretleri ise döner sermaye hesabından karşılanır; ödeme esasları Hazine ve Maliye Bakanlığının görüşü alınarak Bakanlıkça tespit edilir.",
+      "ilgili_kavramlar": [
+        "Boş Öğretmen Kadrosu",
+        "Telif Ücretleri",
+        "Döner Sermaye"
+      ]
+    }
+  ]
+}

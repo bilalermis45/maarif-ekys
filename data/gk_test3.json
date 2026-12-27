@@ -1,0 +1,265 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-tarih",
+  "modul_adi": "Tarih (Kültür ve Medeniyet)",
+  "test_no": 3,
+  "test_adi": "Konu Testi 15 — İslamiyet Öncesi, Türk-İslam ve Osmanlı Kültür-Medeniyeti",
+  "sorular": [
+    {
+      "id": "gk-t3-s01",
+      "kazanim": "İslamiyet öncesi Türk devletlerinde ikili teşkilat ve yönetim görevlilerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "İslamiyet öncesi Türk devletlerinde uygulanan ikili teşkilat anlayışında, rütbece kağandan sonra gelen ve ülkenin batı kanadını yöneten hanedan üyesine ne ad verilir?",
+      "siklar": {
+        "A": "Aygucı",
+        "B": "Bitikçi",
+        "C": "Yabgu",
+        "D": "Tudun",
+        "E": "Ağılıg"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "İkili teşkilatta doğu kanadını ve kutsal merkez Ötüken'i kağan yönetirken, batı kanadını kağanın kardeşi olan Yabgu idare ederdi. Aygucı hükümdar olmadığında kurultaya başkanlık eden vezir, Bitikçi yazı işleri görevlisi, Tudun vergi tahsildarı, Ağılıg ise hazine sorumlusudur.",
+      "ilgili_kavramlar": ["İkili Teşkilat", "Yabgu", "İslamiyet Öncesi Devlet Yönetimi"]
+    },
+    {
+      "id": "gk-t3-s02",
+      "kazanim": "Türk-İslam tarihinin başlangıcını oluşturan tarihsel olayı bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "751 yılında Karlukların Abbasilere yardımıyla kazanılan, Batı Türkistan'a yönelik Çin tehdidini ortadan kaldıran ve Türk-İslam tarihinin başlangıcı kabul edilen savaş aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Talas Savaşı",
+        "B": "Dandanakan Savaşı",
+        "C": "Malazgirt Savaşı",
+        "D": "Miryokefalon Savaşı",
+        "E": "Kösedağ Savaşı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "751 Talas (Atlık) Savaşı'nda Karlukların Abbasiler yanında yer almasıyla Çin yenilgiye uğratılmış, İslamiyet Türkler arasında yayılmaya başlamış ve kâğıt, matbaa, pusula ile barut Müslümanlara geçmiştir. Dandanakan Savaşı ise 1040'ta Büyük Selçuklu Devleti'nin kuruluş sürecini kesinleştiren savaştır.",
+      "ilgili_kavramlar": ["Talas Savaşı", "Karluklar", "Abbasiler"]
+    },
+    {
+      "id": "gk-t3-s03",
+      "kazanim": "Büyük Selçuklu Devleti'ndeki yüksek yargı organlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Büyük Selçuklu Devleti'nde ağır siyasi suçların ve hukuki itirazların görüşüldüğü, aynı zamanda sultanın haftanın belirli günlerinde halkın şikâyetlerini dinleyerek karar verdiği yüksek mahkeme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Divan-ı Saltanat",
+        "B": "Divan-ı İstifa",
+        "C": "Divan-ı Arz",
+        "D": "Divan-ı İşraf",
+        "E": "Divan-ı Mezalim"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Türk-İslam hukuk düzeninde ağır siyasi davalar, hukuki itirazlar ve halkın yöneticiler hakkındaki şikâyetleri hükümdar başkanlığında toplanan Divan-ı Mezalim'de (yüksek mahkeme) karara bağlanırdı. Divan-ı Saltanat (Divan-ı Ali) ise devletin genel yürütme ve hükûmet işlerinin görüşüldüğü büyük divandır.",
+      "ilgili_kavramlar": ["Divan-ı Mezalim", "Büyük Selçuklu Hukuku", "Türk-İslam Devleti"]
+    },
+    {
+      "id": "gk-t3-s04",
+      "kazanim": "Osmanlı maliyesinde tarımsal sürekliliği koruyan örfî vergiyi bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Osmanlı Devleti'nde tarımsal üretimin sürekliliğini sağlamak amacıyla toprağını mazeretsiz olarak bir veya iki yıl boş bırakan köylüden alınan örfî vergi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Resm-i Mücerred",
+        "B": "Çiftbozan",
+        "C": "Resm-i Bennak",
+        "D": "İhtisap Resmi",
+        "E": "Derbent Resmi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Osmanlı tımar ve tarım düzeninde toprağı mazeretsiz boş bırakıp üretimi aksatan köylüden tazminat niteliğinde Çiftbozan vergisi alınırdı. Resm-i Bennak evli çiftçilerden, Resm-i Mücerred bekâr çiftçilerden, Derbent Resmi ise köprü ve geçitlerden alınan örfî vergilerdir.",
+      "ilgili_kavramlar": ["Çiftbozan", "Örfî Vergiler", "Osmanlı Maliyesi"]
+    },
+    {
+      "id": "gk-t3-s05",
+      "kazanim": "İslamiyet öncesi Türk inanç dünyasını ve Uygurlardaki kültürel dönüşümü çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "İslamiyet öncesi Türk devletlerinde inanç sistemi ve kültürel yapıya ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Kurgan adı verilen mezarlara ölen kişinin değerli eşyalarının konulması ve mezar başına balbal dikilmesi ahiret inancının somut kanıtlarıdır.\nII. Ölen kişinin ardından yalnızca Yuğ töreninin düzenlenmesi ve Sagu okunması, ölümden sonraki yaşam inancının tek başına kesin göstergesidir.\nIII. Uygurların Manihaizm'i benimsemesi yerleşik hayata geçişi hızlandırarak stupa tapınak mimarisi ile fresk duvar resim sanatını geliştirmiştir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kurganlara eşya konulması ve öldürülen düşman sayısınca balbal dikilmesi ölümden sonraki yaşam inancını kanıtlar; ayrıca Manihaizm Uygurların yerleşik hayata geçip stupa ve fresk sanatında ilerlemesini sağlamıştır. II. öncül yanlıştır çünkü Yuğ (cenaze töreni) ve Sagu (ağıt) tek başına ahiret inancının değil, yas geleneğinin göstergesidir.",
+      "ilgili_kavramlar": ["Kurgan", "Balbal", "Yuğ", "Manihaizm", "Uygurlar"]
+    },
+    {
+      "id": "gk-t3-s06",
+      "kazanim": "İslamiyet öncesi Türk ordu geleneği, hukuk ve toplumsal eşitlik anlayışını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "İslamiyet öncesi Türk toplumunda ordu, hukuk ve toplumsal düzenle ilgili aşağıdaki yargılardan hangileri doğrudur?\n\nI. Ordu-millet anlayışı gereği ücretli askerlik yaygın olmamakla birlikte Hazarlar, Peçenekler, Uzlar ve Kıpçaklar bu geleneğin istisnaları arasındadır.\nII. Yazısız hukuk kuralları olan Töre; halk gelenekleri, Kurultay kararları ve hükümdar buyruklarından beslenir ve Kurultay kararıyla güncellenebilir.\nIII. Toprakların belirli soylu ailelerin özel mülkiyetinde toplanması bozkır toplumunda katı bir sınıf ayrımı doğurmuştur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "İslamiyet öncesi Türklerde paralı askerlik genel olarak yoktur ancak Hazarlar, Peçenekler, Uzlar ve Kıpçaklar istisnadır; ayrıca Töre gelenek, Kurultay kararları ve kağan buyruklarından beslenerek Kurultay kararıyla değiştirilebilir. III. öncül yanlıştır çünkü topraklar boyun ortak malı sayıldığı için toprağa dayalı sınıf ayrımı görülmemiştir.",
+      "ilgili_kavramlar": ["Ordu-Millet", "Töre", "Toplumsal Eşitlik"]
+    },
+    {
+      "id": "gk-t3-s07",
+      "kazanim": "İlk Türk-İslam devletlerinde dil, edebiyat ve eğitim kurumlarını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "İlk Türk-İslam devletlerinde dil, edebiyat ve eğitim hayatına ilişkin aşağıdaki yargılardan hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Büyük Selçuklu Devleti'nde resmî yazı dili ve bilim dili olarak yalnızca Türkçe benimsenmiştir.",
+        "B": "Karahanlılar döneminde ilk medreseler açılmış ve dünya tarihinde ilk kez burslu öğrencilik sistemi uygulanmıştır.",
+        "C": "Yusuf Has Hacip'in Karahanlılar döneminde yazdığı Kutadgu Bilig, Türk tarihinin ilk siyasetnamesi kabul edilmektedir.",
+        "D": "Hoca Ahmet Yesevi'nin Divan-ı Hikmet adlı eseri, Türk tasavvuf edebiyatının Arap harfleriyle yazılan ilk örneğidir.",
+        "E": "Bağdat'ta kurulan Nizamiye Medreseleri, dinî bilimlerle pozitif bilimleri birlikte okutan özerk yapısıyla ilk üniversite sayılır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Büyük Selçuklu Devleti'nde halk Türkçe konuşmakla birlikte resmî yazı dili Farsça, bilim dili ise Arapçaydı; resmî dili Türkçe olan devletler Karahanlılar ve Memlüklerdir. Karahanlılarda ilk burslu medrese eğitimi ve Kutadgu Bilig ile Nizamiye Medreselerine ilişkin diğer ifadeler kaynaklara uygundur.",
+      "ilgili_kavramlar": ["Büyük Selçuklular", "Karahanlılar", "Nizamiye Medreseleri", "Kutadgu Bilig"]
+    },
+    {
+      "id": "gk-t3-s08",
+      "kazanim": "Osmanlı merkez teşkilatında Divan türleri ve Enderun Mektebini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Osmanlı Devleti'nin merkez teşkilatındaki kurumlara ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Galebe Divanı, yabancı devlet elçilerinin kabul edildiği günlerde toplanan divan türüdür.\nII. Ayak Divanı, olağanüstü durumlarda toplanarak devlet işlerinin acilen görüşüldüğü divandır.\nIII. Enderun Mektebi, devşirme kökenli yetenekli çocukların devlet adamı olarak yetiştirildiği saray içi okuldur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Osmanlı merkez teşkilatında yabancı elçiler Galebe Divanında kabul edilir, olağanüstü durumlarda Ayak Divanı toplanır ve II. Murat'ın temellerini atıp Fatih'in teşkilatlandırdığı Enderun Mektebinde devşirme kökenli devlet adamları yetiştirilirdi. Bu nedenle verilen üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["Galebe Divanı", "Ayak Divanı", "Enderun Mektebi"]
+    },
+    {
+      "id": "gk-t3-s09",
+      "kazanim": "Osmanlı ordu teşkilatındaki Kapıkulu ve Eyalet askerlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Osmanlı Devleti'nin askerî teşkilatı ve ocaklarının özellikleriyle ilgili aşağıdaki yargılardan hangisi **söylenemez**?",
+      "siklar": {
+        "A": "İlk düzenli Osmanlı ordusu, Orhan Bey döneminde kurulan Yaya ve Müsellemlerden oluşturulmuştur.",
+        "B": "Kapıkulu Ocakları devşirme kökenli sürekli askerlerden oluşur; üç ayda bir ulufe ve cüluslarda bahşiş alırdı.",
+        "C": "Tımarlı Sipahiler, devşirme yoluyla toplanan ve merkez hazinesinden ulufe alan ücretli yaya birlikleridir.",
+        "D": "Kapıkulu Ocaklarından Lağımcılar sur altına tünel kazıp patlayıcı yerleştirir, Humbaracılar havan ve el bombası yapardı.",
+        "E": "1826 yılında II. Mahmut tarafından Vaka-i Hayriye ile Yeniçeri Ocağı kaldırılarak yerine Asakir-i Mansure-i Muhammediye kurulmuştur."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Tımarlı Sipahiler devşirme değil tamamen Türklerden oluşan atlı eyalet askerleriydi; devletten maaş (ulufe) almaz, dirlik sahiplerince beslenir ve barış zamanında toprağı işleyip güvenliği sağlarlardı. Ulufe alan devşirme askerler Kapıkulu Ocaklarıdır; diğer seçenekler Osmanlı askerî tarihine uygundur.",
+      "ilgili_kavramlar": ["Tımarlı Sipahiler", "Kapıkulu Ocakları", "Vaka-i Hayriye"]
+    },
+    {
+      "id": "gk-t3-s10",
+      "kazanim": "Osmanlı millet sistemi, müsadere ve maliye tarihini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Osmanlı Devleti'nde toplum yapısı, hukuk ve maliye uygulamalarına ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Millet sistemi, imparatorluk bünyesindeki toplulukları ırk esasına göre değil din ve mezhep esasına göre örgütlemiştir.\nII. Haksız kazanç elde ettiği belirlenen görevlinin mirasına el konulmasını içeren Müsadere uygulaması, II. Mahmut döneminde fiilen sınırlandırıldıktan sonra 1839 Tanzimat Fermanı ile hukuken kesin olarak kaldırılmıştır.\nIII. Osmanlı'da ilk bütçe Fatih Sultan Mehmet tarafından hazırlanmış, ilk kâğıt para olan Kaime ise Orhan Bey döneminde bastırılmıştır.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Osmanlı Millet Sistemi din ve mezhep temellidir; Müsadere uygulaması ise özel mülkiyet anlayışıyla çeliştiği için II. Mahmut döneminde fiilen sınırlandırılmış ve 1839 Tanzimat Fermanı ile hukuken kesin olarak kaldırılmıştır. III. öncül yanlıştır çünkü Osmanlı'da ilk bütçeyi Tarhuncu Ahmet Paşa hazırlamış, ilk kâğıt para (Kaime) ise 1840'ta Sultan Abdülmecit döneminde basılmıştır.",
+      "ilgili_kavramlar": ["Millet Sistemi", "Müsadere", "Tarhuncu Ahmet Paşa", "Kaime"]
+    },
+    {
+      "id": "gk-t3-s11",
+      "kazanim": "Göktürk (Orhun) Yazıtlarının kronolojik sırasını ve yazarlarını okul etkinliğinde kullanma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda 'Türkçenin İlk Yazılı Mirası' panosu hazırlayan Müdür Yardımcısı Kerem Bey, öğrencilerden Göktürk alfabesiyle yazılmış üç temel anıtı dikiliş tarihlerine göre sıraya koymalarını istemiştir. Panodaki bilgi kartları şu şekildedir:\n- 1. Kart: 720–725 yılları arasında, ilk Türk tarihçisi ve anı türünün ilk temsilcisi sayılan vezir tarafından diktirilmiştir.\n- 2. Kart: 732 yılında Bilge Kağan tarafından kardeşi adına diktirilmiş ve Yolluğ Tigin tarafından yazıya geçirilmiştir.\n- 3. Kart: 735 yılında Bilge Kağan'ın ölümünden sonra oğlu Tenri Kağan tarafından diktirilmiştir.\n\nPanonun doğru kronolojiyle sergilenmesi için 1, 2 ve 3. kartlara yazılması gereken anıt adları sırasıyla hangisidir?",
+      "siklar": {
+        "A": "Kül Tigin Yazıtı – Bilge Kağan Yazıtı – Tonyukuk Yazıtı",
+        "B": "Altun Yaruk Yazıtı – Tonyukuk Yazıtı – Sekiz Yükmek Yazıtı",
+        "C": "Bilge Kağan Yazıtı – Kül Tigin Yazıtı – Yenisey Yazıtları",
+        "D": "Tonyukuk Yazıtı – Kül Tigin Yazıtı – Bilge Kağan Yazıtı",
+        "E": "Karabalgasun Yazıtı – Bilge Kağan Yazıtı – Kül Tigin Yazıtı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Orhun Yazıtları kronolojik sırayla 720–725'te Vezir Bilge Tonyukuk'un diktirdiği Tonyukuk Yazıtı, 732'de kardeşi adına Bilge Kağan'ın diktirdiği Kül Tigin Yazıtı ve 735'te oğlu Tenri Kağan'ın diktirdiği Bilge Kağan Yazıtı'dır. Altun Yaruk ve Sekiz Yükmek ise Göktürklere değil Uygur dönemine ait dinî-ahlaki metinlerdir.",
+      "ilgili_kavramlar": ["Orhun Yazıtları", "Tonyukuk", "Kül Tigin", "Bilge Kağan", "Yolluğ Tigin"]
+    },
+    {
+      "id": "gk-t3-s12",
+      "kazanim": "Osmanlı toplum yapısındaki dikey ve yatay hareketlilik kavramlarını ders örneğinde ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Tarih öğretmeni Ayşe Hanım, Osmanlı toplumsal yapısını anlatırken öğrencilerinin kavramları somutlaştırması için tahtaya iki tarihsel örnek yazmıştır:\n- 1. Örnek: Yönetilenler (Reaya) sınıfından bir gencin medrese eğitimini tamamlayıp kadı veya müderris olarak İlmiye sınıfına geçmesi.\n- 2. Örnek: Savaş kayıplarının ardından Balkanlardaki Müslüman nüfusun Anadolu kentlerine göç etmesi.\n\nAyşe Hanım'ın tahtaya yazdığı bu iki örnek, Osmanlı sosyal tarihindeki hangi kavramlarla sırasıyla örtüşmektedir?",
+      "siklar": {
+        "A": "Yatay hareketlilik – Dikey hareketlilik",
+        "B": "Dikey hareketlilik – Yatay hareketlilik",
+        "C": "İltizam sistemi – Müsadere uygulaması",
+        "D": "Millet sistemi – Devşirme uygulaması",
+        "E": "Enderun teşkilatı – Lonca örgütlenmesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Osmanlı toplumunda medrese eğitimi görerek, bürokraside kâtip olarak veya tımar alarak sınıflar arası statü değiştirmeye 'dikey hareketlilik'; ülke toprakları içinde göç yoluyla mekânsal yer değiştirmeye ise 'yatay hareketlilik' denir. İlk seçenek bu iki kavramı ters sırayla verdiği için çeldiricidir.",
+      "ilgili_kavramlar": ["Dikey Hareketlilik", "Yatay Hareketlilik", "Osmanlı Toplum Yapısı"]
+    },
+    {
+      "id": "gk-t3-s13",
+      "kazanim": "Osmanlı sosyal yardım ve mimari kurumlarını kültür gezisi senaryosunda eşleştirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesinde 'Osmanlı Vakıf ve Sosyal Devlet Mirası' gezisi düzenleyen Müdür Yardımcısı Selçuk Bey, öğrencilerin gezi broşüründe şu üç tarihî kurumun tanımına yer vermiştir:\n- Medrese öğrencilerine, yoksullara ve ihtiyaç sahiplerine ücretsiz yemek dağıtılan aşevi.\n- Hastaların tedavi edildiği ve tıp öğrencilerinin uygulamalı eğitim aldığı sağlık kurumu.\n- Merkezinde caminin bulunduğu; çevresinde medrese, kütüphane, aşevi ve hamamın yer aldığı yapı topluluğu.\n\nBroşürde tanımlanan bu üç kurum aşağıdakilerin hangisinde doğru sırayla verilmiştir?",
+      "siklar": {
+        "A": "Ribat – Tabhane – Bedesten",
+        "B": "Kalenderhane – Kervansaray – Arasta",
+        "C": "Kervansaray – İmaret – Ribat",
+        "D": "Tabhane – Kalenderhane – Kümbet",
+        "E": "İmaret – Darüşşifa – Külliye"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Osmanlı sosyal kurumlarında yoksullara ve öğrencilere ücretsiz yemek dağıtılan aşevlerine İmaret, hastane ve uygulamalı tıp eğitimi veren sağlık kurumlarına Darüşşifa, cami merkezli çok işlevli yapı topluluklarına ise Külliye adı verilir. Kalenderhane seyyahların ücretsiz konakladığı, Tabhane ise yoksulların barındığı yerlerdir.",
+      "ilgili_kavramlar": ["İmaret", "Darüşşifa", "Külliye", "Vakıf Sistemi"]
+    },
+    {
+      "id": "gk-t3-s14",
+      "kazanim": "Osmanlı Dirlik ve İltizam sistemlerini sınıf içi ölçme-değerlendirme senaryosunda yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okul müdürü Hakan Bey'in gözlemlediği bir tarih dersinde öğrenci, Osmanlı toprak ve maliye sistemlerini karşılaştırırken şu yorumu yapmıştır: 'İltizam sisteminde devlet, bir bölgenin vergi toplama hakkını açık artırmayla peşin bedel karşılığında mültezimlere devreder; bu yöntem hazineye acil nakit sağlarken Dirlik sisteminde toprak geliri maaş karşılığı verilip asker beslenmesi amaçlanır.'\n\nHakan Bey'in bu öğrenci yorumuna ilişkin tarihsel değerlendirmesi aşağıdakilerden hangisi olmalıdır?",
+      "siklar": {
+        "A": "Yorum hatalıdır; çünkü İltizam sisteminde vergiler mültezimler yerine yalnızca tımarlı sipahilerce toplanır.",
+        "B": "Yorum hatalıdır; çünkü mültezimler vergi toplama hakkını peşin ödeme yerine savaşta gösterdikleri yararlılıkla kazanır.",
+        "C": "Yorum doğrudur; Dirlik toprak geliriyle hizmet ve asker sağlarken İltizam hazineye peşin nakit aktarır.",
+        "D": "Yorum hatalıdır; çünkü İltizam sistemi yalnızca vakıf arazilerinin gelirlerini mütevelli heyetlerine aktarmak için uygulanır.",
+        "E": "Yorum hatalıdır; çünkü Osmanlı maliyesinde bütün vergi toplama yetkisi yalnızca yabancı ticaret şirketlerine ihale edilmiştir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Öğrencinin değerlendirmesi tarihsel gerçeklerle tamamen uyumludur: Dirlik (Has-Zeamet-Tımar) sisteminde arazi geliri görevlilere maaş karşılığı bırakılarak üretim ve atlı asker (cebelü) güvence altına alınırken, İltizam sisteminde vergi toplama hakkı açık artırmayla peşin bedel ödeyen mültezimlere devredilirdi. Vakıf gelirlerini düzenleyen görevli ise mültezim değil mütevellidir.",
+      "ilgili_kavramlar": ["Dirlik Sistemi", "İltizam Sistemi", "Mültezim", "Osmanlı Maliyesi"]
+    },
+    {
+      "id": "gk-t3-s15",
+      "kazanim": "Türk-İslam ve Osmanlı bilim insanlarını eserleriyle okul sempozyumu senaryosunda eşleştirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede düzenlenen 'Kültür ve Medeniyetimizde Bilim İnsanları' sempozyumunda üç öğrenci sırayla şu sunumları yapmıştır:\n- 1. Öğrenci: 'Sıfır (0) sayısını kullanan ve Kitabü'l-Cebr ve'l-Mukabele adlı eseriyle cebir bilimine adını veren matematikçidir.'\n- 2. Öğrenci: 'Kitab-ı Bahriye adlı denizcilik eserini kaleme alan ve çizdiği dünya haritasıyla tanınan 16. yüzyıl Osmanlı denizcisidir.'\n- 3. Öğrenci: 'Cihannüma ve Keşfü'z-Zünun eserleriyle 17. yüzyılda coğrafya, tarih ve bibliyografya alanlarında öne çıkan Osmanlı bilginidir.'\n\nSempozyum kitapçığında bu üç sunumda tanıtılan bilim insanları sırasıyla hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Uluğ Bey – Ali Kuşçu – Sabuncuoğlu Şerafettin",
+        "B": "El-Biruni – Seydi Ali Reis – Evliya Çelebi",
+        "C": "İbn-i Rüşd – Matrakçı Nasuh – Ahmet Cevdet Paşa",
+        "D": "El-Harezmi – Piri Reis – Kâtip Çelebi",
+        "E": "Ömer Hayyam – Piri Reis – Hezarfen Hüseyin Çelebi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Sıfır sayısını kullanıp Kitabü'l-Cebr ve'l-Mukabele'yi yazan bilgin El-Harezmi, Kitab-ı Bahriye ve dünya haritasıyla tanınan denizci Piri Reis, Cihannüma ve Keşfü'z-Zünun'un yazarı ise 17. yüzyıl bilgini Kâtip Çelebi'dir. B seçeneğindeki Seydi Ali Reis Miratü'l-Memalik'in, Evliya Çelebi ise Seyahatname'nin yazarıdır.",
+      "ilgili_kavramlar": ["El-Harezmi", "Piri Reis", "Kâtip Çelebi", "Türk-İslam Bilim Tarihi"]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-657",
+  "modul_adi": "Anayasa, 222, 657 DMK, 1739 ve 3071",
+  "test_no": 1,
+  "test_adi": "Anayasa, 222, 657 DMK, 1739 ve 3071 — ÖSYM Testi 1",
+  "sorular": [
+    {
+      "id": "mev-t1-s01",
+      "kazanim": "1982 T.C. Anayasası'ndaki hak ve ödev kategorilerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'nın sistematiğine göre aşağıdakilerden hangisi 'Siyasi Haklar ve Ödevler' bölümünde **yer almaz**?",
+      "siklar": {
+        "A": "Dilekçe, bilgi edinme ve kamu denetçisine başvurma hakkı",
+        "B": "Eğitim ve öğrenim hakkı ve ödevi",
+        "C": "Kamu hizmetlerine girme hakkı ve mal bildirimi",
+        "D": "Seçme, seçilme ve siyasi faaliyette bulunma hakları",
+        "E": "Türk vatandaşlığı, vatan hizmeti ve vergi ödevi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1982 T.C. Anayasası'nda 'Eğitim ve öğrenim hakkı ve ödevi', Siyasi Haklar ve Ödevler bölümünde değil, 'Sosyal ve Ekonomik Haklar ve Ödevler' bölümünde düzenlenmiştir. Dilekçe, bilgi edinme ve kamu denetçisine başvurma hakkı ise sıklıkla kişi veya sosyal hak sanılsa da Anayasa'da Siyasi Haklar ve Ödevler arasında yer alır.",
+      "ilgili_kavramlar": ["T.C. Anayasası", "Sosyal ve Ekonomik Haklar", "Siyasi Haklar ve Ödevler", "Eğitim ve Öğrenim Hakkı"]
+    },
+    {
+      "id": "mev-t1-s02",
+      "kazanim": "222 sayılı Kanun'da isteğe bağlı ve mecburi ilköğretim kurumlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre aşağıdakilerden hangisi 'isteğe bağlı ilköğretim kurumları' arasında yer alır?",
+      "siklar": {
+        "A": "Özel eğitime muhtaç çocuklar için kurulacak okullar ve sınıflar",
+        "B": "Yetiştirici ve tamamlayıcı sınıflar ve kurslar",
+        "C": "Okul öncesi eğitim kurumları ile tamamlayıcı sınıflar ve kurslar",
+        "D": "Köylerde gruplaştırma yapılamayan yerlerde açılan gezici okullar",
+        "E": "Gündüzlü, pansiyonlu ve yatılı ilköğretim bölge okulları"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı Kanun'da isteğe bağlı ilköğretim kurumları yalnızca 'okul öncesi eğitim kurumları' ile 'tamamlayıcı sınıflar ve kurslar' olarak sayılmıştır. Yetiştirici ve tamamlayıcı sınıflar ve kurslar ile özel eğitim okulları ve ilköğretim okulları (gündüzlü, pansiyonlu, yatılı, gezici) mecburi ilköğretim kurumları kapsamındadır.",
+      "ilgili_kavramlar": ["222 Sayılı Kanun", "İsteğe Bağlı İlköğretim Kurumları", "Mecburi İlköğretim Kurumları"]
+    },
+    {
+      "id": "mev-t1-s03",
+      "kazanim": "3071 sayılı Kanun'da zorunlu dilekçe unsurlarını ve yürütme merciini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun hükümlerini yürütmeye yetkili makam aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Türkiye Büyük Millet Meclisi Başkanı",
+        "B": "Türkiye Cumhuriyeti Cumhurbaşkanı ve Bakanlıklar",
+        "C": "Türkiye Büyük Millet Meclisi Dilekçe Komisyonu",
+        "D": "Kamu Denetçiliği Kurumu Başdenetçisi",
+        "E": "Adalet Bakanlığı ve İçişleri Bakanlığı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un son hükmüne göre bu Kanun hükümlerini Türkiye Büyük Millet Meclisi Başkanı yürütür. Dilekçe Komisyonu ise TBMM'ye gönderilen dilekçeleri inceleyip 60 gün içinde karara bağlayan komisyondur; kanunun yürütme mercii değildir.",
+      "ilgili_kavramlar": ["3071 Sayılı Kanun", "TBMM Başkanı", "Dilekçe Komisyonu"]
+    },
+    {
+      "id": "mev-t1-s04",
+      "kazanim": "Anayasa'daki OHAL ilanı, uzatma süreleri ve kanunların yayımlanma usullerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın yasama ve yürütme hükümlerine ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Cumhurbaşkanı, yurdun tamamında veya bir bölgesinde süresi 6 ayı geçmemek üzere olağanüstü hâl ilan edebilir.\nII. TBMM, Cumhurbaşkanının talebiyle olağanüstü hâl süresini savaş hâlleri hariç her defasında en çok 4 ay uzatabilir.\nIII. Cumhurbaşkanı tarafından geri gönderilen bir kanunu TBMM, üye tamsayısının beşte üç çoğunluğuyla aynen kabul etmek zorundadır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anayasa'ya göre Cumhurbaşkanı en çok 6 ay süreyle OHAL ilan edebilir ve TBMM her defasında en çok 4 ay süreyle uzatabilir (savaş hâllerinde 4 aylık süre aranmaz). III. öncül yanlıştır çünkü TBMM, Cumhurbaşkanınca geri gönderilen bir kanunu üye tamsayısının beşte üçüyle değil, salt çoğunluğuyla (301) aynen kabul ederse kanun Cumhurbaşkanınca yayımlanır.",
+      "ilgili_kavramlar": ["Olağanüstü Hâl", "Kanunların Geri Gönderilmesi", "Salt Çoğunluk"]
+    },
+    {
+      "id": "mev-t1-s05",
+      "kazanim": "1739 sayılı Kanun'daki temel ilkeler arasındaki kavramsal farkları çözümleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 'Türk Millî Eğitiminin Temel İlkeleri' bölümüne göre aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Eğitim kurumlarının dil, ırk, cinsiyet, engellilik ve din ayrımı gözetilmeksizin herkese açık olması — Genellik ve eşitlik",
+        "B": "Millî eğitimin eğitim-insan gücü-istihdam ilişkileri ve standartlar dikkate alınarak düzenlenmesi — Planlılık",
+        "C": "Yetişkinlerin hayata ve iş alanlarına uyumunu sağlamak üzere genel ve mesleki eğitimin hayat boyu devamı — Süreklilik",
+        "D": "Başarı ölçümünde ve öğrencilerin okul/programlara yönlendirilmesinde rehberlik ile objektif ölçme kullanılması — Yöneltme",
+        "E": "Maddi imkândan yoksun başarılı öğrencilere burs ve parasız yatılılık verilmesi — Ferdin ve toplumun ihtiyaçları"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Maddi imkânlardan yoksun başarılı öğrencilere parasız yatılılık, burs ve kredi yardımları yapılması ile özel eğitime muhtaç çocuklar için özel tedbirler alınması 'Ferdin ve toplumun ihtiyaçları' ilkesinin değil, 'Fırsat ve imkân eşitliği' ilkesinin kapsamındadır. Diğer dört seçenekteki ilke ve içerik eşleştirmeleri 1739 sayılı Kanun'a birebir uygundur.",
+      "ilgili_kavramlar": ["1739 Sayılı Kanun", "Fırsat ve İmkân Eşitliği", "Genellik ve Eşitlik", "Planlılık", "Yöneltme"]
+    },
+    {
+      "id": "mev-t1-s06",
+      "kazanim": "657 sayılı DMK'daki disiplin cezalarının fiil, zamanaşımı ve özlükten silinme kurallarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun disiplin hükümlerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Yetkili olmadığı hâlde basına bilgi veya demeç vermek kınama cezasını gerektirir.\nII. Özürsüz olarak kesintisiz 3 ila 9 gün göreve gelmemek kademe ilerlemesinin durdurulması cezasını gerektirir.\nIII. Aylıktan kesme cezası alan bir memur 5 yıl sonra atamaya yetkili amire başvurarak cezanın özlük dosyasından silinmesini isteyebilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "657 sayılı Kanun'da yetkisiz basına demeç vermek kınama, özürsüz ve kesintisiz 3-9 gün göreve gelmemek ise kademe ilerlemesinin durdurulması cezasını gerektiren fiiller arasındadır. III. öncül yanlıştır çünkü 5 yıl sonra özlük dosyasından silinmesi istenebilen cezalar yalnızca uyarma ve kınamadır; aylıktan kesme ve kademe ilerlemesinin durdurulması cezaları 10 yıl sonra silinmesi için talep edilebilir.",
+      "ilgili_kavramlar": ["657 Sayılı DMK", "Kınama", "Kademe İlerlemesinin Durdurulması", "Disiplin Cezalarının Silinmesi"]
+    },
+    {
+      "id": "mev-t1-s07",
+      "kazanim": "222 sayılı Kanun'daki gelir oranları, okul mesafesi ve arazi kurallarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nda yer alan okul binaları, araziler ve gelir kaynaklarına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Kahvehane, bar ve elektronik oyun merkezleri okul binalarından kapıdan kapıya en az 100 metre uzakta bulunmalıdır.\nII. Özel idare bütçelerine yıllık gelirlerinin en az %20'si, köy bütçelerine genel gelirlerinin en az %10'u ilköğretim ödeneği olarak konulur.\nIII. İlköğretime gelir kaydedilen ödeneklerin %30'undan fazlası personel giderlerine ayrılamaz.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı Kanun'a göre umuma açık eğlence yerleri ile açık alkollü içki satılan yerler okul binalarına kapıdan kapıya en az 100 metre uzakta olmalıdır. Ayrıca özel idare bütçelerinin en az %20'si, köy bütçelerinin en az %10'u ilköğretime ayrılır ve ilköğretim gelirlerinden ayrılacak ödeneklerin %30'undan fazlası personel giderlerine harcanamaz; dolayısıyla üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["222 Sayılı Kanun", "100 Metre Kuralı", "İlköğretim Gelir Oranları", "Personel Gideri Sınırı"]
+    },
+    {
+      "id": "mev-t1-s08",
+      "kazanim": "657 sayılı DMK'da memurun çekilme, yeniden atanma ve görevden uzaklaştırma süreçlerini vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilköğretim okulunda görev yapan ve devir-teslim yükümlülüğü bulunmayan bir memur, mazeretsiz ve izinsiz olarak kesintisiz 10 gün boyunca görevine gelmemiştir. Kurumu, 657 sayılı Devlet Memurları Kanunu uyarınca ilgili memur hakkında yazılı müracaat şartı aramaksızın memuriyetten çekilmiş sayılma (müstafi) işlemi tesis etmiştir.\n\nBu memurun tekrar Devlet memuru olarak atanabilmesi için geçmesi gereken asgari bekleme süresi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "6 ay",
+        "B": "2 yıl",
+        "C": "3 yıl",
+        "D": "1 yıl",
+        "E": "5 yıl"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "657 sayılı Kanun'a göre mezuniyetsiz ve mazeretsiz olarak kesintisiz 10 gün görevi terk eden memur usulüne uymadan çekilmiş sayılır ve bu şekilde görevinden ayrılanlar 1 yıl geçmeden tekrar Devlet memuru olamazlar. Usulüne uygun çekilenlerde bekleme süresi 6 ay, devir-teslim yükümlülüğüne uymayanlarda ise 3 yıldır.",
+      "ilgili_kavramlar": ["657 Sayılı DMK", "Çekilmiş Sayılma", "Usulsüz Çekilme", "Yeniden Atanma Süreleri"]
+    },
+    {
+      "id": "mev-t1-s09",
+      "kazanim": "1739 sayılı Kanun'da öğretmen ve yönetici izinleri ile olağanüstü telafi hükümlerini okul senaryosuna uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde meydana gelen doğal afet nedeniyle okullarda eğitim ve öğretim faaliyetleri 3 hafta süreyle yapılamamış ve telafi programları ders yılı içinde tamamlanamamıştır. Bunun üzerine Millî Eğitim Bakanlığı yaz tatilinde telafi eğitimi yapılmasına karar vermiştir. Aynı okulda hem sınıf öğretmenleri hem de ikinci görev olarak görevlendirilmiş okul müdürü ve müdür yardımcıları bulunmaktadır.\n\n1739 sayılı Millî Eğitim Temel Kanunu'na göre bu durumdaki izin uygulamasına ilişkin aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Bakanlık öğretmenlerin yaz iznini kısaltabilir; ancak öğretmenlerin izin süresi bir aydan az olamaz.",
+        "B": "Telafi eğitimi nedeniyle öğretmenlerin yaz tatili izni tamamen kaldırılabilir ve yalnızca 15 gün dinlenme verilir.",
+        "C": "İkinci görevle okul yöneticiliği yapan müdür ve müdür yardımcıları da aralıksız iki ay yaz tatili izni kullanır.",
+        "D": "Doğal afet nedeniyle ara verme süresi dört haftayı geçmediği için Bakanlık yaz tatilinde telafi eğitimi yapamaz.",
+        "E": "Rehberlik öğretmenleri tercih danışmanlığı dönemlerinde görevlendirilirse izin süreleri on beş güne kadar düşürülebilir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1739 sayılı Kanun'a göre salgın, doğal afet veya elverişsiz hava koşulları nedeniyle eğitimin 2 haftadan fazla yapılamaması ve telafinin ders yılında tamamlanamaması hâlinde MEB öğretmenlerin yaz iznini kısaltabilir; ancak bu durumda öğretmenlerin izinleri 1 aydan az olamaz. Okul yöneticileri ise yaz tatili rejimine değil 10 yıla kadar 20, 10 yıldan sonra 30 günlük yıllık izin sistemine tabidir.",
+      "ilgili_kavramlar": ["1739 Sayılı Kanun", "Öğretmen İzinleri", "Telafi Programı", "Okul Yöneticisi Yıllık İzni"]
+    },
+    {
+      "id": "mev-t1-s10",
+      "kazanim": "3071 sayılı Kanun hükümlerini okul ve kamu kurumu dilekçe başvurularında uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Türkiye'de yasal olarak ikamet eden ve ülkesi ile Türkiye arasında karşılıklılık esası bulunan yabancı uyruklu bir veli, çocuğunun nakil işlemiyle ilgili bir şikâyetini Türkçe yazdığı; adı, soyadı, imzası ve ikametgâh adresini eksiksiz eklediği bir dilekçeyle sehven okul müdürlüğü yerine ilçe tarım ve orman müdürlüğüne teslim etmiştir.\n\n3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre bu dilekçeyle ilgili izlenmesi gereken doğru işlem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yabancı uyruklu kişiler yalnızca TBMM Dilekçe Komisyonuna başvurabileceği için dilekçe işleme alınmadan kesin olarak reddedilir.",
+        "B": "Dilekçede T.C. kimlik veya pasaport numarası zorunlu unsur sayıldığından başvuru değerlendirme dışı bırakılıp dosyalanır.",
+        "C": "Yanlış makama verilen dilekçe kuruma iade edilip veliden yeniden başvuru yapması istenir ve 60 günlük cevap süresi başlar.",
+        "D": "Alan makam dilekçeyi yetkili makama gönderip veliye bilgi verir; yetkili makam en geç 30 günde gerekçeli cevap verir.",
+        "E": "Yabancıların idari makamlara yaptığı başvuruların cevaplanma süresi 60 gün olduğundan işlem bu süreye göre yürütülür."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "3071 sayılı Kanun'a göre Türkiye'de ikamet eden yabancılar karşılıklılık esası ve Türkçe yazım şartıyla yetkili idari makamlara başvurabilir; zorunlu unsurlar ad-soyad, imza ve iş/ikametgâh adresidir. Konusuyla ilgili olmayan bir idari makama verilen dilekçe yetkili makama gönderilip dilekçe sahibine bilgi verilir ve yetkili idari makam en geç 30 gün içinde gerekçeli cevap verir (60 gün yalnızca TBMM'ye yapılan başvurular içindir).",
+      "ilgili_kavramlar": ["3071 Sayılı Kanun", "Yabancıların Dilekçe Hakkı", "Yanlış Makama Başvuru", "30 Günlük Cevap Süresi"]
+    }
+  ]
+}

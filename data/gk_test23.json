@@ -1,0 +1,327 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-cografya",
+  "modul_adi": "Coğrafya",
+  "test_no": 23,
+  "test_adi": "Coğrafya — Seri 8 (Türkiye İklimi, Basınç Merkezleri, Nüfus ve Turizm)",
+  "sorular": [
+    {
+      "id": "gk-t23-s01",
+      "kazanim": "Türkiye'yi etkileyen yerel rüzgârların oluşum ve sıcaklık etkilerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Yaz mevsiminde kuzey sektörden eserek Ege kıyı kesimini serinleten, Toros Dağları'nı aşıp Akdeniz kıyılarına ulaştığında ise fön etkisi oluşturarak sıcaklığı yükselten rüzgâr aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Güneyden sıcak hava taşıyan Samyeli rüzgârı",
+        "B": "Kışın soğuk getiren Karayel hava akımı",
+        "C": "Ege kıyılarını serinleten Etezyen rüzgârı",
+        "D": "Kuzeydoğudan esen serinletici Poyraz rüzgârı",
+        "E": "Güneybatıdan nem taşıyan sıcak Lodos rüzgârı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Etezyen, yazın kuzey sektörden eserek Ege kıyılarını serinleten ve Torosları aşıp Akdeniz kıyılarına indiğinde fön etkisiyle sıcaklığı 40 °C üzerine çıkarabilen yerel rüzgârdır. Lodos ise güneybatıdan eserek özellikle kışın sıcaklığı ve yağış ihtimalini artıran rüzgârdır.",
+      "ilgili_kavramlar": [
+        "Etezyen",
+        "Fön Etkisi",
+        "Yerel Rüzgârlar",
+        "Akdeniz İklimi"
+      ]
+    },
+    {
+      "id": "gk-t23-s02",
+      "kazanim": "Türkiye'deki kırsal ve köy altı yerleşme türlerinin özelliklerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye'de idari açıdan bir köye bağlı olan köy altı yerleşmeleri içerisinde, sürekli yerleşme niteliği taşıyan ve köy olabilme potansiyeli en yüksek bulunan yerleşme biçimi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sürekli yerleşme niteliği olan Mahalle",
+        "B": "Hayvancılık amaçlı geçici Kom yerleşmesi",
+        "C": "Çadırların kurulduğu geçici Oba yerleşmesi",
+        "D": "Genellikle yaylacılık yapılan Yayla alanı",
+        "E": "Küçükbaş hayvanların barındığı Ağıl yapısı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Mahalle, bir köy sınırları içinde bir veya birkaç evden oluşan sürekli yerleşmedir ve köy olabilme potansiyeli en fazla olan köy altı yerleşmesidir. Kom, oba, yayla ve ağıl ise ağırlıklı olarak geçici ve hayvancılık temelli yerleşmelerdir.",
+      "ilgili_kavramlar": [
+        "Mahalle",
+        "Köy Altı Yerleşmeleri",
+        "Kırsal Yerleşme"
+      ]
+    },
+    {
+      "id": "gk-t23-s03",
+      "kazanim": "Kırsal meskenlerin yapı malzemeleri ile iklim ilişkilerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Karadeniz Bölgesi'nin bol yağışlı kırsal kesimlerinde, zemin neminden ve haşerelerden korunarak ürünleri saklamak amacıyla yüksek ahşap ayaklar üzerine oturtulan geleneksel yapılara ne ad verilir?",
+      "siklar": {
+        "A": "Taş ve kerpiçle örülen geleneksel Hımış evi",
+        "B": "Kıyı kesimlerde yaygın olan Bağdadi yapı tipi",
+        "C": "Karasal iklimde yaygın olan Kerpiç mesken",
+        "D": "Ardahan çevresindeki ahşap Çakatura evi",
+        "E": "Yüksek ayaklı geleneksel Serander yapısı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Serander, Karadeniz Bölgesi'nde aşırı yağışa bağlı ıslak zeminden etkilenmemek ve tahıl ile gıdaları korumak için yüksek ahşap ayaklar üzerine yapılan geleneksel yapıdır. Hımış, ahşap iskeletin taş veya kerpiçle doldurulduğu konut türüdür.",
+      "ilgili_kavramlar": [
+        "Serander",
+        "Ahşap Meskenler",
+        "Karadeniz Bölgesi"
+      ]
+    },
+    {
+      "id": "gk-t23-s04",
+      "kazanim": "Nüfus yoğunluğu türlerinin tanımlarını ve hesaplama biçimlerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir ülkedeki veya coğrafi bölgedeki toplam nüfusun o bölgenin yüz ölçümüne bölünmesiyle elde edilen ve kilometrekareye düşen insan sayısını gösteren yoğunluk türü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ekili alana göre hesaplanan Fizyolojik yoğunluk",
+        "B": "Toplam alana oranlanan Aritmetik yoğunluk",
+        "C": "Çiftçi nüfusuna dayalı Tarımsal nüfus yoğunluğu",
+        "D": "Yaş gruplarını gösteren Bağımlı nüfus oranı",
+        "E": "İller arası göçü ölçen Net göç hızı değeri"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Aritmetik nüfus yoğunluğu toplam nüfusun yüz ölçümüne bölünmesiyle bulunur ve en yaygın kullanılan, ancak kaba dağılışı gösteren ölçüttür. Tarımsal yoğunluk ise tarım-hayvancılıkla geçinen nüfusun tarım alanlarına oranıdır.",
+      "ilgili_kavramlar": [
+        "Aritmetik Nüfus Yoğunluğu",
+        "Tarımsal Yoğunluk",
+        "Fizyolojik Yoğunluk"
+      ]
+    },
+    {
+      "id": "gk-t23-s05",
+      "kazanim": "Akdeniz ikliminin yayılış alanını ve yağış-sıcaklık özelliklerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de görülen Akdeniz iklimiyle ilgili olarak;\nI. Kış mevsiminde özellikle Kasım ile Mayıs arasında cephesel (frontal) yağışlar yaygındır.\nII. Asıl Akdeniz iklimi Ege'de 600-800 metreye, Akdeniz Bölgesi'nde 1000-1200 metreye kadar etkilidir.\nIII. Türkiye'de yıllık sıcaklık ortalamasının ve bulutluluk oranının en yüksek olduğu iklim tipidir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Akdeniz ikliminde Kasım-Mayıs döneminde cephesel yağışlar yaygındır ve asıl Akdeniz iklimi güneyden kuzeye enlem nedeniyle daha alçak yükseltilere kadar çıkar. Ancak bulutluluk oranının en yüksek olduğu iklim Akdeniz değil Karadeniz iklimidir.",
+      "ilgili_kavramlar": [
+        "Akdeniz İklimi",
+        "Cephesel Yağış",
+        "Bulutluluk"
+      ]
+    },
+    {
+      "id": "gk-t23-s06",
+      "kazanim": "Karadeniz ikliminin yağış rejimini ve bölümler arası farklarını açıklama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Karadeniz ikliminin genel ve bölgesel özelliklerine ilişkin olarak;\nI. Yıllık ortalama bağıl nemin en fazla, yıllık sıcaklık farkının ise en az olduğu iklimdir.\nII. İklimin genelinde en fazla yağış ilkbaharda, en az yağış sonbaharda düşmektedir.\nIII. Orta Karadeniz'de yağışın Doğu ve Batı Karadeniz'e göre az olmasında dağların yükseltisinin az ve kıyıya uzak olması etkilidir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Karadeniz iklimi Türkiye'de bağıl nemin en fazla ve yıllık sıcaklık farkının en az olduğu iklimdir; Orta Karadeniz'de dağların geride ve alçak olması yağışı azaltır. İkinci öncül terstir: Karadeniz'de en fazla yağış sonbaharda, en az yağış ilkbaharda düşer.",
+      "ilgili_kavramlar": [
+        "Karadeniz İklimi",
+        "Bağıl Nem",
+        "Orta Karadeniz"
+      ]
+    },
+    {
+      "id": "gk-t23-s07",
+      "kazanim": "Doğu Anadolu soğuk karasal iklimi ile Iğdır mikroklimasını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Doğu Anadolu'daki yarı kurak soğuk iklim bölgesine ilişkin;\nI. Kar yağışı, don olayları ve karın yerde kalma süresinin Türkiye'de en fazla olduğu iklimdir.\nII. Kuzeydoğu Anadolu'daki uzun çayır örtüsü altında çernezyom (kara toprak) toprakları gelişir.\nIII. Iğdır Ovası çevresine göre alçakta kaldığından mikroklima özelliği gösterir ve sulanan alanlarda pamuk yetiştirilebilir.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Doğu Anadolu soğuk karasal iklimi, yüksek karasallık ve yükselti nedeniyle don olayları ve karla örtülü gün sayısında ilk sıradadır. Kuzeydoğu Anadolu'da çernezyom toprakları görülürken, alçakta yer alan Iğdır Ovası mikroklima özelliği sayesinde pamuk tarımına imkân tanır.",
+      "ilgili_kavramlar": [
+        "Doğu Anadolu İklimi",
+        "Çernezyom",
+        "Iğdır Ovası",
+        "Mikroklima"
+      ]
+    },
+    {
+      "id": "gk-t23-s08",
+      "kazanim": "Kırsal yerleşme dokuları ve konut yapı malzemelerini etkileyen doğal etmenleri değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de kırsal yerleşme dokuları ve mesken tipleriyle ilgili olarak;\nI. Yer şekillerinin düz, yağış ve su kaynaklarının az olduğu alanlarda toplu yerleşmeler yaygındır.\nII. Bozkırların geniş yer kaplaması ve malzemenin ucuz olması nedeniyle toprak (kerpiç) meskenler iç kesimlerde yaygındır.\nIII. Dağınık yerleşmeler en fazla Güneydoğu Anadolu ve İç Anadolu ovalarında görülür.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Düz ve su kaynaklarının kısıtlı olduğu bölgelerde toplu yerleşmeler, kurak karasal kesimlerde ise ekonomik olması nedeniyle kerpiç meskenler yaygındır. Dağınık yerleşmeler İç ve Güneydoğu Anadolu'da değil, yer şekilleri engebeli ve suyu bol olan Karadeniz özellikle de Doğu Karadeniz'de yaygındır.",
+      "ilgili_kavramlar": [
+        "Toplu Yerleşme",
+        "Dağınık Yerleşme",
+        "Kerpiç Mesken"
+      ]
+    },
+    {
+      "id": "gk-t23-s09",
+      "kazanim": "Türkiye'nin nüfus sayım tarihini ve yoğunluk göstergelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'nin nüfus sayımları ve nüfus yoğunluklarına ilişkin;\nI. İlk genel nüfus sayımı 1927 yılında yapılmış, son klasik sayım 2000 yılında gerçekleştirilmiştir.\nII. Tarımsal nüfus yoğunluğu, genellikle dağlık alanlarda düşük, geniş tarımsal ovalarda yüksektir.\nIII. 1940-1945 yılları arası, Türkiye'de nüfus artış hızının en düşük olduğu dönemlerden biridir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Türkiye'de ilk nüfus sayımı 1927'de, son klasik sayım 22 Ekim 2000'de yapılmış olup 1940-1945 dönemi İkinci Dünya Savaşı koşullarıyla artış hızının en düşük seyrettiği yıllardandır. Tarımsal nüfus yoğunluğu ise tarım alanlarının dar olduğu dağlık sahalarda yüksek, geniş ovalarda düşüktür.",
+      "ilgili_kavramlar": [
+        "Nüfus Sayımları",
+        "Tarımsal Nüfus Yoğunluğu",
+        "1940-1945 Dönemi"
+      ]
+    },
+    {
+      "id": "gk-t23-s10",
+      "kazanim": "Türkiye'de turizmi etkileyen doğal ve beşerî unsurları değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de turizm faaliyetleri ve turizmi etkileyen faktörlerle ilgili;\nI. Kaplıca ve içmeceler gibi sağlık amaçlı doğal kaynaklar turistik çekicilik oluşturmaktadır.\nII. Hem deniz turizmine hem de kış turizmine elverişli iklim koşullarının bulunması önemli bir avantajdır.\nIII. Türkiye'de turizm potansiyelinin tamamı geliştirilmiş olup ulaşım, tanıtım ve konaklama altyapısında herhangi bir eksiklik yoktur.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kaplıca ve içmeceler ile dört mevsimin sunduğu deniz ve kış turizmi iklim çeşitliliği Türkiye'nin başlıca turizm çekicilikleridir. Buna karşılık ulaşım, tanıtım ve konaklama gibi turizm altyapısındaki eksiklikler Türkiye'de turizmi olumsuz etkileyen faktörler arasında sayılmaktadır.",
+      "ilgili_kavramlar": [
+        "Turizm",
+        "Kaplıcalar",
+        "Turizm Altyapısı"
+      ]
+    },
+    {
+      "id": "gk-t23-s11",
+      "kazanim": "Nüfus yoğunluğu ve hızlı nüfus artışı göstergelerini eğitim ve kalkınma bağlamında yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürü, iki farklı ilçenin okul ve öğretmen ihtiyacını planlarken istatistik raporunu inceler. K ilçesi geniş bir ova üzerinde yer alıp büyük tarım arazilerine sahiptir; L ilçesi ise oldukça dağlık olup tarım alanları dar ve parçalıdır. Her iki ilçede de tarımla geçinen nüfus sayısı birbirine çok yakındır. Bu verilere göre L ilçesi hakkında aşağıdaki yargılardan hangisine kesin olarak ulaşılır?",
+      "siklar": {
+        "A": "Tarımsal nüfus yoğunluğu K ilçesinden daha yüksektir",
+        "B": "Aritmetik nüfus yoğunluğu K ilçesinin yarısı kadardır",
+        "C": "Hizmet sektöründeki çalışan sayısı tarımdan fazladır",
+        "D": "Kış mevsiminde mevsimlik tarım göçü alan bir yerdir",
+        "E": "Sanayi tesislerinin sayısı K ilçesini geride bırakmıştır"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Tarımsal nüfus yoğunluğu, tarım ve hayvancılıkla geçinen nüfusun tarım alanlarına bölünmesiyle bulunur. Tarımcı nüfusları eşit olduğunda, tarım alanı dar olan dağlık L ilçesinin tarımsal nüfus yoğunluğu geniş ovalı K ilçesinden daha yüksek olur.",
+      "ilgili_kavramlar": [
+        "Tarımsal Nüfus Yoğunluğu",
+        "Yer Şekilleri",
+        "Planlama"
+      ]
+    },
+    {
+      "id": "gk-t23-s12",
+      "kazanim": "Mevsimlik iç göçlerin neden ve sonuçlarını bölgesel örneklerle ilişkilendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir coğrafya öğretmeni derste, 'Kırsal kesimdeki ailelerin bir süreliğine tarım işçiliği, yaylacılık veya yaz turizmi amacıyla yer değiştirmesi mevsimlik iç göçleri oluşturur.' bilgisini verdikten sonra öğrencilerden mevsimlik göçlerin sonuçlarına örnekler yazmalarını istemiştir. Öğrencilerin verdiği aşağıdaki örneklerden hangisi mevsimlik iç göçlerle ilgili olarak **söylenemez**?",
+      "siklar": {
+        "A": "Antalya ve Muğla nüfusunun yaz aylarında belirgin artması",
+        "B": "Adana ve Mersin'de yaz ile kış nüfus farkının büyümesi",
+        "C": "Yaylaya çıkma faaliyetinin mevsimlik göç sayılması",
+        "D": "Aydın kıyı ilçelerinde turizme bağlı yaz yoğunluğu oluşması",
+        "E": "Göç edenlerin büyük bölümünün yıl boyu kalıcı konut alması"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Mevsimlik iç göçler belirli bir dönem çalışmak, dinlenmek veya yaylaya çıkmak için yapılan geçici hareketlerdir; bu nedenle göç edenlerin kalıcı olarak yerleşme ve yıl boyu orada konut edinme eğilimi yoktur. Antalya, Muğla, Aydın, Adana ve Mersin mevsimlik nüfus değişiminin belirgin olduğu illerdendir.",
+      "ilgili_kavramlar": [
+        "Mevsimlik İç Göç",
+        "Yaylacılık",
+        "Yaz Turizmi"
+      ]
+    },
+    {
+      "id": "gk-t23-s13",
+      "kazanim": "Güneydoğu Anadolu ikliminin sıcaklık, nem ve bitki örtüsü özelliklerini ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü, Güneydoğu Anadolu Bölgesi'ne düzenlenecek kültür gezisi için hazırlanan öğrenci bilgilendirme broşüründe şu ifadelere yer vermiştir:\n1. Bölge, bağıl nem ve bulutluluğun en az olduğu iklim alanlarından biridir.\n2. Karasallık, enlem ve güneyden gelen sıcak hava akımları yazları aşırı sıcaklığa yol açar.\n3. Bu iklim bölgesinde en fazla yağışı güneydeki ova tabanları alır.\n4. Doğal bitki örtüsü olarak bozkır yaygınken, Toros eteklerinde meşe ormanları görülür.\nBu broşürdeki numaralı ifadelerden hangisi coğrafi gerçeklere göre **yanlıştır**?",
+      "siklar": {
+        "A": "Bağıl nem ve bulutlulukla ilgili 1. maddede verilen bilgi",
+        "B": "Yaz sıcaklık nedenlerini anlatan 2. maddede verilen bilgi",
+        "C": "En fazla yağış alan yeri veren 3. maddedeki bilgi",
+        "D": "Doğal bitki örtüsünü açıklayan 4. maddede verilen bilgi",
+        "E": "Broşürde yer alan 1. ve 2. maddelerin ikisi birlikte"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Güneydoğu Anadolu yarı kurak sıcak iklim bölgesinde en fazla yağışı güneydeki alçak ova tabanları değil, kuzeyde yükselen Toros Dağları'nın güney yamaçları alır. Bağıl nemin azlığı, güneyden gelen sıcak rüzgârlar ve eteklerdeki meşe ormanları doğru bilgilerdir.",
+      "ilgili_kavramlar": [
+        "Güneydoğu Anadolu İklimi",
+        "Toroslar",
+        "Bağıl Nem"
+      ]
+    },
+    {
+      "id": "gk-t23-s14",
+      "kazanim": "İç göçün nedenlerini ve iç göçü önlemeye yönelik çözüm önerilerini değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir mesleki ve teknik Anadolu lisesinde 'Kırsaldan Kente Göçü Önleme Stratejileri' başlıklı proje hazırlayan öğrenciler, çeşitli politika önerileri geliştirmiştir. Aşağıdaki önerilerden hangisi kırsal kalkınmayı sağlayıp iç göçü azaltmaya yönelik doğru politikalardan biri olarak **beklenmez**?",
+      "siklar": {
+        "A": "Sulamalı ve modern tarım yöntemlerinin yaygınlaştırılması",
+        "B": "Tarıma dayalı sanayinin büyük metropollere toplanması",
+        "C": "Kırsal kesimde besi ve ahır hayvancılığının geliştirilmesi",
+        "D": "Eğitim, sağlık, yol ve haberleşme altyapısının güçlendirilmesi",
+        "E": "Kırsal ürünlerin uygun koşullarda pazarlanmasının sağlanması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "İç göçü önlemek için tarıma dayalı sanayi kollarının büyük kentlere değil, tam tersine kırsal kesime kaydırılması gerekir. Sulamalı tarım, modern hayvancılık ve eğitim-sağlık-altyapı yatırımları ise kırsalda istihdamı ve yaşam kalitesini artırarak göçü azaltır.",
+      "ilgili_kavramlar": [
+        "İç Göç",
+        "Kırsal Kalkınma",
+        "Tarıma Dayalı Sanayi"
+      ]
+    },
+    {
+      "id": "gk-t23-s15",
+      "kazanim": "Türkiye'de seyrek nüfuslu alanların doğal nedenlerini sınıflandırma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulun coğrafya kulübü öğrencileri Türkiye'nin seyrek nüfuslu sahalarını 'yer şekilleri uygun olmasına rağmen yağış azlığı nedeniyle seyrek olanlar' ve 'hem iklim hem yer şekilleri olumsuz olduğu için seyrek olanlar' biçiminde iki gruba ayırmaktadır. Buna göre Tuz Gölü çevresi ile Hakkâri ve çevresi sırasıyla hangi gruplarda yer alır?",
+      "siklar": {
+        "A": "Her ikisi de yalnızca yağış azlığı grubunda yer alır",
+        "B": "Tuz Gölü engebe ve soğuk; Hakkâri yağış azlığı grubunda",
+        "C": "Her ikisi de gür orman örtüsü nedeniyle seyrek gruptadır",
+        "D": "Tuz Gölü yağış azlığı; Hakkâri iklim ve yer şekli grubunda",
+        "E": "Tuz Gölü sık nüfuslu; Hakkâri yalnızca yağış azlığı grubunda"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Tuz Gölü çevresi ve Güneydoğu Anadolu'nun kurak alanları yer şekilleri elverişli olduğu hâlde yağış yetersizliği nedeniyle seyrek nüfusludur. Hakkâri ve çevresi ise Doğu Anadolu'nun büyük bölümü gibi hem soğuk iklimi hem de engebeli yer şekilleri nedeniyle seyrek nüfuslanmıştır.",
+      "ilgili_kavramlar": [
+        "Seyrek Nüfuslu Alanlar",
+        "Tuz Gölü Çevresi",
+        "Hakkâri"
+      ]
+    }
+  ]
+}

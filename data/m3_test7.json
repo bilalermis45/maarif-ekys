@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-3",
+  "modul_adi": "Beceriler Çerçevesi (Kavramsal Beceriler, Eğilimler, SDB, Okuryazarlık)",
+  "test_no": 7,
+  "test_adi": "Sosyal-Duygusal Öğrenme Becerileri I (Genel Yapı, Paydaş Rolü ve Benlik Becerileri SDB1)",
+  "sorular": [
+    {
+      "id": "m3-t7-s01",
+      "kazanim": "SDB'nin öğretim programlarındaki konumunu ve 'öğrenme' vurgusunun anlamını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre Sosyal-Duygusal Öğrenme Becerilerinin (SDB) öğretim programlarındaki işlevi aşağıdakilerden hangisinde doğru olarak açıklanmıştır?",
+      "siklar": {
+        "A": "Yalnızca rehberlik derslerine ayrılan bağımsız bir içerik ve tekil öğrenme çıktısı olarak yürütülür.",
+        "B": "Ayrı bir çıktı olmayıp tüm öğretim programlarına nüfuz ederek diğer becerileri destekler.",
+        "C": "Sadece okul dışı kulüp çalışmalarında geliştirilip akademik derslerin kapsamından ayrı tutulur.",
+        "D": "Doğuştan sabit özellikler olarak kabul edildiğinden öğretim yaşantılarıyla değiştirilmesi hedeflenmez.",
+        "E": "Yalnızca temel eğitim kademesinde uygulanıp ortaöğretim programlarında sonlandırılan bir beceri setidir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 1.4.4.1 bölümünde sosyal-duygusal öğrenme becerilerinin ayrı bir içerik veya öğrenme çıktısı olarak değil, öğretim programlarının tamamına nüfuz eden ve diğer becerilerin gelişimini destekleyen bir beceri seti olarak işlev gördüğü belirtilir. Ayrıca kavramdaki 'öğrenme' kelimesi bu becerilerin yaşantılar yoluyla öğrenilebilir, öğretilebilir, gelişebilir ve değişebilir yapıda olduğunu gösterir.",
+      "ilgili_kavramlar": ["Sosyal-Duygusal Öğrenme Becerileri (SDB)", "Programlara Nüfuz Etme", "Öğrenme Yaşantıları"]
+    },
+    {
+      "id": "m3-t7-s02",
+      "kazanim": "Benlik Becerileri (SDB1) altındaki üç temel beceriyi diğer SDB bileşenlerinden ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde kişinin ihtiyacı olan kişisel kaynakları geliştirerek kullanabilmesini ifade eden Benlik Becerileri (SDB1) aşağıdakilerden hangisinde eksiksiz olarak verilmiştir?",
+      "siklar": {
+        "A": "Kendini tanıma, kendini düzenleme ve kendine uyarlama",
+        "B": "Kendini tanıma, iletişim ve sosyal farkındalık becerileri",
+        "C": "Uyum, esneklik ve sorumlu karar verme becerileri",
+        "D": "Kendini düzenleme, iş birliği ve kendini yönetme becerileri",
+        "E": "Öz farkındalık, empati kurma ve sosyal katılım becerileri"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de Benlik Becerileri (SDB1); kendini tanıma (öz farkındalık), kendini düzenleme (öz düzenleme) ve kendine uyarlama (öz yansıtma) olmak üzere üç beceriden oluşur. Uyum, esneklik ve sorumlu karar verme SDB3 Ortak/Birleşik Beceriler; iletişim, iş birliği ve sosyal farkındalık ise SDB2 Sosyal Yaşam Becerileri kapsamındadır.",
+      "ilgili_kavramlar": ["Benlik Becerileri (SDB1)", "Kendini Tanıma", "Kendini Düzenleme", "Kendine Uyarlama"]
+    },
+    {
+      "id": "m3-t7-s03",
+      "kazanim": "SDB1.1, SDB1.2 ve SDB1.3 becerilerinin resmi tanımlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ek-11 tablosunda 'kişisel hedeflere ulaşabilmek için duygu, davranış ve bilişsel stratejilerin izlenip değerlendirilmesi ve pekiştirilerek kontrol edilmesi' biçiminde tanımlanan benlik becerisi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kendini tanıma (öz farkındalık becerisi)",
+        "B": "Kendine uyarlama (öz yansıtma becerisi)",
+        "C": "Kendini düzenleme (öz düzenleme becerisi)",
+        "D": "Sorumlu karar verme becerisi",
+        "E": "Sosyal farkındalık ve çevreyle uyum becerisi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ek-11 tablosunda SDB1.2 Kendini Düzenleme (Öz Düzenleme Becerisi); kişisel hedeflere ulaşabilmek için duygu, davranış ve bilişsel stratejilerin izlenip değerlendirilmesi ve pekiştirilerek kontrol edilmesi olarak tanımlanır. SDB1.1 Kendini Tanıma kişisel özelliklerin duygu-düşünce-davranışlara yansımasının bilincinde olmayı, SDB1.3 Kendine Uyarlama ise değerlendirmelere dayalı tepkilerin oluşturulmasını ifade eder.",
+      "ilgili_kavramlar": ["Kendini Düzenleme (SDB1.2)", "Kendini Tanıma (SDB1.1)", "Kendine Uyarlama (SDB1.3)"]
+    },
+    {
+      "id": "m3-t7-s04",
+      "kazanim": "SDB'nin sarmal yapısını, dinamik uyarlanabilirliğini ve paydaş rolünü analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre Sosyal-Duygusal Öğrenme Becerilerinin uygulanma ilkeleriyle ilgili aşağıdaki yargılardan hangileri doğrudur?\n\nI. Sürdürülebilir olması için tüm eğitim kademelerinde sarmal bir yapıda geliştirilir.\nII. Öğretim uygulamaları öğretmenleri, öğrencileri, okul yöneticilerini, velileri ve diğer paydaşları kapsayacak şekilde planlanmalıdır.\nIII. Süreçteki paydaşların yalnızca kuramsal farkındalık taşımaları yeterli olup davranışlarıyla rol modeli olmaları gerekmez.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de SDB'nin tüm eğitim kademelerinde sarmal yapıda geliştirildiği ve öğretmen, öğrenci, okul yöneticisi, veli ile diğer paydaşları kapsayacak biçimde planlanması gerektiği vurgulanır. III. öncül yanlıştır çünkü metin, tüm paydaşların bu becerilere sahip olmalarının yanı sıra davranışlarıyla rol modeli olarak görülmeleri ve dayanışma içinde bulunmaları gerektiğini açıkça belirtir.",
+      "ilgili_kavramlar": ["Sarmal Yapı", "Paydaş Dayanışması", "Rol Modeli Olma"]
+    },
+    {
+      "id": "m3-t7-s05",
+      "kazanim": "Ek-11'deki SDB1.1 Kendini Tanıma (Öz Farkındalık) göstergelerini SDB1.2 göstergelerinden ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ek-11 tablosunda yer alan SDB1.1 Kendini Tanıma (Öz Farkındalık) Becerisinin süreç bileşenleri ve göstergeleri arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Öğreneceği konularla ilgili eski öğrendiklerini kontrol eder ve önceki bilgilerle ilişkilendirir.",
+        "B": "Öğreneceği konulara veya kavramlara ilişkin uygun düşünme ve öğrenme stratejisini seçer.",
+        "C": "Olaylar ve durumlar karşısında hissettiği duyguları ayırt eder, tanımlar ve ifade eder.",
+        "D": "İçsel ve dışsal motivasyon kaynaklarını ayırt ederek başarı sağladığında kendini ödüllendirir.",
+        "E": "Duygularının davranışlarını nasıl etkilediğini fark eder ve duygusal tepkilerinin nedenlerini araştırır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "İçsel ve dışsal motivasyon kaynaklarını ayırt etmek (SDB1.2.SB2.G3) ile hedefe ulaşma sürecinde başarı sağladığı durumlarda kendisini ödüllendirmek (SDB1.2.SB2.G8), SDB1.1 Kendini Tanıma değil, SDB1.2 Kendini Düzenleme Becerisinin 'Motivasyonunu ayarlamak' süreç bileşenine ait göstergelerdir. Eski öğrendiklerini kontrol etmek, strateji seçmek ve duygusal tepkilerin nedenlerini araştırmak ise SDB1.1 göstergeleridir.",
+      "ilgili_kavramlar": ["Kendini Tanıma (SDB1.1)", "Kendini Düzenleme (SDB1.2)", "Ek-11 Göstergeleri"]
+    },
+    {
+      "id": "m3-t7-s06",
+      "kazanim": "Ek-11'deki SDB1.2 Kendini Düzenleme (Öz Düzenleme) süreç bileşenlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ek-11 Sosyal-Duygusal Öğrenme Becerileri Tablosuna göre SDB1.2 Kendini Düzenleme (Öz Düzenleme) Becerisinin süreç bileşenleri arasında aşağıdakilerden hangileri yer alır?\n\nI. İhtiyaçlarını karşılamaya yönelik hedef belirlemek ve motivasyonunu ayarlamak\nII. Bir hedefi gerçekleştirebilmek için kendi duygu, düşünce ve davranışlarını izlemek ve yönetmek\nIII. Bir hedefi gerçekleştirme sürecinde kendini değerlendirmek ve kendi öğrenme durumunu geliştirmeye yönelik çalışmalar yapmak",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ek-11 tablosunda SDB1.2 Kendini Düzenleme Becerisinin beş süreç bileşeni; ihtiyaçlarını karşılamaya yönelik hedef belirlemek (SB1), motivasyonunu ayarlamak (SB2), hedefi gerçekleştirmek için duygu, düşünce ve davranışlarını izlemek ve yönetmek (SB3), hedefi gerçekleştirme sürecinde kendini değerlendirmek (SB4) ve kendi öğrenme durumunu geliştirmeye yönelik çalışmalar yapmak (SB5) olarak sıralanır. Dolayısıyla üç öncülün tamamı doğrudur.",
+      "ilgili_kavramlar": ["Kendini Düzenleme (SDB1.2)", "Motivasyon Ayarlama", "Öz Değerlendirme"]
+    },
+    {
+      "id": "m3-t7-s07",
+      "kazanim": "SDB1.3 Kendine Uyarlama (Öz Yansıtma) Becerisinin iki süreç bileşenini ve göstergelerini bilme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ek-11 tablosunda SDB1.3 Kendine Uyarlama (Öz Yansıtma) Becerisinin 'Duygu, düşünce ve davranışlarını dönüştürmek' süreç bileşenine ait göstergeler arasında aşağıdakilerden hangisi yer alır?",
+      "siklar": {
+        "A": "Hedefleriyle ilgili çalışmalar yapmak için gerekli araç gereci temin eder ve risk alır.",
+        "B": "Mevcut duygu, düşünce ve davranış değerlendirmelerini yeni durumlara uyumda kullanır.",
+        "C": "Öğrenmek istediği yeni konuları fark ederek ilişkili olmayan bilgileri birbirinden ayırt eder.",
+        "D": "Seçtiği öğrenme yöntemlerinde güçlük çektiği noktaları ortadan kaldırmak için pratik yapar.",
+        "E": "Olaylar karşısında iyi hissettiren ve kötü hissettiren duyguları birbirinden ayırt ederek bilir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ek-11 tablosunda SDB1.3.SB2 'Duygu, düşünce ve davranışlarını dönüştürmek' süreç bileşeninin üç göstergesi; yaptığı değerlendirmeler sonucunda yaşadığı duygulanımı fark etmek (G1), değerlendirmelerden doyum sağlamak (G2) ve bu değerlendirmeleri yeni olay ve durumlara uyum sağlama sürecinde kullanmak (G3) şeklindedir. Araç gereç temini ve risk alma SDB1.2, iyi/kötü hissettiren duyguları bilme ise SDB1.1 göstergesidir.",
+      "ilgili_kavramlar": ["Kendine Uyarlama (SDB1.3)", "Duygu-Düşünce-Davranış Dönüştürme", "Ek-11 Göstergeleri"]
+    },
+    {
+      "id": "m3-t7-s08",
+      "kazanim": "Okul yöneticisinin SDB uygulama planını paydaş katılımı ve program entegrasyonu açısından düzenlemesi",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulda oluşturulan SDB çalışma komisyonu, sosyal-duygusal öğrenme becerilerini yalnızca rehberlik saatlerinde işlenecek ayrı bir konu başlığı olarak planlamış ve okul yöneticileri ile velileri uygulama takvimine dâhil etmemiştir. Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre okul müdürünün bu taslakta yapılmasını istemesi gereken en uygun düzeltme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "SDB alan ve kavramsal becerilerle harmanlanmalı, yönetici ve veliler de davranışsal rol model olarak sürece katılmalıdır.",
+        "B": "SDB'nin akademik derslerle birleştirilmesi ders kazanımlarını zayıflatacağından mevcut ayrı rehberlik dersi planı aynen korunmalıdır.",
+        "C": "Velilerin sürece katılması kurumsal özerkliği azaltacağından yalnızca sınıf öğretmenleri ve okul rehber öğretmenleri görevlendirilmelidir.",
+        "D": "SDB etkinlikleri yalnızca ilkokul düzeyinde uygulanıp ortaokul ve lisede tamamen akademik sınav hazırlığına ağırlık verilmelidir.",
+        "E": "Okul yöneticileri yalnızca idari denetim yapmalı, sosyal-duygusal becerilerde davranışsal rol modelliğini sadece öğretmenlere bırakmalıdır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de SDB'nin ayrı bir içerik ya da öğrenme çıktısı olarak değil alan becerileri ve kavramsal becerilerle harmanlanarak tüm kademelerde sarmal biçimde kazandırılması gerektiği; ayrıca öğretmen, öğrenci, okul yöneticisi, veli ve diğer tüm paydaşların dayanışma içinde sürece katılıp davranışlarıyla rol modeli olmalarının önemi açıkça vurgulanır. Yalnız rehberlik saatleriyle sınırlı planlama bu bütüncül sistem anlayışına aykırıdır.",
+      "ilgili_kavramlar": ["SDB Entegrasyonu", "Paydaş Rolü", "Okul Yöneticisi Liderliği"]
+    },
+    {
+      "id": "m3-t7-s09",
+      "kazanim": "Öğrenci öğrenme senaryosunda SDB1.2 Kendini Düzenleme Becerisinin göstergelerini teşhis etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Sınav hazırlığı yürüten bir öğrenci, önce ihtiyaçlarını tanımlayıp esnek bir çalışma planı hazırlamış; çalışmaya başlamadan önce dikkatini olumsuz etkileyen telefon bildirimlerini kapatmış, görevlerini ertelemekten kaçınmış ve kullandığı not alma tekniğinin verimli olmadığını fark ettiğinde bu tekniği kullanmaktan vazgeçip alternatif bir yöntem belirlemiştir. Bu öğrencinin sergilediği benlik becerisi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kendini tanıma (öz farkındalık becerisi)",
+        "B": "Kendine uyarlama (öz yansıtma becerisi)",
+        "C": "Kendini düzenleme (öz düzenleme becerisi)",
+        "D": "Toplumsal normları kavrama ve uyum becerisi",
+        "E": "Sosyal etkileşim çıktılarını eyleme dönüştürme becerisi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Öğrencinin sergilediği esnek hedef planlama (SDB1.2.SB1.G6), dikkatini olumsuz etkileyen faktörleri kontrol etme (SDB1.2.SB2.G5), işleri ertelemekten kaçınma (SDB1.2.SB3.G2) ve faydalı olmayan öğrenme stratejisini kullanmaktan vazgeçip alternatif geliştirme (SDB1.2.SB5.G2-G4) göstergeleri doğrudan SDB1.2 Kendini Düzenleme (Öz Düzenleme) Becerisinin kapsamındadır. Kendini tanıma ise süreç yönetiminden önce mevcut potansiyel, eski bilgiler ve duyguların farkına varma basamağına odaklanır.",
+      "ilgili_kavramlar": ["Kendini Düzenleme (SDB1.2)", "Öğrenme Stratejileri", "Ek-11 Göstergeleri"]
+    },
+    {
+      "id": "m3-t7-s10",
+      "kazanim": "Sınıf içi yansıtma senaryosunda SDB1.3 Kendine Uyarlama (Öz Yansıtma) Becerisini ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir öğretmen, dönem içi sunum performanslarının ardından öğrencilerden kendi mevcut duygu, düşünce ve davranışlarını inceleyip değerlendirmelerini, bu tepkileri ortaya çıkaran faktörleri tanımlamalarını ve yaptıkları değerlendirmelerden elde ettikleri çıkarımları yeni olay ve durumlara uyum sağlama sürecinde kullanmalarını istemiştir. Öğretmenin bu etkinlikte doğrudan geliştirdiği benlik becerisi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kendini tanıma (öz farkındalık becerisi)",
+        "B": "Kendini düzenleme (öz düzenleme becerisi)",
+        "C": "İletişimin önündeki engelleri kaldırma becerisi",
+        "D": "Kendine uyarlama (öz yansıtma becerisi)",
+        "E": "Grup iletişimine etkin katılma becerisi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin Ek-11 tablosunda mevcut duygu, düşünce ve davranışlarını inceleme, değerlendirme, bunları ortaya çıkaran faktörleri tanımlama (SDB1.3.SB1) ve yapılan değerlendirmeleri yeni olay ve durumlara uyum sağlama sürecinde kullanma (SDB1.3.SB2.G3) doğrudan SDB1.3 Kendine Uyarlama (Öz Yansıtma) Becerisinin göstergeleridir. Kendini düzenleme (SDB1.2) ise hedefe dönük planlama, motivasyon kontrolü ve izleme-yönetme süreçlerini merkeze alır.",
+      "ilgili_kavramlar": ["Kendine Uyarlama (SDB1.3)", "Kendini Değerlendirme", "Duygu-Düşünce-Davranış Dönüştürme"]
+    }
+  ]
+}

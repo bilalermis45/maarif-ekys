@@ -1,0 +1,752 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "konular": [
+    {
+      "id": "konu-mev-01",
+      "ders_id": "mevzuat",
+      "unit_id": "mev-anayasa",
+      "baslik": "T.C. Anayasası",
+      "alt_baslik": "Temel İlkeler, Yasama-Yürütme-Yargı, Temel Haklar ve Kanunsuz Emir",
+      "sure_dk": 14,
+      "ozet": "1982 T.C. Anayasası; devletin şeklini, değiştirilemez ilk üç maddesini, kuvvetler ayrılığı ilkesini, temel hak ve ödevlerin sınırlandırılma/durdurulma rejimini ve kamu görevlilerini doğrudan ilgilendiren idare esasları ile kanunsuz emir kurallarını belirleyen en üst hukuk normudur.",
+      "kilit_maddeler": [
+        {
+          "baslik": "İlk 4 Madde ve Devletin Temel Nitelikleri",
+          "icerik": "1. madde Devletin şeklinin Cumhuriyet olduğunu; 2. madde toplumun huzuru, millî dayanışma ve adalet anlayışı içinde insan haklarına saygılı, Atatürk milliyetçiliğine bağlı, demokratik, laik ve sosyal bir hukuk Devleti niteliklerini; 3. madde ülkesi ve milletiyle bölünmez bütünlüğü, dili Türkçe, beyaz ay yıldızlı al bayrağı, İstiklal Marşı ve başkent Ankara'yı düzenler. 4. madde gereğince ilk üç madde değiştirilemez ve değiştirilmesi teklif dahi edilemez.",
+          "kodlama": {
+            "kod": "1 Cumhuriyet – 2 Nitelik – 3 Bütünlük ve Semboller – 4 Değişmezlik Kalkanı",
+            "acilim": "1. madde devletin şekli (Cumhuriyet), 2. madde temel nitelikler (insan haklarına saygılı, Atatürk milliyetçiliğine bağlı, demokratik-laik-sosyal hukuk devleti), 3. madde bütünlük-dil-bayrak-marş-başkent, 4. madde ilk üç maddenin değiştirilemeyeceği ve teklif dahi edilemeyeceği hükmüdür."
+          }
+        },
+        {
+          "baslik": "Kuvvetler Ayrılığı: Yasama, Yürütme ve Yargı",
+          "icerik": "Yasama yetkisi Türk Milleti adına TBMM'ye aittir ve devredilemez (600 milletvekili, seçimler 5 yılda bir aynı günde yapılır; toplantı yeter sayısı üye tamsayısının 1/3'ü = 200, karar yeter sayısı katılanların salt çoğunluğu olup 1/4+1'den = 151'den az olamaz). Yürütme yetki ve görevi Cumhurbaşkanına aittir (40 yaş, yükseköğrenim, 5 yıl görev süresi, en fazla 2 dönem). Yargı yetkisi Türk Milleti adına bağımsız ve tarafsız mahkemelerce kullanılır; Yüksek Mahkemeler Anayasa Mahkemesi (15 üye, 12 yıl, 45 yaş şartı, 65 yaş emeklilik), Yargıtay, Danıştay ve Uyuşmazlık Mahkemesidir.",
+          "kodlama": {
+            "kod": "600 Vekil 5 Yıl – Cumhurbaşkanı 40 Yaş 2 Dönem – AYM 15 Üye 12 Yıl (45-65 Yaş)",
+            "acilim": "TBMM 600 vekil ve 5 yılda bir seçim (200 toplantı, en az 151 karar); Cumhurbaşkanı 40 yaş, yükseköğrenim, 5 yıl ve en fazla 2 dönem; Anayasa Mahkemesi 15 üye, 12 yıl görev, 45 yaş şartı ve 65 yaş emeklilik."
+          }
+        },
+        {
+          "baslik": "Temel Hak ve Hürriyetlerin Sınırlanması ve Durdurulması",
+          "icerik": "Temel haklar özlerine dokunulmaksızın yalnızca kanunla sınırlandırılabilir; kişi hakları ile siyasi haklar Cumhurbaşkanlığı kararnamesiyle düzenlenemez. Savaş, seferberlik veya olağanüstü hâllerde milletlerarası hukuk yükümlülükleri ihlal edilmeden ölçülü biçimde durdurulabilir. Cumhurbaşkanı en fazla 6 ay OHAL ilan edebilir; karar aynı gün Resmî Gazete'de yayımlanıp TBMM onayına sunulur ve TBMM her defasında en çok 4 ay uzatabilir (savaş hâlinde 4 ay sınırı aranmaz).",
+          "kodlama": {
+            "kod": "Özüne Dokunma, Yalnız Kanunla Sınırla | OHAL 6 Ay İlan – 4 Ay Uzatma",
+            "acilim": "Temel haklar özlerine dokunulmadan yalnız kanunla sınırlandırılır; kişi ve siyasi haklar Cumhurbaşkanlığı kararnamesiyle düzenlenemez. Cumhurbaşkanı en çok 6 ay OHAL ilan eder, TBMM her defasında en çok 4 ay uzatır (savaş hâlinde 4 ay sınırı aranmaz)."
+          }
+        },
+        {
+          "baslik": "İdarenin Esasları, Kanunsuz Emir ve Eğitim Hakkı",
+          "icerik": "İdare kuruluş ve görevleriyle bir bütündür; illerin idaresi yetki genişliği, mahallî idareler yerinden yönetim esasına dayanır ve merkezî idare bunlar üzerinde idari vesayet yetkisi kullanır. Kamu görevlisi üstünün emrini mevzuata aykırı görürse yerine getirmez ve bildirir; üst yazılı ısrar ederse yerine getirir ve sorumluluk emri verene geçer. Ancak konusu suç teşkil eden emir hiçbir suretle yerine getirilmez. Eğitim ve öğretim hakkı (Sosyal ve Ekonomik Haklar) kapsamında kimse öğrenim hakkından yoksun bırakılamaz.",
+          "kodlama": {
+            "kod": "Aykırı Emirde Yazılı Israr Sorumluluğu Amire Geçirir, Suç Emri Asla Yapılmaz",
+            "acilim": "Mevzuata aykırı emir yerine getirilmez ve bildirilir; üst yazılı ısrar ederse yapılır ve sorumluluk amire geçer. Konusu suç teşkil eden emir yazılı olsa bile hiçbir suretle yerine getirilmez. İllerde yetki genişliği, mahallî idarelerde yerinden yönetim ve idari vesayet esastır."
+          }
+        },
+        {
+          "baslik": "Kritik Anayasal Süreler ve Çoğunluklar",
+          "icerik": "Cumhurbaşkanı TBMM'nin kabul ettiği kanunları 15 gün içinde yayımlar; TBMM geri gönderilen kanunu üye tamsayısının salt çoğunluğuyla (301) aynen kabul ederse yayımlanır. Anayasa değişikliği en az 1/3 (200) milletvekilinin yazılı teklifiyle önerilir, Genel Kurulda iki defa görüşülür ve en az 3/5 (360) gizli oyla kabul edilir. AYM'de doğrudan iptal davası açma süresi 60 gün, bütçe teklifi sunma süresi malî yılbaşından en az 75 gün öncedir.",
+          "kodlama": {
+            "kod": "15 Gün Yayım – 60 Gün AYM İptal – 75 Gün Bütçe | 200 Teklif – 301 İade – 360 Anayasa",
+            "acilim": "Cumhurbaşkanı kanunu 15 günde yayımlar; TBMM geri gönderilen kanunu 301 oyla aynen kabul eder. Anayasa değişikliği en az 200 (1/3) teklif ve en az 360 (3/5) gizli oyla kabul edilir. AYM doğrudan iptal davası 60 gün, bütçe teklifi malî yılbaşından en az 75 gün öncedir."
+          }
+        }
+      ],
+      "sinav_tuzagi": "ÖSYM iki noktadan sık vurur: Birincisi, 'Eğitim ve Öğrenim Hakkı' Kişi Hakları değil Sosyal ve Ekonomik Haklar bölümündedir; 'Dilekçe, Bilgi Edinme ve Kamu Denetçisine Başvurma' ise Siyasi Haklar bölümündedir. İkincisi, OHAL ilanı en fazla 6 ay, TBMM uzatması her defasında en fazla 4 aydır; ayrıca yazılı ısrar olsa bile konusu suç teşkil eden emir asla yerine getirilemez.",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Okul Müdürünün Kanunsuz Emir Karşısındaki Tutumu",
+        "senaryo": "Bir ilçe yöneticisi, okul müdüründen resmî ihale mevzuatına aykırı biçimde fatura kesilmesini ve sahte teslim tutanağı düzenlenmesini sözlü olarak ister. Okul müdürü önce bu işlemin hukuka aykırı olduğunu bildirir; yöneticinin yazılı emir vermesi ihtimalinde dahi evrakta sahtecilik Türk Ceza Kanunu'na göre suç teşkil ettiği için Anayasa'nın kanunsuz emir hükmü uyarınca emri kesinlikle yerine getirmez."
+      },
+      "hafiza_sifresi": {
+        "kod": "Meclis 200-151-301-360 Merdiveni | OHAL 6 İlan – 4 Uzatma",
+        "acilim": "TBMM: 200 toplantı (1/3), 151 en az karar (1/4+1), 301 salt çoğunluk (geri gönderilen kanun), 360 anayasa değişikliği (3/5). OHAL: Cumhurbaşkanı en çok 6 ay ilan eder, TBMM her defasında en çok 4 ay uzatır. Anayasa Mahkemesi: 15 üye (3 TBMM + 12 Cumhurbaşkanı), 12 yıl görev, 45 yaş şartı, 65 yaş emeklilik.",
+        "sembol": "⚖️"
+      },
+      "basit_anlatim": {
+        "ozet": "Anayasa devletin ana kural kitabıdır; hiçbir kanun, kararname, yönetmelik veya amir emri Anayasa'nın üstüne çıkamaz.",
+        "adimlar": [
+          "Değiştirilemez ilk 3 maddeyi (Cumhuriyet, temel nitelikler, bütünlük-dil-bayrak-marş-başkent) ve koruma kalkanı olan 4. maddeyi temel taş olarak bil.",
+          "Hakları üç kutuya ayır: Kişi Hakları (dokunulmazlık, özel hayat), Sosyal Haklar (eğitim, sendika, sağlık), Siyasi Haklar (oy, parti, dilekçe).",
+          "Kanunsuz emirde iki aşamayı ayır: Mevzuata aykırı emir yazılı ısrarla yapılır (sorumluluk amire geçer), suç olan emir yazılı olsa bile ASLA yapılmaz.",
+          "Yüksek Mahkemelerin dörtlüsünü (AYM, Yargıtay, Danıştay, Uyuşmazlık) ve HSK'nın yüksek mahkeme değil kurul olduğunu (13 üye, başkanı Adalet Bakanı) unutma."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "1982 T.C. Anayasası'na göre aşağıdakilerden hangisi Cumhurbaşkanlığı kararnamesi ile **düzenlenemez**?",
+        "secenekler": [
+          "Üst kademe kamu yöneticilerinin atanma usul ve esasları",
+          "Kişi hakları ve ödevleri ile siyasi haklar ve ödevler",
+          "Millî Güvenlik Kurulu Genel Sekreterliğinin teşkilatı ve görevleri",
+          "Bakanlıkların merkez ve taşra teşkilatına dair yürütme düzenlemeleri"
+        ],
+        "dogru_index": 1,
+        "aciklama": "Anayasa'ya göre ikinci kısmın birinci ve ikinci bölümlerinde yer alan temel haklar, kişi hakları ve ödevleriyle dördüncü bölümde yer alan siyasi haklar ve ödevler Cumhurbaşkanlığı kararnamesiyle düzenlenemez. Üst kademe kamu yöneticilerinin atanması ve MGK Genel Sekreterliğinin teşkilatı ise Anayasa'da doğrudan Cumhurbaşkanlığı kararnamesiyle düzenleneceği belirtilen alanlardır."
+      }
+    },
+    {
+      "id": "konu-mev-02",
+      "ders_id": "mevzuat",
+      "unit_id": "mev-222",
+      "baslik": "222 Sayılı İlköğretim ve Eğitim Kanunu",
+      "alt_baslik": "Mecburi İlköğretim Çağı, Devamsızlık Cezaları, Okul Arazileri ve Gelirler",
+      "sure_dk": 12,
+      "ozet": "222 sayılı Kanun; 6-14 yaş mecburi ilköğretim çağını, mecburi ve isteğe bağlı ilköğretim kurumlarını, devamsızlık bildirim ve idari para cezası sürecini, okul binalarının çevre güvenliği mesafesini (100 metre) ve ilköğretimin özel gelir oranlarını düzenler.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Mecburi İlköğretim Çağı, Kurum Türleri ve Uzatma",
+          "icerik": "Mecburi ilköğretim çağı 6-14 yaş gruplarını kapsar ve o yılın 31 Aralık tarihinde 72 ayını dolduran çocuklar için başlar. İlköğretim 4 yıl zorunlu ilkokul + 4 yıl zorunlu ortaokuldan oluşur. Mecburi kurumlar: ilköğretim okulları (gündüzlü, pansiyonlu, yatılı, gezici), yetiştirici ve tamamlayıcı sınıflar/kurslar ile özel eğitim okullarıdır. İsteğe bağlı kurumlar ise okul öncesi eğitim kurumları ile tamamlayıcı sınıflar ve kurslardır. Çağı bitirip okulu bitiremeyenlere en çok 2 öğretim yılı uzatma verilir; yine bitiremezse tasdikname ile kaydı silinir.",
+          "kodlama": {
+            "kod": "72 Ay = 6-14 Yaş Zorunlu Çağ | 4+4 Yıl, En Çok 2 Yıl Uzatma",
+            "acilim": "6-14 yaş mecburi çağ o yılın 31 Aralık tarihinde 72 ayını doldurmakla başlar; 4 yıl ilkokul + 4 yıl ortaokul zorunludur. Yetiştirici ve tamamlayıcı sınıflar/kurslar mecburi, yalnız tamamlayıcı sınıflar/kurslar ile okul öncesi isteğe bağlıdır. Bitiremeyene en çok 2 öğretim yılı uzatma verilir."
+          }
+        },
+        {
+          "baslik": "Süreler, Sınıf Mevcudu ve Çizelge Yükümlülükleri",
+          "icerik": "Öğretim yılı, derslerin başlamasından 1 hafta önceki tarihten son sınıf sınavlarının bittiği güne kadarki süredir. İlköğretim Haftası Eylül ayının 3. haftasıdır. Birleştirilmiş sınıflar dâhil bir öğretmene düşen öğrenci sayısı 40 kişiden fazla olamaz. Muhtarlar derslere başlamadan en az 15 gün önce okul müdürüyle iş birliği yaparak çağ çocukları için 3 nüsha çizelge hazırlar. Öğrencilere bir yıl içinde okul idarelerince en çok 15 gün izin verilebilir; öğretmenler yaz tatilinde aralıksız 2 ay izinlidir.",
+          "kodlama": {
+            "kod": "Eylül 3. Hafta – 40 Öğrenci Sınırı – 15 Gün İzin ve Muhtar Çizelgesi",
+            "acilim": "İlköğretim Haftası Eylül'ün 3. haftasıdır. Birleştirilmiş sınıflar dâhil bir öğretmene düşen öğrenci sayısı 40'ı geçemez. Muhtar derslerden en az 15 gün önce 3 nüsha çizelge hazırlar; öğrenciye yılda en çok 15 gün izin, öğretmene yaz tatilinde aralıksız 2 ay izin verilir."
+          }
+        },
+        {
+          "baslik": "Devamsızlık Takibi ve İdari Para Cezaları",
+          "icerik": "Veli, özrü yüzünden okula gidemeyen çocuğun durumunu en geç 3 gün içinde okul idaresine bildirmelidir. Çocuğunu göndermeyen veli/vasi/aile başkanı köylerde muhtarlığa, diğer yerlerde mülki amirliğe hemen bildirilir ve durum ilgiliye en geç 3 gün içinde tebliğ edilir. Tebliğe rağmen devam etmeyen her gün için 15 TL; buna rağmen göndermeyen veya sebebini bildirmeyen veli/vasiye 500 TL; sorulan sorulara cevap vermeyen veya gerçeğe aykırı beyanda bulunanlara 100 TL; izinsiz özel kurs/dershanelere öğrenci kabul edenlere 400 TL-1.000 TL idari para cezası Mahallî Mülkî Amir tarafından verilir.",
+          "kodlama": {
+            "kod": "3 Gün Bildirim – 3 Gün Tebliğ | Günlük 15 TL, Israr 500 TL, Yalan Beyan 100 TL (Mülki Amir)",
+            "acilim": "Veli özrü en geç 3 günde okula bildirir; mülki amir/muhtar en geç 3 günde tebliğ eder. Devamsız her gün 15 TL, ısrarda 500 TL, gerçeğe aykırı beyanda 100 TL, izinsiz kursa kabulde 400-1.000 TL idari para cezasını Mahallî Mülkî Amir verir."
+          }
+        },
+        {
+          "baslik": "100 Metre Kuralı, Okul Arazileri ve Gelir Oranları",
+          "icerik": "Meyhane, kahvehane, kıraathane, bar, elektronik oyun merkezi gibi umuma açık yerler ile açık alkollü içki satılan yerler okul binalarından kapıdan kapıya en az 100 metre uzakta olmalıdır (turizm yoğun yörelerde okul tatil dönemlerinde aranmaz). Okula gelir sağlamak için seçilen topraklar 50 dekardan fazla olamaz; köy okulu bitişiğinde 2-10 dekar arazi, öğretmen bahçesi ise 500-1.000 m² olur. Gelirler: Devlet gelirlerinin en az %2'si (ilk 10 yıl %3), özel idare yıllık gelirlerinin en az %20'si, köy bütçesi genel gelirlerinin en az %10'u ilköğretime ayrılır; bu ödeneklerin %30'undan fazlası personel giderine ayrılamaz.",
+          "kodlama": {
+            "kod": "100 Metre Koruma Kalkanı | Gelirler: Devlet %2 – Köy %10 – Özel İdare %20 (Personel Tavanı %30)",
+            "acilim": "Umuma açık eğlence/içki yerleri okula kapıdan kapıya en az 100 metre uzak olmalıdır. Gelir arazisi en çok 50 dekar, köy uygulama bahçesi 2-10 dekar, öğretmen bahçesi 500-1.000 m²'dir. Gelir payları: Devlet %2 (ilk 10 yıl %3), Köy %10, Özel İdare %20; personel gideri üst sınırı %30."
+          }
+        }
+      ],
+      "sinav_tuzagi": "Adaylar en çok 'Devamsızlık cezasını kim verir?' ve 'Yetiştirici ve tamamlayıcı' ayrımında yanılır: 222 sayılı Kanun'daki tüm idari para cezalarını okul müdürü veya ilçe MEM değil, Mahallî Mülkî Amir (vali/kaymakam) verir! Ayrıca 'Yetiştirici ve tamamlayıcı sınıflar/kurslar' mecburi, yalnızca 'Tamamlayıcı sınıflar/kurslar' ise isteğe bağlı kurumdur.",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Devamsız Öğrencide Okul Müdürünün Yasal Takip Zinciri",
+        "senaryo": "İlkokul müdürü, velisinin 3 gün içinde hiçbir özür bildirmediği 2. sınıf öğrencisi için köylerde muhtarlığa, ilçe merkezinde ise kaymakamlığa durumu derhâl bildirir. Kaymakamlığın en geç 3 gün içinde yaptığı tebliğe rağmen öğrenci okula gönderilmezse, okul idaresinin tespit ettiği devamsız her gün için 15 TL ve ısrar hâlinde 500 TL idari para cezası mülki amirce kesilir."
+      },
+      "hafiza_sifresi": {
+        "kod": "72 Ay = 6-14 Yaş Zorunlu Çağ | 3 Günde Bildir, 3 Günde Tebliğ, Günlük 15 TL – Israrda 500 TL",
+        "acilim": "Mecburi ilköğretim çağı 31 Aralık'ta 72 ayını dolduran 6-14 yaş grubudur (en çok 2 yıl uzatma). Devamsızlıkta veli 3 günde okula bildirir, mülki amir/muhtar 3 günde tebliğ eder; günlük 15 TL, ısrarda 500 TL, yalan beyanda 100 TL cezayı Mahallî Mülkî Amir verir. Gelirler: Devlet %2, Köy %10, Özel İdare %20; personel tavanı %30.",
+        "sembol": "🏫"
+      },
+      "basit_anlatim": {
+        "ozet": "222 sayılı Kanun, 6-14 yaş arasındaki her çocuğun ilköğretim sıralarında olmasını garanti altına alan okul-veli-mülki amir koruma yasasıdır.",
+        "adimlar": [
+          "Yaş ve süreleri sabitle: 6-14 yaş (31 Aralık'ta 72 ay), en çok 2 yıl uzatma, en çok 40 öğrenci/öğretmen, yılda en çok 15 gün öğrenci izni.",
+          "Devamsızlık merdivenini ezberle: 3 gün veli bildirimi -> mülki amir/muhtar 3 günde tebliğ -> günlük 15 TL -> ısrarda 500 TL (yetkili: Mahallî Mülkî Amir).",
+          "Mekân ölçülerini ayır: Eğlence yeri 100 m, gelir arazisi en çok 50 dekar, köy uygulama bahçesi 2-10 dekar, öğretmen bahçesi 500-1.000 m².",
+          "Gelir yüzdelerini sırayla kodla: Devlet %2, Köy %10, Özel İdare %20, personel harcama tavanı %30."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre mülki amirlikçe yapılan tebliğe rağmen çocuğunu okula göndermemekte ısrar eden ve göndermeme sebebini bildirmeyen veliye uygulanacak 500 TL idari para cezasını vermeye yetkili merci aşağıdakilerden hangisidir?",
+        "secenekler": [
+          "Okul müdürü",
+          "İlçe millî eğitim müdürü",
+          "Mahallî mülkî amir",
+          "İlköğretim müfettişi"
+        ],
+        "dogru_index": 2,
+        "aciklama": "222 sayılı Kanun'da yer alan tüm idari para cezaları (günlük 15 TL, ısrar hâlinde 500 TL, gerçeğe aykırı beyanda 100 TL, izinsiz kurslara kabulde 400-1.000 TL) Mahallî Mülkî Amir tarafından verilir. Okul müdürü yalnızca devamsızlığı tespit eder ve yetkili makama bildirir."
+      }
+    },
+    {
+      "id": "konu-mev-03",
+      "ders_id": "mevzuat",
+      "unit_id": "mev-657",
+      "baslik": "657 Sayılı Devlet Memurları Kanunu",
+      "alt_baslik": "Temel İlkeler, Adaylık, İzinler, Disiplin Cezaları, Süreler ve Görevden Uzaklaştırma",
+      "sure_dk": 16,
+      "ozet": "657 sayılı DMK, EKYS mevzuat bölümünün omurgasıdır. Sınıflandırma-kariyer-liyakat ilkeleri, 1-2 yıllık adaylık süreci, tüm izin türleri, 5 kademeli disiplin cezası sistemi, zamanaşımı/itiraz/silinme süreleri ve görevden uzaklaştırma tedbiri her yıl doğrudan veya senaryo sorusu olarak gelmektedir.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Temel İlkeler, Adaylık ve Göreve Başlama/Çekilme Süreleri",
+          "icerik": "Üç temel ilke: Sınıflandırma (12 hizmet sınıfı), Kariyer ve Liyakat. Adaylık süresi 1 yıldan az 2 yıldan çok olamaz ve bu sürede başka kuruma nakil yapılamaz; adaylık içinde aylıktan kesme veya kademe ilerlemesinin durdurulması cezası alanların ilişiği kesilir. Asli memur en geç 1 ay içinde yemin eder. Aynı yere atanan tebliğ gününü izleyen iş günü, başka yere atanan 15 gün içinde hareket eder. Çekilmede: Usulüne uygun çekilen 6 ay, usulsüz çekilen 1 yıl, devir-teslim yapmadan çekilen 3 yıl, OHAL/savaş/afette izinsiz çekilen bir daha memur olamaz; kesintisiz 10 gün özürsüz göreve gelmemek çekilmiş sayılma (müstafi) sebebidir.",
+          "kodlama": {
+            "kod": "Adaylık 1-2 Yıl | Çekilme Merdiveni: 6 Ay – 1 Yıl – 3 Yıl – Bir Daha Asla | 10 Günde Müstafi",
+            "acilim": "Adaylık en az 1, en çok 2 yıldır; başka kuruma nakil yapılamaz. Aynı yere atanan ertesi iş günü, başka yere atanan 15 günde hareket eder; asli memur 1 ayda yemin eder. Usullü çekilen 6 ay, usulsüz 1 yıl, devir-teslimsiz 3 yıl, OHAL/savaş/afette izinsiz çekilen bir daha memur olamaz; kesintisiz 10 gün özürsüz gelmeyen çekilmiş sayılır."
+          }
+        },
+        {
+          "baslik": "Yıllık, Mazeret, Hastalık, Refakat ve Aylıksız İzinler",
+          "icerik": "Yıllık izin 1-10 yıl (10 dâhil) için 20 gün, 10 yıldan fazla için 30 gündür (öğretmenler yaz ve dinlenme tatillerinde izinli sayılır). Analık izni doğum öncesi 8 + sonrası 8 = 16 hafta (çoğul gebelikte +2 hafta, 3 haftaya kadar çalışılabilir); babalık 10 gün; evlenme/ölüm 7 gün; mazeret izni yılda 10 gün (+10 gün öğretmenler hariç yıllık izinden düşülerek). Süt izni ilk 6 ay günde 3 saat, ikinci 6 ay günde 1,5 saat. Hastalık izni kanser/verem/akıl hastalığında 18 aya, diğerlerinde 12 aya kadar (+1 kat uzatılabilir). Refakat izni 3 ay (+1 kat). Doğum/evlat edinme aylıksız izni 24 ay; 5 hizmet yılını doldurana memuriyeti boyunca en çok 2 defada toplam 1 yıl aylıksız izin verilebilir.",
+          "kodlama": {
+            "kod": "20-30 Yıllık | 8+8 Analık – 10 Babalık – 7 Evlilik/Ölüm – 10 Mazeret | 18-12 Hastalık, 3+3 Refakat",
+            "acilim": "Yıllık izin 1-10 yıl 20 gün, 10+ yıl 30 gün. Analık 8+8 hafta, babalık 10 gün, evlenme/ölüm 7 gün, mazeret 10 gün (+10 gün öğretmenler hariç). Süt izni ilk 6 ay günde 3 saat, ikinci 6 ay 1,5 saat. Hastalık kanser/verem/akılda 18 ay, diğerlerinde 12 ay (+1 kat); refakat 3 ay (+1 kat); doğum aylıksız 24 ay, 5 yılını doldurana en çok 2 defada 1 yıl."
+          }
+        },
+        {
+          "baslik": "5 Disiplin Cezası ve Kritik Devamsızlık/Fiil Ayrımları",
+          "icerik": "1) Uyarma: Göreve geç gelme, erken ayrılma, kılık-kıyafet, usulsüz müracaat. 2) Kınama: Amire hal-hareketle saygısızlık, hizmet dışında itibarı sarsma, yetkisiz basına demeç, resmî eşyayı özel işte kullanma veya kaybetme. 3) Aylıktan kesme (1/30 - 1/8): Özürsüz 1-2 gün gelmeme, amire sözle saygısızlık, hizmet içinde itibarı sarsma, resmî eşyayı menfaat için kullanma. 4) Kademe ilerlemesinin durdurulması (1-3 yıl): Özürsüz ve kesintisiz 3-9 gün gelmeme, sarhoş gelme, ticaret yapma, gerçeğe aykırı belge, hakaret/tehdit, mal bildiriminde bulunmama. 5) Memurluktan çıkarma: Yılda toplam 20 gün özürsüz gelmeme, siyasi partiye girme, ideolojik boykot/grev, 5816'ya aykırılık.",
+          "kodlama": {
+            "kod": "5 Basamak Disiplin Merdiveni: 1-2 Kesme, 3-9 Kademe, 20 Çıkarma | Hal Kınama, Söz Kesme, Hakaret Kademe",
+            "acilim": "5 ceza: Uyarma, Kınama, Aylıktan Kesme (1/30-1/8), Kademe Durdurma (1-3 yıl), Çıkarma. Özürsüz devamsızlıkta 1-2 gün aylıktan kesme, 3-9 gün kesintisiz kademe durdurma, yılda toplam 20 gün çıkarma verilir. Amire hal-hareketle saygısızlık kınama, sözle saygısızlık aylıktan kesme, hakaret/tehdit kademe durdurmadır."
+          }
+        },
+        {
+          "baslik": "Disiplin Yetkileri, Savunma, Karar, İtiraz, Zamanaşımı ve Silinme",
+          "icerik": "Uyarma, kınama, aylıktan kesmeyi disiplin amiri; kademe durdurmayı disiplin kurulu kararıyla atamaya yetkili amir (illerde vali); çıkarmayı Yüksek Disiplin Kurulu verir. Savunma süresi en az 7 gündür. Soruşturma zamanaşımı ilk 4 cezada 1 ay, çıkarmada 6 ay; ceza verme zamanaşımı her hâlde 2 yıldır. Karar süresi: disiplin amiri 15 gün, disiplin kurulu 30 gün, YDK 6 ay. İtiraz süresi tebliğden itibaren 7 gündür (itiraz mercii 30 günde karar verir). Özlük dosyasından silinme: uyarma ve kınama 5 yıl, aylıktan kesme ve kademe durdurma 10 yıl sonra istenir. Ayrıca aylıktan kesme alan 5 yıl, kademe durdurma alan 10 yıl üst kadrolara atanamaz.",
+          "kodlama": {
+            "kod": "1 Ay – 6 Ay – 2 Yıl Merdiveni | 7 Savunma-İtiraz, 15 Amir, 30 Kurul, 6 Ay YDK | 5-10 Yıl Silinme",
+            "acilim": "Soruşturma zamanaşımı ilk 4 cezada 1 ay, çıkarmada 6 ay; ceza verme zamanaşımı her hâlde 2 yıldır. Savunma ve itiraz süresi 7 gün; karar süresi amirde 15 gün, kurulda ve itiraz merciinde 30 gün, YDK'da 6 aydır. Özlükten silinme uyarma-kınamada 5 yıl, aylıktan kesme ve kademe durdurmada 10 yıldır."
+          }
+        },
+        {
+          "baslik": "Görevden Uzaklaştırma Tedbiri",
+          "icerik": "Bir disiplin cezası değil, ihtiyati tedbirdir. Yetkililer: Atamaya yetkili amirler, bakanlık ve genel müdürlük müfettişleri, illerde valiler, ilçelerde kaymakamlar (ilçe idare şube başkanları için vali muvafakati şart). Tedbiri izleyen 10 iş günü içinde soruşturmaya başlanması şarttır. Bu sürede aylığın 2/3'ü ödenir. Disiplin kovuşturmasında en çok 3 ay sürer; ceza kovuşturmasında durum her 2 ayda bir incelenir.",
+          "kodlama": {
+            "kod": "Ceza Değil Tedbir: 10 İş Gününde Soruşturma, 2/3 Maaş, Disiplinde En Çok 3 Ay, Ceza Davasında 2 Ayda Kontrol",
+            "acilim": "Görevden uzaklaştırma ihtiyati tedbirdir. Tedbiri izleyen 10 iş günü içinde soruşturmaya başlanması şarttır ve aylığın 2/3'ü ödenir. Disiplin kovuşturmasında en çok 3 ay sürer; ceza kovuşturmasında durum her 2 ayda bir incelenir."
+          }
+        }
+      ],
+      "sinav_tuzagi": "657'de ÖSYM'nin en sevdiği 4 tuzak: (1) Özürsüz devamsızlık basamakları: 1-2 gün = Aylıktan kesme, 3-9 gün kesintisiz = Kademe durdurma, 10 gün kesintisiz = Çekilmiş sayılma (ceza değil!), yılda toplam 20 gün = Çıkarma! (2) Amire hal ve hareketle saygısızlık = Kınama, sözle saygısızlık = Aylıktan kesme, hakaret/tehdit = Kademe durdurma. (3) Hizmet dışında itibar sarsma = Kınama, hizmet içinde itibar sarsma = Aylıktan kesme. (4) Öğretmenlere zaruret hâlinde ikinci 10 gün mazeret izni verilemez (çünkü yıllık izin hakları yoktur).",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Disiplin Amirinin Savunma ve Süre Yönetimi",
+        "senaryo": "Bir okul müdürü, izinsiz ve özürsüz olarak 1 gün göreve gelmeyen öğretmen hakkında olayı öğrendiği tarihten itibaren 1 ay içinde soruşturma başlatır. Öğretmene 7 günden az olmamak üzere savunma süresi tanır. Soruşturma tamamlanınca 15 gün içinde aylıktan kesme cezasını verir; öğretmen 7 gün içinde il disiplin kuruluna itiraz edebilir, ceza ise veriliş tarihini izleyen aybaşında uygulanır."
+      },
+      "hafiza_sifresi": {
+        "kod": "Devamsızlık: 1-2 Kesme, 3-9 Kademe, 10 Müstafi, 20 Çıkarma | Süre: 7-15-30 Gün ve 6 Ay",
+        "acilim": "Özürsüz devamsızlıkta: 1-2 gün Aylıktan Kesme, 3-9 gün kesintisiz Kademe Durdurma, 10 gün kesintisiz Çekilmiş Sayılma (müstafi), yılda toplam 20 gün Memurluktan Çıkarma. Çekilme yasağı: Usullü 6 ay, usulsüz 1 yıl, devir-teslimsiz 3 yıl, OHAL/savaşta bir daha asla. Disiplin süreleri: 7 gün savunma ve itiraz, 15 gün amir kararı, 30 gün kurul ve itiraz kararı, 6 ay YDK kararı ve çıkarma zamanaşımı.",
+        "sembol": "📋"
+      },
+      "basit_anlatim": {
+        "ozet": "657 sayılı Kanun memurun doğumu (adaylık), izin hakları, hata yaptığında göreceği disiplin merdiveni ve geçici tedbir (görevden uzaklaştırma) kurallarını tek çatı altında toplar.",
+        "adimlar": [
+          "İzinleri grupla: Yıllık (20/30), Analık (8+8 hafta), Babalık (10 gün), Evlilik/Ölüm (7 gün), Mazeret (10 gün), Süt (3 saat / 1,5 saat), Hastalık (18/12 ay + 1 kat), Refakat (3+3 ay).",
+          "Disiplin merdivenini ağırlığına göre sırala: Uyarma -> Kınama -> Aylıktan Kesme (1/30-1/8) -> Kademe Durdurma (1-3 yıl) -> Çıkarma.",
+          "İlk 3 cezayı disiplin amiri verir, 4.'de kurul + atamaya yetkili amir, 5.'de Yüksek Disiplin Kurulu devrededir; kurullar cezayı değiştiremez, sadece kabul veya reddeder.",
+          "Görevden uzaklaştırmanın ceza değil tedbir olduğunu, 10 iş gününde soruşturma başlatıldığını, 2/3 maaş ödendiğini ve disiplinde en çok 3 ay sürdüğünü hafızaya kazı."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "657 sayılı Devlet Memurları Kanunu'na göre disiplin kovuşturması sebebiyle görevden uzaklaştırılan bir memur hakkında aşağıdaki hükümlerden hangisi **yanlıştır**?",
+        "secenekler": [
+          "Görevden uzaklaştırmayı izleyen 10 iş günü içinde soruşturmaya başlanması yasal olarak şarttır.",
+          "Görevden uzaklaştırma tedbiri bir disiplin kovuşturmasında en çok 3 ay süreyle devam edebilir.",
+          "Görevden uzaklaştırılan memura bu süre boyunca aylığının yarısı ödenir.",
+          "Valiler ve kaymakamlarca alınan tedbir memurun kurumuna derhâl bildirilir."
+        ],
+        "dogru_index": 2,
+        "aciklama": "657 sayılı Kanun'a göre görevden uzaklaştırılan memurlara bu süre içinde aylıklarının yarısı değil, üçte ikisi (2/3) ödenir. 10 iş günü içinde soruşturmaya başlanması ve disiplin kovuşturmasında sürenin en çok 3 ay olması kanunun açık hükümleridir."
+      }
+    },
+    {
+      "id": "konu-mev-04",
+      "ders_id": "mevzuat",
+      "unit_id": "mev-1739",
+      "baslik": "1739 Sayılı Millî Eğitim Temel Kanunu",
+      "alt_baslik": "Genel Amaçlar, 14 Temel İlke, Örgün-Yaygın Eğitim ve Öğretmen İzinleri",
+      "sure_dk": 13,
+      "ozet": "1739 sayılı Millî Eğitim Temel Kanunu; Türk Millî Eğitiminin 3 genel amacını, sistemin dayandığı 14 temel ilkeyi, örgün (okul öncesi, ilköğretim, ortaöğretim, yükseköğretim) ve yaygın eğitim yapısını, okul açma yetkisini ve öğretmenlerin yaz tatili/telafi izin kurallarını belirler.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Türk Millî Eğitiminin 3 Genel Amacı",
+          "icerik": "1) Vatandaş boyutu: Atatürk inkılap ve ilkelerine, Atatürk milliyetçiliğine bağlı; millî, ahlaki, insani, manevi ve kültürel değerleri benimseyen, demokratik, laik ve sosyal hukuk devletine karşı sorumluluklarını bilen yurttaşlar yetiştirmek. 2) Birey/Kişilik boyutu: Beden, zihin, ahlak, ruh ve duygu bakımından dengeli, hür ve bilimsel düşünme gücüne sahip, yapıcı, yaratıcı ve verimli kişiler yetiştirmek. 3) Meslek/Hayata hazırlık boyutu: İlgi, istidat ve kabiliyetleri geliştirerek hayata ve hem kendini hem toplumu mutlu kılacak bir mesleğe hazırlamak.",
+          "kodlama": {
+            "kod": "3 Büyük Amaç: İyi Yurttaş – Dengeli Birey – Mutlu ve Üretken Meslek Sahibi",
+            "acilim": "1. amaç demokratik-laik-sosyal hukuk devletine ve Atatürk ilkelerine bağlı yurttaş; 2. amaç beden, zihin, ahlak, ruh ve duygu bakımından dengeli, hür ve bilimsel düşünen birey; 3. amaç ilgi ve kabiliyetlerini geliştirerek kendini ve toplumu mutlu kılacak bir mesleğe hazırlanan insandır."
+          }
+        },
+        {
+          "baslik": "14 Temel İlke ve Sık Karıştırılan İkililer",
+          "icerik": "14 temel ilke: Genellik ve eşitlik, Ferdin ve toplumun ihtiyaçları, Yöneltme, Eğitim hakkı, Fırsat ve imkân eşitliği, Süreklilik, Atatürk İnkılap ve İlkeleri ve Atatürk Milliyetçiliği, Demokrasi eğitimi, Laiklik, Bilimsellik, Planlılık, Karma eğitim, Eğitim kampüsleri ve okul ile ailenin işbirliği, Her yerde eğitim. Genellik ve eşitlik hiçbir ayrım gözetilmemesini ve imtiyaz tanınmamasını; Fırsat ve imkân eşitliği ise maddi imkândan yoksun başarılı öğrencilere burs/parasız yatılılık/kredi ve özel eğitime muhtaçlar için özel tedbirleri kapsar.",
+          "kodlama": {
+            "kod": "Genellik Kapıyı Herkese Açar, Fırsat Eşitliği Burs ve Özel Tedbirle Destekler",
+            "acilim": "14 temel ilke içinde Genellik ve Eşitlik ayrım yapılmamasını ve imtiyaz tanınmamasını; Fırsat ve İmkân Eşitliği ise maddi imkândan yoksun başarılı öğrencilere burs, kredi, parasız yatılılık ve özel eğitime muhtaçlar için özel tedbirler alınmasını kapsar."
+          }
+        },
+        {
+          "baslik": "Örgün ve Yaygın Eğitim Kademeleri",
+          "icerik": "Örgün eğitim 4 basamaktır: Okul öncesi (mecburi çağa gelmemiş, isteğe bağlı; bağımsız anaokulu, anasınıfı, uygulama sınıfı), İlköğretim (6-14 yaş, 4+4 zorunlu ilkokul ve ortaokul; 8. sınıfın 2. yarısında rehberlikçe tanıtıcı yöneltme), Ortaöğretim (ilköğretime dayalı 4 yıllık zorunlu liseler ve mesleki eğitim merkezleri; nüfusu az yerlerde çok programlı lise; yöneltme yanılmaları önlemek için burada da sürer) ve Yükseköğretim (en az 2 yıllık; üniversite, fakülte, enstitü, yüksekokul, konservatuvar, MYO, uygulama ve araştırma merkezleri). Yaygın eğitim ise genel ve mesleki-teknik olarak ikiye ayrılır.",
+          "kodlama": {
+            "kod": "4 Örgün Basamak: Okul Öncesi – İlköğretim (4+4) – Ortaöğretim (4) – Yükseköğretim (En Az 2)",
+            "acilim": "Örgün eğitim 4 kademedir: isteğe bağlı Okul Öncesi, 6-14 yaş 4+4 zorunlu İlköğretim (8. sınıf 2. yarıda tanıtıcı yöneltme), 4 yıllık zorunlu Ortaöğretim ve en az 2 yıllık Yükseköğretim. Yaygın eğitim ise genel ve mesleki-teknik olarak ikiye ayrılır."
+          }
+        },
+        {
+          "baslik": "Okul Açma Yetkisi, Koordinasyon ve Öğretmen İzinleri",
+          "icerik": "Askerî maksatlarla açılacak okullar hariç bu kanuna aykırı hiçbir eğitim faaliyeti yapılamaz; ilköğretim, lise veya dengi okullar MEB izni olmadan açılamaz. Öğretmenler yaz tatilinde aralıksız 2 ay izinlidir; ancak rehberlik öğretmenleri tercih/tanılama dönemlerinde görevlendirilebilir ve salgın/afet gibi nedenlerle eğitim 2 haftadan fazla aksayıp telafi ders yılında bitirilemezse MEB öğretmen izinlerini kısaltabilir — her iki durumda da izin 1 aydan az olamaz. Okul yöneticileri (ikinci görev) ve merkez/taşrada görevlendirilenler 10 yıla kadar 20, 10 yıldan sonra 30 gün yıllık izin kullanır.",
+          "kodlama": {
+            "kod": "Öğretmen Yaz İzni 2 Ay (Telafide En Az 1 Ay) | Yönetici Yıllık İzni 20-30 Gün",
+            "acilim": "Askerî okullar hariç ilköğretim/lise/dengi okullar MEB izni olmadan açılamaz. Öğretmen yaz izni aralıksız 2 aydır; 2 haftayı aşan salgın/afet telafisi veya rehberlik göreviyle kısaltılsa bile 1 aydan az olamaz. İkinci görev okul yöneticileri 10 yıla kadar 20, 10 yıldan sonra 30 gün yıllık izin kullanır."
+          }
+        }
+      ],
+      "sinav_tuzagi": "1739'da iki klasik tuzak vardır: Birincisi, 'Fırsat ve İmkân Eşitliği' ile 'Genellik ve Eşitlik' sık karıştırılır — burs, kredi, parasız yatılılık ve özel eğitim tedbirleri görürseniz cevap mutlaka Fırsat ve İmkân Eşitliğidir! İkincisi, öğretmenlerin telafi veya rehberlik görevi nedeniyle kısaltılan yaz tatili izni '15 günden az olamaz' değil, '1 aydan az olamaz' şeklindedir; ayrıca veliler okul-aile birliğine bağış yapmaya hiçbir surette zorlanamaz.",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Deprem Sonrası Telafi Programı ve İzin Planlaması",
+        "senaryo": "Bir ilde doğal afet nedeniyle okullar 3 hafta (2 haftadan fazla) kapalı kalmış ve telafi programı ders yılı içine sığdırılamamıştır. Bakanlık yaz tatilinde telafi eğitimi planlayarak öğretmenlerin 2 aylık yaz iznini kısaltabilir; ancak okul müdürü görev dağılımında 1739 sayılı Kanun gereği hiçbir öğretmenin izninin 1 aydan az kalmamasını gözetir."
+      },
+      "hafiza_sifresi": {
+        "kod": "Genellik = Ayrım Yok, Fırsat = Burs ve Özel Tedbir | Yaz İzni 2 Ay, Kısaltılsa da En Az 1 Ay",
+        "acilim": "Genellik ve Eşitlik: Dil, din, ırk, cinsiyet, engellilik ayrımı ve imtiyaz yok. Fırsat ve İmkân Eşitliği: Burs, kredi, parasız yatılılık ve özel eğitim tedbiri. Öğretmen yaz izni normalde aralıksız 2 ay; rehberlik görevi veya 2 haftayı aşan afet/salgın telafisinde kısaltılsa bile en az 1 ay.",
+        "sembol": "🎓"
+      },
+      "basit_anlatim": {
+        "ozet": "1739 sayılı Kanun, Türk eğitim sisteminin anayasasıdır; kimin, hangi ilkelerle, hangi okul kademelerinde ve hangi kurallarla eğitileceğini çizer.",
+        "adimlar": [
+          "Genel amaçları 3 başlıkta topla: İyi yurttaş + Dengeli birey + Meslek sahibi üretken insan.",
+          "14 temel ilkeyi somut ipuçlarıyla eşleştir: Burs -> Fırsat eşitliği, Hayat boyu -> Süreklilik, Evde/işyerinde -> Her yerde eğitim, Rehberlik/objektif ölçme -> Yöneltme, Standart/istihdam -> Planlılık.",
+          "Örgün eğitimin 4 basamağını (Okul Öncesi -> İlköğretim -> Ortaöğretim -> Yükseköğretim) ve bunların dışındaki her kursun Yaygın Eğitim olduğunu ayırt et.",
+          "Okul yöneticilerinin 2 ay yaz iznine değil 20/30 gün yıllık izin sistemine tabi olduğunu aklında tut."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "1739 sayılı Millî Eğitim Temel Kanunu'na göre maddi imkânlardan yoksun başarılı öğrencilere parasız yatılılık, burs ve kredi verilmesi ile özel eğitime muhtaç çocuklar için özel tedbirler alınması aşağıdaki temel ilkelerden hangisinin kapsamındadır?",
+        "secenekler": [
+          "Genellik ve eşitlik",
+          "Fırsat ve imkân eşitliği",
+          "Ferdin ve toplumun ihtiyaçları",
+          "Süreklilik"
+        ],
+        "dogru_index": 1,
+        "aciklama": "1739 sayılı Kanun'da parasız yatılılık, burs, kredi yardımları ile özel eğitime ve korunmaya muhtaç çocuklara yönelik özel tedbirler 'Fırsat ve imkân eşitliği' ilkesi altında düzenlenmiştir. Genellik ve eşitlik ise eğitim kurumlarının ayrım gözetmeksizin herkese açık olması ve imtiyaz tanınmaması ilkesidir."
+      }
+    },
+    {
+      "id": "konu-mev-05",
+      "ders_id": "mevzuat",
+      "unit_id": "mev-3071",
+      "baslik": "3071 Sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun",
+      "alt_baslik": "Dilekçe Şartları, Yabancıların Hakkı, 30 Gün ve 60 Gün Cevaplama Süreleri",
+      "sure_dk": 8,
+      "ozet": "3071 sayılı Kanun; Türk vatandaşları ile Türkiye'de ikamet eden yabancıların TBMM'ye ve yetkili idari makamlara dilek ve şikâyet başvurularının şekil şartlarını, incelenmeyecek dilekçeleri, yanlış makama verilen dilekçede yapılacak işlemi ve 30/60 günlük kesin cevap sürelerini düzenler.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Hak Sahipleri ve Yabancılar İçin İki Şart",
+          "icerik": "Türk vatandaşları ile Türkiye'de ikamet eden yabancılar kendileriyle veya kamu ile ilgili dilek ve şikâyetleri hakkında TBMM'ye ve yetkili makamlara yazı ile başvurabilir. Yabancıların bu haktan yararlanabilmesi için (1) karşılıklılık esası gözetilmesi ve (2) dilekçelerin Türkçe yazılması şarttır.",
+          "kodlama": {
+            "kod": "Yabancı Dilekçede 3 Kilit: Türkiye'de İkamet + Karşılıklılık + Türkçe Yazım",
+            "acilim": "Türk vatandaşlarının yanı sıra Türkiye'de ikamet eden yabancılar da karşılıklılık esası gözetilmek ve dilekçelerini Türkçe yazmak şartıyla TBMM'ye ve yetkili idari makamlara başvurabilir."
+          }
+        },
+        {
+          "baslik": "Dilekçede Zorunlu Unsurlar ve İncelenmeyecek Dilekçeler",
+          "icerik": "Dilekçede bulunması zorunlu şartlar: dilekçe sahibinin adı-soyadı, imzası ile iş veya ikametgâh adresidir. Şu üç tür dilekçe değerlendirmeye alınmaz: (1) Belli bir konuyu ihtiva etmeyenler, (2) Yargı mercilerinin görevine giren konularla ilgili olanlar (ör. yürütülmekte olan bir ceza kovuşturması), (3) Ad-soyad, imza veya iş/ikametgâh adresi şartlarından herhangi birini taşımayanlar.",
+          "kodlama": {
+            "kod": "Zorunlu Üçlü: Ad-Soyad, İmza, Adres | Ret Üçlüsü: Konusuz, Yargılık, Eksik Unsur",
+            "acilim": "Dilekçede yalnızca ad-soyad, imza ve iş veya ikametgâh adresi zorunludur (T.C. kimlik ve telefon kanunda zorunlu değildir). Belli bir konu içermeyen, yargı mercilerinin görevine giren veya bu üç unsurdan biri eksik olan dilekçeler incelenmez."
+          }
+        },
+        {
+          "baslik": "Gönderilen Makamda Hata Yapılması",
+          "icerik": "Dilekçe, konusuyla ilgili olmayan bir idari makama verilmişse reddedilip çöpe atılmaz; başvuruyu alan makam tarafından yetkili idari makama gönderilir ve ayrıca dilekçe sahibine de bilgi verilir.",
+          "kodlama": {
+            "kod": "Yanlış Makam Reddetmez: Yetkiliye Gönderir, Dilekçe Sahibine Bilgi Verir",
+            "acilim": "Konusuyla ilgili olmayan bir idari makama verilen dilekçe reddedilip iade edilmez; başvuruyu alan makam dilekçeyi yetkili idari makama gönderir ve dilekçe sahibine de ayrıca bilgi verir."
+          }
+        },
+        {
+          "baslik": "30 Gün ve 60 Gün Süreleri ile Yürütme Yetkisi",
+          "icerik": "Yetkili idari makamlara yapılan başvurulara (yabancıların başvuruları dâhil) en geç 30 gün içinde gerekçeli olarak cevap verilir. TBMM'ye gönderilen dilekçeler Dilekçe Komisyonunca 60 gün içinde incelenip karara bağlanır ve dilekçe sahiplerine en geç 60 gün içinde gerekçeli cevap verilir. TBMM Dilekçe Komisyonunca ilgili kamu kurum ve kuruluşlarına gönderilen dilekçeler ise ilgili kurumca 30 gün içinde cevaplandırılır. Bu Kanun hükümlerini TBMM Başkanı yürütür.",
+          "kodlama": {
+            "kod": "30 İdare – 60 Meclis – 30 Kurum | Yürütme Yetkisi TBMM Başkanında",
+            "acilim": "Yetkili idari makamlar en geç 30 günde, TBMM Dilekçe Komisyonu en geç 60 günde gerekçeli cevap verir; Komisyonun kamu kurumlarına gönderdiği dilekçeler ilgili kurumlarca 30 günde cevaplandırılır. 3071 sayılı Kanun'u Cumhurbaşkanı değil TBMM Başkanı yürütür."
+          }
+        }
+      ],
+      "sinav_tuzagi": "En tehlikeli iki tuzak: (1) Dilekçede T.C. kimlik numarası veya telefon numarası 3071 sayılı Kanun'da zorunlu şart olarak sayılmamıştır; zorunlu üçlü yalnızca 'Ad-Soyad + İmza + İş veya İkametgâh Adresi'dir! (2) 3071 sayılı Kanun hükümlerini Cumhurbaşkanı değil, Türkiye Büyük Millet Meclisi Başkanı yürütür. Ayrıca TBMM'nin kurumlara gönderdiği dilekçeler 60 gün değil 30 gün içinde cevaplanır.",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Yanlış Makama Verilen Veli Dilekçesi ve 30 Gün Takibi",
+        "senaryo": "Bir veli, aslında ilçe millî eğitim müdürlüğünün yetkisinde olan taşımalı eğitim güzergâh değişikliğini okul müdürlüğüne adı-soyadı, imzası ve ikametgâh adresi tam bir dilekçeyle iletir. Okul müdürü dilekçeyi iade etmek yerine yetkili makam olan ilçe millî eğitim müdürlüğüne üst yazıyla gönderir, veliye de bilgi verir; yetkili makam da en geç 30 gün içinde gerekçeli cevap verir."
+      },
+      "hafiza_sifresi": {
+        "kod": "30 İdare – 60 Meclis – 30 Kurum | Ad-Soyad, İmza, Adres Tam Olacak (TBMM Başkanı Yürütür)",
+        "acilim": "Cevap süreleri: Yetkili idareye başvuru en geç 30 gün, TBMM'ye başvuru Dilekçe Komisyonunca en geç 60 gün, Komisyonun kamu kurumuna gönderdiği dilekçe yine 30 gündür. Zorunlu üç şart: Ad-soyad, imza ve iş/ikametgâh adresi. Kanunu TBMM Başkanı yürütür.",
+        "sembol": "✉️"
+      },
+      "basit_anlatim": {
+        "ozet": "3071 sayılı Kanun, idareye ve Meclise yazılan dilekçelerin hangi şartla kabul edileceğini ve ne kadar sürede cevaplanacağını tek sayfada netleştiren en yüksek puan getirili kısa kanundur.",
+        "adimlar": [
+          "Yabancı başvurusunda iki anahtarı ara: Türkiye'de ikamet + Karşılıklılık + Türkçe yazım.",
+          "İnceleme dışı kalan üçlüyü ezberle: Belli konu yok, Yargı görevinde, A-İ-A eksik.",
+          "Yanlış makama gelen dilekçeyi yetkili makama gönder ve dilekçe sahibine mutlaka bilgi ver.",
+          "Sürelerde sadece iki sayı var: İdare ve kurumlar 30 gün, TBMM Dilekçe Komisyonu 60 gün."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre TBMM Dilekçe Komisyonu tarafından ilgili kamu kurum ve kuruluşlarına gönderilen dilekçelerin cevaplandırılma süresi en geç kaç gündür?",
+        "secenekler": [
+          "15 gün",
+          "30 gün",
+          "45 gün",
+          "60 gün"
+        ],
+        "dogru_index": 1,
+        "aciklama": "TBMM'ye yapılan başvurular Dilekçe Komisyonunda 60 gün içinde sonuçlandırılır; ancak Dilekçe Komisyonunca ilgili kamu kurum ve kuruluşlarına gönderilen dilekçelerin kurumlarca cevaplandırılma süresi 30 gündür."
+      }
+    },
+    {
+      "id": "konu-mev-06",
+      "ders_id": "mevzuat",
+      "unit_id": "mev-4483",
+      "baslik": "4483 Sayılı Memurların Yargılanması Hakkında Kanun",
+      "alt_baslik": "Soruşturma İzni Mercileri, Ön İnceleme, 30+15 Gün Süresi ve 10 Gün İtiraz",
+      "sure_dk": 13,
+      "ozet": "4483 sayılı Kanun; memurların ve diğer kamu görevlilerinin görevleri sebebiyle işledikleri suçlardan dolayı ceza yargılamasına geçilebilmesi için soruşturma izni vermeye yetkili mercileri, ön inceleme usulünü, 30+15 günlük karar süresini ve 10 günlük itiraz mekanizmasını düzenler.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Kapsam, Suçüstü İstisnası ve Yetkili Merciler",
+          "icerik": "Memurların görevleri sebebiyle işledikleri suçlarda uygulanır; ancak ağır cezayı gerektiren suçüstü hâli genel hükümlere tabidir (izin aranmaz). İzin mercileri: İlçede görevliler ve köy/mahalle muhtarları ile ilçe belde belediye başkanları için Kaymakam; ilde, merkez ilçede ve bölge teşkilatında görevliler ile kaymakamlar için Vali; bakanlık merkez ve bağlı/ilgili kuruluşlarda en üst idari amir; Cumhurbaşkanı kararıyla atananlar için Cumhurbaşkanı veya ilgili bakan; büyükşehir, il ve ilçe belediye başkanları için İçişleri Bakanı. Yetkili merciin belirlenmesinde suç tarihindeki görev esas alınır; ast ve üst aynı fiile iştirak ederse izin üst memurun merciinden istenir.",
+          "kodlama": {
+            "kod": "İlçede Kaymakam, İlde Vali | Suç Tarihindeki Görev ve Üst Memurun Mercii Esastır",
+            "acilim": "Ağır cezayı gerektiren suçüstünde izin aranmaz. İlçede görevliler ve muhtarlar için Kaymakam; ilde, merkez ilçede ve bölge teşkilatında görevliler ile kaymakamlar için Vali; büyükşehir/il/ilçe belediye başkanları için İçişleri Bakanı yetkilidir. Suç tarihindeki görev ve iştirakte üst memurun mercii esas alınır."
+          }
+        },
+        {
+          "baslik": "Savcının İşlemi ve İşleme Konulmayacak İhbarlar",
+          "icerik": "Cumhuriyet başsavcısı ihbar/şikâyet aldığında ivedilikle toplanması gereken ve kaybolma ihtimali bulunan delilleri tespitten başka işlem yapmadan ve memurun ifadesine başvurmadan evrak örneğini yetkili mercie göndererek izin ister. Soyut/genel nitelikteki veya kişi/olay belirtmeyen, ad-soyad-imza-adres taşımayan ihbarlar işleme konulmaz; ancak iddialar sıhhati şüpheye yer bırakmayacak belgelerle ortaya konmuşsa kimlik/adres doğruluğu şartı aranmaz. Daha önce sonuçlanan ön incelemede yeni belge yoksa tekrar işleme konulmaz.",
+          "kodlama": {
+            "kod": "Savcı İfade Almaz, Yalnız Kaybolacak Delili Toplar | Sağlam Belge Varsa Kimlik Şartı Aranmaz",
+            "acilim": "Cumhuriyet başsavcısı kaybolma ihtimali bulunan delilleri tespit dışında işlem yapmadan ve memurun ifadesine başvurmadan izin ister. Soyut/genel veya imzasız ihbarlar işleme konulmaz; ancak sıhhati şüpheye yer bırakmayan belgeler varsa kimlik ve adres doğruluğu şartı aranmaz."
+          }
+        },
+        {
+          "baslik": "Ön İnceleme ve 30 + 15 Günlük Karar Süresi",
+          "icerik": "Ön incelemeyi yetkili merci bizzat yapabilir ya da denetim elemanı veya hakkında inceleme yapılanın üstü konumundaki memurlara yaptırabilir. Yargı mensupları, yargı kuruluşlarında çalışanlar ve askerler başka mercilerin ön incelemelerinde görevlendirilemez. Yetkili merci, soruşturma izni verilmesi veya verilmemesi kararını suçun öğrenilmesinden itibaren ön inceleme dâhil en geç 30 gün içinde verir; zorunlu hâllerde 15 günü geçmemek üzere bir defa uzatılabilir. Kararlarda gerekçe zorunludur.",
+          "kodlama": {
+            "kod": "30 + 15 Gün Ön İnceleme Kararı | Yargı Mensubu ve Asker Başka Merciye Bakmaz",
+            "acilim": "Ön incelemeyi yetkili merci bizzat, denetim elemanı veya inceleme yapılanın üstü konumundaki memurlar eliyle yürütür; yargı mensupları ve askerler başka mercilerin ön incelemesinde görevlendirilemez. Karar ön inceleme dâhil en geç 30 günde (+zorunlu hâlde 1 kez 15 gün) gerekçeli verilir."
+          }
+        },
+        {
+          "baslik": "İzin Kapsamı, 10 Gün İtiraz ve İtiraz Mercileri",
+          "icerik": "Soruşturma sırasında suçun hukuki niteliğinin değişmesi yeniden izin gerektirmez; ancak tamamen ayrı/farklı bir suç fiili ortaya çıkarsa yeniden izin zorunludur. İzin verilmesine karşı memur; izin verilmemesine karşı Cumhuriyet başsavcılığı veya şikâyetçi; işleme koymama kararına karşı şikâyetçi tebliğden itibaren 10 gün içinde itiraz edebilir. İtirazlara üst düzey görevliler için Danıştay İkinci Dairesi, diğerleri (ör. öğretmen/okul müdürü) için yetkili merciin yargı çevresindeki Bölge İdare Mahkemesi bakar. İtirazlar en geç 3 ay içinde kesin olarak karara bağlanır.",
+          "kodlama": {
+            "kod": "10 Günde İtiraz – 3 Ayda Kesin Karar (BİM / Danıştay 2. Daire) | Nitelik Değişirse Yeni İzin Gerekmez",
+            "acilim": "Suçun hukuki niteliği değişirse yeni izin gerekmez, tamamen farklı bir fiil çıkarsa gerekir. Tebliğden itibaren 10 gün içinde itiraz edilir; üst düzey görevliler için Danıştay İkinci Dairesi, diğerleri (öğretmen/okul müdürü) için Bölge İdare Mahkemesi en geç 3 ayda kesin karar verir."
+          }
+        }
+      ],
+      "sinav_tuzagi": "ÖSYM 4483'te şu 4 ince ayrıntıyı çok sever: (1) Yetkili merci tespitinde soruşturma tarihindeki değil, SUÇ TARİHİNDEKİ görev esas alınır. (2) Suçun hukuki niteliği değişirse yeni izin gerekmez, farklı bir fiil çıkarsa gerekir. (3) Cumhuriyet savcısı izin istemeden önce memurun ifadesini ALAMAZ (sadece kaybolabilecek delilleri tespit eder). (4) İtiraz süresi 7 gün (657) değil, 10 gündür; itiraz mercii ise İdare Mahkemesi değil Bölge İdare Mahkemesi / Danıştay 2. Dairesidir.",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Başka İlçeye Tayin Olan Müdür Hakkında İzin Mercii",
+        "senaryo": "A ilçesinde görev yaparken göreviyle ilgili bir ihale işleminden şikâyet edilen okul müdürü, şikâyet yapıldığı sırada B ilinin merkez ilçesine tayin olmuştur. 4483 sayılı Kanun uyarınca suç tarihindeki görev esas alındığından soruşturma iznini vermeye yetkili merci B ilinin valisi değil, A ilçesinin kaymakamıdır; ön incelemeyi ise okul müdürünün üstü konumundaki bir görevli veya müfettiş yapar."
+      },
+      "hafiza_sifresi": {
+        "kod": "30 + 15 İncele, 10 Günde İtiraz Et, 3 Ayda Kesinleştir | Suç Tarihindeki Görev Esastır",
+        "acilim": "Ön inceleme dâhil karar en geç 30 gün (+zorunlu hâlde 1 kez 15 gün). Tebliğden itibaren 10 gün içinde Danıştay 2. Dairesi veya Bölge İdare Mahkemesine itiraz edilir; itiraz en geç 3 ayda kesin karara bağlanır. Merci kuralı: Suç tarihindeki görev, iştirakte üst memurun mercii, ağır ceza suçüstünde izin aranmaz.",
+        "sembol": "🛡️"
+      },
+      "basit_anlatim": {
+        "ozet": "4483 sayılı Kanun, memuru görevi yüzünden gelebilecek asılsız şikâyetlere karşı koruyan bir ön eleme (soruşturma izni) filtresidir.",
+        "adimlar": [
+          "Önce yetkili merciyi bul: İlçede Kaymakam, ilde/merkez ilçede/bölgede Vali; ağır ceza suçüstünde ise filtre yok, doğrudan genel hükümler!",
+          "Savcı ifadeye çağırmadan izin ister; yetkili merci ön incelemeyi başlatır (yargı mensupları ve askerler başka kurumun ön incelemesinde görev alamaz).",
+          "Süre zincirini ezberle: 30 gün (+15 gün) karar -> tebliğden 10 gün içinde itiraz -> BİM veya Danıştay 2. Daire en geç 3 ayda kesin karar.",
+          "Haksız ve uydurma isnat sabit olursa savcılık iftiracı hakkında re'sen soruşturma açar."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "4483 sayılı Kanun'a göre bir ilçede görevli okul müdürü hakkında kaymakam tarafından verilen soruşturma izni verilmesi kararına karşı itiraz süresi ve itiraz mercii aşağıdakilerin hangisinde doğru verilmiştir?",
+        "secenekler": [
+          "7 gün içinde — İl İdare Mahkemesi",
+          "10 gün içinde — Bölge İdare Mahkemesi",
+          "10 gün içinde — Danıştay İkinci Dairesi",
+          "15 gün içinde — İl Ağır Ceza Mahkemesi"
+        ],
+        "dogru_index": 1,
+        "aciklama": "4483 sayılı Kanun'a göre itiraz süresi tebliğden itibaren 10 gündür. İlçede görevli memur/okul müdürü hakkında kaymakamca verilen kararlara karşı itiraza, yetkili merciin yargı çevresinde bulunduğu Bölge İdare Mahkemesi bakar ve en geç 3 ay içinde kesin karar verir."
+      }
+    },
+    {
+      "id": "konu-mev-07",
+      "ders_id": "mevzuat",
+      "unit_id": "mev-4688",
+      "baslik": "4688 Sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+      "alt_baslik": "Hizmet Kolları, Üyelik Yasakları, Kuruluş, İşyeri Temsilcisi ve Toplu Sözleşme",
+      "sure_dk": 14,
+      "ozet": "4688 sayılı Kanun; işçi dışındaki kamu görevlilerinin hizmet kolu esasına göre sendika ve konfederasyon kurmasını, üye olamayacakları, işyeri temsilcisi sayılarını, 15 Mayıs yetki tespitini ve son rakamı tek olan yılların Ağustos ayında yürütülen toplu sözleşme ile Hakem Kurulu sürecini düzenler.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Kuruluş Esası, 11 Hizmet Kolu ve Zorunlu Organlar",
+          "icerik": "Sendikalar meslek veya işyeri esasına göre değil, 11 hizmet kolu esasına göre (ör. Eğitim, öğretim ve bilim hizmetleri) önceden izin almaksızın serbestçe kurulur. Belgelerin merkez ilin valiliğine verilmesiyle tüzel kişilik kazanılır (valilik 15 iş günü içinde Çalışma ve Sosyal Güvenlik Bakanlığına gönderir). Değişik hizmet kollarından en az 5 sendika bir araya gelerek konfederasyon kurar; bir sendika yalnızca bir konfederasyona üye olabilir. Sendika şubesi en az 400 üye ile kurulur. Zorunlu organlar: Genel Kurul (ilk genel kurul 6 ay içinde, olağan en çok 4 yılda bir), Yönetim Kurulu, Denetleme Kurulu ve Disiplin Kuruludur.",
+          "kodlama": {
+            "kod": "11 Hizmet Kolu – 5 Sendika Konfederasyon – 400 Üye Şube | Valilikle Tüzel Kişilik",
+            "acilim": "Sendikalar meslek/işyeri değil 11 hizmet kolu esasında izin almadan kurulur; belgelerin valiliğe verilmesiyle tüzel kişilik kazanılır (valilik 15 iş gününde Bakanlığa gönderir). En az 5 sendika konfederasyon, en az 400 üye şube kurar; ilk genel kurul 6 ay içinde, olağan en çok 4 yılda bir yapılır."
+          }
+        },
+        {
+          "baslik": "Sendika Üyesi Olamayacaklar (Sık Sorulan Yasaklar)",
+          "icerik": "Yüksek yargı, hâkimler ve savcılar; bakanlar, bakan yardımcıları, kurum başkanları, genel müdürler, daire başkanları ve yardımcıları; bölge, il ve ilçe teşkilatlarının en üst amirleri (ör. il ve ilçe millî eğitim müdürleri); belediye başkanları ve yardımcıları; YÖK başkan/üyeleri, rektörler, dekanlar, enstitü/yüksekokul müdür ve yardımcıları; mülkî idare amirleri; TSK, MİT, Emniyet, Jandarma/Sahil Güvenlik askeri personeli; ceza infaz kurumları çalışanları ve kurumların merkezî denetim elemanları sendika kuramaz ve üye olamazlar. (Okul müdürleri il/ilçe teşkilatının en üst amiri olmadığından sendika üyesi olabilirler!)",
+          "kodlama": {
+            "kod": "Okul Müdürü Üye Olabilir; İl-İlçe En Üst Amiri, Merkezî Müfettiş, Yargı ve Kolluk Olamaz",
+            "acilim": "Bölge, il ve ilçe teşkilatlarının en üst amirleri (il/ilçe MEM müdürü), kurumların merkezî denetim elemanları, mülkî idare amirleri, yargı mensupları, TSK/Emniyet/MİT ve ceza infaz personeli sendika üyesi olamaz. Resmî okul müdürü ve yardımcısı il/ilçe en üst amiri olmadığından üye olabilir."
+          }
+        },
+        {
+          "baslik": "Üyelik, Çekilme, İşyeri Temsilcisi ve İzin Hakları",
+          "icerik": "Üyelik başvurusu en çok 30 gün içinde reddedilmezse kabul edilmiş sayılır; işverene 15 gün içinde gönderilir. Üyelikten çekilme, kuruma başvuru tarihinden 30 gün sonra geçerli olur. Üyenin çıkarılmasına yalnızca sendika merkez genel kurulu karar verir (15 gün içinde iş mahkemesine itiraz). İşyerinde en çok üyeye sahip sendika 'işyeri sendika temsilcisi' seçer: 200'e kadar 1, 201-600 arası en çok 2, 601-1000 arası 3, 1001-2000 arası 4, 2000'den fazla ise 5 temsilci seçilir ve haftada 4 saat izinli sayılırlar (diğer sendikaların seçtiği temsilciye 'sendika işyeri temsilcisi' denir). Aylıksız izne ayrılmayan yönetim kurulu üyeleri haftada 1 gün, 100+ üyeli il ve 50+ üyeli ilçe temsilcisi haftada 4 saat izinli sayılır.",
+          "kodlama": {
+            "kod": "30 Günde Kabul ve 30 Günde Çekilme | Temsilci 1-2-3-4-5 Merdiveni ve Haftada 4 Saat İzin",
+            "acilim": "Üyelik 30 günde reddedilmezse kabul edilmiş sayılır; çekilme kuruma başvurudan 30 gün sonra geçerli olur. En çok üyeli sendikanın işyeri sendika temsilcisi sayısı 200'e kadar 1, 201-600 arası 2, 601-1000 arası 3, 1001-2000 arası 4, 2000'den fazla 5'tir ve haftada 4 saat izinli sayılır."
+          }
+        },
+        {
+          "baslik": "15 Mayıs Yetki Tespiti, Toplu Sözleşme ve Hakem Kurulu",
+          "icerik": "Üye tespiti her yıl 15 Mayıs itibarıyla yapılır (5 iş günü içinde toplantı, taşra tutanakları 2 iş gününde merkeze, Mayıs son iş gününe kadar Bakanlığa; sonuçlar Temmuz ilk haftasında Resmî Gazete'de yayımlanır, itiraz 5 iş günü içinde Ankara İş Mahkemesine). Toplu sözleşme görüşmeleri son rakamı TEK olan yıllarda, Ağustos ayının ilk iş günü başlar ve Hakem Kurulu kararı dâhil en geç Ağustos ayının son iş günü biter; izleyen 2 malî yıl geçerlidir. Uzlaşmazlıkta 3 iş günü içinde 11 üyeli Kamu Görevlileri Hakem Kuruluna başvurulur; Kurul en az 8 üye ile toplanır, 5 gün içinde karar verir, kararları kesindir ve toplu sözleşme hükmündedir.",
+          "kodlama": {
+            "kod": "15 Mayıs Sayım – Temmuz Yayım – Tek Yıl Ağustos Masası | Hakem: 3 Başvuru, 11 Üye, 8 Toplantı, 5 Karar",
+            "acilim": "15 Mayıs üye tespiti Temmuz ilk haftasında yayımlanır (5 iş gününde Ankara İş Mahkemesine itiraz). Toplu sözleşme son rakamı tek yıllarda Ağustos'ta yürütülür ve 2 malî yıl geçerlidir. Uzlaşmazlıkta 3 iş gününde 11 üyeli Hakem Kuruluna gidilir; en az 8 üye toplanır, 5 günde kesin karar verir."
+          }
+        }
+      ],
+      "sinav_tuzagi": "4688'de 3 ölümcül tuzak vardır: (1) 'İşyeri sendika temsilcisi' en çok üyeye sahip yetkili sendikanın temsilcisidir; 'Sendika işyeri temsilcisi' ise yetkili dışındaki diğer sendikaların temsilcisidir! (2) Okul müdürü ve müdür yardımcısı sendika üyesi OLABİLİR; ancak il/ilçe millî eğitim müdürü (il/ilçe teşkilatının en üst amiri) ve merkezî denetim elemanları (bakanlık müfettişleri) üye OLAMAZ! (3) Toplu sözleşme görüşmeleri çift yıllarda değil, son rakamı TEK olan yıllarda (2025, 2027...) Ağustos ayında yapılır.",
+      "gunluk_hayat_ornegi": {
+        "baslik": "15 Mayıs Sendika Üye Tespiti ve Çekilmenin Yürürlüğü",
+        "senaryo": "Bir okulda 15 Mayıs sendika üye sayım tutanağı okul müdürü (işveren vekili), malî işlerden sorumlu görevli ve hizmet kolundaki sendika temsilcilerinin katılımıyla 15 Mayıs'ı takip eden 5 iş günü içinde düzenlenip 2 iş günü içinde ilçe millî eğitim müdürlüğüne gönderilir. 20 Mayıs'ta istifa dilekçesi veren bir öğretmenin çekilmesi 30 gün sonra geçerli olacağından 15 Mayıs tespitinde eski sendikasında görünür."
+      },
+      "hafiza_sifresi": {
+        "kod": "5 Sendika Konfederasyon, 400 Üye Şube | 15 Mayıs Sayım, Tek Yıl Ağustos Masası, Hakem 11-8-5",
+        "acilim": "11 hizmet kolu esasında en az 5 sendika konfederasyon, en az 400 üye şube kurar. Yetki tespiti her yıl 15 Mayıs'ta yapılır (yayım Temmuz ilk hafta). Toplu sözleşme son rakamı TEK yıllarda Ağustos ilk iş günü başlar, son iş günü biter (2 malî yıl geçerli). Hakem Kurulu: 3 iş gününde başvuru, 11 üye, en az 8 üye toplantı, 5 günde kesin karar.",
+        "sembol": "🤝"
+      },
+      "basit_anlatim": {
+        "ozet": "4688 sayılı Kanun, memurların sendikal haklarını ve 2 yılda bir yapılan zam/sosyal hak masasının (toplu sözleşme) takvimini düzenler.",
+        "adimlar": [
+          "Kuruluş kuralını bil: Meslek veya işyeri bazlı değil, 11 hizmet kolu bazlı; valiliğe teslimle tüzel kişilik.",
+          "Üyelik yasaklarını 3 kümede tut: Üst yöneticiler (il/ilçe en üst amiri, daire başkanı+, rektör/dekan), Yargı/Mülki idare/Merkezi müfettiş, Güvenlik/Ceza infaz.",
+          "Üyelik çekilmesinin kuruma verildiği gün değil 30 gün sonra geçerli olduğunu ve işyeri temsilcisinin haftada 4 saat izinli olduğunu unutma.",
+          "Toplu sözleşme takvimini takip et: 15 Mayıs sayım -> Temmuz Resmî Gazete -> Tek yıl Ağustos görüşme -> Uzlaşmazlıkta 3 iş günü Hakem -> 5 günde kesin karar."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre aşağıdakilerden hangisi kamu görevlileri sendikasına **üye olabilir**?",
+        "secenekler": [
+          "İlçe millî eğitim müdürü",
+          "Bakanlık merkez teşkilatı müfettişi",
+          "Resmî ortaokul müdürü",
+          "Ceza infaz kurumu personeli"
+        ],
+        "dogru_index": 2,
+        "aciklama": "4688 sayılı Kanun'da bölge, il ve ilçe teşkilatlarının en üst amirleri (ilçe millî eğitim müdürü), kurumların merkezî denetim elemanları (bakanlık müfettişi) ve ceza infaz kurumlarında çalışan kamu görevlileri sendika üyesi olamayacaklar arasında sayılmıştır. Resmî okul müdürleri ise il/ilçe teşkilatının en üst amiri olmadığından sendikaya üye olabilirler."
+      }
+    },
+    {
+      "id": "konu-mev-08",
+      "ders_id": "mevzuat",
+      "unit_id": "mev-5018",
+      "baslik": "5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+      "alt_baslik": "Bütçe Türleri (I-IV Cetveller), Harcama Yetkilisi, Gerçekleştirme ve Muhasebe Yetkilisi, Denetim",
+      "sure_dk": 15,
+      "ozet": "5018 sayılı Kanun; kamu kaynaklarının etkili, ekonomik ve verimli kullanımını, 4 cetvelli bütçe sınıflandırmasını, bütçe hazırlık takvimini, harcama yetkilisi-gerçekleştirme görevlisi-muhasebe yetkilisi görev ayrılığını, iç kontrol/iç denetim ile Sayıştay dış denetimini ve kamu zararı yaptırımlarını düzenler.",
+      "kilit_maddeler": [
+        {
+          "baslik": "Bütçe Türleri ve I-IV Sayılı Cetveller",
+          "icerik": "5018'e göre üç ana bütçe grubu vardır: (1) Merkezî Yönetim Bütçesi: I Sayılı Cetvel (Genel Bütçe — TBMM, Cumhurbaşkanlığı, Bakanlıklar dâhil MEB, yargı, Diyanet, AFAD, Emniyet vb.), II Sayılı Cetvel (Özel Bütçeli İdareler — YÖK, üniversiteler, TÜBİTAK, TDK, TTK, Karayolları, DSİ, Orman GM, TÜİK, Kamu Denetçiliği Kurumu vb.), III Sayılı Cetvel (Düzenleyici ve Denetleyici Kurumlar — RTÜK, BTK, SPK, BDDK, EPDK, KİK, Rekabet Kurumu, KVKK vb.); (2) Sosyal Güvenlik Kurumları Bütçesi (IV Sayılı Cetvel — SGK ve İŞKUR); (3) Mahallî İdare Bütçeleri (belediye, il özel idaresi).",
+          "kodlama": {
+            "kod": "I Genel (MEB) – II Özel (Üniversite ve YÖK) – III Kurullar (RTÜK ve KİK) – IV Sosyal Güvenlik (SGK ve İŞKUR)",
+            "acilim": "Merkezî Yönetim Bütçesi I Genel (Bakanlıklar dâhil MEB, TBMM, yargı), II Özel (YÖK, üniversiteler, TÜBİTAK, KGM, DSİ, KDK) ve III Düzenleyici-Denetleyici Kurumlardan (RTÜK, BTK, SPK, BDDK, KİK, KVKK) oluşur. IV Sayılı Cetvel SGK ve İŞKUR'dur; belediye ve il özel idareleri Mahallî İdare Bütçesidir."
+          }
+        },
+        {
+          "baslik": "Bütçe Takvimi, Yedek Ödenek ve Yüklenmeler",
+          "icerik": "Orta Vadeli Program en geç Eylül ilk haftası sonu, Bütçe Çağrısı ve Rehberi en geç 15 Eylül'e kadar Resmî Gazete'de yayımlanır. İdareler tekliflerini en geç Eylül sonuna kadar Cumhurbaşkanlığına gönderir. Bütçe teklifi malî yılbaşından en az 75 gün önce TBMM'ye sunulur. Kesin hesap teklifi izleyen malî yılın Haziran ayı sonuna kadar TBMM'ye sunulur; Sayıştay Genel Uygunluk Bildirimini en geç 75 gün içinde verir. Yedek ödenek genel bütçe ödeneklerinin %2'sine kadar konulur (yetkili: Cumhurbaşkanı). Ertesi yıla geçen yüklenmede ödeneklerin %50'si, izleyen yıl Haziran ayı ve 12 ay sınırı vardır; ancak taşıma, koruma/güvenlik, temizlik ve yemek hizmetlerinde %50 sınırı Millî Eğitim Bakanlığı için aranmaz!",
+          "kodlama": {
+            "kod": "Eylül İlk Hafta OVP – 15 Eylül Rehber – 30 Eylül Teklif – 75 Gün Önce TBMM | Yedek Ödenek %2",
+            "acilim": "OVP en geç Eylül ilk haftası, Bütçe Çağrısı/Rehberi 15 Eylül, idare teklifleri Eylül sonu, bütçe teklifi malî yılbaşından en az 75 gün önce TBMM'ye sunulur. Kesin hesap Haziran sonu, Sayıştay uygunluk bildirimi 75 gün içindedir. Yedek ödenek %2'ye kadardır; MEB taşıma-yemek-temizlik-güvenlikte %50 ertesi yıl sınırı aranmaz."
+          }
+        },
+        {
+          "baslik": "Harcama Yetkilisi, Gerçekleştirme Görevlisi ve Muhasebe Yetkilisi",
+          "icerik": "Bütçeyle ödenek tahsis edilen her harcama biriminin en üst yöneticisi harcama yetkilisidir (harcama talimatı verir; yetkisini devretse de idari sorumluluğu kalkmaz). Gerçekleştirme görevlisi harcama talimatı üzerine mal/hizmetin alınması, teslim, belgelendirme ve ödeme emri belgesini düzenleme işlerini yürütür. Muhasebe yetkilisi ise ödeme aşamasında 4 hususu kontrol eder: (1) Yetkililerin imzası, (2) Belgelerin tam olması, (3) Maddi hata bulunmaması, (4) Hak sahibinin kimliği (eksik/hatalı belgeyi en geç 1 iş günü içinde iade eder). Kesin kural: Harcama yetkilisi ile muhasebe yetkilisi görevi aynı kişide birleşemez!",
+          "kodlama": {
+            "kod": "Harcama Emreder, Gerçekleştirme Belgeler, Muhasebe 4 Kontrol ile Öder (İmza – Belge – Hata – Kimlik)",
+            "acilim": "Harcama yetkilisi talimat verir (yetki devri sorumluluğu kaldırmaz), gerçekleştirme görevlisi mal/hizmeti teslim alıp ödeme emrini düzenler; muhasebe yetkilisi yalnızca imza, belge tamlığı, maddi hata ve hak sahibi kimliğini kontrol eder (eksikte 1 iş gününde iade). Harcama ve muhasebe yetkilisi aynı kişide birleşemez."
+          }
+        },
+        {
+          "baslik": "İç Kontrol, İç Denetim, Dış Denetim ve Yaptırımlar",
+          "icerik": "Üst yönetici bakanlıklarda Cumhurbaşkanınca belirlenen en üst yönetici (MSB'de Bakan), il özel idaresinde vali, belediyede belediye başkanıdır. İç denetim bağımsız iç denetçilerce yapılır ve rapor doğrudan üst yöneticiye sunulur (üst yönetici en geç 2 ayda İDKK'ye gönderir). Dış denetimi TBMM adına Sayıştay yapar. Ön ödemelerde mahsup süresi avanslarda 1 ay, kredilerde 3 aydır. Ödenek üstü harcama talimatı veren harcama yetkilisine ve gerçek dışı belge düzenleyenlere 1 aylık net ödemeler toplamının 2 katına kadar para cezası (üst yönetici tarafından) verilir ve aylık net ödemenin 1/4'ü kesilerek tahsil edilir. Kamu zararı ve para cezalarında zamanaşımı 10 yıldır; emanet ve alacak zamanaşımı ise 5 yıldır.",
+          "kodlama": {
+            "kod": "Ödenek Üstü Yasak (2 Kat Net Maaş, 1/4 Kesinti) | Avans 1 Ay – Kredi 3 Ay – Emanet 5 Yıl – Kamu Zararı 10 Yıl",
+            "acilim": "İç denetim raporu doğrudan üst yöneticiye (en geç 2 ayda İDKK'ye), dış denetim TBMM adına Sayıştay'a aittir. Mahsup süresi avansta 1 ay, kredide 3 aydır. Ödenek üstü harcamada üst yönetici 2 kat net maaşa kadar ceza verir (1/4 kesinti). Zamanaşımı emanet/alacakta 5 yıl, kamu zararı ve para cezasında 10 yıldır."
+          }
+        }
+      ],
+      "sinav_tuzagi": "5018'de 4 altın sınav tuzağı: (1) Harcama yetkilisi ile muhasebe yetkilisi görevi asla aynı kişide birleşemez ve ön malî kontrol yapanlar malî işlem sürecinde görev alamaz. (2) Muhasebe yetkilisi işlemin yerindeliğini değil, yalnızca imza + belge tamlığı + maddi hata + hak sahibi kimliğini kontrol eder! (3) Avans mahsup süresi 1 ay, kredi mahsup süresi 3 aydır. (4) MEB, I Sayılı Cetvelde (Genel Bütçe); Üniversiteler ve YÖK, II Sayılı Cetvelde (Özel Bütçe); İŞKUR ve SGK, IV Sayılı Cetveldedir.",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Okulda Mal Alımında Görevler Ayrılığı ve MEB İstisnası",
+        "senaryo": "Ödenek tahsis edilen bir okulda okul müdürü harcama yetkilisi olarak harcama talimatı verir; görevlendirdiği müdür yardımcısı ise gerçekleştirme görevlisi sıfatıyla piyasa araştırması, muayene-kabul ve ödeme emri belgesini düzenler. Belge muhasebe yetkilisine (malmüdürlüğü/saymanlık) gittiğinde imza veya maddi hata eksikliği varsa en geç 1 iş günü içinde gerekçeli olarak okula iade edilir. Ayrıca MEB'in taşımalı eğitim ve yemek ihalelerinde ertesi yıla geçen yüklenmede %50 ödenek sınırı aranmaz."
+      },
+      "hafiza_sifresi": {
+        "kod": "4 Cetvel: Genel – Özel – Düzenleyici – SGK/İŞKUR | Harcama ve Muhasebe Birleşmez | Avans 1 Ay, Kredi 3 Ay",
+        "acilim": "Cetveller: I Genel (MEB, Bakanlıklar), II Özel (Üniversiteler, YÖK, TÜBİTAK), III Düzenleyici-Denetleyici (RTÜK, KİK, KVKK), IV Sosyal Güvenlik (SGK, İŞKUR). Muhasebe Yetkilisinin 4 kontrolü: İmza, Belge tamlığı, Maddi hata, Hak sahibi kimliği. Süreler: Avans 1 ay, Kredi 3 ay, Emanet/Alacak 5 yıl, Kamu zararı zamanaşımı 10 yıl.",
+        "sembol": "💰"
+      },
+      "basit_anlatim": {
+        "ozet": "5018 sayılı Kanun, devletin parasının tek kuruşunun bile kaybolmaması için bütçeyi kim hazırlar, kim harcar, kim öder ve kim denetler zincirini keskin çizgilerle ayırır.",
+        "adimlar": [
+          "Üç aktörü karıştırma: Harcama Yetkilisi emir verir (müdür) -> Gerçekleştirme Görevlisi alır/belgeler (müdür yardımcısı) -> Muhasebe Yetkilisi 4 kontrolü yapıp öder (saymanlık).",
+          "Eylül takvimini çiz: Eylül ilk hafta OVP -> 15 Eylül Bütçe Rehberi -> 30 Eylül Teklifler -> Yılbaşından 75 gün önce TBMM.",
+          "Cetvelleri tek bakışta ayır: Bakanlıklar I, Üniversiteler/KGM/DSİ II, Kurullar (RTÜK, BDDK, KİK) III, SGK ve İŞKUR IV.",
+          "Yaptırımları eşleştir: Ödenek üstü harcama = üst yöneticiden 2 kat net maaşa kadar ceza (1/4 kesinti), kamu zararı = faiziyle tahsil, zamanaşımı 10 yıl."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre aşağıdakilerden hangisi (II) Sayılı Cetvelde yer alan özel bütçeli idarelerden biri **değildir**?",
+        "secenekler": [
+          "Yükseköğretim Kurulu",
+          "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu",
+          "Millî Eğitim Bakanlığı",
+          "Kamu Denetçiliği Kurumu"
+        ],
+        "dogru_index": 2,
+        "aciklama": "Millî Eğitim Bakanlığı tüm diğer bakanlıklarla birlikte (I) Sayılı Cetvelde yer alan genel bütçeli bir kamu idaresidir. Yükseköğretim Kurulu, üniversiteler, TÜBİTAK ve Kamu Denetçiliği Kurumu ise (II) Sayılı Cetvelde yer alan özel bütçeli idareler arasındadır."
+      }
+    },
+    {
+      "id": "konu-mev-09",
+      "ders_id": "mevzuat",
+      "unit_id": "mev-5442",
+      "baslik": "5442 Sayılı İl İdaresi Kanunu",
+      "alt_baslik": "Mülkî İdare Kuruluşu, Vali ve Kaymakam Yetkileri, Disiplin/İşten El Çektirme ve İdare Kurulları",
+      "sure_dk": 11,
+      "ozet": "5442 sayılı İl İdaresi Kanunu; il, ilçe, bucak ve köylerin kurulma/değiştirilme usullerini, yetki genişliği ilkesini, vali ile kaymakamın temsil, kolluk, yazışma, teftiş ve disiplin yetkileri arasındaki kritik farkları ve İl/İlçe İdare Kurullarının üyelerini düzenler.",
+      "kilit_maddeler": [
+        {
+          "baslik": "İl, İlçe, Bucak ve Köy Kurulması/Değiştirilmesi Usulleri",
+          "icerik": "1) Kanun ile: İl ve ilçe kurulması, kaldırılması, merkezlerinin belirtilmesi, adlarının değiştirilmesi, bir ilçenin başka bir ile bağlanması. 2) Cumhurbaşkanı onayı ile: Bucak kurulması/kaldırılması, il-ilçe-bucak sınırlarının ve bucak adlarının değiştirilmesi, bir köy/kasaba/bucağın başka il veya ilçeye bağlanması, mühim mevki ve tabii arazi adlarının değiştirilmesi. 3) İçişleri Bakanlığının tasvibiyle: Yeniden köy kurulması veya yerinin değiştirilmesi (Bayındırlık ve Sağlık Bakanlıklarının mütalaasıyla), aynı ilçe içinde bucak değişikliği, köy adlarının değiştirilmesi, köylerin birleştirilmesi ve ayrılması.",
+          "kodlama": {
+            "kod": "İl-İlçe Kanunla | Sınır-Bucak-Başka İlçeye Bağlama Cumhurbaşkanı Onayıyla | Köy İçişleri Tasvibiyle",
+            "acilim": "İl ve ilçe kurulması, kaldırılması, ad/merkez değişikliği ve ilçenin başka ile bağlanması Kanun ile; bucak kurulması, sınır değişikliği ve köy/bucağın başka il veya ilçeye bağlanması Cumhurbaşkanı onayı ile; köy kurulması, birleştirilmesi, ayrılması ve köy adı değişikliği İçişleri Bakanlığının tasvibiyle yapılır."
+          }
+        },
+        {
+          "baslik": "Valinin Konumu, Yetki Genişliği ve Özel Yetkileri",
+          "icerik": "İllerin idaresi yetki genişliği esasına dayanır; vali ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtasıdır. Bakanlıklarla doğrudan yazışır; Cumhuriyet Bayramı törenlerine başkanlık eder; il idare şube başkanlarını yılda en az 4 defa heyet hâlinde toplar (kararları mecburidir). Kamu düzeni ciddi biçimde bozulduğunda en fazla 15 gün süreyle belirli yerlere giriş-çıkışı sınırlayabilir. Vali, adli ve askeri birlikler hariç tüm il personelinin en büyük amiridir: savunma alarak uyarma, kınama ve 5 günlüğe kadar aylıktan kesme cezası verebilir (kesindir) ve mahzur gördüğü bütün memurlara işten el çektirebilir.",
+          "kodlama": {
+            "kod": "Vali: Yetki Genişliği + Cumhurbaşkanı Temsilcisi + Yılda 4 Toplantı + 15 Gün Sınır + 5 Gün Kesme",
+            "acilim": "İllerin idaresi yetki genişliğine dayanır. Vali Cumhurbaşkanının temsilcisi ve yürütme vasıtasıdır; bakanlıklarla doğrudan yazışır, şube başkanlarını yılda en az 4 defa toplar, kamu düzeninde en çok 15 gün giriş-çıkışı sınırlar, 5 günlüğe kadar kesin aylıktan kesme cezası verir ve memurlara işten el çektirebilir."
+          }
+        },
+        {
+          "baslik": "Kaymakamın Konumu ve Validen Farklı Yetkileri",
+          "icerik": "Kaymakam ilçede Cumhurbaşkanının idari yürütme vasıtasıdır (temsilcisi değildir!) ve valinin emirlerini yürütür. Olağan hâllerde bakanlıklarla doğrudan yazışamaz, vali aracılığıyla yazışır (yalnızca olağanüstü hâllerde bakanlıklarla doğrudan muhabere edip valiye bilgi verir). Kaymakam savunma alarak yalnızca uyarma ve kınama cezası verebilir (aylıktan kesme veremez!). İşten el çektirmede ilçe idare şube başkanları için valinin muvafakati şarttır, diğer memurlara re'sen el çektirebilir. İlçe idare şube başkanlarına acele hâllerde 8 güne kadar, tayini kendisine ait memurlara 1 aya kadar yıllık izne mahsuben izin verebilir. Her yıl bütün bucaklarla köylerin en az yarısını teftiş eder.",
+          "kodlama": {
+            "kod": "Kaymakam: Temsilci Değil Vasıta | Yalnız Uyarma-Kınama, Şube Başkanında Vali Onayı, 8 Gün Acele İzin",
+            "acilim": "Kaymakam ilçede Cumhurbaşkanının yalnızca idari yürütme vasıtasıdır ve olağan hâlde vali aracılığıyla yazışır. Yalnız uyarma ve kınama verebilir (aylıktan kesme veremez); ilçe idare şube başkanına işten el çektirmek için vali muvafakati gerekir. Şube başkanına acele hâlde 8 güne kadar izin verir, her yıl köylerin en az yarısını teftiş eder."
+          }
+        },
+        {
+          "baslik": "İl İdare Kurulu ve İlçe İdare Kurulu Üyeleri",
+          "icerik": "İl İdare Kurulu (Vali başkanlığında 6 üye): Hukuk İşleri Müdürü, Defterdar, Millî Eğitim Müdürü, Bayındırlık Müdürü, Sağlık ve Sosyal Yardım Müdürü, Tarım ve Veteriner Müdürü. İlçe İdare Kurulu (Kaymakam başkanlığında 6 üye): Tahrirat Kâtibi (Yazı İşleri Müdürü), Malmüdürü, Hükümet Hekimi, Millî Eğitim Memuru (Müdürü), Tarım Memuru, Veteriner. Dikkat: Emniyet Müdürü / Jandarma Komutanı ve Belediye Başkanı ne İl ne de İlçe İdare Kurulunda yer almaz!",
+          "kodlama": {
+            "kod": "İdare Kurulunda Millî Eğitim Var; Emniyet, Jandarma ve Belediye Başkanı Asla Yok",
+            "acilim": "İl İdare Kurulu (Vali + 6 üye: Hukuk İşleri, Defterdar, Millî Eğitim, Bayındırlık, Sağlık, Tarım/Veteriner) ve İlçe İdare Kurulu (Kaymakam + 6 üye: Yazı İşleri, Malmüdürü, Hükümet Hekimi, Millî Eğitim, Tarım, Veteriner) üyeleri arasında Emniyet Müdürü, Jandarma Komutanı ve Belediye Başkanı yer almaz."
+          }
+        }
+      ],
+      "sinav_tuzagi": "5442'de 3 altın tuzak sürekli sorulur: (1) Vali hem Cumhurbaşkanının temsilcisi hem yürütme vasıtasıdır; Kaymakam yalnızca idari yürütme vasıtasıdır (temsilci değildir!). (2) Vali 5 günlüğe kadar aylıktan kesme verebilir; Kaymakam sadece uyarma ve kınama verebilir! (3) Emniyet Müdürü, Jandarma Komutanı ve Belediye Başkanı İl/İlçe İdare Kurullarının üyesi DEĞİLDİR!",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Kaymakamın Teftişte Görevden Uzaklaştırma Sınırı",
+        "senaryo": "İlçe kaymakamı yaptığı denetimde okulda görevli bir memur ile ilçe millî eğitim müdürünün (ilçe idare şube başkanı) iş başında kalmasında mahzur görür. 5442 sayılı Kanun uyarınca kaymakam, okul memuruna re'sen işten el çektirebilir; ancak ilçe idare şube başkanı konumundaki ilçe millî eğitim müdürüne işten el çektirebilmek için mutlaka valinin muvafakatini (onayını) almak zorundadır."
+      },
+      "hafiza_sifresi": {
+        "kod": "Vali Temsilci (5 Gün Keser, 15 Gün Sınırlar), Kaymakam Vasıta (Yalnız Uyarma-Kınama, 8 Gün İzin)",
+        "acilim": "Vali Cumhurbaşkanının temsilcisi ve yürütme vasıtasıdır; 5 günlüğe kadar aylıktan kesme verir, 15 güne kadar giriş-çıkış sınırlar, yılda en az 4 şube başkanı toplantısı yapar. Kaymakam yalnız idari yürütme vasıtasıdır; sadece uyarma-kınama verir, şube başkanına 8 güne kadar acele izin verir, köylerin en az yarısını teftiş eder. Kolluk ve Belediye idare kurulunda yer almaz.",
+        "sembol": "🏛️"
+      },
+      "basit_anlatim": {
+        "ozet": "5442 sayılı Kanun, taşrada devletin eli kolu olan Vali ve Kaymakamın sınırlarını net biçimde karşılaştırır; sınav sorularının %80'i Vali-Kaymakam kıyasından çıkar.",
+        "adimlar": [
+          "Kuruluş basamaklarını üçe böl: İl/İlçe -> Kanun, Sınır/Bucak/Başka ilçeye köy bağlama -> CB onayı, Aynı ilçede köy işleri -> İçişleri Bakanlığı tasvibi.",
+          "Vali-Kaymakam fark tablosunu zihninde tut: Temsilcilik (Vali var, Kaymakam yok), Doğrudan bakanlıkla yazışma (Vali var, Kaymakam sadece OHAL'de), Aylıktan kesme (Vali 5 gün, Kaymakam yok).",
+          "Adli yargı (hâkim/savcı) ve askeri birliklerin valinin ve kaymakamın emri dışında olduğunu unutma.",
+          "İl ve İlçe İdare Kurullarında Millî Eğitim'in mutlaka bulunduğunu, kolluk ve belediyenin ise bulunmadığını işaretle."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "5442 sayılı İl İdaresi Kanunu'na göre aşağıdakilerden hangisi valinin başkanlığında toplanan İl İdare Kurulunun üyeleri arasında **yer almaz**?",
+        "secenekler": [
+          "Defterdar",
+          "Millî eğitim müdürü",
+          "İl emniyet müdürü",
+          "Hukuk işleri müdürü"
+        ],
+        "dogru_index": 2,
+        "aciklama": "İl İdare Kurulu; valinin başkanlığında hukuk işleri müdürü, defterdar, millî eğitim, bayındırlık, sağlık ve sosyal yardım ile tarım ve veteriner müdürlerinden oluşur. İl emniyet müdürü, jandarma komutanı ve belediye başkanı İl İdare Kurulunda yer almaz."
+      }
+    },
+    {
+      "id": "konu-mev-10",
+      "ders_id": "mevzuat",
+      "unit_id": "mev-cbk1",
+      "baslik": "1 Sayılı Cumhurbaşkanlığı Teşkilatı Kararnamesi (MEB)",
+      "alt_baslik": "MEB Teşkilatı, Hizmet Birimleri, TTKB, Teftiş Kurulu ve Emeklilik/Kadro Hükümleri",
+      "sure_dk": 13,
+      "ozet": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'nin Millî Eğitim Bakanlığı bölümü; Bakanlığın merkez, taşra ve yurt dışı teşkilatını, tüm genel müdürlükler ile Talim ve Terbiye Kurulu, Teftiş Kurulu ve Strateji Geliştirme Başkanlığının görevlerini, norm kadro ve öğretmen emeklilik aylarını düzenler.",
+      "kilit_maddeler": [
+        {
+          "baslik": "MEB Teşkilat Yapısı ve Hizmet Birimleri",
+          "icerik": "MEB; merkez, taşra ve yurt dışı teşkilatından oluşur. Merkez hizmet birimleri arasında Temel Eğitim, Ortaöğretim, Meslekî ve Teknik Eğitim, Din Öğretimi, Özel Eğitim ve Rehberlik Hizmetleri, Hayat Boyu Öğrenme, Özel Öğretim Kurumları, Yenilik ve Eğitim Teknolojileri (YEĞİTEK), Ölçme Değerlendirme ve Sınav Hizmetleri (ÖDSGM), Yükseköğretim ve Yurt Dışı Eğitim, AB ve Dış İlişkiler, Personel, Hukuk Hizmetleri, Destek Hizmetleri, Bilgi İşlem ve İnşaat ve Emlak Genel Müdürlükleri ile Talim ve Terbiye Kurulu Başkanlığı, Teftiş Kurulu Başkanlığı, Strateji Geliştirme Başkanlığı, Basın ve Halkla İlişkiler Müşavirliği ve Özel Kalem Müdürlüğü bulunur. (Öğretmen Yetiştirme ve Geliştirme GM mülga edilmiştir.)",
+          "kodlama": {
+            "kod": "Üçlü Teşkilat: Merkez – Taşra – Yurt Dışı | Öğretmen Yetiştirme Genel Müdürlüğü Mülga",
+            "acilim": "MEB merkez, taşra ve yurt dışı teşkilatından oluşur; merkezde öğretim ve hizmet genel müdürlüklerinin yanında TTKB, Teftiş Kurulu, Strateji Geliştirme, Basın ve Halkla İlişkiler Müşavirliği ve Özel Kalem bulunur. Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü mülga edilmiştir."
+          }
+        },
+        {
+          "baslik": "Talim ve Terbiye Kurulu Başkanlığı (TTKB) ve Teftiş Kurulu Başkanlığı",
+          "icerik": "TTKB, Bakanlığın bilimsel danışma ve inceleme organıdır; oluşumu ve çalışma esasları Cumhurbaşkanınca çıkarılan yönetmelikle düzenlenir. Görevleri: eğitim plan/programları ile ders kitaplarını hazırlatmak, diğer birimlerin hazırladıklarını incelemek/inceletmek ve görüşünü Bakana sunmak; yurt dışı ilköğretim ve ortaöğretim diploma/belgelerinin denklik ilke kararlarını Bakan onayına sunmak. Teftiş Kurulu Başkanlığı ise Bakanın emri veya onayı üzerine rehberlik, denetim, inceleme ve soruşturma yürütür; görev merkezi Ankara'dır, gerekli illerde Bakan onayıyla çalışma merkezleri kurulabilir; kadro unvanları merkezde Başmüfettiş/Müfettiş/Müfettiş Yardımcısı, taşrada Eğitim Müfettişi/Eğitim Müfettiş Yardımcısıdır.",
+          "kodlama": {
+            "kod": "TTKB: Bilimsel Danışma, Program-Kitap İnceleme, Denklik İlkesi | Teftiş: Merkez Müfettiş, Taşra Eğitim Müfettişi",
+            "acilim": "TTKB bilimsel danışma ve inceleme organıdır; program ve ders kitaplarını inceleyip görüşünü Bakana sunar, yurt dışı denklik ilke kararlarını Bakan onayına sunar. Teftiş Kurulu Ankara merkezlidir; merkezde Başmüfettiş/Müfettiş, taşrada Eğitim Müfettişi unvanları kullanılır."
+          }
+        },
+        {
+          "baslik": "Sık Karıştırılan Genel Müdürlük Görev Ayrılıkları",
+          "icerik": "YEĞİTEK: Eğitimde yapay zekâ ve bilişim projeleri, siber güvenlik stratejisi, veriye dayalı analiz sistemleri ve yaygın eğitim medya yayınları. Bilgi İşlem GM: MEBBİS, e-Okul, e-imza, Bakanlık internet sayfaları ve bilişim altyapısı. Destek Hizmetleri GM: 5018 satın alma/kiralama, ders kitapları ve donatım temini, döner sermaye işletmeleri, öğretmenevi ve sosyal tesisler, genel evrak/arşiv. İnşaat ve Emlak GM: Okul binaları yapımı/bakım/onarımı, kamulaştırma, taşınmaz bağışı ve kiralaması. Yükseköğretim ve Yurt Dışı Eğitim GM: 1416 sayılı Kanun (yurt dışına öğrenci gönderme) ve yurt dışındaki Türk vatandaşlarının eğitimi. AB ve Dış İlişkiler GM: İkili anlaşmalar, uluslararası projeler, Türkiye'ye gelen yabancı uyruklu burslu öğrenciler.",
+          "kodlama": {
+            "kod": "MEBBİS Bilgi İşlem, Yapay Zekâ YEĞİTEK | Kitap-Öğretmenevi Destek, Bina-Kamulaştırma İnşaat",
+            "acilim": "Bilgi İşlem GM MEBBİS ve e-Okul'u; YEĞİTEK eğitimde yapay zekâ ve siber güvenliği; Destek Hizmetleri GM kitap temini, döner sermaye ve öğretmenevlerini; İnşaat ve Emlak GM okul yapımı ve kamulaştırmayı; Yükseköğretim ve Yurt Dışı Eğitim 1416 giden öğrencileri; AB ve Dış İlişkiler gelen yabancı burslu öğrencileri yürütür."
+          }
+        },
+        {
+          "baslik": "Taşra Teşkilatı, Norm Kadro ve Öğretmen Emekliliği",
+          "icerik": "Her ilde ve ilçede bir millî eğitim müdürlüğü kurulur; ilçe MEM'ler il MEM'lere karşı da sorumludur. Öğretmen kadroları branşlar esas alınarak Cumhurbaşkanınca çıkarılacak yönetmelikteki norm kadro sayılarına göre dağıtılır; kapatılan/normu azalan okulların boş kadroları il MEM'e aktarılır. Öğretmenlerin emeklilik işlemleri Haziran ve Temmuz ayları içinde yapılır; bu aylar dışında emeklilik ancak görev yapılan ilde sınıf/branşında öğretmen fazlası bulunması ve Bakanlıkça uygun görülmesine bağlıdır. Taslak kitap inceleme ve sınav soru hazırlama telif ücretleri döner sermaye hesabından karşılanır.",
+          "kodlama": {
+            "kod": "Emeklilik Haziran-Temmuz (Dışında: İlde Branş Fazlası + Bakanlık Onayı) | Norm Kadro Cumhurbaşkanı Yönetmeliği",
+            "acilim": "İlçe MEM'ler il MEM'lere karşı da sorumludur. Norm kadro Cumhurbaşkanınca çıkarılan yönetmelikle belirlenir; kapanan/normu azalan okulların boş kadroları il MEM'e aktarılır. Öğretmen emekliliği Haziran-Temmuz'da yapılır; dışındaki aylarda ilde branş fazlası bulunması ve Bakanlık onayı şarttır."
+          }
+        }
+      ],
+      "sinav_tuzagi": "1 Sayılı CBK'da ÖSYM'nin en çok test ettiği 3 ikili fark: (1) MEBBİS ve e-Okul = Bilgi İşlem GM; eğitimde yapay zekâ, siber güvenlik ve teknoloji entegrasyonu = YEĞİTEK. (2) Ders kitaplarını/programları hazırlayıp TTKB'ye sunmak ilgili öğretim genel müdürlüklerinin, bunları bilimsel olarak inceleyip Bakana sunmak TTKB'nin, basılı ders kitaplarını temin etmek Destek Hizmetleri GM'nin görevidir! (3) 4982 sayılı Bilgi Edinme başvurularını yürütmek Hukuk Hizmetleri GM'nin değil, Basın ve Halkla İlişkiler Müşavirliğinin görevidir.",
+      "gunluk_hayat_ornegi": {
+        "baslik": "Öğretmenin Ekim Ayında Emeklilik Talebi",
+        "senaryo": "Bir ortaokulda görevli matematik öğretmeni Ekim ayında emeklilik dilekçesi verir. Okul müdürü, 1 Sayılı CBK'nın MEB hükümleri uyarınca öğretmen emeklilik işlemlerinin kural olarak Haziran ve Temmuz aylarında yapıldığını; Ekim ayında emekli olabilmesi için il sınırları içinde matematik branşında öğretmen fazlası bulunmasının ve Bakanlık onayının zorunlu olduğunu hatırlatır."
+      },
+      "hafiza_sifresi": {
+        "kod": "TTKB Bilimsel Danışma | YEĞİTEK Yapay Zekâ, Bilgi İşlem MEBBİS ve e-Okul | Emeklilik Haziran-Temmuz",
+        "acilim": "TTKB = Bilimsel danışma/inceleme organı ve yurt dışı denklik ilke kararları. YEĞİTEK = Eğitimde yapay zekâ ve siber güvenlik. Bilgi İşlem GM = MEBBİS, e-Okul, altyapı. Basın ve Halkla İlişkiler = 4982 Bilgi Edinme. Destek Hizmetleri = Öğretmenevi, döner sermaye, kitap temini. Öğretmen emekliliği = Haziran-Temmuz.",
+        "sembol": "🏢"
+      },
+      "basit_anlatim": {
+        "ozet": "1 Sayılı CBK, Millî Eğitim Bakanlığının dev teşkilat şemasında hangi işi hangi genel müdürlüğün veya başkanlığın yaptığını net biçimde dağıtır.",
+        "adimlar": [
+          "TTKB'nin karar organı değil 'bilimsel danışma ve inceleme organı' olduğunu ve görüşünü Bakana sunduğunu unutma.",
+          "Karışan ikilileri ayır: MEBBİS/e-Okul -> Bilgi İşlem, Yapay Zekâ/Siber Güvenlik -> YEĞİTEK; 1416 Yurt dışına giden Türk -> Yükseköğretim ve Yurt Dışı, Gelen yabancı burslu -> AB ve Dış İlişkiler.",
+          "Öğretmenevi ve kitap temini -> Destek Hizmetleri; Kamulaştırma ve okul yapımı -> İnşaat ve Emlak; 4982 Bilgi Edinme -> Basın ve Halkla İlişkiler.",
+          "Öğretmen emekliliğinin Haziran-Temmuz'da olduğunu, merkez müfettişlerinin 'Müfettiş', taşra müfettişlerinin 'Eğitim Müfettişi' unvanını taşıdığını aklında tut."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "1 Sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi'ne göre Millî Eğitim Bakanlığında 4982 sayılı Bilgi Edinme Hakkı Kanunu kapsamındaki başvuruları etkin ve süratli biçimde sonuçlandırmakla görevli birim aşağıdakilerden hangisidir?",
+        "secenekler": [
+          "Hukuk Hizmetleri Genel Müdürlüğü (MEB)",
+          "Bilgi İşlem Genel Müdürlüğü",
+          "Basın ve Halkla İlişkiler Müşavirliği",
+          "Strateji Geliştirme Başkanlığı"
+        ],
+        "dogru_index": 2,
+        "aciklama": "1 Sayılı CBK'ya göre 4982 sayılı Bilgi Edinme Hakkı Kanunu uyarınca yapılacak bilgi edinme başvurularını etkin, süratli ve doğru şekilde sonuçlandırmak için gerekli tedbirleri alma görevi Basın ve Halkla İlişkiler Müşavirliğine verilmiştir. Bilgi İşlem Genel Müdürlüğü MEBBİS ve e-Okul gibi bilişim altyapısından, Hukuk Hizmetleri Genel Müdürlüğü ise 659 sayılı KHK kapsamındaki hukuk işlerinden sorumludur."
+      }
+    }
+  ]
+}

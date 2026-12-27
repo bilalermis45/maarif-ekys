@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4483",
+  "modul_adi": "4483 Sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+  "test_no": 6,
+  "test_adi": "4483 Sayılı Kanun — Olayın İletilmesi, İhbar/Şikâyet Şartları ve Delil Toplama (m.4)",
+  "sorular": [
+    {
+      "id": "mev-4483-t6-s01",
+      "kazanim": "Cumhuriyet başsavcısının 4483 kapsamındaki suçlarda yapabileceği işlemi bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 4. maddesine göre Cumhuriyet başsavcıları, Kanun kapsamına giren bir suç ihbarı aldıklarında evrakı yetkili mercie göndermeden önce aşağıdakilerden hangisini yapabilir?",
+      "siklar": {
+        "A": "İvedilikle toplanması gerekli kaybolabilecek delilleri tespit etme",
+        "B": "Hakkında ihbar bulunan memurun savunma ve ifadesini tutanakla kayıt altına alma",
+        "C": "Şüpheli memur hakkında mahkemeden tutuklama veya adli kontrol talep etme",
+        "D": "Memurun görev yaptığı kuruma yazı yazarak görevden uzaklaştırma uygulama",
+        "E": "Kamu davası açmak üzere iddianame taslağını hazırlayıp yetkili mercie sunma"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 4. maddesinin birinci fıkrası uyarınca Cumhuriyet başsavcıları, ivedilikle toplanması gerekli ve kaybolma ihtimali bulunan delilleri tespitten başka hiçbir işlem yapmayarak ve hakkında ihbar veya şikâyette bulunulan memurun ifadesine başvurmaksızın evrakın bir örneğini ilgili makama göndererek soruşturma izni isterler. En güçlü çeldirici olan B şıkkı, memurun ifadesine başvurulması açıkça yasaklandığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.4/1",
+        "Kaybolma İhtimali Bulunan Deliller",
+        "İfade Alma Yasağı"
+      ]
+    },
+    {
+      "id": "mev-4483-t6-s02",
+      "kazanim": "4483 m.4 uyarınca ihbar ve şikâyet dilekçelerinde aranan şartları ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 4. maddesinin üçüncü fıkrasına göre memurlar hakkında yapılacak ihbar ve şikâyetlerde aranan zorunlu şartlar arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Soyut ve genel nitelikte olmaması",
+        "B": "Kişi veya olay belirtilmesi",
+        "C": "Noter onaylı vekâletname eklenmesi",
+        "D": "İddiaların ciddi bulgu ve belgelere dayanması",
+        "E": "Doğru ad, soyad, imza ve adres bulunması"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'un 4. maddesinin üçüncü fıkrasında ihbar ve şikâyetlerin soyut ve genel nitelikte olmaması, kişi veya olay belirtilmesi, iddiaların ciddi bulgu ve belgelere dayanması ile dilekçe sahibinin doğru ad, soyad, imzası ve iş veya ikametgâh adresinin bulunması zorunlu tutulmuştur. C şıkkındaki noter onaylı vekâletname şartı Kanun'da yer almaz; D şıkkı ise Kanun'da açıkça aranan temel şartlardan biridir.",
+      "ilgili_kavramlar": [
+        "4483 m.4/3",
+        "İhbar ve Şikâyet Şartları",
+        "Ciddi Bulgu ve Belge"
+      ]
+    },
+    {
+      "id": "mev-4483-t6-s03",
+      "kazanim": "İhbarcı veya şikâyetçinin kimlik bilgilerinin gizliliği yükümlülüğünü bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 4. maddesinin son fıkrasına göre Cumhuriyet başsavcıları ve yetkili merciler, ihbarcı veya şikâyetçinin kimlik bilgileri konusunda ne yapmak zorundadır?",
+      "siklar": {
+        "A": "Ön inceleme başlamadan önce ilgili memura yazılı olarak bildirmek",
+        "B": "Yalnızca talep edilmesi hâlinde gizlilik kararı için mahkemeye başvurmak",
+        "C": "İddianın ciddiyeti kesinleşene kadar kurumun ilan panosunda duyurmak",
+        "D": "İhbarcı veya şikâyetçinin kimlik bilgilerini gizli tutmak",
+        "E": "Kimlik bilgilerini ön inceleme raporu ekinde açıkça paylaşmak"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'un 4. maddesinin son fıkrası 'Başsavcılar ve yetkili merciler ihbarcı veya şikâyetçinin kimlik bilgilerini gizli tutmak zorundadır.' hükmünü içermektedir. Bu yükümlülük herhangi bir mahkeme kararına veya ihbarcının ayrıca talebine bağlı değildir; dolayısıyla en güçlü çeldirici olan B şıkkı gizliliği mahkeme kararına bağladığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.4/son",
+        "Kimlik Gizliliği",
+        "İhbarcının Korunması"
+      ]
+    },
+    {
+      "id": "mev-4483-t6-s04",
+      "kazanim": "İşleme konulmayacak ihbar ve şikâyetlerin istisnasını öncüllerle analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 4. maddesi hükümlerine göre;\nI. Kanun'da aranan şartları taşımayan ihbar ve şikâyetler işleme konulmaz ve durum ihbar veya şikâyette bulunana bildirilir.\nII. İddiaların sıhhati şüpheye mahal vermeyecek belgelerle ortaya konulmuş olması hâlinde ad, soyad, imza ve adres doğruluğu şartı aranmaz.\nIII. Diğer makam ve memurlar, görev suçu işlendiğini öğrendiklerinde durumu doğrudan izin vermeye yetkili mercie iletirler.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'un 4. maddesinin ikinci, dördüncü ve beşinci fıkraları dikkate alındığında üç öncülün tamamı Kanun metniyle birebir uyumludur: diğer makam ve memurlar öğrendikleri suçları yetkili mercie iletir (m.4/2); şartları taşımayan başvurular işleme konulmayıp bildirim yapılır (m.4/4); sıhhati şüpheye mahal vermeyecek belgelerle desteklenen iddialarda kimlik ve adres doğruluğu aranmaz (m.4/4). B şıkkı III. öncülü dışladığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.4/2",
+        "4483 m.4/4",
+        "İşleme Koymama Kararı"
+      ]
+    },
+    {
+      "id": "mev-4483-t6-s05",
+      "kazanim": "Cumhuriyet başsavcısının yetki sınırlarını 4483 m.4 çerçevesinde değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 4. maddesine göre görev sebebiyle işlenen bir suç ihbarını alan Cumhuriyet başsavcısının işlemleriyle ilgili;\nI. Kaybolma ihtimali bulunan kamera kayıtlarını ve resmî evrak asıllarını ivedilikle tespit edebilir.\nII. Evrakı yetkili mercie göndermeden önce hakkında ihbar bulunan memurun savunma ifadesini almak zorundadır.\nIII. Evrakın bir örneğini ilgili makama göndererek soruşturma izni ister.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'un 4. maddesinin birinci fıkrasına göre Cumhuriyet başsavcısı, ivedilikle toplanması gerekli ve kaybolma ihtimali bulunan delilleri tespit eder ve evrakın bir örneğini ilgili makama göndererek soruşturma izni ister (I ve III doğru). II. öncül yanlıştır; çünkü Kanun açıkça 'memur veya diğer kamu görevlisinin ifadesine başvurmaksızın' hükmünü koymuştur. C ve E şıkları bu yasağı ihlal ettikleri için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.4/1",
+        "Delil Tespiti",
+        "İfadeye Başvurmama"
+      ]
+    },
+    {
+      "id": "mev-4483-t6-s06",
+      "kazanim": "İsimsiz veya sahte isimli ihbarların hangi şartta işleme alınacağını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 4. maddesi uyarınca isimsiz veya sahte adresli bir ihbar dilekçesinin işleme konulabilmesi için;\nI. Dilekçede yalnızca genel ve soyut ifadelerle kurum eleştirisinin yer alması yeterlidir.\nII. İddiaların, sıhhati şüpheye mahal vermeyecek belgelerle ortaya konulmuş olması gerekir.\nIII. İhbarın mutlaka bir kamu görevlisi tarafından yapılmış olması şarttır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'un 4. maddesinin dördüncü fıkrası uyarınca ad, soyad, imza ve iş veya ikametgâh adresinin doğruluğu şartının aranmaması için tek istisna, iddiaların 'sıhhati şüpheye mahal vermeyecek belgelerle ortaya konulmuş olması'dır (II doğru). I. öncül soyut ve genel nitelikli başvuruların yasaklanmasına aykırıdır; III. öncül ise ihbarcının kamu görevlisi olması şartını Kanun'da bulunmamasına rağmen eklediği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "İsimsiz İhbar",
+        "Sıhhati Şüpheye Mahal Vermeyen Belge",
+        "4483 m.4/4"
+      ]
+    },
+    {
+      "id": "mev-4483-t6-s07",
+      "kazanim": "İşleme koymama kararının hukuki sonuçlarını ve yetkili mercileri belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 4. maddesinde düzenlenen işleme koymama kararıyla ilgili;\nI. Şartları taşımayan ihbar ve şikâyetleri işleme koymama yetkisi hem Cumhuriyet başsavcılarına hem izin vermeye yetkili mercilere tanınmıştır.\nII. İşleme koymama kararı verilmesi hâlinde durum ihbar veya şikâyette bulunana bildirilir.\nIII. İşleme koymama kararı verildiğinde ilgili memur hakkında otomatik olarak disiplin cezası uygulanır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 4. maddesinin dördüncü fıkrasına göre üçüncü fıkradaki şartları taşımayan ihbar ve şikâyetler 'Cumhuriyet başsavcıları ve izin vermeye yetkili merciler tarafından işleme konulmaz ve durum, ihbar veya şikâyette bulunana bildirilir.' (I ve II doğru). III. öncül yanlıştır çünkü işleme konulmayan bir ihbar doğrudan disiplin cezası doğurmaz.",
+      "ilgili_kavramlar": [
+        "İşleme Koymama Yetkisi",
+        "Bildirim Yükümlülüğü",
+        "4483 m.4/4"
+      ]
+    },
+    {
+      "id": "mev-4483-t6-s08",
+      "kazanim": "İsimsiz ancak kesin belgeli ihbar karşısında kaymakamın yapacağı işlemi senaryoda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe kaymakamlığına, üzerinde göndericinin adı, soyadı, imzası ve adresi bulunmayan bir zarf ulaşmıştır. Zarfın içinde ilçedeki bir okul müdürünün resmî faturalarda tahrifat yaptığını açıkça ve sıhhati şüpheye mahal vermeyecek biçimde kanıtlayan onaylı belge örnekleri ile banka dekontları yer almaktadır. 4483 sayılı Kanun m.4'e göre kaymakam nasıl hareket etmelidir?",
+      "siklar": {
+        "A": "Dilekçede ad, soyad ve imza bulunmadığı için hiçbir işlem yapmadan dosyayı kapatmalıdır.",
+        "B": "Önce kolluk aracılığıyla ihbarcının kimliğini tespit ettirip imza almadan işlem yapmamalıdır.",
+        "C": "Belgeleri doğrudan okul müdürüne göndererek yazılı savunmasını istemekle yetinmelidir.",
+        "D": "Kimlik ve adres şartı aramaksızın ihbarı işleme koyarak ön inceleme başlatmalıdır.",
+        "E": "Evrakı işleme koymadan önce il valisinden istisna izni talep etmelidir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'un 4. maddesinin dördüncü fıkrası uyarınca iddiaların sıhhati şüpheye mahal vermeyecek belgelerle ortaya konulmuş olması hâlinde ad, soyad ve imza ile iş veya ikametgâh adresinin doğruluğu şartı aranmaz. Kaymakam, zarftaki kesin kanıtlar nedeniyle ihbarı işleme koyup ön inceleme başlatmalıdır. En güçlü çeldirici olan A şıkkı, m.4/3'teki genel şekil şartının istisnasını göz ardı etmektedir.",
+      "ilgili_kavramlar": [
+        "4483 m.4/4 İstisnası",
+        "Kesin Belge",
+        "Ön İnceleme Başlatma"
+      ]
+    },
+    {
+      "id": "mev-4483-t6-s09",
+      "kazanim": "Soyut ve genel nitelikli şikâyet karşısında savcının yapacağı işlemi senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir vatandaş, ilçe Cumhuriyet başsavcılığına verdiği imzalı ve adresli dilekçesinde 'İlçedeki tüm okul yöneticileri görevlerini kötüye kullanıyor, hepsinden şikâyetçiyim.' şeklinde yalnızca soyut ve genel ifadelere yer vermiş; herhangi bir kişi, somut olay, bulgu veya belge belirtmemiştir. 4483 sayılı Kanun m.4'e göre başsavcılık nasıl işlem yapmalıdır?",
+      "siklar": {
+        "A": "Dilekçede doğru ad, soyad ve imza bulunduğu için derhâl kaymakamlıktan soruşturma izni istemelidir.",
+        "B": "İlçedeki tüm okul müdürlerinin ifadelerini alarak soyut iddianın doğruluğunu araştırmalıdır.",
+        "C": "Dilekçeyi ilçedeki okul müdürlerine tebliğ ederek haklarında disiplin süreci başlatılmasını sağlamalıdır.",
+        "D": "Şikâyetçinin kimlik bilgilerini ilçe millî eğitim müdürlüğüne bildirerek delil toplamasını istemelidir.",
+        "E": "Şikâyeti işleme koymamalı ve durumu şikâyette bulunan vatandaşa bildirmelidir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'un 4. maddesinin üçüncü ve dördüncü fıkralarına göre şikâyet dilekçesinin soyut ve genel nitelikte olmaması, kişi veya olay belirtilmesi ve ciddi bulgu-belgelere dayanması zorunludur. Ad-soyad ve imza bulunsa dahi diğer şartları taşımayan bu dilekçe Cumhuriyet başsavcılığınca işleme konulmaz ve durum şikâyetçiye bildirilir. A şıkkı yalnızca kimlik bilgilerinin varlığını yeterli gördüğü için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Soyut ve Genel Şikâyet",
+        "İşleme Koymama",
+        "4483 m.4/3-4"
+      ]
+    },
+    {
+      "id": "mev-4483-t6-s10",
+      "kazanim": "Cumhuriyet savcısının 4483 kapsamındaki suçta ifade alma yasağını vaka üzerinden değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir merkez ilçe lisesinde müdür yardımcısı hakkında görev sebebiyle işlediği iddia edilen bir suç nedeniyle Cumhuriyet başsavcılığına ciddi belgelerle destekli bir şikâyet yapılmıştır. Cumhuriyet savcısı, kaybolma ihtimali bulunan dijital log kayıtlarını tespit ettikten sonra evrakı valiliğe göndermeden önce müdür yardımcısını şüpheli sıfatıyla çağırıp ifadesini almıştır. 4483 sayılı Kanun m.4'e göre savcının bu işlemlerinin hukuki değerlendirmesi hangisidir?",
+      "siklar": {
+        "A": "Hem dijital log kayıtlarının tespiti hem de şüpheli ifadesinin alınması Kanun hükümlerine tam uygundur.",
+        "B": "Dijital kayıt tespiti uygundur; ancak izin almadan ifade alınması Kanun'a aykırıdır.",
+        "C": "Savcının valilikten izin almadan dijital kayıtları tespit etmesi de kesinlikle yasaktır.",
+        "D": "Savcı yalnızca ifade alabilir; delil tespiti ise ön incelemeci tarafından yapılmalıdır.",
+        "E": "Şikâyet ciddi belgelere dayandığı için savcı izin istemeden doğrudan dava açabilirdi."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'un 4. maddesinin birinci fıkrası gereğince Cumhuriyet başsavcıları, ivedilikle toplanması gerekli ve kaybolma ihtimali bulunan delilleri (örneğin dijital log kayıtları) tespit edebilir; ancak 'memur veya diğer kamu görevlisinin ifadesine başvurmaksızın' evrakın bir örneğini yetkili mercie göndermek zorundadır. A şıkkı ifade alma yasağını, C şıkkı ise delil tespiti yetkisini göz ardı ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.4/1",
+        "Delil Tespiti Yetkisi",
+        "İfade Alma Yasağı"
+      ]
+    }
+  ]
+}

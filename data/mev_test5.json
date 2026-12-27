@@ -1,0 +1,336 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-anayasa",
+  "modul_adi": "T.C. Anayasası",
+  "test_no": 5,
+  "test_adi": "Konu Testi 15 — 1982 T.C. Anayasası (Temel Haklar, Yasama, Yürütme, Yargı)",
+  "sorular": [
+    {
+      "id": "mev-t5-s01",
+      "kazanim": "1982 T.C. Anayasası'nda yakalanan veya tutuklanan kişinin hâkim önüne çıkarılma sürelerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre yakalanan veya tutuklanan kişi, tutulma yerine en yakın mahkemeye gönderilmesi için gerekli süre hariç, bireysel ve toplu olarak işlenen suçlarda en geç hangi süreler içinde hâkim önüne çıkarılır?",
+      "siklar": {
+        "A": "En geç 48 saat — Toplu olarak işlenen suçlarda en çok 4 gün",
+        "B": "En geç 24 saat — Toplu olarak işlenen suçlarda en çok 3 gün",
+        "C": "En geç 72 saat — Toplu olarak işlenen suçlarda en çok 7 gün",
+        "D": "En geç 48 saat — Toplu olarak işlenen suçlarda en çok 10 gün",
+        "E": "En geç 36 saat — Toplu olarak işlenen suçlarda en çok 5 gün"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1982 T.C. Anayasası'nın kişi hürriyeti ve güvenliği hükmüne göre yakalanan veya tutuklanan kişi, en yakın mahkemeye gönderilmesi için gerekli süre hariç en geç 48 saat, toplu olarak işlenen suçlarda ise en çok 4 gün içinde hâkim önüne çıkarılır. B seçeneğindeki 24 saat ve 3 gün süreleri eski ya da yanıltıcı çeldiriciler olup Anayasa'daki güncel üst sınırları yansıtmaz.",
+      "ilgili_kavramlar": [
+        "Kişi Hürriyeti ve Güvenliği",
+        "48 Saat",
+        "Toplu Suçlar",
+        "4 Gün"
+      ]
+    },
+    {
+      "id": "mev-t5-s02",
+      "kazanim": "Anayasa Mahkemesinin üye yapısı, görev süresi ve yaş sınırlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre Anayasa Mahkemesinin üye sayısı, üyelerin görev süresi ve üyeliğe seçilebilme yaşı aşağıdakilerden hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "13 üye (5 TBMM, 8 Cumhurbaşkanı) — 10 yıl görev süresi — 40 yaş şartı",
+        "B": "17 üye (4 TBMM, 13 Cumhurbaşkanı) — 12 yıl görev süresi — 40 yaş şartı",
+        "C": "15 üye (3 TBMM, 12 Cumhurbaşkanı) — 12 yıl görev süresi — 45 yaş şartı",
+        "D": "15 üye (5 TBMM, 10 Cumhurbaşkanı) — 8 yıl görev süresi — 45 yaş şartı",
+        "E": "11 üye (3 TBMM, 8 Cumhurbaşkanı) — 12 yıl görev süresi — 50 yaş şartı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1982 T.C. Anayasası'na göre Anayasa Mahkemesi 15 üyeden oluşur; bu üyelerin 3'ünü TBMM, 12'sini Cumhurbaşkanı seçer, üyeler 12 yıl için seçilir, seçilebilmek için 45 yaşın doldurulmuş olması gerekir ve 65 yaşında emekliye ayrılırlar. A seçeneğindeki 13 üye sayısı Anayasa Mahkemesine değil, Hâkimler ve Savcılar Kuruluna (HSK) ait olduğu için güçlü bir çeldiricidir.",
+      "ilgili_kavramlar": [
+        "Anayasa Mahkemesi",
+        "15 Üye",
+        "12 Yıl",
+        "45 Yaş Şartı"
+      ]
+    },
+    {
+      "id": "mev-t5-s03",
+      "kazanim": "1982 T.C. Anayasası'nda sayılan Yüksek Mahkemeleri diğer yargı ve denetim kurumlarından ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'nın yargı bölümünde sayılan 'Yüksek Mahkemeler' arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Anayasa Mahkemesi (anayasa yargısı ve Yüce Divan mercii)",
+        "B": "Yargıtay (adliye mahkemelerinin son inceleme mercii)",
+        "C": "Danıştay (idari mahkemelerin son inceleme mercii)",
+        "D": "Hâkimler ve Savcılar Kurulu (hâkim-savcı özlük kurulu)",
+        "E": "Uyuşmazlık Mahkemesi (yargı kolları görev uyuşmazlığı)"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1982 T.C. Anayasası'nda Yüksek Mahkemeler yalnızca Anayasa Mahkemesi, Yargıtay, Danıştay ve Uyuşmazlık Mahkemesi olarak dört kurum hâlinde sayılmıştır. Hâkimler ve Savcılar Kurulu (13 üye, başkanı Adalet Bakanı) yargı bölümünde düzenlenmekle birlikte bir yüksek mahkeme değil, mahkemelerin bağımsızlığı ve hâkimlik teminatı esaslarına göre görev yapan anayasal bir kuruldur.",
+      "ilgili_kavramlar": [
+        "Yüksek Mahkemeler",
+        "HSK",
+        "Yargıtay",
+        "Danıştay",
+        "Uyuşmazlık Mahkemesi"
+      ]
+    },
+    {
+      "id": "mev-t5-s04",
+      "kazanim": "Siyasi partilerin kapatılması sürecinde yetkili dava açma ve karar mercilerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre siyasi partilerin kapatılması davasını açmaya ve bu davayı kesin olarak karara bağlamaya yetkili merciler sırasıyla aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü — Yargıtay Ceza Genel Kurulu",
+        "B": "Yargıtay Cumhuriyet Başsavcısı — Anayasa Mahkemesi Genel Kurulu",
+        "C": "Danıştay Başsavcısı — Türkiye Büyük Millet Meclisi Genel Kurulu",
+        "D": "Yüksek Seçim Kurulu Başkanlığı — Anayasa Mahkemesi Genel Kurulu",
+        "E": "Ankara Cumhuriyet Başsavcılığı — Uyuşmazlık Mahkemesi Başkanlığı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1982 T.C. Anayasası'na göre siyasi partilerin kapatılması, Yargıtay Cumhuriyet Başsavcısının açacağı dava üzerine Anayasa Mahkemesince kesin olarak karara bağlanır. D seçeneğindeki Yüksek Seçim Kurulu seçimlerin yönetimi ve denetimiyle görevli olup siyasi parti kapatma davası açma yetkisine sahip değildir.",
+      "ilgili_kavramlar": [
+        "Siyasi Partilerin Kapatılması",
+        "Yargıtay Cumhuriyet Başsavcısı",
+        "Anayasa Mahkemesi"
+      ]
+    },
+    {
+      "id": "mev-t5-s05",
+      "kazanim": "Kanun önünde eşitlik ilkesini ve pozitif ayrımcılık kapsamında eşitliğe aykırı sayılmayan tedbirleri analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 'Kanun önünde eşitlik' maddesine göre aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Kadınlar ve erkekler eşit haklara sahiptir ve bu eşitliğin yaşama geçmesi için alınacak tedbirler eşitlik ilkesine aykırı yorumlanamaz.\nII. Çocuklar, yaşlılar, özürlüler, harp ve vazife şehitlerinin dul ve yetimleri ile malul ve gaziler için alınacak tedbirler eşitlik ilkesine aykırı sayılmaz.\nIII. Devlet organları ve idare makamları bütün işlemlerinde kanun önünde eşitlik ilkesine uygun hareket etmek zorundadır ve hiçbir kişi, aile, zümre veya sınıfa imtiyaz tanınamaz.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1982 T.C. Anayasası'nın 10. maddesi uyarınca kadın-erkek eşitliğinin sağlanmasına yönelik tedbirler ile çocuklar, yaşlılar, özürlüler, harp ve vazife şehitlerinin dul ve yetimleri ile malul ve gaziler lehine alınacak tedbirler eşitlik ilkesine aykırı sayılmaz; ayrıca devlet organları ve idare makamları bütün işlemlerinde bu ilkeye uymakla yükümlüdür. Dolayısıyla üç öncül de anayasal metne birebir uygundur.",
+      "ilgili_kavramlar": [
+        "Kanun Önünde Eşitlik",
+        "Pozitif Ayrımcılık",
+        "İmtiyaz Yasağı"
+      ]
+    },
+    {
+      "id": "mev-t5-s06",
+      "kazanim": "Cumhurbaşkanlığı kararnamesinin düzenleme sınırlarını ve kanunlarla ilişkisini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'na göre Cumhurbaşkanlığı kararnamesi (CBK) çıkarma şartları ve hukuki sonuçlarına ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Kişinin hakları ve ödevleri ile siyasi haklar ve ödevler Cumhurbaşkanlığı kararnamesiyle düzenlenemez.\nII. Kanunda açıkça düzenlenen bir konuda Cumhurbaşkanlığı kararnamesi çıkarılamaz; farklı hüküm bulunması hâlinde kanun hükümleri uygulanır.\nIII. Türkiye Büyük Millet Meclisinin aynı konuda kanun çıkarması durumunda mevcut Cumhurbaşkanlığı kararnamesi yürürlükte kalmaya devam eder.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anayasa'ya göre ikinci kısmın birinci ve ikinci bölümlerindeki temel haklar ve kişi hakları ile dördüncü bölümdeki siyasi haklar CBK ile düzenlenemez; kanunda açıkça düzenlenen konularda CBK çıkarılamaz ve çatışma hâlinde kanun uygulanır. III. öncül yanlıştır çünkü TBMM'nin aynı konuda kanun çıkarması durumunda Cumhurbaşkanlığı kararnamesi yürürlükte kalmaz, doğrudan hükümsüz hâle gelir.",
+      "ilgili_kavramlar": [
+        "Cumhurbaşkanlığı Kararnamesi",
+        "Normlar Hiyerarşisi",
+        "Kanun Üstünlüğü"
+      ]
+    },
+    {
+      "id": "mev-t5-s07",
+      "kazanim": "Anayasa Mahkemesinde doğrudan iptal davası açma yetkisini, süresini ve kararların yürürlük kurallarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'na göre Anayasa Mahkemesinde doğrudan iptal davası açılması ve iptal kararlarının sonuçlarına ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Doğrudan iptal davası açma hakkı Cumhurbaşkanı, TBMM'de en fazla üyeye sahip iki siyasi parti grubu ve üye tamsayısının en az beşte biri tutarındaki üyelere aittir.\nII. Doğrudan iptal davası açma hakkı, ilgili kanun, Cumhurbaşkanlığı kararnamesi veya İçtüzüğün Resmî Gazete'de yayımlanmasından başlayarak 60 gün sonra düşer.\nIII. Anayasa Mahkemesinin iptal kararları geriye yürür ve yürürlüğe giriş tarihi en çok iki yıl ertelenebilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'ya göre doğrudan iptal davası Cumhurbaşkanı, en çok üyeli iki parti grubu ve üye tamsayısının en az 1/5'i tarafından, Resmî Gazete'de yayımlanmadan itibaren 60 gün içinde açılabilir. III. öncül yanlıştır çünkü Anayasa Mahkemesinin iptal kararları geriye yürümez ve iptal hükmünün yürürlüğe gireceği tarih Resmî Gazete'de yayımlandığı günden başlayarak en çok bir yılı geçemez.",
+      "ilgili_kavramlar": [
+        "Doğrudan İptal Davası",
+        "60 Gün",
+        "İptal Kararlarının Geriye Yürümemesi"
+      ]
+    },
+    {
+      "id": "mev-t5-s08",
+      "kazanim": "TBMM ara seçimlerinin zamanı, zorunlu yapılma şartları ve yasak dönemlerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nda düzenlenen TBMM ara seçimlerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Ara seçim her seçim döneminde bir defa yapılır ve kural olarak genel seçimden 30 ay geçmedikçe ara seçime gidilemez.\nII. Genel seçimlere bir yıl kala ara seçim yapılamaz.\nIII. Bir ilin veya seçim çevresinin TBMM'de üyesi kalmaması hâlinde, boşalmayı takip eden 60 günden sonraki ilk pazar günü ara seçim yapılır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1982 Anayasası'na göre ara seçim her seçim döneminde 1 kez yapılır, genel seçimden 30 ay geçmedikçe gidilemez (%5 boşalma istisnası hariç) ve genel seçimlere 1 yıl kala ara seçim yapılamaz. III. öncül yanlıştır çünkü bir ilin veya seçim çevresinin TBMM'de üyesi kalmaması hâlinde ara seçim, boşalmayı takip eden 60 gün değil, 90 günden sonraki ilk pazar günü yapılır.",
+      "ilgili_kavramlar": [
+        "Ara Seçim",
+        "30 Ay Kuralı",
+        "90 Gün",
+        "1 Yıl Yasağı"
+      ]
+    },
+    {
+      "id": "mev-t5-s09",
+      "kazanim": "Bütçe ve kesin hesap kanun tekliflerinin TBMM'ye sunulma ve görüşülme sürelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 'Bütçe ve kesin hesap' hükümlerine göre aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Cumhurbaşkanı bütçe kanun teklifini malî yılbaşından en az 75 gün önce TBMM'ye sunar ve Bütçe Komisyonu metni 55 gün içinde kabul eder.\nII. Merkezî yönetim kesin hesap kanunu teklifi, ilgili olduğu malî yılın sonundan başlayarak en geç 6 ay sonra Cumhurbaşkanı tarafından TBMM'ye sunulur.\nIII. Sayıştay genel uygunluk bildirimini, kesin hesap kanun teklifinin verilmesinden başlayarak en geç 30 gün içinde Meclise sunar.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'ya göre Cumhurbaşkanı bütçe teklifini malî yılbaşından en az 75 gün önce Meclise sunar, Komisyon 55 günde kabul eder ve kesin hesap kanunu teklifi malî yılın sonundan itibaren en geç 6 ay sonra sunulur. III. öncül yanlıştır çünkü Sayıştay genel uygunluk bildirimini 30 gün değil, kesin hesap teklifinin verilmesinden başlayarak en geç 75 gün içinde Meclise sunar.",
+      "ilgili_kavramlar": [
+        "Bütçe Kanunu",
+        "Kesin Hesap",
+        "75 Gün",
+        "Sayıştay Genel Uygunluk Bildirimi"
+      ]
+    },
+    {
+      "id": "mev-t5-s10",
+      "kazanim": "Anayasa değişikliğinin teklif, görüşme, kabul çoğunlukları ve halkoylaması kurallarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın değiştirilmesi usulüne ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Anayasanın değiştirilmesi TBMM üye tamsayısının en az üçte biri tarafından yazıyla teklif edilir ve teklifler Genel Kurulda iki defa görüşülür.\nII. Değiştirme teklifinin kabulü Meclis üye tamsayısının en az beşte üç çoğunluğunun gizli oyuyla mümkündür.\nIII. Halkoyuna sunulan Anayasa değişikliğinin yürürlüğe girmesi için kullanılan geçerli oyların yarısından çoğunun kabul oyu olması gerekir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1982 Anayasası'na göre değişiklik teklifi üye tamsayısının en az 1/3'ü (200) tarafından yazıyla verilir, Genel Kurulda iki defa görüşülür, en az 3/5 (360) gizli oyla kabul edilir ve halkoylamasında geçerli oyların yarısından fazlasının kabul oyu almasıyla yürürlüğe girer. Üç öncülün her biri Anayasa'nın son hükümlerine birebir uygundur.",
+      "ilgili_kavramlar": [
+        "Anayasa Değişikliği",
+        "Üçte Bir Teklif",
+        "Beşte Üç Gizli Oy",
+        "Halkoylaması"
+      ]
+    },
+    {
+      "id": "mev-t5-s11",
+      "kazanim": "Anayasa'nın kanunsuz emir hükmünü okul yönetimi ve idari uygulama senaryosuna aktarma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe yöneticisi, bir okul müdürüne önce yönetmelik hükmüne aykırı bir nöbet düzenlemesi yapmasını sözlü olarak talimat vermiş; müdür aykırılığı bildirmesine karşın yönetici talimatını yazılı olarak yinelemiştir. Ardından aynı yönetici, okulun satın alma komisyonundan hiç teslim alınmayan malzemeler için teslim alınmış gibi sahte muayene kabul tutanağı düzenlemesini yazılı olarak istemiştir.\n\n1982 T.C. Anayasası'nın 'Kanunsuz emir' hükmüne göre okul müdürünün izlemesi gereken doğru tutum aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Her iki emir de yazılı olarak yinelendiği için müdür ikisini de yerine getirir ve bu işlemlerden sorumlu tutulmaz.",
+        "B": "Yönetmeliğe aykırı ilk emri yazılı olsa bile reddeder; ikinci emri ise yazılı kayıt altına alındığı için imzalar.",
+        "C": "Sözlü emirlerde aykırılık bildirimi yapmadan uyar; yalnızca Anayasa'ya aykırı emirlerde yazılı ısrar talep eder.",
+        "D": "İlk emri yazılı ısrarla yerine getirir ve sorumluluk amire geçer; konusu suç olan ikinci emri ise yerine getirmez.",
+        "E": "Her iki emri de doğrudan reddeder; çünkü yönetmeliğe aykırı emirler yazılı yenilense dahi hiçbir koşulda uygulanamaz."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1982 Anayasası'na göre kamu görevlisi yönetmelik, CBK, kanun veya Anayasa'ya aykırı gördüğü emri yerine getirmez ve aykırılığı bildirir; üst yazılı ısrar ederse emri yerine getirir ve sorumluluk emri verene geçer. Ancak sahte resmî tutanak düzenlemek suç teşkil ettiğinden konusu suç olan emir yazılı ısrar bulunsa dahi hiçbir suretle yerine getirilmez; yerine getiren sorumluluktan kurtulamaz.",
+      "ilgili_kavramlar": [
+        "Kanunsuz Emir",
+        "Yazılı Israr",
+        "Suç Teşkil Eden Emir",
+        "İdari Sorumluluk"
+      ]
+    },
+    {
+      "id": "mev-t5-s12",
+      "kazanim": "İdarenin esasları, yetki genişliği, idari vesayet ve mahallî idare organlarının geçici uzaklaştırılmasını vaka üzerinde değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir belediye meclisi üyesi hakkında göreviyle ilgili bir suç sebebiyle ceza soruşturması açılmıştır. Aynı dönemde il genelinde mahallî idarelerin merkezî idareyle olan hukuki ilişkisi ve belediyelerin ortak hizmet amacıyla kendi aralarında birlik kurma süreci yerel bir idare çalıştayında tartışılmaktadır.\n\n1982 T.C. Anayasası'nın 'İdare' bölümüne göre bu süreçlerle ilgili aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "İçişleri Bakanı geçici uzaklaştırma verebilir; kesin kayıp yargıyla, birlik kurma Cumhurbaşkanı izniyledir.",
+        "B": "Mahallî idare organlarının organlık sıfatını kesin olarak kaybetmelerine doğrudan İçişleri Bakanı karar verir.",
+        "C": "İllerin idaresi yerinden yönetim esasına, mahallî idarelerin işleyişi ise yetki genişliği ilkesine dayanır.",
+        "D": "Merkezî idare mahallî idareler üzerinde idari vesayet değil, yalnızca doğrudan hiyerarşik emir yetkisi kullanır.",
+        "E": "Mahallî idareler belirli kamu hizmetleri için kendi aralarında il genel meclisinin onayıyla birlik kurabilir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1982 Anayasası'na göre göreviyle ilgili suç nedeniyle hakkında soruşturma veya kovuşturma açılan mahallî idare organı veya üyelerini İçişleri Bakanı geçici tedbir olarak kesin hükme kadar uzaklaştırabilir; organlık sıfatının kesin kaybı ise yargı yoluyla olur ve mahallî idarelerin birlik kurması Cumhurbaşkanının iznine tabidir. C seçeneği kavramları tersine çevirdiği için yanlıştır: illerin idaresi yetki genişliğine, mahallî idareler yerinden yönetim ve idari vesayet esasına dayanır.",
+      "ilgili_kavramlar": [
+        "Mahallî İdareler",
+        "İdari Vesayet",
+        "Yetki Genişliği",
+        "Geçici Uzaklaştırma"
+      ]
+    },
+    {
+      "id": "mev-t5-s13",
+      "kazanim": "Anayasa'da siyasi partilere üyelik yasağı ve oy kullanamayacaklar hükümlerini okul/toplum senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede 18 yaşını doldurmuş 12. sınıf öğrencileri ile öğretmenlerin katıldığı demokrasi söyleşisinde şu üç soru gündeme gelmiştir: (1) 18 yaşını dolduran bir lise öğrencisi siyasi partiye üye olabilir mi? (2) Bir devlet üniversitesinde görevli öğretim üyesi siyasi partide hangi düzeyde görev alabilir? (3) Taksirli bir suçtan ceza infaz kurumunda hükümlü bulunan bir vatandaş seçimlerde oy kullanabilir mi?\n\n1982 T.C. Anayasası'na göre bu üç sorunun doğru yanıtları sırasıyla aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Üye olabilir — Siyasi partilerin yalnızca il ve ilçe teşkilatlarında — Oy kullanamaz",
+        "B": "Üye olamaz — Yalnızca merkez organlarında görev alabilir — Oy kullanabilir",
+        "C": "Üye olamaz — Siyasi partilerin hiçbir organında görev alamaz — Oy kullanamaz",
+        "D": "Üye olabilir — Siyasi partilerin merkez ve taşra organlarında — Oy kullanabilir",
+        "E": "Üye olamaz — Yalnızca parti ilçe yönetim kurullarında — Oy kullanamaz"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1982 Anayasası'na göre yükseköğretim öncesi öğrenciler (18 yaşını doldurmuş olsalar bile) siyasi partilere üye olamazlar; yükseköğretim elemanları siyasi partilerin merkez organları dışında görev alamazlar; ceza infaz kurumlarında bulunan hükümlülerden taksirli suçlardan hüküm giyenler oy kullanabilirler. C seçeneği hem öğretim elemanlarına tanınan merkez organı istisnasını hem de taksirli suç hükümlülerinin oy hakkını göz ardı ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Siyasi Parti Üyelik Yasağı",
+        "Yükseköğretim Elemanları",
+        "Oy Kullanma Hakkı",
+        "Taksirli Suç"
+      ]
+    },
+    {
+      "id": "mev-t5-s14",
+      "kazanim": "Yükseköğretim kurumlarının kuruluşu, atama yetkileri ve bütçe usulünü senaryo üzerinde çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yeni kurulacak bir devlet üniversitesinde görev alacak bir eğitim yöneticisi, Anayasa'nın 'Yükseköğretim kurumları' maddesindeki yönetim, atama ve bütçe kurallarını inceleyerek çalışma arkadaşlarına bilgi notu hazırlamaktadır.\n\n1982 T.C. Anayasası'na göre yöneticinin bilgi notuna yazması gereken doğru ifadeler aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Devlet üniversiteleri Cumhurbaşkanlığı kararnamesiyle kurulur; rektörleri Yükseköğretim Kurulu, dekanları ise ilgili üniversite senatosu atar.",
+        "B": "Vakıf yükseköğretim kurumları kazanç amacı güderek kurulabilir; bütçeleri doğrudan Hazine ve Maliye Bakanlığına sunulup onaylanır.",
+        "C": "Devlet üniversiteleri kanunla kurulur; rektörleri Cumhurbaşkanı, dekanları YÖK atar; bütçeleri YÖK onayıyla Millî Eğitim Bakanlığına sunulur.",
+        "D": "Üniversite öğretim elemanları valiler veya kaymakamlar tarafından idari tedbir gereği geçici olarak görevlerinden uzaklaştırılabilir.",
+        "E": "Üniversitelerin hazırladığı bütçeler doğrudan TBMM Plan ve Bütçe Komisyonuna gönderilir ve Millî Eğitim Bakanlığına hiç sunulmaz."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1982 Anayasası'na göre kamu tüzelkişiliğine ve bilimsel özerkliğe sahip üniversiteler Devlet tarafından kanunla kurulur, rektörler Cumhurbaşkanınca ve dekanlar Yükseköğretim Kurulunca seçilip atanır, üniversite bütçeleri YÖK tarafından tetkik ve onaylandıktan sonra Millî Eğitim Bakanlığına sunulur. D seçeneği yanlıştır çünkü öğretim elemanları YÖK veya üniversitenin yetkili organları dışındaki makamlarca görevden uzaklaştırılamaz.",
+      "ilgili_kavramlar": [
+        "Yükseköğretim Kurumları",
+        "Rektör ve Dekan Ataması",
+        "Üniversite Bütçesi",
+        "Bilimsel Özerklik"
+      ]
+    },
+    {
+      "id": "mev-t5-s15",
+      "kazanim": "Mahkemelerin bağımsızlığı ve idarenin mahkeme kararlarına uyma zorunluluğunu yöneticilik vakasında uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğünde görev değişikliği işlemi idare mahkemesince iptal edilen bir öğretmen, kararın ivedilikle uygulanmasını talep etmiştir. Aynı dönemde başka bir okul müdürünün yargılandığı derdest bir ceza davası hakkında Meclis Genel Kurulunda görüşme açılması önerilmiştir.\n\n1982 T.C. Anayasası'nın 'Mahkemelerin bağımsızlığı' maddesine göre bu iki durumla ilgili en doğru hukuki değerlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İdare mahkemesi kararını kamu yararı gerekçesiyle kısmen değiştirebilir; ancak derdest dava Mecliste görüşülemez.",
+        "B": "İdare mahkeme kararının uygulanmasını bir eğitim-öğretim yılı erteleyebilir; Meclis ise görülmekte olan davada tavsiye kararı alabilir.",
+        "C": "Görülmekte olan dava hakkında milletvekilleri Mecliste yazılı soru sorabilir; fakat idare mahkeme kararını aynen uygulamak zorundadır.",
+        "D": "Mahkeme kararlarına uyma zorunluluğu yalnızca yürütme organı için geçerlidir; yerel eğitim idareleri takdir yetkisiyle yeni süre belirleyebilir.",
+        "E": "İdare mahkeme kararını değiştiremez ve geciktiremez; görülmekte olan davada ise Mecliste soru sorulamaz ve görüşme yapılamaz."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1982 Anayasası'nın 138. maddesi uyarınca yasama ve yürütme organları ile idare, mahkeme kararlarına uymak zorundadır; bu kararları hiçbir suretle değiştiremez ve yerine getirilmesini geciktiremez. Ayrıca görülmekte olan bir dava hakkında Yasama Meclisinde yargı yetkisinin kullanılmasıyla ilgili soru sorulamaz, görüşme yapılamaz veya beyanda bulunulamaz; bu nedenle C seçeneği yanlıştır.",
+      "ilgili_kavramlar": [
+        "Mahkemelerin Bağımsızlığı",
+        "Mahkeme Kararlarının Bağlayıcılığı",
+        "Yasama Meclisi Sınırı"
+      ]
+    }
+  ]
+}

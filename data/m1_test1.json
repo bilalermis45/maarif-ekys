@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-1",
+  "modul_adi": "Temel Yaklaşım ve Öğrenci Profili",
+  "test_no": 1,
+  "test_adi": "Temel Yaklaşım, Medeniyet Tasavvuru ve Temel İlkeler",
+  "sorular": [
+    {
+      "id": "m1-t1-s01",
+      "kazanim": "TYMM'nin temel yaklaşımındaki medeniyet kavramlarını ve beş temel dengeyi tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre 'aklıselim, kalbiselim ve zevkiselim' nesiller yetiştirmek amacıyla gözetilen beş temel denge arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Madde ve mana dengesi",
+        "B": "Akıl ve duygu dengesi",
+        "C": "Birey ve piyasa dengesi",
+        "D": "Nefis ve vicdan dengesi",
+        "E": "Zaman ve mekân dengesi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'in 1.1 Temel Yaklaşım bölümünde modelin gözetmekte olduğu beş denge; madde-mana, akıl-duygu, nefis-vicdan, insan-toplum ve zaman-mekân dengesi olarak sayılmıştır. 'Birey ve piyasa dengesi' metinde yer almayan bir ifadedir; listedeki beşinci unsur insan-toplum dengesidir.",
+      "ilgili_kavramlar": ["Temel Yaklaşım", "Aklıselim", "Kalbiselim", "Zevkiselim", "Beş Temel Denge"]
+    },
+    {
+      "id": "m1-t1-s02",
+      "kazanim": "Modelde bilme ile sorumluluk kavramları arasındaki bütünleyici ilişkiyi kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nin temel yaklaşımında 'bilme' eylemiyle birbirini bütünleyen iki temel kavramdan biri olarak ele alınan kavram aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Rekabetçilik",
+        "B": "Sorumluluk",
+        "C": "Sıralayıcılık",
+        "D": "Tekdüzelik",
+        "E": "Tüketicilik"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de bilme ile sorumluluğun birbirini bütünleyen iki temel kavram olduğu; bilginin kendisi kadar bilgiye sahip olmayla üstlenilen sorumluluğun da eğitim sisteminde önemli bir yere sahip olduğu vurgulanır. Rekabetçilik ve tüketicilik ise modelin yarıştırıcı anlayıştan uzak üretici insan vizyonuyla bağdaşmadığı için çeldiricidir.",
+      "ilgili_kavramlar": ["Bilme ve Sorumluluk", "Temel Yaklaşım"]
+    },
+    {
+      "id": "m1-t1-s03",
+      "kazanim": "Türkçenin öğretim programlarındaki kurucu ve birleştirici konumunu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde eğitim sisteminin temel bir politikası olarak ele alınan ve model şemasında 'birleştirici ve bütünleştirici ana unsur' biçiminde tanımlanan öge aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Türkçemiz",
+        "B": "Dijital ekosistem",
+        "C": "Program dışı etkinlikler",
+        "D": "Okul temelli planlama",
+        "E": "Öğretmen yansıtmaları"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de dilin insanın varlık dünyasına erişiminin temel aracı olduğu, Türkçemizin öğretimi ve geliştirilmesinin temel bir politika olarak yer aldığı ve modelin birleştirici-bütünleştirici ana unsurunu oluşturduğu belirtilir. Okul temelli planlama ve öğretmen yansıtmaları ise programın uygulama esnekliğini ve iyileştirilmesini destekleyen diğer bileşenlerdir.",
+      "ilgili_kavramlar": ["Türkçemiz", "Birleştirici Ana Unsur", "Temel Yaklaşım"]
+    },
+    {
+      "id": "m1-t1-s04",
+      "kazanim": "Eğitimin temel hak ve toplumsal ödev boyutları ile fırsat eşitliği ilkesini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nin eğitim hakkı ve fırsat eşitliği yaklaşımına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Eğitim, herkesin hayat boyu erişiminin teminat altına alındığı temel bir hak olarak görülür.\nII. Eğitim alma ve öğrenme, toplumsal birlikteliğin pekiştirilmesi bağlamında aynı zamanda bir ödevdir.\nIII. Öğrencilerin inanç, kimlik veya sosyoekonomik farklılıkları görmezden gelinerek herkese tek tip işlem uygulanır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de eğitimin herkesin hayat boyu erişiminin teminat altına alındığı temel bir hak ve toplumsal güvenlik ile birlikteliğin pekiştirilmesi bağlamında bir ödev olduğu vurgulanır. III. öncül yanlıştır çünkü model farklılıkları görmezden gelmez; aksine bu farklılıkları dikkate alarak olası dezavantajları giderici tedbirlerle adil bir eğitim sürecini tahkim eder.",
+      "ilgili_kavramlar": ["Eğitim Hakkı", "Eğitim Ödevi", "Fırsat Eşitliği"]
+    },
+    {
+      "id": "m1-t1-s05",
+      "kazanim": "Medeniyet kurucusu nesil ve millî şahsiyet ilkelerini çözümleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nin 'Öğretim Programlarının Temel Yaklaşımı' bölümüne göre Türk eğitim sisteminin ilkeleri hakkında aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Bütün ideolojilerin üstünde millî bir şahsiyetin oluşumuna katkı sağlamayı hedefler.",
+        "B": "Yalnızca mevcut medeniyete uyum sağlayan değil, medeniyet kurucusu nesiller yetiştirir.",
+        "C": "Değerleri programın ruhunda tabii bir şekilde yer alan bütünleştirici bir olgu sayar.",
+        "D": "Değerleri akademik içerikten arındırıp sadece ders dışı etkinliklere sınırlandırır.",
+        "E": "İyi, doğru, faydalı ve güzel olanı yapmayı ideal edinmiş bilge nesilleri amaçlar."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de değerlerin geniş bir temel yaklaşımla sistemi bütünleyen anlamlı bir olgu biçiminde programların ruhunda tabii bir şekilde yer aldığı belirtilir; ders dışı etkinliklerle sınırlandırılması söz konusu değildir. B seçeneğindeki 'medeniyet kurucusu ve geliştiricisi nesiller' ifadesi ise metnin temel ilkelerinden biridir.",
+      "ilgili_kavramlar": ["Millî Şahsiyet", "Medeniyet Kurucusu Nesil", "Değerlerin Doğal Konumu"]
+    },
+    {
+      "id": "m1-t1-s06",
+      "kazanim": "Disiplinler arası, disiplinler üstü ve disiplinler ötesi yaklaşım ayrımını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ortak Metin'in Temel Yaklaşım bölümünde öğretim programlarının disiplinler ve teknik yapı anlayışına ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Eğitim süreçlerini zenginleştirmek üzere disiplinler arası yaklaşımlar esas alınır.\nII. Gerektiğinde disiplinler üstü ve disiplinler ötesi yaklaşımlardan da yararlanılır.\nIII. Programlar teknik açıdan yenilenen, güncellenen ve sadeleşen bir esnekliğe sahiptir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'in 4. sayfasında disiplinler arası yaklaşımların esas olduğu, gerektiğinde disiplinler üstü ve disiplinler ötesi yaklaşımlardan yararlanıldığı ve programların teknik açıdan yenilenen, güncellenen, sadeleşen bir esnekliğe sahip olduğu açıkça ifade edilir. Yalnız I veya I-II seçeneklerini işaretleyenler teknik esneklik veya disiplinler ötesi yaklaşım vurgusunu gözden kaçırmaktadır.",
+      "ilgili_kavramlar": ["Disiplinler Arası Yaklaşım", "Disiplinler Üstü Yaklaşım", "Disiplinler Ötesi Yaklaşım", "Program Esnekliği"]
+    },
+    {
+      "id": "m1-t1-s07",
+      "kazanim": "'Köklerden Geleceğe' vizyonu ile maddi-manevi gelişim bütünlüğünü ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'de 'Köklerden Geleceğe' ifadesiyle özetlenen Türkiye Yüzyılı Maarif Modeli'nin genel bakış açısı aşağıdakilerden hangisini en doğru biçimde yansıtır?",
+      "siklar": {
+        "A": "Geçmiş değerleri korurken çağın bilimsel ve maddi gelişim hedeflerini ertelemeyi",
+        "B": "Millî ve manevi değerleri geliştirirken maddi gelişmenin de zirvesini hedeflemeyi",
+        "C": "Maddi kalkınma adına geleneksel kültür unsurlarını program dışına çıkarmayı",
+        "D": "Eğitimin yalnızca geçmiş mirası aktaran tarihsel bir koruma mekanizması olmasını",
+        "E": "Programları tek bir disiplin çerçevesinde katı ve değişmez kurallarla sabitlemeyi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 3. sayfasında eğitimin bir ayağının geçmişe dayandığı, diğer ayağının geleceğe ufuklar açtığı; modelin millî ve manevi değerleri koruyup geliştirirken aynı zamanda maddi gelişmenin zirvesini hedeflediği belirtilir. A ve D seçenekleri geleceğe ve maddi gelişime dönük ikinci ayağı dışladığı için eksiktir.",
+      "ilgili_kavramlar": ["Köklerden Geleceğe", "Maddi ve Manevi Gelişim", "Maarif Yaklaşımı"]
+    },
+    {
+      "id": "m1-t1-s08",
+      "kazanim": "Okul yönetiminde Türkçenin tüm derslerde özenle kullanılmasını politika olarak uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen lisesinin müdürü, dönem başı zümre toplantısında yalnızca Türk Dili ve Edebiyatı öğretmenlerinin değil, matematik, fizik ve bilişim öğretmenlerinin de ders anlatımında, yazılı yönergelerinde ve öğrenci sunumlarında Türkçenin doğru ve estetik kullanımına titizlikle özen göstermesi gerektiğini vurgulamıştır. Müdürün bu yönlendirmesi Ortak Metin'deki hangi temel yaklaşıma dayanmaktadır?",
+      "siklar": {
+        "A": "Türkçenin eğitimin her aşamasında temel politika ve birleştirici ana unsur olması",
+        "B": "Yabancı dil destek becerilerinin yalnızca alımlayıcı becerilerle sınırlandırılması",
+        "C": "İçerik çerçevesinin sadece sözel derslerde anahtar kavramlara dayandırılması",
+        "D": "Ölçme süreçlerinde yalnızca yazılı anlatım sınavlarının geçerli kanıt sayılması",
+        "E": "Program dışı etkinliklerin yalnızca okuma kulüpleri üzerinden yapılandırılması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de Türkçemizin öğretimi ve geliştirilmesinin temel bir politika olduğu, eğitimin her aşamasında Türkçenin doğru ve etkili kullanımına titizlikle dikkat edildiği ve modelin birleştirici ana unsurunu oluşturduğu belirtilir. D seçeneği ise ölçmede yöntem çeşitliliğini dışladığı için modelle çelişmektedir.",
+      "ilgili_kavramlar": ["Türkçemiz", "Temel Politika", "Etkili Dil Kullanımı"]
+    },
+    {
+      "id": "m1-t1-s09",
+      "kazanim": "Okul yöneticisi bakış açısıyla bilme-sorumluluk bütünlüğünü okul kültürüne aktarma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, sınav başarısı yüksek ancak okul çevresine ve toplumsal sorunlara duyarsız bir iklim oluştuğunu gözlemlemiştir. Bunun üzerine öğretmenlerle birlikte, öğrencilerin edindikleri bilimsel bilgileri çevreye, topluma ve insanlığa faydalı eylemlere dönüştürecekleri çalışmalar başlatmıştır. Müdürün bu girişimi Ortak Metin'deki hangi ilkeyi doğrudan hayata geçirmektedir?",
+      "siklar": {
+        "A": "Sorumluluğun yalnızca bireysel akademik görevlerin takibiyle sınırlanması",
+        "B": "Bilgiye sahip olmayla üstlenilen çevre ve toplum sorumluluğunun bütünlüğü",
+        "C": "Değerlerin akademik başarıdan tamamen bağımsız olarak ayrı ölçülmesi",
+        "D": "Eğitimin sadece üstün yetenekli öğrencilere yönelik zenginleştirilmesi",
+        "E": "Öğrenme süreçlerinin sınıf dışına çıkarılmadan teorik düzeyde tutulması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de bilme ile sorumluluğun birbirini bütünleyen iki temel kavram olduğu; sorumluluğun kişinin kendini dengeli geliştirme azminin yanında çevreye, topluma, insanlığa ve tüm kâinata yönelik eylemlerle desteklenmiş bir bütün olduğu ifade edilir. A seçeneği sorumluluğu yalnızca bireysel görevle daralttığı için yanlıştır.",
+      "ilgili_kavramlar": ["Bilme ve Sorumluluk", "Mefkûre", "Toplumsal Sorumluluk"]
+    },
+    {
+      "id": "m1-t1-s10",
+      "kazanim": "Dezavantajlı öğrencilere yönelik adil eğitim tedbirlerini okul yönetimi senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Farklı sosyoekonomik geçmişlerden gelen öğrencilerin bulunduğu bir ilkokulda müdür; dijital kaynaklara erişimi kısıtlı öğrenciler için okul kütüphanesinde çalışma saatleri açmış, materyal desteği sağlamış ve tüm öğrencilerin sosyal etkinliklere eşit katılımını güvence altına almıştır. Bu yönetim pratiği Ortak Metin'deki hangi anlayışın somut göstergesidir?",
+      "siklar": {
+        "A": "Öğrenme süreçlerinin rekabetçi sıralamaya göre keskin biçimde ayrıştırılması",
+        "B": "Öğrencilerin eğitimde yalnızca bireysel imkânlarıyla baş başa bırakılması",
+        "C": "Farklılıklardan doğan dezavantajları gidererek adil eğitimi tahkim etme",
+        "D": "Eğitim programlarının yerel ihtiyaçlara kapalı tek tip uygulanması anlayışı",
+        "E": "Sadece sonuç odaklı merkezi değerlendirmeyle seviye grubu oluşturma anlayışı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'in Temel Yaklaşım bölümünde öğrencilerin inanç, kimlik veya sosyoekonomik durumları nedeniyle dezavantajlı olmadığı bir öğrenme sürecinin tasarlandığı ve olası dezavantajları giderici tedbirlerle herkes için adil bir eğitim sürecinin tahkim edildiği vurgulanır. A ve E seçeneklerindeki yarıştırıcı ve ayrıştırıcı yaklaşımlar model tarafından açıkça reddedilir.",
+      "ilgili_kavramlar": ["Fırsat Eşitliği", "Adil Eğitim Süreci", "Dezavantajları Giderme"]
+    }
+  ]
+}

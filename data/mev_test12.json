@@ -1,0 +1,265 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5018",
+  "modul_adi": "5018 Sayılı Kamu Malî Yönetimi Kanunu",
+  "test_no": 12,
+  "test_adi": "Konu Testi 15 — 5018 Sayılı Kanun (Harcama Yetkilisi, Gerçekleştirme Görevlisi, İç Kontrol ve Bütçe)",
+  "sorular": [
+    {
+      "id": "mev-t12-s01",
+      "kazanim": "5018 sayılı Kanun'a ekli I, II, III ve IV sayılı cetvellerdeki kamu idarelerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na ekli cetvellere göre aşağıdakilerden hangisi '(II) Sayılı Cetvel — Özel Bütçeli İdareler' kapsamında yer alır?",
+      "siklar": {
+        "A": "Afet ve Acil Durum Yönetimi ile Diyanet İşleri Başkanlığı",
+        "B": "Sosyal Güvenlik Kurumu ile Türkiye İş Kurumu Genel Müdürlüğü",
+        "C": "Kişisel Verileri Koruma Kurumu ile Kamu İhale Kurumu",
+        "D": "Türkiye Bilimsel ve Teknolojik Araştırma Kurumu (TÜBİTAK)",
+        "E": "Millî Eğitim Bakanlığı ile Tapu ve Kadastro Müdürlüğü"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'a ekli (II) Sayılı Cetvelde YÖK, üniversiteler, TÜBİTAK, TDK, TTK, Karayolları, DSİ ve Kamu Denetçiliği Kurumu gibi özel bütçeli idareler yer alır. AFAD, Diyanet ve MEB (I) Sayılı Genel Bütçe cetvelinde; KVKK ve KİK (III) Sayılı Düzenleyici ve Denetleyici Kurumlar cetvelinde; SGK ve İŞKUR ise (IV) Sayılı Cetveldedir.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "II Sayılı Cetvel", "Özel Bütçeli İdareler", "TÜBİTAK"]
+    },
+    {
+      "id": "mev-t12-s02",
+      "kazanim": "5018 sayılı Kanun'da merkezî yönetim bütçe kanun teklifinin TBMM'ye sunulma süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre merkezî yönetim bütçe kanun teklifi malî yılbaşından en az kaç gün önce Cumhurbaşkanı tarafından Türkiye Büyük Millet Meclisine sunulur?",
+      "siklar": {
+        "A": "Malî yılbaşından en az 75 gün önce",
+        "B": "Malî yılbaşından en az 60 gün önce",
+        "C": "Malî yılbaşından en az 90 gün önce",
+        "D": "Malî yılbaşından en az 45 gün önce",
+        "E": "Malî yılbaşından en az 30 gün önce"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'a göre merkezî yönetim bütçe kanun teklifi malî yılbaşından en az 75 gün önce Cumhurbaşkanı tarafından TBMM'ye sunulur. Sayıştayın genel uygunluk bildirimini TBMM'ye sunma süresi de kesin hesap kanunu teklifinin verilmesinden itibaren en geç 75 gündür; 60 veya 90 günlük bir bütçe sunuş süresi bulunmamaktadır.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Bütçe Teklifi", "75 Gün", "TBMM"]
+    },
+    {
+      "id": "mev-t12-s03",
+      "kazanim": "5018 sayılı Kanun'da Millî Savunma Bakanlığı, il özel idareleri ve belediyelerde üst yöneticileri bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kanun'a göre Millî Savunma Bakanlığında, il özel idarelerinde ve belediyelerde 'üst yönetici' sıfatını taşıyan makamlar sırasıyla aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Bakan Yardımcısı — İl Genel Başkanı — Meclis Başkanı",
+        "B": "Genelkurmay Başkanı — İçişleri Bakanı — Başkan Vekili",
+        "C": "Strateji Başkanı — Kaymakam — Genel Sekreter",
+        "D": "Bakan — Çevre ve Şehircilik Bakanı — Belediye Başkanı",
+        "E": "Millî Savunma Bakanı — İl Valisi — Belediye Başkanı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'da bakanlıklarda en üst yöneticinin Cumhurbaşkanı tarafından belirleneceği, ancak Millî Savunma Bakanlığında üst yöneticinin doğrudan Bakan, il özel idarelerinde vali ve belediyelerde belediye başkanı olduğu açıkça düzenlenmiştir. İl genel meclisi başkanı veya bakan yardımcısı bu idarelerde üst yönetici değildir.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Üst Yönetici", "Millî Savunma Bakanı", "Vali"]
+    },
+    {
+      "id": "mev-t12-s04",
+      "kazanim": "5018 sayılı Kanun'da Sayıştayın denetlenme usulünü bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre Sayıştayın hesaplarının denetlenmesi her yıl hangi merci tarafından görevlendirilen bir komisyon aracılığıyla yapılır?",
+      "siklar": {
+        "A": "Hazine ve Maliye Bakanlığı Teftiş Kurulu Başkanlığı",
+        "B": "Türkiye Büyük Millet Meclisi Başkanlık Divanı",
+        "C": "Devlet Denetleme Kurulu ve İç Denetim Koordinasyon Kurulu",
+        "D": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı",
+        "E": "Anayasa Mahkemesi ile Danıştay Başkanlar Kurulu"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'a göre Sayıştayın denetlenmesi, her yıl TBMM adına TBMM Başkanlık Divanı tarafından görevlendirilen ve gerekli mesleki niteliklere sahip denetim elemanlarından oluşan bir komisyon tarafından hesaplar ve belgeler esas alınarak yapılır. Yürütme organına bağlı kurullar veya Hazine ve Maliye Bakanlığı Sayıştayı denetleyemez.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Sayıştayın Denetlenmesi", "TBMM Başkanlık Divanı"]
+    },
+    {
+      "id": "mev-t12-s05",
+      "kazanim": "5018 sayılı Kanun'da Orta Vadeli Program ve bütçe hazırlık takvimini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kanun'a göre merkezî yönetim bütçesinin hazırlanma sürecine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Merkezî yönetim bütçesinin hazırlanma süreci, Cumhurbaşkanı tarafından en geç Eylül ayının ilk haftası sonuna kadar orta vadeli programın Resmî Gazete'de yayımlanmasıyla başlar.\nII. Bütçe Çağrısı ve eki Bütçe Hazırlama Rehberi Cumhurbaşkanlığınca en geç Eylül ayının on beşine kadar Resmî Gazete'de yayımlanır.\nIII. Kamu idareleri gerekçeli bütçe gelir ve gider tekliflerini en geç Ekim ayının on beşine kadar Cumhurbaşkanlığına gönderir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'a göre OVP en geç Eylül ayının ilk haftası sonuna kadar, Bütçe Çağrısı ve Bütçe Hazırlama Rehberi ise en geç 15 Eylül'e kadar Resmî Gazete'de yayımlanır. III. öncül yanlıştır çünkü kamu idareleri bütçe tekliflerini Ekim ortasına kadar değil, en geç Eylül ayı sonuna kadar Cumhurbaşkanlığına göndermek zorundadır.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Orta Vadeli Program", "Bütçe Çağrısı", "Eylül Sonu"]
+    },
+    {
+      "id": "mev-t12-s06",
+      "kazanim": "5018 sayılı Kanun'da ödeneklerin kullanılması, ödenek aktarma yasakları ve yedek ödeneği analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kanun'a göre ödeneklerin kullanılması, aktarma sınırları ve yedek ödeneğe ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Cari yılda kullanılmayan ödenekler yılsonunda iptal edilir.\nII. Personel giderleri tertiplerinden, aktarma yapılmış tertiplerden ve yedek ödenekten aktarma yapılmış tertiplerden diğer tertiplere aktarma yapılamaz.\nIII. Genel bütçe ödeneklerinin yüzde ikisine kadar yedek ödenek konulabilir ve bu ödenekten aktarma yapmaya Cumhurbaşkanı yetkilidir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'da cari yılda kullanılmayan ödeneklerin yılsonunda iptal edileceği; personel giderleri, aktarma yapılmış ve yedek ödenekten aktarma yapılmış tertiplerden diğer tertiplere aktarma yapılamayacağı açıkça düzenlenmiştir. Ayrıca genel bütçe ödeneklerinin %2'sine kadar yedek ödenek konulabilir ve aktarma yetkisi Cumhurbaşkanına aittir. En güçlü çeldirici yedek ödenek oranının %5 sanılması veya aktarma yetkisinin Hazine ve Maliye Bakanına ait olduğu yanılgısıdır.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Ödenek Aktarması", "Yedek Ödenek", "Ödenek İptali"]
+    },
+    {
+      "id": "mev-t12-s07",
+      "kazanim": "5018 sayılı Kanun'da Kesin Hesap Kanunu teklifi ve Genel Uygunluk Bildirimini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kanun'un kesin hesap ve genel uygunluk bildirimine ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Kesin hesap kanunu teklifi, izleyen malî yılın Haziran ayı sonuna kadar Cumhurbaşkanı tarafından TBMM'ye sunulur ve bir örneği Sayıştaya gönderilir.\nII. Sayıştay, genel uygunluk bildirimini kesin hesap kanunu tasarısının verilmesinden başlayarak en geç yetmiş beş gün içinde TBMM'ye sunar.\nIII. Kesin hesap kanunu teklifi ve genel uygunluk bildiriminin TBMM'ye verilmiş olması, ilgili yıla ait hesapların Sayıştayca kesin hükme bağlandığı anlamına gelir.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'a göre kesin hesap kanunu teklifi izleyen yılın Haziran ayı sonuna kadar TBMM'ye sunulur ve Sayıştay en geç 75 gün içinde genel uygunluk bildirimini verir. III. öncül yanlıştır çünkü bu belgelerin TBMM'ye verilmiş olması, ilgili yıla ait Sayıştayca sonuçlandırılmamış denetimleri önlemez ve hesapların kesin hükme bağlandığı anlamına gelmez.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Kesin Hesap Kanunu", "Genel Uygunluk Bildirimi", "Sayıştay"]
+    },
+    {
+      "id": "mev-t12-s08",
+      "kazanim": "5018 sayılı Kanun'da harcama talimatı, gerçekleştirme görevlileri ve ön malî kontrol sınırlarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kanun'a göre harcama süreci ve ön malî kontrole ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Harcama talimatlarında hizmet gerekçesi, yapılacak işin konusu ve tutarı, süresi, kullanılabilir ödeneği, gerçekleştirme usulü ile görevli olanlara ilişkin bilgiler yer alır.\nII. Elektronik ortamda oluşturulan ortak bir veri tabanından yararlanılarak yapılacak harcamalarda veri giriş işlemleri gerçekleştirme görevi sayılır.\nIII. Malî hizmetler biriminde ön malî kontrol görevini yürütenler aynı birimdeki malî işlem sürecinde de görev alabilirler.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'a göre harcama talimatları hizmet gerekçesi, işin konusu/tutarı, süresi, ödeneği, gerçekleştirme usulü ve görevlileri içerir; ortak veri tabanında yapılan veri giriş işlemleri de gerçekleştirme görevi sayılır. III. öncül yanlıştır çünkü malî hizmetler biriminde ön malî kontrol görevini yürütenler malî işlem sürecinde görev alamazlar.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Harcama Talimatı", "Gerçekleştirme Görevlisi", "Ön Malî Kontrol"]
+    },
+    {
+      "id": "mev-t12-s09",
+      "kazanim": "5018 sayılı Kanun'da muhasebe yetkilisinin ödeme aşamasındaki kontrol sorumluluklarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kanun'a göre muhasebe yetkililerinin ödeme aşamasındaki kontrol yükümlülüklerine ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Yetkililerin imzasını ve ödemeye ilişkin ilgili mevzuatında sayılan belgelerin tamam olmasını kontrol etmekle yükümlüdür.\nII. Maddi hata bulunup bulunmadığını ve hak sahibinin kimliğine ilişkin bilgileri kontrol etmekle yükümlüdür.\nIII. Gerekli gördüğü hâllerde ilgili mevzuatta düzenlenmemiş olsa dahi hizmetin yerindeliğini kanıtlayan ek belgeler talep edebilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'da muhasebe yetkilisinin ödeme aşamasında yalnızca dört hususu (yetkililerin imzası, mevzuatta sayılan belgelerin tamam olması, maddi hata bulunmaması ve hak sahibinin kimliği) kontrol edeceği belirtilmiştir. III. öncül yanlıştır çünkü muhasebe yetkilileri ilgili mevzuatında düzenlenmiş belgeler dışında belge arayamaz.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Muhasebe Yetkilisi", "Ödeme Aşaması Kontrolü"]
+    },
+    {
+      "id": "mev-t12-s10",
+      "kazanim": "5018 sayılı Kanun'da iç denetçinin bağımsızlığı ve raporlama sürecini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kanun'a göre iç denetim ve iç denetçilere ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. İç denetçi görevinde bağımsızdır ve iç denetçiye asli görevi dışında hiçbir görev verilemez ve yaptırılamaz.\nII. İç denetçiler düzenledikleri denetim raporlarını doğrudan üst yöneticiye sunarlar.\nIII. İç denetim raporları ile bunlar üzerine yapılan işlemler, üst yönetici tarafından en geç altı ay içinde İç Denetim Koordinasyon Kuruluna gönderilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'a göre iç denetçi görevinde bağımsızdır, asli görevi dışında görevlendirilemez ve raporlarını doğrudan üst yöneticiye sunar. III. öncül yanlıştır çünkü iç denetim raporları ile bunlar üzerine yapılan işlemler, üst yönetici tarafından altı ay içinde değil, en geç iki ay içinde İç Denetim Koordinasyon Kuruluna gönderilir.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "İç Denetçi", "İç Denetim Koordinasyon Kurulu", "İki Ay"]
+    },
+    {
+      "id": "mev-t12-s11",
+      "kazanim": "5018 sayılı Kanun'da yüklenme şartları, veri girişi ve ön malî kontrol yasağını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir kamu idaresinde harcama yetkilisi, bütçesinde henüz yeterli ödeneği bulunmayan bir bakım-onarım işi için sözleşme imzalayıp yüklenmeye girişmek istemektedir. Aynı idarede malî hizmetler biriminde ön malî kontrol görevini yürüten bir uzman, harcama sürecindeki satın alma komisyonunda da görevlendirilmek istenmektedir.\n\n5018 sayılı Kanun'a göre bu iki uygulamaya ilişkin aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Ödenek sonradan aktarılacaksa yüklenmeye girilebilir; ön malî kontrol görevlisi üst yönetici onayıyla satın alma komisyonuna alınabilir.",
+        "B": "Yeterli ödenek bulunmasa da harcama yetkilisi kendi sorumluluğunda sözleşme imzalayabilir; ancak ön malî kontrolcü komisyonda yer alamaz.",
+        "C": "Yüklenmeye girişilebilmesi için ödeneğin yarısı yeterlidir; ön malî kontrol görevlisi harcama sürecinde de görev yapabilir.",
+        "D": "Yeterli ödeneği bulunmayan işlerde muhasebe yetkilisinin yazılı izniyle yüklenmeye girilebilir ve ön malî kontrol zorunlu olmaktan çıkar.",
+        "E": "Bütçede yeterli ödeneği bulunmayan işlerde yüklenmeye girişilemez; ön malî kontrol görevlileri malî işlem sürecinde yer alamazlar."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'un kesin kurallarına göre bütçede yeterli ödeneği bulunmayan işler için yüklenmeye girişilemez (yüklenmeye girişilen tutara ait ödenekler de saklı tutulur). Ayrıca görevler ayrılığı ilkesi gereğince malî hizmetler biriminde ön malî kontrol görevini yürütenler malî işlem sürecinde görev alamazlar. B seçeneği harcama yetkilisine kendi sorumluluğunda ödeneksiz sözleşme yetkisi tanıdığı için en güçlü çeldiricidir.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Yüklenme", "Görevler Ayrılığı", "Ön Malî Kontrol"]
+    },
+    {
+      "id": "mev-t12-s12",
+      "kazanim": "5018 sayılı Kanun'da emanet hesapları, 5 yıllık zamanaşımı ve nakit yetersizliğinde ödeme önceliğini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir kamu idaresinde ödeme emri belgesine bağlandığı hâlde ödenemeyen bir yüklenici alacağı bütçeye gider yazılarak emanet hesabına alınmış, ancak malın teslim edildiği malî yılı izleyen beşinci yılın sonuna kadar hak sahibince talep edilmemiştir. Aynı dönemde idarenin nakit mevcudu tüm ödemeleri karşılamaya yetmemektedir.\n\n5018 sayılı Kanun'a göre bu emanet tutarı ve nakit yetersizliğindeki ödeme önceliği hakkında aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Emanet tutarı beşinci yıl sonunda kendiliğinden silinerek bir daha mahkeme kararıyla dahi hak sahibine ödenemez.",
+        "B": "Emanet tutarı on yıl boyunca emanet hesabında saklanır; nakit yetersizliğinde harcama yetkilisinin takdir ettiği borçlar önce ödenir.",
+        "C": "Beşinci yıl sonunda gelir kaydedilen tutar mahkeme kararıyla ödenir; nakit darlığında vergi, prim ve ilam borçları önceliklidir.",
+        "D": "Emanet tutarı üçüncü yılın sonunda Hazineye devredilir; nakit yetersizliğinde yalnızca yeni tarihli yüklenici faturalarına öncelik verilir.",
+        "E": "Emanet tutarı talep edilmese bile faiziyle birlikte yedek ödenek hesabına aktarılır ve hak sahibi dilediği yıl dilekçeyle alabilir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'a göre malın alındığı veya hizmetin yapıldığı malî yılı izleyen 5. yılın sonuna kadar talep edilmeyen emanet hesaplarındaki tutarlar bütçeye gelir kaydedilir ve ancak mahkeme kararı üzerine ödenebilir. Nakit mevcudu tüm ödemeleri karşılayamıyorsa vergi/resim/harç/prim, tarifeye bağlı ödemeler, ilama bağlı borçlar, gecikme cezası doğuracak borçlar ve talep edilen emanetlere öncelik verilir. B seçeneği süreyi 10 yıl ve önceliği harcama yetkilisi takdirine bağladığı için yanlıştır.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Emanet Hesabı", "Beş Yıllık Süre", "Ödeme Önceliği"]
+    },
+    {
+      "id": "mev-t12-s13",
+      "kazanim": "5018 sayılı Kanun'da bağış ve yardımların toplanması ile amaç dışı kullanım sorumluluğunu senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir kamu kurumunda yürütülen resmî kayıt hizmeti karşılığında başvuranlardan zorunlu bağış talep edildiği; ayrıca kuruma belirli bir eğitim laboratuvarı kurulması şartıyla yapılan nakdi bağışın amaç dışında başka bir harcamada kullanıldığı ve bağışçının parayı geri istediği tespit edilmiştir.\n\n5018 sayılı Kanun'a göre bu durumun hukuki sonucu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kamu hizmeti karşılığı bağış harcama yetkilisinin onayıyla toplanabilir; şartlı bağış gelir kaydedildikten sonra hiçbir şartla iade edilemez.",
+        "B": "Hizmet karşılığı bağış toplanamaz; geri istenen bağış bütçeye gider yazılarak iade edilir ve amaç dışı harcama sorumlulara ödettirilir.",
+        "C": "Şartlı bağış kurumun ihtiyacı doğrultusunda amaç dışında kullanılabilir; bağışçının geri istemesi hâlinde yalnızca yarısı iade edilir.",
+        "D": "Kamu hizmetiyle ilişkilendirilen bağışlar emanet hesabında tutulursa hukuka uygundur; amaç dışı kullanımda sorumlulara yalnızca uyarma verilir.",
+        "E": "Nakdi olmayan bağışlar kayıtlara alınmaz; amaç dışı kullanılan şartlı bağışların geri ödenmesi için Sayıştay genel uygunluk bildirimi gerekir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'a göre herhangi bir gerçek veya tüzel kişi tarafından kamu hizmetinin karşılığı olarak veya kamu hizmetleriyle ilişkilendirilerek bağış veya yardım toplanamaz. Bağış ve yardımlar kullanılmadığı veya amaç dışı kullanıldığı için geri istenirse bütçeye gider kaydıyla ilgilisine geri verilir; doğan zararlar sorumluluğu tespit edilenlere ödettirilir. A seçeneği harcama yetkilisi onayıyla bağış toplanabileceğini ileri sürdüğünden yanlıştır.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Bağış ve Yardımlar", "Şartlı Bağış", "Amaç Dışı Kullanım"]
+    },
+    {
+      "id": "mev-t12-s14",
+      "kazanim": "5018 sayılı Kanun'da genel bütçeli idareler ile diğer idarelerin taşınmaz tescili ve bedelsiz devir kurallarını uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Genel bütçe kapsamındaki Millî Eğitim Bakanlığı yeni bir okul binası için taşınmaz edinmiş, bir ilçe belediyesi de hizmet binası olarak kullanılmak üzere bir arsa satın almıştır. Ayrıca bir kamu idaresi ihtiyaç fazlası olan bir taşınmazını başka bir kamu idaresine bedelsiz olarak devretmek istemektedir.\n\n5018 sayılı Kanun'a göre tapu tescili ve bedelsiz devir işlemi hakkında aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "MEB'in taşınmazı Hazine adına, belediyeninki kendi tüzel kişiliği adına tescil edilir; bedelsiz devirde tapuya geri alma şerhi konulur.",
+        "B": "Hem Millî Eğitim Bakanlığının hem de belediyenin edindiği taşınmazlar doğrudan kendi bakanlık veya belediye tüzel kişilikleri adına tescil edilir.",
+        "C": "Genel bütçeli idarelerin taşınmazları kurum adına tescil edilir; diğer kamu idarelerine bedelsiz devir hiçbir hâlde yapılamaz.",
+        "D": "Taşınmaz satın alma işlemleri yetki devriyle başka kamu idaresine yaptırılamaz; bedelsiz devir esasları Hazine ve Maliye Bakanlığınca belirlenir.",
+        "E": "Belediyenin edindiği arsa Hazine adına tapuya tescil olunur; bedelsiz devredilen taşınmazlara tapu kütüğüne herhangi bir şerh konulması yasaktır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'a göre genel bütçe kapsamındaki kamu idarelerinin (MEB dâhil) edindiği taşınmazlar Hazine adına, diğer kamu idarelerine ait taşınmazlar (belediye, özel bütçe vb.) ise kendi tüzel kişilikleri adına tapu sicilinde tescil olunur. Ayrıca taşınmazlar amacına uygun kullanılmazsa geri alınacağına dair tapu şerhi konulması kaydıyla diğer kamu idarelerine bedelsiz devredilebilir. B seçeneği MEB taşınmazlarının da bakanlık tüzel kişiliği adına tescil edileceğini iddia ettiği için en güçlü çeldiricidir.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Hazine Adına Tescil", "Tüzel Kişilik Adına Tescil", "Bedelsiz Devir Şerhi"]
+    },
+    {
+      "id": "mev-t12-s15",
+      "kazanim": "5018 sayılı Kanun'da gerçek dışı belge düzenleme ile malî istatistik vermeme yaptırımlarını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir kamu idaresinde yapılan denetimde iki ayrı ihlal saptanmıştır: Birinci olayda yapılmamış bir onarım işini bitmiş gibi gösteren gerçek dışı kanıtlayıcı belge bilerek düzenlenip onaylanmıştır. İkinci olayda ise malî istatistiklere esas veriler Hazine ve Maliye Bakanlığınca verilen bir aylık ek süre sonunda dahi gönderilmemiştir.\n\n5018 sayılı Kanun'a göre bu iki ihlalde uygulanacak idari para cezaları aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Her iki olayda da yalnızca disiplin cezası uygulanır; 5018 sayılı Kanun'da idari para cezası yalnız ödenek üstü harcama için öngörülmüştür.",
+        "B": "Birinci olayda yalnızca Türk Ceza Kanunu uygulanır; ikinci olayda üst yöneticiye bir aylık brüt ödemesinin yarısı tutarında para cezası verilir.",
+        "C": "Birinci olayda ilgililere üç aylık net ödeme tutarında ceza kesilir; ikinci olayda ceza ödenince bilgi verme yükümlülüğü ortadan kalkar.",
+        "D": "İlk olayda TCK yanında 2 kata kadar net ödeme cezası; ikinci olayda birim yöneticisi ve muhasebe yetkilisine 1 aylık net ödeme cezası verilir.",
+        "E": "Her iki olayda da para cezaları Sayıştay tarafından hükme bağlanır ve ilgililerin aylık net ödemelerinin yarısı oranında kesilerek tahsil edilir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'a göre gerçek dışı belge düzenleyip bilerek onaylayanlara TCK hükümlerinin yanında üst yönetici tarafından 1 aylık net ödemeler toplamının 2 katı tutarına kadar para cezası verilir. Malî istatistik verilerini 1 aylık ek sürede de göndermeyen malî hizmetler birimi yöneticisi ile muhasebe yetkilisine ise 1 aylık net ödemeler toplamı tutarında idari para cezası verilir ve ceza bilgi verme yükümlülüğünü ortadan kaldırmaz. C seçeneği 3 aylık ceza tutarı ve yükümlülüğün sona erdiği iddiası nedeniyle yanlıştır.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Gerçek Dışı Belge", "Malî İstatistik Para Cezası", "Üst Yönetici"]
+    }
+  ]
+}

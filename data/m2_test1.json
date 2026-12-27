@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-2",
+  "modul_adi": "Erdem-Değer-Eylem Çerçevesi",
+  "test_no": 1,
+  "test_adi": "Erdem-Değer-Eylem Çerçevesi Kuramsal Temeli, Nihai Hedefler ve Tasarım İlkeleri",
+  "sorular": [
+    {
+      "id": "m2-t1-s01",
+      "kazanim": "Erdem, değer ve eylem kavramlarının Ortak Metin'deki tanımlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre eğitim-öğretim etkinlikleri sonucunda kişiye kazandırılması hedeflenen 'kişiliğin güçlü yanları' aşağıdakilerden hangisi ile ifade edilmektedir?",
+      "siklar": {
+        "A": "Erdemler",
+        "B": "Eylemler",
+        "C": "Çatı değerler",
+        "D": "Değer alanları",
+        "E": "Öğrenme yaşantıları"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de erdemler, eğitim-öğretim etkinlikleri sonucunda kişiye kazandırılması hedeflenen kişiliğin güçlü yanları olarak tanımlanır. Eylemler ise kişinin sahip olduğu değerlerin dışa vurulduğu gözlemlenebilir davranışları ifade ettiği için bu tanımı karşılamaz.",
+      "ilgili_kavramlar": ["Erdem", "Değer", "Eylem", "Erdem-Değer-Eylem Çerçevesi"]
+    },
+    {
+      "id": "m2-t1-s02",
+      "kazanim": "Erdem-Değer-Eylem Çerçevesi'nin nihai hedeflerini ve ulaşım akışını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Erdem-Değer-Eylem Çerçevesi'nin ana hedef akışı dikkate alındığında, 'eylemlerden değerlere, değerlerden erdemli insana' ulaşıldıktan sonra hedeflenen iki nihai kavram aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Bilge Öğrenci ile Akademik Yetkinlik",
+        "B": "Huzurlu Aile ve Toplum ile Yaşanabilir Çevrede Huzurlu İnsan",
+        "C": "Sosyal-Duygusal Uyum ile Sistem Düşüncesi ve Okuryazarlık Becerileri",
+        "D": "Kişisel Tekâmül ve Özerklik ile Küresel Rekabetçilik ve Girişimcilik",
+        "E": "Millî Kimlik İnşası ile Evrensel Kültürlerarası İletişim ve Dayanışma"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'e göre modelin ana hedefi; eylemlerden değerlere, değerlerden erdemli insana, erdemli insandan ise nihai hedef olan 'Huzurlu Aile ve Toplum' ile 'Yaşanabilir Çevrede Huzurlu İnsan'a ulaşmaktır. Sosyal-duygusal öğrenme ve sistem düşüncesi-okuryazarlık becerileri ise programlar arası diğer iki bileşen olup çerçeve içi nihai hedef adlandırması değildir.",
+      "ilgili_kavramlar": ["Huzurlu Aile ve Toplum", "Yaşanabilir Çevrede Huzurlu İnsan", "Nihai Hedefler"]
+    },
+    {
+      "id": "m2-t1-s03",
+      "kazanim": "Erdem-Değer-Eylem Çerçevesi'nin üç temel tasarım ilkesini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'de Erdem-Değer-Eylem Çerçevesi'nin tasarım özellikleri arasında 'değer alanları ve değerlerin birbirleriyle ilişkileri açısından' taşıdığı belirtilen ilke aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sade olması",
+        "B": "Hiyerarşik olması",
+        "C": "Tutarlı olması",
+        "D": "Ayrık yapılandırılması",
+        "E": "Kullanılabilir ve kolay uygulanabilir olması"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de Erdem-Değer-Eylem Çerçevesi; eğitim öğretimde mutlaka yer alması gereken değerleri içermesi açısından sade, değer alanları ve değerlerin birbirleriyle ilişkileri açısından tutarlı, kolay uygulanabilir olması açısından da kullanılabilir olarak tasarlanmıştır. Sade ilkesi içerdiği değerlerin zorunluluğunu, kullanılabilir ilkesi ise uygulama kolaylığını ifade eder.",
+      "ilgili_kavramlar": ["Tasarım İlkeleri", "Sade", "Tutarlı", "Kullanılabilir"]
+    },
+    {
+      "id": "m2-t1-s04",
+      "kazanim": "Değerlerin programla bütünleşme biçimini (kaynaşık ve birikimli yapı) analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli öğretim programlarında değerlerin konumlandırılmasına ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Değerler, programın diğer ögelerinden ve alan içeriğinden ayrık bir ders ünitesi gibi değil programa kaynaşık biçimde işlenir.\nII. Değerler, programın dikey düzleminde kademeler arası hiyerarşik bir sırayla değil birikimli bir yapıda desteklenir.\nIII. Değerler, belirli bir sınıf düzeyinde tamamlanıp sonraki eğitim kademelerinde programdan çıkarılır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'e göre değerler becerilerden ve alan içeriğinden ayrık değil programa kaynaşık olarak işlenir; dikey düzlemde ise hiyerarşik değil öğrencilerin gelişim özellikleri gözetilerek birikimli bir yapıda desteklenir. III. öncül yanlıştır çünkü programlar arası bileşenler okul öncesinden ortaöğretimin sonuna kadar sarmal bir yapıda tüm süreç boyunca geliştirilir.",
+      "ilgili_kavramlar": ["Kaynaşık Yapı", "Birikimli Yapı", "Sarmal Yapı", "Programlar Arası Bileşenler"]
+    },
+    {
+      "id": "m2-t1-s05",
+      "kazanim": "Modelde değerlerin dayanağı ve medeniyet-evrensellik ilişkisini çözümleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Erdem-Değer-Eylem Çerçevesi'nin kuramsal temeli ve değerlerin işlevi hakkında aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Değerlerin temel dayanağını kendi medeniyet dünyamızın referansları olan millî ve manevi değerler oluşturur.",
+        "B": "Sağlıklı bir kişilik yapısı; kişisel tekâmül, topluma uyum ve fiziksel çevreyle etkileşimle doğrudan ilişkilidir.",
+        "C": "Millî ve manevi değerler esas alınırken değerlerin evrensel boyutu çerçeve tasarımının tamamen dışında bırakılmıştır.",
+        "D": "Değer, kişinin varoluşsal anlam kazanmasına, kendi içinde ahenkli olmasına ve nitelikli toplumsal ilişkiler geliştirmesine kılavuzluk eder.",
+        "E": "Öğrenciler kişiliğin güçlü yanları olan erdemlere yaşantıları sonucunda geliştirdikleri ve eylemlerinde görünür kıldıkları değerlerle ulaşır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de modelde yer alan değerlerin temel dayanağını kendi medeniyet dünyamızın referansları olan millî ve manevi değerlerimizin oluşturduğu, ancak değerlerin evrensel boyutunun da göz ardı edilmediği açıkça vurgulanır. Sağlıklı kişilik yapısının üç boyutu (kişisel tekâmül, topluma uyum, fiziksel çevreyle etkileşim) ise metnin giriş paragrafındaki temel gerekçedir.",
+      "ilgili_kavramlar": ["Millî ve Manevi Değerler", "Evrensel Boyut", "Sağlıklı Kişilik Yapısı", "Tekâmül"]
+    },
+    {
+      "id": "m2-t1-s06",
+      "kazanim": "Programlar arası bileşenlerin öğretim programındaki işlevlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde Erdem-Değer-Eylem Çerçevesi'nin de içinde yer aldığı programlar arası bileşenlerle ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Öğretim sürecinin dinamik bir yapıda ilerlemesini sağlar ve eğitimin örtük hedeflerini özetler.\nII. Geniş temel yaklaşımlı öğretim programlarının özünü oluşturarak tamamlayıcı bir nitelik taşır.\nIII. Yalnızca sosyal bilgiler ve din kültürü gibi sözel derslerde kullanılmak üzere sınırlandırılmıştır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 1.4.4 bölümünde programlar arası bileşenlerin geniş temel yaklaşımlı öğretim programlarının özünü oluşturduğu, öğretim sürecinin dinamik ilerlemesini sağladığı ve eğitimin örtük hedeflerini özetlediği belirtilir. III. öncül yanlıştır çünkü bu bileşenlerin her bir ders ve kademenin doğasına uygun olarak azami ölçüde kullanılmasına özen gösterilmiştir.",
+      "ilgili_kavramlar": ["Programlar Arası Bileşenler", "Örtük Hedefler", "Geniş Temel Yaklaşım"]
+    },
+    {
+      "id": "m2-t1-s07",
+      "kazanim": "Tasarım ilkeleri ile kavram eşleştirmelerini ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Erdem-Değer-Eylem Çerçevesi'nin 'sade, tutarlı ve kullanılabilir' tasarım ilkeleriyle ilgili aşağıdaki eşleştirmelerden hangisi Ortak Metin'e göre doğrudur?",
+      "siklar": {
+        "A": "Sade: Değerlerin eylemler aracılığıyla gözlemlenebilir alt göstergelere bölünerek her derste kolayca uygulanabilmesi",
+        "B": "Tutarlı: Çerçevenin yalnızca okul öncesi ve ilkokul düzeyindeki temel değerleri kapsayacak biçimde daraltılması",
+        "C": "Kullanılabilir: Eğitim öğretimde mutlaka yer alması gereken zorunlu değerlerin seçilerek gereksiz tekrarların çıkarılması",
+        "D": "Sade: Eğitim öğretimde mutlaka yer alması gereken değerleri içermesi",
+        "E": "Kullanılabilir: Değer alanları ile çatı değerler arasındaki kavramsal kesişim noktalarının mantıksal bütünlük taşıması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de çerçeve; eğitim öğretimde mutlaka yer alması gereken değerleri içermesi açısından 'sade', değer alanları ve değerlerin birbirleriyle ilişkileri açısından 'tutarlı', kolay uygulanabilir olması açısından da 'kullanılabilir' olarak tanımlanır. A ve E seçeneklerinde tasarım ilkelerinin gerekçeleri birbiriyle yer değiştirilerek çeldirici oluşturulmuştur.",
+      "ilgili_kavramlar": ["Sade", "Tutarlı", "Kullanılabilir", "Tasarım İlkeleri"]
+    },
+    {
+      "id": "m2-t1-s08",
+      "kazanim": "Değerlerin programa kaynaşık işlenmesi ilkesini okul yönetimi senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda zümre başkanları kurulu toplantısında bazı öğretmenler, 'Değerleri kendi ders saatlerimizde alan içeriğiyle birleştirmek yerine haftada bir saat ayrı ve bağımsız bir Değerler Etüdü koyup kalan derslerde yalnızca akademik kazanımlara odaklanalım.' önerisini getirmiştir. Okul müdürünün Erdem-Değer-Eylem Çerçevesi doğrultusunda bu öneriye vereceği en doğru değerlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öneri, çerçevedeki 'sade' tasarım ilkesiyle uyumludur; ancak yalnızca seçmeli derslerde uygulanması daha verimli olur.",
+        "B": "Öneri, öğrencilerin dikey düzlemde hiyerarşik bir değer sırası izlemesini kolaylaştırdığı için desteklenmelidir.",
+        "C": "Öneri, değerlerin derslerdeki bilişsel öğrenme çıktılarını ölçmeyi zorlaştırdığı gerekçesiyle zümre kararına bırakılmalıdır.",
+        "D": "Değerler alan içeriğinden ayrık değil, ünite ve temalarla tutarlı biçimde programa kaynaşık işlenmelidir.",
+        "E": "Öneri, yalnızca fiziksel çevre alanındaki değerler için uygun olup çatı değerlerin akademik ders saatlerinde ayrı ve bağımsız anlatılması gerekir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de değerlerin programın diğer ögelerinden, becerilerden ve alan içeriğinden ayrık bir şekilde değil programa kaynaşık olarak, ünite/tema/öğrenme alanı ile tutarlı biçimde öğrenme-öğretme yaşantılarında işlendiği vurgulanır. Dikey düzlemde hiyerarşik bir yapı savunan değerlendirme ise metnin 'hiyerarşik değil birikimli yapı' ilkesine ters düşmektedir.",
+      "ilgili_kavramlar": ["Kaynaşık Yapı", "Öğrenme Yaşantıları", "Okul Yönetimi", "Programlar Arası Bileşenler"]
+    },
+    {
+      "id": "m2-t1-s09",
+      "kazanim": "Eylem-değer-erdem dönüşüm zincirini sınıf içi uygulamada analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü, sınıf ziyaretlerinde öğrencilere değerlerin yalnızca soyut tanımlarının ezberletildiğini, ancak sınıf içi yaşantılarda ve okul ikliminde bu değerleri görünür kılacak uygulamalara yer verilmediğini gözlemlemiştir. Öğretmenlerle yaptığı değerlendirme toplantısında müdürün TYMM Erdem-Değer-Eylem Çerçevesi'ne dayanarak vurguladığı temel gerekçe aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kişinin sahip olduğu değerler eylemlerinde kendini gösterir; öğrenciler erdemlere yaşantıları sonucu geliştirdikleri değerler aracılığıyla ulaşır.",
+        "B": "Erdemler doğuştan gelen değişmez kişilik özellikleri olduğu için okulun temel görevi bunları kuramsal tanımlarla hatırlatmak ve sınavlarla ölçmektir.",
+        "C": "Değerlerin soyut tanımları bilişsel alana ait olduğu için ortaöğretim kademesinde eylem göstergelerinin izlenmesi zorunlu olmaktan çıkarılmıştır.",
+        "D": "Okul içi yaşantılar yalnızca sosyal-duygusal öğrenme becerilerini desteklediğinden değerlerin içselleştirilmesi aile ortamına bırakılmalıdır.",
+        "E": "Değer eğitiminin etkililiği, eylemlerin gözlemlenmesinden ziyade öğrencilerin millî ve manevi kavramların sözlük karşılıklarını doğru aktarmasına bağlıdır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de kişiyi erdemlere ulaştıran değerlerin yaşantılar sonucu geliştirildiği ve kişinin sahip olduğu değerlerin eylemlerinde kendini gösterdiği belirtilir; model 'eylemlerden değerlere, değerlerden erdemli insana' uzanan bir süreç öngörür. Erdemlerin doğuştan değişmez olduğu ya da ortaöğretimde eylem göstergelerinin izlenmediği iddiaları bütüncül ve sarmal yapıyla çelişir.",
+      "ilgili_kavramlar": ["Erdem-Değer-Eylem İlişkisi", "Yaşantı Temelli İçselleştirme", "Eylemlerden Değerlere"]
+    },
+    {
+      "id": "m2-t1-s10",
+      "kazanim": "Birikimli ve sarmal değer gelişimini kademeler arası planlama senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "İlçe millî eğitim müdürlüğünde düzenlenen kademeler arası uyum çalıştayında bir komisyon, 'İlkokulda sorumluluk, ortaokulda adalet, lisede ise saygı değeri işlensin; böylece bir kademede biten değer üst kademede tekrar edilmesin.' şeklinde bir planlama önermiştir. Bu önerinin TYMM Erdem-Değer-Eylem Çerçevesi açısından taşıdığı temel hata aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Çatı değerlerin yalnızca ilkokul kademesinde tamamlanması gerekirken üst kademelere yayılması",
+        "B": "Okul öncesi eğitim kademesinin programlar arası bileşenlerin uygulama kapsamı dışında tutulmasının gözden kaçırılması",
+        "C": "Saygı, sorumluluk ve adalet değerlerinin aile ve sosyal çevre alanında yer aldığı hâlde kademelere ayrı dağıtılması",
+        "D": "Ortaöğretim kademesinde değer eğitiminin tamamen kaldırılarak yalnızca sistem okuryazarlığına yer verilmesi gerektiği kuralının ihlali",
+        "E": "Değerlerin dikey düzlemde birikimli ve sarmal değil, kademelere ayrılmış kesintili ve hiyerarşik bir sırayla kurgulanması"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de değerlerin programın dikey düzleminde hiyerarşik bir yapıda değil, öğrencilerin gelişim özellikleri gözetilerek birikimli bir yapıda ve okul öncesinden ortaöğretimin sonuna kadar sarmal olarak geliştirilmesi hedeflenir. Çatı değerleri aile ve sosyal çevre alanına ait gösteren veya ortaöğretimde değer eğitimini dışlayan çeldiriciler ise metindeki resmi sınıflandırmayla çelişmektedir.",
+      "ilgili_kavramlar": ["Birikimli Yapı", "Sarmal Yapı", "Dikey Düzlem", "Çatı Değerler"]
+    }
+  ]
+}

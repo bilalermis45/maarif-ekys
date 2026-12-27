@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4688",
+  "modul_adi": "4688 Sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+  "test_no": 13,
+  "test_adi": "4688 Sayılı Kanun — Test 13 (Okul ve İlçe Düzeyinde Sendikal Yetki, Temsilci Görevlendirme, Kurum İdari Kurulu ve Toplu Sözleşme Karma 1)",
+  "sorular": [
+    {
+      "id": "mev-4688-t13-s01",
+      "kazanim": "İşyeri sendika temsilcisinin haftalık kanuni izin süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 23'üncü maddesine göre yetkili sendika tarafından seçilen işyeri sendika temsilcileri, sendikal görevlerini yerine getirebilmek amacıyla haftada kaç saat izinli sayılırlar?",
+      "siklar": {
+        "A": "Haftada iki saat ücretli idari izinli sayılırlar",
+        "B": "Haftada dört saat süreyle izinli sayılırlar",
+        "C": "Haftada altı saat kurum içi izinli sayılırlar",
+        "D": "Haftada sekiz saat (bir tam iş günü) izinli sayılırlar",
+        "E": "Haftada on saat eğitim-öğretim dışı izinli sayılırlar"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'un 23'üncü maddesine göre işyerinde en çok üye kaydetmiş yetkili sendika tarafından seçilen işyeri sendika temsilcileri haftada 4 saat izinli sayılırlar. D şıkkındaki haftada bir tam iş günü izin hakkı ise işyeri temsilcilerine değil, aylıksız izinli sayılmayan sendika ve konfederasyon yönetim kurulu üyelerine (m. 18) tanınmıştır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "İşyeri Sendika Temsilcisi",
+        "Haftada Dört Saat İzin",
+        "Madde 23"
+      ]
+    },
+    {
+      "id": "mev-4688-t13-s02",
+      "kazanim": "Kurum İdari Kurullarının toplanma periyodunu ve aylarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 22'nci maddesine göre kamu görevlilerinin çalışma koşulları ve kanunların eşit uygulanması konularında görüş bildiren Kurum İdari Kurulları yılda kaç kez ve hangi aylarda toplanır?",
+      "siklar": {
+        "A": "Yılda bir kez yalnızca Mayıs ayı içerisinde toplanır",
+        "B": "Yılda iki kez Mart ve Eylül aylarında düzenli toplanır",
+        "C": "Yılda üç kez Ocak, Mayıs ve Eylül aylarında toplanır",
+        "D": "Yılda iki kez Nisan ve Ekim aylarında toplanır",
+        "E": "Yılda dört kez her üç ayda bir zorunlu toplanır"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'un 22'nci maddesi ve ilgili yönetmelik hükümlerine göre Kurum İdari Kurulları yılda iki kez, Nisan ve Ekim aylarında toplanır. B şıkkındaki Mart ve Eylül ayları ile A şıkkındaki Mayıs ayı (15 Mayıs üye sayısı tespit tarihiyle karıştırılan güçlü çeldiricidir) Kurum İdari Kurulunun toplantı dönemleri değildir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Kurum İdari Kurulu",
+        "Nisan ve Ekim",
+        "Madde 22"
+      ]
+    },
+    {
+      "id": "mev-4688-t13-s03",
+      "kazanim": "İşyerindeki kamu görevlisi sayısına göre seçilebilecek işyeri sendika temsilcisi sayısını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 23'üncü maddesine göre kamu görevlisi sayısı 201 ile 600 arasında bulunan bir işyerinde en çok kaç işyeri sendika temsilcisi seçilebilir?",
+      "siklar": {
+        "A": "En çok iki temsilci seçilebilir",
+        "B": "En çok üç temsilci görevlendirilebilir",
+        "C": "En çok dört temsilci belirlenebilir",
+        "D": "En çok beş temsilci atanabilir",
+        "E": "Yalnızca bir baş temsilci seçilebilir"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'un 23'üncü maddesine göre işyerindeki kamu görevlisi sayısı 200'e kadar ise 1, 201-600 arasında ise en çok 2, 601-1000 arasında ise en çok 3, 1001-2000 arasında ise en çok 4, 2000'den fazla ise en çok 5 işyeri sendika temsilcisi seçilebilir. B şıkkındaki en çok üç temsilci sınırı 601-1000 arası işyerleri için geçerlidir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Temsilci Sayısı Sınırları",
+        "İşyeri Sendika Temsilcisi",
+        "Madde 23"
+      ]
+    },
+    {
+      "id": "mev-4688-t13-s04",
+      "kazanim": "İşyeri sendika temsilcisi ile sendika işyeri temsilcisi arasındaki hukuki farkları çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 18 ve 23'üncü maddelerine göre işyeri sendika temsilcisi ile sendika işyeri temsilcisine ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. İşyeri sendika temsilcisi, o işyerinde en çok üye kaydetmiş olan yetkili sendika tarafından belirlenir.\nII. Yetkili sendika dışındaki diğer sendikalar da kendi üyeleri arasından birer sendika işyeri temsilcisi belirleyebilir.\nIII. Sendika işyeri temsilcileri de yetkili sendikanın işyeri sendika temsilcileri gibi haftada dört saat kanuni izin hakkından yararlanır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'un 23'üncü maddesine göre işyeri sendika temsilcisi işyerinde en çok üye kaydeden sendikaca (I), sendika işyeri temsilcisi ise diğer sendikalarca birer kişi olarak belirlenir (II). Ancak haftada 4 saatlik kanuni izin hakkı yalnızca yetkili sendikanın işyeri sendika temsilcisine tanınmıştır; sendika işyeri temsilcisinin haftalık 4 saatlik izin hakkı olmadığından III yanlıştır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "İşyeri Sendika Temsilcisi",
+        "Sendika İşyeri Temsilcisi",
+        "İzin Hakkı Ayrımı"
+      ]
+    },
+    {
+      "id": "mev-4688-t13-s05",
+      "kazanim": "Kurum İdari Kurulunun yapısını ve kararlarının niteliğini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 22'nci maddesinde düzenlenen Kurum İdari Kurullarına ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Eşit sayıda kamu işvereni temsilcisi ile en çok üyeye sahip sendikaca belirlenen temsilcilerden oluşur.\nII. Kamu görevlilerinin çalışma koşulları ve kanunların kamu görevlilerine eşit uygulanması konularında görüş bildirir.\nIII. Kurum İdari Kurulunda alınan kararlar toplu sözleşme niteliğinde olmayıp görüş ve öneri niteliğindedir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'un 22'nci maddesine göre Kurum İdari Kurulları, eşit sayıda kamu işvereni temsilcisi ile en çok üyeye sahip sendikaca belirlenen temsilcilerden oluşur (I). Kurum düzeyinde çalışma koşulları ve kanunların eşit uygulanması konularında görüş bildirir (II). Bu kararlar toplu sözleşme gibi bağlayıcı mali norm oluşturmaz, danışma ve görüş niteliği taşır (III).",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Kurum İdari Kurulu",
+        "Eşit Temsil",
+        "Görüş Bildirme"
+      ]
+    },
+    {
+      "id": "mev-4688-t13-s06",
+      "kazanim": "Toplu sözleşmenin kapsamına giren ve girmeyen konuları ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 28'inci maddesine göre aşağıdakilerden hangisi toplu sözleşmenin kapsamı içinde **yer almaz**?",
+      "siklar": {
+        "A": "Kamu görevlilerinin disiplin cezalarının kaldırılması ve affı",
+        "B": "Kamu görevlilerine uygulanacak aylık, ücret, katsayı ve göstergeler",
+        "C": "Her türlü zam, tazminat, ek ödeme ve toplu sözleşme ikramiyesi",
+        "D": "Fazla çalışma ücreti, harcırah, doğum, ölüm ve aile yardımı ödenekleri",
+        "E": "Cenaze giderleri ile yiyecek ve giyecek yardımı gibi sosyal haklar"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'un 28'inci maddesine göre toplu sözleşme; kamu görevlilerinin mali ve sosyal haklarını düzenleyen mevcut mevzuat hükümleri dikkate alınarak aylık, ücret, katsayı, gösterge, zam, tazminat, ek ödeme, fazla çalışma ücreti, harcırah, aile/doğum/ölüm yardımı, cenaze gideri ile yiyecek-giyecek yardımlarını kapsar. Disiplin affı ise ancak TBMM tarafından çıkarılacak kanunla düzenlenebilir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Toplu Sözleşme Kapsamı",
+        "Mali ve Sosyal Haklar",
+        "Madde 28"
+      ]
+    },
+    {
+      "id": "mev-4688-t13-s07",
+      "kazanim": "Sendika il ve ilçe temsilcilerinin izin ve güvence haklarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 18'inci maddesine göre sendika şubesi bulunmayan il ve ilçelerde görevlendirilen sendika il ve ilçe temsilcileriyle ilgili aşağıdakilerden hangileri doğrudur?\n\nI. İlde yüz, ilçede elli üye bulunması hâlinde il ve ilçe temsilcileri haftada dört saat izinli sayılırlar.\nII. Kamu işvereni, il ve ilçe temsilcilerinin işyerini sebebini açık ve kesin şekilde belirtmedikçe değiştiremez.\nIII. İl ve ilçe temsilcileri görevlendirildikleri andan itibaren üye sayısına bakılmaksızın aylıksız izinli sayılırlar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'un 18'inci maddesine göre sendika şubesi bulunmayan il ve ilçelerde ilde 100, ilçede 50 üye bulunması hâlinde il ve ilçe temsilcisi haftada 4 saat izinli sayılır (I). Ayrıca kamu işvereni bunların işyerini açık ve kesin sebep belirtmeden değiştiremez (II). Aylıksız izin hakkı şube/genel merkez yönetim kurulu üyeleri için öngörüldüğünden III yanlıştır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "İl ve İlçe Temsilcisi",
+        "Üye Sayısı Şartı",
+        "İşyeri Değiştirme Güvencesi"
+      ]
+    },
+    {
+      "id": "mev-4688-t13-s08",
+      "kazanim": "Yetkili sendika dışındaki sendika işyeri temsilcisinin izin talebini okul yönetimi senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "85 öğretmenin görev yaptığı bir fen lisesinde A Sendikasının 48, B Sendikasının ise 22 üyesi bulunmaktadır. B Sendikası tarafından kendi üyeleri arasından belirlenen sendika işyeri temsilcisi Öğretmen Selim Bey, okul müdürlüğüne başvurarak 4688 sayılı Kanun uyarınca haftada dört saat sendikal izin kullanmak istediğini bildirmiştir. Okul müdürünün bu talep karşısında vermesi gereken en doğru karar hangisidir?",
+      "siklar": {
+        "A": "Tüm sendikaların temsilcileri eşit hakka sahip olduğundan haftada dört saat izin vermelidir",
+        "B": "Haftada dört saatlik izin yalnızca yetkili sendika temsilcisine ait olduğundan talebi reddetmelidir",
+        "C": "B Sendikasının üye sayısı yirmiyi geçtiği için haftada iki saat kısmi izin kullandırmalıdır",
+        "D": "Okulda yalnızca yetkili sendika temsilci seçebileceğinden B Sendikasının temsilciliğini iptal etmelidir",
+        "E": "İzin talebini onaylayıp ders yükünü tamamlaması için hafta sonu kursuna görevlendirmelidir"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'un 23'üncü maddesine göre haftada 4 saatlik kanuni izin hakkı yalnızca işyerinde en çok üye kaydeden yetkili sendikanın (A Sendikası) seçtiği işyeri sendika temsilcisine tanınmıştır. B Sendikası kendi üyeleri arasından bir sendika işyeri temsilcisi belirleyebilir (bu yüzden D yanlıştır), ancak bu temsilcinin haftada 4 saatlik izin hakkı bulunmadığından okul müdürü talebi gerekçeli reddetmelidir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Yetkili Sendika",
+        "Sendika İşyeri Temsilcisi",
+        "Okul Yönetimi"
+      ]
+    },
+    {
+      "id": "mev-4688-t13-s09",
+      "kazanim": "Kurum İdari Kurulu temsil yetkisi ve kararlarının hukuki etkisini ilçe senaryosunda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe millî eğitim müdürlüğünde Ekim ayında yapılan Kurum İdari Kurulu toplantısında, ilçede en çok üyeye sahip olan sendikanın temsilcileri, öğretmenlere ek ders ücretlerinin artırılması yönünde bağlayıcı bir karar alınmasını ve ilçedeki diğer sendikaların da eşit sayıda üyeyle kurula katılmasını teklif etmiştir. 4688 sayılı Kanun'un 22 ve 28'inci maddelerine göre bu iki teklifin hukuki durumu nedir?",
+      "siklar": {
+        "A": "Her iki teklif de Kurum İdari Kurulunun oy çokluğu ile yürürlüğe girebilir",
+        "B": "Ek ders artışı kurula aittir ancak diğer sendikalar toplantıya gözlemci dahi katılamaz",
+        "C": "Diğer sendikalar kurula eşit üyeyle katılabilir ancak ek ders artışı kararı alınamaz",
+        "D": "Ek ders artışı kararı valilik onayıyla bağlayıcı hâle gelir, kurul yapısı ise genişletilebilir",
+        "E": "Kurul yalnızca yetkili sendikayla toplanır ve mali hak artışı gibi bağlayıcı karar alamaz"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'un 22'nci maddesine göre Kurum İdari Kurulu yalnızca kamu işvereni temsilcileri ile o kurumda en çok üyeye sahip sendikanın eşit sayıdaki temsilcilerinden oluşur; diğer sendikalar kurula üye veremez. Ayrıca KİK kararları görüş ve öneri niteliğindedir; ek ders ücreti artışı gibi mali haklar ancak m. 28 kapsamında toplu sözleşme veya kanunla düzenlenebilir. Dolayısıyla her iki teklif de hukuka aykırıdır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Kurum İdari Kurulu",
+        "Toplu Sözleşme Yetkisi",
+        "Görüş Niteliği"
+      ]
+    },
+    {
+      "id": "mev-4688-t13-s10",
+      "kazanim": "İşyeri sendika temsilcisinin yer değiştirme güvencesini okul/ilçe senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir mesleki ve teknik Anadolu lisesinde yetkili sendikanın işyeri sendika temsilcisi olarak görev yapan atölye öğretmeni Kerem Bey'in görev yeri, okulda herhangi bir norm kadro fazlası durumu veya disiplin gerekçesi bulunmadığı hâlde, gerekçesiz bir 'görülen lüzum üzerine' yazısıyla başka bir ilçedeki okula değiştirilmiştir. 4688 sayılı Kanun'un 18'inci maddesine göre bu işlem nasıl değerlendirilir?",
+      "siklar": {
+        "A": "İdarenin geniş takdir yetkisi bulunduğu için 'görülen lüzum üzerine' ifadesi yeterlidir",
+        "B": "Sendika temsilcisi güvencesi sadece genel merkez yöneticilerini kapsadığından hukuka uygundur",
+        "C": "Sebebi açık ve kesin şekilde belirtilmeden yapıldığı için sendikal güvenceye aykırıdır",
+        "D": "Öğretmenin kendi sendikasına önceden yazılı onay vermesi hâlinde gerekçesiz atama geçerlidir",
+        "E": "İşyeri değişikliği ilçe içinde yapılsaydı hukuka aykırı, ilçe dışında yapıldığı için geçerlidir"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'un 18'inci maddesinin ikinci fıkrasına göre kamu işvereni, işyeri sendika temsilcisi, sendika işyeri temsilcisi, sendika il ve ilçe temsilcisi ile sendika ve sendika şube yöneticilerinin işyerini sebebini açık ve kesin şekilde belirtmedikçe değiştiremez. 'Görülen lüzum üzerine' gibi soyut ifadeler açık ve kesin sebep sayılmadığından işlem hukuka aykırıdır; B şıkkı ise güvencenin kapsamını daralttığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Sendikal Güvence",
+        "İşyeri Değiştirme Yasağı",
+        "Açık ve Kesin Sebep"
+      ]
+    }
+  ]
+}

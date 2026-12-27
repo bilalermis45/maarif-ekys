@@ -1,0 +1,340 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-657",
+  "modul_adi": "657 Sayılı Devlet Memurları Kanunu",
+  "test_no": 55,
+  "test_adi": "657 DMK — Derinlik Testi 4 (Çalışma Saatleri, İzinler, Görevden Uzaklaştırma ve Disiplin)",
+  "sorular": [
+    {
+      "id": "mev-657-t4-s01",
+      "kazanim": "Yurt dışı kuruluşlarda hafta tatilinin farklı günler olarak tespit edilmesinde yetkili makamı bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre yurt dışı kuruluşlarda hizmetin gerektirdiği hâllerde hafta tatilini Cumartesi ve Pazardan başka günler olarak tespit etmeye aşağıdakilerden hangisi yetkilidir?",
+      "siklar": {
+        "A": "Çalışma ve Sosyal Güvenlik Bakanı kararı",
+        "B": "Cumhurbaşkanı tarafından yapılan tespit",
+        "C": "İlgili büyükelçiliğin uygun görüşüyle Dışişleri Bakanı",
+        "D": "Görev yapılan ülkenin dış temsilcilik koordinatörü",
+        "E": "Hazine ve Maliye Bakanlığının resmî onayı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun çalışma saatlerine ilişkin hükmüne göre memurların haftalık çalışma süresi genel olarak 40 saattir ve bu süre Cumartesi ile Pazar günleri tatil olmak üzere düzenlenir. Yurt dışı kuruluşlarda hizmetin gerektirdiği hâllerde hafta tatilini bu günlerden başka günler olarak tespit etme yetkisi Cumhurbaşkanına aittir. Bu yetkinin Dışişleri Bakanı veya Çalışma ve Sosyal Güvenlik Bakanı tarafından kullanılacağını belirten ifadeler kanun metniyle örtüşmez.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Çalışma Saatleri",
+        "Hafta Tatili",
+        "Yurt Dışı Kuruluşlar"
+      ]
+    },
+    {
+      "id": "mev-657-t4-s02",
+      "kazanim": "Radyoaktif ışınlarla çalışan personele verilen yıllık ilave sağlık izninin süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre hizmetleri sırasında radyoaktif ışınlarla çalışan personele her yıl yıllık izinlerine ilaveten ne kadar süreyle sağlık izni verilir?",
+      "siklar": {
+        "A": "On beş günlük ilave izin süresi",
+        "B": "Yirmi iş günlük dinlenme izni",
+        "C": "Altı haftalık ek sağlık izni süresi",
+        "D": "Kırk beş günlük zorunlu dinlenme izni",
+        "E": "Bir aylık ilave sağlık izni süresi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu uyarınca hizmetleri sırasında radyoaktif ışınlarla çalışan personele her yıl yıllık izinlerine ilaveten bir aylık sağlık izni verilir. Bu izin yıllık izinden bağımsız ve zorunlu bir ek sağlık tedbiridir. İznin altı hafta veya yirmi iş günü olarak uygulandığını ileri süren çeldiriciler kanuni süreyle bağdaşmaz.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Sağlık İzni",
+        "Radyoaktif Işınlar",
+        "Yıllık İzin"
+      ]
+    },
+    {
+      "id": "mev-657-t4-s03",
+      "kazanim": "Ücret ödenmeden yaptırılan fazla çalışma karşılığı izinlerin yıllık izinle birleştirme sınırını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre fazla çalışma ücreti verilmeksizin çalıştırılan personele her sekiz saati için bir gün hesabı ile verilen iznin en çok kaç günlük kısmı yıllık izinle birleştirilerek yılı içinde kullandırılabilir?",
+      "siklar": {
+        "A": "En çok on günlük kısmı",
+        "B": "En çok beş günlük kısmı",
+        "C": "En çok yedi günlük kısmı",
+        "D": "En çok on beş günlük kısmı",
+        "E": "En çok yirmi günlük kısmı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "657 sayılı Kanun'a göre kurumlar gerektiği takdirde personelini günlük çalışma saatleri dışında fazla çalışma ücreti vermeksizin çalıştırabilir ve her sekiz saatlik fazla çalışma için bir gün izin verilir. Bu suretle hak edilen iznin en çok on günlük kısmı yıllık izinle birleştirilerek yılı içinde kullandırılabilir. On beş veya yirmi günlük üst sınır ifade eden seçenekler kanundaki tavanı aşmaktadır.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Fazla Çalışma",
+        "Telafi İzni",
+        "Yıllık İzinle Birleştirme"
+      ]
+    },
+    {
+      "id": "mev-657-t4-s04",
+      "kazanim": "Verilen emirlere itiraz etmek ve kurum huzurunu bozmak fiillerinin karşılığı olan disiplin cezasını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre 'verilen emirlere itiraz etmek' ve 'kurumların huzur, sükûn ve çalışma düzenini bozmak' fiillerinin karşılığı olan disiplin cezası aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Uyarma cezası uygulaması",
+        "B": "Aylıktan kesme cezası uygulaması",
+        "C": "Kademe ilerlemesinin durdurulması",
+        "D": "Kınama cezası uygulaması",
+        "E": "Devlet memurluğundan çıkarma cezası"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nda verilen emirlere itiraz etmek ile kurumların huzur, sükûn ve çalışma düzenini bozmak fiilleri kınama cezasını gerektiren hâller arasında sayılmıştır. İdeolojik veya siyasi amaçlarla kurumların huzur, sükûn ve çalışma düzenini bozmak ise Devlet memurluğundan çıkarma cezasını gerektirdiğinden amaç unsuru ayrımı belirleyicidir. Emirlere itiraz etmek ise kasten yapmamaktan farklı olarak kınama düzeyinde kalır.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Kınama Cezası",
+        "Disiplin Cezaları",
+        "Kurum Huzuru"
+      ]
+    },
+    {
+      "id": "mev-657-t4-s05",
+      "kazanim": "Günlük çalışma saatlerinin merkez, taşra ve engelli memurlar bakımından tespit mercilerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre günlük çalışma saatlerinin tespitine ilişkin aşağıda verilen ifadelerden hangileri doğrudur?\n\nI. Günlük çalışmanın başlama ve bitme saatleri ile öğle dinlenme süresi merkezde Cumhurbaşkanınca tespit edilir.\nII. İllerde günlük çalışmanın başlama ve bitme saatleri ile öğle dinlenme süresi valiler tarafından belirlenir.\nIII. Engelliler için günlük çalışmanın başlama ve bitiş saatleri ile öğle dinlenme süreleri merkezde üst yönetici, taşrada mülki amirlerce farklı belirlenebilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'na göre günlük çalışmanın başlama ve bitme saatleri ile öğle dinlenme süresi, bölgelerin ve hizmetin özelliklerine göre merkezde Cumhurbaşkanınca, illerde valiler tarafından tespit olunur. Engelli memurlar için ise engel durumu, hizmet gerekleri, iklim ve ulaşım şartları gözetilerek merkezde üst yönetici, taşrada mülki amirlerce farklı belirleme yapılabilir. Dolayısıyla üç öncülün tamamına karşılık gelen düzenleme yürürlükteki kanun metniyle birebir uyumludur.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Günlük Çalışma Saatleri",
+        "Engelli Memurlar",
+        "Mülki Amir"
+      ]
+    },
+    {
+      "id": "mev-657-t4-s06",
+      "kazanim": "Günün 24 saatinde devamlılık gösteren hizmetlerde gece nöbeti ve vardiyasından muaf tutulan memurları analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre günün yirmi dört saatinde devamlılık gösteren hizmetlerde çalışan memurlara verilecek gece nöbeti ve gece vardiyasına ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Kadın memurlara, tabip raporunda belirtilmesi hâlinde hamileliğin yirmi dördüncü haftasından önce gece nöbeti verilemez.\nII. Kadın memurlara her hâlde hamileliğin yirmi dördüncü haftasından itibaren ve doğumdan sonraki bir yıl süreyle gece vardiyası görevi verilemez.\nIII. Engelli memurlara isteği dışında gece nöbeti ve gece vardiyası görevi verilemez.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı Kanun'a göre kadın memurlara tabip raporunda belirtilmesi hâlinde hamileliğin yirmi dördüncü haftasından önce ve her hâlde yirmi dördüncü haftasından itibaren ile doğumdan sonraki iki yıl süreyle gece nöbeti ve gece vardiyası görevi verilemez; engelli memurlara da isteği dışında bu görevler yüklenemez. İkinci öncülde doğum sonrası süre bir yıl olarak hatalı verildiğinden ikinci öncülü içeren seçenekler elenmelidir.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Gece Nöbeti",
+        "Gece Vardiyası",
+        "Hamile ve Engelli Memur"
+      ]
+    },
+    {
+      "id": "mev-657-t4-s07",
+      "kazanim": "Yıllık izin süreleri, ek yol izni ve öğretmenlerin yıllık izin statüsünü analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nda düzenlenen yıllık izinlere ilişkin aşağıda verilen ifadelerden hangileri doğrudur?\n\nI. Hizmeti bir yıldan on yıla kadar (on yıl dâhil) olan memurların yıllık izin süresi yirmi gün, on yıldan fazla olanların otuz gündür.\nII. Zorunlu hâllerde yıllık izin sürelerine gidiş ve dönüş için en çok ikişer gün eklenebilir.\nIII. Birbirini izleyen iki yılın izni bir arada verilebilir ancak daha önceki yıllara ait izinler kullanılamaz.",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "Yalnız I"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "657 sayılı Kanun'a göre yıllık izin süresi hizmeti 1-10 yıl arası (on yıl dâhil) olanlarda 20 gün, on yıldan fazla olanlarda 30 gündür ve zorunlu hâllerde gidiş ve dönüş için en çok ikişer gün eklenebilir. Ayrıca amirin uygun bulacağı zamanlarda birbirini izleyen iki yılın izni bir arada verilebilir; önceki yıllara ait kullanılmamış izin hakları düşer. Yalnız I veya I ve II seçeneği üçüncü öncüldeki birleştirme kuralını dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Yıllık İzin",
+        "Yol İzni",
+        "İzin Birleştirme"
+      ]
+    },
+    {
+      "id": "mev-657-t4-s08",
+      "kazanim": "Hastalık izinlerinin azami süreleri, uzatılması ve görev kazası istisnasını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre hastalık izinleri ile ilgili aşağıdakilerden hangileri **yanlıştır**?\n\nI. Kanser, verem ve akıl hastalığı gibi uzun süreli tedavi gerektiren hastalıklarda on sekiz aya kadar izin verilir.\nII. Diğer hastalık hâllerinde en fazla on iki aya kadar verilen izin, iyileşmenin devam etmemesi hâlinde resmî sağlık kurulu raporuyla en çok altı ay uzatılır.\nIII. Görevi sırasında veya görevinden dolayı bir kazaya veya saldırıya uğrayan memur iyileşinceye kadar izinli sayılır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "657 sayılı Kanun'a göre uzun süreli tedavi gerektiren hastalıklarda 18 aya, diğer hastalık hâllerinde 12 aya kadar izin verilir ve sürenin sonunda hastalığın devamı resmî sağlık kurulu raporuyla tespit edilirse bu izinler aynı süre kadar (bir kat) uzatılır. İkinci öncülde uzatma süresinin en çok altı ay olarak sınırlandırılması kanuna aykırıdır. Birinci ve üçüncü öncüller mevzuatın birebir hükmünü yansıttığından yanlış öncül yalnız II'dir.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Hastalık İzni",
+        "Sağlık Kurulu Raporu",
+        "Görev Kazası"
+      ]
+    },
+    {
+      "id": "mev-657-t4-s09",
+      "kazanim": "Benzer disiplin fiilleri arasındaki uyarma, kınama ve aylıktan kesme ayrımlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nda disiplin cezalarını gerektiren fiil ve hâllere ilişkin aşağıdaki eşleştirmelerden hangileri doğrudur?\n\nI. Usulsüz müracaat veya şikâyette bulunmak — Uyarma\nII. Yetkili olmadığı hâlde basına bilgi veya demeç vermek — Kınama\nIII. Görev sırasında amirine hal ve hareketi ile saygısız davranmak — Aylıktan kesme",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'na göre usulsüz müracaat veya şikâyette bulunmak uyarma, yetkili olmadığı hâlde basına, haber ajanslarına veya radyo ve televizyon kurumlarına bilgi ya da demeç vermek ise kınama cezası gerektirir. Görev sırasında amire hal ve hareketiyle saygısız davranmak kınama cezası iken, sözle saygısızlık etmek aylıktan kesme cezasını gerektirir. Bu nedenle üçüncü öncülü içeren seçenekler hukuken hatalıdır.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Uyarma",
+        "Kınama",
+        "Aylıktan Kesme"
+      ]
+    },
+    {
+      "id": "mev-657-t4-s10",
+      "kazanim": "Disiplin cezalarının uygulanma zamanı, bildirim yükümlülüğü ve üst makama bildirim esaslarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre disiplin cezalarının uygulanması ve bildirilmesine ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Disiplin cezaları kural olarak verildiği tarihten itibaren hüküm ifade eder ve derhal uygulanır.\nII. Aylıktan kesme cezası, cezanın veriliş tarihini takip eden aybaşında uygulanır.\nIII. Devlet memurluğundan çıkarma cezası kesinleştiğinde ayrıca üst disiplin amirine bildirilir ancak merkezi personel kaydına bildirilmesine gerek yoktur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı Kanun'a göre disiplin cezaları verildiği tarihten itibaren hüküm ifade edip derhal uygulanır; yalnızca aylıktan kesme cezası cezanın veriliş tarihini takip eden aybaşında infaz edilir. Verilen disiplin cezaları üst disiplin amirine, Devlet memurluğundan çıkarma cezası ise ayrıca Çalışma ve Sosyal Güvenlik Bakanlığına (ilgili merkezi personel birimine) bildirilir. Üçüncü öncül bu bildirim zorunluluğunu reddettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Disiplin Cezası İnfazı",
+        "Aylıktan Kesme",
+        "Üst Disiplin Amiri"
+      ]
+    },
+    {
+      "id": "mev-657-t4-s11",
+      "kazanim": "Fazla çalışma ücreti ödenmeden çalıştırılan memurun izin hesabını ve yıllık izinle birleştirme sınırını uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe millî eğitim müdürlüğünde e-Okul veri girişlerinin yetiştirilmesi için memur Selim Bey, fazla çalışma ücreti ödenmeksizin mesai saatleri dışında toplam 96 saat çalıştırılmıştır. 657 sayılı Devlet Memurları Kanunu'na göre Selim Bey'in bu çalışma karşılığında hak ettiği izin süresi ve yıllık izinle birleştirerek yılı içinde kullanabileceği azami kısım aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "On iki gün izin; en çok on günü yıllık izinle birleşir",
+        "B": "On iki gün izin; en çok altı günü yıllık izinle birleşir",
+        "C": "Sekiz gün izin; en çok sekiz günü yıllık izinle birleşir",
+        "D": "On altı gün izin; en çok on günü yıllık izinle birleşir",
+        "E": "On iki gün izin; on iki günün on bir günü birleşir"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'na göre fazla çalışma ücreti verilmeksizin yaptırılan fazla çalışmanın her sekiz saati için bir gün izin verilir; dolayısıyla 96 / 8 = 12 gün izin hakkı doğar. Bu suretle verilen iznin en çok on günlük kısmı yıllık izinle birleştirilerek yılı içinde kullandırılabilir. İznin tamamının veya sadece altı gününün birleştirilebileceğini öne süren seçenekler kanuni sınırı yanlış uygulamaktadır.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Fazla Çalışma İzni",
+        "Sekiz Saat Hesabı",
+        "Yıllık İzin Birleştirme"
+      ]
+    },
+    {
+      "id": "mev-657-t4-s12",
+      "kazanim": "Hamile ve engelli memurların gece nöbeti ve vardiyasından muafiyet taleplerini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Günün 24 saatinde devamlılık gösteren bir yatılı bölge ortaokulunda pansiyon nöbeti planlayan okul müdürü, hamileliğinin 20. haftasında bulunan ve gece nöbeti tutamayacağını tabip raporuyla belgeleyen öğretmen Ayla Hanım ile engelli raporu bulunan memur Kemal Bey'in gece vardiyasından muafiyet taleplerini değerlendirmektedir. 657 sayılı Devlet Memurları Kanunu'na göre okul müdürünün izlemesi gereken yasal yol aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yirmi dördüncü hafta dolmadığı için Ayla Hanım'a nöbet vermesi",
+        "B": "Kemal Bey'in rızasını aramadan haftada bir gece nöbeti yazması",
+        "C": "İkisine de doğum veya rapor süresince gündüz nöbeti yasağı koyması",
+        "D": "İki personelin de isteği dışında gece nöbeti görevini vermemesi",
+        "E": "Sadece Kemal Bey'i muaf tutup Ayla Hanım'ın talebini reddetmesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "657 sayılı Kanun'a göre kadın memurlara tabip raporunda belirtilmesi hâlinde hamileliğin yirmi dördüncü haftasından önce de gece nöbeti ve gece vardiyası görevi verilemez; engelli memurlara ise isteği dışında gece nöbeti ve gece vardiyası görevi yüklenemez. Dolayısıyla Ayla Hanım'ın tabip raporu bulunduğundan ve Kemal Bey de istemediğinden ikisine de gece nöbeti verilemez. Yirmi dördüncü hafta şartının raporlu durumları kapsamadığını gözden kaçıran çeldirici mevzuata aykırıdır.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Gece Nöbeti Muafiyeti",
+        "Tabip Raporu",
+        "Engelli Memur Hakları"
+      ]
+    },
+    {
+      "id": "mev-657-t4-s13",
+      "kazanim": "Uzun süreli hastalık izni sonunda iyileşmeyen memurun uzatma, emeklilik ve yeniden atanma sürecini çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Verem hastalığı nedeniyle 657 sayılı Devlet Memurları Kanunu kapsamında on sekiz ay hastalık izni kullanan bir memurun, bu sürenin sonunda iyileşemediği resmî sağlık kurulu raporuyla tespit edilmiştir. Mevzuat uyarınca bu memur hakkında uygulanacak aşamalı yasal işlem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İzni altı ay uzatılıp sonunda çekilmiş sayılmasına hükmedilir",
+        "B": "Doğrudan memurluktan çıkarılarak yeniden atanma hakkı kapatılır",
+        "C": "İzni iki katı olan otuz altı ay uzatılarak ücretsiz izne ayrılır",
+        "D": "On iki ay ek izin verilerek sonunda kademe durdurma uygulanır",
+        "E": "İzni bir kat uzar; iyileşemezse emeklilik uygulanır"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'na göre kanser, verem ve akıl hastalığı gibi uzun süreli tedavi gerektiren hastalıklarda on sekiz aya kadar verilen iznin sonunda hastalığın devamı resmî sağlık kurulu raporuyla tespit edilirse izin aynı süre kadar (bir kat) uzatılır. Bu uzatma süresinin sonunda da iyileşemeyen memur hakkında emeklilik hükümleri uygulanır; gerekli sağlık şartlarını yeniden kazanıp emeklilik hakkını elde etmemiş olanlar ise dönüşlerinde öncelikle atanır. İzni altı ay uzatıp çekilmiş sayma işlemi kanunda yer almamaktadır.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Hastalık İzni Uzatılması",
+        "Resmî Sağlık Kurulu",
+        "Emeklilik Hükümleri"
+      ]
+    },
+    {
+      "id": "mev-657-t4-s14",
+      "kazanim": "İlçe idare şube başkanları hakkında kaymakamın görevden uzaklaştırma yetkisinde vali muvafakati şartını uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede yürütülen acil idari inceleme sırasında ilçe kaymakamı, ilçe idare şube başkanı konumundaki bir yöneticinin görevden uzaklaştırılmasını gerekli görmüştür. 657 sayılı Devlet Memurları Kanunu'na göre kaymakamın bu işlemi hukuken geçerli biçimde tesis edebilmesi için uyması gereken koşul ve bildirim yükümlülüğü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Doğrudan karar alıp yalnızca disiplin kuruluna bilgi sunması",
+        "B": "Valinin muvafakatini alıp tedbiri kuruma derhal bildirmesi",
+        "C": "Atamaya yetkili bakanlık müfettişinden yazılı izin alması",
+        "D": "Bakanlığın onayını bekleyip işlemi on iş günü içinde duyurması",
+        "E": "Yüksek Disiplin Kurulu kararıyla işlemi derhal yürürlüğe koyması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'na göre ilçelerde kaymakamlar görevden uzaklaştırmaya yetkilidir ancak ilçe idare şube başkanları hakkında valinin muvafakati şarttır. Ayrıca valiler ve kaymakamlar tarafından alınan görevden uzaklaştırma tedbiri memurun kurumuna derhal bildirilir. Bakanlık müfettişinden izin alınması veya doğrudan Yüksek Disiplin Kurulu kararı aranması yönündeki ifadeler yasal yetki şemasıyla örtüşmez.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Görevden Uzaklaştırma",
+        "Vali Muvafakati",
+        "İlçe İdare Şube Başkanı"
+      ]
+    },
+    {
+      "id": "mev-657-t4-s15",
+      "kazanim": "Yüksek Disiplin Kurulunun çıkarma teklifini reddetmesi hâlinde atamaya yetkili amirin 15 günlük yetkisini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü hakkında yürütülen soruşturma sonunda düzenlenen dosya, Devlet memurluğundan çıkarma cezası talebiyle Bakanlık Yüksek Disiplin Kuruluna gönderilmiştir. Kurul, dosyayı inceleyerek teklif edilen cezayı reddetmiştir. 657 sayılı Devlet Memurları Kanunu'na göre bu aşamadan sonra izlenecek yasal süreç aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kurul kendisi doğrudan kademe durdurma cezasına hükmeder",
+        "B": "Dosya savunma alınmaksızın disiplin amirine iade edilerek kapanır",
+        "C": "Atamaya yetkili amir on beş gün içinde başka ceza verebilir",
+        "D": "Atamaya yetkili amir otuz gün içinde aynı teklifi yineler",
+        "E": "Müdürün özlük dosyasından soruşturma kayıtları derhal silinir"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'na göre disiplin kurulu ve yüksek disiplin kurulunun ayrı bir ceza tayinine yetkisi yoktur; teklif edilen cezayı kabul veya reddederler. Reddedilmesi hâlinde atamaya yetkili amirler on beş gün içinde başka bir disiplin cezası vermekte serbesttirler. Kurulun kendiliğinden kademe ilerlemesinin durdurulması cezası vermesi yetki aşımı oluşturur.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Yüksek Disiplin Kurulu",
+        "Ayrı Ceza Tayini Yasağı",
+        "On Beş Günlük Süre"
+      ]
+    }
+  ]
+}

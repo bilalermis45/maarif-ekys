@@ -1,0 +1,340 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-anayasa",
+  "modul_adi": "T.C. Anayasası",
+  "test_no": 21,
+  "test_adi": "Yasama — Seri 1 (TBMM, Milletvekilliği, Kanun Yapımı ve Denetim)",
+  "sorular": [
+    {
+      "id": "mev-yasama-t1-s01",
+      "kazanim": "Yasama yılı, yasama dönemi, birleşim ve oturum kavramlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası ve TBMM çalışma düzenine göre, iki genel seçim arasında geçen beş yıllık süreyi ifade eden kavram aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yasama dönemi",
+        "B": "Yasama yılı",
+        "C": "Genel Kurul birleşimi",
+        "D": "Meclis oturumu",
+        "E": "Meclis ara vermesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Yasama dönemi, iki TBMM genel seçimi arasında geçen beş yıllık süreyi ifade eder. En güçlü çeldirici olan yasama yılı ise bu dönemin içindeki 1 Ekim-30 Eylül tarihleri arasındaki yıllık çalışma dilimidir.",
+      "ilgili_kavramlar": [
+        "Yasama Dönemi",
+        "Yasama Yılı",
+        "Birleşim",
+        "Oturum"
+      ]
+    },
+    {
+      "id": "mev-yasama-t1-s02",
+      "kazanim": "Yasama yetkisinin temel niteliklerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre Türk milleti adına TBMM tarafından kullanılan yasama yetkisinin nitelikleri arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Konu yönünden genel ve kapsayıcı bir yetki olması",
+        "B": "Kural koymada doğrudan asil bir yetki oluşturması",
+        "C": "Zaman bakımından sürekli olarak kullanılabilmesi",
+        "D": "Gerektiğinde yürütme organına devredilebilmesi",
+        "E": "Anayasa sınırları içinde ilk elden düzenleme yapması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'nın 7. maddesine göre yasama yetkisi Türk milleti adına Türkiye Büyük Millet Meclisinindir ve bu yetki kesinlikle devredilemez. Genellik, asillik (ilk eldenlik) ve süreklilik yasama yetkisinin temel özelliklerindendir; yürütmeye devredilebilmesi ise kuvvetler ayrılığı ilkesine aykırıdır.",
+      "ilgili_kavramlar": [
+        "Yasama Yetkisi",
+        "Devredilemezlik",
+        "Genellik",
+        "Asillik"
+      ]
+    },
+    {
+      "id": "mev-yasama-t1-s03",
+      "kazanim": "TBMM'nin yürütme üzerindeki bilgi edinme ve denetim araçlarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "2017 Anayasa değişikliği sonrasında TBMM'nin yürürlükte kalan bilgi edinme ve denetim yolları arasında aşağıdakilerden hangisi **bulunmaz**?",
+      "siklar": {
+        "A": "Cumhurbaşkanı yardımcılarına yöneltilen yazılı soru",
+        "B": "Bakanların görevden düşürülmesini sağlayan gensoru",
+        "C": "Toplumu ilgilendiren konularda yapılan genel görüşme",
+        "D": "Belirli bir konuda bilgi edinmeye dönük meclis araştırması",
+        "E": "Cezai sorumluluk için başlatılan meclis soruşturması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "2017 Anayasa değişikliği ile parlamenter sisteme özgü bir denetim aracı olan gensoru tamamen kaldırılmıştır. Yazılı soru, genel görüşme, meclis araştırması ve meclis soruşturması ise TBMM'nin yürürlükteki bilgi edinme ve denetim yollarıdır.",
+      "ilgili_kavramlar": [
+        "Gensoru",
+        "Yazılı Soru",
+        "Genel Görüşme",
+        "Meclis Araştırması",
+        "Meclis Soruşturması"
+      ]
+    },
+    {
+      "id": "mev-yasama-t1-s04",
+      "kazanim": "Anayasal yargı denetimine tabi olan parlamento kararlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Kural olarak Anayasa Mahkemesi denetimine tabi olmayan parlamento kararlarından hangisi bu kuralın istisnaları arasında yer alır?",
+      "siklar": {
+        "A": "TBMM Genel Kurulunun yıllık tatile girme kararı alması",
+        "B": "Türk Silahlı Kuvvetlerinin yurt dışına gönderilmesi kararı",
+        "C": "TBMM ve Cumhurbaşkanı seçimlerinin yenilenmesi kararı",
+        "D": "Yeni yasama dönemi için Meclis Başkanının seçilmesi",
+        "E": "Bir milletvekilinin yasama dokunulmazlığının kaldırılması"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Parlamento kararları kural olarak anayasal denetime tabi değildir; yalnızca TBMM İçtüzüğü, yasama dokunulmazlığının kaldırılması ve milletvekilliğinin düşürülmesi kararları Anayasa Mahkemesince denetlenebilir. Seçimlerin yenilenmesi ve savaş ilanı gibi kararlar önemli sonuçlar doğursa da bu üç istisna kapsamında yer almaz.",
+      "ilgili_kavramlar": [
+        "Parlamento Kararları",
+        "Yasama Dokunulmazlığı",
+        "TBMM İçtüzüğü",
+        "Anayasa Mahkemesi"
+      ]
+    },
+    {
+      "id": "mev-yasama-t1-s05",
+      "kazanim": "Ara seçim yapılmasının şartlarını ve sürelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'na göre ara seçimlerle ilgili olarak,\nI. Boşalan üyelik sayısı üye tamsayısının %5'ini bulursa üç ay içinde ara seçim yapılmasına karar verilir.\nII. Genel seçimlere bir yıl kala ara seçim yapılamaz kuralı hiçbir koşulda esnetilemez.\nIII. Bir ilin veya seçim çevresinin TBMM'de hiç üyesi kalmazsa doksan günü izleyen ilk pazar günü ara seçim yapılır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Boşalan üyelikler %5'i bulduğunda üç ay içinde ara seçim kararı verilmesi zorunludur ve bir ilde ya da seçim çevresinde hiç milletvekili kalmadığında doksan günü izleyen ilk pazar günü seçim yapılır. II. öncül yanlıştır çünkü bir ilin veya seçim çevresinin TBMM'de üyesinin kalmaması halinde genel seçime bir yıl kala da ara seçim yapılması zorunludur.",
+      "ilgili_kavramlar": [
+        "Ara Seçim",
+        "TBMM Üye Sayısı",
+        "90 Gün Kuralı",
+        "Genel Seçim"
+      ]
+    },
+    {
+      "id": "mev-yasama-t1-s06",
+      "kazanim": "Yasama sorumsuzluğu ile yasama dokunulmazlığı arasındaki farkları değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Milletvekillerine tanınan yasama sorumsuzluğu ile yasama dokunulmazlığı karşılaştırıldığında,\nI. Yasama sorumsuzluğu mutlak ve sürekli olup milletvekilliği sona erdikten sonra da devam eder.\nII. Yasama dokunulmazlığı TBMM Genel Kurulu kararıyla kaldırılabilirken yasama sorumsuzluğu kaldırılamaz.\nIII. Yasama dokunulmazlığı yalnızca Meclis kürsüsünde ifade edilen oy ve sözleri koruma altına alır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Yasama sorumsuzluğu mutlak niteliktedir, Meclis tarafından kaldırılamaz ve üyelik sona erse bile sürer; yasama dokunulmazlığı ise nispi ve geçici olup Meclis kararıyla kaldırılabilir. III. öncül yanlıştır çünkü Meclis çalışmalarındaki oy, söz ve düşünceleri koruyan güvence dokunulmazlık değil yasama sorumsuzluğudur.",
+      "ilgili_kavramlar": [
+        "Yasama Sorumsuzluğu",
+        "Yasama Dokunulmazlığı",
+        "Mutlak Koruma",
+        "Nispi Koruma"
+      ]
+    },
+    {
+      "id": "mev-yasama-t1-s07",
+      "kazanim": "Milletvekilliğini sona erdiren ve sona erdirmeyen halleri ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'na göre aşağıda belirtilen durumlardan,\nI. Milletvekilinin kendi siyasi partisinden istifa ederek bağımsız kalması,\nII. Milletvekilinin yasama dokunulmazlığının Genel Kurul kararıyla kaldırılması,\nIII. Milletvekilinin Cumhurbaşkanı yardımcısı veya bakan olarak atanması\nhalleri arasında hangileri milletvekilliğini sona **erdirmez**?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Partiden istifa etmek ve yasama dokunulmazlığının kaldırılması milletvekilliği sıfatını sona erdirmeyen haller arasındadır; TBMM Başkanı seçilmek de aynı kapsamdadır. III. öncüldeki bakan veya Cumhurbaşkanı yardımcısı olarak atanma durumu ise milletvekilliğini kendiliğinden sona erdirir.",
+      "ilgili_kavramlar": [
+        "Milletvekilliğinin Sona Ermesi",
+        "Partiden İstifa",
+        "Dokunulmazlığın Kaldırılması"
+      ]
+    },
+    {
+      "id": "mev-yasama-t1-s08",
+      "kazanim": "Siyasi parti gruplarının yetkilerini ve yapamayacakları işlemleri analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "En az 20 milletvekilinden oluşan siyasi parti gruplarının TBMM'deki işlemleriyle ilgili olarak,\nI. Genel görüşme ve meclis araştırması açılmasını talep edebilirler.\nII. Mecliste kapalı oturum yapılmasını isteyebilirler.\nIII. Yasama dokunulmazlığının kaldırılması konusunda grup kararı alabilirler.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Siyasi parti grupları genel görüşme, meclis araştırması ve kapalı oturum talebinde bulunabilirler. III. öncül yanlıştır çünkü siyasi parti grupları yasama dokunulmazlığı ile ilgili görüşme yapamaz ve grup kararı alamazlar.",
+      "ilgili_kavramlar": [
+        "Siyasi Parti Grubu",
+        "Kapalı Oturum",
+        "Genel Görüşme",
+        "Dokunulmazlık"
+      ]
+    },
+    {
+      "id": "mev-yasama-t1-s09",
+      "kazanim": "TBMM Başkanlık seçimi turlarını ve yeter sayılarını bilme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TBMM Başkanlık seçimine ilişkin olarak,\nI. Seçim gizli oylamayla ve en fazla dört turda sonuçlandırılır.\nII. İlk iki turda seçilebilmek için üye tamsayısının üçte ikisi olan 400 oy aranır.\nIII. Üçüncü turda üye tamsayısının salt çoğunluğu olan 301 oy sağlanamazsa dördüncü turda ilk üç turda en çok oy alan üç aday yarışır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "TBMM Başkanlığı seçimi gizli oyla dört turda yapılır ve ilk iki turda üye tamsayısının üçte ikisi (400 oy) aranır. III. öncül yanlıştır çünkü üçüncü turda 301 oy sağlanamazsa dördüncü tura üçüncü turda en çok oy alan üç değil yalnızca iki aday katılır ve en fazla oy alan seçilir.",
+      "ilgili_kavramlar": [
+        "TBMM Başkanı Seçimi",
+        "Gizli Oylama",
+        "Nitelikli Çoğunluk",
+        "Başkanlık Divanı"
+      ]
+    },
+    {
+      "id": "mev-yasama-t1-s10",
+      "kazanim": "Anayasa değişikliği sürecindeki teklif, görüşme ve halkoylaması kurallarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın değiştirilmesi sürecinde,\nI. Teklifin TBMM üye tamsayısının en az üçte biri (200 milletvekili) tarafından yazılı olarak verilmesi gerekir.\nII. Genel Kurulda iki kez görüşülür ve iki görüşme arasında en az kırk sekiz saatlik serinleme süresi bulunur.\nIII. 360 ile 399 arasında oy alan değişiklik teklifini Cumhurbaşkanı isterse doğrudan onaylayıp Resmî Gazete'de yayımlayabilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anayasa değişikliği teklifi en az 200 milletvekilinin yazılı önerisiyle verilir ve Genel Kurulda kırk sekiz saat arayla iki defa görüşülür. III. öncül yanlıştır çünkü 360-399 oy aralığında kabul edilen teklifleri Cumhurbaşkanı doğrudan onaylayamaz; ya TBMM'ye geri gönderir ya da zorunlu olarak halkoyuna sunar.",
+      "ilgili_kavramlar": [
+        "Anayasa Değişikliği",
+        "Halkoylaması",
+        "200 Milletvekili",
+        "360 Çoğunluk"
+      ]
+    },
+    {
+      "id": "mev-yasama-t1-s11",
+      "kazanim": "TBMM'nin toplantı ve karar yeter sayısını uygulamalı olayda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "TBMM Genel Kurulu bir eğitim kanunu teklifini görüşmek üzere toplanmış ve oylama sırasında salonda 240 milletvekilinin hazır bulunduğu tespit edilmiştir. Yapılan oylamada 125 milletvekili kabul, 115 milletvekili ret oyu kullanmıştır. Bu oylamanın hukuki sonucu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kabul sayısı 200'ün altında olduğundan toplantı geçersizdir",
+        "B": "Kabul oyu 151'den az olduğundan kanun teklifi reddedilmiştir",
+        "C": "Toplantıya katılanların salt çoğunluğu aşıldığından kabuldür",
+        "D": "Salt çoğunluk sağlanamadığından oylama bir ay ertelenmiştir",
+        "E": "Karar yeter sayısı için en az 301 kabul oyu aranmaktadır"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'ya göre TBMM'de toplantı yeter sayısı 200'dür (1/3), karar yeter sayısı ise toplantıya katılanların salt çoğunluğu olmakla birlikte üye tamsayısının dörtte birinin bir fazlasından (151) az olamaz. Oylamada 125 kabul oyu, 240'ın salt çoğunluğu olsa dahi alt sınır olan 151'in altında kaldığından teklif reddedilmiştir.",
+      "ilgili_kavramlar": [
+        "Toplantı Yeter Sayısı",
+        "Karar Yeter Sayısı",
+        "151 Alt Sınırı",
+        "Kanun Yapımı"
+      ]
+    },
+    {
+      "id": "mev-yasama-t1-s12",
+      "kazanim": "Cumhurbaşkanının kanunları geri gönderme ve TBMM'nin aynen kabul yetkisini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "TBMM Genel Kurulunda kabul edilen bir mesleki eğitim kanunu, Cumhurbaşkanı tarafından yeniden görüşülmek üzere Meclise geri gönderilmiştir. TBMM söz konusu kanunu metinde hiçbir değişiklik yapmaksızın tekrar oylayıp kabul etmek isterse, 1982 Anayasası'na göre sağlaması gereken asgari oy sayısı kaçtır?",
+      "siklar": {
+        "A": "Toplantıya katılanların salt çoğunluğu (en az 151 oy)",
+        "B": "TBMM üye tamsayısının üçte biri olan 200 oydur",
+        "C": "TBMM üye tamsayısının üçte ikisi olan 400 oydur",
+        "D": "TBMM üye tamsayısının beşte üçü olan 360 oydur",
+        "E": "TBMM üye tamsayısının salt çoğunluğu olan 301 oy"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Cumhurbaşkanı tarafından bir daha görüşülmek üzere TBMM'ye geri gönderilen bir kanunun aynen kabul edilebilmesi için üye tamsayısının salt çoğunluğu yani en az 301 oy gerekir. Normal kanun kabulündeki 151 alt sınırı burada yetersizdir; 301 oyla aynen kabul edilen kanunu Cumhurbaşkanı 15 gün içinde yayımlamak zorundadır.",
+      "ilgili_kavramlar": [
+        "Geri Gönderme",
+        "Aynen Kabul",
+        "301 Salt Çoğunluk",
+        "Kanunların Yayımlanması"
+      ]
+    },
+    {
+      "id": "mev-yasama-t1-s13",
+      "kazanim": "TBMM'nin olağanüstü toplantıya çağrılma usulünü senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "TBMM'nin yıllık üç aylık tatil döneminde bulunduğu bir sırada, ülke genelindeki okulları etkileyen ağır bir doğal afet sonrası Meclisin acilen olağanüstü toplanması gündeme gelmiştir. 1982 T.C. Anayasası'na göre aşağıdakilerden hangisi bu olağanüstü toplantı çağrısını usulüne uygun şekilde gerçekleştirebilir?",
+      "siklar": {
+        "A": "120 milletvekilinin istemi üzerine TBMM Başkanının çağırması",
+        "B": "En az 20 milletvekilinin doğrudan Genel Kurulu toplaması",
+        "C": "İçişleri Bakanının talebi üzerine TBMM Başkanının çağırması",
+        "D": "Bir siyasi parti grubunun kararıyla doğrudan toplantı yapılması",
+        "E": "151 milletvekilinin ortak bildirisiyle Başkanlığa gidilmemesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "TBMM tatil veya ara verme sırasında Cumhurbaşkanı ya da TBMM Başkanı tarafından doğrudan, üye tamsayısının beşte biri (120 milletvekili) istemi üzerine ise TBMM Başkanı tarafından dolaylı olarak olağanüstü toplantıya çağrılır. Siyasi parti gruplarının veya 20 milletvekilinin tek başına doğrudan Meclisi toplantıya çağırma yetkisi yoktur.",
+      "ilgili_kavramlar": [
+        "Olağanüstü Toplantı",
+        "120 Milletvekili",
+        "TBMM Başkanı",
+        "Tatil Dönemi"
+      ]
+    },
+    {
+      "id": "mev-yasama-t1-s14",
+      "kazanim": "Yazılı soru önergesi ile TBMM bilgi edinme sürecini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir milletvekili, kendi seçim bölgesindeki okul binalarının depreme dayanıklılık test sonuçlarına ilişkin olarak Millî Eğitim Bakanına TBMM Başkanlığı aracılığıyla yazılı soru önergesi vermiştir. 1982 Anayasası'na göre Bakanın bu yazılı soruya en geç kaç gün içinde yanıt vermesi gerekir?",
+      "siklar": {
+        "A": "Önergeyi takip eden ilk hafta sonuna kadar yedi gün içinde",
+        "B": "Önergenin tesliminden itibaren en geç otuz gün içinde",
+        "C": "Bakanlık birimlerinin raporu sonrası altmış gün içinde",
+        "D": "Önergenin ulaşmasından itibaren en geç on beş gün içinde",
+        "E": "Birleşimin tamamlanmasından sonra kırk beş gün içinde"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'nın 98. maddesine göre yazılı soru, milletvekillerinin Cumhurbaşkanı yardımcıları ve bakanlara yazılı olarak cevaplandırılmak üzere en geç on beş gün içinde yanıtlanması gereken sorular yöneltmesidir. Otuz veya altmış günlük süreler dilekçe ve bilgi edinme gibi farklı idari süreçlere ait olup yazılı soru için geçerli değildir.",
+      "ilgili_kavramlar": [
+        "Yazılı Soru",
+        "15 Gün Süre",
+        "TBMM Denetimi",
+        "Bakan Sorumluluğu"
+      ]
+    },
+    {
+      "id": "mev-yasama-t1-s15",
+      "kazanim": "Genel ve özel af ilanı yetkisi ile kapsam dışı suçları uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "TBMM'de bir grup milletvekili, orman yakma suçundan hüküm giyenler de dahil olmak üzere çeşitli ceza mahkûmiyetlerini kapsayan bir genel af kanun teklifi hazırlamıştır. Anayasa hükümlerine göre TBMM'nin genel ve özel af ilanı yetkisiyle ilgili olarak aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Genel af teklifi basit çoğunluk olan 151 oyla kabul edilebilir",
+        "B": "Orman suçları Cumhurbaşkanı kararıyla af kapsamına alınabilir",
+        "C": "Genel af için 360 oy gerekir ve orman suçları affedilemez",
+        "D": "Özel af kararı TBMM Başkanı tarafından tek başına onaylanır",
+        "E": "Genel af yetkisi münhasıran Anayasa Mahkemesine devredilmiştir"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1982 T.C. Anayasası'na göre TBMM üye tamsayısının beşte üçü (360 milletvekili) kararıyla genel ve özel af ilan edebilir; ancak orman suçları af kapsamı dışındadır ve hiçbir şekilde affedilemez. Basit çoğunluk olan 151 oyla af ilanı kabul edilemez çünkü Anayasa nitelikli çoğunluk (3/5) şartı aramaktadır.",
+      "ilgili_kavramlar": [
+        "Genel ve Özel Af",
+        "3/5 Çoğunluk",
+        "Orman Suçları",
+        "TBMM Görevleri"
+      ]
+    }
+  ]
+}

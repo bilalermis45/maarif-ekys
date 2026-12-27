@@ -1,0 +1,325 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-yeterlilik",
+  "modul_adi": "Eğitim Yöneticilerinin Yeterlilik Alanları",
+  "test_no": 15,
+  "test_adi": "Yönetici Yeterlilikleri — Seri 3 (Dönüşümcü/Vizyoner Liderlik, Etik Karar ve Çeşitlilik)",
+  "sorular": [
+    {
+      "id": "eb-t15-s01",
+      "kazanim": "Vizyoner liderlik yaklaşımının temel özelliğini tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Paylaşılan bir gelecek hayali oluşturarak çalışanlara ulaşılabilir hedefler koyan ve onların potansiyelini kurum amaçlarını gerçekleştirmek üzere harekete geçiren liderlik yaklaşımı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Otokratik ve buyurgan liderlik",
+        "B": "Kural ve ödül odaklı işlemci liderlik",
+        "C": "Gelecek yönelimli vizyoner liderlik",
+        "D": "Görev dağıtan klasik yöneticilik",
+        "E": "Tam serbestlikçi liderlik tarzı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Vizyoner liderlik, paylaşılan bir gelecek hayali geliştirerek ulaşılabilir hedefler belirlemeyi ve çalışanların gücünü kurumsal amaçlar doğrultusunda harekete geçirmeyi temel alır. En güçlü çeldirici olan işlemci (kural odaklı) liderlik ise gelecek tasarımından ziyade mevcut işleyişi sürdürme ve ödül-ceza dengesine dayanır.",
+      "ilgili_kavramlar": [
+        "Vizyoner Liderlik",
+        "Paylaşılan Vizyon",
+        "Ulaşılabilir Hedefler"
+      ]
+    },
+    {
+      "id": "eb-t15-s02",
+      "kazanim": "Dönüşümcü liderliğin temel odağını kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Eğitim kurumunda var olan statik yapıyı sorgulayıp değişim, gelişim, girişimcilik ve yeniliği ön plana çıkararak çalışanların düşüncelerini ve tutumlarını dönüştürmeyi amaçlayan liderlik yaklaşımı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Dönüşümcü (transformasyonel) liderlik",
+        "B": "Statüye dayalı geleneksel yöneticilik",
+        "C": "Yasal yetki merkezli bürokratik liderlik",
+        "D": "Denetim ve uyum odaklı koruyucu yönetim",
+        "E": "Süreç izleyici pasif moderatörlük"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Dönüşümcü (transformasyonel) liderlik; değişim, gelişim, girişimcilik ve yeniliği merkeze alarak okulun amaçlarını ve çalışanların tutumlarını ileriye taşımayı hedefler. En güçlü çeldirici olan koruyucu yönetim ise yenileşme yerine mevcut okul kültürünü ve kurulu düzeni olduğu gibi muhafaza etmeye odaklanır.",
+      "ilgili_kavramlar": [
+        "Dönüşümcü Liderlik",
+        "Yenilikçilik",
+        "Kurumsal Değişim"
+      ]
+    },
+    {
+      "id": "eb-t15-s03",
+      "kazanim": "Etik kamu yönetimi anlayışının temel ilkesini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Kamu görevlilerinin görevlerini yerine getirirken tarafsızlık, nesnellik ve dürüstlük çerçevesinde bulundukları makamı kişisel, özel, maddi veya partizan bir kazanç için kullanmaktan kaçındıkları yönetim anlayışı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Klasik verimlilik odaklı yönetim",
+        "B": "Siyasal himayeci yönetim tarzı",
+        "C": "Hiyerarşik yetki devri yönetimi",
+        "D": "Rekabetçi piyasa yönelimli yönetim",
+        "E": "Etik kamu yönetimi anlayışı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kamu hizmeti etiğine dayanan etik kamu yönetimi, yöneticinin makamını kişisel, özel, maddi ya da partizan çıkar için kullanmaktan kaçınmasını ve nesnellik ilkesini esas almasını ifade eder. En güçlü çeldirici olan siyasal himayeci yönetim tarzı ise tarafsızlığın aksine kayırmacılık ve partizanlık riskini barındırdığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Etik Kamu Yönetimi",
+        "Tarafsızlık",
+        "Kamu Hizmeti Etiği"
+      ]
+    },
+    {
+      "id": "eb-t15-s04",
+      "kazanim": "Mesleki etik ilkelerinin temel başlıklarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Aşağıdakilerden hangisi beş temel mesleki etik ilkesi arasında yer **almaz**?",
+      "siklar": {
+        "A": "Mesleki sorumlulukta doğruluk ilkesi",
+        "B": "Bireysel kâr odaklı rekabetçilik ilkesi",
+        "C": "Kural ve düzenlemelerde yasallık ilkesi",
+        "D": "Görev performansında yeterlik ve güvenirlik",
+        "E": "Kurumsal ideallerde mesleğe bağlılık ilkesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Beş temel mesleki etik ilkesi doğruluk, yasallık, yeterlik, güvenirlik ve mesleğe bağlılık ilkelerinden oluşur. Bireysel kâr odaklı rekabetçilik bu beş temel ilke arasında yer almaz; aksine meslek etiği kişisel arzuları sınırlayarak hizmet ideallerini korumayı amaçlar.",
+      "ilgili_kavramlar": [
+        "Mesleki Etik İlkeleri",
+        "Doğruluk",
+        "Yasallık"
+      ]
+    },
+    {
+      "id": "eb-t15-s05",
+      "kazanim": "Dönüşümcü liderliğe ait olmayan tutum ve ilkeleri ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul yönetiminde sergilenen bazı liderlik özellikleri şunlardır:\nI. İlkelere dayalı ilişkiler sürdürmeyi ve katı prosedürleri korumayı önceleme\nII. Var olan okul kültürünün değiştirilmeden korunmasını temel amaç edinme\nIII. Değişim, gelişim, girişimcilik ve yenilikçi tutumları ön plana çıkarma\n\nBu ifadelerden hangileri dönüşümcü liderlik kapsamında **değerlendirilemez**?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Dönüşümcü liderlikte değişim, gelişim, girişimcilik ve yenilik ön plandadır; bu nedenle üçüncü öncül doğrudan dönüşümcü liderliği yansıtır. İlk iki öncül ise statik yapıyı ve mevcut kültürü muhafaza etmeyi vurguladığı için dönüşümcü liderlik kapsamında değerlendirilemez.",
+      "ilgili_kavramlar": [
+        "Dönüşümcü Liderlik",
+        "Değişim Yönetimi",
+        "Okul Kültürü"
+      ]
+    },
+    {
+      "id": "eb-t15-s06",
+      "kazanim": "Sürdürülebilir okul geliştirmenin ön şartlarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Kaliteli eğitim için okul kapasitesini artırmayı hedefleyen sürdürülebilir okul geliştirme çalışmalarının ön şartlarıyla ilgili;\nI. Okul çalışanlarının mesleki gelişiminin sürekli desteklenmesi gerekir.\nII. Okul çaplı politika ve kararlara tüm okul toplumunun dâhil edilmesi önemlidir.\nIII. İnceleme ve geri bildirim süreçlerinin yalnızca üst yönetimle sınırlandırılması beklenir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Sürdürülebilir okul gelişiminde çalışanların sürekli mesleki gelişimi, tüm okul toplumunun kararlara katılımı, dönüşümcü liderlik ve etkili eşgüdüm temel ön şartlardır. Üçüncü öncül yanlıştır çünkü okul geliştirmede inceleme ve geri bildirimlerden en yüksek düzeyde ve katılımcı biçimde yararlanılması gerekir.",
+      "ilgili_kavramlar": [
+        "Okul Geliştirme",
+        "Mesleki Gelişim",
+        "Katılımcı Karar"
+      ]
+    },
+    {
+      "id": "eb-t15-s07",
+      "kazanim": "Sosyal adalet liderliği ve çeşitliliğin kapsayıcı eğitimdeki yerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul yönetiminde sosyal adalet liderliği ve çeşitlilik anlayışıyla ilgili;\nI. Fırsat eşitliği, haklar ve çeşitlilik kavramlarını içeren toplumsal süreçlere odaklanır.\nII. Azınlık, kadın ve ekonomik açıdan dezavantajlı öğrencilerin başarısını artırmayı hedefler.\nIII. Eğitim süreçlerinde kültürel ve iletişimsel eşitliği dışlayarak tek tip uygulamayı dayatır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Sosyal adalet liderliği; fırsat eşitliği, haklar ve çeşitliliği gözeterek dezavantajlı grupların başarısını artırmaya odaklanır ve kapsayıcı eğitimle bütünleşir. Üçüncü öncül ise paylaşımcı, iletişimsel ve kültürel eşitlik ilkeleriyle çeliştiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Sosyal Adalet Liderliği",
+        "Çeşitlilik",
+        "Kapsayıcı Eğitim"
+      ]
+    },
+    {
+      "id": "eb-t15-s08",
+      "kazanim": "Katz'ın teknik yeterlik alanındaki yönetici sorumluluk kategorilerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul yöneticisinin Katz tarafından tanımlanan teknik yeterlik sorumlulukları arasında;\nI. Okul maliyesinin kuram ve ilkelerinde uzmanlaşması\nII. Bütçeleme, muhasebe, satın alma ve maaş bordrosu gibi iç maliye işleri\nIII. Okul binalarının planlanması, bakımı ve hizmete hazır tutulması\n\nunsurlarından hangileri yer alır?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Teknik yeterlik alanında yönetici sorumluluğu dört kategoride toplanır: okul maliyesi kuram ve ilkelerinde uzmanlık, iç maliye ve işletme yönetimi, okul binalarının bakımı ve binaların planlanması. Üç öncülün tamamı bu teknik yeterlik kategorilerini doğrudan yansıttığı için doğru yanıt tüm öncülleri kapsar.",
+      "ilgili_kavramlar": [
+        "Teknik Yeterlik",
+        "Okul Maliyesi",
+        "İşletme Yönetimi"
+      ]
+    },
+    {
+      "id": "eb-t15-s09",
+      "kazanim": "Öğretmenlik meslek etiği ilkelerinin uygulama yansımalarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Öğretmenlik meslek etiği ilkeleri kapsamında;\nI. Güvenli ve sağlıklı eğitim ortamının hazırlanması\nII. Görev ve yetkilerden kişisel menfaat sağlanmaması\nIII. Eğitim kaynaklarının etkili ve verimli kullanılması\n\nhususlardan hangileri doğrudan bu ilkeler arasında bulunur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Öğretmenlik meslek etiği ilkeleri arasında profesyonellik, hizmette sorumluluk, adalet, eşitlik, güvenli ve sağlıklı ortam hazırlanması, dürüstlük, menfaat sağlamama, tarafsızlık, sürekli gelişme, saygı ve kaynakların etkili kullanımı yer alır. Bu nedenle üç öncülün tamamı öğretmenlik meslek etiği ilkeleri arasındadır.",
+      "ilgili_kavramlar": [
+        "Öğretmenlik Meslek Etiği",
+        "Menfaat Sağlamama",
+        "Kaynak Kullanımı"
+      ]
+    },
+    {
+      "id": "eb-t15-s10",
+      "kazanim": "Etik liderlikte kurumsal başarıyı destekleyen temel ilkeleri belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Etik liderlik sergileyen başarılı bir okul yöneticisiyle ilgili;\nI. Kurumsal başarı için kimlik, katılım, hakkaniyet ve yetkinlik ilkelerini temel alır.\nII. Çalışanlarının sorunlarına duyarlı davranır ve farklı görüşlerin ifade edilmesine olanak tanır.\nIII. Yüksek performansı ve dürüstlüğü ödüllendirmeyip yalnızca kıdem süresine göre değerlendirme yapar.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Etik liderler doğruluk, hakkaniyet, kimlik, katılım ve yetkinlik ilkelerini yaşama geçirir; farklı görüşlerin açıklanmasına fırsat tanır. Üçüncü öncül ise yanlıştır çünkü etik lider çalışkanlığa, dürüstlüğe ve yüksek performansa değer vererek bu değerleri ödüllendirecek biçimde kurumu düzenler.",
+      "ilgili_kavramlar": [
+        "Etik Liderlik",
+        "Hakkaniyet",
+        "Yetkinlik"
+      ]
+    },
+    {
+      "id": "eb-t15-s11",
+      "kazanim": "Okul müdürünün vizyoner liderlik davranışlarını senaryoda teşhis etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, öğretmenlerle düzenlediği çalıştayda beş yıl sonra okulun nasıl bir öğrenme topluluğuna dönüşeceğine ilişkin ortak bir gelecek hayali oluşturur. Ardından her zümre için ölçülebilir, ulaşılabilir ara hedefler belirleyip tüm çalışanların enerjisini bu hedeflere yönlendirir.\n\nOkul müdürünün sergilediği bu tutum aşağıdaki liderlik yaklaşımlarından hangisine daha uygundur?",
+      "siklar": {
+        "A": "Kural odaklı bürokratik yöneticilik",
+        "B": "Gelecek yönelimli vizyoner liderlik",
+        "C": "Kriz anına dayalı tepkisel liderlik",
+        "D": "Geleneksel hiyerarşik denetim liderliği",
+        "E": "Sınırları belirsiz serbestlikçi liderlik"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Paylaşılan bir gelecek hayali oluşturmak, çalışanlara ulaşılabilir hedefler koymak ve onların gücünü okul amaçları yönünde harekete geçirmek vizyoner liderliğin ayırt edici davranışlarıdır. En güçlü çeldirici olan tepkisel liderlik ise geleceği tasarlamak yerine yalnızca ortaya çıkan sorunlara anlık yanıt vermeye odaklanır.",
+      "ilgili_kavramlar": [
+        "Vizyoner Liderlik",
+        "Gelecek Tasarımı",
+        "Ortak Hedef"
+      ]
+    },
+    {
+      "id": "eb-t15-s12",
+      "kazanim": "Dönüşümcü liderlik uygulamalarını değişime dirençli okul senaryosunda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yıllardır aynı öğretim alışkanlıklarıyla ilerleyen bir lisede göreve başlayan yeni müdür, mevcut alışkanlıkları sorgulamaya açar. Yenilikçi projeler geliştiren öğretmenleri destekleyerek girişimciliği teşvik eder ve kurum çalışanlarının değişime yönelik tutumlarını dönüştürmeye odaklanır.\n\nBu okul müdürünün yaklaşımı aşağıdaki liderlik türlerinden hangisidir?",
+      "siklar": {
+        "A": "Kültürü koruyucu muhafazakâr yönetim",
+        "B": "Salt prosedür izleyici bürokratik liderlik",
+        "C": "Merkeziyetçi otoriter talimat liderliği",
+        "D": "Yenilik ve değişim odaklı dönüşümcü liderlik",
+        "E": "Disiplin ve denetim merkezli işlemci liderlik"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Dönüşümcü liderlik; değişim, gelişim, girişimcilik ve yeniliği ön plana çıkararak kurum amaçlarını ve çalışanların düşünceleri ile tutumlarını dönüştürmeyi amaçlar. En güçlü çeldirici olan işlemci liderlik ise yenilikçi dönüşüm yerine var olan kuralların ve rutin işleyişin ödül-ceza dengesiyle sürdürülmesini önceler.",
+      "ilgili_kavramlar": [
+        "Dönüşümcü Liderlik",
+        "Girişimcilik",
+        "Tutum Değişimi"
+      ]
+    },
+    {
+      "id": "eb-t15-s13",
+      "kazanim": "Sosyal adalet ve çeşitlilik liderliğini kapsayıcı okul senaryosunda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Farklı sosyoekonomik çevrelerden gelen ve özel gereksinimli öğrencilerin de öğrenim gördüğü bir ilkokulda müdür; cinsiyet, etnik köken, sağlık durumu veya ekonomik koşullar nedeniyle hiçbir öğrencinin eğitim sürecinden dışlanmaması için kaynakları adil biçimde dağıtmakta ve kapsayıcı uygulamaları yaygınlaştırmaktadır.\n\nOkul müdürünün bu uygulamaları hangi liderlik anlayışını doğrudan yansıtmaktadır?",
+      "siklar": {
+        "A": "Verimlilik odaklı bilimsel yönetim",
+        "B": "Yasal yetki merkezli klasik liderlik",
+        "C": "Çeşitlilik ve sosyal adalet liderliği",
+        "D": "Girişimcilik odaklı piyasa liderliği",
+        "E": "Kişisel karizma temelli yönetsel liderlik"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Sosyal adalet liderliği; çeşitliliğe değer vererek kimsenin dışlanmamasını sağlamayı, dezavantajlı grupların başarısını artırmayı ve kaynakları paylaşımcı, iletişimsel ve kültürel eşitlik ilkelerine göre kullanmayı esas alır. En güçlü çeldirici olan bilimsel yönetim ise eşitlik ve kapsayıcılıktan çok iş süreçlerinin standartlaşması ve teknik verimliliğe odaklanır.",
+      "ilgili_kavramlar": [
+        "Sosyal Adalet Liderliği",
+        "Çeşitlilik",
+        "Eşit Kaynak Dağılımı"
+      ]
+    },
+    {
+      "id": "eb-t15-s14",
+      "kazanim": "Etik karar alma ve kamu hizmeti etiği ilkelerini baskı senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürüne, yerel çevrede etkili bir tanıdığı tarafından okulun kantin işletmesi ihalesinde belirli bir adaya öncelik tanınması yönünde telkinde bulunulur. Müdür, makamını özel veya maddi bir çıkar için kullanamayacağını belirterek ihale sürecini tüm adaylara eşit ve şeffaf biçimde yürütür.\n\nOkul müdürünün bu davranışı aşağıdaki ilkelerden hangisiyle en doğrudan ilişkilidir?",
+      "siklar": {
+        "A": "Bireysel karar alma ve işlem hızı",
+        "B": "Kurumsal esneklik ve çevreye uyum",
+        "C": "Örgüt içi işlevsel çatışma yönetimi",
+        "D": "Kariyer basamaklarında hızla ilerleme",
+        "E": "Etik kamu yönetimi ve tarafsızlık"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Etik kamu yönetimi, görevlilerin kamusal işleri yerine getirirken tarafsızlık, nesnellik ve dürüstlük çerçevesinde makamlarını kişisel, özel, maddi veya partizan kazanç için kullanmaktan kaçınmalarını gerektirir. En güçlü çeldirici olan kurumsal esneklik ise yasal ve etik ilkelere aykırı kişisel taleplere uyum göstermek anlamına gelmez.",
+      "ilgili_kavramlar": [
+        "Etik Karar Alma",
+        "Tarafsızlık",
+        "Kamu Hizmeti Etiği"
+      ]
+    },
+    {
+      "id": "eb-t15-s15",
+      "kazanim": "Sürdürülebilir okul geliştirme stratejilerini yönetici senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Öğrenci başarısını ve okul kapasitesini kalıcı olarak artırmak isteyen bir okul müdürü; yıllık gelişim planını hazırlarken öğretmen, öğrenci ve velilerin kararlara katılmasını sağlar. Ayrıca yıl boyunca yapılan uygulamalardan geri bildirim toplayarak planı günceller ve öğretmenlere sürekli mesleki gelişim fırsatları sunar.\n\nOkul müdürünün bu uygulamaları aşağıdakilerden hangisine örnek oluşturur?",
+      "siklar": {
+        "A": "Sürdürülebilir okul geliştirme yaklaşımına",
+        "B": "Geleneksel bürokratik evrak yönetimine",
+        "C": "Kapalı ve otoriter örgüt kültürüne",
+        "D": "Klasik emir-komuta denetim sistemine",
+        "E": "Tek yönlü yukarıdan aşağıya emir planlamasına"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Sürdürülebilir okul geliştirme; çalışanların mesleki gelişiminin sürekli desteklenmesi, tüm okul toplumunun kararlara dâhil edilmesi, işbirliği temelli planlama ve geri bildirimlerden en üst düzeyde yararlanma ön şartlarına dayanır. En güçlü çeldirici olan tek yönlü yukarıdan aşağıya planlama ise paydaş katılımını ve geri bildirim döngüsünü dışladığı için bu yaklaşımı yansıtmaz.",
+      "ilgili_kavramlar": [
+        "Okul Geliştirme",
+        "Paydaş Katılımı",
+        "Geri Bildirim"
+      ]
+    }
+  ]
+}

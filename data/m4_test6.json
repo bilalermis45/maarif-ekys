@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-4",
+  "modul_adi": "Öğrenme-Öğretme Yaşantıları",
+  "test_no": 6,
+  "test_adi": "Köprü Kurma Süreci ve Öğrenme-Öğretme Uygulamaları",
+  "sorular": [
+    {
+      "id": "m4-t6-s01",
+      "kazanim": "Öğrenmede köprü kurmanın iki temel boyutunu bilir.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde 'öğrenmede köprü kurma' süreci temel olarak hangi iki bağlantının oluşturulmasını ifade eder?",
+      "siklar": {
+        "A": "Mevcut ve yeni bilgi-beceriler arasında bağ kurma ile sınıfta öğrenilenleri günlük hayatla ilişkilendirme",
+        "B": "Yalnızca okul yönetimi ile veliler arasında disiplin kuralları çerçevesinde yazılı sözleşme oluşturma ve devamsızlık takibi yapma",
+        "C": "Sadece dönem başında yapılan yazılı sınav puanları ile dönem sonu karne ortalamaları arasında istatistiksel korelasyon hesaplama",
+        "D": "Yalnızca farklı okullardaki öğretmenlerin zümre raporlarını birleştirerek ortak çoktan seçmeli soru bankası oluşturma",
+        "E": "Program dışı kulüp çalışmalarının saatlerini ders programının zorunlu sınav takvimiyle çakışmayacak şekilde eşleştirme"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de öğrenmede köprü kurma; hem öğrencilerin mevcut bilgi ve becerileri ile edinecekleri bilgi ve beceriler arasında bağlantı oluşturma süreci hem de sınıfta öğrenilen bilgi ve becerilerin günlük hayatla ilişkilendirilmesi olarak tanımlanır. Veli sözleşmeleri, istatistiksel not korelasyonu veya soru bankası oluşturma köprü kurma kavramının kapsamı dışındadır.",
+      "ilgili_kavramlar": ["köprü kurma", "mevcut ve yeni öğrenmeler", "günlük hayatla ilişkilendirme"]
+    },
+    {
+      "id": "m4-t6-s02",
+      "kazanim": "Öğrenme-öğretme uygulamalarında öğretmenin 'tasarım uzmanı' rolünü bilir.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nin öğrenme-öğretme uygulamaları bölümünde öğretmenler; öğrencilere rehberlik ederek bilgi, beceri, eğilim ve değerlerin kazandırılmasında öğrenme sürecini öğrenci merkezli bir biçimde yapılandıran hangi rolle tanımlanmaktadır?",
+      "siklar": {
+        "A": "Yalnızca bilgi aktarıcısı ve sınav denetmeni",
+        "B": "Tasarım uzmanları",
+        "C": "İdari kayıt görevlileri",
+        "D": "Tek yönlü içerik sunucuları",
+        "E": "Pasif süreç gözlemcileri"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de öğretmenlerin öğretici rolünün yanında rehber ve kolaylaştırıcı rollerini üstlendiği; öğrencilere rehberlik ederek bilgi, beceri, eğilim ve değerlerin kazandırılmasında öğrenme sürecini öğrenci merkezli bir biçimde tasarlayan 'tasarım uzmanları' olarak görüldüğü belirtilir. Pasif gözlemci veya yalnızca bilgi aktarıcısı rolleri modelin öğretmen tanımıyla örtüşmez.",
+      "ilgili_kavramlar": ["tasarım uzmanı", "rehber ve kolaylaştırıcı", "öğrenme-öğretme uygulamaları"]
+    },
+    {
+      "id": "m4-t6-s03",
+      "kazanim": "Öğrenme-öğretme uygulamalarında örgütsel düzenleyicilere örnekleri tanır.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde anlamlı öğrenmeyi desteklemek amacıyla kullanılması önerilen 'örgütsel düzenleyiciler' aşağıdakilerin hangisinde doğru örneklenmiştir?",
+      "siklar": {
+        "A": "Video, animasyon ve ses kayıtları gibi çoklu kanal materyalleri",
+        "B": "Dijital öyküleme ve karma öğretim gibi teknoloji temelli yaklaşımlar",
+        "C": "Kavram haritaları, akış diyagramları ve sınıflandırma tabloları",
+        "D": "Drama, altı şapkalı düşünme, benzetim ve gezi-gözlem teknikleri",
+        "E": "Anekdot kayıtları, günlükler, ders ve zümre öğretmenler kurulu raporları"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de kavram haritaları, akış diyagramları ve sınıflandırma tabloları anlamlı öğrenmeyi destekleyecek 'örgütsel düzenleyiciler' olarak örneklenir. Video-animasyon-ses kayıtları çoklu kanal materyalleri, dijital öyküleme ve karma öğretim teknoloji temelli yaklaşımlar, drama ve altı şapkalı düşünme aktif öğretim yöntem-teknikleri, anekdot kayıtları ise öğretmen yansıtması veri kaynaklarıdır.",
+      "ilgili_kavramlar": ["örgütsel düzenleyiciler", "kavram haritaları", "akış diyagramları", "sınıflandırma tabloları"]
+    },
+    {
+      "id": "m4-t6-s04",
+      "kazanim": "Köprü kurma sürecinde öğretmenlerin göz önünde bulundurması gereken hususları analiz eder.",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde köprü kurma sürecinde öğretmenlerin göz önünde bulundurması gereken hususlara ilişkin,\nI. Yeni konu veya kavramları önceki konularla ilişkilendirebilmeleri için benzerlik ve metaforlardan yararlanılır.\nII. Somut örnekler ve uygulamalar aracılığıyla edinilecek beceriler ile mevcut bilgi ve deneyimler arasında ilişki kurulmasına yardımcı olunur.\nIII. Öğrencilerin akranlarıyla iş birliği yaparak farklı deneyim ve bakış açılarını paylaşabilecekleri öğrenme ortamları hazırlanır.\nIV. Köprü kurma sürecine yalnızca programın 'Köprü Kurma' bölümünde yer verilebilir; öğrenme-öğretme uygulamaları sırasında köprü kurma yapılmaz.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "II ve IV",
+        "C": "I, III ve IV",
+        "D": "I, II ve III",
+        "E": "II, III ve IV"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'e göre köprü kurmada benzerlik ve metaforlardan yararlanmak, somut örnekler ve uygulamalar kullanmak ve akran iş birliği ortamları hazırlamak esastır (I, II, III doğru). Metinde mevcut bilgi ve becerilerle yeni öğrenmeler arasında bağlantı oluşturma sürecine köprü kurma bölümünde yer verilebileceği gibi gerekli durumlarda öğrenme-öğretme uygulamaları sürecinde de yer verilebileceği belirtildiği için IV. yargı yanlıştır.",
+      "ilgili_kavramlar": ["köprü kurma", "metaforlar", "akran iş birliği", "günlük hayata transfer"]
+    },
+    {
+      "id": "m4-t6-s05",
+      "kazanim": "Öğrenme-öğretme uygulamalarında yakınsal gelişim bölgesinin nasıl oluşturulduğunu kavrar.",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nin öğrenme-öğretme uygulamaları bölümünde 'yakınsal gelişim bölgesi' kavramı hangi uygulama biçimiyle ilişkilendirilerek ele alınmaktadır?",
+      "siklar": {
+        "A": "Öğrencilerin birbirinden tamamen izole edilmiş bireysel masalarda sessizce çalışma yapraklarını tamamlamasıyla",
+        "B": "Öğrencilerin yalnızca okul dışındaki özel etüt merkezlerinde aldıkları birebir destek dersleriyle",
+        "C": "Öğretmenlerin her öğrenci için ayrı bir yazılı sınav kitapçığı hazırlayarak sınıf içi sıralama oluşturmasıyla",
+        "D": "Öğrencilerin yalnızca üst sınıflardaki öğrencilerle sportif turnuvalarda rekabet etmeleriyle",
+        "E": "Öğrencilerin düşünce ve duygularını paylaşarak birbirlerinin gelişimini destekledikleri etkinliklerle"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de öğrenme-öğretme uygulamalarında öğrencilerin düşünce ve duygularını paylaşarak bir anlamda birbirlerinin yakınsal gelişim bölgesini oluşturacakları çalışma ve düşünme etkinliklerinin yapılandırılabileceği vurgulanır. Bireysel izolasyon veya rekabetçi sınav sıralaması, akran etkileşimine dayalı yakınsal gelişim bölgesi anlayışıyla çelişir.",
+      "ilgili_kavramlar": ["yakınsal gelişim bölgesi", "akran etkileşimi", "çalışma ve düşünme etkinlikleri"]
+    },
+    {
+      "id": "m4-t6-s06",
+      "kazanim": "Öğrenme-öğretme uygulamalarındaki öğrenci profili, sınıf iklimi ve etkinlik özelliklerini analiz eder.",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ne göre öğrenme-öğretme uygulamalarının yapılandırılmasıyla ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Öğrenciler; farklı ön bilgi ve deneyimlere sahip, farklı biçim ve hızlarda öğrenen, sürecin aktif ve yansıtıcı katılımcıları olarak görülür.",
+        "B": "Öğrenme; olumlu bir sınıf iklimi içinde anlamlı bağlamlar ve çok yönlü etkileşimleri içeren bir ortamda gerçekleşir.",
+        "C": "Öğrencilerin çelişki içeren durumlar hakkında düşünmelerini ve çıkarım yapmalarını sağlayacak örnek olaylar, problemler ve açık uçlu sorular kullanılması önerilir.",
+        "D": "Video, animasyon ve sunu gibi öğretim teknolojileri yalnızca dersin sonunda boş zamanları değerlendirmek amacıyla bağlamdan bağımsız olarak izletilmelidir.",
+        "E": "Öğrencilerin ulaştıkları çıkarımları sorgulamalarına ve öğrenme-düşünme süreçlerini değerlendirecek şekilde yansıtma yapmalarına izin veren bir ortam oluşturulmalıdır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de video, animasyon, sunu gibi öğretim teknolojilerinin sürecin önemli bir bileşeni olarak görülmesi ve öğretimle ilgili bağlamlar içinde, anlam oluşturmayı destekleyecek şekilde ele alınması gerektiği vurgulanır. Teknolojinin bağlamdan bağımsız boş zaman doldurma aracı olarak kullanılması modelin temel ilkelerine aykırıdır.",
+      "ilgili_kavramlar": ["öğretim teknolojileri", "aktif ve yansıtıcı katılımcı", "çelişki içeren durumlar", "sınıf iklimi"]
+    },
+    {
+      "id": "m4-t6-s07",
+      "kazanim": "Köprü kurma sürecinin işlevini ve kurgulanma düzeyini değerlendirir.",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki köprü kurma süreciyle ilgili,\nI. Öğrencilerin öğrenme sürecini daha etkili ve anlamlı hâle getirir, aynı zamanda düşünme sürecini başlatıcı bir rol üstlenir.\nII. Ünitenin, temanın veya öğrenme alanının geneline yönelik kurgulanması esas olmakla birlikte gerektiğinde bir veya birden fazla öğrenme çıktısına yönelik de kurgulanabilir.\nIII. Yeni öğrenmelerin günlük hayata transferine ve derin öğrenmenin gerçekleşmesine katkı sağlar.\nIV. Öğrencilerin daha önce öğrendikleri veya deneyimlediklerini yeni öğrenme süreçlerine yansıtmalarını teşvik eder.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "II ve III",
+        "C": "I, II ve III",
+        "D": "I, III ve IV",
+        "E": "I, II, III ve IV"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de köprü kurmanın düşünme sürecini başlatıcı bir rol üstlendiği, ünite/tema/öğrenme alanının geneline ya da gerektiğinde bir/birden fazla öğrenme çıktısına yönelik kurgulanabileceği, günlük hayata transferi ve derin öğrenmeyi desteklediği ve önceki deneyimlerin yeni öğrenmelere yansıtılmasını teşvik ettiği açıkça ifade edilir. Dört öncül de doğrudur.",
+      "ilgili_kavramlar": ["köprü kurma", "düşünme sürecini başlatma", "transfer", "derin öğrenme"]
+    },
+    {
+      "id": "m4-t6-s08",
+      "kazanim": "Köprü kurma stratejilerini sınıf içi uygulama senaryosunda tanır.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir 7. sınıf fen bilimleri öğretmeni, 'Hücre ve Bölünmeler' konusuna başlarken hücre organellerinin işlevlerini öğrencilerin günlük yaşamdan bildiği bir fabrikanın yönetim odası, enerji santrali ve paketleme bölümü metaforlarıyla eşleştirir. Ardından öğrencilerin küçük gruplarda kendi günlük yaşam örneklerini paylaşarak yeni kavramlarla mevcut bilgileri arasında bağlantı kurmalarını sağlar. Öğretmenin bu uygulaması Türkiye Yüzyılı Maarif Modeli'nin hangi sürecini en doğrudan yansıtmaktadır?",
+      "siklar": {
+        "A": "Benzerlik ve metaforlardan yararlanma, günlük yaşamla ilişkilendirme ve akran iş birliğine dayalı köprü kurma süreci",
+        "B": "Öğrencilerin derse erişim materyallerini ve ön bilgi düzeylerini test etmeye dayalı ön değerlendirme aşaması",
+        "C": "Öğretmenlerin okul yöneticisi ve velilerden aldıkları geri bildirimleri analiz ettikleri öğretmen yansıtmaları süreci",
+        "D": "Öğrencilerin okul dışındaki toplumsal sorunlara gönüllü çözümler ürettikleri sosyal sorumluluk programı",
+        "E": "Öğrencilerin sosyal-duygusal, eğitsel ve mesleki gelişimlerine yönelik rehberlik servisinin yürüttüğü KGRP çalışması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Senaryoda öğretmen benzerlik ve metaforlar kullanarak, somut günlük yaşam deneyimleriyle ilişki kurarak ve akranların farklı deneyimlerini paylaşabileceği iş birliği ortamı hazırlayarak mevcut bilgi ile yeni bilgi arasında bağ oluşturmuştur; bunlar Ortak Metin'deki köprü kurma sürecinin temel öğretmen ilkeleridir. Ön değerlendirme ise bu bağlamı kurmadan önce mevcut düzeyin ve hazırbulunuşluğun yoklanması aşamasıdır.",
+      "ilgili_kavramlar": ["köprü kurma", "benzerlik ve metafor", "günlük yaşam deneyimleri", "akran iş birliği"]
+    },
+    {
+      "id": "m4-t6-s09",
+      "kazanim": "Öğrenme-öğretme uygulamalarında çelişki içeren durumlar ve yansıtma ortamını senaryoda analiz eder.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir sosyal bilgiler öğretmeni, derste öğrencilere hem ekonomik kalkınmayı hem de doğal yaşam alanlarının korunmasını aynı anda etkileyen çelişkili bir bölge planlama örnek olayı sunar. Açık uçlu sorularla öğrencilerin çıkarım yapmasını sağlar; öğrenciler düşünce ve duygularını akranlarıyla paylaşarak birbirlerinin öğrenmesini destekler ve ders sonunda ulaştıkları çıkarımları nasıl sorguladıklarına ilişkin kendi düşünme süreçlerini değerlendirirler. Bu uygulama için aşağıdaki yargılardan hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Çelişki içeren örnek olay ve açık uçlu sorular aracılığıyla öğrencilerin çıkarım yapmaları desteklenmiştir.",
+        "B": "Öğrencilerin düşünce ve duygularını paylaşmalarıyla birbirlerinin yakınsal gelişim bölgesini oluşturmalarına fırsat verilmiştir.",
+        "C": "Öğrencilerin kendi öğrenme ve düşünme süreçlerini değerlendirecek şekilde yansıtma yapmalarına imkân tanınmıştır.",
+        "D": "Öğrenciler öğrenme sürecinin pasif alıcıları yerine aktif ve yansıtıcı katılımcıları olarak konumlandırılmıştır.",
+        "E": "Öğrencilerin çelişkili bir durum üzerinde tartışması, olumlu sınıf iklimini bozduğu için modelin uygulama ilkelerine aykırıdır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de öğrenme-öğretme süreçlerinde öğrencilerin çelişki içeren durumlar hakkında düşünmelerini ve çıkarım yapmalarını sağlayacak örnek olaylar, problemler ve açık uçlu soruların kullanılması açıkça önerilmektedir. Bu tür yapılandırılmış tartışmalar olumlu sınıf iklimini bozmaz; aksine çok yönlü etkileşim, yakınsal gelişim bölgesi ve yansıtıcı katılımı güçlendirir.",
+      "ilgili_kavramlar": ["çelişki içeren durumlar", "açık uçlu sorular", "yakınsal gelişim bölgesi", "yansıtıcı katılım"]
+    },
+    {
+      "id": "m4-t6-s10",
+      "kazanim": "Okul yöneticisinin öğretmenleri tasarım uzmanı rolüne yönlendirmesini senaryoda çözümler.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul müdürü, yeni eğitim yılı başındaki öğretmenler kurulu toplantısında 'Öğretmenlik artık yalnızca tahtada bilgi anlatmak değil; farklı öğrenme hızına ve ön deneyimlere sahip öğrenciler için süreci çok yönlü tasarlamaktır.' vurgusunu yapmıştır. Müdürün bu vizyonunu sınıf içi öğrenme-öğretme uygulamalarına dönüştürmek isteyen bir öğretmenin aşağıdakilerden hangisini yapması en uygundur?",
+      "siklar": {
+        "A": "Tüm sınıfa tek bir hızda ve tek bir yöntemle ders anlatıp farklı öğrenme hızlarına sahip öğrencileri yalnızca ev ödevleriyle yönlendirmek",
+        "B": "Öğrenci sorularına ve seçimlerine yer vermeden, yalnızca ders kitabındaki metinleri sırayla okutup özet çıkarttırmak",
+        "C": "Tasarım uzmanı rolüyle öğrenci özerkliğini öne çıkaran, yaparak yaşayarak etkileşimli öğrenme yaşantıları kurgulamak",
+        "D": "Öğrencilerin kendi çıkarımlarını sorgulamasını zaman kaybı sayarak her etkinlik sonunda tek doğru cevabı doğrudan tahtaya yazmak",
+        "E": "Öğretim teknolojilerini ve örgütsel düzenleyicileri yalnızca akademik başarısı en yüksek birkaç öğrencinin kullanımına sunmak"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de öğretmenler, öğretici rolünün yanında rehber ve kolaylaştırıcı rollerini üstlenen, bilgi-beceri-eğilim-değerlerin kazandırılmasında öğrenme sürecini öğrenci merkezli biçimde tasarlayan 'tasarım uzmanları' olarak tanımlanır; öğrenci soruları, seçimleri, özerkliği ve yaparak yaşayarak düşüncelerin eyleme dönüşmesi esas alınır. Tek tip anlatım veya öğrenci özerkliğini sınırlamak bu rolle çelişir.",
+      "ilgili_kavramlar": ["tasarım uzmanı", "öğrenci özerkliği", "yaparak yaşayarak öğrenme", "rehberlik rolü"]
+    }
+  ]
+}

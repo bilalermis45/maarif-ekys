@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-222",
+  "modul_adi": "222 Sayılı İlköğretim ve Eğitim Kanunu",
+  "test_no": 10,
+  "test_adi": "222 İlköğretimin Gelir Kaynakları, Ödeneklerin %70/%30 Sarf Yerleri ve 3 Yıllık Tafsilatlı Plan (m.76–84)",
+  "sorular": [
+    {
+      "id": "mev-222-t10-s01",
+      "kazanim": "Özel idare bütçelerinden ilköğretime ayrılacak asgari ödenek oranını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 76'ncı maddesine göre özel idare bütçelerine, bu Kanun gereğince sağlanacak gelirler hariç ve 1960 mali yılında tahsis edilen miktardan az olmamak üzere yıllık gelirlerinin en az yüzde kaçı oranında ödenek konulur?",
+      "siklar": {
+        "A": "En az yüzde on oranında",
+        "B": "En az yüzde yirmi oranında",
+        "C": "En az yüzde yirmi beş oranında",
+        "D": "En az yüzde otuz oranında",
+        "E": "En az yüzde kırk oranında"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 76'ncı maddesine göre özel idare bütçelerine, bu Kanun hükümleri gereğince sağlanacak gelirler hariç ve 1960 mali yılında ilköğretime tahsis edilen miktardan az olmamak üzere yıllık gelirlerinin en az %20'si oranında ödenek konulur. En güçlü çeldirici olan A şıkkındaki %10 oranı özel idare bütçelerine değil, köy bütçelerinden genel gelirlerin en az %10'u olarak ayrılacak ödeneğe aittir.",
+      "ilgili_kavramlar": [
+        "Özel İdare Bütçesi",
+        "Yüzde Yirmi",
+        "İlköğretim Gelirleri",
+        "Madde 76"
+      ]
+    },
+    {
+      "id": "mev-222-t10-s02",
+      "kazanim": "Köy bütçelerinden ilköğretime ayrılacak asgari ödenek oranını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 76'ncı maddesine göre köy okullarına gelir sağlamak üzere tahsis edilen araziden ve uygulama bahçesinden elde edilen gelirler hariç, köy bütçelerine her yıl genel gelirlerinin en az yüzde kaçı oranında ilköğretim ödeneği konulur?",
+      "siklar": {
+        "A": "En az yüzde on oranında",
+        "B": "En az yüzde beş oranında",
+        "C": "En az yüzde on beş oranında",
+        "D": "En az yüzde yirmi oranında",
+        "E": "En az yüzde otuz oranında"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 76'ncı maddesine göre köy okullarına gelir sağlamak üzere tahsis edilen araziden ve okul uygulama bahçesinden elde edilen gelirler hariç, köy bütçelerine her yıl genel gelirlerinin en az %10'u oranında konulacak ödenekler ilköğretime ait gelir kaynakları arasındadır. En güçlü çeldirici olan D şıkkındaki %20 oranı köy bütçelerine değil, il özel idare bütçelerine ait asgari orandır.",
+      "ilgili_kavramlar": [
+        "Köy Bütçesi",
+        "Yüzde On",
+        "Genel Gelirler",
+        "Madde 76"
+      ]
+    },
+    {
+      "id": "mev-222-t10-s03",
+      "kazanim": "222 sayılı Kanun m.77'deki %70/%30 ödenek sarf dağılımını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 77 ve 78'inci maddelerine göre ilköğretime tahsis edilen ödeneklerin sarf yerlerine göre dağılım oranı aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Yüzde 50'si yapım ve kamulaştırma işlerine, yüzde 50'si küçük onarım ve genel giderlere",
+        "B": "Yüzde 60'ı yapım, tadil ve donatım işlerine, yüzde 40'ı küçük onarım ve genel giderlere",
+        "C": "Yüzde 80'i yapım, esaslı onarım ve istimlak işlerine, yüzde 20'si genel giderlere",
+        "D": "Yüzde 70'i yapım, tadil, esaslı onarım, donatım ve istimlake; yüzde 30'u küçük onarım ve genel giderlere",
+        "E": "Yüzde 70'i küçük onarım, genel giderler ve yoksul öğrenci yardımlarına; yüzde 30'u yapım, tadil ve istimlake"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 77'nci maddesi uyarınca ilköğretime tahsis edilen ödeneklerin %70'i 78(a) kapsamındaki yapım, tadil, esaslı onarım, donatım ve istimlak işlerine; %30'u ise 78(b) kapsamındaki küçük onarımlar, okulların genel giderleri ve yoksul öğrenci ihtiyaçlarına ayrılır. En güçlü çeldirici olan E şıkkı %70 ve %30 oranlarını yer değiştirerek verdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Yüzde 70 - Yüzde 30",
+        "Madde 77-78",
+        "Yapım ve İstimlak",
+        "Küçük Onarım ve Genel Giderler"
+      ]
+    },
+    {
+      "id": "mev-222-t10-s04",
+      "kazanim": "Millî Eğitim Bakanlığı bütçesindeki özel fasıl oranları ile m.78/b personel gideri sınırını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 76 ve 78'inci maddelerine göre:\nI. Millî Eğitim Bakanlığı bütçesinde açılacak özel fasla ilk on sene (1961-1971) Devlet gelirlerinin %3'üne kadar, daha sonraki yıllar için ise %2'sinden az olmamak üzere ödenek konulur.\nII. Madde 78/b'de gösterilen küçük onarım ve genel gider hizmetleri için ayrılacak ödeneklerin %30'undan fazlası bu fıkrada gösterilen personel giderlerine ayrılamaz.\nIII. İlköğretime gelir kaydedilen ödeneklerden yoksul öğrencilerin esaslı hastalıklarının tedavisi ile yiyecek ve giyecek noksanlarının telafisi için harcama yapılamaz.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 76'ncı maddesine göre MEB bütçesindeki özel fasla ilk on yıl Devlet gelirlerinin %3'üne kadar, sonraki yıllarda %2'sinden az olmamak üzere ödenek konulur; 78'inci maddenin (b) fıkrasına göre de bu fıkradaki hizmetler için ayrılacak ödeneklerin %30'undan fazlası personel giderlerine ayrılamaz. III. öncül yanlıştır; çünkü 78(b) fıkrasında yoksul öğrencilerin okul kitapları, ders levazımı, yiyecek-giyecek noksanlarının telafisi ve esaslı hastalıklarının tedavisi açıkça harcama kalemleri arasında sayılmıştır.",
+      "ilgili_kavramlar": [
+        "Özel Fasıl (%3 / %2)",
+        "Personel Gideri %30 Sınırı",
+        "Yoksul Öğrenci Giderleri",
+        "Madde 76-78"
+      ]
+    },
+    {
+      "id": "mev-222-t10-s05",
+      "kazanim": "3 yıllık tafsilatlı planın içeriği ile valilik planının onay sürecini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 79 ve 80'inci maddelerine göre okul yapımı planlamasıyla ilgili olarak:\nI. Millî Eğitim Bakanlığı, 10 yıllık plana göre tamamlanması gereken köy, kasaba ve şehir ilköğretim okulları yapımı hakkında her yıl bütçe kanununa 3 yıllık tafsilatlı bir plan ekler.\nII. Bu 3 yıllık tafsilatlı planda her yıl illerde yapılması gereken okulların sayıları, yerleri, tipleri, dershane sayıları ile tahmini masrafları gösterilir.\nIII. Bakanlık planına paralel olarak valilikler tarafından hazırlanan 3 yıllık planlar il genel meclisinde onanır ve il bütçesine bağlanır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 79'uncu maddesi Millî Eğitim Bakanlığının her yıl bütçe kanununa 3 yıllık tafsilatlı bir plan eklemesini ve bu planda okulların sayıları, yerleri, tipleri, dershane sayıları ile tahmini masraflarının gösterilmesini öngörür. 80'inci maddeye göre de valilikler Bakanlık planına paralel 3 yıllık plan hazırlar ve bu planlar il genel meclisinde onanarak il bütçesine bağlanır. En güçlü çeldirici olan B şıkkı, valilik planının il genel meclisinde onaylanma sürecini gözden kaçırmaktadır.",
+      "ilgili_kavramlar": [
+        "Üç Yıllık Tafsilatlı Plan",
+        "Valilik Planı",
+        "İl Genel Meclisi Onayı",
+        "Madde 79-80"
+      ]
+    },
+    {
+      "id": "mev-222-t10-s06",
+      "kazanim": "Gelecek yıllara geçici yüklenmelere girişebilecek bakanlıkları ve süresini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 81'inci maddesine göre 3 yıllık planların uygulanmasını kolaylaştırmak amacıyla gelecek yıllara geçici yüklenmelere girişilmesi hakkında:\nI. Okul yapım ve onarımıyla ilgili standart bina kısımları, donatım, okul eşyası ve ders araçlarını vaktinde hazırlatmak veya öğrencileri besleme mevzuunu düzenlemek amacıyla yüklenmeye girişilebilir.\nII. Bu yetki, asgari ödenekler çerçevesi içinde kalmak şartıyla Millî Eğitim veya Bayındırlık Bakanlıkları tarafından kullanılabilir.\nIII. Gelecek yıllara geçici yüklenmeler en fazla beş yıla kadar yapılabilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 81'inci maddesine göre standart bina kısımlarının, donatım ve gereçlerin, okul eşyası ve ders araçlarının vaktinde hazırlatılması, tasarruf sağlanması veya öğrencileri besleme mevzuunun düzenlenmesi için 3 yıllık planların uygulanmasını kolaylaştırmak amacıyla, asgari ödenekler çerçevesinde kalmak şartıyla Millî Eğitim veya Bayındırlık Bakanlıkları gelecek yıllara geçici yüklenmelere girişebilirler. III. öncül yanlıştır; çünkü bu yüklenmeler beş yıla değil, en fazla üç yıla kadar yapılabilir.",
+      "ilgili_kavramlar": [
+        "Gelecek Yıllara Geçici Yüklenme",
+        "Üç Yıla Kadar",
+        "Millî Eğitim ve Bayındırlık Bakanlıkları",
+        "Madde 81"
+      ]
+    },
+    {
+      "id": "mev-222-t10-s07",
+      "kazanim": "Madde 78/a (%70) ve Madde 78/b (%30) harcama kalemlerini birbirinden ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 77 ve 78'inci maddelerine göre aşağıda verilen harcama kalemlerinden hangileri %30'luk (m.78/b) dilim kapsamında değerlendirilir?\nI. Pansiyonlu ilköğretim okullarının ve tamamlayıcı kurslar ile sınıfların masrafları\nII. Yoksul öğrencilere parasız olarak verilecek okul kitapları ve ders levazımı bedeli\nIII. Yeni köy ve şehir ilköğretim okulları ile öğretmen lojmanlarının yapımı ve istimlak giderleri",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 77 ve 78'inci maddelerine göre %30'luk (m.78/b) dilim; küçük onarımlar, okulların genel giderleri, yoksul öğrencilere parasız okul kitapları ve ders levazımı, öğrencilerin yiyecek-giyecek noksanlarının telafisi, esaslı hastalıklarının tedavisi ile pansiyonlu ilköğretim okullarının ve tamamlayıcı kurs ve sınıfların masraflarına ayrılır. III. öncüldeki okul ve lojman yapımı ile istimlak giderleri ise %70'lik (m.78/a) dilim kapsamındadır.",
+      "ilgili_kavramlar": [
+        "Madde 78/b (%30)",
+        "Madde 78/a (%70)",
+        "Pansiyonlu Okul Masrafları",
+        "İstimlak Gideri"
+      ]
+    },
+    {
+      "id": "mev-222-t10-s08",
+      "kazanim": "İlköğretim bütçesindeki %70/%30 harcama kısıtını somut bir bütçe senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde 222 sayılı Kanun kapsamında ilköğretime tahsis edilen toplam ödenek 100 milyon TL olarak belirlenmiştir. İl bütçe komisyonu, yeni okul yapımı ve kamulaştırma (m.78/a) için 40 milyon TL, küçük onarımlar ve okulların genel giderleri (m.78/b) için ise 60 milyon TL ayırmayı teklif etmiştir. 222 sayılı İlköğretim ve Eğitim Kanunu'nun 77'nci maddesine göre bu dağılım teklifi hakkında doğru değerlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kanun'a aykırıdır; 70 milyon TL yapım-donatım-istimlake (m.78/a), 30 milyon TL küçük onarım-genel giderlere (m.78/b) ayrılır.",
+        "B": "Kanun'a uygundur; il genel meclisi yerel ihtiyaçlara göre yapım ve genel gider oranlarını serbestçe belirleyebilir.",
+        "C": "Kanun'a aykırıdır; 60 milyon TL yapım ve kamulaştırma işlerine, 40 milyon TL ise küçük onarım ve genel giderlere ayrılmalıdır.",
+        "D": "Kanun'a uygundur; ancak küçük onarım ve genel giderlere ayrılan 60 milyon TL doğrudan personel giderine aktarılmalıdır.",
+        "E": "Kanun'a aykırıdır; 80 milyon TL yeni okul yapımına, 20 milyon TL ise yalnızca yoksul öğrencilerin kitap giderlerine ayrılmalıdır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 77'nci maddesi gereğince ilköğretime ayrılan ödeneklerin %70'i 78(a) kapsamındaki yapım, tadil, esaslı onarım, donatım ve istimlak işlerine; %30'u ise 78(b) kapsamındaki küçük onarımlar ve genel giderlere sarf olunur. 100 milyon TL'lik bir bütçede bu dağılım 70 milyon TL (m.78/a) ve 30 milyon TL (m.78/b) şeklinde olmalıdır. En güçlü çeldirici olan B şıkkı, il genel meclisinin Kanun'daki emredici %70/%30 oranını değiştirebileceğini varsaydığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Emredici %70-%30 Dağılımı",
+        "Bütçe Tahsisi",
+        "Madde 77",
+        "Madde 78"
+      ]
+    },
+    {
+      "id": "mev-222-t10-s09",
+      "kazanim": "Valiliğin hazırladığı 3 yıllık okul yapım planının onay ve bütçeye bağlanma sürecini senaryoda çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Millî Eğitim Bakanlığının bütçe kanununa eklediği 3 yıllık tafsilatlı okul yapım planı yayımlandıktan sonra bir ilin valiliği, Bakanlık planına paralel olarak kendi iline ait 3 yıllık okul yapım planını hazırlamıştır. 222 sayılı İlköğretim ve Eğitim Kanunu'na göre valiliğin hazırladığı bu 3 yıllık planın yürürlüğe girmesi için izlenecek doğru süreç aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Doğrudan Millî Eğitim Bakanının imzasıyla kesinleşir ve merkezî yönetim bütçesine bağlanır.",
+        "B": "İl millî eğitim müdürlüğünce onaylanır ve kaymakamlıkların harcama kalemlerine dağıtılır.",
+        "C": "İlçe belediye meclislerinde ayrı ayrı oylanır ve belediye bütçelerine paylaştırılır.",
+        "D": "Valinin tek başına onayıyla yürürlüğe girer ve herhangi bir meclis onayına sunulmaz.",
+        "E": "İl genel meclisinde onanır ve il bütçesine bağlanır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 80'inci maddesine göre okul yapımı için Millî Eğitim Bakanlığı planına paralel olarak valilikler 3 yıllık plan hazırlarlar ve bu planlar il genel meclisinde onanır ve il bütçesine bağlanır. En güçlü çeldirici olan A şıkkı, valilikçe hazırlanan yerel planın da Bakanlık onayıyla merkezî bütçeye bağlanacağını ileri sürdüğü için Kanun'un açık hükmüne aykırıdır.",
+      "ilgili_kavramlar": [
+        "Valilik 3 Yıllık Planı",
+        "İl Genel Meclisi",
+        "İl Bütçesine Bağlanma",
+        "Madde 80"
+      ]
+    },
+    {
+      "id": "mev-222-t10-s10",
+      "kazanim": "Madde 78/b kapsamındaki ödenekte personel gideri için konulan %30 üst sınırını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde 222 sayılı Kanun'un 78'inci maddesinin (b) fıkrası kapsamındaki küçük onarımlar, okul genel giderleri, yoksul öğrenci yardımları ve tamamlayıcı kurs hizmetleri için 10 milyon TL ödenek ayrılmıştır. Mali hizmetler birimi, bu ödeneğin 4,5 milyon TL'sini söz konusu fıkrada belirtilen personel giderlerine ayırmak istemektedir. 222 sayılı İlköğretim ve Eğitim Kanunu'na göre bu işlemle ilgili doğru değerlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kanun'a uygundur; çünkü bu ödenek içindeki personel gideri üst sınırı yüzde ellidir.",
+        "B": "Kanun'a uygundur; personel giderleri öncelikli olduğundan bütçenin tümü personele ayrılabilir.",
+        "C": "Kanun'a aykırıdır; bu fıkra ödeneğinin en fazla yüzde otuzu (3 milyon TL) personele ayrılabilir.",
+        "D": "Kanun'a aykırıdır; bu fıkra kapsamındaki ödenekten personel giderine hiç pay ayrılamaz.",
+        "E": "Kanun'a aykırıdır; bu fıkra için ayrılan ödeneğin en fazla yüzde yirmisi (2 milyon TL) personel giderine ayrılabilir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 78'inci maddesinin (b) fıkrası hükmüne göre, bu fıkrada gösterilen hizmetler için ayrılacak ödeneklerin %30'undan fazlası bu fıkrada gösterilen personel giderlerine ayrılamaz. 10 milyon TL'lik ödeneğin %30'u 3 milyon TL olduğundan 4,5 milyon TL (%45) ayrılması Kanun'a aykırıdır. En güçlü çeldirici olan D şıkkı personel giderine hiç pay ayrılamayacağını iddia ederek %30'luk yasal sınırı gözden kaçırmaktadır.",
+      "ilgili_kavramlar": [
+        "Personel Gideri Sınırı",
+        "Yüzde Otuz Üst Sınırı",
+        "Madde 78/b",
+        "İlköğretim Ödenekleri"
+      ]
+    }
+  ]
+}

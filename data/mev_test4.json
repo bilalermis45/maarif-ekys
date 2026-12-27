@@ -1,0 +1,180 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-657",
+  "modul_adi": "657 DMK ve 222 Sayılı İlköğretim Kanunu",
+  "test_no": 4,
+  "test_adi": "657 Kapsam İstisnaları, Çekilme-Askerlik ve 222 Kurum-İzin Esasları",
+  "sorular": [
+    {
+      "id": "mev-t4-s01",
+      "kazanim": "657 sayılı DMK kapsamına dâhil olan ve özel kanununa tabi olarak kapsam dışında kalan personeli bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun kapsam maddesine göre aşağıdakilerden hangisi özel kanunlarının hükümlerine tabi olup bu Kanun kapsamı dışında **kalır**?",
+      "siklar": {
+        "A": "İl özel idarelerinde çalışan memurlar",
+        "B": "Belediyelerde görev yapan memurlar",
+        "C": "Kefalet sandıklarında çalışan memurlar",
+        "D": "Sayıştay meslek mensupları ve savcıları",
+        "E": "Kanunlarla kurulan fonlarda çalışan memurlar"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "657 sayılı DMK'ya göre Anayasa Mahkemesi üyeleri, hâkim ve savcılar, Danıştay ve Sayıştay meslek mensupları ile Sayıştay savcı ve yardımcıları özel kanunlarına tabi olup 657 kapsamı dışındadır. İl özel idareleri, belediyeler, kanunla kurulan fonlar ve kefalet sandıklarında çalışan memurlar ise doğrudan 657 kapsamındadır.",
+      "ilgili_kavramlar": ["657 DMK Kapsam", "Özel Kanuna Tabi Olanlar", "Sayıştay"]
+    },
+    {
+      "id": "mev-t4-s02",
+      "kazanim": "222 sayılı Kanun'da mecburi ilköğretim çağı yaş ve ay başlangıç kuralını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre mecburi ilköğretim çağı hangi yaş gruplarını kapsar ve o yılın 31 Aralık tarihinde kaç ayını dolduran çocuklar için başlar?",
+      "siklar": {
+        "A": "5-13 yaş grubu — 60 ayını dolduranlar",
+        "B": "6-14 yaş grubu — 72 ayını dolduranlar",
+        "C": "7-15 yaş grubu — 84 ayını dolduranlar",
+        "D": "6-12 yaş grubu — 66 ayını dolduranlar",
+        "E": "5-14 yaş grubu — 69 ayını dolduranlar"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı Kanun'a göre mecburi ilköğretim çağı 6-14 yaş gruplarını kapsar ve çocuğun 5 yaşını bitirdiği yılın eylül ayı sonu / o yılın 31 Aralık tarihinde 72 ayını dolduran çocuklar için başlar. 66 veya 69 ay ifadeleri geçmiş yönetmelik tartışmalarından gelen güçlü çeldiricilerdir; kanundaki açık hüküm 6-14 yaş ve 72 aydır.",
+      "ilgili_kavramlar": ["222 Sayılı Kanun", "Mecburi İlköğretim Çağı", "72 Ay"]
+    },
+    {
+      "id": "mev-t4-s03",
+      "kazanim": "657 sayılı DMK'da izinsiz ve mazeretsiz görev terkinde çekilmiş sayılma süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre mezuniyetsiz veya kurumunca kabul edilen mazereti olmaksızın görevin kesintisiz kaç gün terk edilmesi hâlinde memur yazılı müracaat şartı aranmaksızın çekilmiş sayılır?",
+      "siklar": {
+        "A": "5 gün kesintisiz",
+        "B": "7 gün kesintisiz",
+        "C": "10 gün kesintisiz",
+        "D": "15 gün kesintisiz",
+        "E": "30 gün kesintisiz"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı DMK'nın çekilme hükmüne göre mezuniyetsiz veya kurumunca kabul edilen mazereti olmaksızın görevin kesintisiz 10 gün terk edilmesi hâlinde yazılı müracaat şartı aranmaksızın memurluktan çekilme isteğinde bulunulmuş sayılır. 5 gün süresi TBMM'deki bir aylık devamsızlık sınırı, 30 gün ise askerlik dönüşü başvuru süresidir.",
+      "ilgili_kavramlar": ["657 DMK Çekilme", "Kesintisiz 10 Gün", "Müstafi Sayılma"]
+    },
+    {
+      "id": "mev-t4-s04",
+      "kazanim": "657 sayılı DMK'da askerlik sonrası göreve dönüş ve çekilenlerin yeniden atanma sınırlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre askerlik dönüşü ve memurluktan çekilme süreçlerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Muvazzaf askerlik görevini tamamlayıp memuriyete dönmek isteyenler terhis tarihinden itibaren 30 gün içinde kurumlarına başvurmak zorundadır.\nII. Kurumlar, askerlik dönüşü başvuran ilgilileri başvuru tarihinden itibaren azami 30 gün içinde göreve başlatmak zorundadır.\nIII. Memurluktan kendi isteğiyle çekilenler en fazla üç defaya kadar yeniden memuriyete atanabilirler.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "657 sayılı DMK'ya göre askerlik dönüşü başvuru süresi terhisten itibaren 30 gün, kurumun göreve başlatma süresi de başvurudan itibaren azami 30 gündür. III. öncül yanlıştır çünkü memurluktan kendi istekleriyle çekilen veya çekilmiş sayılanlar üç değil en fazla 'iki defadan fazla olmamak üzere' (en çok 2 kez) yeniden atanabilirler.",
+      "ilgili_kavramlar": ["Askerlik Dönüşü 30 Gün", "Yeniden Atanma", "İki Defa Sınırı"]
+    },
+    {
+      "id": "mev-t4-s05",
+      "kazanim": "222 sayılı Kanun'da ilköğretim kurumlarının kurulma esaslarını ve öğretmen-yönetici izinlerini analiz etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre ilköğretim kurumlarının kuruluş ve izin esasları hakkında aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "İlköğretim kurumlarının ilkokul ve ortaokul olarak bağımsız okullar hâlinde kurulması esastır.",
+        "B": "İmkân ve şartlara göre ortaokullar, ilkokullarla veya liselerle birlikte de kurulabilir.",
+        "C": "İlköğretim kurumlarının açılma ve kapanma zamanları MEB yönetmeliği ile düzenlenir.",
+        "D": "Eğitim kurumlarında öğretmenler yaz tatilinde aralıksız iki ay izinlidirler.",
+        "E": "Okul müdürleri ile müdür yardımcıları da tatilde iki ay aralıksız birlikte izin kullanırlar."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı Kanun'a göre öğretmenler aralıksız iki ay izinliyken, okul müdürleri ile müdür yardımcıları izinlerini tatil aylarında okul işlerini ayarlamak ve düzenlemek şartıyla ve sıra ile kullanırlar; birlikte aralıksız iki ay tatil yapamazlar. A ve B seçenekleri ise bağımsız kuruluş esasını ve istisnasını doğru yansıtır.",
+      "ilgili_kavramlar": ["222 Sayılı Kanun", "Yönetici İzni", "Sıra ile İzin", "Bağımsız Kuruluş"]
+    },
+    {
+      "id": "mev-t4-s06",
+      "kazanim": "657 sayılı DMK'da özel kanunlarına tabi olan sanatkâr ve güvenlik personelini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun kapsam hükmüne göre aşağıda sayılan personelden hangileri özel kanunlarının hükümlerine tabidir?\n\nI. Spor-Toto Teşkilatında çalışan personel\nII. Emniyet Teşkilatı mensupları ile subay ve astsubaylar\nIII. Cumhurbaşkanlığı Senfoni Orkestrası üyeleri ve Devlet Tiyatrosu sanatkâr memurları",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı DMK'nın 1. maddesinde Spor-Toto Teşkilatı personeli, TSK/Jandarma askeri personeli ve Emniyet Teşkilatı mensupları ile Cumhurbaşkanlığı Senfoni Orkestrası, Devlet Tiyatrosu, Devlet Opera ve Balesi sanatkâr memurlarının özel kanun hükümlerine tabi olduğu açıkça belirtilmiştir. Özellikle Spor-Toto personeli ile Beden Terbiyesi Bölge Müdürlüğü memurları (657'ye tabi) sıkça karıştırılan güçlü çeldiricilerdir.",
+      "ilgili_kavramlar": ["657 Kapsam İstisnaları", "Spor-Toto", "Emniyet Teşkilatı"]
+    },
+    {
+      "id": "mev-t4-s07",
+      "kazanim": "222 sayılı Kanun'da 'Aile Başkanı' tanımı ile yetiştirici-tamamlayıcı kurs açabilecekleri analiz etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre veli veya vasi durumunda bulunmadığı hâlde ilköğretime devama mecbur çocukları sürekli olarak yanında bulunduran, barındıran yahut çalıştıran kişi hangi kavramla adlandırılır?",
+      "siklar": {
+        "A": "Aile başkanı",
+        "B": "Harcama yetkilisi",
+        "C": "Okul koruma temsilcisi",
+        "D": "Muhtarlık vekili",
+        "E": "Gezici rehber görevlisi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı Kanun'da veli veya vasi durumunda bulunmadığı hâlde ilköğretime devama mecbur olan çocukları sürekli olarak yanında bulunduran, barındıran yahut çalıştıran kişi 'Aile Başkanı' olarak tanımlanır ve çocukların okula devamından sorumlu tutulur. Diğer seçenekler başka kanun veya okul görevlerine ait çeldiricilerdir.",
+      "ilgili_kavramlar": ["Aile Başkanı", "222 Sayılı Kanun", "Devam Sorumluluğu"]
+    },
+    {
+      "id": "mev-t4-s08",
+      "kazanim": "657 sayılı DMK'da memurun çekilme isteği sonrası bir aylık bekleme ve devir kuralını okul vakasına uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede görev yapan ve yazılı müracaatla memurluktan çekilme isteğinde bulunan bir memur, dilekçesini verdikten 3 gün sonra yerine yeni bir görevli ya da vekil atanmasını ve istifasının kabulünü beklemeden okuldan ayrılmak istemektedir. Okul müdürünün 657 sayılı DMK'ya göre memura yapması gereken en doğru yasal hatırlatma aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yerine atanan veya kabul beklenir; 1 ayda gelmezse üste haber verip ayrılır.",
+        "B": "Yazılı çekilme dilekçesi verildiği an memurluk sıfatı hemen sona erer ve bekleme gerekmez.",
+        "C": "Çekilmek isteyen memur yerine atanan gelmese dahi en az altı ay boyunca okuldan ayrılamaz.",
+        "D": "Yerine vekil atanmamış olsa bile memur 7 günün sonunda haber vermeden görevi bırakabilir.",
+        "E": "Çekilme talebi yalnızca il valisinin onayı alındıktan sonra dilekçe kaydına alınabilir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "657 sayılı DMK'ya göre çekilmek isteyen memur yerine atanan kimsenin gelmesine veya çekilme isteğinin kabulüne kadar görevine devam eder; yerine atanan kimse bir aya kadar gelmediği veya yerine bir vekil atanmadığı takdirde üstüne haber vererek görevini bırakabilir. B seçeneği usulsüz çekilmeye yol açacağı için yanlıştır.",
+      "ilgili_kavramlar": ["Usulüne Uygun Çekilme", "Bir Ay Bekleme", "657 DMK"]
+    },
+    {
+      "id": "mev-t4-s09",
+      "kazanim": "222 sayılı Kanun'da tek öğretmenli okulların yaz tatili izin düzenlemesini yöneticilik vakasında çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Nüfusun dağınık olduğu bir ilçede tek öğretmenli bir köy ilkokulunun yaz tatili döneminde okulun ve demirbaşların korunması da gözetilerek öğretmenin yaz tatili izninin planlanması gerekmektedir. 222 sayılı İlköğretim ve Eğitim Kanunu'na göre bu izin planlaması kimler tarafından ayarlanır?",
+      "siklar": {
+        "A": "Yalnızca köy muhtarı ile okul aile birliği yönetim kurulu başkanı tarafından",
+        "B": "Bölge İlköğretim Müfettişleri ile İlçe Eğitim Müdürü tarafından",
+        "C": "Yalnızca İl Millî Eğitim Müdürlüğü Teftiş Kurulu Başkanlığı tarafından",
+        "D": "Sadece ilçe kaymakamı ile ilçe jandarma komutanlığı tarafından",
+        "E": "Yalnızca öğretmenin kendi yazılı bildirimi ve veli kurulunun onayıyla"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı Kanun'da tek öğretmenli okullarda öğretmenlerin yaz tatili izinlerinin, okul ve kurumların korunması da göz önünde tutularak Bölge İlköğretim Müfettişleriyle İlçe Eğitim Müdürü tarafından ayarlanacağı açıkça hükme bağlanmıştır. Okul müdürü ve müdür yardımcılarının izinleri ise okul işlerini düzenlemek şartıyla sıra ile kullanılır.",
+      "ilgili_kavramlar": ["Tek Öğretmenli Okul", "Yaz Tatili İzni", "222 Sayılı Kanun"]
+    },
+    {
+      "id": "mev-t4-s10",
+      "kazanim": "222 sayılı Kanun'da mecburi çağda yurt dışında veya sağlık nedeniyle okul dışında eğitim görenlerin durumunu uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul müdürüne, mecburi ilköğretim çağında olmasına rağmen uzun süre yurt dışında bulunduğu için Türkiye'de bir ilköğretim okuluna devam edememiş ancak özel olarak öğretim görmüş bir öğrencinin velisi kayıt başvurusunda bulunmuştur. 222 sayılı Kanun'a göre bu öğrenci hakkında nasıl işlem yapılır?",
+      "siklar": {
+        "A": "Yaşına ve seviyesine bakılmaksızın zorunlu olarak ilkokul birinci sınıftan başlatılır.",
+        "B": "Yurt dışında özel öğretim gördüğü için resmî ilköğretim okullarına kaydı yapılamaz.",
+        "C": "İmtihanla yaşına göre layık olduğu sınıfa veya mezuniyet sınavına alınır.",
+        "D": "Yalnızca isteğe bağlı tamamlayıcı kurslara yönlendirilir, diploma hakkı tanınmaz.",
+        "E": "Mecburi ilköğretim çağı bitene kadar yalnızca açık öğretim lisesinde bekletilir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı Kanun'a göre mecburi öğretim çağında olup memleket dışında bulunmak, oturduğu yerde okul bulunmamak veya sağlık durumu dolayısıyla ilköğretim okuluna devam edemeyip özel olarak öğretim gören vatandaşlar imtihanla ve yaşlarına göre layık oldukları ilköğretim okulu sınıflarına veya mezuniyet imtihanlarına alınırlar. A seçeneği yaşı ve düzey tespit sınavını göz ardı ettiği için yanlıştır.",
+      "ilgili_kavramlar": ["Özel Öğretim Görenler", "Seviye/Mezuniyet İmtihanı", "222 Sayılı Kanun"]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-cografya",
+  "modul_adi": "Türkiye Coğrafyası",
+  "test_no": 4,
+  "test_adi": "Konu Testi 15 — Türkiye Fiziki, Beşerî ve Ekonomik Coğrafyası",
+  "sorular": [
+    {
+      "id": "gk-t4-s01",
+      "kazanim": "Türkiye'deki kırıklı (Horst) dağların bölgesel dağılışını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ege Bölgesi'ndeki Kaz, Madra, Yunt, Boz, Aydın ve Menteşe dağlarının yanı sıra, Akdeniz Bölgesi'nde yer kabuğunun kırılmasıyla (horst) oluşmuş dağ sırası aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Bolkar Kıvrım Dağları",
+        "B": "Nur (Amanos) Dağları",
+        "C": "Erciyes Volkanik Dağı",
+        "D": "Kaçkar Sıradağları",
+        "E": "Aladağlar Kıvrım Kuşağı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Türkiye'de kırıklı (horst) dağlar ağırlıklı olarak Ege Bölgesi'nde (Kaz, Madra, Yunt, Boz, Aydın, Menteşe) toplanmakla birlikte, Akdeniz Bölgesi'ndeki Nur (Amanos) Dağları da kırıklı yapıdadır ve doğusundaki Amik Ovası graben özelliği taşır. Bolkar, Aladağlar ve Kaçkar dağları ise Alp orojeneziyle oluşan kıvrım dağlarıdır.",
+      "ilgili_kavramlar": ["Kırıklı Dağlar", "Horst ve Graben", "Nur (Amanos) Dağları"]
+    },
+    {
+      "id": "gk-t4-s02",
+      "kazanim": "Türkiye'de görülmeyen kıyı tiplerinin matematik ve özel konum gerekçelerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye kıyılarında Fiyort ve Skyer tipi kıyıların görülmemesi enlem (matematik konum) ile açıklanırken, Haliç (Estuar) ve Watt tipi kıyıların görülmemesinin temel nedeni aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Türkiye'nin ortalama yükseltisinin 1132 metreyi aşan engebeli yapıda olması",
+        "B": "Karadeniz ve Akdeniz kıyılarında sıradağların kıyı çizgisine paralel uzanması",
+        "C": "Ülkedeki akarsuların büyük bölümünün yalnızca iç kapalı havzalara dökülmesi",
+        "D": "Okyanuslara kıyısının bulunmaması nedeniyle güçlü gel-git görülmemesi",
+        "E": "Kıyı bölgelerinde yıl boyunca yalnızca mekanik çözülmenin etkili olması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Haliç (Estuar) ve Watt tipi kıyılar, okyanus kıyılarındaki güçlü gel-git genliği sonucunda şekillenir; Türkiye'nin okyanuslara kıyısı olmaması (özel konum) nedeniyle bu kıyı tipleri görülmez. İstanbul'daki Haliç ise adıyla karıştırılmamalıdır; oluşum bakımından akarsu vadisinin sular altında kalmasıyla oluşan Ria tipi kıyıdır.",
+      "ilgili_kavramlar": ["Haliç ve Watt Kıyı Tipi", "Özel Konum", "Türkiye Kıyı Tipleri"]
+    },
+    {
+      "id": "gk-t4-s03",
+      "kazanim": "Türkiye'yi etkileyen soğuk ve sıcak yerel rüzgârların yön ve etkilerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye'de güneybatı yönünden eserek sıcaklığı artıran, özellikle Marmara ve Ege'de kış aylarında hızlı kar erimelerine ve deniz ulaşımında aksamalara yol açabilen sıcak yerel rüzgâr aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Lodos",
+        "B": "Karayel",
+        "C": "Yıldız",
+        "D": "Poyraz",
+        "E": "Samyeli"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Türkiye'yi etkileyen sıcak yerel rüzgârlardan (Samyeli, Kıble, Lodos) güneybatıdan esen Lodos, sıcaklığı artırır ve kışın ani kar erimelerine neden olur. En yakın çeldirici olan Samyeli ise güneydoğudan (çöl üzerinden) esen kuru ve kavurucu rüzgârdır; Karayel, Yıldız ve Poyraz ise kuzeyden esen soğuk rüzgârlardır.",
+      "ilgili_kavramlar": ["Lodos", "Yerel Rüzgârlar", "Türkiye İklimi"]
+    },
+    {
+      "id": "gk-t4-s04",
+      "kazanim": "Türkiye'nin maden varlıklarını ve çıkarıldığı merkezleri tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Oda sıcaklığında sıvı hâlde bulunan tek metalik maden olan ve Türkiye'de İzmir (Ödemiş) ile Konya (Sarayönü) çevrelerinde çıkarılan yer altı kaynağı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Boksit cevheri",
+        "B": "Krom yatakları",
+        "C": "Fosfat madeni",
+        "D": "Volfram madeni",
+        "E": "Cıva madeni"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Doğada sıvı hâlde bulunan tek metalik maden olan cıva, Türkiye'de İzmir-Ödemiş ve Konya-Sarayönü yataklarında çıkarılır. Boksit Konya-Seydişehir'de, fosfat Mardin-Mazıdağı'nda, volfram Bursa-Uludağ'da, krom ise Elazığ-Guleman ve Muğla çevresinde çıkarılmaktadır.",
+      "ilgili_kavramlar": ["Cıva", "Türkiye Madenleri", "Ekonomik Coğrafya"]
+    },
+    {
+      "id": "gk-t4-s05",
+      "kazanim": "Türkiye'nin akarsu havzaları ve göl oluşum tiplerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'nin akarsuları ve göllerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Meriç ve Asi nehirleri yurt dışından doğup Türkiye topraklarından denize dökülen akarsulardır.\nII. Fırat, Dicle, Çoruh, Aras ve Kura nehirleri Türkiye topraklarından doğup sularını ülke dışına boşaltır.\nIII. Büyükçekmece, Küçükçekmece ve Terkos gölleri, Doğu Anadolu'da yer alan volkanik set gölleri grubundadır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Meriç ve Asi dışarıdan gelip Türkiye'den denize dökülen; Fırat, Dicle, Çoruh, Aras ve Kura ise bizden doğup yurt dışına dökülen akarsulardır. III. öncül yanlıştır çünkü Büyükçekmece, Küçükçekmece ve Terkos Marmara'daki kıyı set (lagün) gölleridir; Doğu Anadolu'daki volkanik set gölleri ise Balık, Haçlı, Çıldır, Erçek, Van ve Nazik gölleridir.",
+      "ilgili_kavramlar": ["Türkiye Akarsuları", "Lagün Gölleri", "Volkanik Set Gölleri"]
+    },
+    {
+      "id": "gk-t4-s06",
+      "kazanim": "Türkiye'de devlet denetimindeki tarım ürünlerinin kontrol gerekçelerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de bazı tarım ürünlerinin ekiminin devlet denetimine tabi tutulmasına ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Çeltik (pirinç) tarımı, sulak ortamlarda sıtma hastalığına yol açan sivrisinek üremesini önlemek amacıyla yerleşim yerlerine uzaklık bakımından denetlenir.\nII. Haşhaş ve kenevir ekimi, uyuşturucu madde üretimini engellemek amacıyla devlet iznine bağlı olarak yürütülür.\nIII. Tütün tarımı, üretim miktarını sınırsız biçimde artırmak amacıyla kalite denetiminden tamamen muaf tutulmuştur.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Türkiye'de pirinç (çeltik) sıtma riskini önlemek, haşhaş ve kenevir ise uyuşturucu üretimini denetlemek amacıyla devlet kontrolünde ekilir. III. öncül yanlıştır çünkü tütün tarımı da düşük kaliteli üretimi önleyip dış piyasa değerini ve kaliteyi korumak amacıyla devlet denetiminde tutulan ürünler arasındadır.",
+      "ilgili_kavramlar": ["Devlet Denetimindeki Tarım Ürünleri", "Çeltik", "Haşhaş", "Tütün"]
+    },
+    {
+      "id": "gk-t4-s07",
+      "kazanim": "Türkiye'nin ovaları ve platolarının oluşum ve ekonomik özelliklerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'nin başlıca ovaları ve platolarına ilişkin aşağıdaki bilgilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Seyhan ve Ceyhan nehirlerinin oluşturduğu Çukurova, Türkiye'nin en geniş delta ovasıdır.",
+        "B": "Tefenni, Acıpayam, Korkuteli, Kestel ve Elmalı, Akdeniz Bölgesi'ndeki başlıca karstik (polye) ovalardır.",
+        "C": "Cihanbeyli, Haymana, Bozok, Obruk ve Uzunyayla platoları İç Anadolu Bölgesi'nde geniş yer kaplar.",
+        "D": "Erzurum-Kars platosu kalkerli karstik yapıda olup kış ılıklığı nedeniyle turunçgil tarımına uygundur.",
+        "E": "Marmara'daki Çatalca-Kocaeli platosu, Türkiye'de aşınım platosu özelliğinin ve kentleşmenin en belirgin örneğidir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Erzurum-Kars platosu kalkerli karstik yapıda değil, lav örtülerinden oluşan volkanik bir platodur; sert karasal iklim ve yaz yağışları nedeniyle turunçgil tarımına değil büyükbaş mera hayvancılığına uygundur. Karstik plato örnekleri ise Akdeniz'deki Teke ve Taşeli platolarıdır.",
+      "ilgili_kavramlar": ["Erzurum-Kars Platosu", "Karstik Ovalar", "Delta Ovaları", "Aşınım Platosu"]
+    },
+    {
+      "id": "gk-t4-s08",
+      "kazanim": "Türkiye'nin enerji kaynakları ve bölgesel dağılışını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'nin enerji kaynaklarına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Türkiye'de çıkarılan ham petrolün çok büyük bölümü Güneydoğu Anadolu Bölgesi'ndeki Raman, Garzan ve Adıyaman sahalarından elde edilir.\nII. Üçüncü jeolojik zamanda oluşan linyit yatakları Afşin-Elbistan, Soma, Yatağan ve Seyitömer başta olmak üzere ülkenin birçok bölgesinde bulunur.\nIII. Denizli Sarayköy ve Aydın Germencik, Türkiye'de jeotermal enerjiden elektrik üretilen başlıca merkezler arasındadır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Türkiye'nin petrol üretiminin yaklaşık %98'i Güneydoğu Anadolu'dan (Raman, Garzan, Adıyaman) sağlanır; 3. jeolojik zamana ait linyit ülke geneline yayılmıştır ve fay hatları boyunca gelişen jeotermal enerji Denizli Sarayköy ile Aydın Germencik'te elektrik üretiminde kullanılır. Bu nedenle üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["Petrol", "Linyit", "Jeotermal Enerji", "Türkiye Enerji Kaynakları"]
+    },
+    {
+      "id": "gk-t4-s09",
+      "kazanim": "Türkiye'de hayvancılık yöntemleri ve orman varlığının dağılışını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de hayvancılık ve ormancılık faaliyetleriyle ilgili aşağıdaki yargılardan hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Yaz yağışları sayesinde gür çayırların geliştiği Erzurum-Kars ve Doğu Karadeniz'de büyükbaş mera hayvancılığı yaygındır.",
+        "B": "Besi ve ahır hayvancılığı, doğal otlaklara bağlı olduğu için iklime en bağımlı yetiştiricilik türüdür.",
+        "C": "Şeker fabrikalarının çevresinde şeker pancarı küspesinin hayvan yemi olarak değerlendirilmesi besi hayvancılığını geliştirmiştir.",
+        "D": "Türkiye ormanlarının en büyük payı Karadeniz ve Akdeniz bölgelerinde bulunurken en düşük orman oranı Güneydoğu Anadolu'dadır.",
+        "E": "Taşeli ve Teke platolarında engebeli ve makilik araziler kıl keçisi yetiştiriciliği, Güney Marmara ise ipek böcekçiliği açısından öne çıkar."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "İklim dalgalanmalarına ve doğal otlaklara bağımlı olan yetiştiricilik türü besi ve ahır hayvancılığı değil, mera hayvancılığıdır; besi ve ahır hayvancılığı ise modern yemleme sayesinde iklime bağımlılığı en düşük ve verimi en yüksek yöntemdir. Şeker fabrikası çevresindeki küspe kullanımı ve bölgesel orman dağılımı doğru bilgilerdir.",
+      "ilgili_kavramlar": ["Besi ve Ahır Hayvancılığı", "Mera Hayvancılığı", "Türkiye Ormanları"]
+    },
+    {
+      "id": "gk-t4-s10",
+      "kazanim": "Türkiye'nin demografik yapısını, cinsiyet dengesini ve kentleşme oranlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'nin nüfus ve kentleşme özelliklerine ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Yoğun göç veren kırsal bölgelerde kadın nüfus oranı, yoğun göç alan sanayi kentlerinde ise erkek nüfus oranı görece yüksektir.\nII. Hızlı nüfus artışı okul ve hastane gibi demografik yatırım ihtiyacını artırırken mal ve hizmet talebini canlandırarak ekonomik çeşitliliğe de katkı sağlayabilir.\nIII. Türkiye'de kentleşme oranının en yüksek olduğu bölge Karadeniz, en düşük olduğu bölge ise Marmara'dır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "İç göçlere ağırlıklı olarak erkek işgücü katıldığı için göç veren bölgelerde kadın, göç alan sanayi kentlerinde erkek nüfus oranı daha yüksektir; hızlı nüfus artışının hem demografik yatırım yükü gibi olumsuz hem talep artışı gibi olumlu etkileri vardır. III. öncül yanlıştır çünkü kentleşme oranı en yüksek bölge Marmara, en düşük bölge ise Karadeniz'dir.",
+      "ilgili_kavramlar": ["Cinsiyet Oranı", "Hızlı Nüfus Artışı", "Kentleşme Oranı"]
+    },
+    {
+      "id": "gk-t4-s11",
+      "kazanim": "Tarımsal nüfus yoğunluğu kavramını eğitim yatırımı planlaması senaryosunda yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Derslik ve taşımalı eğitim planlaması yapan bir şube müdürü, iki farklı ilçenin beşerî coğrafya raporunu incelemiştir:\n- K İlçesi (Doğu Karadeniz'de dağlık bir ilçe): Tarımsal nüfus yoğunluğu yüksek görünmektedir.\n- L İlçesi (İç Anadolu'da geniş ve düz bir ovada yer alan ilçe): Tarımsal üretim hacmi yüksek olmasına karşın tarımsal nüfus yoğunluğu K İlçesinden oldukça düşük çıkmıştır.\n\nK İlçesinde tarımsal nüfus yoğunluğunun L İlçesinden yüksek çıkmasının temel coğrafi gerekçesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "K İlçesinde yıllık ortalama güneşlenme süresinin ve buharlaşma şiddetinin çok yüksek olması",
+        "B": "L İlçesinde yılın büyük bölümünde yalnızca büyükbaş ahır hayvancılığının yürütülmesi",
+        "C": "K İlçesinde sanayi tesisleri ve liman ticaretinin kırsal tarım faaliyetlerini geri plana itmesi",
+        "D": "L İlçesinin yüzölçümünün çok küçük olması sebebiyle ekili-dikili alanların hızla daralması",
+        "E": "K İlçesinde yer şekillerinin engebeli olması nedeniyle tarım alanlarının dar kalması"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Tarımsal nüfus yoğunluğu, tarımla geçinen nüfusun toplam tarım alanına bölünmesiyle hesaplanır; bu nedenle dağlık ve engebeli Doğu Karadeniz'de tarım alanları dar ve parçalı olduğu için yoğunluk yüksek, geniş ovalı İç Anadolu'da ise tarım alanı geniş olduğu için yoğunluk düşük çıkar. Sanayi ve liman ticareti ise tarımsal yoğunluğu yükseltmez, aksine tarım dışı nüfusu artırır.",
+      "ilgili_kavramlar": ["Tarımsal Nüfus Yoğunluğu", "Yer Şekilleri", "Beşerî Coğrafya"]
+    },
+    {
+      "id": "gk-t4-s12",
+      "kazanim": "Türkiye'deki petrol rafinerilerinin dağılışını okul proje çalışması senaryosunda denetleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede 'Türkiye Enerji ve Sanayi Haritası' projesini denetleyen Coğrafya öğretmeni Selin Hanım, bir öğrenci grubunun petrol rafinerilerini gösteren haritaya yanlışlıkla tarihsel veya güncel olarak petrol rafinerisi bulunmayan, ancak taşkömürü üretimiyle tanınan bir ili de eklediğini tespit etmiştir.\n\nÖğrencilerin projeyi düzeltmek için petrol rafinerileri listesinden çıkarması gereken merkez aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Zonguldak",
+        "B": "Kırıkkale",
+        "C": "İzmit (İPRAŞ)",
+        "D": "İzmir (Aliağa)",
+        "E": "Mersin (ATAŞ)"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Türkiye'deki beş klasik petrol rafinerisi merkezi Batman, İzmir (Aliağa), Kırıkkale, İzmit (İPRAŞ) ve Mersin (ATAŞ) olarak bilinmektedir; ancak Mersin ATAŞ'ta 2004 yılından itibaren rafinaj faaliyeti durdurulmuş olup tesis depolama ve terminal merkezi olarak hizmet vermektedir. Zonguldak ise petrol rafinerisinin bulunduğu bir il değil, 1. jeolojik zamana ait taşkömürü havzasının ve demir-çelik sanayisinin enerji kaynağı merkezidir.",
+      "ilgili_kavramlar": ["Petrol Rafinerileri", "Taşkömürü", "Türkiye Sanayisi"]
+    },
+    {
+      "id": "gk-t4-s13",
+      "kazanim": "Kırsaldan kente iç göçü önleme politikalarını okul yöneticileri çalıştayı senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Doğu Anadolu'daki bir ilçede öğrenci sayılarının her yıl göç nedeniyle azaldığını gören okul müdürleri, yerel kalkınma çalıştayında kırsaldan kente göçü azaltmaya yönelik öneriler geliştirmiştir.\n\nBu çalıştayda gündeme getirilen aşağıdaki uygulamalardan hangisinin kırsaldan kente iç göçü azaltıcı bir etki oluşturması **beklenmez**?",
+      "siklar": {
+        "A": "Tarımda sulama imkânlarının yaygınlaştırılarak birim alandan elde edilen gelirin artırılması",
+        "B": "İklime bağımlı mera hayvancılığı yerine verimi yüksek besi ve ahır hayvancılığının desteklenmesi",
+        "C": "Tarıma dayalı küçük ve orta ölçekli sanayi tesislerinin kırsal merkezlere yönlendirilmesi",
+        "D": "Kırsal alanlarda sulama yerine nadaslı ve ekstansif tarım yönteminin yaygınlaştırılması",
+        "E": "Kırsal yerleşmelerde eğitim, sağlık, ulaşım ve iletişim altyapı yatırımlarının güçlendirilmesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Nadaslı (toprağı bir yıl boş bırakan) ve iklime bağımlı ekstansif tarım yöntemi verimi düşürüp erozyonu artırdığı için kırsal geliri azaltır ve göçü önlemek yerine hızlandırır. Buna karşılık sulamalı intansif tarım, besi hayvancılığı, tarıma dayalı sanayinin kıra kaydırılması ve eğitim-altyapı yatırımları iç göçü azaltan temel politikalardır.",
+      "ilgili_kavramlar": ["İç Göçü Önleme", "Nadas Tarımı", "Ekstansif Tarım", "İntansif Tarım"]
+    },
+    {
+      "id": "gk-t4-s14",
+      "kazanim": "Türkiye'nin üç ana iklim tipini yağış oluşumu ve bitki örtüsüyle ders senaryosunda eşleştirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Coğrafya öğretmeni Melek Hanım, Türkiye'nin iklim çeşitliliğini kavratmak için öğrencilere üç özellik kartı dağıtmıştır:\n- 1. Kart: En fazla yağış kış mevsiminde ve cephesel kökenli düşer; doğal bitki örtüsü kızılçam ve makidir.\n- 2. Kart: Her mevsim yağışlıdır, en fazla yağış sonbaharda yamaç (orografik) yağışı şeklinde görülür; geniş yapraklı ormanlar yaygındır.\n- 3. Kart: En fazla yağış ilkbaharda konveksiyonel (yükselim) yağışı olarak düşer; doğal bitki örtüsü bozkırdır.\n\nÖğrencilerin bu üç kartı doğru eşleştirdiği iklim sıralaması aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Karasal iklim – Akdeniz iklimi – Karadeniz iklimi",
+        "B": "Akdeniz iklimi – Karadeniz iklimi – Karasal iklim",
+        "C": "Karadeniz iklimi – Akdeniz iklimi – Sert karasal iklim",
+        "D": "Akdeniz iklimi – Step karasal iklimi – Karadeniz iklimi",
+        "E": "Geçiş iklimi – Karadeniz iklimi – Akdeniz kıyı iklimi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Kışın cephesel yağış alan ve maki-kızılçam örtüsüne sahip olan 1. kart Akdeniz iklimini; her mevsim yağışlı, sonbahar ağırlıklı orografik yağışlı ve geniş yapraklı ormanlı 2. kart Karadeniz iklimini; ilkbahar konveksiyonel yağışlı ve bozkır örtülü 3. kart ise Karasal iklimi tanımlar. D seçeneği ikinci ve üçüncü iklimleri ters sırayla verdiği için çeldiricidir.",
+      "ilgili_kavramlar": ["Akdeniz İklimi", "Karadeniz İklimi", "Karasal İklim", "Yağış Türleri"]
+    },
+    {
+      "id": "gk-t4-s15",
+      "kazanim": "Türkiye'nin ulaşım coğrafyası verilerini meslek lisesi alan çalışması senaryosunda yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir mesleki ve teknik Anadolu lisesinde ulaştırma hizmetleri alan şefi, öğrencilere Türkiye'nin ulaşım yapısına dair şu verileri sunmuştur:\n- Türkiye'de yolcu taşımacılığının yaklaşık %90'ı, yük taşımacılığının ise yaklaşık %70'i karayoluyla yapılmaktadır.\n- Dağ sıralarının genel olarak doğu-batı yönünde uzanması, kuzey-güney doğrultulu ulaşım maliyetlerini yükseltmektedir.\n- Anadolu topraklarındaki ilk demiryolu hattı 1866 yılında İzmir-Aydın arasında işletmeye açılmıştır.\n\nSunulan bu veriler ışığında Türkiye'nin ulaşım coğrafyasına ilişkin aşağıdaki değerlendirmelerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Türkiye'de demiryolu ağı, yolcu taşımacılığında karayolundan daha yüksek paya sahip bulunmaktadır.",
+        "B": "Kuzey-güney yönlü ulaşım hatları, doğu-batı yönlü hatlara kıyasla çok daha az geçit ve tünel gerektirir.",
+        "C": "Yer şekillerinin uzanış yönü, ulaşım güzergâhlarını ve altyapı maliyetlerini doğrudan etkilemektedir.",
+        "D": "Anadolu'da ilk demiryolu yatırımı Cumhuriyetin ilanından sonra Doğu Karadeniz kıyılarında başlamıştır.",
+        "E": "Karayolu taşımacılığı yalnızca şehir içi kısa mesafelerde kullanılıp yük taşımacılığında etkisiz kalmaktadır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Türkiye'de sıradağların doğu-batı yönünde uzanması, doğu-batı ulaşımını kolaylaştırırken kuzey-güney doğrultusunda çok sayıda geçit ve tünel gerektirdiğinden altyapı maliyetlerini doğrudan artırmaktadır. İlk demiryolu ise Cumhuriyet'ten önce, 1866'da Ege'de (İzmir-Aydın) açıldığı için D seçeneği hatalıdır.",
+      "ilgili_kavramlar": ["Türkiye Ulaşım Yolları", "Karayolu Taşımacılığı", "İzmir-Aydın Demiryolu"]
+    }
+  ]
+}

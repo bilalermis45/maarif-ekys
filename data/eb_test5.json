@@ -1,0 +1,328 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-yeterlilik",
+  "modul_adi": "Eğitim Yöneticilerinin Yeterlilik Alanları",
+  "test_no": 5,
+  "test_adi": "Konu Testi 15 — Okul Yöneticisinin Öğretimsel Liderlik, Etik ve İletişim Yeterlilikleri",
+  "sorular": [
+    {
+      "id": "eb-t5-s01",
+      "kazanim": "Okul yöneticisinin rollerinin 1960'lı, 1980'li ve 1990'lı yıllardaki tarihsel dönüşümünü bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Yönetim bilimindeki gelişmelere paralel olarak okul yöneticisinin ağırlıklı rolü tarihsel süreçte dönüşüm geçirmiştir. Okul yöneticisinin sırasıyla 1960'lı, 1980'li ve 1990'lı yıllarda bütünleştiği roller aşağıdakilerin hangisinde doğru olarak verilmiştir?",
+      "siklar": {
+        "A": "Eğitimsel lider – Program yöneticisi – Bürokratik denetçi",
+        "B": "Transformasyonel lider – Disiplin koyucu – Program yöneticisi",
+        "C": "Program yöneticisi – Eğitimsel lider – Transformasyonel lider",
+        "D": "Süper lider – Çatışma uzlaştırıcı – Program yöneticisi",
+        "E": "Öğrenen okul lideri – Kaynak uzmanı – Eğitimsel lider"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Yönetim literatüründe okul yöneticisinin rolleri sırasıyla 1960'lı yıllarda program yöneticisi, 1980'li yıllarda eğitimsel lider, 1990'lı yıllarda ise transformasyonel (dönüşümcü) lider rolleriyle bütünleşmiştir. En güçlü çeldirici olan A seçeneğinde 1960 ve 1980 dönemlerinin rolleri ters sıralanmıştır.",
+      "ilgili_kavramlar": [
+        "Okul Yöneticisi Rolleri",
+        "Program Yöneticisi",
+        "Eğitimsel Lider",
+        "Transformasyonel Lider"
+      ]
+    },
+    {
+      "id": "eb-t5-s02",
+      "kazanim": "Okul yöneticisinin literatürde tanımlanan altı temel rolünü ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Okul yönetimi literatüründe okul yöneticisinin sahip olduğu altı önemli rol arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Merkezî sınav sorusu hazırlayıcısı",
+        "B": "İnsan ilişkilerini kolaylaştırıcı",
+        "C": "Öğretimsel lider ve değerlendirici",
+        "D": "Disiplin koyucu ve kural uygulayıcı",
+        "E": "Çatışma uzlaştırıcı ve yönetici"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Okul yönetimi literatüründe okul yöneticisinin altı önemli rolü; yöneticilik, öğretimsel lider, disiplin koyucu, insan ilişkilerini kolaylaştırıcı, değerlendirici ve çatışma uzlaştırıcı olarak sıralanmaktadır. Değerlendirici ve disiplin koyucu roller okul içi süreçlere ilişkin olup merkezî sınav sorusu hazırlayıcılığı bu altı temel rol arasında yer almaz.",
+      "ilgili_kavramlar": [
+        "Okul Yöneticisi Rolleri",
+        "Öğretimsel Lider",
+        "Çatışma Uzlaştırıcı"
+      ]
+    },
+    {
+      "id": "eb-t5-s03",
+      "kazanim": "Katz'ın yönetici yeterlik alanlarından insancıl yeterliklerin kapsamını kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Katz'ın (1956) üçlü yeterlik sınıflamasında; yöneticinin gerek bire bir gerekse grup olarak insanlarla etkili biçimde çalışabilmesi, işgörenleri güdülemesi, bireysel farklılıkları gözetmesi ve grup içinde uzlaşma ile iş birliği kurabilmesi hangi yeterlik alanı kapsamında değerlendirilir?",
+      "siklar": {
+        "A": "Teknik uzmanlık yeterlikleri",
+        "B": "Kavramsal ve sistem yeterlikleri",
+        "C": "Okul maliyesi yeterlikleri",
+        "D": "İnsancıl ilişki yeterlikleri",
+        "E": "Bina ve işletme yeterlikleri"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Katz'a göre insancıl yeterlikler; birey ve grupları anlama, güdüleme, grup dinamiğini bilme, moral oluşturma, güven, uzlaşma ve grup içinde iş birliği kurabilme becerilerini kapsar. Teknik yeterlikler bütçe, bina ve prosedür uzmanlığına; kavramsal yeterlikler ise okulu bir bütün ve kuramsal bağlam içinde görebilme gücüne ilişkindir.",
+      "ilgili_kavramlar": [
+        "Katz Yeterlikleri",
+        "İnsancıl Yeterlikler",
+        "Grup Dinamiği"
+      ]
+    },
+    {
+      "id": "eb-t5-s04",
+      "kazanim": "Çağdaş okul liderliğinde süper liderlik kavramını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Günümüz okul yönetimi anlayışında 'kendisini geliştirmeyen bir yöneticinin personelini geliştiremeyeceği' ilkesinden hareketle, okul yöneticisinin sürekli kendini geliştirerek personeline model olmasını ve onları da geliştirmesini ifade eden kavram aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Statü ve makam liderliği",
+        "B": "Kendini aşan süper liderlik",
+        "C": "Bürokratik kontrol liderliği",
+        "D": "Program yöneticiliği modeli",
+        "E": "Otoriter yönetim liderliği"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Çağdaş okul yönetimi yaklaşımında okul yöneticisinin eğitim kalitesini yükseltmek ve sürekli gelişimi sağlamak için önce kendisini sürekli geliştirip ardından personelini geliştirmesi 'süper liderlik' özelliği olarak tanımlanır. Statü liderliği ise yalnızca yasal atama ve makamın verdiği biçimsel yetkiye dayandığı için bu kavramdan ayrılır.",
+      "ilgili_kavramlar": [
+        "Süper Liderlik",
+        "Sürekli Gelişim",
+        "Çağdaş Okul Liderliği"
+      ]
+    },
+    {
+      "id": "eb-t5-s05",
+      "kazanim": "Okul yöneticisinin statü liderliğinden gerçek liderliğe geçişindeki yetki kaynaklarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul yöneticisinin statü liderliğinden gerçek liderliğe geçiş sürecine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Yönetici göreve başladığında yalnızca makamının verdiği formal yetkiye dayalı bir statü lideri konumundadır.\nII. Sosyal yetki, yöneticinin etrafındaki gruptan yani okulun iç ve dış öğelerinin desteğinden kaynaklanır.\nIII. Teknik yetki, yöneticinin sahip olduğu yönetim bilgisi ve mesleki yeterlikleriyle kazanılır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kaynaklara göre okul yöneticisi başlangıçta yalnızca bir üst ve statü lideridir; formal yetkisini okulun iç ve dış öğelerinden gelen sosyal yetki ile kendi yönetim bilgisi ve yeterliklerine dayanan teknik yetki ile desteklediğinde gerçek bir lider rolüne geçebilir. Yalnızca I ve II'yi içeren B seçeneği, mesleki uzmanlığa dayanan teknik yetkiyi dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "Statü Liderliği",
+        "Formal Yetki",
+        "Sosyal Yetki",
+        "Teknik Yetki"
+      ]
+    },
+    {
+      "id": "eb-t5-s06",
+      "kazanim": "Clark ve Palmer'ın Olmak-Bilmek-Yapmak liderlik çerçevesini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Clark ve Palmer'ın etkili okul liderleri için tanımladığı 'Olmak – Bilmek – Yapmak' çerçevesine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. 'Olmak' boyutu; profesyonel sorumluluk yüklenmeyi, tarafsız çalışmayı ve dürüst, bütünleştirici, cesaretli olma gibi iyi karakter özelliklerini kapsar.\nII. 'Bilmek' boyutu; liderlik etkenlerini, kendi güçlü-zayıf yanlarını, mesleğini, insan doğasını ve örgüt kültürünü tanımayı içerir.\nIII. 'Yapmak' boyutu yalnızca mevzuatı teorik olarak öğrenmeyi ifade eder; amaç oluşturma, eşgüdümleme ve morali geliştirme etkinliklerini **kapsamaz**.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Clark ve Palmer'ın modelinde 'Olmak' boyutu profesyonel sorumluluk ve karakter niteliklerini, 'Bilmek' boyutu ise kendini, mesleğini, insan doğasını, liderlik etkenlerini ve örgüt kültürünü bilmeyi kapsar. III. öncül yanlıştır çünkü 'Yapmak' boyutu tam tersine yönlendirme (amaç oluşturma, planlama), uygulama (iletişim, eşgüdüm, denetim) ve güdüleme (moral geliştirme, eğitme) eylemlerinden oluşur.",
+      "ilgili_kavramlar": [
+        "Clark ve Palmer",
+        "Olmak-Bilmek-Yapmak",
+        "Etkili Okul Lideri"
+      ]
+    },
+    {
+      "id": "eb-t5-s07",
+      "kazanim": "Morris'in 21. yüzyıl okul lideri rolleri ile Greenfield'in etkili yönetici bulgularını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Etkili okul liderliğine ilişkin araştırmalardan Morris ve Greenfield'in bulgularıyla ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Morris'e göre 21. yüzyıl etkili okul liderlerinin rolleri; kolaylaştırma, öğreticilik, uzman danışmanlık, kaynakları eşgüdümleme, iletişimcilik ve destekleyiciliktir.\nII. Greenfield'in araştırmasına göre etkili yöneticiler yüksek enerjiye sahip, iyi bir dinleyici ve gözleyici, yetenekli bir bilgi aktarıcı ve strese karşı hoşgörülü bireylerdir.\nIII. Morris'e göre okul yöneticisi bu rolleri yerine getirirken personelin yaratıcılığını kısıtlamalı ve geleceğe karşı kuşkucu bir tutum izlemelidir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Morris 21. yüzyıl okul liderinin altı rolünü kolaylaştırma, öğreticilik, uzman danışmanlık, kaynakları eşgüdümleme, iletişimcilik ve destekleyicilik olarak sıralar; Greenfield ise etkili yöneticilerin enerjik, iyi dinleyici-gözleyici, iletişimde başarılı ve strese karşı hoşgörülü olduklarını belirlemiştir. III. öncül yanlıştır çünkü Morris'e göre lider personele güvenmeli, geleceğe ilişkin iyimser olmalı ve personelin yaratıcılığından en etkili biçimde yararlanmalıdır.",
+      "ilgili_kavramlar": [
+        "Morris 21. Yüzyıl Liderliği",
+        "Greenfield",
+        "Etkili Yönetici Özellikleri"
+      ]
+    },
+    {
+      "id": "eb-t5-s08",
+      "kazanim": "Binbaşıoğlu'nun iyi bir eğitim yöneticisinde bulunması gereken niteliklerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Binbaşıoğlu'nun 'Eğitim Yöneticiliği' çalışmasında iyi bir okul ve eğitim yöneticisinde bulunması gereken nitelikler arasında aşağıdaki ifadelerden hangileri yer alır?\n\nI. Konumun verdiği biçimsel güç yerine geniş bilgi ve yeterli coşkuya sahip olma, yetkilerini bilgece kullanma.\nII. Sorunların kendisine gelmesini beklemeden sorunları kendisi arama, yürekli olma ve üstlendiği işleri sorumluluk duygusuyla sonuçlandırma.\nIII. Kararların aksamaması için yetki ve görevlerini hiçbir biçimde başkalarına devretmeden tek elden yürütme.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Binbaşıoğlu'na göre iyi bir eğitim yöneticisi konum gücünden çok bilgi ve coşkuya dayanır, sorunları kendisi araştırır, demokratik ve tarafsızdır, öğrenci yararını her şeyin önünde tutar ve iş arkadaşlarının moralini yükseltir. III. öncül yanlıştır çünkü Binbaşıoğlu iyi bir eğitim yöneticisinin temel niteliklerinden biri olarak 'yetki ve görevlerini başkalarına bırakmayı bilmesini' açıkça belirtir.",
+      "ilgili_kavramlar": [
+        "Binbaşıoğlu",
+        "Eğitim Yöneticisi Nitelikleri",
+        "Yetki Devri"
+      ]
+    },
+    {
+      "id": "eb-t5-s09",
+      "kazanim": "Aydın'ın kritik görev alanları ile Bursalıoğlu'nun yönetici yeterlik bulgularını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitim yöneticilerinin görev ve yeterlik alanlarına ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Aydın'ın belirlediği yeterlik örüntüsünün kritik görev alanları arasında öğretim ve program geliştirme, öğrenci işleri, çevre-okul liderliği, öğretmen işgören hizmeti ve okul bütçesi-işletme yönetimi yer alır.\nII. Bursalıoğlu'nun araştırmasına göre okul yöneticisinin yeterlikleri arasında tarafsız değerlendirme yapabilme, ortak kararların uygulanmasına ortak olma ve çevre-basın ilişkilerinde olumlu tutum sergileme bulunur.\nIII. Okul yöneticisi farklı kültür ve beklenti düzeyindeki paydaşlar arasında yalnızca merkez örgütünün görüşlerini esas alıp veli, öğretmen ve yerel paydaşların beklentilerini dikkate almaz.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Aydın eğitim yönetiminde yedi kritik görev alanı (öğretim-program, öğrenci işleri, çevre-okul liderliği, öğretmen işgören hizmeti, okul binası-ulaşım, örgüt-yapı, okul bütçesi) tanımlar; Bursalıoğlu da tarafsız değerlendirme, görev-rol-statü tanımlama ve basın-çevre ilişkilerinde olumlu yaklaşımı yeterlikler arasında sayar. III. öncül yanlıştır çünkü eğitim yöneticisi farklı beklentilere sahip tüm iç ve dış paydaşların çelişkili beklentilerini bağdaştırarak demokratik yönetimi sürdürmek zorundadır.",
+      "ilgili_kavramlar": [
+        "Aydın Kritik Görev Alanları",
+        "Bursalıoğlu Yönetici Yeterlikleri",
+        "Demokratik Yönetim"
+      ]
+    },
+    {
+      "id": "eb-t5-s10",
+      "kazanim": "Cardno ve Piggot-Irvine'in gelecekte yönetici eğitimi için öngördüğü özellikleri çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Cardno ve Piggot-Irvine'in gelecekte eğitim yöneticilerinin yetiştirilmesinde bulunması gerektiğini ileri sürdüğü özellikler arasında aşağıdakilerden hangileri yer alır?\n\nI. Gerçek konu ve sorunlar üzerinde problem çözmeye dayalı uygulamalı eğitim ile işbirlikçi takım çalışması.\nII. Teori ile uygulama arasındaki farkı azaltan karma bir akademik eğitim ve içerikten ziyade yönetim sürecine odaklanma.\nIII. Hızlı ve süregelen değişmelerle baş etme, uygulamada eleştirel düşünme ve değişmeyi sağlayan verileri uygulamaya geçirme.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Cardno ve Piggot-Irvine geleceğin yönetici eğitiminde; gerçek sorunlarla uygulamalı problem çözme, işbirlikçi takım çalışması, teori-uygulama boşluğunu azaltan karma eğitim, yönetim sürecine odaklanma, eleştirel düşünme, hızlı değişimle baş etme ve veriye dayalı uygulama özelliklerinin yer alması gerektiğini vurgulamıştır. I ve II'yi seçen B seçeneği, hızlı değişimle baş etme ve veriye dayalı eleştirel düşünme boyutunu dışarıda bıraktığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Cardno ve Piggot-Irvine",
+        "Yönetici Eğitimi",
+        "Eleştirel Düşünme"
+      ]
+    },
+    {
+      "id": "eb-t5-s11",
+      "kazanim": "Okul yöneticisinin formal yetkiyi sosyal ve teknik yetkiyle bütünleştirmesini senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yeni bir ortaokula müdür olarak atanan Ayşe Hanım, ilk aylarda yalnızca resmî atama yetkisine dayanarak talimatlar vermiş ancak öğretmen ve velilerin gönüllü desteğini kazanamamıştır. İkinci dönemden itibaren yönetim bilgisindeki uzmanlığını somut çözümlerle göstermiş, aynı zamanda öğretmenler, veliler ve mahalle paydaşlarıyla güvene dayalı güçlü ilişkiler kurarak okulu ortak hedefler doğrultusunda harekete geçirmiştir.\n\nAyşe Hanım'ın statü liderliğinden gerçek liderliğe geçerken formal yetkisini desteklediği iki yetki kaynağı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Hiyerarşik ve yaptırım yetkisi",
+        "B": "Sosyal yetki ve teknik yetki",
+        "C": "Merkeziyetçi ve mali yetki",
+        "D": "Geleneksel ve yasal yetki",
+        "E": "Siyasal ve karizmatik yetki"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Yönetici göreve başladığında yalnızca formal yetkiye dayalı bir statü lideridir; gerçek lider olabilmesi için bu yetkiyi okulun iç ve dış öğelerinden gelen sosyal yetki ile yönetim bilgisi ve mesleki yeterliklerinden doğan teknik yetkiyle desteklemesi gerekir. Geleneksel ve yasal yetkiyi içeren D seçeneği ise resmi atama ve alışkanlık gücüne dayandığı için gerçek liderliğe geçişi açıklamaz.",
+      "ilgili_kavramlar": [
+        "Statü Liderliği",
+        "Gerçek Liderlik",
+        "Sosyal Yetki",
+        "Teknik Yetki"
+      ]
+    },
+    {
+      "id": "eb-t5-s12",
+      "kazanim": "Öğrenen okul ve sinerjik yönetim davranışlarını okul liderliği senaryosunda teşhis etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen lisesi müdürü, okulda bireysel başarıların tek başına yeterli olmadığını savunarak öğretmenlerin düzenli mesleki paylaşım gruplarında birbirinden öğrendiği bir kurum kültürü inşa etmiştir. Öğretmenlerin sürekli öğrenme alışkanlığının öğrencilerin akademik başarısına da yansıdığı bu okulda, tüm personel ekip ruhu ve kolektif hareket anlayışıyla ortak projelerde bütünleşmektedir.\n\nBu okul müdürünün kuruma yerleştirdiği iki çağdaş yönetim yaklaşımı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Klasik bürokrasi ve emir-komuta",
+        "B": "Personel kaydı ve sıkı denetim",
+        "C": "Program yönetimi ve rekabet",
+        "D": "Öğrenen okul ve sinerjik yönetim",
+        "E": "Statü liderliği ve kural yönetimi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kaynaklara göre okul müdürünün öğrenen birey ve öğrenen organizasyon felsefesini yerleştirmesi okulunu 'öğrenen okula' dönüştürür ve bu davranış öğretmenlerden öğrencilere yansıyarak başarıyı artırır; ekip çalışması ruhu ve kolektif hareketle personelin bütünleştirilmesi ise 'sinerjik yönetim' davranışıdır. Klasik bürokrasi ve statü liderliği ise bu kolektif öğrenme dinamiğinden uzaktır.",
+      "ilgili_kavramlar": [
+        "Öğrenen Okul",
+        "Sinerjik Yönetim",
+        "Ekip Çalışması"
+      ]
+    },
+    {
+      "id": "eb-t5-s13",
+      "kazanim": "Clark ve Palmer'ın Olmak-Bilmek-Yapmak modelinin boyutlarını senaryoda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesi müdürü, yeni eğitim-öğretim yılının başında okul stratejik planındaki somut amaçları oluşturmuş, zümreler arasında iletişim ve eşgüdüm kanallarını yapılandırmış, uygulama sonuçlarını izleyip değerlendirmiş ve yıl boyunca öğretmenlerin moralini yükselterek onları hedeflere doğru güdülemiştir.\n\nOkul müdürünün sergilediği bu yönlendirme, uygulama ve güdüleme davranışları Clark ve Palmer'ın etkili liderlik modelindeki hangi boyut kapsamında yer alır?",
+      "siklar": {
+        "A": "Yapmak (uygulama) boyutu",
+        "B": "Olmak (karakter) boyutu",
+        "C": "Bilmek (tanıma) boyutu",
+        "D": "Teknik bina bakımı boyutu",
+        "E": "Statü liderliği boyutu"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Clark ve Palmer'ın etkili okul liderliği çerçevesinde 'Yapmak' boyutu; yönlendirme yapmak (amaç oluşturmak, sorun çözmek, karar almak, planlamak), uygulama yapmak (iletişim, eşgüdümleme, denetim, değerlendirme) ve güdüleme yapmak (morali geliştirmek, eğitmek) eylemlerinden oluşur. 'Olmak' boyutu dürüstlük ve sorumluluk gibi karakter niteliklerini, 'Bilmek' boyutu ise kendini, mesleğini ve örgütü tanımayı ifade eder.",
+      "ilgili_kavramlar": [
+        "Clark ve Palmer",
+        "Yapmak Boyutu",
+        "Güdüleme ve Eşgüdümleme"
+      ]
+    },
+    {
+      "id": "eb-t5-s14",
+      "kazanim": "Dönmez'in okul yöneticisi yeterlik alanlarını etik ve değer dengesi senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Kırsal bir ilçedeki ortaokula atanan okul müdürü, velilerin kültürel ve yöresel duyarlılıklarına saygı duyarak okul-aile iletişimini güçlendirmiştir. Bununla birlikte bazı velilerin kız çocuklarını devamsız bırakma eğilimine karşı bilimsel eğitim ilkeleri ve öğrencinin eğitim hakkı doğrultusunda ikna edici çalışmalar yürüterek hem yörenin hassasiyetlerini gözetmiş hem de mesleki ilkelerinden ödün vermemiştir.\n\nBu okul müdürünün davranışı, Dönmez'in okul yöneticileri için belirlediği aşağıdaki yeterlik alanlarından hangisine doğrudan örnektir?",
+      "siklar": {
+        "A": "Büyük ve küçük grup toplantılarını etkili biçimde yönetme",
+        "B": "Çeşitli rollerin iş sorumluluğunu nesnelce değerlendirme",
+        "C": "Bölgedeki ahlaki değerlerle mesleki değerleri dengeleme",
+        "D": "Kendi eğilimlerinin güçlü ve zayıf yönlerini tanıma",
+        "E": "Okul binalarının bakım ve işletme giderlerini planlama"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Dönmez, okul yöneticilerinin sahip olması gereken temel yeterlik alanlarından biri olarak okulun bulunduğu bölgedeki ahlaki değerlerle mesleki değerler arasında denge kurabilme becerisini tanımlar. Grup toplantılarını yönetme ve rol sorumluluklarını değerlendirme gibi diğer seçenekler etik-yöresel değer dengesi boyutunu doğrudan karşılamaz.",
+      "ilgili_kavramlar": [
+        "Dönmez Yönetici Yeterlikleri",
+        "Mesleki Değerler",
+        "Ahlaki Değerler"
+      ]
+    },
+    {
+      "id": "eb-t5-s15",
+      "kazanim": "Drucker'ın etkin yöneticilikte karar alma ve güçlü yönlere odaklanma ilkelerini senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulda yeni yürütülecek akademik destek programı görüşülürken müdür yardımcısı, 'Etkili bir yönetim kararı ancak kurulda hiçbir itirazın çıkmadığı ve herkesin ilk anda kolayca uzlaştığı toplantılardan doğar' görüşünü savunmuştur. Okul müdürü ise farklı ve birbirine zıt görüşlerin masaya yatırılmasını teşvik ederek sağlıklı bir yargıya ulaşmak gerektiğini ifade etmiştir.\n\nPeter Drucker'ın 'Etkin Yöneticilik' için tanımladığı beş zihin alışkanlığına göre okul müdürünün yaklaşımı aşağıdakilerden hangisiyle gerekçelendirilebilir?",
+      "siklar": {
+        "A": "Etkin yöneticiler yapamayacakları işlere girerek zayıf yönlerini zorlar.",
+        "B": "Etkin yöneticiler planlama yapmadan tüm küçük sorunlarla bizzat ilgilenir.",
+        "C": "Etkin yöneticiler sonuçtan çok yalnızca yoğun çalışmaya odaklanırlar.",
+        "D": "Etkin yöneticiler öncelik yerine tüm sorunları aynı anda çözmeye çalışır.",
+        "E": "Etkili karar, uzlaşmadan çok çelişen düşüncelere dayanan yargıdan doğar."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Peter Drucker'a göre etkin yöneticiler, karar almanın bir sistem işi olduğunu ve etkili bir kararın olgular üzerinde kolay bir uzlaşmadan çok birbiriyle çelişen düşüncelere dayanan bir yargıdan doğduğunu bilirler. En güçlü çeldirici olan D seçeneğinin aksine etkin yöneticiler tüm sorunları aynı anda değil, belirledikleri birkaç kritik öncelik alanını yönetirler.",
+      "ilgili_kavramlar": [
+        "Peter Drucker",
+        "Etkin Karar Alma",
+        "Beş Zihin Alışkanlığı"
+      ]
+    }
+  ]
+}

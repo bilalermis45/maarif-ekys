@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-1739",
+  "modul_adi": "1739 Sayılı Millî Eğitim Temel Kanunu",
+  "test_no": 10,
+  "test_adi": "1739 METK — Yaygın Eğitim Amaçları, Kuruluşu ve Koordinasyon (m.40–42)",
+  "sorular": [
+    {
+      "id": "mev-1739-t10-s01",
+      "kazanim": "1739 sayılı Kanun'da yaygın eğitimin hedef kitlesini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 40'ıncı maddesine göre yaygın eğitim hangi vatandaşları kapsayacak şekilde düzenlenir?",
+      "siklar": {
+        "A": "Yalnızca mecburi ilköğretim çağını geçmiş ve hiç okula gitmemiş vatandaşları",
+        "B": "Yalnızca örgün eğitim kurumlarından mezun olup işsiz kalan yetişkin vatandaşları",
+        "C": "Sadece okuma-yazma bilmeyen ve kırsal kesimde yaşayan vatandaşları",
+        "D": "Örgün eğitime hiç girmemiş, bir kademesinde bulunan veya çıkmış vatandaşları",
+        "E": "Yalnızca mesleki ve teknik ortaöğretimden ayrılan çıraklık çağındaki gençleri"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 40'ıncı maddesine göre yaygın eğitimin özel amacı; örgün eğitim sistemine hiç girmemiş yahut herhangi bir kademesinde bulunan veya bu kademelerden çıkmış vatandaşlara örgün eğitimin yanında veya dışında eğitim imkânları sunmaktır. En güçlü çeldirici olan A şıkkı hâlen örgün eğitimin herhangi bir kademesinde okuyan öğrencileri dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "Yaygın Eğitim Hedef Kitlesi",
+        "Örgün Eğitim Yanında",
+        "Yaşam Boyu Öğrenme",
+        "1739 Madde 40"
+      ]
+    },
+    {
+      "id": "mev-1739-t10-s02",
+      "kazanim": "Yaygın eğitimin iki temel bölümünü 1739 sayılı Kanun'a göre bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 41'inci maddesine göre yaygın eğitim hangi iki temel bölümden meydana gelir?",
+      "siklar": {
+        "A": "Genel yaygın eğitim ile mesleki ve teknik yaygın eğitim",
+        "B": "Okuma-yazma eğitimi ile hizmet içi akademik yükseköğretim",
+        "C": "Zorunlu yaygın eğitim ile isteğe bağlı sosyal kulüp eğitimi",
+        "D": "Kısa süreli kurs eğitimi ile uzun süreli açık öğretim liseleri",
+        "E": "Kamu kurumları yaygın eğitimi ile özel sektör yaygın eğitimi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 41'inci maddesinin ikinci fıkrasına göre yaygın eğitim, genel ve mesleki-teknik olmak üzere iki temel bölümden meydana gelir ve bu bölümler birbirini destekleyici biçimde hazırlanır. En güçlü çeldirici olan D şıkkı yaygın eğitimin bazı uygulama biçimlerini saymakta ancak Kanun'daki iki temel bölüm ayrımını karşılamamaktadır.",
+      "ilgili_kavramlar": [
+        "Genel Yaygın Eğitim",
+        "Mesleki ve Teknik Yaygın Eğitim",
+        "Birbirini Destekleme",
+        "1739 Madde 41"
+      ]
+    },
+    {
+      "id": "mev-1739-t10-s03",
+      "kazanim": "Yaygın eğitimde koordinasyon sağlamaya yetkili mercii bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 42'nci maddesine göre genel, mesleki ve teknik yaygın eğitim alanında görev alan resmî, özel ve gönüllü kuruluşların çalışmaları arasındaki koordinasyon kim tarafından sağlanır?",
+      "siklar": {
+        "A": "Çalışma ve Sosyal Güvenlik Bakanlığı tarafından sağlanır.",
+        "B": "İçişleri Bakanlığı ile yerel belediyelerce müştereken sağlanır.",
+        "C": "Yükseköğretim Kurulu ve meslek odalarınca birlikte sağlanır.",
+        "D": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığınca sağlanır.",
+        "E": "Millî Eğitim Bakanlığı tarafından sağlanır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 42'nci maddesinin birinci fıkrasına göre genel, mesleki ve teknik yaygın eğitim alanında görev alan resmî, özel ve gönüllü kuruluşların çalışmaları arasındaki koordinasyon Millî Eğitim Bakanlığınca sağlanır. En güçlü çeldirici olan A şıkkındaki Çalışma ve Sosyal Güvenlik Bakanlığı istihdam süreçlerinde rol alsa da yaygın eğitim kuruluşları arasındaki koordinasyon yetkisi açıkça Millî Eğitim Bakanlığına verilmiştir.",
+      "ilgili_kavramlar": [
+        "Yaygın Eğitim Koordinasyonu",
+        "Resmî Özel Gönüllü Kuruluşlar",
+        "MEB Yetkisi",
+        "1739 Madde 42"
+      ]
+    },
+    {
+      "id": "mev-1739-t10-s04",
+      "kazanim": "Yaygın eğitimin sosyal, kültürel ve ekonomik amaçlarını öncüllü yapıda çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 40'ıncı maddesine göre yaygın eğitimin amaç ve görevleri arasında:\nI. Millî kültür değerlerimizi koruyucu, geliştirici, tanıtıcı, benimsetici nitelikte eğitim yapmak,\nII. Toplu yaşama, dayanışma, yardımlaşma, birlikte çalışma ve örgütlenme anlayış ve alışkanlıkları kazandırmak,\nIII. Boş zamanları iyi bir şekilde değerlendirme ve kullanma alışkanlıkları kazandırmak\nhususlarından hangileri yer alır?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 40'ıncı maddesinde yaygın eğitimin sekiz özel amacı arasında; millî kültür değerlerimizi koruyucu, geliştirici, tanıtıcı ve benimsetici eğitim yapmak, toplu yaşama, dayanışma, yardımlaşma, birlikte çalışma ve örgütlenme anlayış ve alışkanlıkları kazandırmak ile boş zamanları iyi bir şekilde değerlendirme ve kullanma alışkanlıkları kazandırmak açıkça yer almaktadır. En güçlü çeldirici olan D şıkkı 'örgütlenme anlayış ve alışkanlıkları' ifadesinin Kanun'da yer almadığı yanılgısına dayanmaktadır.",
+      "ilgili_kavramlar": [
+        "Yaygın Eğitim Amaçları",
+        "Millî Kültür Değerleri",
+        "Örgütlenme Alışkanlığı",
+        "Boş Zamanları Değerlendirme"
+      ]
+    },
+    {
+      "id": "mev-1739-t10-s05",
+      "kazanim": "Genel yaygın eğitim ile mesleki-teknik yaygın eğitimdeki hukuki düzenleme araçlarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 42'nci maddesinde yer alan koordinasyon ve düzenleme esaslarına ilişkin olarak:\nI. Genel yaygın eğitim programlarının düzenleniş şekli yönetmelikle tespit edilir.\nII. Mesleki ve teknik yaygın eğitim faaliyetlerini yürüten bakanlıklar ile özerk eğitim kurumları ve resmî-özel işletmeler arasında MEB'ce sağlanacak koordinasyon ve iş birliğinin esasları kanunla düzenlenir.\nIII. Hem genel yaygın eğitim programları hem de kurumlar arası mesleki yaygın eğitim iş birliği esasları yalnızca il millî eğitim yönergeleriyle belirlenir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 42'nci maddesine göre genel yaygın eğitim programlarının düzenleniş şekli yönetmelikle tespit edilir; mesleki ve teknik yaygın eğitim faaliyetlerini yürüten bakanlıklar ile özerk eğitim kurumları ve resmî-özel işletmeler arasında Millî Eğitim Bakanlığınca sağlanacak koordinasyon ve iş birliğinin esasları ise kanunla düzenlenir. III. öncül bu açık yönetmelik ve kanun ayrımını yok saydığı için yanlıştır. En güçlü çeldirici olan A şıkkı mesleki-teknik koordinasyonun kanunla düzenleneceği hükmünü gözden kaçırmaktadır.",
+      "ilgili_kavramlar": [
+        "Genel Yaygın Eğitim Yönetmeliği",
+        "Mesleki Koordinasyon Kanunu",
+        "Özerk Eğitim Kurumları",
+        "1739 Madde 42"
+      ]
+    },
+    {
+      "id": "mev-1739-t10-s06",
+      "kazanim": "Yaygın eğitimin amaçlarını diğer eğitim kademelerinin görevlerinden ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 40'ıncı maddesine göre aşağıdakilerden hangisi yaygın eğitimin özel amaç ve görevleri arasında **yer almaz**?",
+      "siklar": {
+        "A": "Okuma-yazma öğretmek ve eksik eğitimlerini tamamlamaları için sürekli eğitim imkânları hazırlamak",
+        "B": "Çağımızın bilimsel, teknolojik, iktisadi, sosyal ve kültürel gelişmelerine uymalarını sağlayıcı imkânlar hazırlamak",
+        "C": "Çeşitli mesleklerde çalışmakta olanların hizmet içinde ve mesleklerinde gelişmeleri için bilgi ve beceri kazandırmak",
+        "D": "Şartları elverişsiz çevrelerden ve ailelerden gelen okul öncesi çocuklara ortak yetişme ortamı yaratmak",
+        "E": "İktisadi gücün artırılması için gerekli beslenme ve sağlıklı yaşama şekil ve usullerini benimsetmek"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 40'ıncı maddesinde okuma-yazma öğretme, bilimsel-teknolojik gelişmelere uyum sağlama, çalışanların hizmet içinde ve mesleklerinde gelişmelerini sağlama ile beslenme ve sağlıklı yaşama usullerini benimsetme yaygın eğitimin görevleri arasında sayılmıştır. D şıkkındaki 'şartları elverişsiz çevre ve ailelerden gelen çocuklar için ortak bir yetişme ortamı yaratmak' ise 20'nci maddede düzenlenen okul öncesi eğitimin görevidir. En güçlü çeldirici olan E şıkkı 40'ıncı maddenin 5'inci bendinde aynen yer almaktadır.",
+      "ilgili_kavramlar": [
+        "Yaygın Eğitim Amaçları",
+        "Sağlıklı Yaşama",
+        "Hizmet İçi Gelişim",
+        "1739 Madde 40"
+      ]
+    },
+    {
+      "id": "mev-1739-t10-s07",
+      "kazanim": "Yaygın eğitimin mesleki gelişim ve istihdam boyutunu öncüllü yapıda çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 40 ve 41'inci maddelerine göre yaygın eğitimin mesleki ve teknik boyutuna ilişkin:\nI. Kısa süreli ve kademeli eğitim uygulayarak ekonomimizin gelişmesi doğrultusunda ve istihdam politikasına uygun meslekleri edinme imkânı hazırlar.\nII. Genel yaygın eğitim ile mesleki ve teknik yaygın eğitim bölümleri birbirinden tamamen kopuk değil, birbirini destekleyici biçimde hazırlanır.\nIII. Yaygın eğitim yalnızca işsiz bireylere yönelik olup hâlihazırda bir meslekte çalışanlara yönelik eğitim sunamaz.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 40'ıncı maddesinin 7'nci bendine göre kısa süreli ve kademeli eğitim uygulayarak istihdam politikasına uygun meslek edindirme, 8'inci bendine göre ise çeşitli mesleklerde çalışmakta olanların hizmet içinde ve mesleklerinde gelişmeleri için bilgi ve beceri kazandırma yaygın eğitimin görevidir; 41'inci maddeye göre de genel ve mesleki-teknik bölümler birbirini destekleyici biçimde hazırlanır. III. öncül 8'inci bent hükmüne aykırıdır; en güçlü çeldirici olan B şıkkı 41'inci maddedeki destekleyicilik hükmünü atlamaktadır.",
+      "ilgili_kavramlar": [
+        "Kısa Süreli Kademeli Eğitim",
+        "İstihdam Politikası",
+        "Hizmet İçi Gelişim",
+        "1739 Madde 40 ve 41"
+      ]
+    },
+    {
+      "id": "mev-1739-t10-s08",
+      "kazanim": "Resmî, özel ve gönüllü kuruluşların yaygın eğitim faaliyetlerindeki koordinasyon sorununu senaryoda çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde belediye, yerel bir gönüllü dernek ve özel bir meslek eğitim vakfı aynı dönemde yetişkinlere yönelik okuma-yazma, el sanatları ve teknik bakım kursları açmış; ancak program içerikleri ve belge standartları arasında uyumsuzluk ortaya çıkmıştır. 1739 sayılı Millî Eğitim Temel Kanunu'nun 42'nci maddesine göre bu resmî, özel ve gönüllü kuruluşların çalışmaları arasındaki koordinasyonu sağlama yetki ve sorumluluğu kime aittir?",
+      "siklar": {
+        "A": "Gönüllü kuruluşlar özerk olduğundan herhangi bir bakanlığın koordinasyon yetkisi bulunmamaktadır.",
+        "B": "Belediye resmî kurum sıfatıyla diğer özel ve gönüllü kuruluşların tüm kurslarını koordine eder.",
+        "C": "Koordinasyon yalnızca ildeki ticaret ve sanayi odalarının ortak komisyonu tarafından yürütülür.",
+        "D": "Özel vakıfların kursları yalnızca Aile ve Sosyal Hizmetler Bakanlığınca koordine edilir.",
+        "E": "Resmî, özel ve gönüllü kuruluşların çalışmaları arasındaki koordinasyon MEB'ce sağlanır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 42'nci maddesinin birinci fıkrası açıkça 'Genel, mesleki ve teknik yaygın eğitim alanında görev alan resmî, özel ve gönüllü kuruluşların çalışmaları arasındaki koordinasyon Millî Eğitim Bakanlığınca sağlanır.' hükmünü içerir. Bu nedenle belediye, dernek ve vakıf gibi farklı statüdeki kuruluşların yaygın eğitim çalışmalarının uyumlu yürütülmesi MEB'in koordinasyon sorumluluğundadır. En güçlü çeldirici olan B şıkkı yerel yönetimlerin yetkisini Kanun'da olmayan biçimde genişlettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Kurumlar Arası Koordinasyon",
+        "Gönüllü Kuruluşlar",
+        "Özel Vakıflar",
+        "1739 Madde 42"
+      ]
+    },
+    {
+      "id": "mev-1739-t10-s09",
+      "kazanim": "Çalışanların mesleki gelişimi ve sağlıklı beslenme kurslarını yaygın eğitim amaçlarıyla ilişkilendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir halk eğitimi merkezi müdürü, yıllık faaliyet planını hazırlarken iki yeni program önerisi sunmuştur: Birincisi sanayi sitesinde çalışan oto elektrik ustalarının yeni nesil hibrit araç teknolojilerine uyumunu sağlayacak hizmet içi gelişim kursu; ikincisi ise çalışan ailelerin iktisadi verimliliğini artırmaya yönelik sağlıklı beslenme ve sağlıklı yaşama usulleri semineridir. Müdür yardımcısı, bu iki programın yaygın eğitimin görev alanına girmediğini ileri sürmüştür. 1739 sayılı Kanun'un 40'ıncı maddesine göre doğru değerlendirme hangisidir?",
+      "siklar": {
+        "A": "Yalnızca sanayi çalışanlarına yönelik teknik kurs yaygın eğitim kapsamındadır; beslenme semineri sağlık idaresinin görevidir.",
+        "B": "Yalnızca beslenme semineri yaygın eğitim kapsamındadır; hâlen çalışan ustalara yaygın eğitim verilemez.",
+        "C": "Her iki program da çalışanların mesleki gelişimi ve sağlıklı yaşama usulleri bakımından yaygın eğitimin amaçlarına uygundur.",
+        "D": "Her iki program da örgün meslek liselerinin görev alanında olduğundan halk eğitimi merkezince açılamaz.",
+        "E": "Hizmet içi gelişim kursları yalnızca üniversitelerin sürekli eğitim merkezlerince düzenlenebilir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 40'ıncı maddesinin 5'inci bendinde 'iktisadi gücün artırılması için gerekli beslenme ve sağlıklı yaşama şekil ve usullerini benimsetmek', 8'inci bendinde ise 'çeşitli mesleklerde çalışmakta olanların hizmet içinde ve mesleklerinde gelişmeleri için gerekli bilgi ve becerileri kazandırmak' yaygın eğitimin açık amaçları arasında sayılmıştır. Dolayısıyla her iki program da Kanun'a tamamen uygundur. En güçlü çeldirici olan A şıkkı 5'inci bentteki beslenme ve sağlıklı yaşama görevini göz ardı etmektedir.",
+      "ilgili_kavramlar": [
+        "Hizmet İçi Gelişim",
+        "Beslenme ve Sağlıklı Yaşama",
+        "Halk Eğitimi Merkezi",
+        "1739 Madde 40"
+      ]
+    },
+    {
+      "id": "mev-1739-t10-s10",
+      "kazanim": "Mesleki yaygın eğitimde bakanlıklar ve işletmeler arası iş birliği ile genel yaygın eğitim programlarının hukuki dayanağını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde genel yaygın eğitim kapsamındaki okuma-yazma ve yabancı dil kurslarının düzenleniş şekli güncellenmek istenmekte; aynı zamanda Sanayi ve Teknoloji Bakanlığına bağlı birimler, özerk eğitim kurumları ve özel işletmelerle yürütülecek mesleki-teknik yaygın eğitim iş birliğinin esasları belirlenmeye çalışılmaktadır. 1739 sayılı Millî Eğitim Temel Kanunu'nun 42'nci maddesine göre bu iki alanın düzenlenme biçimi sırasıyla hangisi olmalıdır?",
+      "siklar": {
+        "A": "Her iki alan da il millî eğitim müdürlüğünün çıkaracağı yönerge ile düzenlenir.",
+        "B": "Genel yaygın eğitim programları yönetmelikle; mesleki-teknik iş birliği esasları kanunla düzenlenir.",
+        "C": "Genel yaygın eğitim programları kanunla; mesleki-teknik işletme iş birliği esasları genelge ile düzenlenir.",
+        "D": "Her iki alan da Cumhurbaşkanlığı genelgesi ve valilik onayıyla düzenlenir.",
+        "E": "Genel yaygın eğitim programları tüzükle; mesleki-teknik iş birliği esasları özel işletme protokolüyle düzenlenir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 42'nci maddesinin ikinci ve üçüncü fıkraları bu konuda kesin bir ayrım yapmıştır: Genel yaygın eğitim programlarının düzenleniş şekli yönetmelikle tespit edilir; mesleki ve teknik yaygın eğitim faaliyetlerini yürüten bakanlıklar ile özerk eğitim kurumları ve resmî-özel işletmeler arasında Millî Eğitim Bakanlığınca sağlanacak koordinasyon ve iş birliğinin esasları ise kanunla düzenlenir. En güçlü çeldirici olan C şıkkı yönetmelik ve kanun düzeylerini tersine çevirdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Genel Yaygın Eğitim",
+        "Mesleki İş Birliği Esasları",
+        "Yönetmelik ve Kanun Ayrımı",
+        "1739 Madde 42"
+      ]
+    }
+  ]
+}

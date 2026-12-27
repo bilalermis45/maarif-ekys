@@ -1,0 +1,265 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5442",
+  "modul_adi": "5442 Sayılı İl İdaresi Kanunu",
+  "test_no": 13,
+  "test_adi": "Konu Testi 15 — 5442 Sayılı İl İdaresi Kanunu (Vali, Kaymakam, İl/İlçe İdare Kurulu Yetkileri)",
+  "sorular": [
+    {
+      "id": "mev-t13-s01",
+      "kazanim": "5442 sayılı İl İdaresi Kanunu'nda illerin idaresinin dayandığı anayasal/yasal esası bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre illerin idaresi aşağıdaki esaslardan hangisine dayanır?",
+      "siklar": {
+        "A": "İl genel idaresinde yetki genişliği esasına",
+        "B": "Yerinden yönetim ve mali özerklik esasına",
+        "C": "İdari vesayet ve yerel özerklik esasına",
+        "D": "Kuvvetler ayrılığı ve ademi merkeziyet esasına",
+        "E": "Hizmet bakımından yerinden yönetim esasına"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'na göre illerin idaresi yetki genişliği esasına dayanır; ayrıca belli kamu hizmetlerinin görülmesi amacıyla birden çok ili içine alan çevrede yetki genişliğine sahip kuruluşlar meydana getirilebilir. Yerinden yönetim ve mali özerklik esasları ise il genel idaresi için değil mahallî idareler için geçerlidir.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "Yetki Genişliği", "İl İdaresi"]
+    },
+    {
+      "id": "mev-t13-s02",
+      "kazanim": "5442 sayılı Kanun'da İl İdare Kurulunun üyelerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre valinin başkanlığında teşekkül eden İl İdare Kurulunda aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "İl hukuk işleri müdürü",
+        "B": "İl millî eğitim müdürü",
+        "C": "İl emniyet müdürü",
+        "D": "İl sağlık müdürü",
+        "E": "İl veteriner müdürü"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı Kanun'a göre İl İdare Kurulu valinin başkanlığı altında hukuk işleri müdürü, defterdar, millî eğitim, bayındırlık, sağlık ve sosyal yardım ile tarım ve veteriner müdürlerinden oluşur. İl emniyet müdürü, il jandarma komutanı ve belediye başkanı İl İdare Kurulu üyeleri arasında yer almaz.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "İl İdare Kurulu", "Vali"]
+    },
+    {
+      "id": "mev-t13-s03",
+      "kazanim": "5442 sayılı Kanun'da valinin kamu düzeni gerekçesiyle giriş-çıkış sınırlama süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre vali, kamu düzeni veya güvenliğinin olağan hayatı durduracak şekilde bozulduğu ya da bozulacağına ilişkin ciddi belirtilerin bulunduğu hâllerde ildeki belirli yerlere giriş ve çıkışı en fazla kaç gün süreyle sınırlayabilir?",
+      "siklar": {
+        "A": "En fazla yedi gün süreyle sınırlayabilir",
+        "B": "En fazla on gün süreyle kısıtlayabilir",
+        "C": "En fazla otuz gün süreyle geçici olarak yasaklayabilir",
+        "D": "En fazla kırk sekiz saat süreyle uygulayabilir",
+        "E": "On beş günü geçmemek üzere sınırlayabilir"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı Kanun'a göre vali, kamu düzeni veya güvenliğinin olağan hayatı durduracak veya kesintiye uğratacak şekilde bozulduğu ya da bozulacağına ilişkin ciddi belirtilerin bulunduğu hâllerde 15 günü geçmemek üzere ildeki belirli yerlere girişi ve çıkışı kamu düzenini bozabileceği şüphesi bulunan kişiler için sınırlayabilir. Otuz gün veya yedi gün gibi bir sınır Kanun'da yer almamaktadır.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "Kamu Düzeni", "15 Gün Sınırlama", "Vali Yetkileri"]
+    },
+    {
+      "id": "mev-t13-s04",
+      "kazanim": "5442 sayılı Kanun'da valinin il idare şube başkanlarını heyet hâlinde toplama sıklığını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre vali, idarede birliğin sağlanması ve teşkilatın ahenkli çalışması amacıyla il idare şube başkanlarını yılda en az kaç defa heyet hâlinde toplar?",
+      "siklar": {
+        "A": "Yılda iki defadan az olmamak üzere altışar ayda",
+        "B": "Yılda dört defadan az olmamak üzere düzenli",
+        "C": "Her ayın ilk haftasında yılda on iki defa",
+        "D": "Yılda altı defadan az olmamak üzere düzenli",
+        "E": "Yılda yalnız bir defa bütçe dönemi öncesinde"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı Kanun'a göre vali, yılda dört defadan az olmamak üzere lüzum gördüğü zamanlarda idarede birliğin sağlanması ve teşkilatın ahenkli çalışması için il idare şube başkanlarını heyet hâlinde toplar ve bu toplantıda alınan kararların yürütülmesi bütün idare şubeleri için mecburidir. Ayda bir veya yılda iki kez toplanma kuralı Kanun'da öngörülmemiştir.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "İl İdare Şube Başkanları", "Yılda Dört Defa"]
+    },
+    {
+      "id": "mev-t13-s05",
+      "kazanim": "5442 sayılı Kanun'da bucak, sınır değişikliği ve köy kurulması/birleştirilmesi usullerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre mülki idare bölümlerinin kurulması ve değiştirilmesine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Bucak kurulması, kaldırılması, il-ilçe-bucak sınırlarının değiştirilmesi ve bir köyün başka bir il veya ilçeye bağlanması Cumhurbaşkanı onayı ile yapılır.\nII. Köy ve kasabaların aynı ilçe içinde bir bucaktan başka bir bucağa bağlanması, köy adlarının değiştirilmesi ve köylerin birleştirilmesi İçişleri Bakanlığının tasvibiyle yapılır.\nIII. Yeniden köy kurulması veya köyün yerinin değiştirilmesi, yalnızca ilgili il genel meclisinin kararı ve valinin onayı ile tamamlanır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı Kanun'a göre bucak kurulması, sınır değişiklikleri ve bir köy/kasaba/bucağın başka il veya ilçeye bağlanması Cumhurbaşkanı onayı ile; aynı ilçe içi bucak değişikliği, köy adlarının değiştirilmesi ve köylerin birleştirilip ayrılması ise İçişleri Bakanlığının tasvibiyle yapılır. III. öncül yanlıştır çünkü yeniden köy kurulması veya yerinin değiştirilmesi de Bayındırlık (güncel: Çevre, Şehircilik ve İklim Değişikliği) ile Sağlık ve Sosyal Yardım (güncel: Sağlık) Bakanlıklarının mütalaası alınarak İçişleri Bakanlığının tasvibiyle gerçekleştirilir.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "Cumhurbaşkanı Onayı", "İçişleri Bakanlığı Tasvibi", "Köy Kurulması"]
+    },
+    {
+      "id": "mev-t13-s06",
+      "kazanim": "5442 sayılı Kanun'da valinin emri dışında kalan makamları ve vali muavininin sorumluluğunu çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre il genel idaresinin teşkilatı ve işleyişine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. İl genel idaresinin başı ve mercii validir; bakanlıkların il teşkilatlarının başında bulunan il idare şube başkanları valinin emri altındadır.\nII. Yargıçlar, Cumhuriyet savcıları, adalet memurları, askeri birlikler, askeri fabrika ve müesseseler ile askerlik şubeleri valinin bu emir yetkisi kapsamı dışındadır.\nIII. Valiliğin yazı işlerinin düzenlenmesinden doğrudan il hukuk işleri müdürü sorumludur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı Kanun'da il genel idaresinin başının vali olduğu, il idare şube başkanlarının valinin emri altında bulunduğu, ancak yargı mensupları, adalet memurları, askeri birlikler ve askerlik daire/şubelerinin bu hüküm dışında kaldığı açıkça belirtilmiştir. III. öncül yanlıştır çünkü valiliğin yazı işlerinin düzenlenmesinden hukuk işleri müdürü değil, vali muavini sorumludur.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "Vali Muavini", "Adli ve Askeri İstisna", "İl İdare Şube Başkanı"]
+    },
+    {
+      "id": "mev-t13-s07",
+      "kazanim": "5442 sayılı Kanun'da valinin tören, cezaevi denetimi ve teşkilatsız işlere ilişkin yetkilerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre valinin görev ve yetkilerine ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Vali, Cumhuriyet Bayramında ilde yapılacak resmî törenlere başkanlık yapar ve tebrikleri kabul eder.\nII. Vali, ceza ve tevkif evlerinin muhafazasını ve Cumhuriyet savcısıyla birlikte hükümlü ve tutukluların sağlık şartlarını gözetim ve denetimi altında bulundurur.\nIII. Vali, halkın askerlik muameleleri hakkındaki müracaat ve şikâyetlerini kabul ederek askerlik şubelerine yazar; cevabı yeterli görmezse üst komutanlıklara ve Millî Savunma Bakanlığına müracaat eder.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı Kanun'da valinin Cumhuriyet Bayramı törenlerine başkanlık edip tebrikleri kabul edeceği, ceza ve tevkif evlerinin muhafazası ile savcıyla birlikte hükümlü/tutukluların sağlık şartlarını denetleyeceği açıkça yazılıdır. Ayrıca valiler halkın askerlik işlemlerine dair şikâyetlerini kabul edip askerlik şubelerine, cevabı yeterli görmezlerse ilgili komutanlıklara ve Millî Savunma Bakanlığına başvurabilirler. En güçlü çeldirici askerlik işlemlerinin yargısal/askeri istisna nedeniyle valinin tamamen dışında sanılmasıdır.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "Cumhuriyet Bayramı", "Cezaevi Denetimi", "Askerlik Şikâyetleri"]
+    },
+    {
+      "id": "mev-t13-s08",
+      "kazanim": "5442 sayılı Kanun'da valinin sorumluluğu, yazışma ve imza yetkisi devrini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre valilerin bakanlıklarla ilişkileri ve imza yetkisine dair aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Valiler ilin genel idaresinden Cumhurbaşkanına karşı sorumludur; Cumhurbaşkanı yardımcıları ve bakanlar görevlerine ait işleri için valilere re'sen emir ve talimat verirler.\nII. Valilikler illere ait işler için ilgili bakanlık veya tüzel kişiliği haiz genel müdürlüklerle doğrudan doğruya muhaberede bulunurlar.\nIII. Valiler hesabata ve teknik hususlara ait işlerde dahi idare şube başkanlarına vali adına imza yetkisi veremezler.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı Kanun'a göre valiler ilin genel idaresinden Cumhurbaşkanına karşı sorumludur, Cumhurbaşkanı yardımcıları ve bakanlar görevlerine ait işler için valilere re'sen emir verebilir ve valilikler bakanlıklarla doğrudan yazışırlar. III. öncül yanlıştır çünkü valiler hesabata ve teknik hususlara ait işlerde idare şube başkanlarına vali adına imza yetkisi verebilirler.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "Doğrudan Muhabere", "İmza Yetkisi", "Valinin Sorumluluğu"]
+    },
+    {
+      "id": "mev-t13-s09",
+      "kazanim": "5442 sayılı Kanun'da kaymakamın devir, teftiş ve izin verme yetkilerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre kaymakamların teftiş ve izin verme yetkilerine ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Kaymakam, her yıl ilçenin bütün bucaklarıyla köylerinin en az yarısını ve ilçe içindeki teşkilatı teftiş eder.\nII. Kaymakam devir ve teftişe çıkacağı zaman valiyi haberdar eder ve devir-teftiş sonucunu bir raporla valiye bildirir.\nIII. Kaymakam, ilçe idare şube başkanlarına acele hâllerde 8 güne kadar ve tayini kendisine ait memurlara yıllık izin süresine mahsuben 1 aya kadar izin verebilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı Kanun'a göre kaymakam her yıl bütün bucaklarla köylerinin en az yarısını teftiş eder, teftişe çıkarken valiyi bilgilendirir ve sonucunu raporla valiye sunar. Ayrıca ilçe idare şube başkanlarına acele hâllerde 8 güne kadar, tayini kendisine ait memurlara ise yıllık izin süresine mahsuben 1 aya kadar izin verme yetkisine sahiptir. En güçlü çeldirici 8 günlük ve 1 aylık izin sürelerinin birbiriyle karıştırılmasıdır.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "Devir ve Teftiş", "Kaymakam İzin Yetkisi", "8 Gün"]
+    },
+    {
+      "id": "mev-t13-s10",
+      "kazanim": "5442 sayılı Kanun'da İlçe İdare Kurulu üyelerini ve kaymakamın sicil amirliği derecelerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre İlçe İdare Kurulu ve kaymakamın sicil amirliğine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. İlçe İdare Kurulu kaymakamın başkanlığında tahrirat kâtibi, malmüdürü, hükümet hekimi, millî eğitim memuru, tarım memuru ve veterinerden teşekkül eder.\nII. İlçe belediye başkanı ile ilçe emniyet müdürü, İlçe İdare Kurulunun daimî ve doğal üyeleridir.\nIII. Kaymakamlar, ilçe idare şube başkanları ile genel ve özel kolluk amirlerinin birinci derecede, diğer memurların ikinci derecede sicil amiridirler.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı Kanun'da İlçe İdare Kurulunun kaymakam başkanlığında tahrirat kâtibi, malmüdürü, hükümet hekimi, millî eğitim memuru, tarım memuru ve veterinerden oluştuğu; kaymakamların da ilçe idare şube başkanları ile kolluk amirlerinin birinci derecede, diğer memurların ikinci derecede sicil amiri olduğu düzenlenmiştir. II. öncül yanlıştır çünkü belediye başkanı ve emniyet müdürü İlçe İdare Kurulu üyesi değildir.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "İlçe İdare Kurulu", "Sicil Amirliği", "Kaymakam"]
+    },
+    {
+      "id": "mev-t13-s11",
+      "kazanim": "5442 sayılı Kanun'da kaymakamın işten el çektirme yetkisindeki ayrımı senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe kaymakamı, yaptığı denetlemeler sırasında hem ilçe idare şube başkanı konumundaki ilçe millî eğitim müdürünün hem de bir devlet okulunda görevli ikinci derecedeki bir memurun iş başında kalmalarında mahzur görmüş ve her ikisine de işten el çektirmek istemiştir.\n\n5442 sayılı İl İdaresi Kanunu'na göre kaymakamın bu iki personel hakkında uygulayacağı doğru işlem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Her iki personele de valinin muvafakatini almadan kendi sorumluluğu altında doğrudan işten el çektirebilir.",
+        "B": "İlçe millî eğitim müdürüne valinin muvafakatiyle, diğer memura ise re'sen kendi sorumluluğu altında el çektirebilir.",
+        "C": "Her iki personel için de Millî Eğitim Bakanlığının yazılı izni olmadan işten el çektirme tedbiri uygulayamaz.",
+        "D": "İkinci derecedeki memura ilçe idare kurulu kararıyla, ilçe millî eğitim müdürüne ise İçişleri Bakanı onayıyla el çektirir.",
+        "E": "Kaymakamın işten el çektirme yetkisi bulunmadığından her iki personel için de yalnızca valiye yazılı teklifte bulunabilir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı Kanun'a göre kaymakam, denetlemesi sırasında iş başında kalmalarında mahzur gördüğü ilçe idare şube başkanlarına ancak valinin muvafakatiyle, diğer memur ve müstahdemlere ise re'sen sorumluluğu altında işten el çektirebilir. Valiler ise il teşkilatında iş başında kalmasında mahzur gördükleri bütün memurlara kendi sorumluluğu altında el çektirip gerekçesiyle ait olduğu makama derhal bildirirler. A seçeneği kaymakama ilçe idare şube başkanı için de muvafakatsiz el çektirme yetkisi tanıdığı için en güçlü çeldiricidir.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "İşten El Çektirme", "Valinin Muvafakati", "Kaymakam"]
+    },
+    {
+      "id": "mev-t13-s12",
+      "kazanim": "5442 sayılı Kanun'da mülki idare değişiklik işlemlerinin yetkili makamlarını senaryoda ayrıştırma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde üç farklı idari değişiklik gündeme gelmiştir: (1) Aynı ilçe içindeki iki küçük köyün birleştirilmesi, (2) Bir kasabanın bağlı bulunduğu ilçeden ayrılıp komşu ilin bir ilçesine bağlanması, (3) Nüfusu hızla artan bir beldenin yeni ve müstakil bir ilçe olarak kurulması.\n\n5442 sayılı İl İdaresi Kanunu'na göre bu üç değişiklik sırasıyla hangi işlemlerle gerçekleştirilir?",
+      "siklar": {
+        "A": "Cumhurbaşkanı onayı — Kanun — İçişleri Bakanlığının tasvibi",
+        "B": "Vali onayı — İçişleri Bakanlığının tasvibi — Cumhurbaşkanı onayı",
+        "C": "İl Genel Meclisi kararı — Cumhurbaşkanı onayı — Cumhurbaşkanlığı kararnamesi",
+        "D": "İçişleri Bakanlığının tasvibi — Cumhurbaşkanı onayı — Kanun",
+        "E": "İçişleri Bakanlığının tasvibi — Kanun — Cumhurbaşkanı onayı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı Kanun'a göre aynı ilçe içinde köylerin birleştirilmesi ve ayrılması İçişleri Bakanlığının tasvibiyle; bir köy, kasaba veya bucağın başka bir il ve ilçeye bağlanması Cumhurbaşkanı onayı ile; yeni ilçe kurulması ise Kanun ile gerçekleştirilir. Bir ilçenin başka bir ile bağlanması da kanunla yapılırken, kasaba/köyün başka il veya ilçeye bağlanmasında Cumhurbaşkanı onayı yeterlidir.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "Köy Birleştirme", "Kasaba Bağlanması", "İlçe Kurulması"]
+    },
+    {
+      "id": "mev-t13-s13",
+      "kazanim": "5442 sayılı Kanun'da olağanüstü ve ani olaylarda kaymakam ve valinin yardım isteme usulünü uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede aniden ortaya çıkan toplumsal olayların ilçe kolluk kuvvetleriyle önlenemeyeceğini gören kaymakam hızla harekete geçmek zorundadır. Aynı akşam komşu ilde de benzer olaylar emrindeki kolluk kuvvetleriyle önlenemeyince vali acil olarak dışarıdan destek talep edecektir.\n\n5442 sayılı İl İdaresi Kanunu'na göre kaymakam ve valinin bu acil durumlarda izleyeceği doğru usul aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kaymakam hemen valiye bildirip en yakın askeri komutanlara haber verir; vali acil durumda sözlü yardım isteyip sonradan yazıya döker.",
+        "B": "Kaymakam yalnızca İçişleri Bakanlığından yazılı onay bekler; vali ise askeri birliklerden yardım istemeden önce TBMM'ye başvurur.",
+        "C": "Kaymakam doğrudan il dışındaki kolluk kuvvetlerine emir verir; vali askeri komutanlıktan yalnız yazılı dilekçe ile yardım talep edebilir.",
+        "D": "Hem kaymakam hem vali askeri birliklerden yardım isteme yetkisine sahip olmadığından yalnızca belediye zabıtasıyla tedbir alabilir.",
+        "E": "Kaymakam yardım talebini İlçe İdare Kurulunun oy birliği kararıyla yapar; valinin yardım istemi askeri makamın takdirine bağlıdır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı Kanun'a göre kaymakam ilçe kolluk kuvvetleriyle önlenemeyecek olağanüstü ve ani olaylarda hemen valiye bilgi vererek yardım ister ve en yakın kara, deniz ve hava askeri komutanlarına da haber verir. Vali ise İçişleri Bakanlığından ve gerekirse en yakın birlik komutanlığından yardım ister; bu istek geciktirilmeksizin yerine getirilir ve acil durumlarda sonradan yazılıya dönüştürülmek kaydıyla sözlü yapılabilir. C seçeneği yardım talebini yalnız yazılı dilekçeye bağladığından yanlıştır.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "Askeri Birliklerden Yardım", "Sözlü İstem", "Kaymakam ve Vali"]
+    },
+    {
+      "id": "mev-t13-s14",
+      "kazanim": "5442 sayılı Kanun'da teşkilatı bulunmayan işlerin gördürülmesi ve heyet kararlarının bağlayıcılığını uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde henüz kendi taşra teşkilatı ve görevli memuru bulunmayan bir kamu hizmetinin yürütülmesi için vali, konuyla yakın ilgisi bulunan il millî eğitim müdürünü görevlendirmiştir. Ayrıca vali, il idare şube başkanlarıyla yaptığı yılın üçüncü heyet toplantısında kurumlar arası ortak uygulamalar kararlaştırmış; ancak bir şube başkanı bu kararların yalnızca tavsiye niteliğinde olduğunu öne sürmüştür.\n\n5442 sayılı İl İdaresi Kanunu'na göre bu iki husus hakkında aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Vali teşkilatı bulunmayan bir işi başka bir şube başkanına veremez; heyet toplantısında alınan kararlar da şubeleri bağlamaz.",
+        "B": "İl millî eğitim müdürü kendi bakanlığının onayı olmadan görevi kabul etmeyebilir; heyet kararları yalnız gönüllü şubelerce uygulanır.",
+        "C": "Teşkilatı bulunmayan işin yürütülmesi yalnız belediyeden istenebilir; heyet kararları ise ancak İçişleri Bakanlığı onaylarsa yürürlüğe girer.",
+        "D": "Valinin şube başkanına verdiği ek iş mecburidir; ancak heyet toplantısındaki kararların uygulanması şubelerin takdirine bağlıdır.",
+        "E": "Teşkilatı bulunmayan işin verilen şube başkanınca yapılması da heyet toplantısında alınan kararların yürütülmesi de mecburidir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı Kanun'a göre vali, ilde teşkilatı veya görevli memuru bulunmayan işlerin yürütülmesini yakın ilgisi bulunan herhangi bir idare şube veya daire başkanından isteyebilir ve bu suretle verilen işlerin yapılması mecburidir. Aynı şekilde valinin il idare şube başkanlarıyla heyet hâlinde yaptığı toplantılarda alınan kararların yürütülmesi de bütün idare şubeleri için mecburidir. D seçeneği heyet toplantısı kararlarını tavsiye niteliğinde gösterdiği için en güçlü çeldiricidir.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "Teşkilatı Bulunmayan İşler", "Heyet Kararlarının Mecburiyeti"]
+    },
+    {
+      "id": "mev-t13-s15",
+      "kazanim": "5442 sayılı Kanun'da kaymakamın disiplin ve izin yetki sınırları ile valinin ceza yetkisini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe kaymakamı, bir ilçe idare şube başkanına savunmasını aldıktan sonra kınama cezası vermiş; aynı hafta başka bir ilçe idare şube başkanına da acele bir mazeret nedeniyle 15 gün izin vermek istemiştir. Aynı ilde vali ise bir şube müdürüne savunmasını alarak 5 günlüğe kadar aylıktan kesme cezası uygulamıştır.\n\n5442 sayılı İl İdaresi Kanunu'na göre bu üç işlemin hukuki değerlendirmesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kaymakamın verdiği kınama cezasına karşı valiye itiraz edilmeden ceza kesinleşmez; vali ise aylıktan kesme cezası veremez.",
+        "B": "Kaymakam ilçe idare şube başkanına 15 gün izin verebilir; valinin verdiği 5 günlüğe kadar aylıktan kesme cezası bakanlık onayına tabidir.",
+        "C": "Kaymakamın kınama ve valinin 5 günlüğe kadar kesme cezası kesindir; ancak kaymakam şube başkanına acele hâlde en çok 8 gün izin verir.",
+        "D": "Kaymakam yalnız ikinci derece memurlara kınama verebilir; ilçe idare şube başkanlarına acele hâllerde dahi hiç izin veremez.",
+        "E": "Vali ve kaymakamca re'sen verilen disiplin cezaları kesin değildir ve ilgililerin siciline yalnızca kesin yargı kararı sonrasında işlenir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı Kanun'a göre kaymakam ilçe idare şube başkanlarına da savunma alarak uyarma ve kınama cezası verebilir, vali de 5 günlüğe kadar aylıktan kesme cezası uygulayabilir ve her ikisinin re'sen verdiği cezalar kesin olup tebliğ tarihinden itibaren sicile geçer. Ancak kaymakam ilçe idare şube başkanlarına acele hâllerde en fazla 8 güne kadar izin verebilir (1 aya kadar izin yetkisi yalnız tayini kendisine ait memurlar içindir).",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "Re'sen Verilen Cezalar", "8 Gün İzin", "5 Günlük Aylıktan Kesme"]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-cografya",
+  "modul_adi": "Türkiye Coğrafyası (Fiziki, Ekonomik, Beşerî)",
+  "test_no": 15,
+  "test_adi": "Coğrafya — Seri 5 (Nüfus Politikaları, Ulaşım, Enerji Kaynakları ve Dış Ticaret)",
+  "sorular": [
+    {
+      "id": "gk-t15-s01",
+      "kazanim": "Türkiye'de enerji kaynakları ve üretim sahalarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye'nin doğal gaz yatakları bakımından sınırlı rezervlere sahip olması nedeniyle üretim yapılan iki başlıca doğal gaz sahasından Trakya'da yer alan ve aynı alanda elektrik enerjisi üretimi yapılan saha aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Güney Marmara'daki Susurluk sahası",
+        "B": "Trakya'daki Hamitabat doğalgaz sahası",
+        "C": "İç Anadolu'daki Hirfanlı enerji sahası",
+        "D": "Ege'deki Germencik jeotermal sahası",
+        "E": "Doğu Anadolu'daki Keban enerji sahası"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Türkiye'de doğal gaz üretimi başlıca Trakya'daki Hamitabat ve Güneydoğu Anadolu'daki Mardin-Çamurlu sahalarında yapılmakta olup Hamitabat'tan çıkarılan gaz aynı yerde elektrik üretiminde kullanılmaktadır. En güçlü çeldirici olan Germencik (Aydın) ise sıcak su ve buhar kaynaklarıyla öne çıkan bir jeotermal enerji sahasıdır.",
+      "ilgili_kavramlar": ["Hamitabat", "Doğal Gaz", "Enerji Kaynakları"]
+    },
+    {
+      "id": "gk-t15-s02",
+      "kazanim": "Türkiye'de ulaşım sistemlerinin tarihsel gelişimini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye topraklarında ilk demiryolu hattı 1866 yılında aşağıdaki hangi iki kent arasında inşa edilerek işletmeye açılmıştır?",
+      "siklar": {
+        "A": "İstanbul — Edirne demiryolu hattı",
+        "B": "Ankara — Sivas demiryolu hattı",
+        "C": "Adana — Mersin demiryolu hattı",
+        "D": "İzmir — Aydın demiryolu hattı",
+        "E": "Bursa — Mudanya demiryolu hattı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anadolu'da inşa edilen ilk demiryolu hattı 1866 yılında İzmir ile Aydın arasında kurulmuştur ve Ege tarım ürünlerinin İzmir Limanı'na taşınmasını sağlamıştır. En güçlü çeldirici olan Ankara–Sivas hattı ise Cumhuriyet döneminde iç bölgeleri birbirine bağlamak amacıyla geliştirilen hatlardandır.",
+      "ilgili_kavramlar": ["Demiryolu Ulaşımı", "İzmir-Aydın Hattı", "Ulaşım Tarihi"]
+    },
+    {
+      "id": "gk-t15-s03",
+      "kazanim": "Dış ticaret temel kavramlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir ülkenin belirli bir dönemde başka ülkelerle gerçekleştirdiği mal ve hizmet alım satımının toplam parasal karşılığını ifade eden ekonomi coğrafyası kavramı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Toplam dış ticaret hacmi",
+        "B": "Yıllık transit geçiş payı",
+        "C": "Bölgesel iç ticaret dengesi",
+        "D": "Sektörel istihdam oranı payı",
+        "E": "Nüfus artış hızı göstergesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Dış ticaret hacmi, bir ülkenin ihracat ve ithalatının toplam parasal değerini ifade eder; genellikle gelişmiş ülkelerde yüksek, gelişmekte olan ülkelerde daha düşüktür. En güçlü çeldirici olan iç ticaret dengesi ise ülke sınırları içinde bölge ve iller arasındaki mal alışverişini tanımlar.",
+      "ilgili_kavramlar": ["Dış Ticaret Hacmi", "İhracat", "İthalat"]
+    },
+    {
+      "id": "gk-t15-s04",
+      "kazanim": "Türkiye'nin nüfus sayımı ve kayıt sistemi geçmişini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye'de ilk genel nüfus sayımı 1927 yılında yapılmış, ardından klasik yöntemle gerçekleştirilen son genel nüfus sayımı ise 22 Ekim 2000 tarihinde tamamlanmıştır. Bu dönem sonrasında Türkiye'de nüfus artış hızının en düşük ve en yüksek seyrettiği aralıklar aşağıdakilerden hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "En az 1955-1960, en fazla 1940-1945",
+        "B": "En az 1927-1935, en fazla 1985-1990",
+        "C": "En az 1965-1970, en fazla 1990-1997",
+        "D": "En az 1975-1980, en fazla 1945-1950",
+        "E": "En az 1940-1945, en fazla 1955-1960"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Türkiye'de II. Dünya Savaşı'nın getirdiği seferberlik ve ekonomik güçlükler nedeniyle nüfus artış hızı en az 1940–1945 döneminde, savaş sonrası toparlanma ve sağlık koşullarındaki iyileşmeyle en fazla 1955–1960 döneminde görülmüştür. A seçeneği bu iki dönemi ters sıraladığı için yanlıştır.",
+      "ilgili_kavramlar": ["Nüfus Artış Hızı", "Nüfus Sayımları", "Türkiye Nüfusu"]
+    },
+    {
+      "id": "gk-t15-s05",
+      "kazanim": "Türkiye'nin yenilenebilir enerji kaynakları ve coğrafi dağılışını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'nin jeotermal ve radyoaktif enerji kaynaklarına ilişkin olarak;\n\nI. Genç kıvrım dağları kuşağında yer alması nedeniyle fay hatları ve sıcak su kaynakları yaygındır.\nII. Ege Bölgesi'ndeki Germencik, Balçova ve Sarayköy başlıca jeotermal enerji sahaları arasındadır.\nIII. Radyoaktif minerallerden uranyum Eskişehir çevresinde, toryum ise yalnızca Yozgat yöresinde çıkarılmaktadır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Türkiye'nin genç jeolojik yapısı fay kaynakları bakımından zengin olmasını sağlar; Germencik (Aydın), Balçova (İzmir) ve Sarayköy (Denizli) önemli jeotermal merkezlerdir. Üçüncü öncül uranyum ile toryumun dağılışını ters ve eksik verdiği için (toryum Eskişehir çevresinde, uranyum ise Aydın, Uşak, Manisa, Çanakkale ve Yozgat yörelerinde tespit edilmiştir) I, II ve III seçeneği yanlıştır.",
+      "ilgili_kavramlar": ["Jeotermal Enerji", "Uranyum", "Toryum"]
+    },
+    {
+      "id": "gk-t15-s06",
+      "kazanim": "Türkiye'de doğal göllerden elektrik üretimi ve barajları karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de hidroelektrik enerji üretimine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Keban, Karakaya, Atatürk ve Hirfanlı barajları elektrik üretiminde önemli rol oynar.\nII. Dışa akışı bulunan Hazar, Çıldır, Tortum ve Kovada gölleri doğal baraj özelliği göstererek elektrik üretiminde kullanılır.\nIII. Hidroelektrik potansiyel, yer şekillerinin düz ve eğimin az olduğu Trakya ve Marmara çevresinde en yüksek düzeye ulaşır.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Keban, Karakaya, Atatürk ve Hirfanlı başlıca hidroelektrik barajlarımızdır; dışa akışı olan Hazar, Çıldır, Tortum ve Kovada göllerinden de enerji elde edilir. Yatak eğiminin az olduğu Marmara ve Trakya'da akarsuların hidroelektrik potansiyeli düşük olduğundan üçüncü ifade yanlıştır.",
+      "ilgili_kavramlar": ["Hidroelektrik Enerji", "Barajlar", "Doğal Baraj Gölleri"]
+    },
+    {
+      "id": "gk-t15-s07",
+      "kazanim": "Türkiye'de ulaşım türlerinin yük ve yolcu taşımacılığındaki payını yorumlama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de başlıca ulaşım türlerinin kullanım özelliklerine ilişkin;\n\nI. Ülke içi ulaşımda en yaygın kullanılan tür karayolu taşımacılığıdır.\nII. Yük taşımacılığının yaklaşık %70'i ve yolcu taşımacılığının yaklaşık %90'ı karayoluyla gerçekleştirilir.\nIII. Dünya ticaretinde hacim bakımından en fazla tercih edilen ulaşım yolu havayoludur.\n\nyargılarından hangileri **yanlıştır**?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Türkiye'de 1950'li yıllardan sonra karayolu ağı hızla gelişmiş; yük taşımacılığının yaklaşık %70'i, yolcu taşımacılığının ise %90'ı karayoluyla yapılır hâle gelmiştir. Buna karşılık dünya ticaretinde en fazla kullanılan ve maliyeti en düşük ulaşım yolu havayolu değil denizyoludur; bu nedenle yalnız III yanlıştır.",
+      "ilgili_kavramlar": ["Karayolu", "Denizyolu", "Ulaşım Coğrafyası"]
+    },
+    {
+      "id": "gk-t15-s08",
+      "kazanim": "Türkiye'nin nüfus dağılışını etkileyen fiziki ve beşerî etmenleri ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de nüfusun bölgesel dağılışına ilişkin aşağıdaki değerlendirmelerden hangileri doğrudur?\n\nI. Tektonik kökenli Tuz Gölü çevresi kurak iklim ve verimsiz toprak özellikleri nedeniyle seyrek nüfusludur.\nII. Çukurova, Gediz, Bafra ve Çarşamba ovaları verimli tarım alanları sayesinde yoğun nüfusludur.\nIII. Zonguldak, Soma ve Elbistan çevrelerinde yer altı kaynakları ile enerji üretimi nüfusu çeken başlıca beşerî etkendir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Tektonik oluşumlu Tuz Gölü çevresi az yağış ve verimsiz toprak nedeniyle seyrek nüfuslu iken, verimli delta ovaları ile Zonguldak, Soma ve Elbistan gibi maden-enerji sahaları yoğun nüfus çekmektedir. Yalnızca I ve II'yi seçen seçenek madenciliğin nüfus çekici beşerî rolünü göz ardı ettiği için eksiktir.",
+      "ilgili_kavramlar": ["Tuz Gölü", "Tektonik Göl", "Nüfus Dağılışı"]
+    },
+    {
+      "id": "gk-t15-s09",
+      "kazanim": "Petrol rafinerileri ve Türkiye enerji altyapısını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'deki petrol işleme tesisleri ve enerji güvenliğiyle ilgili olarak;\n\nI. Orta Anadolu (Kırıkkale), Aliağa (İzmir), İpraş (İzmit) ve Batman başlıca petrol rafinerileri arasındadır.\nII. Türkiye'nin enerji amaçlı deniz sondaj filosunda operasyonel sondaj gemisi sayısı 6'ya ulaşmıştır.\nIII. Türkiye'de çıkarılan tüm petrol yalnızca Batman Rafinerisinde işlenmekte olup diğer tesisler tamamen kapalıdır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kırıkkale, Aliağa, İpraş ve Batman Türkiye'nin önde gelen petrol rafinerileridir ve Türkiye'nin enerji arama kapasitesi 6 operasyonel sondaj gemisine ulaşmıştır. Üçüncü öncül diğer tüm rafinerilerin kapalı olduğunu öne sürdüğü için gerçek dışıdır; dolayısıyla I ve II doğrudur.",
+      "ilgili_kavramlar": ["Petrol Rafinerileri", "Sondaj Gemileri", "Enerji Güvenliği"]
+    },
+    {
+      "id": "gk-t15-s10",
+      "kazanim": "Türkiye'de sanayi ve enerji etkileşimini kavrama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'deki maden işleme (metalürji) sanayisine ilişkin aşağıdaki merkez-ürün eşleştirmelerinden hangileri doğrudur?\n\nI. Seydişehir — Alüminyum sanayisi\nII. Samsun ve Artvin (Murgul) — Bakır işleme tesisleri\nIII. Karabük, Ereğli ve İskenderun — Demir-çelik fabrikaları",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Seydişehir boksit/alüminyum üretimiyle, Samsun ve Artvin (Murgul) bakır işleme tesisleriyle, Karabük, Ereğli ve İskenderun ise büyük entegre demir-çelik fabrikalarıyla öne çıkar. En güçlü çeldirici olan I ve III seçeneği, Karadeniz kıyısındaki önemli bakır işleme merkezlerini dışarıda bırakmaktadır.",
+      "ilgili_kavramlar": ["Metalürji Sanayisi", "Seydişehir", "Karabük", "Murgul"]
+    },
+    {
+      "id": "gk-t15-s11",
+      "kazanim": "Nüfusun sektörel dağılımı ve kalkınma ilişkisini okul projesinde değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğünde düzenlenen istatistik çalıştayında uzman, 1927 yılı nüfus sayımında Türkiye'de çalışan nüfusun %82'sinin tarım sektöründe yer aldığını, sonraki on yıllarda ise bu oranın sanayi ve hizmet sektörleri lehine düzenli olarak gerilediğini aktarmıştır. Bu yapısal değişimin temel göstergesi olarak aşağıdaki yargılardan hangisine ulaşılır?",
+      "siklar": {
+        "A": "Kırsal yerleşimlerin kentlere kıyasla hızla büyüdüğüne",
+        "B": "Tarımsal üretimin ülke genelinde tamamen sona erdiğine",
+        "C": "Dış ticaret hacminin sürekli olarak sıfıra yaklaştığına",
+        "D": "Ekonomik yapıda kentleşme ve sanayileşmenin arttığına",
+        "E": "Nüfus artış hızının her sayımda sabit kaldığına"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Çalışan nüfusta tarım payının azalıp sanayi ve hizmet payının yükselmesi, bir ülkede sanayileşme, kentleşme ve ekonomik gelişmişlik düzeyinin arttığının temel göstergesidir. En güçlü çeldirici olan A seçeneği ise bu sürecin tam tersi olan kırsal büyüme yönünü ifade ettiği için yanlıştır.",
+      "ilgili_kavramlar": ["Sektörel Dağılım", "Kentleşme", "Sanayileşme"]
+    },
+    {
+      "id": "gk-t15-s12",
+      "kazanim": "Bölgesel ulaşım ağı ve ticaret şehirleri ilişkisini senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir meslek lisesinde lojistik alan şefi, Türkiye'de iç ticaretin canlı olduğu İstanbul, Bursa, İzmit, İzmir, Denizli, Adana, Gaziantep, Ankara, Konya ve Kayseri gibi kentlerin ortak coğrafi özelliğini öğrencilerine sormuştur. Öğrencilerin vermesi gereken en doğru yanıt aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Önemli ulaşım yolları üzerinde bulunmaları",
+        "B": "Tümüyle deniz kıyısında yer almaları",
+        "C": "Sınır kapısı olarak işlem görmeleri",
+        "D": "Yüksek ve engebeli dağlarda kurulmaları",
+        "E": "Yalnızca tarım ürünlerine bağımlı olmaları"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Söz konusu illerin tamamı karayolu, demiryolu veya liman gibi önemli ulaşım koridorlarının kesişim noktalarında bulunduğundan güçlü ticaret merkezleri hâline gelmiştir. En güçlü çeldirici olan deniz kıyısında yer alma özelliği Ankara, Konya, Kayseri, Denizli ve Gaziantep için geçerli değildir.",
+      "ilgili_kavramlar": ["İç Ticaret", "Ulaşım Yolları", "Ticaret Şehirleri"]
+    },
+    {
+      "id": "gk-t15-s13",
+      "kazanim": "Güneş ve rüzgâr enerjisi potansiyelini okul projesinde doğru yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen lisesinin 'Sürdürülebilir Enerji' kulübü, okul binasının ısıtma ve sıcak su ihtiyacını düşürmek amacıyla fizibilite raporu hazırlamaktadır. Öğrenciler, enlem etkisiyle güneşlenme süresi uzun olan güney bölgelerde güneş enerjisinden sıcak su ve sera ısıtmasında yoğun biçimde faydalanıldığını belirlemiştir. Buna göre güneş enerjisinin Türkiye'deki coğrafi dağılışında belirleyici olan temel etken aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Akarsu debilerinin ilkbaharda yükselmesi",
+        "B": "Güneşlenme süresi ve enlem etkisi",
+        "C": "Fay hatlarının bölge genelinde uzanması",
+        "D": "Taşkömürü rezervlerinin kıyıya yakınlığı",
+        "E": "Karstik arazilerin geniş alan kaplaması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Türkiye'nin özellikle güney bölgelerinde güneş ışınlarının geliş açısı ve yıllık güneşlenme süresinin uzunluğu, güneş enerjisi potansiyelini artıran en temel etkendir. En güçlü çeldirici olan fay hatlarının uzanışı ise güneş enerjisini değil jeotermal enerji kaynaklarını belirleyen jeolojik bir faktördür.",
+      "ilgili_kavramlar": ["Güneş Enerjisi", "Güneşlenme Süresi", "Enlem"]
+    },
+    {
+      "id": "gk-t15-s14",
+      "kazanim": "Göçlerin kaynak ve hedef bölgelere etkilerini eğitim yönetimi açısından değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Büyük şehirlerden birinde görev yapan ilçe millî eğitim müdürü, son beş yılda ilçeye gelen yoğun iç göç nedeniyle derslik ihtiyacının arttığını, altyapı yatırımlarının hızlandığını ve çok farklı kültürel çevrelerden gelen öğrencilerin aynı sınıflarda eğitim gördüğünü tespit etmiştir. Bu durum, Türkiye'de yoğun göç alan merkezlerin aşağıdaki hangi temel özelliğini doğrudan örneklendirmektedir?",
+      "siklar": {
+        "A": "Tarımsal arazilerin süratle genişlediğini",
+        "B": "İhracatın ithalattan daima fazla olduğunu",
+        "C": "Kırsal nüfus oranının sürekli yükseldiğini",
+        "D": "Enerji tüketiminin belirgin biçimde azaldığını",
+        "E": "Sosyal hizmet ve altyapı talebinin arttığını"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Yoğun göç alan İstanbul, Ankara, İzmir ve benzeri sanayi-hizmet kentlerinde hızlı nüfus artışına bağlı olarak derslik, konut, ulaşım ve sosyal altyapı ihtiyacı belirgin şekilde büyür. En güçlü çeldirici olan kırsal nüfus oranının yükselmesi ise göç alan kentlerin değil, kırdan kente göç öncesi yapının bir sonucudur.",
+      "ilgili_kavramlar": ["İç Göç", "Kentleşme", "Eğitim Planlaması"]
+    },
+    {
+      "id": "gk-t15-s15",
+      "kazanim": "Türkiye'de engebeli ve yüksek alanların nüfus üzerindeki etkisini senaryoda kavrama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, taşımalı eğitim planlamasında öğrencilerin birbirinden uzak küçük mezralarda yaşadığını ve kış aylarında ulaşımın sık sık aksadığını belirtmektedir. Fiziki coğrafya açısından bu okulun yer aldığı bölgenin yer şekilleri ve nüfus özelliği aşağıdaki yerlerden hangisiyle en çok benzerlik gösterir?",
+      "siklar": {
+        "A": "Çatalca-Kocaeli sanayi yarımadası",
+        "B": "Çukurova verimli delta ovası",
+        "C": "Taşeli Platosu ve Menteşe Yöresi",
+        "D": "Bursa ovası ve çevresi",
+        "E": "Bafra ve Çarşamba delta ovaları"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Doğu Anadolu'nun yüksek kesimleri ile Taşeli Platosu ve Menteşe Yöresi gibi engebeli alanlar ulaşımı zorlaştırdığı ve tarım alanlarını daralttığı için seyrek ve dağınık nüfuslu bölgelerdir. En güçlü çeldirici olan Çatalca-Kocaeli yarımadası ise düz yer şekilleri ve yoğun sanayileşme nedeniyle Türkiye'nin en yoğun nüfuslu alanıdır.",
+      "ilgili_kavramlar": ["Taşeli Platosu", "Menteşe Yöresi", "Seyrek Nüfus"]
+    }
+  ]
+}

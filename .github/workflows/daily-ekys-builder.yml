@@ -1,0 +1,92 @@
+name: EKYS 7/24 Günlük AI Geliştirici
+
+on:
+  schedule:
+    # Her gün 06:00 UTC = 09:00 Türkiye (Europe/Istanbul) saatinde bilgisayar kapalıyken bile çalışır
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+    inputs:
+      target_subject:
+        description: 'Hedef EKYS Dersi (auto = en az testi olan ders)'
+        required: false
+        default: 'auto'
+        type: choice
+        options:
+          - auto
+          - genel-kultur
+          - inkilap-tarihi
+          - egitim-bilimleri
+          - mevzuat
+          - tymm
+      test_count:
+        description: 'Üretilecek test sayısı (her test 15 soru, 1-4)'
+        required: false
+        default: '2'
+        type: string
+      flashcard_count:
+        description: 'Üretilecek karşılaştırmalı kavram kartı sayısı (0-10)'
+        required: false
+        default: '5'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ekys-daily-builder
+  cancel-in-progress: false
+
+jobs:
+  build-daily-content:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Node.js 22 kur
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Bağımlılıkları yükle
+        run: npm ci
+
+      - name: GEMINI_API_KEY kontrolü
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "::error::GEMINI_API_KEY secret tanımlı değil! GitHub Repo -> Settings -> Secrets and variables -> Actions bölümünden GEMINI_API_KEY ekleyin."
+            exit 1
+          fi
+
+      - name: Günlük ÖSYM testleri ve kavram kartları üret
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
+          TARGET_SUBJECT: ${{ github.event.inputs.target_subject || 'auto' }}
+          TEST_COUNT: ${{ github.event.inputs.test_count || '2' }}
+          FLASHCARD_COUNT: ${{ github.event.inputs.flashcard_count || '5' }}
+        run: npm run daily-build
+
+      - name: ÖSYM kuralları ve JSON banka doğrulaması
+        run: npm run validate
+
+      - name: Portal derleme testi
+        run: npm run build
+
+      - name: Yeni içerikleri GitHub deposuna kaydet ve gönder
+        run: |
+          git config user.name "EKYS 7/24 AI Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ raporlar/
+          if git diff --cached --quiet; then
+            echo "Yeni değişiklik oluşmadı, commit atlandı."
+          else
+            DATE_TR=$(TZ=Europe/Istanbul date +"%Y-%m-%d")
+            git commit -m "chore(ekys-bot): $DATE_TR günlük ÖSYM testleri ve kavram kartları eklendi"
+            git push
+          fi

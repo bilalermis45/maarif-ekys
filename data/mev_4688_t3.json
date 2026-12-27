@@ -1,0 +1,340 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4688",
+  "modul_adi": "4688 Sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+  "test_no": 56,
+  "test_adi": "4688 Sayılı Kanun — Derinlik Testi 3 (Sendika Yöneticiliği, Mali İşler ve Toplu Sözleşme)",
+  "sorular": [
+    {
+      "id": "mev-4688-t3-s01",
+      "kazanim": "Kamu işverenince kesilen sendika üyelik ödentilerinin sendika hesabına yatırılma süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre kamu görevlisinin aylığından kesilen üyelik ödentileri, kamu işverenince en geç kaç gün içinde sendikaların banka hesaplarına yatırılır?",
+      "siklar": {
+        "A": "On iş günü içinde yatırılır",
+        "B": "Yedi gün içinde yatırılır",
+        "C": "Beş gün içinde yatırılır",
+        "D": "On beş gün içinde yatırılır",
+        "E": "Otuz gün içinde yatırılır"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun uyarınca kamu görevlisinin üyelik ödentileri, başvuru formuna ve tüzükte belirtilen tutara göre kamu işverenince aylığından kesilerek beş gün içinde sendikaların banka hesaplarına yatırılır ve ödenti listesinin bir örneği ilgili sendikaya gönderilir. On beş veya otuz günlük süreler üyelik ve çekilme bildirimi gibi farklı işlemler içindir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Üyelik Ödentisi",
+        "Beş Günlük Süre",
+        "Sendika Gelirleri"
+      ]
+    },
+    {
+      "id": "mev-4688-t3-s02",
+      "kazanim": "Konfederasyonlara üye sendikalarca ödenecek ödenti miktarının alt sınırını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre konfederasyonlara üye sendikalar tarafından ödenecek ödenti miktarı, sendikaların ödenti tutarlarının en az yüzde kaçından aşağı olamaz?",
+      "siklar": {
+        "A": "Yüzde beşinden aşağı olamaz",
+        "B": "Yüzde onundan aşağı olamaz",
+        "C": "Yüzde üçünden aşağı olamaz",
+        "D": "Yüzde ikisinden aşağı olamaz",
+        "E": "Yüzde on beşinden aşağı olamaz"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'a göre konfederasyonlara üyelerince ödenecek ödenti miktarı, sendikaların ödenti tutarlarının yüzde beşinden aşağı olmamak üzere konfederasyonların genel kurullarınca belirlenir. Yüzde on oranı ise sendika ve konfederasyonların üyelerinin mesleki bilgi ve tecrübelerini artırmak amacıyla harcamak zorunda olduğu asgari gelir payıdır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Konfederasyon Ödentisi",
+        "Yüzde Beş Sınırı",
+        "Genel Kurul"
+      ]
+    },
+    {
+      "id": "mev-4688-t3-s03",
+      "kazanim": "Zorunlu organlara seçilenlerin, tüzük değişikliklerinin ve şube işlemlerinin bildirim süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre genel kurullar tarafından zorunlu organlara seçilen üyelerin bilgileri, tüzük değişiklikleri ve açılan, kapatılan veya birleştirilen şubeler valiliklere ve Çalışma ve Sosyal Güvenlik Bakanlığına kaç gün içinde bildirilir?",
+      "siklar": {
+        "A": "On beş iş günü içinde bildirilir",
+        "B": "Yirmi gün içinde bildirilir",
+        "C": "Altmış gün içinde bildirilir",
+        "D": "On iş günü içinde bildirilir",
+        "E": "Otuz gün içinde bildirilir"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'a göre genel kurullar tarafından zorunlu organlara seçilen üyelerin ad ve soyadları, meslek ve görevleri, adresleri ile tüzük değişiklikleri ve şube işlemleri bulundukları illerin valiliklerine ve Çalışma ve Sosyal Güvenlik Bakanlığına otuz gün içinde bildirilir. On beş iş günü süresi ise valiliğin kuruluş tüzük ve belgelerini Bakanlığa göndermesi için öngörülmüştür.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Zorunlu Organlar",
+        "ÇSGB Bildirimi",
+        "Otuz Günlük Süre"
+      ]
+    },
+    {
+      "id": "mev-4688-t3-s04",
+      "kazanim": "Toplu sözleşme görüşmelerinde Heyet Başkanı ve temsilcilerin bildirim süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre Kamu Görevlileri Sendikaları Heyeti Başkanı ve temsilcileri, toplu sözleşme görüşmelerinin başlamasından kaç gün önce konfederasyonlar tarafından Çalışma ve Sosyal Güvenlik Bakanlığına bildirilir?",
+      "siklar": {
+        "A": "Yedi gün önce bildirilir",
+        "B": "On beş gün önce bildirilir",
+        "C": "On iş günü önce bildirilir",
+        "D": "Otuz gün önce bildirilir",
+        "E": "Yirmi bir gün önce bildirilir"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'a göre toplam on beş üyeden oluşan Kamu Görevlileri Sendikaları Heyetinin Başkanı ve temsilcileri, toplu sözleşme görüşmelerinin başlamasından on beş gün önce konfederasyonlar tarafından ilgili merkezi makama (güncel teşkilatta Çalışma ve Sosyal Güvenlik Bakanlığına) bildirilir. Yedi günlük süre ise görüşme gündemini oluşturacak toplu sözleşme tekliflerinin sunulma süresidir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Toplu Sözleşme Heyeti",
+        "ÇSGB",
+        "Bildirim Süresi"
+      ]
+    },
+    {
+      "id": "mev-4688-t3-s05",
+      "kazanim": "Sendika ve konfederasyon tüzüklerinde bulunması zorunlu unsurları analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre aşağıdakilerden hangilerinin sendika ve konfederasyon tüzüklerinde bulunması zorunludur?\n\nI. Demirbaşların satış ve terkininde uygulanacak usul ve esaslar\nII. Zorunlu giderler için kasalarında tutacakları azami nakit mevcudu\nIII. Sendika veya konfederasyonların yöneticilerinde aranacak şartlar",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'da tüzüklerde yer alması zorunlu unsurlar arasında demirbaşların satış ve terkininde uygulanacak usul ve esaslar, gelirlerin muhafazası ile zorunlu giderler için kasada tutulacak azami nakit mevcudu ve yöneticilerde aranacak şartlar açıkça sayılmıştır. Dolayısıyla üç öncülün tümü zorunlu tüzük içeriğindedir; eksik öncül içeren seçenekler kanunun tamamını karşılamaz.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Sendika Tüzüğü",
+        "Demirbaş Terkini",
+        "Nakit Mevcudu"
+      ]
+    },
+    {
+      "id": "mev-4688-t3-s06",
+      "kazanim": "Sendika ve konfederasyonların yetki ve faaliyetlerindeki yüzde on nakit mevcudu sınırlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre sendika ve konfederasyonların yetki ve faaliyetlerine ilişkin aşağıda verilen ifadelerden hangileri doğrudur?\n\nI. Herhangi bir bağışta bulunmamak kaydıyla üyeleri için kurulan kooperatiflere nakit mevcudunun yüzde onundan fazla olmamak üzere kredi verebilirler.\nII. Tabii afet hâllerinde üyelik şartı aranmaksızın nakit mevcudunun yüzde onunu aşmamak kaydıyla ilgili dernek, vakıf ve kamu kurumlarına ayni ve nakdî yardımda bulunabilirler.\nIII. Gerektiğinde Aile ve Sosyal Hizmetler Bakanlığı ile koordinasyon hâlinde nakit mevcudunun yüzde yirmisine kadar ilgili yasa kapsamındaki hak sahiplerine yardım yapabilirler.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun uyarınca sendika ve konfederasyonlar kooperatiflere kredi verirken, tabii afet yardımlarında ve Aile ve Sosyal Hizmetler Bakanlığı ile koordinasyon hâlinde terörle mücadele veya nakdi tazminat kapsamındaki kişilere yapılacak yardımlarda nakit mevcudunun yüzde onunu aşamazlar. Üçüncü öncülde sınır yüzde yirmi olarak gösterildiğinden hatalıdır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Sendika Faaliyetleri",
+        "Nakit Mevcudu",
+        "Yüzde On Sınırı"
+      ]
+    },
+    {
+      "id": "mev-4688-t3-s07",
+      "kazanim": "4688 sayılı Kanun'da sendika ve konfederasyonlar için öngörülen yasakları analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre sendika ve konfederasyonların tabi olduğu yasaklara ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Kamu makamlarından maddî yardım kabul edemezler.\nII. Siyasi partilerden maddî yardım alamaz ve onlara maddî yardımda bulunamazlar.\nIII. Siyasi partilerin ad, amblem, rumuz veya işaretlerini kullanamazlar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'un yasaklar hükmüne göre sendika ve konfederasyonlar kamu makamlarından maddî yardım kabul edemez, siyasi partilerden maddî yardım alamaz ve onlara maddî yardımda bulunamaz, siyasi partilerin kuruluşu içinde yer alamaz ve ad, amblem, rumuz veya işaretlerini kullanamazlar. Üç öncülün tümü kanunda açıkça yasaklandığı için kısmi seçenekler yetersizdir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Sendika Yasakları",
+        "Siyasi Parti İlişkisi",
+        "Maddî Yardım Yasağı"
+      ]
+    },
+    {
+      "id": "mev-4688-t3-s08",
+      "kazanim": "Aylıksız izne ayrılan sendika yöneticilerinin emeklilik, sağlık ve görev dönüş haklarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre kurumlarından aylıksız izinli sayılan sendika, konfederasyon ve şube yönetim kurulu üyeleri hakkında aşağıdakilerden hangileri doğrudur?\n\nI. Aylıksız izin süreleri, emekli kesenekleri ve karşılıklarının sendikaları tarafından her ay ödenmesi koşuluyla kazanılmış hak aylığı ve emeklilik hizmetine sayılır.\nII. Bakmakla yükümlü oldukları aile fertlerinin sağlık giderlerinin kurumlarınca karşılanmasına devam olunur.\nIII. Sendika organlarındaki görevleri sona erdikten sonra altmış gün içinde başvurmaları hâlinde eski görevlerine atanırlar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'a göre aylıksız izne ayrılan yöneticilerin bu süreleri kesenek ve karşılıkların sendikalarınca her ay ödenmesi şartıyla kazanılmış hak aylığı ve emeklilik hizmetine sayılır; kendileri ile bakmakla yükümlü aile fertlerinin sağlık giderleri kurumlarınca karşılanmaya devam eder. Üçüncü öncülde belirtilen başvuru süresi altmış gün değil, otuz gün olduğundan üçüncü öncül yanlıştır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Aylıksız İzinli Yönetici",
+        "Emeklilik Hizmeti",
+        "Sağlık Giderleri"
+      ]
+    },
+    {
+      "id": "mev-4688-t3-s09",
+      "kazanim": "Toplu sözleşme görüşmelerinin yapıldığı yıllar, tatil günleri ve içerik sınırlarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre toplu sözleşme görüşmelerine ilişkin aşağıdakilerden hangileri **yanlıştır**?\n\nI. Toplu sözleşme görüşmeleri son rakamı çift olan yıllarda ağustos ayında yapılır.\nII. Hafta sonu tatil günleri hariç olmak üzere resmî tatil günlerine rastlayan günlerde görüşmelere ara verilir.\nIII. Toplu sözleşmeye kurumsal hiyerarşiyi bozacak ve kurumlar arası dengesizliğe yol açacak hükümler konulamaz.",
+      "siklar": {
+        "A": "Yalnız II",
+        "B": "Yalnız I",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'a göre toplu sözleşme görüşmeleri son rakamı çift olan yıllarda değil, son rakamı tek olan yıllarda yapılır ve izleyen iki mali yıl için geçerlidir. İkinci ve üçüncü öncüllerde yer alan resmî tatillerde ara verilmesi ile kurumsal hiyerarşiyi bozmama ilkeleri kanuna tamamen uygundur. Dolayısıyla yanlış öncül yalnız I'dir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Toplu Sözleşme Takvimi",
+        "Tek Yıllar",
+        "Kurumsal Hiyerarşi"
+      ]
+    },
+    {
+      "id": "mev-4688-t3-s10",
+      "kazanim": "Sendika ve konfederasyonların katılma ve birleşme sonuçlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre genel kurul kararıyla sendika veya konfederasyonların birleşmesi ve katılması hâlinde ortaya çıkan hukuki sonuçlardan hangileri doğrudur?\n\nI. Katılan sendikanın bütün hak, borç, yetki ve menfaatleri katıldığı sendikaya kendiliğinden geçer.\nII. Birleşen sendikaların bütün hak, borç, yetki ve menfaatleri yeni kurulan tüzel kişiliğe kendiliğinden geçer.\nIII. Katılan veya birleşen sendikaların üyeleri, ayrı bir işleme gerek olmaksızın devralan veya yeni kurulan sendikanın üyesi olurlar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun uyarınca genel kurul kararıyla gerçekleşen katılma ve birleşmelerde hak, borç, yetki ve menfaatler devralan veya yeni kurulan tüzel kişiliğe kendiliğinden geçer; üyeler de ayrı bir işleme gerek kalmaksızın yeni yapının üyesi olurlar. Yalnız iki öncülü kapsayan seçenekler yasal sonucu eksik bırakmaktadır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Sendika Birleşmesi",
+        "Katılma",
+        "Tüzel Kişilik"
+      ]
+    },
+    {
+      "id": "mev-4688-t3-s11",
+      "kazanim": "Sendika yöneticisinin görevden uzaklaştırılması ve yargı yoluna başvurması hâlinde sendika görevinin durumunu uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğüne bağlı okulda görev yapan ve aynı zamanda eğitim hizmet kolundaki sendikanın şube yönetim kurulu üyesi olan Serkan Bey hakkında kurumunca görevden uzaklaştırma işlemi tesis edilmiştir. Serkan Bey bu işleme karşı süresi içinde idari yargıya başvurmuştur. 4688 sayılı Kanun'a göre yargılama sürerken Serkan Bey'in sendika şube yöneticiliği görevinin durumu nedir?",
+      "siklar": {
+        "A": "Görevden uzaklaştırmayla birlikte kendiliğinden sona erer",
+        "B": "Üç aylık yasal süre boyunca askıya alınarak dondurulur",
+        "C": "Sendika disiplin kurulu kararıyla geçici olarak düşürülür",
+        "D": "Mahkeme yürütmeyi durdurma verene dek yedek üye bakar",
+        "E": "Mahkeme kararı kesinleşinceye kadar görevi devam eder"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'a göre görevden uzaklaştırma, re'sen emeklilik, göreve son verilmesi, tayin veya sair hâllerde görevlinin mahkemeye başvurması durumunda, mahkeme kararı kesinleşinceye kadar sendikadaki görevi devam eder. Bu güvence sendikal temsili idari işlemlerin kesinleşmemiş etkisinden korur. Görevin derhal sona erdiğini veya üç ay askıya alındığını savunan seçenekler yasal güvenceye aykırıdır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Yönetici Güvencesi",
+        "Görevden Uzaklaştırma",
+        "Yargı Kesinleşmesi"
+      ]
+    },
+    {
+      "id": "mev-4688-t3-s12",
+      "kazanim": "Toplu sözleşme görüşmelerinde heyet başkanı veya hizmet kolu temsilcisinin çekilmesi hâlinde yetkinin geçişini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Ağustos ayında yürütülen toplu sözleşme görüşmeleri sırasında, toplam üye sayısı itibarıyla birinci sıradaki konfederasyonun belirlediği Heyet Başkanı görüşmelerden çekilmiştir. Aynı süreçte eğitim, öğretim ve bilim hizmetleri kolunda en fazla üyeye sahip sendikanın temsilcisi de masaya katılmamıştır. 4688 sayılı Kanun'a göre bu boşluklar sırasıyla kimler tarafından doldurulur?",
+      "siklar": {
+        "A": "ÇSGB temsilcisi ile en kıdemli konfederasyon delegesi",
+        "B": "İkinci sıradaki konfederasyon ve ikinci sıradaki sendika",
+        "C": "Hakem Kurulu Başkanı ile hizmet kolu kurucu üyesi",
+        "D": "Üçüncü sıradaki konfederasyon ve kamu işveren temsilcisi",
+        "E": "İkinci sıradaki konfederasyon ile en yüksek üyeli dernek"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'a göre Heyet Başkanlığı sıfatını haiz konfederasyon temsilcisinin görüşmelere katılmaması veya çekilmesi hâlinde bu yetki en çok üyeye sahip ikinci sıradaki konfederasyon temsilcisi tarafından kullanılır. Benzer şekilde hizmet kolunda en fazla üyeli sendika temsilcisinin katılmaması veya çekilmesi durumunda aynı hizmet kolunda ikinci sıradaki sendika temsilcisi heyete dâhil edilir. Sürece idari makamların veya Hakem Kurulu Başkanının temsilci ataması söz konusu değildir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Heyet Başkanlığı",
+        "Toplu Sözleşme",
+        "İkinci Sıra Kuralı"
+      ]
+    },
+    {
+      "id": "mev-4688-t3-s13",
+      "kazanim": "Mahalli idarelerde sosyal denge tazminatı sözleşmesi yapabilme mali sınırlarını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il özel idaresinde toplu sözleşme sürecinin tamamlanmasının ardından sosyal denge tazminatı sözleşmesi imzalanması gündeme gelmiştir. Ancak mali incelemede, gerçekleşen en son yıla ilişkin toplam personel giderinin gerçekleşen en son yıl bütçe gelirlerinin yüzde yirmi sekizine ulaştığı tespit edilmiştir. 4688 sayılı Kanun'a göre bu durumda nasıl hareket edilmelidir?",
+      "siklar": {
+        "A": "İl genel meclisinin nitelikli çoğunluk onayıyla sözleşme yapılır",
+        "B": "Sadece yüzde yirmi beşlik sınır aşılmadan indirimli sözleşme yapılır",
+        "C": "Yüzde yirmi beş sınırı aşıldığı için sözleşme yapılamaz",
+        "D": "İçişleri Bakanlığının özel izni alınarak altı aylık sözleşme yapılır",
+        "E": "Belediyelerdeki yüzde otuzluk sınır esas alınarak onay verilir"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'a göre gerçekleşen en son yıla ilişkin toplam personel giderinin gerçekleşen en son yıl bütçe gelirlerinin belediyelerde yüzde otuzunu, il özel idaresinde ise yüzde yirmi beşini aşması hâlinde sosyal denge tazminatı sözleşmesi yapılamaz; sözleşmeden sonra bu koşullar oluşursa mevcut sözleşme kendiliğinden hükümsüz kalır. Belediyeler için geçerli olan yüzde otuz sınırını il özel idaresine uygulamak kanuna aykırıdır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Sosyal Denge Tazminatı",
+        "İl Özel İdaresi",
+        "Yüzde Yirmi Beş Sınırı"
+      ]
+    },
+    {
+      "id": "mev-4688-t3-s14",
+      "kazanim": "Uzlaşmazlık ve tarafların Hakem Kuruluna başvurmaması hâlinde uygulanacak kuralı senaryoda çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Toplu sözleşme görüşmeleri uzlaşmazlıkla sonuçlanmış ve taraflarca toplantı tutanağı dahi imzalanamamıştır. Düzenlenen tespit tutanağının ardından üç iş günü geçmesine rağmen yetkili taraflardan hiçbiri Kamu Görevlileri Hakem Kuruluna başvurmamıştır. 4688 sayılı Kanun'a göre sonraki iki mali yıl boyunca kamu görevlilerinin mali ve sosyal hakları nasıl belirlenir?",
+      "siklar": {
+        "A": "Sonraki iki mali yıl hakları genel hükümlere göre belirlenir",
+        "B": "Önceki toplu sözleşme hükümleri iki yıl daha uzatılır",
+        "C": "Hakem Kurulu re'sen toplanarak bağlayıcı karar alır",
+        "D": "ÇSGB'nin önerisiyle Cumhurbaşkanı tek taraflı sözleşme imzalar",
+        "E": "Görüşmeler eylül ayında yeniden açılarak tekrarlanır"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'a göre toplu sözleşme görüşmelerinin uzlaşmazlıkla sonuçlanmasına rağmen tarafların Kamu Görevlileri Hakem Kuruluna başvurmaması (veya yetkili hiçbir konfederasyonun görüşmelere katılmaması) hâlinde, kamu görevlilerine sonraki iki mali yıl boyunca uygulanacak mali ve sosyal haklar genel hükümlere göre belirlenir. Hakem Kurulunun re'sen devreye girmesi veya önceki sözleşmenin otomatik uzaması söz konusu değildir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Tespit Tutanağı",
+        "Hakem Kurulu Başvurusu",
+        "Genel Hükümler"
+      ]
+    },
+    {
+      "id": "mev-4688-t3-s15",
+      "kazanim": "Taşra teşkilatında 15 Mayıs üye sayısı tespit tutanağının merkeze ve ÇSGB'ye gönderim sürelerini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğü taşra teşkilatında her yıl yapılan sendika üye sayısı tespiti için 15 Mayıs tarihi itibarıyla kurum listeleri değerlendirilip tutanak imzalanmıştır. 4688 sayılı Kanun'a göre taşra teşkilatı bu tutanağı kurum merkezine ve kurum merkezi imzalı tek tutanağı Çalışma ve Sosyal Güvenlik Bakanlığına en geç ne zaman göndermelidir?",
+      "siklar": {
+        "A": "Taşra beş iş günü içinde; merkez haziranın ilk haftasında",
+        "B": "Taşra yedi gün içinde; merkez temmuzun ilk haftasında",
+        "C": "Taşra üç iş günü içinde; merkez mayısın yirmisine kadar",
+        "D": "Taşra iki iş günü içinde; merkez mayısın son iş gününde",
+        "E": "Taşra on gün içinde; merkez ağustosun ilk iş gününde"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'a göre kurumların taşra teşkilatları düzenledikleri tutanakları 15 Mayıs tarihini takip eden iki iş günü içinde kurum merkezine gönderir. Kurum merkezinde tek tutanak hâline getirilen imzalı belge ise mayıs ayının son iş gününe kadar Çalışma ve Sosyal Güvenlik Bakanlığına ulaştırılır. Temmuz ayının ilk haftası ise Bakanlığın sonuçları Resmî Gazete'de yayımlama dönemidir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "15 Mayıs Tespiti",
+        "Taşra Tutanağı",
+        "ÇSGB Takvimi"
+      ]
+    }
+  ]
+}

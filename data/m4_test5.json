@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-4",
+  "modul_adi": "Öğrenme-Öğretme Yaşantıları",
+  "test_no": 5,
+  "test_adi": "Temel Kabuller ve Ön Değerlendirme Süreci",
+  "sorular": [
+    {
+      "id": "m4-t5-s01",
+      "kazanim": "Temel kabuller kavramının tanımını ve kapsamını bilir.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli öğretim programlarında öğrencilerin bir ünite, tema veya öğrenme alanı ile ilgili ihtiyaç duyacağı ön öğrenmeler aşağıdaki kavramlardan hangisiyle ifade edilir?",
+      "siklar": {
+        "A": "Öğretmen yansıtmaları",
+        "B": "Temel kabuller",
+        "C": "Beceriler arası ilişkiler",
+        "D": "Program dışı etkinlikler",
+        "E": "Örgütsel düzenleyiciler"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de öğrencilerin ünite/tema/öğrenme alanı ile ilgili ihtiyaç duyacağı ve bildiği kabul edilen ön öğrenmelerin 'temel kabuller' olarak ifade edildiği belirtilir. Öğretmen yansıtmaları öğretim sürecinin değerlendirilmesini, beceriler arası ilişkiler ise uygulamalarda ilişkilendirilen ek becerileri ifade eder.",
+      "ilgili_kavramlar": ["temel kabuller", "ön öğrenmeler", "öğretime hazırlık"]
+    },
+    {
+      "id": "m4-t5-s02",
+      "kazanim": "Ön değerlendirme sürecinin üç temel amacını bilir.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Aşağıdakilerden hangisi Türkiye Yüzyılı Maarif Modeli'nde açıkça sıralanan ön değerlendirmenin temel amaçlarından biri **değildir**?",
+      "siklar": {
+        "A": "Öğrencilerin mevcut bilgi ve beceri düzeylerini belirlemek",
+        "B": "Öğrencilerin öğrenme çıktılarından beklentilerini anlamak",
+        "C": "Öğretim programının içeriğini özelleştirmek",
+        "D": "Dönem sonu sınıf geçme başarı puanlarını kesinleştirmek",
+        "E": "Öğrencilerin temel kabullere sahip olup olmadığını değerlendirmek"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'e göre ön değerlendirme, öğrencilerin temel kabullere sahip olup olmadığını değerlendirir; üç temel amacı ise mevcut bilgi ve beceri düzeylerini belirlemek, öğrenme çıktılarından beklentilerini anlamak ve öğretim programının içeriğini özelleştirmektir. Ön değerlendirme dönem sonu sınıf geçme notunu kesinleştirmek için değil, öğretimi planlamak ve farklılaştırmak için yapılır.",
+      "ilgili_kavramlar": ["ön değerlendirme amaçları", "içeriği özelleştirme", "beklentileri anlama"]
+    },
+    {
+      "id": "m4-t5-s03",
+      "kazanim": "Ön değerlendirme sürecinin ilk basamağını bilir.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ne ait öğretim programlarının ön değerlendirme sürecine aşağıdakilerden hangisiyle başlanmalıdır?",
+      "siklar": {
+        "A": "Öğrenme ortamının bütüncül öğretim programını fiziksel olarak uygulamaya imkân verecek şekilde düzenlenmesiyle",
+        "B": "Öğrencilere ünite sonundaki değerlendirme ölçütlerinin ve karne ağırlıklarının yazılı olarak tebliğ edilmesiyle",
+        "C": "Öğrencilerin kendi kişisel hedefleri ile ünite öğrenme çıktılarının doğrudan karşılaştırılıp puanlanmasıyla",
+        "D": "Velilerle bireysel görüşmeler yapılarak öğretmen yansıtma raporlarının dönem başında onaylanmasıyla",
+        "E": "Öğrencilerin çevrim içi ders portallarına erişim düzeylerinin yalnızca dönem sonunda anketle ölçülmesiyle"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de ön değerlendirme sürecine öğrenme ortamının bütüncül öğretim programını fiziksel olarak uygulamaya imkân verecek şekilde düzenlenmesiyle başlanması gerektiği açıkça belirtilir. Kendi hedefleriyle öğrenme çıktılarını karşılaştırmak ise ön değerlendirme sürecinin ilk değil son aşamasıdır.",
+      "ilgili_kavramlar": ["ön değerlendirme süreci", "fiziksel düzenleme", "hazırlık akışı"]
+    },
+    {
+      "id": "m4-t5-s04",
+      "kazanim": "Temel kabullerin bilgi ve beceri boyutundaki özelliklerini analiz eder.",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki 'Temel Kabuller' bileşeniyle ilgili,\nI. Kavram, ilke, genelleme, teorem gibi çeşitli şekillerde olabilir ve disipline özgü bağlamda ele alınır.\nII. Ön değerlendirme sürecinde ele alınmakla birlikte öğretime hazırlık sürecinin gözlenebilir ve ölçülebilir bir aşamasını oluşturur.\nIII. Kazandırılacak becerinin içinde yer alan süreç bileşenleri ya da önceki beceriye ait süreç bileşenleri temel kabullerin beceri boyutundaki yansımalarıdır.\nIV. Yalnızca bir tek öğrenme çıktısı için yazılabilir; ünitenin, temanın veya öğrenme alanının geneline yönelik kurgulanamaz.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "II ve IV",
+        "C": "I, II ve III",
+        "D": "I, III ve IV",
+        "E": "II, III ve IV"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'e göre temel kabuller kavram, ilke, genelleme, teorem gibi şekillerde disipline özgü bağlamda ele alınır; öğretime hazırlığın gözlenebilir ve ölçülebilir aşamasıdır; beceri boyutunda ise kazandırılacak becerinin ya da önceki becerinin süreç bileşenlerini yansıtır (I, II, III doğru). Temel kabullerin ünitenin/temanın/öğrenme alanının geneline yönelik kurgulanması esas olduğu için IV. yargı yanlıştır.",
+      "ilgili_kavramlar": ["temel kabuller", "beceri boyutu", "disipline özgü bağlam", "gözlenebilirlik"]
+    },
+    {
+      "id": "m4-t5-s05",
+      "kazanim": "Ön değerlendirme sürecindeki 5 aşamalı hazırlık akışını sırasıyla çözümler.",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde tanımlanan ön değerlendirme sürecinin aşamalarının baştan sona doğru sıralaması aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Zihinsel hazırlık -> Fiziksel ortam düzenleme -> Duygusal ve motivasyonel hazırlık -> Hedeflerle çıktıları karşılaştırma -> Derse hazırlık",
+        "B": "Duygusal ve motivasyonel hazırlık -> Derse hazırlık -> Fiziksel ortam düzenleme -> Zihinsel hazırlık -> Hedeflerle çıktıları karşılaştırma",
+        "C": "Derse hazırlık -> Zihinsel hazırlık -> Fiziksel ortam düzenleme -> Duygusal ve motivasyonel hazırlık -> Hedeflerle çıktıları karşılaştırma",
+        "D": "Fiziksel düzenleme -> Duygusal ve motivasyonel hazırlık -> Zihinsel hazırlık -> Derse hazırlık -> Hedeflerle çıktıları karşılaştırma",
+        "E": "Fiziksel ortam düzenleme -> Derse hazırlık -> Hedeflerle çıktıları karşılaştırma -> Zihinsel hazırlık -> Duygusal ve motivasyonel hazırlık"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de ön değerlendirme akışı şu sırayla verilir: (1) Öğrenme ortamının fiziksel düzenlenmesi, (2) SDÖB ile duygusal ve motivasyonel hazırlık, (3) Zihinsel hazırlık ve öğrenme çıktılarına odaklanma, (4) Materyal erişimi/kullanımı ile ön bilgiyi kapsayan derse hazırlık, (5) Öğrencilerin kendi hedefleriyle öğrenme çıktılarını karşılaştırarak süreci anlamlı hâle getirmesi. Bu akışta sıralamanın bozulması bütüncül hazırlık mantığına uymaz.",
+      "ilgili_kavramlar": ["ön değerlendirme akışı", "fiziksel düzenleme", "duygusal hazırlık", "zihinsel hazırlık", "derse hazırlık"]
+    },
+    {
+      "id": "m4-t5-s06",
+      "kazanim": "Ön değerlendirme sürecinde 'derse hazırlık' aşamasının kapsamını ayırt eder.",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde ön değerlendirme sürecinin 'derse hazırlık' aşamasında aşağıdakilerden hangilerinin değerlendirilmesi öngörülür?\nI. Öğrencilerin kitap, ders notları, çevrim içi kaynaklar gibi materyallere erişim durumları\nII. Öğrencilerin ilgili öğrenme materyallerini kullanma becerileri\nIII. Öğrencilerin derste işlenecek konular hakkında ne kadar ön bilgiye sahip oldukları\nIV. Okul yöneticilerinin yıl sonu öğretmen performans değerlendirme puanları",
+      "siklar": {
+        "A": "I ve II",
+        "B": "II ve III",
+        "C": "I, II ve III",
+        "D": "I, III ve IV",
+        "E": "I, II, III ve IV"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de zihinsel hazırlıktan sonra geçilen derse hazırlık aşamasında, öğrencilerin öğrenme çıktılarına ulaşmalarını sağlayacak materyallere (kitaplar, ders notları, çevrim içi kaynaklar vb.) erişimi ve bunları kullanma becerileri ile derste işlenecek konular hakkındaki ön bilgilerinin değerlendirilmesi gerektiği belirtilir. Okul yöneticilerinin performans puanlaması bu aşamayla ilgisizdir.",
+      "ilgili_kavramlar": ["derse hazırlık", "materyal erişimi", "ön bilgi değerlendirme"]
+    },
+    {
+      "id": "m4-t5-s07",
+      "kazanim": "Ön değerlendirmenin farklılaştırma ve kurgulanma ilkeleriyle ilişkisini kavrar.",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde ön değerlendirme sürecinin kapsamı ve işleviyle ilgili aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Öğrencilerin hangi bilgi ve becerilere sahip olduklarının yanı sıra öğrenme sürecindeki ilgi ve ihtiyaçlarını belirlemek amacıyla da yapılabilir.",
+        "B": "Ön değerlendirme sonuçları, eğitim içeriğinin farklılaştırılması ve öğrenci ihtiyaçlarına uygun hâle getirilmesi açısından önemlidir.",
+        "C": "Ünitenin, temanın veya öğrenme alanının geneline yönelik kurgulanması esas olmakla birlikte gerektiğinde bir ya da birden fazla öğrenme çıktısına yönelik de kurgulanabilir.",
+        "D": "Öğrencileri ders veya öğrenme etkinliğine duygusal olarak ve motivasyon açısından hazır hâle getirmek için sosyal-duygusal öğrenme becerilerinden yararlanılabilir.",
+        "E": "Ön değerlendirme yalnızca akademik başarı düzeyi düşük öğrencilere uygulanmalı, diğer öğrenciler doğrudan ünite sonu sınavına yönlendirilmelidir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'e göre ön değerlendirme tüm öğrencilerin mevcut bilgi-beceri düzeylerini, ilgi ve ihtiyaçlarını belirlemek, içeriği farklılaştırmak ve özelleştirmek amacıyla yapılır; yalnızca düşük başarı gösteren öğrencilere uygulanması ve diğerlerinin sürece dâhil edilmemesi bütüncül eğitim anlayışına aykırıdır.",
+      "ilgili_kavramlar": ["ön değerlendirme", "farklılaştırma", "sosyal-duygusal öğrenme becerileri"]
+    },
+    {
+      "id": "m4-t5-s08",
+      "kazanim": "Ön değerlendirme akışının son aşamasını sınıf içi senaryoda tanır.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise coğrafya öğretmeni, yeni üniteye başlamadan önce sınıf düzenini grup tartışmalarına uygun hâle getirmiş, kısa bir duygu farkındalığı etkinliğiyle öğrencilerin motivasyonunu artırmış, dikkat toplama sorusuyla zihinsel odaklanma sağlamış ve öğrencilerin harita-dijital kaynak erişimleriyle ön bilgilerini yoklamıştır. Son adımda ise öğrencilerden ünitenin öğrenme çıktılarını inceleyip kendi kişisel öğrenme hedefleriyle karşılaştırmalarını ve bu ünitenin kendileri için neden önemli olduğunu kısaca not etmelerini istemiştir. Öğretmenin uyguladığı bu son adımın temel işlevi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kendi hedefleriyle öğrenme çıktılarını karşılaştırarak süreci anlamlı hâle getirmek ve kalıcı öğrenmeyi desteklemek",
+        "B": "Öğrencilerin ünite öncesinde sahip olmadığı temel kabulleri telafi etmeden doğrudan yeni kavramların ezberlenmesine geçilmesini sağlamak",
+        "C": "Öğretmen yansıtmaları kapsamında okul yöneticilerine sunulacak resmi zümre öğretmenler kurulu raporunun taslağını oluşturmak",
+        "D": "Öğrencilerin yalnızca program dışı sosyal sorumluluk projelerinde görev alabilecek gönüllü takımlara ayrılmasını belirlemek",
+        "E": "Öğrenme çıktılarının süreç bileşenlerinden öğrencilerin zor bulduğu adımları programdan kalıcı olarak çıkarmak"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de ön değerlendirme sürecinin son aşaması, öğrencilerin ders veya öğrenme deneyimi sürecinde kendi hedefleriyle öğrenme çıktılarını karşılaştırarak süreci kendileri için anlamlı hâle getirmeleri olarak tanımlanır; öğrencilerin kendi hedeflerine ulaşacaklarını düşünmeleri öğrenmenin anlamlı ve kalıcı olmasına katkı sağlar. Bu adım süreç bileşeni çıkarmak ya da resmi zümre raporu hazırlamak için kullanılmaz.",
+      "ilgili_kavramlar": ["hedef karşılaştırma", "anlamlı öğrenme", "kalıcı öğrenme", "ön değerlendirme"]
+    },
+    {
+      "id": "m4-t5-s09",
+      "kazanim": "Temel kabullerin beceri boyutundaki yansımasını ve ön değerlendirme sonucunun kullanımını çözümler.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir 6. sınıf fen bilimleri öğretmeni, yeni ünitede yer alan 'bilimsel çıkarım yapma' becerisine geçmeden önce, öğrencilerin hem üniteye ilişkin önceki kavram ve ilkeleri hem de bir önceki beceriye ait 'gözlem verilerini kaydetme' süreç bileşenini ne düzeyde sergileyebildiklerini yoklamıştır. Elde ettiği verilere göre öğrencilerin bir kısmının veri kaydetme konusunda desteğe, bir kısmının ise daha derinleştirilmiş etkinliklere ihtiyaç duyduğunu belirleyerek ders içeriğini buna göre özelleştirmiştir. Bu senaryo Türkiye Yüzyılı Maarif Modeli'nin hangi ilkelerini birlikte örneklendirmektedir?",
+      "siklar": {
+        "A": "Yalnızca öğretmen yansıtmaları kapsamında velilerden geri bildirim alınması ve sınıf ikliminin gözden geçirilmesi",
+        "B": "Temel kabullerin bilgi ve beceri yansımalarının yoklanıp ön değerlendirme sonuçlarıyla içeriğin özelleştirilmesi",
+        "C": "Disiplinler arası ilişkilerin yapay biçimde kurgulanması ve temel becerilere yeni süreç bileşenleri eklenerek çıktıların genişletilmesi",
+        "D": "Kapsamlı Gelişimsel Rehberlik Programı çerçevesinde mesleki yönlendirme testlerinin uygulanması ve kariyer alanlarının belirlenmesi",
+        "E": "Sanal gerçeklik ve artırılmış gerçeklik ortamlarının geleneksel sınıfların yerine zorunlu olarak ikame edilmesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'e göre temel kabuller yalnızca kavram-ilke-genelleme değil, aynı zamanda önceki beceriye ya da kazandırılacak beceriye ait süreç bileşenlerini (beceri boyutundaki yansımalarını) da kapsar; ön değerlendirme sonuçları ise eğitim içeriğinin farklılaştırılması ve özelleştirilmesi için kullanılır. Senaryo bu iki mekanizmanın doğrudan uygulamasını göstermektedir.",
+      "ilgili_kavramlar": ["temel kabuller", "beceri boyutu", "ön değerlendirme", "içeriği özelleştirme"]
+    },
+    {
+      "id": "m4-t5-s10",
+      "kazanim": "Okul yöneticisi gözüyle ön değerlendirme sürecinde eksik bırakılan boyutları tespit eder.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda ders gözlemi yapan okul müdürü, matematik öğretmeninin yeni öğrenme alanına girerken doğrudan 10 soruluk bir ön bilgi testi uyguladığını; ancak sınıfın fiziksel oturma düzenini bütüncül uygulamalara hazırlamadığını, öğrencilerin kaygı ve motivasyonlarını gözeten hiçbir sosyal-duygusal hazırlık yapmadığını ve öğrencilerin çevrim içi kaynaklara/ders materyallerine erişim durumlarını hiç sorgulamadığını görmüştür. Müdürün Türkiye Yüzyılı Maarif Modeli ön değerlendirme sürecine dayanarak yapması gereken değerlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ön değerlendirme yalnızca yazılı bir ön bilgi testinden ibaret olduğu için öğretmenin uygulaması modelin tüm gereklerini eksiksiz karşılamaktadır.",
+        "B": "Fiziksel ortam düzenlemesi yalnızca açık alan dersleri için geçerlidir; geleneksel sınıflarda oturma düzenini değiştirmeye gerek yoktur.",
+        "C": "Öğrencilerin motivasyonu ve duygusal hazırbulunuşluğu yalnızca rehber öğretmenin görevidir; branş öğretmeninin ön değerlendirmede SDÖB'den yararlanması beklenmez.",
+        "D": "Fiziksel düzenleme, SDÖB destekli duygusal hazırlık, zihinsel hazırlık, materyal erişimi ve hedef karşılaştırması bir bütün olarak yürütülmelidir.",
+        "E": "Çevrim içi kaynaklara erişimin değerlendirilmesi yalnızca okul idaresinin yıllık envanter çalışması kapsamında yapılır, derse hazırlık aşamasıyla ilgisi yoktur."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de ön değerlendirme sürecinin yalnızca ön bilgi testi olmadığı; öğrenme ortamının fiziksel düzenlenmesi, sosyal-duygusal öğrenme becerileriyle duygusal-motivasyonel hazırlık, zihinsel hazırlık, materyallere erişim/kullanım becerileri ile ön bilgilerin yoklandığı derse hazırlık ve hedef karşılaştırması aşamalarını bütüncül biçimde içerdiği vurgulanır. Bu aşamaları rehber öğretmene ya da idari envantere indirgemek yanlıştır.",
+      "ilgili_kavramlar": ["ön değerlendirme süreci", "fiziksel düzenleme", "SDÖB", "materyal erişimi"]
+    }
+  ]
+}

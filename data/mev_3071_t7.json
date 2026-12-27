@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-3071",
+  "modul_adi": "3071 Sayılı Dilekçe Hakkı Kanunu",
+  "test_no": 7,
+  "test_adi": "3071 TBMM Dilekçe Komisyonu'na Başvuru, 60 Günlük İnceleme/Karar Süresi ve İlgili Kurumların 30 Günlük Bilgi Verme Zorunluluğu (m.8)",
+  "sorular": [
+    {
+      "id": "mev-3071-t7-s01",
+      "kazanim": "TBMM Dilekçe Komisyonunun dilekçeleri inceleme ve karara bağlama süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 8. maddesine göre, Türkiye Büyük Millet Meclisine gönderilen dilekçelerin Dilekçe Komisyonunda incelenmesi ve karara bağlanması en geç kaç gün içinde sonuçlandırılır?",
+      "siklar": {
+        "A": "On beş takvim günü içinde sonuçlandırılır.",
+        "B": "Otuz takvim günü içinde sonuçlandırılır.",
+        "C": "Altmış gün içinde sonuçlandırılır.",
+        "D": "Doksan iş günü içinde sonuçlandırılır.",
+        "E": "Kırk beş takvim günü içinde sonuçlandırılır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "3071 sayılı Kanun'un 8. maddesinin birinci fıkrasına göre Türkiye Büyük Millet Meclisine gönderilen dilekçelerin, Dilekçe Komisyonunda incelenmesi ve karara bağlanması altmış gün içinde sonuçlandırılır. En güçlü çeldirici olan B şıkkındaki otuz günlük süre ise idari makamlara doğrudan yapılan başvurulara ve Komisyonca kurumlara gönderilen dilekçelere verilecek cevap süresidir.",
+      "ilgili_kavramlar": [
+        "3071 Madde 8",
+        "TBMM Dilekçe Komisyonu",
+        "60 Günlük Süre"
+      ]
+    },
+    {
+      "id": "mev-3071-t7-s02",
+      "kazanim": "İlgili kamu kurumlarının TBMM Dilekçe Komisyonuna cevap verme süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 8. maddesine göre, ilgili kamu kurum veya kuruluşları Türkiye Büyük Millet Meclisi Dilekçe Komisyonunca kendilerine gönderilen dilekçeleri en geç kaç gün içinde cevaplandırmak zorundadır?",
+      "siklar": {
+        "A": "Otuz gün içinde cevaplandırır.",
+        "B": "Altmış takvim günü içinde cevaplandırır.",
+        "C": "On beş iş günü içinde cevaplandırır.",
+        "D": "Kırk beş takvim günü içinde cevaplandırır.",
+        "E": "Yirmi iş günü içinde cevaplandırır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "3071 sayılı Kanun'un 8. maddesine göre ilgili kamu kurum veya kuruluşları, TBMM Dilekçe Komisyonunca kendilerine gönderilen dilekçeleri otuz gün içinde cevaplandırır. Bu süre Komisyonun altmış günlük toplam inceleme ve karar sürecini aksatmadan tamamlayabilmesi için öngörülmüştür. En güçlü çeldirici olan B şıkkındaki altmış gün, kurumların değil doğrudan Dilekçe Komisyonunun karar süresidir.",
+      "ilgili_kavramlar": [
+        "3071 Madde 8",
+        "Kamu Kurumlarının Yükümlülüğü",
+        "30 Günlük Cevap Süresi"
+      ]
+    },
+    {
+      "id": "mev-3071-t7-s03",
+      "kazanim": "TBMM Dilekçe Komisyonunun inceleme usul ve esaslarının hangi düzenlemede yer aldığını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 8. maddesine göre, Türkiye Büyük Millet Meclisine gönderilen dilekçelerin Dilekçe Komisyonunda incelenmesi ve karara bağlanmasının esas ve usulleri aşağıdakilerden hangisinde gösterilir?",
+      "siklar": {
+        "A": "Cumhurbaşkanlığı Teşkilatı Hakkında Kararnamede",
+        "B": "Adalet Bakanlığı İdari Başvurular Yönetmeliğinde",
+        "C": "Danıştay İdari Dava Daireleri Genel Kurul Kararında",
+        "D": "Kamu Denetçiliği Kurumu Çalışma Yönetmeliğinde",
+        "E": "Türkiye Büyük Millet Meclisi İçtüzüğünde"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "3071 sayılı Kanun'un 8. maddesinin üçüncü fıkrasına göre TBMM Dilekçe Komisyonunda dilekçelerin incelenmesi ve karara bağlanmasının esas ve usulleri Türkiye Büyük Millet Meclisi İçtüzüğünde gösterilir. Yasama organının iç işleyişine ilişkin bu husus yürütme veya yargı düzenlemelerine bırakılmamıştır. En güçlü çeldirici olan A şıkkındaki Cumhurbaşkanlığı kararnamesi yürütme organına aittir ve yasama komisyonlarının çalışma usulünü düzenleyemez.",
+      "ilgili_kavramlar": [
+        "3071 Madde 8",
+        "TBMM İçtüzüğü",
+        "İnceleme Esas ve Usulleri"
+      ]
+    },
+    {
+      "id": "mev-3071-t7-s04",
+      "kazanim": "TBMM Dilekçe Komisyonunun 8. madde kapsamındaki araştırma ve denetim yetkilerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 8. maddesine göre, TBMM Dilekçe Komisyonu görevleriyle ilgili olarak aşağıdakilerden hangilerini yapma yetkisine sahiptir?\n\nI. İlgilileri çağırıp bilgi almak\nII. İdari denetimin yapılmasını istemek\nIII. Kamu görevlileri hakkında doğrudan meslekten çıkarma cezası vermek",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "3071 sayılı Kanun'un 8. maddesi uyarınca TBMM Dilekçe Komisyonu; kamu kurumları, kamu kurumu niteliğindeki meslek kuruluşları ve özel kuruluşlardan bilgi ve belge almak, ilgilileri çağırıp bilgi almak (I), idari denetimin yapılmasını istemek (II), bilirkişi görevlendirmek ve yerinde inceleme yapmak yetkisine sahiptir. Komisyonun kamu görevlilerine doğrudan disiplin cezası verme yetkisi olmadığından III numaralı öncül yanlıştır. Bu nedenle E şıkkı hatalıdır.",
+      "ilgili_kavramlar": [
+        "3071 Madde 8",
+        "Komisyon Yetkileri",
+        "İdari Denetim"
+      ]
+    },
+    {
+      "id": "mev-3071-t7-s05",
+      "kazanim": "Komisyon yetkilerinin kullanılması hâlinde kamu kurumları ve kamu personelinin yükümlülüklerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Kanun'un 8. maddesine göre TBMM Dilekçe Komisyonunun bilgi alma, denetim ve yerinde inceleme yetkisini kullanması durumunda, kamu kurum ve kuruluşları ile kamu personeli aşağıdakilerden hangilerini yerine getirmekle yükümlüdür?\n\nI. Talep edilen bilgi ve belgeyi vermek\nII. İdari denetimi yapmak\nIII. Yerinde inceleme için gerekli tedbirleri almak",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "3071 sayılı Kanun'un 8. maddesinin son fıkrasına göre Komisyonun bilgi-belge isteme, idari denetim talep etme ve yerinde inceleme yetkilerini kullanması hâlinde kamu kurum ve kuruluşları ile kamu personeli; talep edilen bilgi ve belgeyi vermek (I), idari denetimi yapmak (II) ve yerinde inceleme için gerekli tedbirleri almakla (III) yükümlüdür. En güçlü çeldirici olan B şıkkı yerinde inceleme tedbirlerini dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "3071 Madde 8",
+        "Kamu Personelinin Yükümlülüğü",
+        "Yerinde İnceleme"
+      ]
+    },
+    {
+      "id": "mev-3071-t7-s06",
+      "kazanim": "TBMM Dilekçe Komisyonunun bilgi ve belge talep edebileceği kurum ve kuruluşları ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Kanun'un 8. maddesine göre TBMM Dilekçe Komisyonunun görevleriyle ilgili bilgi ve belge alabileceği kuruluşlar ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Kamu kurumu niteliğindeki meslek kuruluşlarından bilgi ve belge alabilir.\nII. Özel kuruluşlardan görevleriyle ilgili her türlü bilgi ve belgeyi alabilir.\nIII. Bilgi ve belge isteme yetkisi yalnızca genel bütçeli bakanlıklarla sınırlıdır.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "3071 sayılı Kanun'un 8. maddesi, TBMM Dilekçe Komisyonuna kamu kurum ve kuruluşlarının yanı sıra kamu kurumu niteliğindeki meslek kuruluşları (I) ile özel kuruluşlardan (II) da her türlü bilgi ve belgeyi alma yetkisi tanımıştır. Bu yetki yalnızca genel bütçeli bakanlıklarla sınırlı olmadığı için III numaralı öncül yanlıştır. En güçlü çeldirici olan B şıkkı özel kuruluşlardan bilgi alma yetkisini göz ardı ettiği için eksiktir.",
+      "ilgili_kavramlar": [
+        "3071 Madde 8",
+        "Meslek Kuruluşları",
+        "Özel Kuruluşlar"
+      ]
+    },
+    {
+      "id": "mev-3071-t7-s07",
+      "kazanim": "3071 sayılı Kanun'da idari makamlar ve TBMM süreçlerindeki süreleri karşılaştırmalı çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'daki sürelerle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "TBMM'ye gönderilen dilekçeler Dilekçe Komisyonunda 60 gün içinde karara bağlanır.",
+        "B": "Yetkili idari makamlara doğrudan yapılan başvurular en geç 30 gün içinde cevaplanır.",
+        "C": "İlgili kamu kurumları Komisyonca gönderilen dilekçeleri 30 gün içinde cevaplandırır.",
+        "D": "İşlem safahatı 30 gün içinde bildirilmişse alınan nihai sonuç ayrıca dilekçe sahibine iletilir.",
+        "E": "Komisyonun kurumdan bilgi istediği durumlarda 60 günlük karar süresi 120 güne uzar."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "3071 sayılı Kanun'un 8. maddesinde TBMM Dilekçe Komisyonunun inceleme ve karara bağlama süresi 60 gün, ilgili kamu kurumlarının Komisyona cevap verme süresi ise 30 gün olarak düzenlenmiştir; Kanun'da bilgi istenmesi hâlinde 60 günlük sürenin 120 güne uzayacağına dair bir hüküm bulunmamaktadır. D şıkkı 7. maddedeki işlem safahatının duyurulması hâlinde alınan sonucun ayrıca bildirileceği kuralını doğru yansıtmaktadır.",
+      "ilgili_kavramlar": [
+        "3071 Madde 7",
+        "3071 Madde 8",
+        "Süre Hükümleri"
+      ]
+    },
+    {
+      "id": "mev-3071-t7-s08",
+      "kazanim": "TBMM Dilekçe Komisyonunun gönderdiği dilekçeye kurumun cevap verme yükümlülüğünü senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde görev yapan öğretmenlerin taşımalı eğitim uygulamasına ilişkin şikâyet dilekçesi TBMM Dilekçe Komisyonuna ulaşmış ve Komisyon, konuya ilişkin bilgi istemek üzere dilekçeyi ilgili İl Millî Eğitim Müdürlüğüne göndermiştir. 3071 sayılı Kanun'un 8. maddesine göre İl Millî Eğitim Müdürlüğünün uyması gereken yasal süre ve yükümlülük aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Dilekçeyi 60 gün içinde inceleyerek doğrudan öğretmene sözlü bilgi vermekle yetinir.",
+        "B": "Komisyonca gönderilen dilekçeyi en geç 30 gün içinde cevaplandırmak zorundadır.",
+        "C": "Dilekçeyi önce valilik hukuk müşavirliğine göndererek 45 iş günü içinde görüş alır.",
+        "D": "Komisyonun bilgi isteme talebini yerel idare yetkisi gerekçesiyle reddedip dosyayı kapatır.",
+        "E": "Yalnızca bakanlık merkez teşkilatı aracılığıyla 90 gün içinde özet rapor sunabilir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "3071 sayılı Kanun'un 8. maddesinin ikinci fıkrasına göre ilgili kamu kurum veya kuruluşları, TBMM Dilekçe Komisyonunca kendilerine gönderilen dilekçeleri otuz gün içinde cevaplandırmak zorundadır. Ayrıca aynı maddenin son fıkrası gereğince kamu kurumları talep edilen bilgi ve belgeyi vermekle yükümlüdür. En güçlü çeldirici olan A şıkkındaki 60 günlük süre kurumun değil Dilekçe Komisyonunun karar süresidir.",
+      "ilgili_kavramlar": [
+        "3071 Madde 8",
+        "İl Millî Eğitim Müdürlüğü",
+        "30 Günlük Cevap Zorunluluğu"
+      ]
+    },
+    {
+      "id": "mev-3071-t7-s09",
+      "kazanim": "TBMM Dilekçe Komisyonunun yerinde inceleme ve bilirkişi yetkisini okul senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir yatılı bölge ortaokulunun pansiyon binasındaki yapısal güvenlik sorunlarına ilişkin velilerin TBMM'ye gönderdiği dilekçe üzerine Dilekçe Komisyonu, teknik bir bilirkişi görevlendirmiş ve okulda yerinde inceleme yapılmasına karar vermiştir. Okul müdürü, Komisyonun böyle bir yetkisi olmadığını ileri sürerek incelemeye izin vermemiştir. 3071 sayılı Kanun'un 8. maddesine göre okul müdürünün tutumu hakkında aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Hukuka uygundur; çünkü Dilekçe Komisyonu okullarda yalnızca yazılı belge üzerinden inceleme yapabilir.",
+        "B": "Kısmen doğrudur; Komisyon bilirkişi görevlendirebilir ancak kamu binalarında yerinde inceleme yapamaz.",
+        "C": "Kanun'a aykırıdır; kamu personeli yerinde inceleme için gerekli tedbirleri almakla yükümlüdür.",
+        "D": "Yerindedir; yerinde inceleme yetkisi sadece Millî Eğitim Bakanlığı Teftiş Kurulu Başkanlığındadır.",
+        "E": "Usule uygundur; Komisyonun yerinde inceleme yapabilmesi için önce idare mahkemesinden karar gerekir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "3071 sayılı Kanun'un 8. maddesine göre TBMM Dilekçe Komisyonu bilirkişi görevlendirmek ve yerinde inceleme yapmak yetkisine sahiptir. Bu yetkinin kullanılması hâlinde kamu kurum ve kuruluşları ile kamu personeli, yerinde inceleme için gerekli tedbirleri almakla yükümlüdür. Dolayısıyla okul müdürünün incelemeye izin vermemesi açıkça Kanun'a aykırıdır. En güçlü çeldirici olan E şıkkı mahkeme kararı şartı öne sürerek Kanun'da bulunmayan bir koşul eklemiştir.",
+      "ilgili_kavramlar": [
+        "3071 Madde 8",
+        "Yerinde İnceleme",
+        "Kamu Personeli Sorumluluğu"
+      ]
+    },
+    {
+      "id": "mev-3071-t7-s10",
+      "kazanim": "TBMM Dilekçe Komisyonunun ilgilileri çağırıp bilgi alma yetkisini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede özel öğretim kurumlarına tanınan ruhsat süreçlerindeki usulsüzlük iddiasıyla TBMM'ye başvurulmuştur. Dilekçe Komisyonu; ilgili ilçe millî eğitim şube müdürünü bilgi almak üzere Komisyona çağırmış, ilgili meslek odasından belge istemiş ve bakanlıktan idari denetim yapılmasını talep etmiştir. 3071 sayılı Kanun'un 8. maddesine göre Komisyonun bu işlemlerinden hangisi hukuki sınırlar içindedir?",
+      "siklar": {
+        "A": "Yalnızca bakanlıktan idari denetim istemesi uygundur; şube müdürünü çağırma yetkisi bulunmamaktadır.",
+        "B": "Yalnızca kamu kurumundan belge istemesi uygundur; meslek odasından belge talep etmesi yetki aşımıdır.",
+        "C": "Şube müdürünü çağırması uygundur; ancak idari denetim isteme yetkisi sadece Cumhurbaşkanlığına aittir.",
+        "D": "Üç işlem de Kanun'un 8. maddesinde Komisyona tanınan açık yetkiler kapsamındadır.",
+        "E": "Üç işlem de yasama organının yürütmeye müdahalesi niteliğinde olduğundan 3071 sayılı Kanun'a aykırıdır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "3071 sayılı Kanun'un 8. maddesi TBMM Dilekçe Komisyonuna; kamu kurumları, kamu kurumu niteliğindeki meslek kuruluşları ve özel kuruluşlardan her türlü bilgi ve belgeyi alma, ilgilileri çağırıp bilgi alma ve idari denetimin yapılmasını isteme yetkilerini açıkça tanımıştır. Bu nedenle Komisyonun gerçekleştirdiği üç işlem de tamamen hukuka uygundur. En güçlü çeldirici olan E şıkkı, yasama denetimi kapsamında Kanunla açıkça tanınan yetkileri yürütmeye müdahale olarak nitelendirdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Madde 8",
+        "İlgilileri Çağırıp Bilgi Alma",
+        "İdari Denetim Talebi"
+      ]
+    }
+  ]
+}

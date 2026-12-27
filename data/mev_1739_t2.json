@@ -1,0 +1,339 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-1739",
+  "modul_adi": "1739 Sayılı Millî Eğitim Temel Kanunu",
+  "test_no": 42,
+  "test_adi": "1739 METK — Derinlik Testi 2 (Genel Amaçlar, Yükseköğretim, Planlama ve Bina/Tesis)",
+  "sorular": [
+    {
+      "id": "mev-1739-t2-s01",
+      "kazanim": "1739 sayılı Kanun'da tanımlanan Türk Millî Eğitiminin genel amaçlarını ve kapsamını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'na göre aşağıdakilerden hangisi bu Kanun'un doğrudan düzenlediği temel konular arasında **yer almaz**?",
+      "siklar": {
+        "A": "Öğretmenlere ödenecek ek ders ve aylık ücret tarifelerinin tespiti",
+        "B": "Türk Millî Eğitiminin düzenlenmesinde esas olan genel amaç ve ilkeler",
+        "C": "Örgün ve yaygın eğitim basamaklarıyla eğitim sisteminin genel yapısı",
+        "D": "Öğretmenlik mesleği ile okul bina ve tesislerine ilişkin temel hükümler",
+        "E": "Eğitim araç ve gereçleri ile Devletin eğitim alanındaki görev ve yetkisi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1739 sayılı Kanun; amaç ve ilkeleri, eğitim sisteminin genel yapısını, öğretmenlik mesleğini, okul bina ve tesislerini, eğitim araç-gereçlerini ve Devletin görev-sorumluluklarını kapsar. Öğretmenlere ödenecek ücret ve aylık tarifeleri ise bu Kanun'un değil, 657 sayılı DMK ve ilgili mali mevzuatın düzenleme alanına girer.",
+      "ilgili_kavramlar": [
+        "1739 METK",
+        "Kanunun Kapsamı",
+        "Genel Amaçlar",
+        "Bina ve Tesisler"
+      ]
+    },
+    {
+      "id": "mev-1739-t2-s02",
+      "kazanim": "Süreklilik ilkesi ile her yerde eğitim ilkesini birbirinden ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nda 'Millî eğitimin amaçlarının yalnız resmî ve özel eğitim kurumlarında değil, aynı zamanda evde, çevrede, iş yerlerinde ve her fırsatta gerçekleştirilmeye çalışılması' hangi temel ilkeyle ifade edilmiştir?",
+      "siklar": {
+        "A": "Süreklilik ve hayat boyu öğrenme",
+        "B": "Her yerde eğitim temel ilkesi",
+        "C": "Fırsat ve imkân eşitliği ilkesi",
+        "D": "Ferdin ve toplumun ihtiyaçları",
+        "E": "Genellik ve eşitlik temel ilkesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Her yerde eğitim ilkesi, eğitimin yalnızca okul duvarlarıyla sınırlı kalmayıp evde, çevrede, iş yerlerinde, her yerde ve her fırsatta sürdürülmesini ifade eder. En güçlü çeldirici olan süreklilik ilkesi ise mekân çeşitliliğinden ziyade genel ve mesleki eğitimin hayat boyunca kesintisiz devam etmesini vurgular.",
+      "ilgili_kavramlar": [
+        "Her Yerde Eğitim",
+        "Süreklilik",
+        "Temel İlkeler",
+        "1739 METK"
+      ]
+    },
+    {
+      "id": "mev-1739-t2-s03",
+      "kazanim": "Çok programlı lisenin kuruluş amacını ve yapısını tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'na göre nüfusu az ve dağınık olan, Millî Eğitim Bakanlığınca gerekli görülen yerlerde genel, mesleki ve teknik öğretim programlarını bir yönetim altında uygulayan ortaöğretim kurumuna ne ad verilir?",
+      "siklar": {
+        "A": "Mesleki eğitim merkezi",
+        "B": "Bölge yatılı ortaokulu",
+        "C": "Çok programlı lise",
+        "D": "Teknik hazırlık lisesi",
+        "E": "Olgunlaşma enstitüsü"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1739 sayılı Kanun'da çok programlı lise; nüfusu az ve dağınık olan ve MEB'ce gerekli görülen yerlerde ortaöğretimin genel, mesleki ve teknik öğretim programlarını tek yönetim altında uygulayan lise olarak tanımlanır. Olgunlaşma enstitüsü yaygın eğitim kapsamında yer alırken, mesleki eğitim merkezi çıraklık/ustalık odaklı ayrı bir ortaöğretim kurumudur.",
+      "ilgili_kavramlar": [
+        "Çok Programlı Lise",
+        "Ortaöğretim",
+        "Tek Yönetim",
+        "Nüfusu Az Yerler"
+      ]
+    },
+    {
+      "id": "mev-1739-t2-s04",
+      "kazanim": "Yükseköğretim kurumları arasında yer alan ve almayan eğitim kurumlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'na göre aşağıdakilerden hangisi yükseköğretim kurumları arasında **sayılmamıştır**?",
+      "siklar": {
+        "A": "Fakülteler ve enstitüler",
+        "B": "Yüksekokullar ve konservatuvarlar",
+        "C": "Meslek yüksekokulları",
+        "D": "Mesleki eğitim merkezleri",
+        "E": "Uygulama ve araştırma merkezleri"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1739 sayılı Kanun'da yükseköğretim kurumları; üniversiteler, fakülteler, enstitüler, yüksekokullar, konservatuvarlar, meslek yüksekokulları ile uygulama ve araştırma merkezleri olarak sayılmıştır. Mesleki eğitim merkezleri ise yükseköğretim değil, ilköğretime dayalı dört yıllık zorunlu ortaöğretim kapsamındadır.",
+      "ilgili_kavramlar": [
+        "Yükseköğretim Kurumları",
+        "Mesleki Eğitim Merkezi",
+        "Konservatuvar",
+        "Meslek Yüksekokulu"
+      ]
+    },
+    {
+      "id": "mev-1739-t2-s05",
+      "kazanim": "Türk Millî Eğitiminin genel amaçlarını ve Türk dili politikasını öncüllü soruda çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun genel amaçları ve Atatürk inkılap/ilkeleri maddelerine göre:\n\nI. Yurttaşları, demokratik, laik ve sosyal bir hukuk devleti olan Türkiye Cumhuriyetine karşı görev ve sorumluluklarını bilen kişiler olarak yetiştirmek genel amaçlardandır.\nII. Türkçenin çağdaş eğitim ve bilim dili hâlinde zenginleşmesi için Atatürk Kültür, Dil ve Tarih Yüksek Kurumu ile iş birliği yapılarak MEB'ce gereken tedbirler alınır.\nIII. Genel amaçların nihai hedefi Türk Milletini çağdaş uygarlığın yapıcı, yaratıcı, seçkin bir ortağı yapmaktır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1739 sayılı Kanun'da görev ve sorumluluklarını davranış hâline getirmiş yurttaş yetiştirme ile Türk Milletini çağdaş uygarlığın yapıcı, yaratıcı ve seçkin bir ortağı yapma genel amaçların temel unsurlarıdır. Ayrıca Türk dilinin zenginleşmesi için Atatürk Kültür, Dil ve Tarih Yüksek Kurumu ile iş birliği yapılması da kanunun açık hükmüdür.",
+      "ilgili_kavramlar": [
+        "Genel Amaçlar",
+        "Çağdaş Uygarlık",
+        "Türk Dili",
+        "AKDTYK İş Birliği"
+      ]
+    },
+    {
+      "id": "mev-1739-t2-s06",
+      "kazanim": "Genellik ve eşitlik, ferdin ve toplumun ihtiyaçları ile karma eğitim ilkelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'ndaki temel ilkelere ilişkin olarak;\n\nI. Eğitim kurumları dil, ırk, cinsiyet, engellilik ve din ayırımı gözetilmeksizin herkese açıktır; hiçbir kişiye, aileye, zümreye veya sınıfa imtiyaz tanınamaz.\nII. Millî eğitim hizmeti, Türk vatandaşlarının istek ve kabiliyetleri ile Türk toplumunun ihtiyaçlarına göre düzenlenir.\nIII. Karma eğitim ilkesi gereği hiçbir eğitim türünde veya zorunlu durumda ayrı okul açılamaz.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "Yalnız I"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "I. öncül genellik ve eşitlik ilkesini, II. öncül ise ferdin ve toplumun ihtiyaçları ilkesini doğru şekilde yansıtmaktadır. III. öncül yanlıştır çünkü karma eğitim esas olmakla birlikte eğitimin türüne, imkân ve zorunluluklara göre bazı okullar yalnızca kız veya yalnızca erkek öğrencilere ayrılabilir.",
+      "ilgili_kavramlar": [
+        "Genellik ve Eşitlik",
+        "Ferdin ve Toplumun İhtiyaçları",
+        "Karma Eğitim İstisnası"
+      ]
+    },
+    {
+      "id": "mev-1739-t2-s07",
+      "kazanim": "Yükseköğretimin kapsamı, giriş şartları ve mali esaslarını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'na göre yükseköğretimle ilgili;\n\nI. Ortaöğretime dayalı en az iki yıllık yükseköğrenim veren eğitim kurumlarının tümünü kapsar.\nII. Hangi yükseköğretim kurumlarına hangi programları bitirenlerin nasıl gireceği ve giriş şartları Yükseköğretim Kurulu tarafından belirlenir.\nIII. Öğrenim harç ve ücretlerinin tutarları ile burs ve kredilerin veriliş esasları Hazine ve Maliye Bakanlığı ile birlikte hazırlanacak yönetmelikle tespit edilir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1739 sayılı Kanun'a göre yükseköğretim ortaöğretime dayalı en az 2 yıllık kurumları kapsar ve bu kurumlara giriş şartları Yükseköğretim Kurulu tarafından belirlenir. Ayrıca öğrenim harç-ücretleri ile burs ve kredilerin esasları Hazine ve Maliye Bakanlığı ile birlikte hazırlanacak yönetmelikle tespit edildiğinden üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "Yükseköğretim",
+        "YÖK",
+        "Harç ve Burs",
+        "Hazine ve Maliye Bakanlığı"
+      ]
+    },
+    {
+      "id": "mev-1739-t2-s08",
+      "kazanim": "Yaygın eğitimin alt dallarını, koordinasyon yetkisini ve amaçlarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun yaygın eğitim hükümlerine göre:\n\nI. Yaygın eğitim, genel ve mesleki-teknik eğitim olmak üzere ikiye ayrılır.\nII. Yaygın eğitim alanında görev alan resmî, özel ve gönüllü kuruluşların çalışmaları arasındaki koordinasyon İçişleri Bakanlığı tarafından sağlanır.\nIII. Kısa süreli ve kademeli eğitim uygulayarak ekonominin gelişmesi doğrultusunda meslek edindirme imkânları hazırlamak yaygın eğitimin amaçlarındandır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1739 sayılı Kanun'a göre yaygın eğitim genel ve mesleki-teknik eğitim olmak üzere ikiye ayrılır; kısa süreli ve kademeli eğitimle istihdam politikasına uygun meslek edindirmek de amaçları arasındadır. II. öncül yanlıştır çünkü bu alandaki resmî, özel ve gönüllü kuruluşlar arasındaki koordinasyon İçişleri Bakanlığı değil, Millî Eğitim Bakanlığı tarafından sağlanır.",
+      "ilgili_kavramlar": [
+        "Yaygın Eğitim",
+        "MEB Koordinasyonu",
+        "Kademeli Eğitim",
+        "Meslek Edindirme"
+      ]
+    },
+    {
+      "id": "mev-1739-t2-s09",
+      "kazanim": "Okul bina ve tesislerinin planlanması ve bütçe ödeneği yetkisini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun okul bina ve tesisleri ile planlama hükümlerine göre:\n\nI. Her derece ve türdeki eğitim kurumlarına ait bina ve tesisler, çevrenin ihtiyacına ve uygulanacak program özelliğine göre MEB'ce planlanır ve yaptırılır.\nII. İhtiyaç duyulan yerlerde okul yapımı ve onarımı için MEB bütçesine ödenek kaydetmeye Hazine ve Maliye Bakanlığı yetkilidir.\nIII. Eğitim kurumlarının yer, personel, donatım ve kapasite standartları inşaat bittikten sonra yerel ihtiyaçlara göre belirlenir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1739 sayılı Kanun uyarınca bina ve tesisler çevre ihtiyacı ve program özelliğine göre MEB'ce planlanıp yaptırılır; okul yapım ve onarım ödeneğini MEB bütçesine kaydetmeye Hazine ve Maliye Bakanlığı yetkilidir. III. öncül yanlıştır çünkü planlılık ilkesi gereği yer, personel, bina, donatım ve kapasite standartları önceden tespit edilir.",
+      "ilgili_kavramlar": [
+        "Okul Bina ve Tesisleri",
+        "Planlılık",
+        "Hazine ve Maliye Bakanlığı",
+        "Önceden Standart Tespiti"
+      ]
+    },
+    {
+      "id": "mev-1739-t2-s10",
+      "kazanim": "Eğitim araç-gereçleri, ders kitabı inceleme ücreti ve öğretmen niteliklerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nda ders kitapları ve öğretmen adaylarının niteliklerine ilişkin olarak:\n\nI. MEB'ce hazırlanacak veya hazırlatılacak kitap ve eğitim araçlarının hazırlama, inceleme ve redaksiyonunda görevlendirilenlere ücret ödenir.\nII. Özel kesimce hazırlanan ve ders kitabı olarak okutulmak üzere MEB'e gönderilen eserler ücretsiz olarak incelenir.\nIII. Öğretmen adaylarında genel kültür, özel alan eğitimi ve pedagojik formasyon bakımından aranacak nitelikler Millî Eğitim Bakanlığınca tespit olunur.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "Yalnız III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kanun'a göre MEB'ce hazırlatılan kitap ve araçların inceleme/redaksiyonunda görevlilere ücret ödenir ve öğretmen adaylarının üç temel alandaki (genel kültür, özel alan, pedagojik formasyon) nitelikleri MEB'ce belirlenir. II. öncül yanlıştır çünkü özel kesimce gönderilen eserler ücretsiz değil, ücret karşılığında incelenir.",
+      "ilgili_kavramlar": [
+        "Ders Kitapları",
+        "İnceleme Ücreti",
+        "Pedagojik Formasyon",
+        "Öğretmen Nitelikleri"
+      ]
+    },
+    {
+      "id": "mev-1739-t2-s11",
+      "kazanim": "Güzel sanatlar alanında özel yeteneği belirlenen çocuklara yönelik yasal düzenlemeyi uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilköğretim okulunda müzik ve görsel sanatlar alanında olağanüstü istidat ve kabiliyetleri küçük yaşta belirlenen öğrencilerin yetiştirilmesi için okul yönetimi üst makamlara görüş bildirmiştir. 1739 sayılı Kanun'a göre bu öğrencilerin eğitimi hakkında öngörülen düzenleme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ayrı okullar açılabilir veya yetiştirme tedbirleri ayrı yönetmelikle belirlenir",
+        "B": "İlköğretim tamamlanana kadar öğrencilere hiçbir ayrı eğitim tedbiri alınmaz",
+        "C": "Öğrenciler zorunlu olarak doğrudan konservatuvar lisans programına aktarılır",
+        "D": "Yalnızca velilerin kendi imkânlarıyla özel kurslara gitmeleri yeterli sayılır",
+        "E": "Esaslar her okulun öğretmenler kurulu kararıyla birbirinden bağımsız belirlenir"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1739 sayılı Kanun uyarınca güzel sanatlar alanlarında özel istidat ve kabiliyetleri beliren çocukları küçük yaşlardan itibaren yetiştirmek üzere ilköğretim ve ortaöğretim seviyesinde ayrı okullar açılabilir veya ayrı yetiştirme tedbirleri alınabilir. Özellikleri dolayısıyla bu kurumların kuruluş, işleyiş ve yetiştirme esasları ayrı bir yönetmelikle düzenlenir.",
+      "ilgili_kavramlar": [
+        "Güzel Sanatlar Eğitimi",
+        "Özel İstidat",
+        "Ayrı Yönetmelik",
+        "Yöneltme"
+      ]
+    },
+    {
+      "id": "mev-1739-t2-s12",
+      "kazanim": "Mesleki eğitim merkezi öğrencilerinin diploma alabilme koşulunu senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Ortaöğretim çağında bir mesleki eğitim merkezine devam ederek ustalık becerilerini kazanan Ali, lise diploması alarak yükseköğretim sınavlarına da başvurmak istemektedir. 1739 sayılı Kanun hükümlerine göre Ali'nin diploma alabilmesi için yerine getirmesi gereken şart aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Bir yıl boyunca genel liseye yatay geçiş yaparak devamsızlık şartını aşmak",
+        "B": "Millî Eğitim Bakanlığınca belirlenen fark derslerini başarıyla tamamlamak",
+        "C": "Yalnızca iş yeri sahibinin olumlu yeterlilik belgesini okul müdürüne sunmak",
+        "D": "Açık öğretim ortaokuluna yeniden kaydolarak ikinci kez mezuniyet almak",
+        "E": "Yükseköğretim Kurulunun düzenlediği genel kültür muafiyet sınavına girmek"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1739 sayılı Kanun'a göre mesleki eğitim merkezi öğrencilerinin diploma alabilmeleri için Millî Eğitim Bakanlığınca belirlenen fark derslerini tamamlamaları gerekir. Bu şart sağlanmadan yalnızca iş yeri yeterlilik belgesi veya YÖK sınavı ile lise diploması alınamaz.",
+      "ilgili_kavramlar": [
+        "Mesleki Eğitim Merkezi",
+        "Fark Dersleri",
+        "Lise Diploması",
+        "Ortaöğretim"
+      ]
+    },
+    {
+      "id": "mev-1739-t2-s13",
+      "kazanim": "Öğretmenlerin bölgeler arası yer değiştirme esasları ve adaylıkta başarısızlık hükmünü uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Farklı hizmet bölgelerinde görev yapmak isteyen bir öğretmen, yer değiştirme takvimi ve puan esaslarının hangi hukuki metinle düzenlendiğini okul müdürüne sormuştur. Ayrıca müdür, aynı görüşmede üst üste iki defa başarısız olan aday öğretmenin durumuna da değinmiştir. 1739 sayılı Kanun'a göre aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Yer değiştirme esasları kanunla; başarısız aday öğretmene ek sınav hakkı verilir",
+        "B": "Yer değiştirme esasları genelgeyle; başarısız aday öğretmen üçüncü kez sınanır",
+        "C": "Yer değiştirme esasları yönetmelikle; iki kez başarısız adayın ilişiği kesilir",
+        "D": "Yer değiştirme esasları yönergeyle; başarısız adayın görev yeri değiştirilir",
+        "E": "Yer değiştirme esasları CB kararıyla; başarısız aday yardımcı hizmetlere alınır"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1739 sayılı Kanun'a göre öğretmenlerin yurdun çeşitli bölgelerinde görev yapmaları esas olup hizmet bölgeleri ve ihtiyaçlara göre bu bölgeler arası yer değiştirme esasları yönetmelikle düzenlenir. Aynı Kanun'da üst üste iki defa başarısız olan aday öğretmenin öğretmenlik unvanını kaybedip ilişiğinin kesileceği hükme bağlanmıştır.",
+      "ilgili_kavramlar": [
+        "Hizmet Bölgeleri",
+        "Yönetmelik",
+        "Aday Öğretmen",
+        "İlişik Kesme"
+      ]
+    },
+    {
+      "id": "mev-1739-t2-s14",
+      "kazanim": "Eğitim kampüsü ihalelerinde yetkili merci ile okul açma izni şartını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde birden fazla farklı eğitim kurumunun aynı alanda yer aldığı bir eğitim kampüsü kurulmuş ve kampüsteki ortak kantin ve açık alanların işlettirilmesi için ihale yapılması gündeme gelmiştir. 1739 sayılı Kanun'a göre gerekli görülen hâllerde bu ihaleleri eğitim kampüsü yönetimi veya okul-aile birliği adına yapmaya yetkili kurum aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İlçe belediye encümeni ve zabıta müdürlüğü",
+        "B": "İlgili okulun öğretmenler kurulu başkanlığı",
+        "C": "Yalnızca Hazine ve Maliye Bakanlığı taşra teşkilatı birimi",
+        "D": "İl sınırları içinde ilgili il millî eğitim müdürlükleri",
+        "E": "Yükseköğretim Kurulu bölgesel planlama birimi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1739 sayılı Kanun'a göre MEB'ce belirlenecek usul ve esaslar çerçevesinde, gerekli görülen hâllerde il millî eğitim müdürlükleri, il sınırları içindeki bir veya birden fazla eğitim kampüsü yönetiminin veya okul-aile birliğinin işlettirebileceği yerlere ilişkin ihaleleri bunlar adına yapmaya yetkilidir. Kantin ve açık alanların gelir/denetim esaslarını düzenleyen yönetmelik ise MEB ile Hazine ve Maliye Bakanlığınca müştereken hazırlanır.",
+      "ilgili_kavramlar": [
+        "Eğitim Kampüsü",
+        "Okul-Aile Birliği",
+        "İhale Yetkisi",
+        "İl Millî Eğitim Müdürlüğü"
+      ]
+    },
+    {
+      "id": "mev-1739-t2-s15",
+      "kazanim": "İlköğretim son sınıf rehberlik çalışmasını ve ortaöğretimdeki yeniden yöneltme amacını uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda rehberlik servisi, öğrencilere ortaöğretimde devam edilebilecek okul ve programların hangi mesleklerin yolunu açacağını ve bu mesleklerin sağlayacağı yaşam standardını tanıtmak üzere kapsamlı bir seminer planlamıştır. 1739 sayılı Kanun'a göre bu çalışmanın yapılacağı zorunlu dönem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yedinci sınıfın birinci ders yarıyılının başlangıcında",
+        "B": "Altıncı sınıfın ikinci ders yarıyılının sonunda",
+        "C": "Beşinci sınıfa kayıt sürecinin tamamlandığı haftada",
+        "D": "Sekizinci sınıfın birinci ders yarıyılının ortasında",
+        "E": "İlköğretimin son ders yılının ikinci yarısında"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1739 sayılı Kanun uyarınca ilköğretimin son ders yılının ikinci yarısında öğrencilere, ortaöğretimde devam edilebilecek okul ve programların hangi mesleklerin yolunu açabileceği ve bu mesleklerin sağlayacağı yaşam standardı konusunda tanıtıcı bilgiler vermek üzere rehberlik servislerince gerekli çalışmalar yapılır. Bu düzenleme yöneltme ilkesinin somut bir uygulamasıdır.",
+      "ilgili_kavramlar": [
+        "8. Sınıf İkinci Dönem",
+        "Rehberlik Servisi",
+        "Yöneltme",
+        "Meslek Tanıtımı"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-uygulamalar",
+  "modul_adi": "Eğitim ve Öğretim Uygulamaları",
+  "test_no": 6,
+  "test_adi": "Konu Testi 15 — Öğretim Yöntem-Teknikleri, Rehberlik, Sınıf Yönetimi ve Ölçme",
+  "sorular": [
+    {
+      "id": "eb-t6-s01",
+      "kazanim": "Eğitim, öğretim, müfredat ve ders programı türlerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Eğitim ve öğretim için amaçlar, ilkeler, yöntem ve tekniklerin belirtilmediği; yalnızca öğretmenin okutacağı ders ve konu içeriklerinin en ince ayrıntısına kadar sıralandığı program çeşidi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Eğitim programı (okul içi-dışı)",
+        "B": "Öğretim programı (ders ve metot)",
+        "C": "Ünitelendirilmiş yıllık ders planı",
+        "D": "Müfredat programı (içerik listesi)",
+        "E": "Ders programı (amaç ve değerlendirme)"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Müfredat programı; amaç, ilke, yöntem ve tekniklere yer verilmeksizin yalnızca ders ve ders içeriklerinin ayrıntılı biçimde sıralandığı program türüdür. Ders programı amaç, öğrenme-öğretme süreçleri, araç-gereç ve ölçme-değerlendirmeyi de içerirken; öğretim programı bir basamaktaki derslerin konularını, haftalık saatlerini ve öğretim metotlarını gösteren kılavuzdur.",
+      "ilgili_kavramlar": ["Program Çeşitleri", "Müfredat Programı", "Ders Programı", "Öğretim Programı"]
+    },
+    {
+      "id": "eb-t6-s02",
+      "kazanim": "Öğretim ilkelerinden sosyallik (otoriteye itaat ve özgürlük) ilkesini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Öğretim ilkeleri arasında yer alan; öğrencilerin bir yandan toplumun kural ve kanunlarına uyarak otoriteye itaat etmelerini, diğer yandan da seçme haklarını kullanarak kendi kararlarını alabilmelerini (özgürlük) birlikte içeren ilke aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sosyallik (itaat ve özgürlük)",
+        "B": "Bilişsel ve duyuşsal bütünlük",
+        "C": "Yaşama yakınlık (hayatilik)",
+        "D": "Öğrenciye görelik (uygunluk)",
+        "E": "En az emekle ekonomiklik"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Öğretim ilkelerinden sosyallik ilkesi, öğrencilerin bir yandan kural ve kanunlara uymasını (otoriteye itaat), diğer yandan seçme haklarını kullanıp özgürce karar alabilmesini (özgürlük) birlikte geliştirmeyi hedefler. Bütünlük ilkesi öğrencinin bilişsel, duyuşsal ve devinişsel alanlarda birlikte geliştirilmesini, hayatilik ise okul öğrenmelerinin gerçek yaşamda işe yaramasını ifade eder.",
+      "ilgili_kavramlar": ["Öğretim İlkeleri", "Sosyallik İlkesi", "Otoriteye İtaat ve Özgürlük"]
+    },
+    {
+      "id": "eb-t6-s03",
+      "kazanim": "Öğretmenin öğretim yöntemi seçimini etkileyen faktörlerin önem düzeyini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir öğretmenin derste kullanacağı öğretim yöntemini seçerken dikkate aldığı faktörler arasında, alan yazınında etkisi **en az** olan etmen aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Hedef ve kazanımların niteliği",
+        "B": "Öğrencilerin gelişim özellikleri",
+        "C": "Öğretmenin beceri ve tutumları",
+        "D": "Ortamın koşulları ve ders süresi",
+        "E": "İçeriğin yapısı ve sınıf mevcudu"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Öğretim yöntemi seçimini etkileyen temel faktörler hedef, öğrenci, içerik, öğretim stratejisi, ortam, süre, öğrenci mevcudu, maliyet ve öğretmenin beceri-tutumlarıdır; bunlar arasında etkisi en az kabul edilen etmen öğretmenin kendi beceri ve tutumlarıdır. Öğrenci özellikleri ve hedefler ise yöntem seçiminde en belirleyici ölçütler olduğundan güçlü çeldirici olsalar da doğru yanıt değildir.",
+      "ilgili_kavramlar": ["Öğretim Yöntemleri", "Yöntem Seçimi Faktörleri"]
+    },
+    {
+      "id": "eb-t6-s04",
+      "kazanim": "Bilgi İşleme Kuramında biliş ve üst biliş kavramlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bilgi İşleme Kuramı'nda 'düşünmek biliş, nasıl düşündüğünün farkında olmak ise ...' biçiminde özetlenen; bireyin kendi öğrenme biçiminin bilincinde olması ve zihinsel süreçleri hakkında yorum yapabilmesi durumu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Dikkat ve uyarıcı yönelimi",
+        "B": "Duyusal bilginin algılanması",
+        "C": "Bellek kayıtlarıyla tanıma",
+        "D": "Sesli tekrarla ezber kodlama",
+        "E": "Üst biliş farkındalığı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Bilgi İşleme Kuramı'nda biliş, bilginin alınıp işlenmesi ve geri getirilmesi süreciyken; üst biliş bireyin nasıl öğrendiğinin ve nasıl düşündüğünün farkında olması, kendi zihinsel süreçleri hakkında değerlendirme yapabilmesidir. Algı duyusal bilginin yorumlanmasını, tanıma ise yeni uyarıcıların uzun süreli bellekteki kayıtlarla karşılaştırılmasını ifade eder.",
+      "ilgili_kavramlar": ["Bilgi İşleme Kuramı", "Üst Biliş", "Biliş"]
+    },
+    {
+      "id": "eb-t6-s05",
+      "kazanim": "Posner'in uygulanan ve ihmal edilen program türlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Posner'in program sınıflandırmasında yer alan 'uygulanan program' ve 'ihmal edilen program' ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Uygulanan (öğretilen) program, resmî programın okula, çevreye ve öğretmene göre uygulamada yaşama geçirilmiş ve daha somut hâle gelmiş biçimidir.\nII. İhmal edilen program, resmî programın okulun olanaksızlıkları ya da öğretmen yeterlik, tutum ve davranışları nedeniyle atlanan veya üstünkörü geçiştirilen yanlarını oluşturur.\nIII. İhmal edilen program, öğretmen gözetiminde gönüllülük esasına dayalı olarak yürütülen okul korosu, spor kulübü ve konferans etkinliklerini kapsar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Posner'e göre uygulanan program kuramın sınıfta öğretmen eliyle uygulamaya dönüşmüş somut hâlidir; ihmal edilen program ise spor salonu olmayan okulda beden eğitimi konularının geçiştirilmesi örneğinde olduğu gibi resmî programın eksik bırakılan bölümleridir. III. öncül yanlıştır çünkü gönüllü ve planlı kulüp, koro ve konferans etkinlikleri ihmal edilen programı değil Extra (fazladan) programı tanımlar.",
+      "ilgili_kavramlar": ["Posner Program Çeşitleri", "Uygulanan Program", "İhmal Edilen Program"]
+    },
+    {
+      "id": "eb-t6-s06",
+      "kazanim": "Carroll, Bloom ve Skinner'in öğrenme-öğretme modellerinin temel ilkelerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Öğrenme ve öğretme modellerinden Carroll, Bloom ve Skinner'in yaklaşımlarına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Carroll'ın Okulda Öğrenme modelinde öğrenmede belirleyici olan temel değişken zamandır; öğrencinin öğrenmesi için gerekli süre harcanan süreden fazlaysa tam öğrenme gerçekleşmez.\nII. Bloom'un Tam Öğrenme modelinde öğrencilerin başarısı doğuştan gelen yeteneklerinden çok öğretim niteliğine bağlıdır ve bir ünite öğrenilmeden diğerine geçilmez.\nIII. Skinner'in Programlı Öğrenme modelinde tüm öğrenciler aynı sabit sürede ilerlemek zorundadır ve cevaplara ilişkin dönüt ünite sonunda toplu olarak verilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Carroll'ın modelinde her öğrenciye gereksinim duyduğu ek zaman verildiğinde belirlenen düzeye ulaşabileceği savunulur; Bloom'un Tam Öğrenme modelinde ise ipucu, pekiştirme, dönüt-düzeltme gibi öğretim niteliği öğeleri belirleyicidir. III. öncül yanlıştır çünkü Skinner'in Programlı Öğrenme modelinde zaman sınırlaması yoktur (Bireysel Hız İlkesi) ve öğrenciye verdiği yanıtlar hakkında gecikmeksizin geri bildirim sunulur (Anında Düzeltme İlkesi).",
+      "ilgili_kavramlar": ["Carroll Okulda Öğrenme", "Bloom Tam Öğrenme", "Skinner Programlı Öğrenme"]
+    },
+    {
+      "id": "eb-t6-s07",
+      "kazanim": "Proje Tabanlı Öğrenme ve Probleme Dayalı Öğrenme modellerinin ilkelerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Proje Tabanlı Öğrenme ve Probleme Dayalı Öğrenme yaklaşımlarına ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Proje tabanlı öğrenme disiplinler arası bir yaklaşımdır; süreç ve ürün birlikte değerlendirilir ancak değerlendirmede en önemli nokta ürünün ortaya konulması sürecidir.\nII. Probleme dayalı öğrenmede problem çözme süreci; problemi tespit etme, analiz etme, hipotez oluşturma, hipotezleri test etme ve en iyi çözüm yolunu belirleme aşamalarından oluşur.\nIII. Proje tabanlı öğrenme yalnızca bireysel olarak yürütülür; çalışma takvimi, rapor-sunu ve öğrencinin öz değerlendirmesi bu yaklaşımın kapsamı dışındadır.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Proje tabanlı öğrenme gerçek yaşam problemlerini farklı disiplinlerle ilişkilendirerek süreç temelli biçimde ele alır; probleme dayalı öğrenme ise bilimsel problem çözme basamaklarıyla (tespit, analiz, hipotez kurma-test etme, en iyi çözümü seçme) işler. III. öncül yanlıştır çünkü proje tabanlı öğrenme hem bireysel hem ekip çalışmasıyla yürütülür, çalışma takvimi (işlem zaman çizelgesi), rapor, sunu ve öz değerlendirme içerir.",
+      "ilgili_kavramlar": ["Proje Tabanlı Öğrenme", "Probleme Dayalı Öğrenme", "Süreç Değerlendirme"]
+    },
+    {
+      "id": "eb-t6-s08",
+      "kazanim": "Gagne'nin beş öğrenme ürünü ve sekiz basamaklı öğrenme hiyerarşisini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Gagne'nin Öğretim Etkinlikleri Modeli'ne ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Gagne'nin sekiz basamaklı öğrenme hiyerarşisinde en alt basamak klasik koşullanmayla aynı nitelikteki İşaret Öğrenme, en üst düzey öğrenme ise Problem Çözme'dir.\nII. Üçgen ile çemberin benzer ve farklı yönlerini belirlemek 'Ayırt Etmeyi Öğrenme', karenin alanının iki kenarının çarpımıyla bulunduğunu ifade etmek ise 'İlke Öğrenme' basamağına örnektir.\nIII. Gagne'ye göre öğretim sonunda elde edilen öğrenme ürünleri sözel bilgiler, zihinsel beceriler, tutumlar, bilişsel stratejiler ve psikomotor beceriler olmak üzere beş gruba ayrılır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Gagne'nin öğrenme hiyerarşisi İşaret Öğrenme'den başlayıp Uyarıcı-Yanıt, Zincirleme, Sözel Öğrenme, Ayırt Etme, Kavram, İlke Öğrenme ve en üstte Problem Çözme'ye uzanır; ayrıca öğrenme ürünleri sözel bilgiler, zihinsel beceriler, tutumlar, bilişsel stratejiler ve psikomotor beceriler olarak beş grupta sınıflandırılır. Yalnızca I ve II'yi içeren B seçeneği, beş öğrenme ürününü dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": ["Gagne Öğrenme Hiyerarşisi", "Öğrenme Ürünleri", "İlke Öğrenme"]
+    },
+    {
+      "id": "eb-t6-s09",
+      "kazanim": "Tartışma yönteminin çeşitlerini (Zıt Panel, Açık Oturum, Münazara, Forum) ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Sınıf içi tartışma yönteminin çeşitlerine ilişkin aşağıdaki açıklamalardan hangileri doğrudur?\n\nI. Zıt panel tekniği işlenmiş konuların tekrar edilmesi amacıyla sınıfın soru soran ve cevap veren gruplara ayrılması esasına dayanır.\nII. Açık oturumda bir grup belirli kurallara uygun biçimde dinleyiciler önünde tartışır ve temel amaç kesin bir sonuca varmaktan çok dinleyicileri bilgilendirmektir.\nIII. Münazara, bir panel ya da konferansın ardından dinleyicilerin konuşmacılara serbestçe soru sorarak herkesin katıldığı tartışma ortamı oluşturmasıdır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Zıt panel konuların pekiştirilmesi için sınıfın soru soran ve cevaplayan bölümlere ayrılmasıyla uygulanır; açık oturumda ise amaç sonuca ulaşmaktan ziyade bilgilendirmektir. III. öncül yanlıştır çünkü bir panel, sempozyum veya konferansın ardından dinleyicilerin konuşmacılara soru sorarak tartışmaya katılması 'Forum' tekniğidir; 'Münazara' iki ekibin jüri önünde karşıt iki tezi savunmasıdır.",
+      "ilgili_kavramlar": ["Tartışma Teknikleri", "Zıt Panel", "Açık Oturum", "Forum", "Münazara"]
+    },
+    {
+      "id": "eb-t6-s10",
+      "kazanim": "Öğretim materyali tasarım ilkeleri ile eğitim aracı ve eğitim gereci farkını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Öğretim materyallerinin hazırlanması ile eğitim araç-gereçlerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Yapısal öğelerden renk ilkesine göre küçük yaş grupları için parlak renkler, ileri yaş grupları için ise pastel tonlar kullanmak yararlıdır.\nII. Eğitim aracı mekanik, elektro-mekanik ve elektronik yardımcıları ifade ederken; eğitim gereci daha basit, ekonomik, basılı-yazılı ve kullanım yönüyle geçici ortamları kapsar.\nIII. Materyal tasarımında 'alan, çizgi, şekil-form, doku ve renk' yerleşim öğelerini; 'oran-ölçek, ritim, vurgu, hizalama ve bütünlük' ise yapısal öğeleri oluşturur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Renk kullanımında yaş grubu gözetilerek küçüklerde parlak, büyüklerde pastel tonlar tercih edilir; ayrıca eğitim aracı elektronik-mekanik donanımı, eğitim gereci ise basılı-yazılı ve geçici ortamı tanımlar. III. öncül yanlıştır çünkü sınıflandırma ters verilmiştir: Alan, çizgi, şekil-form, doku ve renk 'yapısal/biçimsel öğeler'; oran-ölçek, ritim, vurgu, hizalama, denge ve bütünlük ise 'yerleşim öğeleri'dir.",
+      "ilgili_kavramlar": ["Materyal Tasarım İlkeleri", "Yapısal Öğeler", "Yerleşim Öğeleri", "Eğitim Aracı ve Gereci"]
+    },
+    {
+      "id": "eb-t6-s11",
+      "kazanim": "Öğretim ilkelerinden güncellik (aktüalite) ilkesini sınıf içi senaryoda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Türkçe öğretmeni, Çevre Koruma Haftası kapsamında işlediği okuma-anlama dersinde, o hafta ulusal basında yer alan su tasarrufu kampanyalarına ve yakın zamanda yaşanan iklim olaylarına ilişkin gazete haberlerini sınıfa getirerek öğrencilerin metin incelemesini bu gündem üzerinden yürütmüştür.\n\nÖğretmenin dersinde öncelikle işe koştuğu öğretim ilkesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Güncellik (aktüalite) ilkesi",
+        "B": "Kolaydan zora ilkesi",
+        "C": "Bilinenden bilinmeyene ilkesi",
+        "D": "Tasarruf ve ekonomiklik ilkesi",
+        "E": "Kural ve özgürlük sosyallik ilkesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Öğretim ilkelerinden güncellik (aktüalite) ilkesi, güncel olayların sınıf ortamına taşınmasını ve derste belirli gün ve haftalara yönelik etkinliklerin düzenlenmesini ifade eder. Bilinenden bilinmeyene ilkesi önceki öğrenmelerle yeni konular arasında bağ kurmaya, kolaydan zora ilkesi ise becerilerin kademeli zorlaştırılmasına odaklandığından doğru yanıt güncellik ilkesidir.",
+      "ilgili_kavramlar": ["Öğretim İlkeleri", "Güncellik (Aktüalite) İlkesi", "Belirli Gün ve Haftalar"]
+    },
+    {
+      "id": "eb-t6-s12",
+      "kazanim": "Bilgi İşleme Kuramında kısa süreli bellekten uzun süreli belleğe aktarımda eklemleme (analoji) sürecini tanıma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Fen Bilimleri öğretmeni, 6. sınıf öğrencilerinin soyut ve karmaşık bulduğu 'insan vücudundaki bağışıklık sistemi savunma mekanizmasını' anlatırken, öğrencilerin yakından bildiği 'bir kaleyi koruyan gözcüler, surlar ve savunma birlikleri' benzetmesinden yararlanarak yeni bilgiyi tanıdık bir şemayla eşleştirmiştir.\n\nBilgi İşleme Kuramı'na göre öğretmenin bilginin uzun süreli belleğe kalıcı biçimde aktarılması için kullandığı süreç aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Zihinsel tekrar ve ezber kodlama",
+        "B": "Uyarıcıya yönelen dikkat süreci",
+        "C": "Alt başlıklara ayıran örgütleme",
+        "D": "Uyarıcıyı eşleştiren tanıma süreci",
+        "E": "Analojiye dayalı eklemleme süreci"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Bilgi İşleme Kuramı'nda 'eklemleme (analoji)', yeni gelen anlaşılması zor veya soyut bir bilgiyi öğrencinin önceden tanıdığı ve bildiği başka bir bilgiyle eşleştirerek (hücre için nar örneği gibi) uzun süreli belleğe aktarmayı kolaylaştırma sürecidir. Örgütleme bilginin kendi içinde gruplanıp tutarlı yapılara ayrılmasına, tanıma ise duyusal kayıttan kısa süreli belleğe geçişe ilişkindir.",
+      "ilgili_kavramlar": ["Bilgi İşleme Kuramı", "Eklemleme", "Analoji", "Uzun Süreli Bellek"]
+    },
+    {
+      "id": "eb-t6-s13",
+      "kazanim": "İşbirlikli öğrenme tekniklerinden Öğrenci Takımları Başarı Bölümlerini senaryoda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir İngilizce öğretmeni, sınıfı heterojen çalışma gruplarına ayırarak üniteyi işledikten sonra tüm öğrencilere bireysel sınav uygulamıştır. Her öğrencinin sınav puanını kendi önceki başarı puanlarıyla karşılaştırarak önceki puanını aşan öğrencileri ödüllendirmiş; ardından bireysel puanları toplayıp grup puanını oluşturarak hedef puanı yakalayan gruplara grup ödülü vermiştir.\n\nÖğretmenin uyguladığı bu işbirlikli öğrenme tekniği aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ayrılıp birleşme (uzman grup)",
+        "B": "Karşılıklı sorgulama tekniği",
+        "C": "Öğrenci takımları başarı bölümü",
+        "D": "Haftalık takım-turnuva tekniği",
+        "E": "Bilenin az bilene akran öğretimi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Öğrenci Takımları Başarı Bölümleri (ÖTBB) tekniğinde öğrenciler bireysel sınava girer, puanları kendi önceki puanlarıyla karşılaştırılarak önceki puanını aşanlar ödüllendirilir ve bireysel puanların toplamından elde edilen grup puanı hedefe ulaştığında gruplar ödül kazanır. Takım-turnuva tekniği ise haftalık turnuva sınavlarıyla yarışma temelli işlediği için bu uygulamadan ayrılır.",
+      "ilgili_kavramlar": ["İşbirlikli Öğrenme", "Öğrenci Takımları Başarı Bölümleri", "Bireysel İlerleme Puanı"]
+    },
+    {
+      "id": "eb-t6-s14",
+      "kazanim": "Öğretim materyali yerleşim ilkelerinden oran-ölçek ilkesini senaryoda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Biyoloji öğretmeni, deniz canlılarını tanıtan ders afişinde öğrencilerin mavi balinanın gerçek büyüklüğünü zihinlerinde doğru canlandırabilmesi için afişte mavi balinanın hemen yanına öğrencilerin boyutunu günlük hayattan çok iyi bildiği standart bir okul otobüsü figürü yerleştirmiştir.\n\nÖğretmenin materyal tasarımında yararlandığı yerleşim ilkesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Gözün akışını sağlayan ritim",
+        "B": "Tanıdık nesneyle oran-ölçek",
+        "C": "Dikkat çeken ok veya vurgu",
+        "D": "Ekseni eşitleyen formal denge",
+        "E": "Aynı çizgide toplayan hizalama"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Materyal tasarımının yerleşim ilkelerinden 'oran-ölçek' ilkesi, objelerin büyüklüğünün doğru algılanabilmesi için ilgili özelliğin tanıdık başka bir obje ile ölçeklendirilmesini (bir zürafanın boyunun üç insan boyuyla gösterilmesi gibi) ifade eder. Vurgu oklar, renk ya da büyüteçle belirli bir bölüme dikkat çekmeyi; ritim ise gözün bir objeden diğerine rahatça kaymasını sağlar.",
+      "ilgili_kavramlar": ["Materyal Tasarımı", "Yerleşim İlkeleri", "Oran-Ölçek İlkesi"]
+    },
+    {
+      "id": "eb-t6-s15",
+      "kazanim": "Kuantum Öğrenme düzeninin altı aşamasını sınıf içi uygulama senaryosunda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir sınıf öğretmeni, Kuantum Öğrenme düzenine göre planladığı derste önce merak uyandıran bir deneyle konuya giriş yapmış, ardından önceki öğrenmelerle bağ kurmuş, konunun günlük yaşamla ilgisini belirleyerek öğrencilerin öğrendiklerini uygulamasını ve tekrarlamasını sağlamıştır. Dersin sonunda ise öğrencilerin gösterdiği çabayı ve ulaştığı başarıyı küçük rozetler ve coşkulu alkışlarla takdir etmiştir.\n\nÖğretmenin dersin sonunda uyguladığı bu aşama, Kuantum Öğrenme düzeninin hangi basamağıdır?",
+      "siklar": {
+        "A": "Merak uyandıran yakalama",
+        "B": "Bilgi bağlayan ilişkilendirme",
+        "C": "Yaşam bağı kuran etiketleme",
+        "D": "Başarıyı takdir eden kutlama",
+        "E": "Pratiğe aktaran gösterme"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "De Porter ve Lozanov'un çalışmalarına dayanan Kuantum Öğrenme düzeni altı aşamadan oluşur: Yakalama, İlişkilendirme, Etiketleme, Gösterme, Tekrarlama ve Kutlama. Dersin sonunda çaba ve başarının takdir edilmesi doğrudan kutlama aşamasıdır; gösterme aşaması ise öğrencilerin öğrendiklerini uygulamaya döktüğü önceki basamağı ifade eder.",
+      "ilgili_kavramlar": ["Kuantum Öğrenme", "Kutlama Aşaması", "De Porter ve Lozanov"]
+    }
+  ]
+}

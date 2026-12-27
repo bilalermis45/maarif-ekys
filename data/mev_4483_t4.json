@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4483",
+  "modul_adi": "4483 Sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+  "test_no": 4,
+  "test_adi": "4483 Sayılı Kanun — İlçe, İl, Merkez İlçe ve Bölge Düzeyinde Yetkili Merciler (m.3/a–c)",
+  "sorular": [
+    {
+      "id": "mev-4483-t4-s01",
+      "kazanim": "İlçede görevli memurlar için soruşturma izni vermeye yetkili mercii bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 3. maddesinin (a) bendine göre ilçede görevli memurlar ve diğer kamu görevlileri hakkında soruşturma izni vermeye yetkili merci aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İlçe millî eğitim veya ilgili ilçe müdürü",
+        "B": "Görev yapılan ilçenin kaymakamı",
+        "C": "Bağlı bulunulan ilin valisi",
+        "D": "İlçe Cumhuriyet başsavcısı",
+        "E": "İlgili bakanlığın en üst idari amiri"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'un 3. maddesinin (a) bendi uyarınca ilçede görevli memurlar ve diğer kamu görevlileri hakkında soruşturma izni vermeye yetkili merci kaymakamdır. En güçlü çeldirici olan A şıkkındaki ilçe müdürü yalnızca disiplin amiri olabilir; 4483 kapsamında soruşturma izni verme yetkisine sahip değildir.",
+      "ilgili_kavramlar": [
+        "4483 m.3/a",
+        "Kaymakam",
+        "İlçede Görevli Memurlar"
+      ]
+    },
+    {
+      "id": "mev-4483-t4-s02",
+      "kazanim": "İlde, merkez ilçede görevli memurlar ve kaymakamlar hakkında yetkili mercii bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 3. maddesinin (b) bendine göre ilde ve merkez ilçede görevli memurlar ile kaymakamlar hakkında soruşturma izni vermeye yetkili merci aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İçişleri Bakanı ve bakan yardımcıları",
+        "B": "Bölge idare mahkemesi başkanlar kurulu",
+        "C": "İlgili bakanlığın teftiş kurulu başkanı",
+        "D": "Görev yapılan ilin valisi",
+        "E": "İl Cumhuriyet başsavcısı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'un 3. maddesinin (b) bendine göre ilde ve merkez ilçede görevli memurlar ve diğer kamu görevlileri ile kaymakamlar hakkında soruşturma izni vermeye yetkili merci validir. En güçlü çeldirici olan A şıkkındaki İçişleri Bakanı, kaymakamların atama bakanlığı olması sebebiyle sıkça karıştırılsa da 4483 m.3/b kaymakamlar için açıkça valiyi yetkili kılmıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.3/b",
+        "Vali",
+        "Merkez İlçe ve Kaymakam"
+      ]
+    },
+    {
+      "id": "mev-4483-t4-s03",
+      "kazanim": "Bölge düzeyinde teşkilatlanan kurumlarda yetkili mercii belirleme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 3. maddesinin (c) bendine göre bölge düzeyinde teşkilatlanan kurum ve kuruluşlarda görev yapan memurlar ve diğer kamu görevlileri hakkında soruşturma iznini aşağıdakilerden hangisi verir?",
+      "siklar": {
+        "A": "Görev yaptıkları ilin valisi",
+        "B": "Kuruluşun bölge müdürlüğü en üst amiri",
+        "C": "Bölgenin bağlı olduğu ilgili bakan",
+        "D": "Kuruluşun merkez teşkilatı genel müdürü",
+        "E": "Bölge idare mahkemesi ilgili dairesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 3. maddesinin (c) bendinde, bölge düzeyinde teşkilatlanan kurum ve kuruluşlarda görev yapan memurlar ve diğer kamu görevlileri hakkında soruşturma izni vermeye yetkili merciin 'görev yaptıkları ilin valisi' olduğu açıkça düzenlenmiştir. En güçlü çeldirici olan B şıkkındaki bölge müdürü, mülki idare amiri olmadığı için izin yetkisine sahip değildir.",
+      "ilgili_kavramlar": [
+        "4483 m.3/c",
+        "Bölge Düzeyinde Teşkilat",
+        "Görev Yaptıkları İlin Valisi"
+      ]
+    },
+    {
+      "id": "mev-4483-t4-s04",
+      "kazanim": "4483 m.3/a–c kapsamında vali ve kaymakamın yetki sınırlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 3. maddesi hükümlerine göre;\nI. Merkez ilçedeki bir ilkokulda görev yapan öğretmen hakkında soruşturma iznini vali verir.\nII. Bir ilçedeki lisede görev yapan okul müdürü hakkında soruşturma iznini kaymakam verir.\nIII. İlçe kaymakamının görev sebebiyle işlediği iddia edilen suçta soruşturma iznini vali verir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'un 3/a bendi ilçede görevli memurlar (okul müdürü dahil) için kaymakamı; 3/b bendi ise ilde ve merkez ilçede görevli memurlar (merkez ilçedeki öğretmen dahil) ile kaymakamlar için valiyi yetkili kılmıştır. Bu nedenle üç öncülün üçü de doğrudur; C şıkkı kaymakamlar hakkında İçişleri Bakanının yetkili olduğu yanılgısıyla III. öncülü dışladığı için güçlü çeldiricidir.",
+      "ilgili_kavramlar": [
+        "4483 m.3/a-b",
+        "Merkez İlçe Öğretmeni",
+        "Kaymakam Hakkında İzin"
+      ]
+    },
+    {
+      "id": "mev-4483-t4-s05",
+      "kazanim": "Büyükşehir statüsündeki ilçeler ile merkez ilçe ayrımını 4483 kapsamında değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 3. maddesi kapsamındaki yetki kurallarıyla ilgili;\nI. Bölge müdürlüğüne bağlı olarak başka bir ilde görev yapan memur hakkında, bölge müdürlüğünün merkezinin bulunduğu ilin valisi yetkilidir.\nII. Yetkili merciin yokluğunda soruşturma izni yetkisi, vekili tarafından bizzat kullanılır.\nIII. Yetkili merciin saptanmasında memurun suç tarihindeki görevi esas alınır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'un 3. maddesi uyarınca yetkili mercilerin yokluklarında bu yetki vekilleri tarafından bizzat kullanılır ve yetkili merciin saptanmasında memurun suç tarihindeki görevi esas alınır (II ve III doğru). I. öncül yanlıştır; çünkü m.3/c gereğince bölge düzeyinde teşkilatlanan kurum çalışanları için bölge merkezinin bulunduğu il değil, 'görev yaptıkları ilin valisi' yetkilidir.",
+      "ilgili_kavramlar": [
+        "4483 m.3/c",
+        "Vekâleten Kullanım",
+        "Suç Tarihindeki Görev"
+      ]
+    },
+    {
+      "id": "mev-4483-t4-s06",
+      "kazanim": "Kaymakam ve valinin izin yetkisinin devredilemezliğini ve bizzat kullanımını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 3. maddesi çerçevesinde yetkili mercilerin yetki kullanımıyla ilgili;\nI. Vali, görev başında bulunduğu sırada soruşturma izni verme yetkisini bir vali yardımcısına imza yetkisiyle devredebilir.\nII. Kaymakamın yıllık izinde olduğu dönemde bu yetki kaymakam vekili tarafından bizzat kullanılır.\nIII. İl millî eğitim müdürlüğünde görevli bir şube müdürü hakkında soruşturma iznini vali verir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'un 3. maddesine göre izin yetkisi yetkili merci tarafından bizzat kullanılır; ancak yokluklarında vekilleri tarafından bizzat kullanılabilir (II doğru). İl millî eğitim müdürlüğü il düzeyinde bir teşkilat olduğundan şube müdürü hakkında yetkili merci validir (III doğru). I. öncül yanlıştır; vali görev başındayken 4483 yetkisini vali yardımcısına devredemez.",
+      "ilgili_kavramlar": [
+        "Yetkinin Bizzat Kullanımı",
+        "Vekil Kaymakam",
+        "İl Teşkilatı Memuru"
+      ]
+    },
+    {
+      "id": "mev-4483-t4-s07",
+      "kazanim": "İlçedeki ve merkez ilçedeki yerel/taşra görevlilerinde yetkili mercii karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 3. maddesi uyarınca aşağıda yer alan görevli–yetkili merci eşleştirmelerinden hangileri doğrudur?\nI. İlçedeki bir ortaokulda görevli rehber öğretmen — Kaymakam\nII. Merkez ilçedeki bir ilkokulda görevli okul müdürü — Vali\nIII. Bölge düzeyinde teşkilatlanan Karayolları biriminde görevli mühendis — Görev yaptığı ilin valisi",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'un 3/a bendi gereğince ilçedeki öğretmen hakkında kaymakam, 3/b bendi gereğince merkez ilçedeki okul müdürü hakkında vali ve 3/c bendi gereğince bölge düzeyinde teşkilatlanan Karayolları gibi kuruluşların personeli hakkında görev yaptıkları ilin valisi yetkilidir. Üç eşleştirme de Kanun'a tam uygundur; B şıkkı bölge kuruluşunda bakanlığın yetkili olduğu yanılgısına dayanan güçlü çeldiricidir.",
+      "ilgili_kavramlar": [
+        "4483 m.3/a-b-c",
+        "Yetkili Merci Eşleştirmesi",
+        "Taşra Teşkilatı"
+      ]
+    },
+    {
+      "id": "mev-4483-t4-s08",
+      "kazanim": "Bölge müdürlüğüne bağlı farklı ilde çalışan memur için yetkili mercii senaryoda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Merkezi A ilinde bulunan Devlet Su İşleri (DSİ) Bölge Müdürlüğüne bağlı olarak B ilinde şube personeli sıfatıyla görev yapan inşaat mühendisi Selim Bey hakkında, görevi sebebiyle işlediği iddia edilen bir suçtan dolayı ihbarda bulunulmuştur. 4483 sayılı Kanun m.3/c'ye göre Selim Bey hakkında soruşturma izni vermeye yetkili merci aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "B ilinin valisi",
+        "B": "A ilinin valisi",
+        "C": "DSİ Bölge Müdürü",
+        "D": "Tarım ve Orman Bakanı",
+        "E": "DSİ Genel Müdürü"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 3. maddesinin (c) bendi, bölge düzeyinde teşkilatlanan kurum ve kuruluşlarda görev yapan memurlar ve diğer kamu görevlileri hakkında 'görev yaptıkları ilin valisi'ni yetkili kılmıştır. Selim Bey'in bağlı olduğu bölge müdürlüğü A ilinde olsa da kendisi B ilinde görev yaptığı için yetkili merci B ilinin valisidir. En güçlü çeldirici olan B şıkkı, bölge merkezinin bulunduğu ili esas alarak yanılgı oluşturmaktadır.",
+      "ilgili_kavramlar": [
+        "4483 m.3/c",
+        "Bölge Müdürlüğüne Bağlı Personel",
+        "Görev Yapılan İl Valisi"
+      ]
+    },
+    {
+      "id": "mev-4483-t4-s09",
+      "kazanim": "Kaymakamın görevi başında bulunmadığı durumda vekilin yetkisini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçedeki meslek lisesi müdürü hakkında görev sebebiyle işlediği iddia edilen suç için ön inceleme tamamlanmış ve rapor kaymakamlığa sunulmuştur. Ancak ilçe kaymakamı o hafta resmî görevle yurt dışında bulunduğu için yerine komşu ilçe kaymakamı vekâlet etmektedir. 4483 sayılı Kanun m.3'e göre soruşturma izni kararı nasıl verilmelidir?",
+      "siklar": {
+        "A": "Asıl kaymakam yurt dışından dönene kadar karar süresi kendiliğinden durdurulur.",
+        "B": "Dosya doğrudan il valiliğine gönderilerek kararın il valisi tarafından verilmesi sağlanır.",
+        "C": "Soruşturma izni kararı, kaymakam vekili tarafından bizzat verilir.",
+        "D": "İlçe yazı işleri müdürü, kaymakam adına soruşturma izni kararını imzalar.",
+        "E": "Ön incelemeyi yapan denetim elemanı, kaymakamın yokluğunda nihai kararı verir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'un 3. maddesinin ilgili fıkrasına göre 'Yokluklarında ise vekilleri tarafından bizzat kullanılır.' Dolayısıyla ilçe kaymakamının yurt dışında bulunması hâlinde soruşturma izni verme veya vermeme yetkisi kaymakam vekili tarafından bizzat kullanılır. En güçlü çeldirici olan B şıkkı, kaymakamın yokluğunda yetkinin üst mülki amir olan valiye geçeceği yanılgısına dayanmaktadır.",
+      "ilgili_kavramlar": [
+        "Vekâleten Yetki Kullanımı",
+        "Kaymakam Vekili",
+        "4483 m.3"
+      ]
+    },
+    {
+      "id": "mev-4483-t4-s10",
+      "kazanim": "İlçe kaymakamı hakkında işlenen görev suçunda yetkili mercii vaka üzerinden belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "X ilinin Y ilçesinde görev yapan Kaymakam Murat Bey, ilçedeki bir kamu yatırımıyla ilgili görevini kötüye kullandığı iddiasıyla şikâyet edilmiştir. Şikâyet dilekçesi doğrudan İçişleri Bakanlığına ulaştırılmıştır. 4483 sayılı Kanun m.3/b'ye göre Murat Bey hakkında soruşturma izni vermeye yetkili merci aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İçişleri Bakanı",
+        "B": "Y ilçesinin kaymakam vekili",
+        "C": "Cumhurbaşkanlığı Genel Sekreteri",
+        "D": "Bölge İdare Mahkemesi Başkanı",
+        "E": "X ilinin valisi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'un 3. maddesinin (b) bendi, ilde ve merkez ilçede görevli memurlar ve diğer kamu görevlileri ile birlikte 'kaymakamlar hakkında' soruşturma izni vermeye yetkili merciin vali olduğunu açıkça hükme bağlamıştır. Bu nedenle şikâyet İçişleri Bakanlığına verilmiş olsa dahi yetkili merci X ilinin valisidir. En güçlü çeldirici olan A şıkkı, kaymakamların İçişleri Bakanlığına bağlı olmasından kaynaklanan yaygın bir yanılgıdır.",
+      "ilgili_kavramlar": [
+        "4483 m.3/b",
+        "Kaymakamlar Hakkında Yetkili Merci",
+        "Vali"
+      ]
+    }
+  ]
+}

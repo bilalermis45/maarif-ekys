@@ -1,0 +1,180 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-cografya",
+  "modul_adi": "Coğrafya ve Güncel Olaylar",
+  "test_no": 2,
+  "test_adi": "Türkiye Ekonomik-Beşerî Coğrafyası, 2025-2026 Güncel Olaylar ve Uluslararası Kuruluşlar",
+  "sorular": [
+    {
+      "id": "gk-t2-s01",
+      "kazanim": "Türkiye'nin maden zenginliklerini ve çıkarım merkezlerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Dünya rezervinin yaklaşık %80'i Türkiye'de bulunan ve Balıkesir (Bigadiç-Susurluk), Bursa (Mustafakemalpaşa), Kütahya (Emet) ile Eskişehir (Seyitgazi) çevrelerinde çıkarılan stratejik maden aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Bor mineralleri",
+        "B": "Boksit cevheri",
+        "C": "Kükürt yatakları",
+        "D": "Fosfat kaynakları",
+        "E": "Volfram cevheri"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Bor mineralleri dünya rezervinin yaklaşık %80'ine sahip olduğumuz, Balıkesir, Bursa, Kütahya ve Eskişehir havzalarında çıkarılan ve jet yakıtından cam-deterjan sanayisine kadar geniş alanda kullanılan madendir. Boksit Konya-Seydişehir, fosfat ise Mardin-Mazıdağı çevresinde çıkarılır.",
+      "ilgili_kavramlar": ["Bor Mineralleri", "Türkiye Madenleri", "Ekonomik Coğrafya"]
+    },
+    {
+      "id": "gk-t2-s02",
+      "kazanim": "Türkiye'nin millî teknoloji hamlesi kapsamındaki güncel ilklerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "15 Nisan 2023 tarihinde ABD'nin Kaliforniya eyaletindeki Vandenberg Uzay Kuvvetleri Üssü'nden uzaya fırlatılan Türkiye'nin metre altı çözünürlüğe sahip yerli ve millî ilk gözlem uydusu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Göktürk-2",
+        "B": "TCG Ufuk",
+        "C": "İMECE",
+        "D": "Kızılelma",
+        "E": "Türksat"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "15 Nisan 2023'te Vandenberg Üssü'nden uzaya fırlatılan ve metre altı çözünürlüğe sahip ilk yerli ve millî gözlem uydumuz İMECE'dir. Göktürk-2 daha önce fırlatılan ilk yüksek çözünürlüklü yer gözlem uydusu, TCG Ufuk ise Türkiye'nin ilk istihbarat gemisidir.",
+      "ilgili_kavramlar": ["İMECE", "Millî Teknoloji Hamlesi", "Güncel Olaylar"]
+    },
+    {
+      "id": "gk-t2-s03",
+      "kazanim": "2025 yılı uluslararası ve ulusal güncel ödülleri bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "29 Ekim 2025 tarihinde açıklanan 2025 Yılı Cumhurbaşkanlığı Kültür ve Sanat Büyük Ödülleri programında 'Atatürk Uluslararası Barış Ödülü'ne layık görülen isim aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Prof. Dr. Süleyman Seyfi Öğün",
+        "B": "Maria Corina Machado",
+        "C": "Prof. Dr. Fahri Işık",
+        "D": "António Guterres",
+        "E": "Sean Baker"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "29 Ekim 2025 programında Atatürk Uluslararası Barış Ödülü Birleşmiş Milletler Genel Sekreteri António Guterres'e verilmiştir. Maria Corina Machado 2025 Nobel Barış Ödülü'nü, Prof. Dr. Süleyman Seyfi Öğün ise aynı yıl Bilim ve Kültür dalında Cumhurbaşkanlığı Büyük Ödülü'nü kazanmıştır.",
+      "ilgili_kavramlar": ["2025 Güncel Olaylar", "Atatürk Uluslararası Barış Ödülü", "António Guterres"]
+    },
+    {
+      "id": "gk-t2-s04",
+      "kazanim": "Türkiye'de tarım yöntemleri ve sulama sorununun sonuçlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de tarımsal üretimin en temel sorunlarından biri olan sulama sorununun çözülmesi hâlinde aşağıdakilerden hangilerinin gerçekleşmesi beklenir?\n\nI. Nadas uygulamasının zorunluluğu büyük ölçüde ortadan kalkar.\nII. Tarımsal üretimin yağış rejimindeki dalgalanmalara bağımlılığı azalır.\nIII. Tarımsal ürün çeşitliliği ve birim alandan elde edilen verim artar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Sulama imkânlarının yaygınlaşmasıyla (örneğin GAP bölgesinde) toprağın bir yıl boş bırakıldığı nadas tarımına duyulan ihtiyaç azalır, üretimin yıllara göre yağış kararsızlığına bağımlılığı düşer, ayrıca pamuk, mısır ve sebze gibi ürünlerle çeşitlilik ve verim artar. Bu nedenle üç öncül de doğrudan sulamanın olumlu sonuçlarıdır.",
+      "ilgili_kavramlar": ["Sulama", "Nadas Tarımı", "İntansif Tarım"]
+    },
+    {
+      "id": "gk-t2-s05",
+      "kazanim": "Türkiye'de sanayi tesislerinin kuruluş yerini etkileyen coğrafi faktörleri ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye'de sanayi kuruluşlarının dağılışı ve kuruluş faktörlerine ilişkin aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Karabük ve Ereğli demir-çelik fabrikaları — Taşkömürü enerji kaynağına yakınlık",
+        "B": "Trabzon ve Rize çay fabrikaları — Çabuk bozulan tarımsal hammaddeye yakınlık",
+        "C": "Konya Seydişehir alüminyum tesisleri — Boksit maden yataklarına yakınlık",
+        "D": "Samsun bakır işleme tesisleri — Bölgede çok zengin bakır madeni çıkarılması",
+        "E": "Çimento fabrikalarının ülke geneline yayılması — Hammadde kolaylığı ve ulaşım maliyeti"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Samsun'da bakır madeni çıkarılmaz; Kastamonu-Küre ve Artvin-Murgul'dan getirilen bakırın Samsun'da işlenmesinin temel nedeni liman ve ulaşım imkânlarının gelişmiş olmasıdır. Karabük ve Ereğli demir-çelik tesislerinin taşkömürüne (enerji), Seydişehir'in ise boksit yataklarına (hammadde) yakın kurulması doğru eşleştirmelerdir.",
+      "ilgili_kavramlar": ["Sanayi Kuruluş Faktörleri", "Metalürji Sanayii", "Enerji ve Ulaşım"]
+    },
+    {
+      "id": "gk-t2-s06",
+      "kazanim": "Türkiye'de nüfus sayımları, nüfus yoğunluğu ve demografik yapıyı yorumlama",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye'nin nüfus özellikleri ve göç hareketleriyle ilgili aşağıdaki yargılardan hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Türkiye'de nüfus artış hızı en düşük seviyeye 1940–1945 döneminde, en yüksek seviyeye 1955–1960 döneminde ulaşmıştır.",
+        "B": "Tarımsal nüfus yoğunluğu, tarım alanlarının dar ve parçalı olduğu dağlık alanlarda geniş ovalara göre daha yüksektir.",
+        "C": "Ülke içindeki sürekli veya mevsimlik iç göçler, Türkiye'nin toplam nüfus miktarını doğrudan artırmaktadır.",
+        "D": "Hızlı nüfus artışı; okul, hastane ve konut gibi demografik yatırım ihtiyacını artırırken tasarrufları azaltır.",
+        "E": "2000 yılındaki son genel nüfus sayımının ardından Adrese Dayalı Nüfus Kayıt Sistemine geçilmiştir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "İç göçler yalnızca ülke sınırları içinde nüfusun bölgeler ve iller arasındaki dağılımını değiştirir; ülkenin toplam nüfus miktarında herhangi bir artışa veya azalışa yol açmaz. Tarımsal nüfus yoğunluğunun dağlık alanlarda yüksek çıkması ve 1940–1945 seferberlik dönemindeki düşük artış hızı ise doğru bilgilerdir.",
+      "ilgili_kavramlar": ["İç Göç", "Tarımsal Nüfus Yoğunluğu", "Nüfus Sayımları"]
+    },
+    {
+      "id": "gk-t2-s07",
+      "kazanim": "Türk dünyası kuruluşları ile uluslararası örgütlerin görev ve merkezlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "3 Ekim 2009'da Nahçıvan Anlaşması ile kurulan, merkezi İstanbul'da bulunan ve Macaristan, Türkmenistan ile Kuzey Kıbrıs Türk Cumhuriyeti'nin gözlemci olarak yer aldığı uluslararası örgüt aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Uluslararası Türk Kültürü Teşkilatı (TÜRKSOY)",
+        "B": "Türk Devletleri Teşkilatı",
+        "C": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı (TİKA)",
+        "D": "Yurtdışı Türkler ve Akraba Topluluklar Başkanlığı (YTB)",
+        "E": "Karadeniz Ekonomik İşbirliği Örgütü (KEİ)"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Türk Devletleri Teşkilatı 3 Ekim 2009'da Nahçıvan Anlaşması ile kurulmuştur; merkezi İstanbul'dur; Türkiye, Azerbaycan, Kazakistan, Kırgızistan ve Özbekistan tam üye, Macaristan, Türkmenistan ve KKTC gözlemcidir. En güçlü çeldirici olan TÜRKSOY ise 1993'te kurulmuş olup merkezi Ankara'dadır ve Türkmenistan orada tam üyedir.",
+      "ilgili_kavramlar": ["Türk Devletleri Teşkilatı", "TÜRKSOY", "Nahçıvan Anlaşması"]
+    },
+    {
+      "id": "gk-t2-s08",
+      "kazanim": "Beşerî coğrafyada göç ve yerleşme bilgisini okul planlaması senaryosunda analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "İki farklı ilde görev yapmış olan bir okul müdürü gözlemlerini şöyle aktarmıştır: 'İlk görev yerim olan Doğu Karadeniz'deki köyde evler yamaçlardaki bahçelerin içine uzak aralıklarla kurulmuştu ve ahşap meskenler yaygındı. İkinci görev yerim olan İç Anadolu'daki köyde ise evler bir su kaynağının çevresinde birbirine bitişik hâlde toplanmıştı ve kerpiç yapı malzemesi öne çıkıyordu.'\n\nOkul müdürünün iki bölgede gözlemlediği bu yerleşme ve mesken farkının temel belirleyicileri aşağıdakilerin hangisinde birlikte verilmiştir?",
+      "siklar": {
+        "A": "İki bölgenin farklı yerel saat dilimlerinde yer alması ve sıcak su kaynaklarının dağılışı",
+        "B": "Sanayi tesislerinin kırsal kesimde yoğunlaşması ve yurt dışına yapılan işçi göçleri",
+        "C": "Su kaynaklarının durumu, yer şekillerinin engebeliliği ve doğal bitki örtüsü",
+        "D": "Bölgelerdeki aritmetik nüfus yoğunluğu ile demiryolu ağının uzunluğu",
+        "E": "Köylerin yalnızca maden ocaklarına ve liman kentlerine olan uzaklığı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Karadeniz'de su kaynaklarının (yağışın) bol ve arazinin engebeli olması dağınık yerleşmeyi, orman örtüsünün zenginliği ise ahşap meskenleri doğurmuştur. İç Anadolu'da suyun kıt ve arazinin düz olması toplu yerleşmeye, yarı kurak iklim ve ağaç kıtlığı ise kerpiç meskenlere yol açmıştır. Sanayi ve demiryolu ise kentsel gelişimi etkiler, kırsal mesken tipini değil.",
+      "ilgili_kavramlar": ["Toplu Yerleşme", "Dağınık Yerleşme", "Kırsal Mesken Tipleri"]
+    },
+    {
+      "id": "gk-t2-s09",
+      "kazanim": "Eğitim tarihi kuramlarını ve UNESCO Dünya Mirası güncel bilgisini yönetici senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "İlçe millî eğitim müdürlüğünde düzenlenen 'Türk Eğitim Düşüncesi' çalıştayında konuşan Müdür Yardımcısı Hasan Bey, 'Eğitim reformuna tıpkı kökleri gökte değil toprakta olan bir ağaç gibi temelden, yani ilköğretimden başlamalıyız; önce kökler sağlamlaşmalı ki dalların en ucuna kadar gelişim sağlansın' demiştir.\n\nHasan Bey'in konuşmasında savunduğu bu eğitim yaklaşımı, Türk eğitim tarihindeki hangi düşünürün görüşüyle birebir örtüşmektedir?",
+      "siklar": {
+        "A": "Emrullah Efendi'nin Tuba Ağacı Nazariyesi",
+        "B": "Yusuf Akçura'nın Üç Tarz-ı Siyaset yaklaşımı",
+        "C": "İsmail Gaspıralı'nın dilde-fikirde birlik ilkesi",
+        "D": "Satı Bey'in Kiraz Ağacı Teorisi",
+        "E": "Osman Hamdi Bey'in güzel sanatlar eğitimi modeli"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Eğitime temelden (ilköğretimden) başlanması gerektiğini savunan ve bunu önce kökleri sonra dalları büyüyen ağaca benzeten yaklaşım Satı Bey'in Kiraz Ağacı Teorisidir. En güçlü çeldirici olan Emrullah Efendi'nin Tuba Ağacı Nazariyesi ise bunun tam tersini, yani ıslahata yukarıdan aşağıya (yükseköğretimden) başlanması gerektiğini savunur.",
+      "ilgili_kavramlar": ["Satı Bey", "Kiraz Ağacı Teorisi", "Emrullah Efendi", "Tuba Ağacı Nazariyesi"]
+    },
+    {
+      "id": "gk-t2-s10",
+      "kazanim": "UNESCO Dünya Mirası ve Türkiye'deki öncü kadınlar bilgisini okul etkinliği senaryosunda kullanma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü, 8 Mart ve Müzeler Haftası ortak etkinliği için öğrencilerden 'Türkiye'nin ilk açık hava müzesini kuran ve aynı zamanda Olimpiyatlara katılan ilk Türk kadın sporcu unvanına sahip bilim insanı' hakkında bir sunum hazırlamalarını istemiştir.\n\nÖğrencilerin sunumda tanıtması gereken öncü isim aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sabiha Gökçen",
+        "B": "Halet Çambel",
+        "C": "Jale İnan",
+        "D": "Safiye Ali",
+        "E": "Afife Jale"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Türkiye'nin ilk açık hava müzesini (Karatepe-Aslantaş) kuran ve 1936 Berlin Olimpiyatları'na katılarak 'Olimpiyatlara katılan ilk Türk kadın sporcu' unvanını alan öncü isim Halet Çambel'dir. En yakın çeldirici olan Jale İnan ilk kadın arkeoloğumuz, Sabiha Gökçen ilk kadın savaş pilotumuz, Safiye Ali ise ilk kadın doktorumuzdur.",
+      "ilgili_kavramlar": ["Halet Çambel", "İlk Türk Kadınları", "Genel Kültür"]
+    }
+  ]
+}

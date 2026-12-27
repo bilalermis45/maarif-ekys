@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-657",
+  "modul_adi": "657 Sayılı Devlet Memurları Kanunu",
+  "test_no": 7,
+  "test_adi": "657 DMK — Atama, Göreve Başlama Süreleri, Yer Değiştirme, Vekâlet ve İkinci Görev (m.62–91)",
+  "sorular": [
+    {
+      "id": "mev-657-t7-s01",
+      "kazanim": "657 sayılı DMK'nin 62. maddesine göre aynı yer ve başka yerdeki görevlere atananların işe başlama sürelerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 62. maddesine göre ilk defa veya yeniden veyahut yer değiştirme suretiyle aynı yerdeki görevlere atananlar ile başka yerdeki görevlere atananlar ne kadar sürede işe başlamak zorundadırlar?",
+      "siklar": {
+        "A": "Aynı yerde tebliği izleyen iş günü; başka yerde 15 gün içinde hareketle yol süresini izleyen iş günü",
+        "B": "Aynı yerde tebliğden itibaren üç iş günü içinde; başka yerde otuz gün içinde hareket ederek izleyen gün",
+        "C": "Aynı yerde tebliğden itibaren beş iş günü içinde; başka yerde on gün içinde hareket ederek izleyen gün",
+        "D": "Aynı yerde tebliğ gününde derhâl; başka yerde yirmi gün içinde hareket ederek yol süresini izleyen gün",
+        "E": "Aynı yerde yedi gün içinde; başka yerde on beş iş günü içinde hareket ederek yol süresini izleyen iş günü"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 62. maddesine göre aynı yerdeki görevlere atananlar atama emirlerinin kendilerine tebliğ gününü izleyen iş günü içinde; başka yerdeki görevlere atananlar ise atama emirlerinin kendilerine tebliğ tarihinden itibaren 15 gün içerisinde o yere hareket ederek belli yol süresini izleyen iş günü içinde işe başlamak zorundadırlar. Süreler iş günü değil 15 takvim günüdür.",
+      "ilgili_kavramlar": [
+        "İşe Başlama Süresi",
+        "Aynı Yer Ataması",
+        "Başka Yer Ataması",
+        "Madde 62"
+      ]
+    },
+    {
+      "id": "mev-657-t7-s02",
+      "kazanim": "657 sayılı DMK'nin 63. maddesine göre belge ile ispatı mümkün zorlayıcı sebeple göreve başlayamama halindeki azami süreyi bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 63. maddesine göre ilk defa veya yeniden atananların belge ile ispatı mümkün zorlayıcı sebepler nedeniyle göreve başlamama hâli hangi süreyi aştığı takdirde atama işlemi atamaya yetkili makamlarca iptal edilir?",
+      "siklar": {
+        "A": "On beş günlük yasal süreyi aştığı takdirde",
+        "B": "Otuz günlük kesin süreyi aştığı takdirde",
+        "C": "Kırk beş günlük mazeret süresini aştığı takdirde",
+        "D": "Üç aylık azami bekleme süresini aştığı takdirde",
+        "E": "İki ayı aştığı takdirde"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 63. maddesine göre belge ile ispatı mümkün zorlayıcı sebepler olmaksızın süresinde işe başlamayanların atamaları iptal edilir ve 1 yıl memur olamazlar. Belge ile ispatı mümkün zorlayıcı sebepler (örneğin ağır hastalık veya kaza) nedeniyle göreve başlamama hâli 2 ayı aştığı takdirde ise atama işlemi atamaya yetkili makamlarca iptal edilir.",
+      "ilgili_kavramlar": [
+        "Zorlayıcı Sebep",
+        "Atamanın İptali",
+        "İki Ay Süresi",
+        "Madde 63"
+      ]
+    },
+    {
+      "id": "mev-657-t7-s03",
+      "kazanim": "657 sayılı DMK'nin 73. maddesindeki karşılıklı yer değiştirme (becayiş) şartlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 73. maddesine göre karşılıklı olarak yer değiştirme (becayiş) suretiyle atanma isteğinde bulunabilecek memurların taşıması gereken temel şart aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Farklı kurumlarda ve aynı hizmet sınıfında görev yapmaları",
+        "B": "Aynı kurumun başka yerlerinde ve aynı sınıfta bulunmaları",
+        "C": "Aynı il sınırları içinde ve farklı hizmet sınıflarında bulunmaları",
+        "D": "Farklı bakanlıklarda ancak aynı derece ve kademede görev yapmaları",
+        "E": "Aynı kurumda en az beş yıl kıdeme sahip ve aynı unvanda olmaları"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 73. maddesine göre aynı kurumun başka başka yerlerde bulunan aynı sınıftaki memurları, karşılıklı olarak yer değiştirme suretiyle atanmalarını isteyebilirler; bu isteğin yerine getirilmesi atamaya yetkili amirce uygun bulunmasına bağlıdır. Farklı kurumlar arasında veya farklı hizmet sınıflarındaki memurlar arasında becayiş yapılamaz.",
+      "ilgili_kavramlar": [
+        "Becayiş",
+        "Karşılıklı Yer Değiştirme",
+        "Aynı Kurum ve Sınıf",
+        "Madde 73"
+      ]
+    },
+    {
+      "id": "mev-657-t7-s04",
+      "kazanim": "657 sayılı DMK'nin 88. maddesindeki ikinci görev yasağının istisnalarını (özellikle okul yöneticiliği) analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 88. maddesine göre esas olarak memurlara ikinci görev verilemez; ancak aşağıdaki görevlerden hangileri istisna kapsamında ikinci görev olarak verilebilir?\n\nI. Eğitim ve Öğretim Hizmetleri Sınıfına dâhil öğretmenlere okul ve enstitü müdürlüğü, başyardımcılığı ve yardımcılığı görevleri\nII. Mesleki bilgisi ile ilgili olarak baştabiplik, baştabip yardımcılığı ve başhemşirelik görevleri\nIII. Özel kanunlarla veya Cumhurbaşkanlığı kararnameleriyle kurulan komisyon ve kurullardaki görevler",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 88. maddesinde ikinci görev yasağının istisnaları açıkça sayılmıştır. Buna göre özel kanunlarla, Cumhurbaşkanlığı kararnameleriyle veya bunların verdiği yetkiye dayanılarak kurulan kurul ve komisyonlardaki görevler (III), tabipler ve hemşireler için baştabiplik, baştabip yardımcılığı ve başhemşirelik görevleri (II) ile öğretmenlere verilen okul ve enstitü müdürlüğü, başyardımcılığı ve yardımcılığı görevleri (I) ikinci görev olarak verilebilir.",
+      "ilgili_kavramlar": [
+        "İkinci Görev",
+        "Okul Müdürlüğü",
+        "Baştabiplik",
+        "Madde 88"
+      ]
+    },
+    {
+      "id": "mev-657-t7-s05",
+      "kazanim": "657 sayılı DMK'nin 86. maddesindeki vekâlet görevi ve vekâlet aylığı kurallarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 86. maddesine göre vekâlet görevine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Memurların kanuni izin, geçici görev, disiplin cezası uygulaması veya görevden uzaklaştırma nedenleriyle işlerinden geçici olarak ayrılmaları hâlinde yerlerine vekil atanabilir.\nII. Vekâlet görevi ancak memurluk şartlarını taşıyanlara verilebilir.\nIII. Aynı kurumdan geçici ayrılmalar nedeniyle atanan vekil memurlara vekâlet görevinin üç aydan fazla devam eden süresi için vekâlet aylığı ödenir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 86. maddesine göre kanuni izin, geçici görev, disiplin cezası veya görevden uzaklaştırma nedenleriyle geçici olarak ayrılan memurların yerine kurum içinden, diğer kurumlardan veya açıktan vekil atanabilir (I). Açıktan veya kurum içinden vekâlet görevi ancak memurluk şartlarını taşıyanlara verilir (II). Aynı kurumdan geçici ayrılmalar dolayısıyla atanan vekil memurlara vekâlet görevinin 3 aydan fazla devam eden süresi için vekâlet aylığı ödenir (III).",
+      "ilgili_kavramlar": [
+        "Vekâlet Görevi",
+        "Vekâlet Aylığı",
+        "Üç Ay Şartı",
+        "Madde 86"
+      ]
+    },
+    {
+      "id": "mev-657-t7-s06",
+      "kazanim": "657 sayılı DMK'nin 86. maddesine göre boş kadrolara açıktan vekil atanabilecek görevleri ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 86. maddesine göre aşağıda sayılan boş kadrolardan hangisine açıktan vekil atanması **mümkün değildir**?",
+      "siklar": {
+        "A": "İlkokul öğretmenliği (yaz tatili dönemi)",
+        "B": "Tabiplik, diş tabipliği ve eczacılık görevleri",
+        "C": "Köy ve beldelerdeki ebelik ve hemşirelik görevleri",
+        "D": "Mühendislik, mimarlık ve veterinerlik görevleri",
+        "E": "Vaizlik, Kur'an kursu öğreticiliği ve imam-hatiplik görevleri"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 86. maddesine göre açıktan vekil atanabilecek boş kadrolar sınırlı olarak sayılmıştır: ilkokul öğretmenliği (yaz tatili hariç), tabiplik, diş tabipliği, eczacılık, köy ve beldelerdeki ebelik ve hemşirelik, mühendis ve mimarlık, veterinerlik, vaizlik, Kur'an kursu öğreticiliği, imam-hatiplik ve müezzin-kayyımlık. Kanunda açıkça 'yaz tatili hariç' denildiği için yaz tatili döneminde ilkokul öğretmenliğine açıktan vekil atanamaz.",
+      "ilgili_kavramlar": [
+        "Açıktan Vekil",
+        "İlkokul Öğretmenliği",
+        "Yaz Tatili İstisnası",
+        "Madde 86"
+      ]
+    },
+    {
+      "id": "mev-657-t7-s07",
+      "kazanim": "657 sayılı DMK'nin 62. maddesinde savaş ve olağanüstü hallerde işe başlama süresini kısaltma yetkisini bilme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 62. maddesine göre savaş ve olağanüstü hâllerde memurların atandıkları görevlere başlama sürelerini kısaltmaya aşağıdakilerden hangisi yetkilidir?",
+      "siklar": {
+        "A": "Türkiye Büyük Millet Meclisi Başkanlık Divanı",
+        "B": "İlgili bakanlığın merkez atama komisyonu",
+        "C": "Millî Savunma Bakanlığı ve İçişleri Bakanlığı",
+        "D": "Görev yerindeki mülki idare amirleri olan valiler",
+        "E": "Cumhurbaşkanı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 62. maddesinin 2. fıkrasına göre savaş ve olağanüstü hâllerde memurların işe başlama süreleri Cumhurbaşkanı Kararı ile kısaltılabilir (2017 uyum düzenlemesiyle 'Bakanlar Kurulu Kararı' ibaresi 'Cumhurbaşkanı Kararı' olarak değiştirilmiştir). Valiler veya ilgili bakanlık atama komisyonları bu kanuni süreyi kısaltma yetkisine sahip değildir.",
+      "ilgili_kavramlar": [
+        "Savaş ve Olağanüstü Hâl",
+        "Cumhurbaşkanı Kararı",
+        "İşe Başlama Süresi",
+        "Madde 62"
+      ]
+    },
+    {
+      "id": "mev-657-t7-s08",
+      "kazanim": "657 sayılı DMK'nin 63. maddesine göre başka yerdeki göreve süresinde başlamayan memura verilebilecek ek süreyi ve sonucunu vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Ankara'dan Erzurum'daki bir Anadolu lisesine yer değiştirme suretiyle atanan bir öğretmen, tebliğ tarihinden itibaren 15 gün içinde hareket ederek belli yol süresi sonunda yeni görevine başlamamıştır.\n\n657 sayılı Devlet Memurları Kanunu'nun 63. maddesine göre idare tarafından bu öğretmene tanınabilecek ek süre ve bu sürenin sonunda da mazeretsiz işe başlamamasının hukuki sonucu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Aylık ödenmek şartıyla on beş gün ek süre verilir; başlamazsa uyarma cezası uygulanır.",
+        "B": "Aylık verilmemek şartıyla beş gün ek süre verilir; başlamazsa ataması iptal edilip bir yıl yasaklanır.",
+        "C": "Aylık verilmemek şartıyla on günlük ek süre verilebilir; başlamazsa memuriyetten çekilmiş sayılır.",
+        "D": "Ek süre verilmesi mümkün değildir; on beşinci günün sonunda doğrudan memurluktan çıkarılır.",
+        "E": "Aylık ödenmemek şartıyla yirmi gün ek süre verilir; başlamazsa üç yıl memurluğa alınmaz."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 63. maddesinin 2. fıkrasına göre başka yerdeki bir göreve atananlardan 62. maddedeki süre içinde hareket ederek belli yol süresi sonunda yeni görevlerine başlamayanlara, eski görevlerinden ayrılış ve yeni görevlerine başlayış tarihleri arasında aylık verilmemek şartı ile 10 günlük bir süre daha verilebilir. Belge ile ispatı mümkün zorlayıcı sebepler olmaksızın bu süre sonunda da işe başlamayanlar memuriyetten çekilmiş (müstafi) sayılırlar.",
+      "ilgili_kavramlar": [
+        "On Günlük Ek Süre",
+        "Aylık Verilmemesi",
+        "Çekilmiş Sayılma",
+        "Madde 63"
+      ]
+    },
+    {
+      "id": "mev-657-t7-s09",
+      "kazanim": "657 sayılı DMK'nin 63. maddesine göre ilk defa atananların mazeretsiz göreve başlamaması halindeki yaptırımı vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "KPSS puanıyla ilk defa Devlet memuru olarak aynı il merkezindeki bir okula atanan Murat Bey, atama emrinin kendisine tebliğ edilmesine rağmen belge ile ispatı mümkün herhangi bir zorlayıcı sebebi olmaksızın tebliği izleyen iş günü içinde işe başlamamıştır.\n\n657 sayılı Devlet Memurları Kanunu'nun 63. maddesine göre Murat Bey hakkında uygulanacak işlem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "On gün ek süre tanınır ve bu sürede de başlamazsa aylıktan kesme cezası verilir.",
+        "B": "Ataması iptal edilir ve bir yıl süreyle Devlet memuru olarak istihdam edilemez.",
+        "C": "Ataması iptal edilir ancak altı ay geçtikten sonra tekrar Devlet memurluğuna atanabilir.",
+        "D": "Ataması iptal edilir ve üç yıl süreyle herhangi bir kamu kurumuna memur olarak alınmaz.",
+        "E": "Sadece mevcut ataması iptal edilir; bir sonraki atama döneminde yeniden başvurmasına engel yoktur."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 63. maddesinin 1. fıkrasına göre bir göreve ilk defa veya yeniden atananlardan belge ile ispatı mümkün zorlayıcı sebepler olmaksızın 62. maddedeki süre içinde işe başlamayanların atanmaları iptal edilir ve bunlar 1 yıl süreyle Devlet memuru olarak istihdam edilemezler. On günlük ek süre ise yalnızca başka yere naklen atanan mevcut memurlar için geçerlidir.",
+      "ilgili_kavramlar": [
+        "İlk Defa Atama",
+        "Atamanın İptali",
+        "Bir Yıl İstihdam Yasağı",
+        "Madde 63"
+      ]
+    },
+    {
+      "id": "mev-657-t7-s10",
+      "kazanim": "657 sayılı DMK'nin 89. maddesindeki ek ders görevi ve 88. maddesindeki ikinci görev ayrımını okul senaryosunda yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçedeki mesleki ve teknik Anadolu lisesinde elektrik-elektronik alanında öğretmen açığı bulunduğu için, ilçedeki başka bir kamu kurumunda Teknik Hizmetler Sınıfında görev yapan bir elektrik mühendisine haftalık belirli saatler için ücret karşılığı ders okutma görevi verilmek istenmektedir.\n\n657 sayılı Devlet Memurları Kanunu'nun 89. maddesine göre bu görevlendirmeye ilişkin hukuki değerlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İkinci görev yasağı kapsamına girdiğinden başka kurumdaki memura kesinlikle ders görevi verilemez.",
+        "B": "Yalnızca Eğitim ve Öğretim Hizmetleri Sınıfındaki memurlara ders görevi verilebilir, mühendislere verilemez.",
+        "C": "Mühendisin ders verebilmesi için öncelikle kendi kurumundan istifa edip öğretmen kadrosuna geçmesi şarttır.",
+        "D": "Öğretmen bulunmaması hâlinde diğer memurlara veya açıktan atanacaklara ücret ile ek ders görevi verilebilir.",
+        "E": "Başka kurumdaki memurlara yalnızca ücretsiz ve gönüllülük esasına dayalı olarak ders okutma görevi verilebilir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 89. maddesine göre her derecedeki eğitim ve öğretim kurumları ile üniversite ve akademi, okul, kurs veya yaygın eğitim yapan kurumlarda ve benzeri kuruluşlarda öğretmen veya öğretim üyesi bulunmaması hâlinde öğretmenlere, öğretim üyelerine veya diğer memurlara veyahut açıktan atanacaklara ücret ile ek ders görevi verilebilir. Dolayısıyla teknik sınıftaki bir memura ücret karşılığı ek ders görevi verilmesi kanuna uygundur.",
+      "ilgili_kavramlar": [
+        "Ders Görevi",
+        "Ek Ders Ücreti",
+        "Diğer Memurlara Ders Görevi",
+        "Madde 89"
+      ]
+    }
+  ]
+}

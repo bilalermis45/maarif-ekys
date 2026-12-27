@@ -1,0 +1,265 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-cografya",
+  "modul_adi": "Türkiye Coğrafyası",
+  "test_no": 7,
+  "test_adi": "Konu Testi 15 (Seri 2) — İklim, Nüfus, Tarım, Sanayi ve Ulaşım Coğrafyası",
+  "sorular": [
+    {
+      "id": "gk-t7-s01",
+      "kazanim": "Türkiye'de etkili olan yerel rüzgârların iklim üzerindeki etkisini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir dağ yamacını aşarak alçalan, sürtünmenin etkisiyle her 100 metrede yaklaşık 1 °C ısınan ve Doğu Karadeniz kıyılarında kış sıcaklıklarını artıran yerel rüzgâr aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Föhn",
+        "B": "Poyraz",
+        "C": "Karayel",
+        "D": "Yıldız",
+        "E": "Kıble"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Föhn (Fön) rüzgârı, dağ yamacından aşağı inerken alçalmanın etkisiyle her 100 metrede yaklaşık 1 °C ısınarak ulaştığı yerde sıcaklığı artırır ve kar erimelerine yol açar. Poyraz, Karayel ve Yıldız kuzeyden esen soğuk sektörlü rüzgârlardır.",
+      "ilgili_kavramlar": ["Föhn Rüzgârı", "Yerel Rüzgârlar", "Türkiye İklimi"]
+    },
+    {
+      "id": "gk-t7-s02",
+      "kazanim": "Türkiye'deki bitki çeşitliliği ve endemik tür kavramını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Yeryüzünde yalnızca belirli bir coğrafi bölgede doğal olarak yetişen ve Türkiye'de Muğla-Köyceğiz çevresindeki Sığla (Günlük) ağacıyla örneklendirilen bitki türüne ne ad verilir?",
+      "siklar": {
+        "A": "Relikt",
+        "B": "Endemik",
+        "C": "Kozmopolit",
+        "D": "Hidrofit",
+        "E": "Garig"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Dünya üzerinde sadece sınırlı bir bölgede yetişen bitki türlerine endemik bitki denir; Sığla ağacı, Kasnak meşesi ve Kazdağı göknarı Türkiye'nin önemli endemik türlerindendir. Relikt ise geçmiş jeolojik devirlerden kalma iklim koşullarına uyum sağlamış kalıntı bitkilere verilen addır.",
+      "ilgili_kavramlar": ["Endemik Bitki", "Sığla Ağacı", "Türkiye Bitki Örtüsü"]
+    },
+    {
+      "id": "gk-t7-s03",
+      "kazanim": "Nüfus yoğunluğu türlerini ve hesaplama ölçütlerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir ülkedeki veya bölgedeki toplam nüfusun o alandaki tarım alanlarının yüz ölçümüne bölünmesiyle elde edilen nüfus yoğunluğu türü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Aritmetik nüfus yoğunluğu oranı",
+        "B": "Tarımsal nüfus yoğunluğu",
+        "C": "Fizyolojik nüfus yoğunluğu",
+        "D": "Kentsel nüfus yoğunluğu",
+        "E": "Bölgesel nüfus yoğunluğu"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Fizyolojik nüfus yoğunluğu, toplam nüfusun tarım alanlarına bölünmesiyle bulunur ve birim tarım alanından beslenen insan sayısını gösterir. Tarımsal nüfus yoğunluğu ise toplam nüfus yerine yalnızca tarımla uğraşan nüfusun tarım alanlarına bölünmesiyle hesaplanır.",
+      "ilgili_kavramlar": ["Fizyolojik Nüfus Yoğunluğu", "Beşerî Coğrafya", "Nüfus"]
+    },
+    {
+      "id": "gk-t7-s04",
+      "kazanim": "Akdeniz ikliminin doğal bitki örtüsü özelliklerini kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Akdeniz ikliminin etkisi altında Kızılçam ormanlarının tahrip edilmesiyle ortaya çıkan; defne, zakkum, mersin, zeytin ve kocayemiş gibi bodur ağaççıklardan oluşan bitki örtüsü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Psödomaki",
+        "B": "Bozkır",
+        "C": "Çayır",
+        "D": "Maki",
+        "E": "Tundra"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kızılçam ormanlarının tahrip edildiği Akdeniz iklimi sahalarında ortaya çıkan bodur ve her mevsim yeşil çalı topluluğuna maki adı verilir. Psödomaki ise Karadeniz kıyılarında nemli ormanların tahribiyle oluşan yalancı maki topluluğudur.",
+      "ilgili_kavramlar": ["Maki", "Akdeniz İklimi", "Bitki Örtüsü"]
+    },
+    {
+      "id": "gk-t7-s05",
+      "kazanim": "Türkiye'yi etkileyen basınç merkezlerinin mevsimlik etkilerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'yi yıl boyunca veya mevsimlik olarak etkileyen basınç merkezleriyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Sibirya Yüksek Basıncı kış mevsiminde kuzeydoğudan sokularak çok soğuk ve ayazlı havalara yol açar.\nII. Basra Alçak Basıncı yaz mevsiminde güneydoğudan etkili olarak sıcaklıkların yükselmesine neden olur.\nIII. İzlanda Alçak Basıncı yalnızca yaz aylarında etkisini gösterir ve kışın tamamen ortadan kalkar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Sibirya Yüksek Basıncı kışın sert soğuklara, Basra Alçak Basıncı ise yazın özellikle Güneydoğu Anadolu'da aşırı sıcak ve kurak havalara neden olur. III. öncül yanlıştır; çünkü İzlanda Dinamik Alçak Basıncı kışın etkili olduğunda Türkiye'ye yağışlı ve ılıman hava getirir.",
+      "ilgili_kavramlar": ["Sibirya Yüksek Basıncı", "Basra Alçak Basıncı", "İzlanda Alçak Basıncı"]
+    },
+    {
+      "id": "gk-t7-s06",
+      "kazanim": "Türkiye'de uygulanan nüfus politikalarının tarihsel değişimini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Cumhuriyeti'nde 1923-1965 döneminde nüfus artış hızını yükseltmeye yönelik (pronatalist) politikaların uygulanmasında aşağıdaki gerekçelerden hangileri etkili olmuştur?\n\nI. Savaşlardan çıkan ülkede askerî ve ekonomik iş gücü ihtiyacının artması\nII. Ölüm oranlarının yüksek olması nedeniyle nüfusun genç tutulmak istenmesi\nIII. Kentsel konut fazlalığının ortaya çıkması ve kırdan kente göçün durması",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Cumhuriyetin ilk dönemlerinde savaşlar nedeniyle azalan iş gücünü ve savunma kapasitesini artırmak, ayrıca yüksek ölüm oranlarını dengelemek amacıyla nüfusu artırıcı politikalar izlenmiştir. III. öncül yanlıştır; çünkü o dönemde kentsel konut fazlalığı değil, aksine kırsal nüfus ağırlıklı bir yapı söz konusuydu.",
+      "ilgili_kavramlar": ["Nüfus Politikaları", "Pronatalist Politika", "Türkiye Nüfusu"]
+    },
+    {
+      "id": "gk-t7-s07",
+      "kazanim": "Türkiye'de tarım ürünlerinin iklim koşullarıyla ilişkisini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de bazı tarım ürünlerinin doğal yetişme alanlarının sınırlı olmasında iklim ve toprak özellikleri belirleyicidir. Buna göre aşağıdaki eşleştirmelerden hangileri doğrudur?\n\nI. Çay: Yıl boyu düzenli yağış ve yıkanmış asitli toprak ister.\nII. Zeytin: Kış ılıklığı isteyen Akdeniz iklimi ürünüdür.\nIII. Fındık: Yaz kuraklığının en şiddetli olduğu karasal step alanlarında yetişir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Çay her mevsim yağışlı ve asitli toprakları (Doğu Karadeniz), zeytin ise kış ılıklığının hâkim olduğu Akdeniz iklimini tercih eder. III. öncül yanlıştır; çünkü fındık yüksek nem ve bol yağış isteyen bir Karadeniz iklimi ürünüdür.",
+      "ilgili_kavramlar": ["Çay", "Zeytin", "Fındık"]
+    },
+    {
+      "id": "gk-t7-s08",
+      "kazanim": "Türkiye'de sanayi kuruluşlarının yer seçimi ölçütlerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Sanayi tesislerinin kuruluş yeri belirlenirken çabuk bozulabilen ham maddelere yakınlık önemli bir etkendir. Buna göre aşağıdaki sanayi kollarından hangisinin kuruluşunda ham maddeye yakınlık **beklenmez**?",
+      "siklar": {
+        "A": "Rize'deki çay işleme fabrikaları",
+        "B": "Konya ve Eskişehir'deki şeker fabrikaları",
+        "C": "İskenderun'daki demir-çelik fabrikası",
+        "D": "Balıkesir ve Bursa'daki konserve tesisleri",
+        "E": "Edremit ve Ayvalık'taki zeytinyağı fabrikaları"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "İskenderun Demir-Çelik Fabrikası'nın kuruluşunda ham maddeye yakınlık değil, deniz ulaşımı (liman) ve enerjiye erişim kolaylığı belirleyici olmuştur. Çay, şeker pancarı, sebze-meyve konservesi ve zeytinyağı ise çabuk bozulabilen veya taşınması pahalı ürünler olduğundan fabrikaları ham maddeye yakın kurulur.",
+      "ilgili_kavramlar": ["Sanayi Kuruluş Faktörleri", "Ham Maddeye Yakınlık", "İskenderun Demir-Çelik"]
+    },
+    {
+      "id": "gk-t7-s09",
+      "kazanim": "Türkiye'nin maden kaynakları ve çıkarım alanlarını eşleştirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de çıkarılan madenler ve öne çıkan çıkarım merkezleriyle ilgili aşağıdaki eşleştirmelerden hangileri doğrudur?\n\nI. Krom: Elazığ-Guleman ve Muğla-Fethiye\nII. Bakır: Kastamonu-Küre ve Artvin-Murgul\nIII. Boksit: Konya-Seydişehir",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Elazığ-Guleman ve Muğla-Fethiye kromun, Kastamonu-Küre ve Artvin-Murgul bakırın, Konya-Seydişehir ise alüminyumun ham maddesi olan boksitin Türkiye'deki başlıca çıkarım ve işleme merkezleridir. Bu nedenle üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["Krom", "Bakır", "Boksit"]
+    },
+    {
+      "id": "gk-t7-s10",
+      "kazanim": "Türkiye limanlarının hinterlant ve demiryolu bağlantısı özelliklerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Bir limanın art bölgesiyle (hinterlant) olan ulaşım bağlantısı geliştikçe ticaret hacmi büyür. Buna göre aşağıdaki limanların hangileri demiryolu bağlantısına sahip olup geniş bir hinterlanda sahiptir?\n\nI. İzmir Limanı\nII. Mersin Limanı\nIII. Sinop Limanı",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "İzmir ve Mersin limanları iç kesimlerle karayolu ve demiryolu bağlantısına sahip olduğundan geniş hinterlantlı ve yüksek ticaret hacimli limanlardır. Sinop Limanı ise Türkiye'nin tek doğal limanı olmasına rağmen arkasındaki dağlık alanlar ve demiryolu bağlantısının olmaması nedeniyle dar bir hinterlanda sahiptir.",
+      "ilgili_kavramlar": ["Hinterlant", "İzmir Limanı", "Sinop Limanı"]
+    },
+    {
+      "id": "gk-t7-s11",
+      "kazanim": "Mikroklima alanlarını ve oluşum nedenlerini senaryoda açıklama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir coğrafya öğretmeni, öğrencilerine Türkiye'de çevresindeki genel iklim koşullarından farklı olarak dar bir alanda görülen özel iklimlere (mikroklima) örnek vermiştir: 'Iğdır Ovası Doğu Anadolu'da yer almasına rağmen çevresindeki dağların oluşturduğu çukur konum sayesinde burada pamuk tarımı yapılabilmektedir.'\n\nAşağıdakilerden hangisi Türkiye'de bu duruma benzer başka bir mikroklima örneğidir?",
+      "siklar": {
+        "A": "Rize çevresinde turunçgil tarımının yapılabilmesi",
+        "B": "Konya Ovası'nda buğday ve arpa yetiştirilmesi",
+        "C": "Erzurum-Kars'ta büyükbaş mera hayvancılığı",
+        "D": "Adana-Çukurova'da yılda birden fazla ürün alınması",
+        "E": "Şanlıurfa'da yaz aylarında kuraklığın artması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Rize ve çevresinde Föhn rüzgârlarının kış sıcaklıklarını artırmasıyla Akdeniz iklimi ürünü olan turunçgilin yetişebilmesi tipik bir mikroklima örneğidir. Çukurova'da yılda birden fazla ürün alınması ise mikroklima değil, bölgenin hâkim Akdeniz iklimi koşullarının sonucudur.",
+      "ilgili_kavramlar": ["Mikroklima", "Iğdır Ovası", "Rize"]
+    },
+    {
+      "id": "gk-t7-s12",
+      "kazanim": "Karstik aşınım ve birikim şekillerini senaryoda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulun doğa gezisi kulübü, Denizli'deki Pamukkale'yi ve Mersin'deki Cennet-Cehennem çöküntü alanlarını ziyaret etmiştir. Gezi sonrası hazırlanan raporda bu iki doğa harikasının yeraltı sularının kalker (kireçtaşı) üzerinde oluşturduğu farklı karstik şekiller olduğu vurgulanmıştır.\n\nRaporda yer alan Pamukkale ve Cennet-Cehennem oluşumları aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+      "siklar": {
+        "A": "Obruk – Traverten",
+        "B": "Traverten – Obruk",
+        "C": "Polye – Mağara",
+        "D": "Dolin – Uvala",
+        "E": "Lapya – Polye"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Pamukkale, kireçli sıcak suların yüzeye çıkıp çökelmesiyle oluşan bir karstik birikim şekli olan traverten; Mersin'deki Cennet-Cehennem ise yeraltı mağara tavanlarının çökmesiyle oluşan bir karstik aşınım şekli olan obruktur. A seçeneği sırayı ters verdiği için yanlıştır.",
+      "ilgili_kavramlar": ["Traverten", "Obruk", "Karstik Şekiller"]
+    },
+    {
+      "id": "gk-t7-s13",
+      "kazanim": "Türkiye'de kuzey-güney yönlü ulaşımı sağlayan geçitleri senaryoda eşleştirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir nakliye firması yöneticisi, İç Anadolu'daki üretim merkezinden Akdeniz kıyısındaki Mersin ve İskenderun limanlarına kara yoluyla ürün gönderecektir. Sürücülerine Toros Dağları'nı aşarken kullanacakları doğal geçit güzergâhını belirlemiştir.\n\nYöneticinin bu güzergâhta yararlanacağı geçitler aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Zigana ve Kop geçitleri",
+        "B": "Bolu ve Ilgaz tünelleri",
+        "C": "Gülek ve Sertavul geçitleri",
+        "D": "Ovit ve Nefise Akçelik tünelleri",
+        "E": "Ecevit ve Cankurtaran geçitleri"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Gülek Boğazı (Adana-Pozantı) ve Sertavul Geçidi (Karaman-Silifke), İç Anadolu'yu Akdeniz kıyılarına ve Mersin-İskenderun limanlarına bağlayan başlıca Toros geçitleridir. Zigana ve Kop geçitleri ise Doğu Karadeniz'i Doğu Anadolu'ya bağlar.",
+      "ilgili_kavramlar": ["Gülek Boğazı", "Sertavul Geçidi", "Toros Dağları"]
+    },
+    {
+      "id": "gk-t7-s14",
+      "kazanim": "Türkiye'nin enerji koridoru ve uluslararası boru hatlarını değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Enerji politikaları konulu bir seminerde konuşmacı şu bilgiyi paylaşmıştır: 'Azerbaycan'ın Hazar Denizi'ndeki Şah Deniz doğalgazını Türkiye üzerinden Avrupa'ya taşıyan bu dev proje, Türkiye'nin bölgesel enerji koridoru olma rolünü pekiştirmiştir.'\n\nKonuşmacının sözünü ettiği doğalgaz boru hattı projesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Bakü-Tiflis-Ceyhan Petrol Hattı (BTC)",
+        "B": "Kerkük-Yumurtalık Hattı",
+        "C": "Mavi Akım Projesi",
+        "D": "Trans Anadolu Doğalgaz Hattı (TANAP)",
+        "E": "TürkAkım Doğalgaz Hattı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Trans Anadolu Doğalgaz Boru Hattı (TANAP), Azerbaycan'ın Hazar Denizi'ndeki doğalgazını Türkiye üzerinden Avrupa'ya ulaştıran stratejik projedir. Bakü-Tiflis-Ceyhan (BTC) doğalgaz değil ham petrol taşıyan bir boru hattıdır.",
+      "ilgili_kavramlar": ["TANAP", "Enerji Koridoru", "Boru Hatları"]
+    },
+    {
+      "id": "gk-t7-s15",
+      "kazanim": "Bölgesel kalkınma projelerinin amaçlarını senaryoda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir kamu yönetimi uzmanı, bölgesel gelişmişlik farklarını azaltmak amacıyla hazırlanan kalkınma projelerini tanıtırken 'Fırat ve Dicle nehirleri üzerinde kurulan barajlarla sulama imkânlarının artırıldığı, tarımsal verimin yükseldiği ve Türkiye'nin ilk ve en kapsamlı bölgesel kalkınma projesi' olarak tanımladığı projeden söz etmiştir.\n\nUzmanın tanıttığı bölgesel kalkınma projesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Doğu Karadeniz Kalkınma Projesi (DOKAP)",
+        "B": "Konya Ovası Projesi (KOP)",
+        "C": "Zonguldak-Bartın-Karabük (ZBK)",
+        "D": "Doğu Anadolu Projesi (DAP)",
+        "E": "Güneydoğu Anadolu Projesi (GAP)"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Güneydoğu Anadolu Projesi (GAP), Fırat ve Dicle nehirleri üzerinde kurulan baraj ve hidroelektrik santrallerle sulama ve enerji üretimini artırmayı hedefleyen Türkiye'nin ilk ve en kapsamlı bölgesel kalkınma projesidir. DOKAP ve KOP ise sırasıyla Doğu Karadeniz'in turizm/ulaşım ve Konya Ovası'nın su sorunlarına odaklanan projelerdir.",
+      "ilgili_kavramlar": ["GAP", "Bölgesel Kalkınma Projeleri", "Fırat ve Dicle"]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-6",
+  "modul_adi": "Ölçme ve Değerlendirme",
+  "test_no": 9,
+  "test_adi": "Aşamalı Ölçme, Ön Değerlendirme-Farklılaştırma Bağı ve Öğretmen Yansıtmaları",
+  "sorular": [
+    {
+      "id": "m6-t9-s01",
+      "kazanim": "Geliştirilecek ölçme araçlarının süreç bileşenlerine göre aşamalı yapısını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre öğretmenlerin geliştireceği ölçme araçları, öğretim programlarında tanımlanan öğrenme çıktıları açısından nasıl bir yapıda olmalıdır?",
+      "siklar": {
+        "A": "Öğrenme çıktılarının süreç bileşenlerini yoklayacak şekilde aşamalı olmalıdır.",
+        "B": "Süreç bileşenlerini atlayarak yalnızca ünite sonundaki nihai bilgi sonucunu tek soruyla yoklamalıdır.",
+        "C": "Her ders ve her beceri yapısı için ölçülmek istenen yapıdan bağımsız tek bir sabit kalıpta olmalıdır.",
+        "D": "Yalnızca öğrencilerin alt düzey hatırlama becerilerini ölçecek basit maddelerden oluşmalıdır.",
+        "E": "Öğrenme çıktılarından bağımsız olarak sınıfın genel sosyal etkinlik düzeyini sıralayacak biçimde hazırlanmalıdır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de öğretmenlerin geliştirmek istedikleri bilgi ve becerilere odaklanmaları, ölçme-değerlendirme sürecinin ölçülmek istenen yapıya bağlı olarak belirlenmesi ve geliştirilecek ölçme araçlarının öğrenme çıktılarının süreç bileşenlerini yoklayacak şekilde aşamalı olması gerektiği açıkça ifade edilir. Ölçülecek yapıdan bağımsız sabit kalıp kullanmak bu ilkeye aykırıdır.",
+      "ilgili_kavramlar": ["Süreç Bileşenleri", "Aşamalı Ölçme Araçları", "Ölçülmek İstenen Yapı"]
+    },
+    {
+      "id": "m6-t9-s02",
+      "kazanim": "Ön değerlendirme sürecinin temel amaçlarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nin 1.4.8.2 bölümünde açıkça sıralanan ön değerlendirmenin amaçları arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Öğrencilerin mevcut bilgi ve beceri düzeylerini belirlemek",
+        "B": "Öğrencilerin öğrenme çıktılarından beklentilerini anlamak",
+        "C": "Ünite başında dönem sonu karne notlarını kesinleştirmek",
+        "D": "Öğretim programının içeriğini öğrenci ihtiyaçlarına göre özelleştirmek",
+        "E": "Temel kabullere öğrencilerin sahip olup olmadığını ve ilgi-ihtiyaçlarını değerlendirmek"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de ön değerlendirmenin amaçları; öğrencilerin mevcut bilgi ve beceri düzeylerini belirlemek, öğrenme çıktılarından beklentilerini anlamak ve öğretim programının içeriğini özelleştirmek olarak sıralanır ve temel kabullerin yoklandığı vurgulanır. Ön değerlendirme not verip karne oluşturmak için değil, tanı ve planlama amacıyla yapılır.",
+      "ilgili_kavramlar": ["Ön Değerlendirme", "Temel Kabuller", "İçeriği Özelleştirme", "Beklentileri Anlama"]
+    },
+    {
+      "id": "m6-t9-s03",
+      "kazanim": "Farklılaştırılmış öğrenme yaşantılarında ölçme ve değerlendirmenin temel işleyiş biçimini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre zenginleştirme ve destekleme uygulamalarını içeren farklılaştırılmış öğrenme yaşantılarında ölçme ve değerlendirme uygulamaları nasıl bir süreç olarak işler?",
+      "siklar": {
+        "A": "Sadece dönem sonunda yapılan tek seferlik eleme ve sıralama süreci olarak",
+        "B": "Sürekli ve tanıya dayalı bir süreç olarak",
+        "C": "Yalnızca zenginleştirme grubuna uygulanıp destekleme grubunun dışarıda bırakıldığı bir süreç olarak",
+        "D": "Öğrenme hızlarını ve stillerini dikkate almayan sabit ve standart bir test süreci olarak",
+        "E": "Öğretim başlamadan önce biten ve ders sırasında tekrarlanmayan statik bir işlem olarak"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in farklılaştırma bölümünde zenginleştirme ve destekleme uygulamalarında öğrencilerin bireysel farklılıkları (öğrenme hızları, öğrenme stilleri, yetenekleri vb.), ilgi ve ihtiyaçlarının dikkate alındığı ve farklılaştırılmış öğrenme yaşantılarında ölçme ve değerlendirme uygulamalarının sürekli ve tanıya dayalı bir süreç olarak işlediği açıkça belirtilir.",
+      "ilgili_kavramlar": ["Farklılaştırma", "Sürekli ve Tanıya Dayalı Ölçme", "Zenginleştirme", "Destekleme"]
+    },
+    {
+      "id": "m6-t9-s04",
+      "kazanim": "Ön değerlendirme sürecinin uygulama basamaklarını ve kapsamını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre ön değerlendirme sürecinin yürütülmesiyle ilgili olarak;\nI. Ön değerlendirme sürecinin ilgili ünitenin, temanın veya öğrenme alanının geneline yönelik kurgulanması esastır; ancak konu alanının gerektirdiği ölçülerde bir veya birden fazla öğrenme çıktısına yönelik de kurgulanabilir.\nII. Sürece öğrenme ortamının bütüncül öğretim programını fiziksel olarak uygulamaya imkân verecek şekilde düzenlenmesiyle başlanmalıdır.\nIII. Derse hazırlık aşamasında öğrencilerin materyallere erişimi, bunları kullanma becerileri ve işlenecek konular hakkındaki ön bilgileri değerlendirilir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'in 1.4.8.2 Ön Değerlendirme Süreci bölümünde; ünite/tema/öğrenme alanının geneline yönelik kurgulamanın esas olduğu ancak gerektiğinde bir veya birden fazla öğrenme çıktısına yönelik kurgulanabileceği, sürece ortamın fiziksel düzenlemesiyle başlanması ve derse hazırlıkta materyal erişimi, kullanım becerisi ile ön bilgilerin değerlendirilmesi gerektiği açıkça yer alır. Üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["Ön Değerlendirme Aşamaları", "Fiziksel Düzenleme", "Derse Hazırlık", "Ön Bilgi"]
+    },
+    {
+      "id": "m6-t9-s05",
+      "kazanim": "Öğretmen yansıtmalarının temel amacını ve veri kaynaklarını ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nin 1.4.13 Öğretmen Yansıtmaları bölümüne göre yansıtma sürecinde kullanılabilecek veri kaynakları arasında aşağıdakilerden hangisi doğrudan sayılan araçlardan biri **değildir**?",
+      "siklar": {
+        "A": "Görüşme formları, öz değerlendirme formları ve anekdot kayıtları",
+        "B": "Günlükler, münazara ve mikro öğretim değerlendirmeleri",
+        "C": "Okul kantini denetim ve bina bakım-onarım raporları",
+        "D": "Gelişim dosyaları ve ders raporları",
+        "E": "Zümre ve şube öğretmenler kurulu raporları ile öğretmenler kurulu raporları"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'in 1.4.13 bölümünde öğretmen yansıtmaları için görüşme formları, öz değerlendirme formları, anekdot kayıtları, günlükler, münazara, zümre ve şube öğretmenler kurulu raporları, öğretmenler kurulu raporları, gelişim dosyaları, mikro öğretim değerlendirmeleri ve ders raporlarının veri kaynağı olarak kullanılabileceği sayılmıştır. Kantin denetim ve bakım tutanakları öğretim yansıtması veri kaynağı değildir.",
+      "ilgili_kavramlar": ["Öğretmen Yansıtmaları", "Anekdot Kayıtları", "Mikro Öğretim Değerlendirmeleri", "Zümre Raporları"]
+    },
+    {
+      "id": "m6-t9-s06",
+      "kazanim": "Öğretmen yansıtmalarının kapsamını ve paydaş geri bildirimleriyle ilişkisini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM Ortak Metni'ne göre Öğretmen Yansıtmaları ile ilgili olarak;\nI. Temel amacı öğretmen ve öğretimin gelişimini desteklemektir.\nII. Yansıtma yoluyla öğretmenlerin hem kendilerinin hem de öğretim programlarının güçlü ve iyileştirilmesi gereken yönlerini değerlendirmeleri beklenir.\nIII. Öğretmenler yansıtma yaparken okul yöneticileri, öğretmenler, veliler ve akademisyenler gibi paydaşlardan aldıkları geri bildirimleri de kullanabilirler.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de öğretmen yansıtmalarının temel amacının öğretmen ve öğretimin gelişimini desteklemek olduğu; öğretmenlerin hem kendilerinin hem de öğretim programlarının güçlü ve iyileştirilmesi gereken yönlerini değerlendirmelerinin beklendiği ve okul yöneticileri, öğretmenler, veliler, akademisyenler gibi paydaşların geri bildirimlerini de kullanabilecekleri açıkça belirtilir.",
+      "ilgili_kavramlar": ["Öğretmen Yansıtmaları", "Öğretimin Gelişimi", "Paydaş Geri Bildirimleri", "Program Değerlendirme"]
+    },
+    {
+      "id": "m6-t9-s07",
+      "kazanim": "Ön değerlendirme sürecindeki hazırlık boyutlarının doğru sırasını kavrama",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre ön değerlendirme sürecinde öğrenme ortamının fiziksel olarak düzenlenmesinin ardından öğrencileri derse hazırlarken izlenen boyutlar sırasıyla aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Duygusal ve motivasyonel hazırlık -> Zihinsel hazırlık -> Derse hazırlık (materyal ve ön bilgi) -> Kendi hedefleriyle öğrenme çıktılarını karşılaştırma",
+        "B": "Ünite sonu yazılı sınavı -> Norm referanslı raporlama -> Fiziksel sınıf düzeni -> Zümre öğretmenler kurulu onayı -> Kendi hedeflerini yazma",
+        "C": "Kendi hedefleriyle öğrenme çıktılarını karşılaştırma -> Fiziksel düzenleme -> Yalnızca materyal dağıtımı -> Duygusal hazırlığın son aşamaya bırakılması",
+        "D": "Zihinsel hazırlık -> Derse hazırlık materyallerinin elenmesi -> Duygusal hazırlığın tamamen dışlanması -> Yalnızca temel kabul sınavı",
+        "E": "Ön bilgi testi -> Performans görevinin puanlanması -> Zihinsel hazırlık -> Fiziksel ortamın ünite sonunda yeniden düzenlenmesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'in 1.4.8.2 bölümünde ön değerlendirme akışı; öğrenme ortamının fiziksel düzenlenmesi, sosyal-duygusal öğrenme becerileriyle duygusal ve motivasyonel hazırlık, zihinsel hazırlık, derse hazırlık (materyallere erişim-kullanım becerisi ve ön bilgilerin değerlendirilmesi) ve son aşamada kendi hedefleriyle öğrenme çıktılarını karşılaştırma şeklinde tanımlanmıştır.",
+      "ilgili_kavramlar": ["Ön Değerlendirme Akışı", "Duygusal-Motivasyonel Hazırlık", "Zihinsel Hazırlık", "Derse Hazırlık"]
+    },
+    {
+      "id": "m6-t9-s08",
+      "kazanim": "Süreç bileşenlerine göre aşamalı ölçme aracı tasarlamayı sınıf senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Türk dili ve edebiyatı öğretmeni Tarık Bey, 'eleştirel okuma' öğrenme çıktısını değerlendirirken öğrencilerin önce metindeki temel iddiaları belirleyebilmesini, ardından kanıtları inceleyebilmesini ve son basamakta tutarlı bir değerlendirme yargısına ulaşabilmesini yoklayan kademeli bir ölçme aracı hazırlamıştır. Tarık Bey'in bu tasarımı TYMM'nin hangi ölçme-değerlendirme ilkesini doğrudan örneklendirir?",
+      "siklar": {
+        "A": "Ölçme araçlarının yalnızca dönem sonundaki en üst düzey beceriyi tek soruyla ölçmesi gerektiğini",
+        "B": "Norm referanslı raporlama için tüm öğrencilerin aynı sürede yalnızca çoktan seçmeli madde yanıtlamasını",
+        "C": "Ön değerlendirme sonuçlarının farklılaştırma sürecinde hiçbir biçimde kullanılmamasını",
+        "D": "Ölçmenin yapıya göre belirlenmesini ve süreç bileşenlerini aşamalı yoklamasını",
+        "E": "Değerlendirme ölçütlerinin öğretim tamamlandıktan sonra zümre kararıyla gizli olarak güncellenmesini"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de bilgi ve becerilerin ölçme-değerlendirme sürecinin ölçülmek istenen yapıya bağlı olarak belirlenmesi ve geliştirilecek ölçme araçlarının öğretim programlarında tanımlanan öğrenme çıktılarının süreç bileşenlerini yoklayacak şekilde aşamalı olması gerektiği vurgulanır. Tek soruyla yalnızca sonuca bakmak süreç bileşenlerindeki zorlanma noktasını gizler.",
+      "ilgili_kavramlar": ["Aşamalı Ölçme", "Süreç Bileşenleri", "Ölçülmek İstenen Yapı"]
+    },
+    {
+      "id": "m6-t9-s09",
+      "kazanim": "Ön değerlendirme sonuçlarını farklılaştırma (zenginleştirme ve destekleme) ile bütünleştirmeyi senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Fen bilimleri öğretmeni Gökhan Bey, yeni üniteye başlamadan önce temel kabulleri ve öğrencilerin ilgi-ihtiyaçlarını belirlemek amacıyla kapsamlı bir ön değerlendirme uygulamıştır. Sonuçlar, beş öğrencinin temel kabullerde eksiği olduğunu, dört öğrencinin ise konuya ilişkin ileri düzey ön bilgiye ve deney tasarlama ilgisine sahip olduğunu göstermiştir. TYMM Ortak Metni'ne göre Gökhan Bey'in bu verileri kullanma biçimi aşağıdakilerden hangisi olmalıdır?",
+      "siklar": {
+        "A": "Ön değerlendirme sonuçlarını ünite başarı puanı olarak e-okul sistemine işleyip tüm sınıfta aynı tek tip dersi işlemek",
+        "B": "Eksikliği olanlara destekleme, ileri düzeydekilere zenginleştirme planlayarak tanıya dayalı sürekli ölçme yürütmek",
+        "C": "İleri düzeydeki dört öğrenciyi ders içi etkinliklerden muaf tutup yalnızca ünite sonu sınavına çağırmak",
+        "D": "Eksikliği olan beş öğrencinin durumunu görmezden gelip sınıf ortalamasını esas alarak üniteyi hızla tamamlamak",
+        "E": "Ön değerlendirmeyi sadece materyal listesini kontrol etmekle sınırlı tutarak farklılaştırma kararlarını dönem sonuna bırakmak"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de ön değerlendirme sonuçlarının eğitim içeriğinin farklılaştırılması ve öğrenci ihtiyaçlarına uygun hâle getirilmesi açısından önemli olduğu; farklılaştırma kapsamında zenginleştirme ve destekleme planlamalarının yapıldığı ve bu yaşantılarda ölçme-değerlendirmenin sürekli ve tanıya dayalı bir süreç olarak işlediği belirtilir. Ön değerlendirmeyi notlandırmak veya farklılıkları görmezden gelmek bu yaklaşımla çelişir.",
+      "ilgili_kavramlar": ["Ön Değerlendirme", "Farklılaştırma", "Destekleme", "Zenginleştirme", "Tanıya Dayalı Ölçme"]
+    },
+    {
+      "id": "m6-t9-s10",
+      "kazanim": "Okul yöneticisi liderliğinde zümre paylaşımı ve öğretmen yansıtmalarıyla ölçme kalitesini geliştirmeyi analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü, her ünite sonunda zümre öğretmenlerinin bir araya gelerek kullandıkları öğrenme kanıtlarını paylaşmalarını, ders raporları ve mikro öğretim değerlendirmeleri üzerinden karşılıklı geri bildirim vermelerini ve veli-akademisyen görüşlerinden de yararlanarak hem kendi uygulamalarının hem de program işleyişinin iyileştirilmesi gereken yönlerini belirlemelerini sağlamıştır. Bu uygulama TYMM Ortak Metni'ndeki hangi iki mekanizmayı en etkili biçimde bütünleştirmektedir?",
+      "siklar": {
+        "A": "Yalnızca norm referanslı ülke sıralaması ile merkezi sınav yerleştirme süreçlerini",
+        "B": "Sadece öğrenci öz değerlendirmesi ile dönem sonu karne basım işlemlerini",
+        "C": "Yalnızca fiziksel sınıf düzenlemesi ile okul bütçesi denetim süreçlerini",
+        "D": "Öğrenme kanıtlarına dayalı zümre paylaşımı ile öğretmen yansıtmalarını",
+        "E": "Sadece uzatılmış zaman uygulaması ile öğrencilerin ders dışı mezun anketlerini"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de hem öğrenme kanıtları ile ilgili zümredeki öğretmen, yönetici veya diğer paydaşlarla paylaşımlar yapılıp geri bildirim alınması (1.4.7) hem de öğretmen yansıtmalarında ders raporları, mikro öğretim değerlendirmeleri, zümre raporları ile paydaş geri bildirimleri kullanılarak öğretmen ve öğretimin gelişiminin desteklenmesi (1.4.13) vurgulanır. Bu senaryo iki mekanizmanın bütüncül uygulanmasıdır.",
+      "ilgili_kavramlar": ["Zümre Paylaşımı", "Öğretmen Yansıtmaları", "Mikro Öğretim", "Ders Raporları", "Okul Yönetimi"]
+    }
+  ]
+}

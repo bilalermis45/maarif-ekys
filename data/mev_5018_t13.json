@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5018",
+  "modul_adi": "5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+  "test_no": 13,
+  "test_adi": "5018 Sayılı Kanun — Test 13 (Okul Müdürü Harcama Yetkilisi & Okul Malî Yönetimi Karma Senaryo Tekrarı)",
+  "sorular": [
+    {
+      "id": "mev-5018-t13-s01",
+      "kazanim": "Millî Eğitim Bakanlığına bağlı bir okulda harcama yetkilisinin kim olduğunu ve sorumluluğunu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre kendisine bütçeyle ödenek tahsis edilen bir devlet okulunda harcama yetkilisi sıfatını taşıyan görevli aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Okul aile birliği başkanıdır",
+        "B": "Okul müdür başyardımcısıdır",
+        "C": "İlçe malmüdürüdür",
+        "D": "Okul müdürüdür",
+        "E": "Okul taşınır kayıt yetkilisidir"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'un 31'inci maddesine göre bütçeyle ödenek tahsis edilen her bir harcama biriminin en üst yöneticisi harcama yetkilisidir; dolayısıyla kendisine ödenek gönderilen devlet okullarında harcama yetkilisi okul müdürüdür. En güçlü çeldirici olan B şıkkındaki okul müdür başyardımcısı veya müdür yardımcısı ise genellikle gerçekleştirme görevlisi sıfatıyla harcama sürecinde yer almaktadır.",
+      "ilgili_kavramlar": [
+        "Harcama Yetkilisi",
+        "Okul Müdürü",
+        "Harcama Birimi",
+        "5018 Madde 31"
+      ]
+    },
+    {
+      "id": "mev-5018-t13-s02",
+      "kazanim": "Okulda verilen ön ödemenin (avans/kredi) harcanan kısmının mahsup süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre bir okulda harcama yetkilisinin onayıyla mutemede verilen ön ödemelerden (avans) harcanan tutara ilişkin kanıtlayıcı belgeler, en geç ne kadar süre içinde muhasebe yetkilisine verilerek mahsup edilir?",
+      "siklar": {
+        "A": "Avansın verildiği tarihten itibaren bir ay içinde",
+        "B": "Avansın verildiği tarihten itibaren on beş gün içinde",
+        "C": "Avansın verildiği tarihten itibaren iki ay içinde",
+        "D": "Avansın verildiği tarihten itibaren üç ay içinde",
+        "E": "Avansın verildiği tarihten itibaren yedi iş günü içinde"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'un 35'inci maddesi uyarınca her mutemet ön ödemelerden harcadığı tutara ilişkin kanıtlayıcı belgeleri, ilgili kanunlarında belirtilmemiş olması hâlinde avanslarda bir ay, kredilerde ise üç ay içinde muhasebe yetkilisine vermek ve artan tutarı iade etmekle yükümlüdür. En güçlü çeldirici olan D şıkkındaki üç aylık süre avanslar için değil, krediler için öngörülen mahsup süresidir.",
+      "ilgili_kavramlar": [
+        "Ön Ödeme",
+        "Avans Mahsup Süresi",
+        "Bir Ay",
+        "5018 Madde 35"
+      ]
+    },
+    {
+      "id": "mev-5018-t13-s03",
+      "kazanim": "Okullarda taşınır mal yönetimi ve harcama sürecinde gerçekleştirme görevlisinin görevini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre bir okul müdürünün verdiği harcama talimatı üzerine ödeme emri belgesini düzenleyerek imzalayan görevli aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İlçe millî eğitim şube müdürü",
+        "B": "Okul aile birliği saymanı",
+        "C": "Gerçekleştirme görevlisi",
+        "D": "Malmüdürlüğü muhasebe yetkilisi",
+        "E": "İl millî eğitim iç denetçisi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'un 33'üncü maddesine göre harcama talimatı üzerine işin yaptırılması, mal veya hizmetin alınması, teslim almaya ilişkin işlemlerin yapılması, belgelendirilmesi ve ödeme emri belgesinin düzenlenmesi görevleri gerçekleştirme görevlisine aittir. En güçlü çeldirici olan D şıkkındaki muhasebe yetkilisi ise ödeme emri belgesini düzenlemez; kendisine gelen ödeme emri belgesini dört unsur yönünden kontrol ederek ödemeyi yapar.",
+      "ilgili_kavramlar": [
+        "Gerçekleştirme Görevlisi",
+        "Ödeme Emri Belgesi",
+        "Harcama Süreci",
+        "5018 Madde 33"
+      ]
+    },
+    {
+      "id": "mev-5018-t13-s04",
+      "kazanim": "Okul müdürünün harcama talimatı ve ödenek kullanımı kapsamındaki sorumluluklarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Bir devlet lisesinde harcama yetkilisi olarak görev yapan okul müdürünün 5018 sayılı Kanun kapsamındaki yetki ve sorumluluklarıyla ilgili olarak:\nI. Harcama talimatlarının bütçe ilke ve esaslarına, kanun ve diğer mevzuata uygun olmasından sorumludur.\nII. Okula tahsis edilen ödeneklerin etkili, ekonomik ve verimli kullanılmasından sorumludur.\nIII. Personel yetersizliği gerekçesiyle aynı zamanda okulun bağlı bulunduğu muhasebe biriminin muhasebe yetkilisi görevini de üstlenebilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'un 32'nci maddesi gereğince harcama yetkilisi olan okul müdürü, harcama talimatlarının bütçe ilke ve esasları ile mevzuata uygunluğundan ve ödeneklerin etkili, ekonomik ve verimli kullanılmasından sorumludur. III. öncül yanlıştır; çünkü 60'ıncı madde uyarınca harcama yetkilisi ile muhasebe yetkilisi görevi hiçbir koşulda aynı kişide birleşemez.",
+      "ilgili_kavramlar": [
+        "Okul Müdürü Sorumluluğu",
+        "Harcama Talimatı",
+        "Görevler Ayrılığı",
+        "5018 Madde 32 ve 60"
+      ]
+    },
+    {
+      "id": "mev-5018-t13-s05",
+      "kazanim": "Okul bütçesinde ertesi yıla geçen yüklenme ve gelecek yıllara yaygın yüklenme kurallarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre okul ve il/ilçe millî eğitim müdürlüklerinin malî yıl içinde yapabilecekleri yüklenmelerle ilgili olarak:\nI. Yiyecek, yakacak, akaryakıt ve madeni yağ ihtiyaçları niteliğinden dolayı malî yılla sınırlı tutulamayan işler kapsamında ertesi yıla geçen yüklenmeye konu edilebilir.\nII. Ertesi yıla geçen yüklenme süresi hiçbir hâlde on iki ayı geçemez ve üst yöneticinin onayıyla girişilebilir.\nIII. Okul müdürü, bütçede ödeneği bulunmasa bile acil onarım için gelecek üç yılı kapsayan yüklenmeye tek başına girişebilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'un 27'nci maddesine göre yiyecek, yakacak, akaryakıt ve madeni yağ ihtiyaçları gibi süreklilik arz eden işlerde üst yöneticinin onayıyla on iki ayı geçmemek üzere ertesi yıla geçen yüklenmelere girişilebilir. III. öncül yanlıştır; çünkü 26'ncı madde gereği bütçede yeterli ödeneği bulunmayan işler için yüklenmeye girişilemez ve okul müdürünün tek başına çok yıllı yüklenme yetkisi yoktur.",
+      "ilgili_kavramlar": [
+        "Ertesi Yıla Geçen Yüklenme",
+        "On İki Ay",
+        "Üst Yönetici Onayı",
+        "5018 Madde 27"
+      ]
+    },
+    {
+      "id": "mev-5018-t13-s06",
+      "kazanim": "Okul müdürünün birim faaliyet raporu ve malî saydamlık yükümlülüklerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun hesap verme sorumluluğu ve faaliyet raporlarına ilişkin hükümlerine göre:\nI. Harcama yetkilileri, her yılın sonunda birim faaliyet raporu düzenleyerek üst yöneticiye sunarlar.\nII. İdare faaliyet raporu, harcama birimlerince hazırlanan birim faaliyet raporları esas alınarak malî hizmetler birimi tarafından hazırlanır.\nIII. Üst yöneticiler, harcama yetkililerinin yetkilerini kısmen veya tamamen devredip devretmediklerine bakılmaksızın tüm harcama belgelerini tek tek imzalamak zorundadır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'un 41 ve 60'ıncı maddeleri uyarınca harcama yetkilileri her yıl birim faaliyet raporu düzenleyip üst yöneticiye sunar; malî hizmetler birimi de bunları esas alarak idare faaliyet raporunu hazırlar. III. öncül yanlıştır; çünkü 5018 sisteminde üst yöneticiler harcama sürecinde doğrudan ödeme belgesi imzalamaz, sorumluluklarını harcama yetkilileri, malî hizmetler birimi ve iç denetçiler aracılığıyla yerine getirirler.",
+      "ilgili_kavramlar": [
+        "Birim Faaliyet Raporu",
+        "İdare Faaliyet Raporu",
+        "Hesap Verme Sorumluluğu",
+        "5018 Madde 41"
+      ]
+    },
+    {
+      "id": "mev-5018-t13-s07",
+      "kazanim": "Okulda yapılan harcamalarda ön ödeme, ödenek iptali ve borçlanma sınırlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre okul ve kamu idarelerinin yıl sonu ödenek ve ön ödeme işlemlerine ilişkin:\nI. Malî yılın sonunda kullanılmayan ödenekler iptal edilir.\nII. Mutemet, ön ödeme mahsubunu süresinde yapmazsa hakkında 6183 sayılı Kanun hükümlerine göre gecikme zammı uygulanarak takip yapılır.\nIII. Bir iş için verilen avans veya kredi, harcama yetkilisinin sözlü izniyle başka bir okulun acil giderlerinde kullanılabilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'un 20 ve 35'inci maddelerine göre genel kural olarak malî yıl sonunda kullanılmayan ödenekler iptal edilir ve süresinde mahsup edilmeyen ön ödemeler için mutemet hakkında 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümleri uygulanır. III. öncül yanlıştır; çünkü 35'inci maddeye göre her ön ödeme yalnızca verildiği iş için kullanılabilir, başka bir işe veya birime aktarılamaz.",
+      "ilgili_kavramlar": [
+        "Ödenek İptali",
+        "Ön Ödeme Takibi",
+        "6183 Sayılı Kanun",
+        "5018 Madde 35"
+      ]
+    },
+    {
+      "id": "mev-5018-t13-s08",
+      "kazanim": "Okul müdürünün yetki devri yapması hâlinde idari sorumluluğun devam etmesi kuralını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesinin müdürü olan Kerem Bey, yoğun iş yükü nedeniyle harcama yetkisini mevzuatta belirlenen sınırlar dâhilinde yazılı olarak müdür yardımcısına devretmiştir. Devir sonrasında müdür yardımcısının verdiği bir harcama talimatında mevzuata aykırılık tespit edilmiştir. 5018 sayılı Kanun'un 31'inci maddesine göre Kerem Bey'in bu süreçteki sorumluluğu hakkında doğru değerlendirme nedir?",
+      "siklar": {
+        "A": "Yetki yazılı olarak devredildiği için Kerem Bey'in bu işlemle ilgili hiçbir idari sorumluluğu kalmaz.",
+        "B": "Harcama yetkisinin devredilmesi, yetkiyi devreden okul müdürünün idari sorumluluğunu kaldırmaz.",
+        "C": "Harcama yetkisi kesinlikle devredilemeyeceğinden devir işlemi baştan itibaren hükümsüz sayılır.",
+        "D": "Yetki devrinde tüm idari ve mali sorumluluk yalnızca ödeme işlemini yapan muhasebe yetkilisine geçer.",
+        "E": "Yetki devri ancak ilçe kaymakamının onayıyla yapılmışsa okul müdürünün idari sorumluluğu sona erer."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'un 31'inci maddesi uyarınca harcama yetkisinin devredilmesi, yetkiyi devredenin idari sorumluluğunu ortadan kaldırmaz. Bu kural okul müdürlerinin yetki devri yapsalar dahi gözetim ve denetim sorumluluğunu korumalarını sağlar. En güçlü çeldirici olan A şıkkı yazılı devrin tüm idari sorumluluğu sona erdireceğini öne sürdüğü için Kanun'un açık hükmüne aykırıdır.",
+      "ilgili_kavramlar": [
+        "Harcama Yetkisi Devri",
+        "İdari Sorumluluk",
+        "Okul Müdürü",
+        "5018 Madde 31"
+      ]
+    },
+    {
+      "id": "mev-5018-t13-s09",
+      "kazanim": "Okulun acil doğalgaz/elektrik ödemesi ile yıl sonu mahsup ve avans iadesi kuralını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir yatılı bölge ortaokulunda 10 Aralık tarihinde okulun acil yemekhane malzeme alımı için mutemet görevlendirilen memura avans verilmiştir. Memur 22 Aralık'ta alımı tamamlamış ancak artan 2.400 TL'yi ve faturaları 'bir aylık sürem var' diyerek ertesi yılın 8 Ocak tarihine bırakmak istemiştir. 5018 sayılı Kanun'un ön ödemelere ilişkin hükümlerine göre okul müdürü memuru nasıl uyarmalıdır?",
+      "siklar": {
+        "A": "Bir aylık süre dolmadığı için 8 Ocak'a kadar bekleyebileceğini, ertesi yıl mahsup yapılabileceğini söylemelidir.",
+        "B": "Artan tutarı okul aile birliği hesabına yatırıp yalnızca faturaları ertesi yılın Ocak ayında teslim etmesini istemelidir.",
+        "C": "Malî yılın son günü itibarıyla artan tutarın mutlaka iade edilerek avansın yıl içinde kapatılması gerektiğini bildirmelidir.",
+        "D": "Avansın mahsup süresinin krediler gibi üç ay olduğunu belirterek Mart ayı sonuna kadar işlem yapabileceğini söylemelidir.",
+        "E": "Artan tutarın yeni yılın yemekhane avansına devredilmesi için malmüdürlüğüne dilekçe yazmasının yeterli olacağını belirtmelidir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'un 35'inci maddesine göre malî yılın sonuna kadar mahsup edilemeyen avansların artan tutarı malî yılın son günü itibarıyla muhasebe birimine iade edilmek zorundadır; bir aylık genel süre malî yılı aşacak şekilde avansın elde tutulmasına imkân vermez (mahsup belgeleri ise izleyen ay içinde kapatılabilse de harcanmayan nakit yıl sonunda iade edilir). En güçlü çeldirici olan A şıkkı bir aylık sürenin yıl sonu kapanış kuralını bertaraf ettiğini sandığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Ön Ödeme İadesi",
+        "Malî Yıl Sonu",
+        "Mutemet Sorumluluğu",
+        "5018 Madde 35"
+      ]
+    },
+    {
+      "id": "mev-5018-t13-s10",
+      "kazanim": "Okulda kamu zararı tespiti, fazla ödeme ve harcama sürecindeki görevlilerin sorumluluğunu senaryoda çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulda kırtasiye alımında, piyasa araştırması yapılmaksızın aynı kalitedeki ürünlerin rayiç bedelinin iki katı fiyattan alındığı ve ödeme emri belgesinin bu tutar üzerinden düzenlenerek ödendiği denetimde ortaya çıkmıştır. 5018 sayılı Kanun'un 71'inci maddesine göre bu işlemle ilgili doğru hukuki tespit aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Fatura ve ödeme emri belgesi usulüne uygun imzalandığı için rayiç bedel aşımı kamu zararı sayılmaz.",
+        "B": "Kamu zararı yalnızca mal hiç teslim alınmadan ödeme yapıldığında doğar; yüksek fiyat alımı sadece uyarı gerektirir.",
+        "C": "Oluşan zarar yalnızca ihaleyi kazanan yükleniciden istenebilir; kamu görevlilerinden tahsil yoluna gidilemez.",
+        "D": "Oluşan kamu zararı yalnızca beş yıllık zamanaşımı içinde Sayıştay kararı varsa faizsiz olarak tahsil edilebilir.",
+        "E": "Rayiç bedelden yüksek alım kamu zararıdır; zarar oluştuğu tarihten itibaren faiziyle tahsil edilir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'un 71'inci maddesinde iş, mal veya hizmetin rayiç bedelinden daha yüksek fiyatla alınması veya yaptırılması açıkça kamu zararının belirlenme ölçütleri arasında sayılmıştır; tespit edilen kamu zararı ise zararın oluştuğu tarihten itibaren ilgili mevzuatına göre hesaplanacak faiziyle birlikte ilgililerden tahsil edilir. En güçlü çeldirici olan A şıkkı şekli belge tamlığının kamu zararını ortadan kaldıracağını varsaydığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Kamu Zararı",
+        "Rayiç Bedel Aşımı",
+        "Faiziyle Tahsil",
+        "5018 Madde 71"
+      ]
+    }
+  ]
+}

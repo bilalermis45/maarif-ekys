@@ -1,0 +1,265 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-cografya",
+  "modul_adi": "Türkiye Coğrafyası",
+  "test_no": 10,
+  "test_adi": "Coğrafya — Seri 3 (Yer Şekilleri, İklim, Akarsular, Tarım ve Sanayi)",
+  "sorular": [
+    {
+      "id": "gk-t10-s01",
+      "kazanim": "Türkiye'de dış kuvvetlerin etki derecesini mutlak ve göreceli konumla ilişkilendirme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye'nin bulunduğu orta kuşak enlem değerleri nedeniyle kıyılarda görülmeyen ve yer şekillerinin oluşumunda en az etkili olan dış kuvvet aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yüksek dağlardaki buzullar",
+        "B": "İç kesimlerdeki akarsular",
+        "C": "Kıyılardaki dalga hareketi",
+        "D": "Kurak alanlardaki rüzgârlar",
+        "E": "Kalker alanlardaki yeraltı suyu"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Türkiye orta kuşakta yer aldığı için buzullar mutlak konuma bağlı olarak kıyılarda etkili değildir ve en az etkili dış kuvvettir; yalnızca 2200 metre üzerindeki yüksek dağlarda izlerine rastlanır. En güçlü çeldirici olan dalgalar kıyılarda şekillendirici rol oynarken gelgitin etkisizliği okyanusa kıyı bulunmaması yani göreceli konumla ilgilidir.",
+      "ilgili_kavramlar": ["Dış Kuvvetler", "Buzullar", "Mutlak Konum"]
+    },
+    {
+      "id": "gk-t10-s02",
+      "kazanim": "Orojenez sürecinde kıvrılma sonucu oluşan yer şekli kavramlarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Jeosenklinallerde biriken esnek tortul tabakaların yan basınçlar etkisiyle kıvrılarak yükselmesi sonucu oluşan kubbe biçimindeki yüksek kısımlara ne ad verilir?",
+      "siklar": {
+        "A": "Çöküntü alanı graben",
+        "B": "Yüksek kıvrım antiklinal",
+        "C": "Alçak kıvrım senklinal",
+        "D": "Kırıklı yüksek blok horst",
+        "E": "Aşınmış düz yüzey peneplen"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Kıvrımlı dağ oluşumunda (orojenez) yükselen kısımlara antiklinal, çanaklaşan alçak kısımlara ise senklinal adı verilir. En güçlü çeldirici olan horst ise sert tabakaların kırılması sonucu yükselen blokları ifade eder ve Ege Bölgesi'ndeki kırıklı dağların oluşumunda görülür.",
+      "ilgili_kavramlar": ["Orojenez", "Antiklinal", "Senklinal"]
+    },
+    {
+      "id": "gk-t10-s03",
+      "kazanim": "Türkiye'deki akarsuların denge profiline ulaşmamış olmasının nedenini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye'deki akarsuların yatak eğimlerinin fazla, akış hızlarının yüksek ve hidroelektrik enerji potansiyellerinin zengin olmasını sağlayan temel 'denge profiline ulaşmamış olma' özelliği aşağıdakilerden hangisinin bir sonucudur?",
+      "siklar": {
+        "A": "Yağış rejiminin düzenli olmasının",
+        "B": "Bitki örtüsünün gür olmasının",
+        "C": "Ülkenin jeolojik açıdan genç olmasının",
+        "D": "Kıyıların geniş okyanuslara bakmasının",
+        "E": "Akarsu havzalarının kapalı olmasının"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Türkiye üçüncü ve dördüncü jeolojik zamanlarda toptan yükselmiş genç bir arazi yapısına sahip olduğu için akarsuları henüz denge profiline ulaşmamıştır. En güçlü çeldirici olan yağış rejimi ise akarsuların akım düzenini etkiler; yatak eğimi ve jeolojik gençlikle doğrudan ilişkili değildir.",
+      "ilgili_kavramlar": ["Denge Profili", "Jeolojik Gençlik", "Hidroelektrik Potansiyel"]
+    },
+    {
+      "id": "gk-t10-s04",
+      "kazanim": "Türkiye'de akarsu biriktirme şekillerinden delta ovası kavramını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Orta Karadeniz'de Kızılırmak ve Yeşilırmak akarsularının denize ulaştıkları yerde alüvyon biriktirerek oluşturduğu Bafra ve Çarşamba ovaları oluşum kökenine göre aşağıdaki ova türlerinden hangisine örnektir?",
+      "siklar": {
+        "A": "Kireç taşlı karstik polye ovası",
+        "B": "Fay hatlı tektonik çöküntü ovası",
+        "C": "Lav dolgulu volkanik yayla ovası türü",
+        "D": "Alüvyon birikimli kıyı delta ovası",
+        "E": "Yüksek engebeli dağ içi ovası"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Bafra (Kızılırmak) ve Çarşamba (Yeşilırmak) ovaları, akarsuların taşıdıkları alüvyonları kıta sahanlığının geniş olduğu kıyıda biriktirmesiyle oluşan delta ovalarıdır. En güçlü çeldirici olan tektonik ovalar ise fay hatları boyunca çökme sonucu oluşan iç kesimlerdeki (Konya, Erzurum, Iğdır gibi) ovalardır.",
+      "ilgili_kavramlar": ["Delta Ovası", "Alüvyon", "Bafra ve Çarşamba"]
+    },
+    {
+      "id": "gk-t10-s05",
+      "kazanim": "Kuzey Anadolu Dağları'nın alt bölümlerini ve yükselti farklarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'nin kıvrım dağlarından Kuzey Anadolu Dağları ile ilgili olarak,\nI. Giresun, Rize, Kop ve Yalnızçam dağlarının Doğu Karadeniz bölümünde yer alması,\nII. Canik Dağları'nın Kuzey Anadolu Dağları içinde yükseltinin en az olduğu bölümü oluşturması,\nIII. Küre, Ilgaz, Bolu ve Köroğlu dağlarının Batı Karadeniz'de uzanması\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kuzey Anadolu Dağları'nda Doğu Karadeniz yüksek (Giresun, Rize, Kop, Yalnızçam), Orta Karadeniz en alçak (Canik), Batı Karadeniz ise Küre, Ilgaz, Bolu ve Köroğlu sıralarından oluşur. En güçlü çeldirici olan I ve II seçeneği, Batı Karadeniz dağlarının doğru eşleştirmesini dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": ["Kuzey Anadolu Dağları", "Canik Dağları", "Kıvrım Dağları"]
+    },
+    {
+      "id": "gk-t10-s06",
+      "kazanim": "Türkiye akarsularının genel özelliklerini coğrafi nedenleriyle çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'deki akarsuların genel özellikleri ile bu özelliklerin nedenleri arasındaki,\nI. Boylarının genellikle kısa olması — Türkiye'nin yarımada olması ve engebeli yer şekilleri,\nII. Rejimlerinin düzensiz olması — Ülke genelinde yağış rejiminin düzensiz dağılması,\nIII. Çoğunun açık havza özelliği göstermesi — Üç tarafının denizlerle çevrili bulunması\neşleştirmelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Türkiye'nin yarımada konumu ve dağlık yapısı akarsu boylarını kısaltır; yağış rejiminin düzensizliği akarsu rejimlerini düzensizleştirir ve üç tarafının denizlerle çevrili olması açık havza oranını artırır. En güçlü çeldirici olan I ve II seçeneği, açık havza özelliğinin temel gerekçesi olan III. öncülü dışarıda bırakır.",
+      "ilgili_kavramlar": ["Akarsu Rejimi", "Açık Havza", "Türkiye Akarsuları"]
+    },
+    {
+      "id": "gk-t10-s07",
+      "kazanim": "Dağların kıyıya uzanış doğrultusunun beşerî ve fiziki sonuçlarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de dağların kıyı çizgisine paralel veya dik uzanmasının ortaya çıkardığı sonuçlar arasında,\nI. Karadeniz'in dar kıyı kuşağında nüfus yoğunluğunun yüksek olması,\nII. Ege Bölgesi'nde deniz etkisinin ve nüfuslanmanın iç kesimlere kadar sokulabilmesi,\nIII. Akdeniz ve Karadeniz kıyılarında koy, körfez ve doğal liman sayısının Ege'den fazla olması\ndurumlarından hangileri yer alır?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Dağların kıyıya paralel uzandığı Karadeniz'de nüfus dar kıyı şeridinde sıkışırken, dağların dik uzandığı Ege'de denizel etki ve yerleşme iç kesimlere yayılır; bu nedenle I ve II doğrudur. III. öncül yanlıştır; çünkü girinti-çıkıntı, koy, körfez ve doğal liman sayısı dağların dik uzandığı Ege kıyılarında çok daha fazladır.",
+      "ilgili_kavramlar": ["Dağların Uzanışı", "Kıyı Tipleri", "Nüfus Dağılışı"]
+    },
+    {
+      "id": "gk-t10-s08",
+      "kazanim": "Türkiye'de Ocak ayı sıcaklık dağılımını belirleyen faktörleri analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de Ocak ayı ortalama sıcaklık haritası incelendiğinde,\nI. Aynı enlemde yer alan kıyı illerinin iç kesimlerdeki illerden daha sıcak olması denizellik ve karasallıkla açıklanır.\nII. En düşük sıcaklık ortalamalarının Kuzeydoğu Anadolu'da görülmesinde yükselti ve karasallık etkilidir.\nIII. Güneyden kuzeye gidildikçe sıcaklıkların genel olarak azalması yalnızca yükselti artışının sonucudur.\nyargılarından hangileri **yanlıştır**?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kıyı-iç kesim farkı denizellik/karasallıkla, Kuzeydoğu Anadolu'nun soğukluğu ise yükselti ve karasallıkla açıklanır (I ve II doğrudur). III. öncül yanlıştır; çünkü güneyden kuzeye doğru sıcaklıkların azalması yükseltiyle değil, güneş ışınlarının geliş açısını değiştiren enlem (mutlak konum) etkisiyle ilgilidir.",
+      "ilgili_kavramlar": ["Ocak Ayı Sıcaklığı", "Enlem", "Karasallık"]
+    },
+    {
+      "id": "gk-t10-s09",
+      "kazanim": "Türkiye'deki karasal iklim alt tiplerinin ayırt edici özelliklerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de görülen karasal iklimin bölgesel farklılıklarıyla ilgili olarak,\nI. İç Anadolu yarı kurak ikliminde en fazla yağış ilkbaharda konveksiyonel (kırkikindi) olarak düşer.\nII. Doğu Anadolu yarı kurak soğuk ikliminde (Erzurum-Kars) en fazla yağış yaz mevsiminde görülür.\nIII. Güneydoğu Anadolu yarı kurak sıcak ikliminde yaz buharlaşma şiddeti ülke genelinde en düşük düzeydedir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "İç Anadolu'da en yağışlı mevsim ilkbahar (kırkikindi), Doğu Anadolu'nun yüksek platolarında ise yaz mevsimidir. III. öncül yanlıştır; çünkü Güneydoğu Anadolu sıcak ve kurak yazlarıyla Türkiye'de buharlaşma şiddetinin en yüksek olduğu bölgedir.",
+      "ilgili_kavramlar": ["Karasal İklim", "Kırkikindi Yağışları", "Buharlaşma"]
+    },
+    {
+      "id": "gk-t10-s10",
+      "kazanim": "Sanayinin Türkiye ekonomisindeki yerini ve gelişme koşullarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Sanayinin Türkiye ekonomisine sağladığı katkılar arasında,\nI. Çalışma çağındaki nüfus için önemli istihdam olanakları oluşturması,\nII. Ham madde olarak düşük değerde ihraç edilen tarım ve maden ürünlerine katma değer kazandırması,\nIII. İhracatta sanayi ürünlerinin payını artırarak dışa bağımlılığı azaltması\nunsurlarından hangileri yer alır?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Türkiye'de sanayi sektörü istihdam yaratır, ham maddeleri işleyerek yüksek katma değere dönüştürür ve ihracat içindeki payı tarım ürünlerini geride bırakarak dışa bağımlılığı azaltmaya katkı sağlar. En güçlü çeldirici olan I ve II seçeneği, ihracat ve dışa bağımlılık boyutunu içeren III. öncülü dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": ["Türkiye Sanayisi", "Katma Değer", "İstihdam"]
+    },
+    {
+      "id": "gk-t10-s11",
+      "kazanim": "Türkiye sınırlarıyla kesişen akarsuları kaynak-dökülme yönüne göre ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir sosyal bilgiler öğretmeni, Türkiye'nin akarsu havzalarını anlatırken öğrencilerden 'Türkiye sınırları dışından doğup Türkiye topraklarından denizlere dökülen' akarsuları gruplandırmalarını ister. Buna göre öğrencilerin aşağıdaki akarsu çiftlerinden hangisini seçmesi doğrudur?",
+      "siklar": {
+        "A": "Meriç ve Asi nehirleri",
+        "B": "Fırat ve Dicle nehirleri",
+        "C": "Aras ve Kura nehirleri",
+        "D": "Çoruh ve Kızılırmak",
+        "E": "Sakarya ve Seyhan nehirleri"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Meriç Nehri Bulgaristan'dan doğup Ege Denizi'ne, Asi Nehri ise Lübnan'dan doğup Hatay'dan Akdeniz'e dökülerek Türkiye sınırları dışından gelip ülkemizden denize ulaşırlar. En güçlü çeldirici olan B ve C seçeneklerindeki Fırat, Dicle, Aras, Kura ve Çoruh nehirleri ise tam tersine Türkiye'den doğup ülke sınırları dışında denize veya göle dökülürler.",
+      "ilgili_kavramlar": ["Sınır Aşan Akarsular", "Meriç", "Asi"]
+    },
+    {
+      "id": "gk-t10-s12",
+      "kazanim": "Türkiye'nin yüksek dağlarındaki buzul izlerinin nedenini senaryoda açıklama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise coğrafya zümresi, Kaçkar, Mercan ve Uludağ gibi dağlarda yapılacak arazi inceleme gezisinin planını hazırlarken 2200 metre üzerindeki yükseltilerde buzul çağına ait sirk çukurlarına ve morenlere rastlanacağını vurgulamıştır. Türkiye orta kuşakta olmasına rağmen bu alanlarda buzul şekillerinin görülmesini öğretmenlerin aşağıdaki kavramlardan hangisiyle açıklaması en doğrudur?",
+      "siklar": {
+        "A": "Güncel deniz suyu sıcaklığı artışı",
+        "B": "Göreceli konuma bağlı yüksek yükselti",
+        "C": "Boylam farkına bağlı yerel saat değişimi",
+        "D": "Akarsu havzalarının açık özellik taşıması",
+        "E": "Kıyılarda delta ovalarının oluşmuş olması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Türkiye'de kıyı düzeyinde buzul görülmemesi mutlak konumun sonucudur; ancak Kaçkar, Mercan ve Uludağ gibi yüksek dağlarda (2200 m üzeri) buzul şekillerine rastlanması yükselti faktörüne, yani göreceli (özel) konuma bağlıdır. En güçlü çeldirici olan C seçeneğindeki boylam farkı ise sıcaklık veya buzullaşma üzerinde belirleyici değildir.",
+      "ilgili_kavramlar": ["Göreceli Konum", "Buzul Şekilleri", "Yükselti"]
+    },
+    {
+      "id": "gk-t10-s13",
+      "kazanim": "Tarıma dayalı sanayi tesislerinin yer seçimi ölçütlerini senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Meslek lisesi öğrencileri, Türkiye'de tarıma dayalı sanayi tesislerinin yer seçimi üzerine bir araştırma raporu hazırlamaktadır. Öğrencilerin çay işleme, konserve ve şeker fabrikalarının hemen tamamının ham maddenin üretildiği alanlara yakın kurulmasını aşağıdaki gerekçelerden hangisiyle açıklaması en uygundur?",
+      "siklar": {
+        "A": "Kıyılarda iş gücü maliyetinin çok yüksek olması",
+        "B": "Ürünlerin yalnızca deniz yoluyla ihraç edilebilmesi",
+        "C": "Ham maddenin çabuk bozulabilme özelliği taşıması",
+        "D": "Fabrikaların enerji tüketiminin sıfıra yakın olması",
+        "E": "Bu bölgelerde nüfus yoğunluğunun çok düşük olması"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Yaş çay yaprağı, şeker pancarı ve konserve sebze-meyveleri çabuk bozulabilen ve uzak mesafeye taşındığında ekonomik değerini yitiren ham maddeler olduğundan bu tesisler üretim alanlarına yakın kurulur. En güçlü çeldirici olan B seçeneği yanlıştır; çünkü şeker fabrikaları iç kesimlerde yaygın olup deniz ulaşımına bağlı değildir.",
+      "ilgili_kavramlar": ["Ham Maddeye Yakınlık", "Tarıma Dayalı Sanayi", "Yer Seçimi"]
+    },
+    {
+      "id": "gk-t10-s14",
+      "kazanim": "Erozyon ile heyelan arasındaki temel farkı okul seminerinde ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okul müdürü, 'Doğal Afetler ve Çevre Bilinci' seminerinde erozyon ile heyelan arasındaki farklara dikkat çekmek istemektedir. Müdürün bu iki afeti karşılaştırırken aşağıdakilerden hangisini söylemesi bilimsel açıdan **hatalıdır**?",
+      "siklar": {
+        "A": "Erozyonda toprağın üst kısmı yavaş taşınır",
+        "B": "Heyelanda toprak kütlesi aniden kayıp yer değiştirir",
+        "C": "Ağaçlandırma erozyonu önlemede çok etkilidir",
+        "D": "Ağaçlandırma heyelanı tamamen önleyen tek yoldur",
+        "E": "Erozyon iç ve kurak bölgelerde daha yaygındır"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Erozyon toprağın üst tabakasının su ve rüzgârla yavaşça taşınmasıdır ve ağaçlandırma ile büyük ölçüde önlenebilir. Heyelan ise eğimli ve killi arazilerde suya doygun toprağın kütle hâlinde kaymasıdır; ağaçlandırma heyelanı tek başına ve tamamen önleyemez.",
+      "ilgili_kavramlar": ["Erozyon", "Heyelan", "Doğal Afetler"]
+    },
+    {
+      "id": "gk-t10-s15",
+      "kazanim": "Kırsal yerleşme dokuları ile fiziki coğrafya koşullarını senaryoda ilişkilendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir köy okulu müdürü, görev yaptığı bölgede evlerin birbirinden uzak ve yamaçlara dağılmış hâlde bulunması nedeniyle öğrenci taşıma planlamasında güçlük yaşadıklarını belirtmektedir. Fiziki coğrafya özellikleri dikkate alındığında, müdürün görev yaptığı yöreye ilişkin aşağıdakilerden hangisinin görülme olasılığı en yüksektir?",
+      "siklar": {
+        "A": "Geniş düzlükler ve yetersiz su kaynakları",
+        "B": "Kurak iklim ve yaygın bozkır bitki örtüsü",
+        "C": "Toplu yerleşme dokusu ve geniş tahıl tarımı",
+        "D": "Yüksek buharlaşma ve tuzlu toprak yapısı",
+        "E": "Engebeli arazi ve bol su kaynakları varlığı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Engebeli arazilerin ve bol su kaynaklarının bulunduğu bölgelerde (örneğin Karadeniz) tarım alanları parçalı olduğundan evler birbirinden uzak biçimde dağılır ve dağınık kırsal yerleşme dokusu oluşur. En güçlü çeldirici olan A ve C seçenekleri ise su kaynaklarının sınırlı, arazinin düz olduğu İç ve Güneydoğu Anadolu'daki toplu yerleşmelerin özellikleridir.",
+      "ilgili_kavramlar": ["Dağınık Yerleşme", "Yükselti ve Engebe", "Kırsal Yerleşme"]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-cografya",
+  "modul_adi": "Türkiye Coğrafyası",
+  "test_no": 20,
+  "test_adi": "Coğrafya — Seri 7 (Karstik/Buzul/Rüzgâr Şekilleri, Akarsu Havzaları ve Maden)",
+  "sorular": [
+    {
+      "id": "gk-t20-s01",
+      "kazanim": "Türkiye'deki karstik aşındırma şekillerini ve ova türlerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Kalker ve jips gibi kolay eriyebilen kayaçların bulunduğu arazilerde kimyasal çözünme sonucu oluşan ve Anadolu'da 'Gölova' olarak da adlandırılan en geniş karstik ova şekli aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Akarsu aşındırması sonucu oluşan Kırgıbayır",
+        "B": "Rüzgâr biriktirmesiyle meydana gelen Barkan",
+        "C": "Şelale tabanlarında oluşan derin Dev kazanı",
+        "D": "Geniş karstik çözünme ovası olan Polye",
+        "E": "Dalgaların ada bağladığı Tombolo şekli"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Polye (Gölova), karstik arazilerde çözünme sonucu oluşan en geniş ova şekli olup Elmalı, Kestel, Korkuteli, Acıpayam ve Muğla ovaları başlıca örnekleridir. Barkan rüzgâr biriktirme, kırgıbayır sel suları aşındırma, tombolo ise dalga biriktirme şeklidir.",
+      "ilgili_kavramlar": ["Polye", "Karstik Ovalar", "Kimyasal Çözünme"]
+    },
+    {
+      "id": "gk-t20-s02",
+      "kazanim": "Türkiye'de rüzgâr biriktirme şekillerinin dağılışını ve ıslah çalışmalarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye'de rüzgâr biriktirmesiyle oluşan kumul alanların en büyük örneklerinden biri olup yapılan ağaçlandırma ve ıslah çalışmalarıyla çölleşmenin önlendiği yöre aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İç Anadolu'da bulunan Konya-Karapınar yöresi",
+        "B": "Doğu Karadeniz kıyısındaki Rize-Çayeli yöresi",
+        "C": "Batı Karadeniz'de yer alan Zonguldak-Ereğli",
+        "D": "Doğu Anadolu'daki Erzurum-Kars platosu",
+        "E": "Marmara Bölgesi'ndeki Yıldız Dağları çevresi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Konya-Karapınar ve Manisa-Akhisar çevresi Türkiye'de rüzgâr biriktirmesiyle oluşan kumulların en belirgin örnekleri olup ıslah ve ağaçlandırma çalışmalarıyla çölleşme kontrol altına alınmıştır. Rize-Çayeli ve Yıldız Dağları nemli iklim özellikleriyle rüzgâr biriktirmesine elverişli değildir.",
+      "ilgili_kavramlar": ["Konya-Karapınar", "Kumul", "Rüzgâr Şekilleri"]
+    },
+    {
+      "id": "gk-t20-s03",
+      "kazanim": "Türkiye'nin kapalı havza ve tektonik göl özelliklerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Oluşum bakımından tektonik bir göl olan ve sularını denize ulaştıramadığı için Türkiye'nin en büyük kapalı havzasını oluşturan göl aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Karstik oluşumlu olan Salda Gölü",
+        "B": "Volkanik set olan Nemrut Krater Gölü",
+        "C": "Kıyı set gölü olan Terkos Gölü",
+        "D": "Alüvyal set gölü olan Bafa Gölü",
+        "E": "Tektonik çanakta yer alan Tuz Gölü"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Tuz Gölü, oluşum bakımından tektonik bir göldür ve Türkiye'nin en büyük kapalı havzası olma özelliğini taşır. Salda Gölü karstik, Terkos (Durusu) Gölü kıyı set (lagün), Bafa Gölü ise alüvyal set gölüdür.",
+      "ilgili_kavramlar": ["Tuz Gölü", "Tektonik Göl", "Kapalı Havza"]
+    },
+    {
+      "id": "gk-t20-s04",
+      "kazanim": "Türkiye'nin maden çeşitliliğini ve madenlerin temel özelliklerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Doğada oda sıcaklığında sıvı hâlde bulunan tek maden olma özelliğini taşıyan ve sanayide çeşitli alanlarda kullanılan yer altı kaynağı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yapı malzemesi olarak kullanılan Mermer",
+        "B": "Tek sıvı maden olma özellikli Cıva",
+        "C": "Boya ve kimyada kullanılan Barit",
+        "D": "Kesici aletlerde kullanılan Zımpara taşı",
+        "E": "Kaplamacılıkta tercih edilen Nikel"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Cıva, doğada sıvı hâlde bulunan tek maden olup ziraat ve sanayi gibi çeşitli alanlarda kullanılmaktadır. Barit suda erimeyen bir maden olarak boya, cam ve kimya sanayisinde; mermer ise yapı malzemesi olarak değerlendirilir.",
+      "ilgili_kavramlar": ["Cıva", "Madenler", "Yer Altı Kaynakları"]
+    },
+    {
+      "id": "gk-t20-s05",
+      "kazanim": "Türkiye'de buzul şekilleri ve güncel buzulların dağılışını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de buzulların oluşturduğu yer şekilleri ve güncel buzulların dağılışına ilişkin olarak;\n\nI. Ağrı Dağı, Türkiye'nin tek buz takkesini barındıran volkanik dağdır.\nII. Cilo Dağı'nda ondan fazla güncel buzul bulunurken Batı Toroslar'da güncel buzul yoktur.\nIII. Buzul şekilleri Türkiye'de yaygın olarak deniz seviyesindeki kıyı ovalarında görülür.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ağrı Dağı ülkemizin tek buz takkesini barındırır; güncel buzulların büyük bölümü Güneydoğu Toroslar'daki Cilo Dağı çevresinde yoğunlaşmıştır. Türkiye orta enlemlerde yer aldığından buzul şekilleri kıyı ovalarında değil, genellikle 2200-2300 metre üzerindeki yüksek dağlık alanlarda görülür.",
+      "ilgili_kavramlar": ["Buzul Şekilleri", "Ağrı Dağı", "Cilo Dağı"]
+    },
+    {
+      "id": "gk-t20-s06",
+      "kazanim": "Türkiye'nin karstik platolarını ve kanyon vadilerini ilişkilendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de karstik yer şekilleri ve kanyon vadilere ilişkin olarak;\n\nI. Karstik şekiller ülkemizde en yaygın olarak Akdeniz Bölgesi'nin özellikle Antalya Bölümü'nde görülür.\nII. Teke ve Taşeli platoları, Akdeniz Bölgesi'nde yer alan başlıca karstik platolardır.\nIII. Valla, Saklıkent ve Köprülü kanyonları karstik arazilerde yaygın olan basamaklı vadi örnekleridir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Karstik şekiller kolay eriyebilen kayaçların yoğun olduğu Antalya Bölümü'nde en yaygın hâldedir; Teke ve Taşeli bu yapının tipik platolarıdır. Valla (Kastamonu), Saklıkent (Muğla) ve Köprülü (Antalya) kanyonları ise karstik arazilerde oluşan basamaklı kanyon vadilere örnektir.",
+      "ilgili_kavramlar": ["Teke Platosu", "Taşeli Platosu", "Kanyon Vadi"]
+    },
+    {
+      "id": "gk-t20-s07",
+      "kazanim": "Türkiye'nin sınır aşan akarsu havzalarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'deki akarsuların doğdukları yer ve döküldükleri havzalara göre dağılışıyla ilgili;\n\nI. Fırat ve Dicle nehirleri Türkiye'den doğup Suriye ve Irak üzerinden Basra Körfezi'ne dökülür.\nII. Kura ve Aras nehirleri Hazar Gölü'ne döküldüğü için kapalı havza özelliği gösterir.\nIII. Asi Nehri, Türkiye sınırlarından doğup Lübnan topraklarından Akdeniz'e dökülür.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Fırat ve Dicle ülkemizden doğarak Basra Körfezi'ne ulaşan açık havza akarsularıdır; Kura ve Aras ise Hazar Gölü'ne dökülerek kapalı havza oluşturur. Asi Nehri Türkiye'den doğup Lübnan'a değil, Lübnan Dağları'ndan doğup Hatay topraklarından Akdeniz'e dökülür.",
+      "ilgili_kavramlar": ["Akarsu Havzaları", "Kura-Aras", "Asi Nehri"]
+    },
+    {
+      "id": "gk-t20-s08",
+      "kazanim": "Türkiye'deki endüstriyel madenlerin kullanım alanlarını ve yataklarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de çıkarılan bazı madenlerin kullanım ve rezerv özelliklerine ilişkin;\n\nI. Kurşun ve çinko yatakları doğada genellikle bir arada bulunmaktadır.\nII. Barit, suda erimeyen bir maden olduğundan boya, cam, kimya ve kauçuk sanayisinde kullanılır.\nIII. Zımpara taşı yatakları Türkiye'de yalnızca Doğu Karadeniz'in yüksek kesimlerinde yoğunlaşmıştır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kurşun ve çinko cevherleri çoğu sahada birlikte çıkarılır; barit ise suda çözünmeme özelliği sayesinde boya, kimya ve sondaj gibi sektörlerde yaygın kullanılır. Zımpara taşı Doğu Karadeniz'de değil İzmir (Tire), Aydın (Söke), Muğla (Milas) ve Denizli (Tavas) gibi Ege yörelerinde yoğunlaşmıştır.",
+      "ilgili_kavramlar": ["Kurşun-Çinko", "Barit", "Zımpara Taşı"]
+    },
+    {
+      "id": "gk-t20-s09",
+      "kazanim": "Türkiye'nin kömür havzaları ile jeolojik oluşum dönemlerini ilişkilendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'deki fosil enerji kaynakları ve kömür havzalarıyla ilgili olarak;\n\nI. Taşkömürü, Zonguldak, Amasra ve Ereğli arasındaki havzada çıkarılarak demir-çelik sanayisinde enerji kaynağı olarak kullanılır.\nII. Linyit, Türkiye'nin büyük ölçüde üçüncü jeolojik devirde oluşması nedeniyle tüm bölgelerde rezervi bulunan bir kaynaktır.\nIII. Linyitin kalori değeri taşkömürüne göre çok daha yüksektir ve yalnızca tek bir ilde çıkarılır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Zonguldak-Amasra-Ereğli havzasındaki taşkömürü demir-çelik sanayisinin kuruluşunu belirlemiştir; linyit de üçüncü jeolojik zaman oluşumlu olması nedeniyle ülke genelinde yaygındır. Ancak linyitin kalori değeri taşkömürüne göre daha düşüktür ve Soma, Afşin-Elbistan, Yatağan, Seyitömer gibi pek çok merkezde çıkarılır.",
+      "ilgili_kavramlar": ["Taşkömürü", "Linyit", "Enerji Kaynakları"]
+    },
+    {
+      "id": "gk-t20-s10",
+      "kazanim": "Türkiye'nin kıyı şekilleri ile göreceli-mutlak konum faktörlerini ilişkilendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye kıyılarında görülen ve görülmeyen kıyı tiplerine ilişkin;\n\nI. Kapıdağı ve Sinop yarımadaları, kıyıya yakın bir adanın dalga biriktirmesiyle ana karaya bağlanması sonucu oluşan tombololardır.\nII. Büyükçekmece, Küçükçekmece ve Terkos gölleri, koy ağzının kıyı kordonuyla kapanmasıyla oluşan lagün gölleridir.\nIII. Haliç, fiyort ve skyer kıyı tipleri, Türkiye'de tüm deniz kıyılarında yaygın olarak görülen şekillerdir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kapıdağı ve Sinop tombolo (saplı ada), Büyükçekmece, Küçükçekmece ve Terkos ise lagün (kıyı set) göllerinin en bilinen örnekleridir. Türkiye'de gel-git genliği az olduğu için haliç, matematik konum nedeniyle kıyıya inen buzullar olmadığı için de fiyort ve skyer kıyı tipleri görülmez.",
+      "ilgili_kavramlar": ["Tombolo", "Lagün", "Kıyı Tipleri"]
+    },
+    {
+      "id": "gk-t20-s11",
+      "kazanim": "Karstik aşındırma ile delta oluşumu arasındaki ilişkiyi saha senaryosunda açıklama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise coğrafya öğretmeni, Antalya Bölümü'ne düzenlediği gezi sırasında öğrencilere 'Karadeniz'de Kızılırmak ve Yeşilırmak geniş deltalar oluştururken Antalya kıyılarındaki akarsuların belirgin deltalar oluşturamaması' sorusunu yöneltir. Öğretmenin karstik kayaç yapısı üzerinden vermesi gereken en doğru bilimsel açıklama aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Bu bölgede okyanusa özgü büyük gel-git dalgaları etkilidir",
+        "B": "Bölgede yağışlar yıl boyunca düzenli ve kar şeklindedir",
+        "C": "Akarsuların çoğunluğu kapalı havza özelliği taşımaktadır",
+        "D": "Kıyı boyunca buzulların getirdiği morenler birikmektedir",
+        "E": "Suda çözünen kayaçlar taşınan katı alüvyonu azaltmaktadır"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Antalya Bölümü'nde yaygın olan karstik kayaçlarda akarsular daha çok kimyasal aşındırma yaptığı için taşıdıkları katı alüvyon miktarı azalır ve bu durum delta oluşumunu güçleştirir. Türkiye'nin okyanusa kıyısı olmadığı için etkili gel-git dalgaları görülmez ve bu kıyılardaki akarsular açık havza niteliğindedir.",
+      "ilgili_kavramlar": ["Delta Oluşumu", "Karstik Arazi", "Kimyasal Aşındırma"]
+    },
+    {
+      "id": "gk-t20-s12",
+      "kazanim": "Türkiye'de sirk gölleri ve yüksek dağlık alanların yerini belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, öğrencilerin Türkiye'nin doğal göl çeşitliliğini yerinde incelemesi için 'Buzul (Sirk) Gölleri' temalı bir araştırma dosyası hazırlatmak ister. Öğrencilerin katalogda yer vereceği sirk gölleri ve bulunduğu dağ eşleştirmelerinde aşağıdaki dağ gruplarından hangisine yönelmeleri en uygundur?",
+      "siklar": {
+        "A": "Ege'deki Boz, Yunt ve Aydın kırıklı dağları",
+        "B": "Kaçkar, Cilo ve Süphan yüksek dağları",
+        "C": "Çatalca-Kocaeli alçak aşınım platosu",
+        "D": "Bafra ve Çarşamba delta ovaları",
+        "E": "Gediz ve Büyük Menderes grabenleri"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Sirk gölleri, buzulların yüksek dağlarda oluşturduğu çukurların sularla dolmasıyla oluşur ve ülkemizde Kaçkar, Cilo, Süphan, Aladağlar, Bolkar ve Uludağ gibi yüksek dağlarda bulunur. Ege'deki kırıklı dağların yüksekliği yetersiz olduğundan ve delta ovaları kıyı seviyesinde yer aldığından bu alanlarda sirk gölü görülmez.",
+      "ilgili_kavramlar": ["Sirk Gölleri", "Kaçkar Dağları", "Cilo Dağı"]
+    },
+    {
+      "id": "gk-t20-s13",
+      "kazanim": "Orman varlığı ve çölleşmeyle mücadeleyi okul projesi kapsamında yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulun Çevre ve İklim Kulübü, 11 Kasım Millî Ağaçlandırma Günü kapsamında 'Türkiye'nin Orman Varlığı ve Çölleşmeyle Mücadele' başlıklı bir sunum hazırlar. Öğrenciler sunumda Türkiye yüzölçümünün yaklaşık %29,4'ünün ormanlarla kaplı olduğunu vurgular. Öğretmenin rüzgâr erozyonunun başarılı bir ağaçlandırmayla önlendiğine somut örnek olarak sunuma eklemesini önereceği yöre aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kıyıda yer alan Rize-Fındıklı vadisi",
+        "B": "Sürekli yağış alan Trabzon-Maçka dağlık yöresi",
+        "C": "Yoğun nemli Kastamonu-Cide kıyı şeridi",
+        "D": "Kumul ıslahı yapılan Konya-Karapınar yöresi",
+        "E": "Kıvrımlı dağlık Artvin-Borçka çevresi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Konya-Karapınar yöresi, Türkiye'de rüzgâr biriktirmesi sonucu oluşan kumulların ağaçlandırma ve ıslah çalışmalarıyla durdurulabildiği en somut örnektir. Türkiye'nin orman oranı yaklaşık %29,4 olup Rize, Trabzon ve Artvin gibi Doğu Karadeniz yöreleri zaten yoğun nem ve doğal orman örtüsüne sahiptir.",
+      "ilgili_kavramlar": ["Orman Varlığı", "%29,4", "Konya-Karapınar"]
+    },
+    {
+      "id": "gk-t20-s14",
+      "kazanim": "Akarsuların genel özellikleri ile ekonomik kullanımlarını senaryoda analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğünün düzenlediği coğrafya proje yarışmasında bir öğrenci grubu 'Türkiye Akarsularının Ulaşıma Elverişlilik Durumu ve Alternatif Turizm Potansiyeli' konusunu seçer. Öğrencilerin Türkiye'deki akarsuların yatak eğimlerinin fazla olması nedeniyle hangi iki sonucu doğrudan raporlarında vurgulamaları beklenir?",
+      "siklar": {
+        "A": "Yüksek enerji potansiyeli ve rafting elverişliliği",
+        "B": "Sakin akış rejimi ve geniş nehir taşımacılığı imkânı",
+        "C": "Denge profiline ulaşma ve düşük aşındırma",
+        "D": "Yıl boyu sabit debi ve düşük alüvyon yükü",
+        "E": "Tüm kıyılarda düzenli okyanus gel-git etkisi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Türkiye'nin genç ve engebeli yapısı nedeniyle akarsuların yatak eğimi ve akış hızı fazladır; bu durum enerji potansiyelini artırır ve rafting turizmine elverişlilik sağlar. Aynı nedenle akarsular denge profiline ulaşmamıştır ve ulaşıma elverişli değildir.",
+      "ilgili_kavramlar": ["Yatak Eğimi", "Hidroelektrik Potansiyel", "Rafting"]
+    },
+    {
+      "id": "gk-t20-s15",
+      "kazanim": "Türkiye'nin enerji ve maden arama kapasitesini güncel verilerle ilişkilendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen lisesinde düzenlenen 'Türkiye'nin Maden ve Enerji Bağımsızlığı' çalıştayında öğretmen, kaya tuzu ve göl tuzunun başlıca üretim alanları ile denizlerdeki hidrokarbon arama kapasitesini özetler. Öğretmenin sunumda kullandığı kartlarda aşağıdakilerden hangisi doğru bir eşleştirme ve bilgi olarak yer alır?",
+      "siklar": {
+        "A": "Tektonik olmayan Tuz Gölü ve 2 sondaj gemisi",
+        "B": "Karstik oluşumlu Çamaltı Tuzlası ve 1 sondaj gemisi",
+        "C": "Tuz Gölü ile Çamaltı Tuzlası ve 6 sondaj gemisi",
+        "D": "Yalnızca Karadeniz kaya tuzu ve 3 sondaj gemisi",
+        "E": "Buzul kökenli Tuz Gölü ve 4 sondaj gemisi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Türkiye'deki tuz üretiminin büyük bölümü tektonik oluşumlu Tuz Gölü ile İzmir Çamaltı Tuzlası'ndan sağlanır; ülkemizin denizlerdeki enerji arama filosunda ise 6 sondaj gemisi bulunmaktadır. Tuz Gölü buzul ya da karstik değil tektonik oluşumlu bir göldür.",
+      "ilgili_kavramlar": ["Tuz Gölü", "Çamaltı Tuzlası", "Sondaj Gemisi"]
+    }
+  ]
+}

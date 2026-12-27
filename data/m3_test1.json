@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-3",
+  "modul_adi": "Beceriler Çerçevesi (Kavramsal Beceriler, Eğilimler, SDB, Okuryazarlık)",
+  "test_no": 1,
+  "test_adi": "Kavramsal Beceriler Genel Yapısı, Temel Beceriler (KB1) ve Aşamalılık İlkesi",
+  "sorular": [
+    {
+      "id": "m3-t1-s01",
+      "kazanim": "TYMM'de kavramsal becerilerin iç içe geçmiş üç boyutunu ve kavramsal beceri teriminin amacını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre kavramsal beceriler, iç içe geçmiş üç farklı boyut içeren geniş bir beceri kümesi olarak tanımlanmıştır. Aşağıdakilerden hangisi bu üç boyut arasında **yer almaz**?",
+      "siklar": {
+        "A": "Temel beceriler",
+        "B": "Bütünleşik beceriler",
+        "C": "Üst düzey düşünme becerileri",
+        "D": "Sosyal yaşam becerileri",
+        "E": "Kavramsal beceri kümesinin ilişkisel süreç bileşenleri"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'in Kavramsal Beceriler başlığında bu beceri kümesinin iç içe geçmiş temel, bütünleşik ve üst düzey düşünme olmak üzere üç boyuttan oluştuğu ve 'kavramsal beceri' teriminin becerilerin ilişkisel süreç bileşenlerini ifade etmek üzere kullanıldığı belirtilir. Sosyal yaşam becerileri ise kavramsal becerilerin değil, Sosyal-Duygusal Öğrenme Becerileri (SDB2) yapısının bir bileşenidir.",
+      "ilgili_kavramlar": ["Kavramsal Beceriler", "Temel Beceriler", "Bütünleşik Beceriler", "Üst Düzey Düşünme Becerileri"]
+    },
+    {
+      "id": "m3-t1-s02",
+      "kazanim": "Temel Beceriler (KB1) kapsamındaki eylemleri bütünleşik becerilerden ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde 'karmaşık bir süreç gerektirmeden edinilen, gözlenebilen eylemler' olarak tanımlanan Temel Beceriler (KB1) arasında aşağıdakilerden hangisi **bulunmaz**?",
+      "siklar": {
+        "A": "Ölçmek ve kaydetmek",
+        "B": "Saymak ve seçmek",
+        "C": "Çelişki gidermek",
+        "D": "İşaret etmek ve çevirmek",
+        "E": "Çizmek ve sunmak"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de saymak, okumak, yazmak, çizmek, bulmak, seçmek, belirlemek, işaret etmek, ölçmek, sunmak, çevirmek ve kaydetmek gibi karmaşık bir süreç gerektirmeyen gözlenebilir eylemler Temel Beceriler (KB1) olarak örneklenir. Çelişki gidermek ise dört süreç bileşeniyle modellenen bir Bütünleşik Beceri (KB2.1) olduğu için temel beceri değildir.",
+      "ilgili_kavramlar": ["Temel Beceriler (KB1)", "Bütünleşik Beceriler (KB2)", "Çelişki Giderme"]
+    },
+    {
+      "id": "m3-t1-s03",
+      "kazanim": "TYMM Öğrenme Çıktıları Çerçevesinde beceri gelişiminin bütüncül boyutlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nin 'Öğrenme Çıktıları Çerçevesi' giriş bölümüne göre öğrencilerin beceri gelişimi hangi boyutları içeren bütüncül bir yapıda ele alınmaktadır?",
+      "siklar": {
+        "A": "Yalnızca bilişsel, teknolojik ve mesleki yeterlikleri içeren boyutlarda",
+        "B": "Zihinsel, sosyal-duygusal, fiziksel ve ahlaki boyutları içeren yapıda",
+        "C": "Ekonomik, kurumsal, idari ve yönetsel yeterlikleri içeren yapıda",
+        "D": "Sadece temel okuma, yazma ve sayısal işlem becerilerini içeren yapıda",
+        "E": "Kültürel, sanatsal ve sportif yarışma çıktılarından oluşan boyutlarda"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 1.4.1 Öğrenme Çıktıları Çerçevesi bölümünde becerilerin gelişiminin zihinsel, sosyal-duygusal, fiziksel ve ahlaki boyutları içeren bütüncül bir yapıda ele alındığı açıkça vurgulanır. Becerileri yalnızca bilişsel-teknolojik ya da ekonomik-idari yeterliklerle sınırlayan seçenekler modelin bütüncül insan yaklaşımıyla örtüşmez.",
+      "ilgili_kavramlar": ["Öğrenme Çıktıları Çerçevesi", "Bütüncül Gelişim", "Beceri Boyutları"]
+    },
+    {
+      "id": "m3-t1-s04",
+      "kazanim": "Temel, bütünleşik ve üst düzey düşünme becerileri arasındaki aşamalılık ilkesini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde Kavramsal Beceriler yapısına ve aşamalılık ilkesine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Temel ve bütünleşik beceriler arasında katı bir aşamalılık ilişkisi bulunmamaktadır.\nII. Temel ve bütünleşik beceriler, üst düzey düşünme becerilerinin gerçekleştirilmesinin alt yapısını oluşturur.\nIII. Öğretim programları, soyut zihinsel süreçleri daha anlaşılır ve adımlanabilir bir yapıda görünür kılar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de temel ve bütünleşik beceriler arasında bir aşamalılık ilişkisi bulunmadığı, bu becerilerin üst düzey düşünme becerilerinin hayata geçirilmesinde alt yapıyı oluşturduğu ve öğretim programlarının soyut zihinsel süreçleri anlaşılır ve adımlanabilir bir yapıda görünür hâle getirdiği açıkça ifade edilir. Dolayısıyla üç öncülün tümü kaynak metinle birebir uyumludur.",
+      "ilgili_kavramlar": ["Aşamalılık İlkesi", "Kavramsal Beceriler", "Üst Düzey Düşünme Becerileri"]
+    },
+    {
+      "id": "m3-t1-s05",
+      "kazanim": "Temel beceriler, bütünleşik beceriler ve üst düzey düşünme becerileri arasındaki yapısal farkları ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki kavramsal beceri boyutlarının ayırt edici özelliklerine ilişkin aşağıdaki yargılardan hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Temel beceriler karmaşık bir süreç gerektirmeden edinilen gözlenebilir eylemleri ifade eder.",
+        "B": "Bütünleşik beceriler süreç modellemesi yapılabilen eylemleri ifade eder ve yirmi tanedir.",
+        "C": "Üst düzey düşünme becerileri bütünleşik becerilerden en az ikisini içeren çok boyutlu süreçlerdir.",
+        "D": "Temel beceriler tamamlanmadan bütünleşik becerilerin hiçbir aşamasına kesinlikle geçilemez.",
+        "E": "Kavramsal beceri terimi, becerilerin ilişkisel süreç bileşenlerini ortak yapıda tanımlamak için kullanılır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de temel ve bütünleşik beceriler arasında bir aşamalılık ilişkisi bulunmadığı iki kez vurgulanmaktadır; dolayısıyla temel beceriler bitmeden bütünleşik becerilere geçilemeyeceği yargısı yanlıştır. Üst düzey düşünme becerilerinin en az iki bütünleşik beceriyi içermesi ve bütünleşik becerilerin süreç modellemesi yapılabilen 20 beceriden oluşması metindeki doğru tanımlardır.",
+      "ilgili_kavramlar": ["Aşamalılık İlkesi", "Süreç Modellemesi", "Temel Beceriler", "Bütünleşik Beceriler"]
+    },
+    {
+      "id": "m3-t1-s06",
+      "kazanim": "Kavramsal becerilerin niceliksel dağılımını ve süreç modellemesi kapsamını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde yer alan kavramsal beceri kategorileri incelendiğinde aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Bütünleşik Beceriler (KB2) başlığı altında yirmi farklı beceri süreç bileşenleriyle tanımlanmıştır.\nII. Üst Düzey Düşünme Becerileri (KB3) başlığı altında üç temel beceri tanımlanmıştır.\nIII. Temel Beceriler (KB1) başlığı altında yer alan her bir eylem için ayrı süreç bileşeni tablosu oluşturulmuştur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de KB2 altında 20 bütünleşik beceri ve KB3 altında karar verme, problem çözme ve eleştirel düşünme olmak üzere 3 üst düzey düşünme becerisi süreç bileşenleriyle tanımlanmıştır. III. öncül yanlıştır çünkü temel beceriler karmaşık bir süreç gerektirmeden edinilen eylemler olarak tanımlanır ve süreç modellemesi KB1 için değil KB2 ve KB3 için yapılmıştır.",
+      "ilgili_kavramlar": ["KB1", "KB2", "KB3", "Süreç Bileşenleri"]
+    },
+    {
+      "id": "m3-t1-s07",
+      "kazanim": "Süreç modellemesi yapılabilen bütünleşik beceriler ile temel beceri eylemlerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Aşağıdaki eylem çiftlerinden hangisinde birinci eylem Temel Beceriler (KB1) kapsamında, ikinci eylem ise süreç modellemesi yapılabilen Bütünleşik Beceriler (KB2) kapsamında yer almaktadır?",
+      "siklar": {
+        "A": "Belirlemek – Kaydetmek",
+        "B": "Sorgulamak – Çözümlemek",
+        "C": "Okumak – Karar vermek",
+        "D": "Ölçmek – Sınıflandırmak",
+        "E": "Yorumlamak – Çizmek"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de 'ölçmek' doğrudan Temel Beceriler (KB1) arasında sayılırken, 'sınıflandırmak' dört süreç bileşeniyle tanımlanan KB2.5 Bütünleşik Becerisi kapsamında yer alır. 'Okumak – Karar vermek' çiftinde ikinci eylem KB2 değil KB3 (Üst Düzey Düşünme Becerisi), 'Sorgulamak – Çözümlemek' çiftinde ise her iki eylem de KB2 kapsamındadır.",
+      "ilgili_kavramlar": ["Temel Beceriler (KB1)", "Sınıflandırma (KB2.5)", "Karar Verme (KB3.1)"]
+    },
+    {
+      "id": "m3-t1-s08",
+      "kazanim": "Okul yöneticisinin zümre planlamasında aşamalılık ilkesine ilişkin yanlış uygulamayı düzeltmesi",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda yapılan sene başı zümre toplantısında bazı öğretmenler, 'Önce birinci dönemde yalnız temel becerileri (KB1) bitirelim, ikinci dönemde sırayla bütünleşik becerilere (KB2) geçelim; üst düzey düşünme becerilerini ise son sınıflara bırakalım.' önerisinde bulunmuştur. Türkiye Yüzyılı Maarif Modeli Ortak Metni'ni esas alan okul müdürünün bu öneriye yönelik en doğru yönlendirmesi aşağıdakilerden hangisi olmalıdır?",
+      "siklar": {
+        "A": "Temel ve bütünleşik beceriler arasında aşamalılık bulunmadığından bunların birbirinden kopuk dönemlere bölünmemesi gerekir.",
+        "B": "Temel beceriler öğretim yılının ilk yarısında bitirilmeden hiçbir bütünleşik beceriye geçilmemesi modelin zorunlu kuralıdır.",
+        "C": "Üst düzey düşünme becerileri bütünleşik becerilerden bağımsız olduğu için tüm sınıflarda tek başına doğrudan işlenmelidir.",
+        "D": "Bütünleşik beceriler yalnızca sayısal derslerde, temel beceriler ise yalnızca sözel derslerde ayrılarak planlanmalıdır.",
+        "E": "Kavramsal beceriler arasındaki katı hiyerarşiyi korumak adına yirmi bütünleşik beceri numaralarına göre sırayla işlenmelidir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de temel ve bütünleşik beceriler arasında aşamalılık ilişkisi bulunmadığı ve bu becerilerin üst düzey düşünme becerilerinin gerçekleştirilmesinin alt yapısını oluşturduğu açıkça vurgulanır. Bütünleşik becerilerin numaralarına göre katı bir hiyerarşiyle işlenmesi ya da temel beceriler bitmeden bütünleşik becerilere geçilmemesi modelin iç içe geçmiş yapısıyla çelişir.",
+      "ilgili_kavramlar": ["Aşamalılık İlkesi", "Okul Yöneticisi Rehberliği", "Kavramsal Beceriler"]
+    },
+    {
+      "id": "m3-t1-s09",
+      "kazanim": "Ders etkinliğinde KB1 ile sınırlı kalan uygulamayı KB2 ve zihinsel süreç somutlaştırmasıyla geliştirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir öğretmen, işlediği temada öğrencilerin yalnızca metindeki sayıları bulma, belirli kavramları seçme, grafikleri çizme ve verileri deftere kaydetme etkinlikleriyle dersi tamamladığını fark etmiştir. Öğrencilerin soyut zihinsel süreçleri adımlanabilir biçimde somutlaştırmasını hedefleyen bu öğretmenin bir sonraki derste öncelikle yapması gereken düzenleme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Bulma, seçme ve kaydetme eylemlerini öğrencilerin hızını artırmak amacıyla daha fazla tekrar ettirmek",
+        "B": "Süreç modellemesi yapılabilen bütünleşik becerileri işe koşarak gözlenebilir eylemleri zihinsel ürünlere taşımak",
+        "C": "Temel becerileri öğretim sürecinden tamamen çıkararak dersin bütününü yalnızca ezbere dayalı soru çözümüne ayırmak",
+        "D": "Ölçme ve sunma gibi diğer temel becerileri ekleyip süreç bileşeni gerektiren etkinlikleri müfredat dışına itmek",
+        "E": "Beceri gelişimini yalnızca zihinsel boyutta tutarak sosyal-duygusal ve ahlaki etkileşimleri ders tasarımından ayırmak"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Öğretmenin mevcut etkinlikleri (bulmak, seçmek, çizmek, kaydetmek) yalnızca Temel Beceriler (KB1) düzeyindedir. Ortak Metin'e göre soyut fikirleri ve karmaşık süreçleri eyleme dönüştürerek zihinsel süreçleri somutlaştırmak için süreç modellemesi yapılabilen Bütünleşik Becerilerin (KB2) ve bunlarla beslenen üst düzey düşünme süreçlerinin işe koşulması gerekir; temel becerileri tamamen çıkarmak ise alt yapıyı zedeleyeceği için yanlıştır.",
+      "ilgili_kavramlar": ["Temel Beceriler (KB1)", "Bütünleşik Beceriler (KB2)", "Soyut Zihinsel Süreçler"]
+    },
+    {
+      "id": "m3-t1-s10",
+      "kazanim": "Öğrenme çıktıları çerçevesinde değişen çağın gereksinimlerine uygun bütüncül beceri politikasını okul düzeyinde yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede ölçme-değerlendirme komisyonu, öğrencilerin beceri gelişimini izlerken yalnız yazılı sınavlardaki bilgi hatırlama puanlarını dikkate aldıklarını, becerilerin duyuşsal, fiziksel ve ahlaki yansımalarını raporlamadıklarını belirtmiştir. Türkiye Yüzyılı Maarif Modeli'nin Öğrenme Çıktıları Çerçevesi bağlamında okul yöneticisinin yapması gereken değerlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğrenme çıktıları çerçevesi yalnızca zihinsel faaliyetlerle sınırlı olduğundan komisyonun mevcut uygulaması yeterlidir.",
+        "B": "Değerler ve eğilimler okul dışı alanın konusu olduğu için öğretim programlarıyla ilişkilendirilmesi beklenmez.",
+        "C": "Beceri gelişimi zihinsel, sosyal-duygusal, fiziksel ve ahlaki boyutlarıyla bütüncül ele alındığından izleme genişletilmelidir.",
+        "D": "Beceri izleme süreçleri yalnızca üst düzey düşünme becerileri üzerinden yürütülerek temel ve bütünleşik beceriler göz ardı edilmelidir.",
+        "E": "Sosyal ve teknolojik değişimler bilgi ve beceri farklılaşması gerektirmediğinden mevcut tek boyutlu izleme korunmalıdır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'in 1.4.1 Öğrenme Çıktıları Çerçevesi bölümünde hızlı değişim ve dönüşüm çağında bilgi-becerilerin farklılaştığı, eğilimlerin işe koşulup değerlerin tabii biçimde kazandırıldığı ve beceri gelişiminin zihinsel, sosyal-duygusal, fiziksel ve ahlaki boyutları içeren bütüncül bir yapıda ele alındığı vurgulanır. Yalnız zihinsel faaliyetlerle veya üst düzey becerilerle sınırlı kalan değerlendirme bu bütüncüllüğe aykırıdır.",
+      "ilgili_kavramlar": ["Öğrenme Çıktıları Çerçevesi", "Bütüncül Beceri Gelişimi", "Okul Yönetimi"]
+    }
+  ]
+}

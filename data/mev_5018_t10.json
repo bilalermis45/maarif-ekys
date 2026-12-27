@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5018",
+  "modul_adi": "5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+  "test_no": 10,
+  "test_adi": "5018 Sayılı Kanun — Test 10 (Kamu Hesapları, Muhasebe Sistemi ve Muhasebe Yetkilisi)",
+  "sorular": [
+    {
+      "id": "mev-5018-t10-s01",
+      "kazanim": "Devlet Muhasebesi Standartları Kurulunun bağlı olduğu bakanlığı ve standartların yayımlanma usulünü bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre genel yönetim kapsamındaki kamu idarelerinde uygulanacak muhasebe ve raporlama standartlarını belirleyen Devlet Muhasebesi Standartları Kurulu hangi kurum bünyesinde oluşturulur?",
+      "siklar": {
+        "A": "Hazine ve Maliye Bakanlığı bünyesinde",
+        "B": "Sayıştay Başkanlığı denetim dairesi bünyesinde",
+        "C": "Türkiye Büyük Millet Meclisi Plan ve Bütçe Komisyonunda",
+        "D": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı bünyesinde",
+        "E": "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumunda"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'un 49'uncu maddesi uyarınca genel yönetim kapsamındaki kamu idarelerinde uygulanacak muhasebe ve raporlama standartları, Hazine ve Maliye Bakanlığı bünyesinde oluşturulan Devlet Muhasebesi Standartları Kurulu tarafından belirlenir ve Resmî Gazete'de yayımlanır. En güçlü çeldirici olan B şıkkındaki Sayıştay Başkanlığı ise Kurulun bünyesinde yer aldığı kurum değil, Kurula temsilci veren kuruluşlardan biridir.",
+      "ilgili_kavramlar": [
+        "Devlet Muhasebesi Standartları Kurulu",
+        "Hazine ve Maliye Bakanlığı",
+        "Muhasebe Standartları",
+        "5018 Madde 49"
+      ]
+    },
+    {
+      "id": "mev-5018-t10-s02",
+      "kazanim": "Malî yılın bitiminden sonraki mahsup dönemi süresi ile uzatma sınırlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre malî yılın bitimine kadar fiilen yapılmış olup mahsup edilememiş ödemelerin mahsup işlemleri, malî yılın bitimini izleyen ne kadar süre içinde yapılabilir?",
+      "siklar": {
+        "A": "Malî yılın bitimini izleyen on beş iş günü içinde",
+        "B": "Malî yılın bitimini izleyen iki aylık süre içinde",
+        "C": "Malî yılın bitimini izleyen bir ay içinde",
+        "D": "Malî yılın bitimini izleyen üç aylık dönem içinde",
+        "E": "Malî yılın bitimini izleyen kırk beş gün içinde"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'un 51'inci maddesine göre kamu hesapları malî yıl esasına göre tutulur ve malî yılın bitimine kadar fiilen yapılmış ödemelerden mahsup edilememiş olanların mahsup işlemleri, ödenekleri saklı tutulmak suretiyle malî yılın bitimini izleyen bir ay içinde yapılabilir. En güçlü çeldirici olan B şıkkındaki iki aylık süre ise zorunlu hâllerde Hazine ve Maliye Bakanlığınca diğer işlemler için verilebilecek azami uzatma süresidir.",
+      "ilgili_kavramlar": [
+        "Mahsup Dönemi",
+        "Malî Yıl Esası",
+        "Bir Ay",
+        "5018 Madde 51"
+      ]
+    },
+    {
+      "id": "mev-5018-t10-s03",
+      "kazanim": "Malî istatistiklerin Sayıştay tarafından değerlendirilme dönemini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre bir yıla ait malî istatistikler, hazırlanma, yayımlanma, doğruluk ve güvenilirlik bakımından izleyen yılın hangi ayında Sayıştay tarafından değerlendirilir?",
+      "siklar": {
+        "A": "İzleyen yılın Ocak ayı içinde değerlendirilir",
+        "B": "İzleyen yılın Şubat ayı içinde değerlendirilir",
+        "C": "İzleyen yılın Nisan ayı içinde değerlendirilir",
+        "D": "İzleyen yılın Haziran ayı içinde değerlendirilir",
+        "E": "İzleyen yılın Mart ayı içinde değerlendirilir"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'un 54'üncü maddesi uyarınca bir yıla ait malî istatistikler izleyen yılın Mart ayı içinde hazırlanma, yayımlanma, doğruluk, güvenilirlik ve önceden belirlenmiş standartlara uygunluk bakımından Sayıştay tarafından değerlendirilir ve rapor TBMM ile Hazine ve Maliye Bakanlığına gönderilir. En güçlü çeldirici olan D şıkkındaki Haziran ayı ise kesin hesap kanun teklifinin TBMM'ye sunulma dönemiyle karıştırılmaktadır.",
+      "ilgili_kavramlar": [
+        "Malî İstatistikler",
+        "Sayıştay Değerlendirmesi",
+        "Mart Ayı",
+        "5018 Madde 54"
+      ]
+    },
+    {
+      "id": "mev-5018-t10-s04",
+      "kazanim": "5018 sayılı Kanun'a göre muhasebe kayıt zamanı ve belgeye dayanma esaslarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun muhasebe sistemi ve kayıt zamanına ilişkin hükümlerine göre:\nI. Bir ekonomik değer yaratıldığında, başka bir şekle dönüştürüldüğünde, mübadeleye konu edildiğinde, el değiştirdiğinde veya yok olduğunda muhasebeleştirilir.\nII. Bütün malî işlemlerin muhasebeleştirilmesi ve her muhasebe kaydının mutlaka bir belgeye dayanması şarttır.\nIII. Genel yönetim kapsamındaki kamu idarelerinin detaylı hesap planları, her idarenin kendi üst yöneticisi tarafından bağımsız olarak belirlenir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'un 50'nci maddesine göre tahakkuk esaslı muhasebe gereği ekonomik bir değer yaratıldığında, dönüştürüldüğünde, mübadeleye konu edildiğinde, el değiştirdiğinde veya yok olduğunda muhasebeleştirilir ve her kaydın belgeye dayanması zorunludur. III. öncül yanlıştır; çünkü 49'uncu maddeye göre genel yönetim kapsamındaki kamu idarelerinin detaylı hesap planlarına ilişkin hususlar üst yöneticilerce değil, Hazine ve Maliye Bakanlığınca belirlenir.",
+      "ilgili_kavramlar": [
+        "Kayıt Zamanı",
+        "Tahakkuk Esası",
+        "Belgeye Dayanma",
+        "Detaylı Hesap Planı"
+      ]
+    },
+    {
+      "id": "mev-5018-t10-s05",
+      "kazanim": "Malî istatistiklerin yayımlanma periyotları ve veri göndermeme yaptırımını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nda düzenlenen malî istatistiklerle ilgili olarak:\nI. Merkezî yönetim kapsamındaki kamu idarelerine ait malî istatistikler Hazine ve Maliye Bakanlığınca aylık olarak yayımlanır.\nII. Genel yönetim kapsamındaki kamu idarelerine ait konsolide malî istatistikler üçer aylık dönemler itibarıyla yayımlanır.\nIII. Verileri süresinde göndermeyenlere Hazine ve Maliye Bakanlığınca bir ay ek süre verilir; buna rağmen gönderilmezse ilgili yöneticilere idari para cezası uygulanması bilgi verme yükümlülüğünü ortadan kaldırır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'un 53'üncü maddesine göre merkezî yönetim malî istatistikleri aylık, genel yönetim malî istatistikleri ise üçer aylık dönemler itibarıyla Hazine ve Maliye Bakanlığınca yayımlanır. III. öncül yanlıştır; çünkü ek süre sonunda verilerin gönderilmemesi hâlinde uygulanan bir aylık net ödeme tutarındaki idari para cezası, Kanun'un açık hükmü gereği bilgi verme yükümlülüğünü ortadan kaldırmaz.",
+      "ilgili_kavramlar": [
+        "Malî İstatistik Yayımlama",
+        "Üçer Aylık Dönem",
+        "Bir Ay Ek Süre",
+        "Bilgi Verme Yükümlülüğü"
+      ]
+    },
+    {
+      "id": "mev-5018-t10-s06",
+      "kazanim": "Muhasebe yetkilisinin ödeme aşamasındaki kontrol unsurları ve eksik belge iade süresini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre muhasebe yetkililerinin ödeme aşamasındaki görev ve sorumluluklarıyla ilgili olarak:\nI. Yetkililerin imzasını, mevzuatında sayılan belgelerin tam olmasını, maddi hata bulunup bulunmadığını ve hak sahibinin kimliğini kontrol ederler.\nII. Belgesi eksik veya hatalı olan ödeme emri belgelerini, düzeltilmek veya tamamlanmak üzere en geç bir iş günü içinde gerekçeleriyle birlikte harcama yetkilisine yazılı olarak gönderirler.\nIII. Muhasebe yetkilisi mutemetleri doğrudan harcama yetkilisine karşı sorumlu olup muhasebe yetkilisine hesap vermezler.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'un 61'inci maddesine göre muhasebe yetkilileri imza, belge tamlığı, maddi hata ve hak sahibinin kimliği olmak üzere dört unsuru kontrol eder; eksik veya hatalı ödeme emri belgelerini en geç bir iş günü içinde gerekçeleriyle birlikte yazılı olarak harcama yetkilisine iade eder. III. öncül yanlıştır; çünkü muhasebe yetkilisi mutemetleri harcama yetkilisine değil, doğrudan muhasebe yetkilisine karşı sorumludur.",
+      "ilgili_kavramlar": [
+        "Muhasebe Yetkilisi",
+        "Bir İş Günü İade",
+        "Muhasebe Yetkilisi Mutemedi",
+        "5018 Madde 61"
+      ]
+    },
+    {
+      "id": "mev-5018-t10-s07",
+      "kazanim": "Muhasebe yetkilisinin atanma usulü ile mahsup dönemi uzatma yetkisini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre kamu hesapları ve muhasebe yetkililerine ilişkin aşağıdakilerden hangileri doğrudur?\nI. Zorunlu hâllerde mahsup dönemi Hazine ve Maliye Bakanlığı tarafından bütçe giderleri için bir ay, diğer işlemlerde iki ayı geçmemek üzere uzatılabilir.\nII. Genel bütçe kapsamındaki kamu idarelerinin muhasebe yetkilileri Hazine ve Maliye Bakanlığınca, diğer kamu idarelerinin muhasebe yetkilileri üst yöneticiler tarafından atanır.\nIII. Türkiye Büyük Millet Meclisi ve Sayıştay'ın muhasebe hizmetleri Türkiye Büyük Millet Meclisi Başkanı tarafından görevlendirilen muhasebe yetkililerince yürütülür.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'un 51, 62 ve 78'inci maddelerine göre mahsup dönemi zorunlu hâllerde Hazine ve Maliye Bakanlığınca bütçe giderleri için 1 ay, diğer işlemlerde 2 ayı geçmemek üzere uzatılabilir; genel bütçe idarelerinin muhasebe yetkilileri Hazine ve Maliye Bakanlığınca, diğer idarelerinki üst yöneticilerce atanır; TBMM ve Sayıştay'ın muhasebe hizmetleri ise TBMM Başkanınca görevlendirilen muhasebe yetkililerince yerine getirilir. B şıkkı III. öncülü dışladığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "Mahsup Süresi Uzatımı",
+        "Muhasebe Yetkilisi Atanması",
+        "TBMM ve Sayıştay Muhasebesi",
+        "5018 Madde 62"
+      ]
+    },
+    {
+      "id": "mev-5018-t10-s08",
+      "kazanim": "Eksik belgeli ödeme emri belgesinin iade süresini ve usulünü vaka senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe millî eğitim müdürlüğüne bağlı ortaokulun onarım giderine ilişkin ödeme emri belgesi malmüdürlüğüne gönderilmiştir. Muhasebe yetkilisi yaptığı incelemede fatura üzerindeki tutar ile ödeme emri belgesi arasında maddi hata bulunduğunu ve muayene kabul tutanağının eksik olduğunu tespit etmiştir. 5018 sayılı Kanun'a göre muhasebe yetkilisinin bu durumda yapması gereken doğru işlem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ödemeyi geçici olarak yapıp eksik belgelerin beş iş günü içinde tamamlanmasını istemelidir.",
+        "B": "Harcama yetkilisiyle telefonla görüşüp maddi hatayı kendi kalemiyle düzelterek ödemeyi yapmalıdır.",
+        "C": "Ödeme yapmayarak belgeyi en geç bir iş günü içinde gerekçesiyle harcama yetkilisine yazılı iade etmelidir.",
+        "D": "Ödeme emri belgesini doğrudan ilçe kaymakamına göndererek harcama yetkilisi hakkında soruşturma açtırmalıdır.",
+        "E": "Belgeyi bir ay bekletip mahsup döneminde düzeltilmesi koşuluyla emanet hesabına alarak işlemi kapatmalıdır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'un 61'inci maddesi uyarınca muhasebe yetkilisi maddi hata veya belge eksikliği tespit ettiğinde kesinlikle ödeme yapamaz; belgesi eksik veya hatalı olan ödeme emri belgesini düzeltilmek veya tamamlanmak üzere en geç bir iş günü içinde gerekçeleriyle birlikte harcama yetkilisine yazılı olarak göndermek zorundadır. En güçlü çeldirici olan A şıkkı eksik belgeyle geçici ödeme yapılabileceğini öne sürdüğü için Kanun'a açıkça aykırıdır.",
+      "ilgili_kavramlar": [
+        "Ödeme Emri Belgesi İadesi",
+        "Maddi Hata",
+        "Bir İş Günü",
+        "Yazılı Gerekçe"
+      ]
+    },
+    {
+      "id": "mev-5018-t10-s09",
+      "kazanim": "Malî istatistik verilerinin süresinde gönderilmemesi hâlinde uygulanacak idari yaptırımı senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir özel bütçeli kamu idaresi, malî istatistiklere esas verilerini süresi içinde Hazine ve Maliye Bakanlığına göndermemiştir. Bakanlıkça verilen bir aylık ek süre sonunda da veriler iletilmeyince Hazine ve Maliye Bakanlığı ilgili idareden yaptırım uygulanmasını talep etmiştir. 5018 sayılı Kanun'a göre bu durumda kimlere, kim tarafından ve ne tutarda idari para cezası verilir?",
+      "siklar": {
+        "A": "Harcama yetkilisine Sayıştay tarafından bir aylık net ödemeler toplamının iki katı tutarında",
+        "B": "Malî hizmetler birimi yöneticisi ile muhasebe yetkilisine üst yönetici tarafından bir aylık net ödemeleri tutarında",
+        "C": "Üst yönetici ile iç denetçiye Hazine ve Maliye Bakanı tarafından bir aylık net ödemelerinin yarısı tutarında",
+        "D": "Malî hizmetler birimi yöneticisine Hazine ve Maliye Bakanlığınca bir aylık net ödemelerinin dörtte biri tutarında",
+        "E": "Muhasebe yetkilisi ile gerçekleştirme görevlisine ilgili bakan tarafından iki aylık brüt maaşları toplamı tutarında"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'un 53'üncü maddesine göre malî istatistik verilerinin verilen bir aylık ek süre sonunda da gönderilmemesi hâlinde, Hazine ve Maliye Bakanlığının talebi üzerine ilgili kamu idaresinin üst yöneticisi tarafından malî hizmetler birimi yöneticisi ile muhasebe yetkilisine, her türlü aylık, ödenek, zam ve tazminat dâhil bir aylık net ödemeler toplamı tutarında idari para cezası verilir. En güçlü çeldirici olan A şıkkındaki iki katı tutar ödenek üstü harcama cezasına aittir.",
+      "ilgili_kavramlar": [
+        "Malî İstatistik Yaptırımı",
+        "Üst Yönetici",
+        "Bir Aylık Net Ödeme",
+        "5018 Madde 53"
+      ]
+    },
+    {
+      "id": "mev-5018-t10-s10",
+      "kazanim": "Kamu idarelerince üretilen malların kendi tüketiminde kullanılması ve taşınmaz devri kurallarını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir mesleki ve teknik Anadolu lisesinin döner sermayesi dışındaki atölyesinde kamu idaresince üretilen sıraların bir kısmı okulun kendi dersliklerinde kullanılmış, ayrıca ihtiyaç fazlası taşınmazın başka bir kamu idaresine bedelsiz devri gündeme gelmiştir. 5018 sayılı Kanun'un taşınır ve taşınmazlara ilişkin hükümlerine göre bu iki işlemde uyulması gereken esaslar aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kendi tüketiminde kullanılan mallar kayda alınmaz; taşınmazlar ancak rayiç bedel karşılığında diğer kamu idarelerine satılabilir.",
+        "B": "Üretilen mallar maliyet bedelinin yarısı üzerinden gider yazılır; taşınmaz devrinde tapu kütüğüne şerh konulması gerekmez.",
+        "C": "Kendi tüketiminde kullanılan mallar yalnızca taşınır defterine işlenir; taşınmaz devri için TBMM kararı alınması zorunludur.",
+        "D": "Kendi tüketiminde kullanılan mallar emanet hesabına aktarılır; taşınmazların bedelsiz devrine yalnızca Sayıştay izin verir.",
+        "E": "Üretilen malların bedeli rayiç bedel üzerinden gider ve karşılığı gelir kaydedilir; taşınmaz devrinde tapuya şerh konulur."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'un 45 ve 47'nci maddeleri uyarınca kamu idarelerince üretilen malların kendi tüketimlerinde kullanılması hâlinde bunların bedelleri rayiç bedel üzerinden ilgili ödenek tertibine gider ve karşılığı gelir kaydedilir; ayrıca kamu idareleri taşınmazlarını, görmekle yükümlü olduğu kamu hizmetlerinde kullanılacağına ve amacına uygun kullanılmaması hâlinde geri alınacağına dair tapu kütüğüne şerh konulması kaydıyla diğer kamu idarelerine bedelsiz devredebilir. B şıkkı şerh zorunluluğunu ve rayiç bedel kuralını ihlal ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Rayiç Bedel",
+        "Bedelsiz Devir",
+        "Tapu Kütüğü Şerhi",
+        "Taşınır ve Taşınmazlar"
+      ]
+    }
+  ]
+}

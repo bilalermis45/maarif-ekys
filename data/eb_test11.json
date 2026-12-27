@@ -1,0 +1,325 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-insan-kaynaklari",
+  "modul_adi": "Eğitimde İnsan Kaynakları Yönetimi",
+  "test_no": 11,
+  "test_adi": "Eğitimde İnsan Kaynakları — Seri 2 (Motivasyon, Performans, Kariyer ve Çatışma)",
+  "sorular": [
+    {
+      "id": "eb-t11-s01",
+      "kazanim": "Örgütlerde işlevine göre çatışma türlerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Örgüte canlılık ve dinamizm katan, örgütsel amaçların gerçekleştirilmesine ve etkililiğin artmasına katkı sağlayan çatışma türü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Örgütsel hiyerarşiye dayalı çatışma",
+        "B": "İşlevsel nitelikli örgütsel çatışma",
+        "C": "Kişiler arası rol belirsizliği çatışması",
+        "D": "İşlevsiz ve yıkıcı örgütsel çatışma",
+        "E": "Dikey konumdan doğan çatışma"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "İşlevsel çatışma, örgütsel amaçlara hizmet eden, kuruma canlılık ve dinamizm kazandıran yapıcı görüş ayrılıklarını ifade eder. En güçlü çeldirici olan işlevsiz çatışma ise başarının düşmesine, moral kaybına ve huzursuzluğun artmasına yol açtığı için tam tersi etki doğurur.",
+      "ilgili_kavramlar": [
+        "İşlevsel Çatışma",
+        "İşlevsiz Çatışma",
+        "Örgütsel Etkililik"
+      ]
+    },
+    {
+      "id": "eb-t11-s02",
+      "kazanim": "Tarafların hiyerarşideki konumuna göre çatışma türlerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir okulda hiyerarşinin aynı basamağında yer alan ve sınırlı kaynakların paylaşımı konusunda rekabet eden iki zümre arasındaki uyuşmazlık aşağıdaki çatışma türlerinden hangisidir?",
+      "siklar": {
+        "A": "Ast-üst ilişkili dikey çatışma",
+        "B": "Kurumlar arası dışsal çatışma",
+        "C": "Klasik yaklaşımlı rol çatışması",
+        "D": "Aynı düzeydeki yatay çatışma",
+        "E": "Birey içi değer çatışması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Yatay çatışma, örgüt hiyerarşisinde aynı konumda bulunan ve farklı beklentilere sahip birey veya grupların sınırlı kaynaklar üzerinde rekabet etmesiyle ortaya çıkar. En güçlü çeldirici olan dikey çatışma ise ast ile üst veya yönetici ile yönetilen konumundaki taraflar arasındaki uyuşmazlıkları kapsar.",
+      "ilgili_kavramlar": [
+        "Yatay Çatışma",
+        "Dikey Çatışma",
+        "Örgüt Hiyerarşisi"
+      ]
+    },
+    {
+      "id": "eb-t11-s03",
+      "kazanim": "Çatışmaya yönelik davranışçı yaklaşımın temel varsayımını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Çatışmanın örgütün karmaşık yapısı gereği kaçınılmaz olduğunu, asıl görevin çatışmayı yok etmek değil etkili biçimde çözmeye odaklanmak olduğunu savunan yaklaşım aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Neo-klasik davranışçı yaklaşım",
+        "B": "Geleneksel klasik yaklaşım",
+        "C": "Katı bürokratik denetim yaklaşımı",
+        "D": "Çatışmayı uyaran etkileşimci yaklaşım",
+        "E": "Bilimsel verimlilik yaklaşımı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Davranışçı (neo-klasik) yaklaşım çatışmayı doğal ve kaçınılmaz kabul ederek bireysel farklılıkların yok edilmemesi, buna karşılık çözüm yöntemlerine odaklanılması gerektiğini vurgular. En güçlü çeldirici olan etkileşimci yaklaşım ise kabul etmenin ötesine geçip durağanlığı önlemek amacıyla çatışmanın bilinçli olarak teşvik edilmesini savunur.",
+      "ilgili_kavramlar": [
+        "Davranışçı Yaklaşım",
+        "Neo-Klasik Yönetim",
+        "Çatışma Yönetimi"
+      ]
+    },
+    {
+      "id": "eb-t11-s04",
+      "kazanim": "Çatışmaya yönelik etkileşimci yaklaşımın temel özelliğini kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Hiç çatışmanın yaşanmadığı örgütlerin durağanlaşarak çevreye uyum sağlayamayacağını, bu nedenle gerektiğinde çatışmanın bilinçli olarak uyarılması gerektiğini savunan yaklaşım aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Klasik geleneksel çatışma yaklaşımı",
+        "B": "İnsan ilişkileri merkezli yaklaşım",
+        "C": "Bürokratik yetki devri yaklaşımı",
+        "D": "Hiyerarşik denge koruma yaklaşımı",
+        "E": "Sistem temelli etkileşimci yaklaşım"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Sistem ve durumsallık kuramlarından beslenen etkileşimci yaklaşım, aşırı uyum ve çatışmasızlığın durağanlık yaratacağını öne sürerek dinamizmi korumak için çatışmanın uyarılmasını savunur. En güçlü çeldirici olan klasik geleneksel yaklaşım ise bütün çatışmaları işlevsiz, gereksiz ve mutlaka ortadan kaldırılması gereken olumsuz durumlar olarak değerlendirir.",
+      "ilgili_kavramlar": [
+        "Etkileşimci Yaklaşım",
+        "Sistem Kuramı",
+        "Örgütsel Dinamizm"
+      ]
+    },
+    {
+      "id": "eb-t11-s05",
+      "kazanim": "Herzberg'in Çift Faktör Kuramındaki güdüleyici ve hijyen etmenlerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Herzberg'in Motivasyon-Hijyen (Çift Faktör) Kuramına göre aşağıdakilerden hangileri çalışanlarda doğrudan doyum ve güdülenme sağlayan güdüleyici faktörler arasında yer alır?\n\nI. İşin kendisinde başarma duygusu ve mesleki yetkinlik kazanma\nII. Üst düzeyde sorumluluk üstlenme ve psikolojik gelişim yaşama\nIII. Çalışma koşullarındaki eksikliklerin ve ücret sorunlarının giderilmesi",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Herzberg'e göre başarma, tanınma, sorumluluk ve mesleki gelişim gibi içsel ögeler güdüleyici faktörlerdir ve doğrudan iş doyumu yaratır. En güçlü çeldirici olan III. öncül ise yokluğunda doyumsuzluk yaratan ancak tek başına yüksek güdülenme sağlamayan hijyen faktörleri kapsamındadır.",
+      "ilgili_kavramlar": [
+        "Herzberg",
+        "Çift Faktör Kuramı",
+        "Güdüleyici Etmenler"
+      ]
+    },
+    {
+      "id": "eb-t11-s06",
+      "kazanim": "Taraflarına göre örgütsel çatışma türlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul örgütlerinde taraflarına göre ortaya çıkan çatışmalarla ilgili;\n\nI. Bir öğretmenin zümre normlarına aykırı davranması birey-grup çatışmasına örnektir.\nII. Yeni bir öğretim düzenlemesinde yönetim ile öğretmenler arasındaki anlaşmazlık gruplar arası çatışmadır.\nIII. Okulun yerel sendikalar veya sivil toplum kuruluşlarıyla yaşadığı uyuşmazlık örgütler arası çatışmadır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "Yalnız II"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Taraflarına göre çatışmalar birey-grup, gruplar arası ve açık toplumsal örgüt yapısından doğan örgütler arası uyuşmazlıkları içerir; verilen üç örnek de bu sınıflandırmayla birebir örtüşür. Yalnızca I ve II'yi seçmek, okulun açık sistem olarak dış çevre kuruluşlarıyla yaşadığı çatışmaları göz ardı etmeye yol açar.",
+      "ilgili_kavramlar": [
+        "Birey-Grup Çatışması",
+        "Gruplar Arası Çatışma",
+        "Örgütler Arası Çatışma"
+      ]
+    },
+    {
+      "id": "eb-t11-s07",
+      "kazanim": "Taymaz'a göre eğitimde insan kaynakları yönetiminin işlevlerini belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Taymaz'ın sınıflandırmasına göre eğitim örgütlerinde insan kaynakları yönetiminin görev ve etkinlik alanları arasında aşağıdakilerden hangileri yer alır?\n\nI. İş analizlerinden yararlanarak iş tanımlarını hazırlamak\nII. Çalışanların özlük haklarını yürütmek ve devam süreçlerini izlemek\nIII. Çalışanların performansını ölçmek ve geliştirmeye çalışmak",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Taymaz'a göre insan kaynakları yönetimi iş analizleri ve iş tanımlarından başlayarak özlük hakları, moral-motivasyon, örgüt sağlığı ve performans ölçme-geliştirme süreçlerinin tamamını kapsar. Sadece I ve II'yi seçmek çağdaş İKY'nin temel bir işlevi olan performans değerlendirme boyutunu eksik bırakır.",
+      "ilgili_kavramlar": [
+        "İş Analizi",
+        "Özlük Hakları",
+        "Performans Yönetimi"
+      ]
+    },
+    {
+      "id": "eb-t11-s08",
+      "kazanim": "İş dışı eğitim tekniklerinin temel özelliklerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Personel geliştirme ve eğitiminde kullanılan yöntemlerle ilgili olarak;\n\nI. Örnek olay tekniğinde gerçek bir sorun grupça ayrıntılı biçimde incelenerek karar alma becerisi geliştirilir.\nII. İn basket tekniği, çalışanın işiyle ilgili belgelere ve problemlere çözüm arama becerisini geliştirir.\nIII. İşletme oyunları tekniği, yalnızca pasif dinleme yoluyla teorik bilgi aktarımını amaçlar.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Örnek olay grup tartışmasıyla gerçek problem çözümünü, in basket ise iş belgeleri üzerinden karar üretmeyi geliştirir; bu nedenle I ve II doğrudur. En güçlü çeldirici olan III. öncül yanlıştır çünkü pasif aktarım anlatım yöntemine aittir; işletme oyunları ise katılımcıyı zorlayıcı benzetim ortamında aktif karara yöneltir.",
+      "ilgili_kavramlar": [
+        "Örnek Olay",
+        "İn Basket",
+        "İşletme Oyunları"
+      ]
+    },
+    {
+      "id": "eb-t11-s09",
+      "kazanim": "Eğitimde İKY'nin liyakat, tarafsızlık ve kariyer ilkelerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Kamu eğitim yönetiminde insan kaynakları ilkeleri dikkate alındığında;\n\nI. Hizmet öncesinde ve içinde görevin gerektirdiği bilgi, beceri ve tutumla donatılma liyakat ilkesiyle ilgilidir.\nII. Uzman, yönetici ve müfettiş seçiminde hiçbir kişiye veya gruba ayrıcalık tanınmaması tarafsızlık ilkesidir.\nIII. Öğretmenlikte öğretmen, uzman öğretmen ve başöğretmen aşamaları kariyer basamaklarına örnektir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Liyakat görevin gerektirdiği yeterlilikle donatılmayı, tarafsızlık yansız seçimi ve eşit muameleyi, kariyer basamakları ise meslekte ilerleme olanağını güvence altına alır. En güçlü çeldirici olan I ve II seçeneği, öğretmenlik mesleğindeki uzman öğretmen ve başöğretmen aşamalarının kariyer ilkesi bağlamını dışarıda bırakır.",
+      "ilgili_kavramlar": [
+        "Liyakat İlkesi",
+        "Tarafsızlık İlkesi",
+        "Kariyer Basamakları"
+      ]
+    },
+    {
+      "id": "eb-t11-s10",
+      "kazanim": "Personel yönetimi ile insan kaynakları yönetimi arasındaki farkları ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Klasik personel yönetimi ile çağdaş insan kaynakları yönetimi karşılaştırıldığında;\n\nI. Personel yönetimi daha çok izleyici ve tepkisel bir nitelik taşırken insan kaynakları yönetimi yol göstericidir.\nII. Personel yönetimi politikaların uygulanmasına odaklanırken insan kaynakları yönetimi yeni strateji ve fikirler geliştirir.\nIII. İnsan kaynakları yönetimi çalışanı örgütsel bütünün dışında yalnızca maliyet unsuru olarak görür.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Personel yönetimi yasal ve idari değişimlere tepki verip prosedür uygulamaya odaklanırken, çağdaş İKY stratejik, proaktif ve yol gösterici bir rol üstlenir. En güçlü çeldirici olan III. öncül ise İKY'nin temel felsefesine terstir; çünkü çağdaş anlayış insanı geliştirilecek en değerli stratejik kaynak olarak kabul eder.",
+      "ilgili_kavramlar": [
+        "Personel Yönetimi",
+        "İnsan Kaynakları Yönetimi",
+        "Stratejik Yaklaşım"
+      ]
+    },
+    {
+      "id": "eb-t11-s11",
+      "kazanim": "Herzberg'in motivasyon kuramını düşük moralli okul senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Uzun yıllar otokratik bir anlayışla yönetilen ve olumsuz olaylar nedeniyle personelin moralinin oldukça düşük olduğu bir okula yeni atanan müdür, öğretmenler arası ilişkilerin ciddi biçimde yıprandığını gözlemlemiştir. Herzberg'in Motivasyon-Hijyen Kuramına göre bu müdürün motivasyonu artırmak için öncelikle aşağıdakilerden hangisine odaklanması en uygundur?",
+      "siklar": {
+        "A": "Öğretmenlere yönelik ek ders ücretlerini artırmaya",
+        "B": "Yüksek akademik başarı hedefli ödül töreni yapmaya",
+        "C": "Bireysel mesleki yarışma programları başlatmaya",
+        "D": "Üst düzey görev dağılımını hemen yenilemeye",
+        "E": "Yıpranan öğretmenler arası ilişkileri onarmaya"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Herzberg'e göre iş yerinde doyumsuzluğa yol açan hijyen etmenleri giderilmeden üst düzey güdüleyici etmenler istenen sonucu vermez; bu senaryoda öncelikli sorun yıpranmış kişiler arası ilişkilerdir. En güçlü çeldirici olan mesleki başarı ve ödül uygulamaları güdüleyici olsa da temel çalışma iklimi ve ilişkiler onarılmadan etkili olmaz.",
+      "ilgili_kavramlar": [
+        "Hijyen Faktörleri",
+        "Kişiler Arası İlişkiler",
+        "Okul İklimi"
+      ]
+    },
+    {
+      "id": "eb-t11-s12",
+      "kazanim": "Göreve yeni başlayan öğretmenin mesleki destek sürecini doğru sıralama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Göreve yeni başlayan bir öğretmen hakkında sınıf yönetimi eksiklikleri nedeniyle velilerden şikayet alan okul müdürü; öğretmeni birkaç gün derste izleme (I), gelişime açık yönleri bireysel görüşmede paylaşma (II), deneyimli bir öğretmenle destek planı hazırlama (III) ve birkaç hafta sonra yeniden denetim yapma (IV) adımlarını planlamıştır. Bu adımların en doğru uygulama sırası aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "I, II, III, IV",
+        "B": "II, I, III, IV",
+        "C": "I, III, II, IV",
+        "D": "III, II, I, IV",
+        "E": "II, III, I, IV"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Nesnel bir mesleki destek süreci önce doğrudan sınıf içi gözlemle veri toplamayı (I), ardından bulguları öğretmenle bireysel görüşmede paylaşmayı (II), sonrasında mentorluk destek planı kurmayı (III) ve son olarak gelişimi kontrol etmek üzere yeniden denetim yapmayı (IV) gerektirir. II ile başlamak gözleme dayalı kanıt olmadan geri bildirim vermek olacağı için hatalıdır.",
+      "ilgili_kavramlar": [
+        "Ders Gözlemi",
+        "Mesleki Destek Planı",
+        "Geliştirici Denetim"
+      ]
+    },
+    {
+      "id": "eb-t11-s13",
+      "kazanim": "Durağanlık yaşayan okulda etkileşimci çatışma yönetimini teşhis etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede öğretmenler yıllardır aynı rutin yöntemleri kullanarak uyumlu biçimde çalışmakta, ancak okulun akademik projelerinde ve yenilikçi uygulamalarında belirgin bir durağanlık yaşanmaktadır. Okul müdürü, farklı görüşlerin çarpışacağı eleştirel zümre oturumları düzenleyerek yapıcı fikir ayrılıklarını teşvik etmeye karar vermiştir. Müdürün bu tutumu aşağıdaki çatışma yaklaşımlarından hangisiyle açıklanır?",
+      "siklar": {
+        "A": "Çatışmadan kaçınan geleneksel yaklaşım",
+        "B": "Çatışmayı tümüyle yasaklayan otoriter yaklaşım",
+        "C": "Sadece uyumu önceleyen bürokratik yaklaşım",
+        "D": "Dinamizmi tetikleyen etkileşimci yaklaşım",
+        "E": "Sorunları görmezden gelen pasif yaklaşım"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Etkileşimci yaklaşım, mutlak uyumun zamanla durağanlık doğuracağını kabul eder ve yaratıcılık ile örgütsel enerjiyi harekete geçirmek için yöneticinin çatışmayı bilinçli olarak uyarmasını önerir. En güçlü çeldirici olan geleneksel yaklaşım ise hiçbir çatışmaya izin verilmemesi ve mevcut rutin uyumun korunması gerektiğini savunur.",
+      "ilgili_kavramlar": [
+        "Etkileşimci Yaklaşım",
+        "Örgütsel Durağanlık",
+        "Yapıcı Çatışma"
+      ]
+    },
+    {
+      "id": "eb-t11-s14",
+      "kazanim": "Okul müdürünün yatay çatışmayı etkili yönetme ilkelerini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okuldaki iki müdür yardımcısı, ders programı dağılımı ve laboratuvar kullanım saatleri konusunda sık sık tartışmaya başlamış ve iletişim kanallarını kapatmıştır. Çatışmayı etkili biçimde çözmek isteyen okul müdürünün ilk ve en doğru adımı aşağıdakilerden hangisi olmalıdır?",
+      "siklar": {
+        "A": "İki yardımcının da yetkilerini tek başına devralmak",
+        "B": "Çatışmanın sebeplerini ve taraflarını analiz etmek",
+        "C": "Kurul önünde tarafları birbirine şikayet ettirmek",
+        "D": "Konuyu erteleyerek zamanla unutulmasını beklemek",
+        "E": "Yardımcılardan birini başka okula tayin ettirmek"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Çatışma yönetiminde hangi çözüm yöntemi kullanılırsa kullanılsın en etkili başlangıç, uyuşmazlığın nedenlerini, tarafların beklentilerini ve olası çözüm yollarını nesnel olarak analiz etmektir. En güçlü çeldirici olan konuyu erteleme veya yetkileri devralma yaklaşımları sorunun kök nedenini çözmediği için çatışmanın tekrar nüksetmesine yol açar.",
+      "ilgili_kavramlar": [
+        "Çatışma Analizi",
+        "Yatay Çatışma",
+        "Uzlaşma Süreci"
+      ]
+    },
+    {
+      "id": "eb-t11-s15",
+      "kazanim": "Kariyer günleri uygulamasının okul ve paydaşlara katkısını değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir meslek lisesi müdürü, okuldan mezun olmuş ve iş hayatında başarı kazanmış kişileri yerel iş insanlarıyla birlikte her yıl düzenlenen kariyer günlerinde öğrenciler ve velilerle buluşturmaktadır. Bu uygulamanın okula sağlayacağı başlıca katkılar arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Öğrencilerin meslek seçimi konusunda gerçek deneyim edinmesi",
+        "B": "Yerel iş insanlarının okulun ihtiyaçlarını yakından tanıması",
+        "C": "Öğretmenlerin zorunlu hizmet puanlarının doğrudan yükselmesi",
+        "D": "Velilerin istihdam olanakları hakkında güncel fikir edinmesi",
+        "E": "Okul için çevreden gönüllü maddi destek sağlanabilmesi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kariyer günleri öğrencilerin ve velilerin meslek ile istihdam bilincini artırır, yerel iş insanlarının okulun ihtiyaçlarını tanıyıp destek sağlamasına zemin hazırlar. En güçlü çeldirici olan gönüllü maddi destek gerçekten olası bir çıktı iken, öğretmenlerin zorunlu hizmet puanlarının bu etkinlikle doğrudan yükselmesi mevzuat ve uygulama açısından mümkün değildir.",
+      "ilgili_kavramlar": [
+        "Kariyer Günleri",
+        "Okul-Çevre İşbirliği",
+        "Mesleki Rehberlik"
+      ]
+    }
+  ]
+}

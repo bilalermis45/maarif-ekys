@@ -1,0 +1,340 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-anayasa",
+  "modul_adi": "T.C. Anayasası",
+  "test_no": 52,
+  "test_adi": "Yasama — Seri 4 (Seçim Sistemi, Dokunulmazlık, Anayasa Değişikliği ve TBMM)",
+  "sorular": [
+    {
+      "id": "mev-yasama-t4-s01",
+      "kazanim": "Savaş nedeniyle seçimlerin geriye bırakılma süresini ve yetkili organı bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre savaş sebebiyle yeni seçimlerin yapılmasına imkân görülmezse Türkiye Büyük Millet Meclisi, seçimlerin geriye bırakılmasına en fazla hangi süre için karar verebilir?",
+      "siklar": {
+        "A": "Altı ay süreyle geriye bırakma",
+        "B": "Bir yıl süreyle geriye bırakma",
+        "C": "On sekiz ay süreyle geriye bırakma",
+        "D": "İki yıl süreyle geriye bırakma",
+        "E": "Dört yıl süreyle geriye bırakma"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 78. maddesine göre savaş sebebiyle yeni seçimlerin yapılmasına imkân görülmezse TBMM, seçimlerin bir yıl geriye bırakılmasına karar verebilir. Altı ay veya iki yıl gibi süreler Anayasa'da seçimlerin ertelenmesi için öngörülmemiştir.",
+      "ilgili_kavramlar": [
+        "Seçimlerin Geriye Bırakılması",
+        "Savaş Hâli",
+        "Bir Yıl",
+        "TBMM"
+      ]
+    },
+    {
+      "id": "mev-yasama-t4-s02",
+      "kazanim": "Anayasa'nın değiştirilemeyecek ve değiştirilmesi teklif edilemeyecek maddelerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'nın 4. maddesine göre aşağıdakilerden hangisi değiştirilemeyecek ve değiştirilmesi teklif edilemeyecek hükümler arasında **yer almaz**?",
+      "siklar": {
+        "A": "Devletin şeklinin Cumhuriyet olması ilkesi",
+        "B": "Devletin ülkesi ve milletiyle bölünmez bütünlüğü",
+        "C": "Türkiye Cumhuriyeti'nin resmî dilinin Türkçe olması",
+        "D": "Yasama yetkisinin Türk Milleti adına TBMM'ye ait olması",
+        "E": "Devletin başkentinin Ankara ve millî marşının İstiklal Marşı olması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'nın 4. maddesi uyarınca yalnızca ilk üç madde (Devletin şekli, Cumhuriyetin nitelikleri, Devletin bütünlüğü, resmî dili, bayrağı, millî marşı ve başkenti) değiştirilemez ve değiştirilmesi teklif edilemez. Yasama yetkisinin TBMM'ye ait olduğunu düzenleyen 7. madde bu değiştirilemezlik korumasının dışındadır.",
+      "ilgili_kavramlar": [
+        "Değiştirilemeyecek Hükümler",
+        "Madde 4",
+        "Anayasa Değişikliği",
+        "İlk Üç Madde"
+      ]
+    },
+    {
+      "id": "mev-yasama-t4-s03",
+      "kazanim": "Cumhurbaşkanı yardımcıları ve bakanlar hakkında Meclis soruşturması isteme yeter sayısını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre Cumhurbaşkanı yardımcıları ve bakanlar hakkında görevleriyle ilgili suç işledikleri iddiasıyla Meclis soruşturması açılması isteminde bulunabilmek için en az kaç milletvekilinin imzası gerekir?",
+      "siklar": {
+        "A": "TBMM üye tamsayısının salt çoğunluğu olan 301 milletvekili",
+        "B": "TBMM üye tamsayısının üçte biri olan en az 200 milletvekili",
+        "C": "TBMM üye tamsayısının beşte üçü olan 360 milletvekili",
+        "D": "TBMM üye tamsayısının üçte ikisi olan 400 milletvekili",
+        "E": "TBMM üye tamsayısının beşte biri olan 120 milletvekili"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 106. maddesine göre Cumhurbaşkanı yardımcıları ve bakanlar hakkında görevleriyle ilgili suç işledikleri iddiasıyla TBMM üye tamsayısının salt çoğunluğunun (301) vereceği önergeyle soruşturma açılması istenebilir. Beşte üç (360) önergenin kabulüyle soruşturma açılmasına, üçte iki (400) ise Yüce Divana sevk kararı verilmesine ilişkin yeter sayılardır.",
+      "ilgili_kavramlar": [
+        "Meclis Soruşturması",
+        "Salt Çoğunluk",
+        "Bakanlar",
+        "Cumhurbaşkanı Yardımcıları"
+      ]
+    },
+    {
+      "id": "mev-yasama-t4-s04",
+      "kazanim": "TBMM'nin seçimlerin yenilenmesine karar verme yeter sayısını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'nın 116. maddesine göre Türkiye Büyük Millet Meclisinin seçimlerin yenilenmesine karar verebilmesi için aranan en az oy çoğunluğu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Toplantıya katılan milletvekillerinin salt çoğunluğu",
+        "B": "TBMM üye tamsayısının beşte biri çoğunluğu",
+        "C": "TBMM üye tamsayısının salt çoğunluğu",
+        "D": "TBMM üye tamsayısının üçte iki çoğunluğu",
+        "E": "TBMM üye tamsayısının beşte üç çoğunluğu"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'nın 116. maddesine göre Türkiye Büyük Millet Meclisi, üye tamsayısının beşte üç çoğunluğuyla (360) seçimlerin yenilenmesine karar verebilir. Toplantıya katılanların salt çoğunluğu olağan kararlar için geçerliyken, üçte iki çoğunluk Yüce Divana sevk veya anayasa değişikliğinin doğrudan kabulü için aranır.",
+      "ilgili_kavramlar": [
+        "Seçimlerin Yenilenmesi",
+        "Beşte Üç Çoğunluk",
+        "Erken Seçim",
+        "Madde 116"
+      ]
+    },
+    {
+      "id": "mev-yasama-t4-s05",
+      "kazanim": "Seçimlerde oy kullanamayacak kişileri anayasal kurallara göre ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 67. maddesine göre aşağıdakilerden hangileri seçimlerde ve halkoylamasında oy **kullanamaz**?\nI. Silah altında bulunan er ve erbaşlar\nII. Taksirli suçlardan hüküm giymiş olanlar\nIII. Askerî öğrenciler",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anayasa'nın 67. maddesine göre silah altında bulunan er ve erbaşlar ile askerî öğrenciler oy kullanamazlar. Taksirli suçlardan hüküm giyenler ise ceza infaz kurumlarında bulunan hükümlülere yönelik oy kullanma yasağının dışında tutulduğu için oy kullanabilirler.",
+      "ilgili_kavramlar": [
+        "Seçme Hakkı",
+        "Oy Kullanamayanlar",
+        "Taksirli Suçlar",
+        "Askerî Öğrenciler"
+      ]
+    },
+    {
+      "id": "mev-yasama-t4-s06",
+      "kazanim": "2017 Anayasa değişikliği sonrası TBMM ve Cumhurbaşkanlığı seçim dönemlerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 77. ve 116. maddelerine göre Türkiye Büyük Millet Meclisi ve Cumhurbaşkanlığı seçimleriyle ilgili olarak aşağıdakilerden hangileri doğrudur?\nI. İki seçim beş yılda bir aynı günde yapılır.\nII. TBMM seçimlerin yenilenmesine karar verdiğinde Cumhurbaşkanlığı seçimi de birlikte yenilenir.\nIII. Cumhurbaşkanı seçimlerin yenilenmesine karar verirse yalnızca TBMM seçimleri yenilenir.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 77. maddesine göre TBMM ve Cumhurbaşkanlığı seçimleri beş yılda bir aynı günde yapılır; 116. maddeye göre de yenilenme kararı kim tarafından verilirse verilsin her iki seçim birlikte yapılır. Bu nedenle yalnızca TBMM seçimlerinin yenileneceği ifadesi yanlıştır.",
+      "ilgili_kavramlar": [
+        "Seçim Dönemi",
+        "Aynı Gün Seçim",
+        "Birlikte Yenilenme",
+        "Madde 77"
+      ]
+    },
+    {
+      "id": "mev-yasama-t4-s07",
+      "kazanim": "Yasama sorumsuzluğu ile yasama dokunulmazlığı arasındaki farkları çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 83. maddesine göre yasama sorumsuzluğu ile yasama dokunulmazlığı karşılaştırıldığında aşağıdakilerden hangileri yasama dokunulmazlığına **özgüdür**?\nI. Geçici olması ve üyelik sona erdiğinde korumanın kalkması\nII. TBMM kararıyla kaldırılabilmesi\nIII. Hem ceza hem de hukuk davalarına karşı koruma sağlaması",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Yasama dokunulmazlığı nispi ve geçicidir, TBMM kararıyla kaldırılabilir ve üyelik sona erince ortadan kalkar. Buna karşılık hem ceza hem de hukuk davalarına karşı mutlak ve sürekli koruma sağlayan güvence yasama sorumsuzluğudur.",
+      "ilgili_kavramlar": [
+        "Yasama Dokunulmazlığı",
+        "Yasama Sorumsuzluğu",
+        "Nispi Koruma",
+        "Madde 83"
+      ]
+    },
+    {
+      "id": "mev-yasama-t4-s08",
+      "kazanim": "Anayasa değişikliğinin görüşülmesi ve oylanması usulünü analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 175. maddesine göre Anayasa'nın değiştirilmesine ilişkin kanun tekliflerinin TBMM'deki görüşme ve oylama usulüyle ilgili olarak aşağıdakilerden hangileri doğrudur?\nI. Genel Kurulda iki defa görüşülür.\nII. İki görüşme arasında en az kırk sekiz saat geçmesi zorunludur.\nIII. Değişiklik tekliflerinin kabulü açık oyla yapılır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 175. maddesine göre anayasa değişikliği teklifleri Genel Kurulda iki defa görüşülür ve bu iki görüşme arasında en az 48 saat serinleme süresi bırakılır. Anayasa değişikliklerinin kabulü açık oyla değil gizli oyla yapılır.",
+      "ilgili_kavramlar": [
+        "Anayasa Değişikliği",
+        "İki Görüşme",
+        "48 Saat",
+        "Gizli Oylama"
+      ]
+    },
+    {
+      "id": "mev-yasama-t4-s09",
+      "kazanim": "Milletvekilliğinin düşmesi hallerindeki karar alma usullerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 84. maddesine göre aşağıda verilen milletvekilliğinin düşmesi hâllerinden hangilerinde düşme işlemi doğrudan Genel Kurul kararıyla **gerçekleşir**?\nI. İstifa\nII. Kesin hüküm giyme veya kısıtlanma\nIII. Bir ay içinde özürsüz ve izinsiz olarak beş birleşim gününe katılmama",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'nın 84. maddesine göre istifa hâlinde TBMM Genel Kurulunca karar verilir; devamsızlıkta ise üye tamsayısının salt çoğunluğuyla (301) düşmeye karar verilir. Kesin hüküm giyme veya kısıtlanma durumunda ise ayrıca oylama yapılmaz, mahkeme kararının Genel Kurula bildirilmesiyle üyelik düşer.",
+      "ilgili_kavramlar": [
+        "Milletvekilliğinin Düşmesi",
+        "İstifa",
+        "Devamsızlık",
+        "Kesin Hüküm"
+      ]
+    },
+    {
+      "id": "mev-yasama-t4-s10",
+      "kazanim": "2017 Anayasa değişikliği sonrası TBMM'nin yürütmeden bilgi edinme ve denetim yollarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 98. maddesine göre 2017 Anayasa değişikliği sonrasında TBMM'nin kullanabileceği bilgi edinme ve denetim yolları arasında aşağıdakilerden hangileri yer alır?\nI. Gensoru\nII. Meclis araştırması\nIII. Yazılı soru",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "2017 Anayasa değişikliğiyle birlikte gensoru ve sözlü soru denetim araçları yürürlükten kaldırılmıştır. TBMM bilgi edinme ve denetim yetkisini meclis araştırması, genel görüşme, meclis soruşturması ve yazılı soru yollarıyla kullanır.",
+      "ilgili_kavramlar": [
+        "TBMM Denetim Yolları",
+        "Meclis Araştırması",
+        "Yazılı Soru",
+        "2017 Değişikliği"
+      ]
+    },
+    {
+      "id": "mev-yasama-t4-s11",
+      "kazanim": "Savaş hâlinde seçimlerin ertelenmesi sürecini uygulamalı olayda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Ülkenin fiilen bir savaş hâline girmesi nedeniyle TBMM, Anayasa'nın 78. maddesine dayanarak genel seçimleri bir yıl geriye bırakma kararı almıştır. Bir yıllık erteleme süresinin sonuna gelinmesine rağmen savaş durumu hâlâ devam etmekte ve yeni seçimlerin güvenli biçimde yapılması mümkün görünmemektedir. Bu durumda Anayasa'ya göre nasıl hareket edilebilir?",
+      "siklar": {
+        "A": "Savaş hâli sürdüğü sürece erteleme kararı yalnızca Cumhurbaşkanlığı kararnamesiyle sınırsız uzatılabilir.",
+        "B": "Erteleme yetkisi yalnızca bir kez kullanılabildiğinden savaş sürse bile seçimler derhâl yapılmak zorundadır.",
+        "C": "Seçimlerin yeniden ertelenip ertelenmeyeceğine Yüksek Seçim Kurulu salt çoğunlukla kesin karar verir.",
+        "D": "Geri bırakma sebebi ortadan kalkmamışsa erteleme kararındaki usule göre aynı işlem tekrarlanabilir.",
+        "E": "İkinci erteleme kararı için Anayasa değişikliği yapılması ve halkoylamasına gidilmesi şarttır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'nın 78. maddesinin açık hükmüne göre geri bırakma sebebi ortadan kalkmamışsa erteleme kararındaki usule göre bu işlem tekrarlanabilir. Cumhurbaşkanlığı kararnamesiyle veya YSK kararıyla seçimlerin ertelenmesi anayasal olarak mümkün değildir.",
+      "ilgili_kavramlar": [
+        "Seçimlerin Geriye Bırakılması",
+        "Ertelemenin Tekrarı",
+        "Savaş",
+        "TBMM Yetkisi"
+      ]
+    },
+    {
+      "id": "mev-yasama-t4-s12",
+      "kazanim": "Anayasa değişikliğinde 48 saat serinleme süresinin ihlalini şekil denetimi kapsamında değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "TBMM Genel Kurulunda görüşülen bir Anayasa değişikliği teklifi, birinci görüşme tamamlandıktan yalnızca 24 saat sonra ikinci görüşmeye alınmış, gizli oylama yapılarak 395 oyla kabul edilmiştir. Cumhurbaşkanı bu değişikliği halkoylamasına sunulmak üzere Resmî Gazete'de yayımlamıştır. Bu usul hatası bağlamında aşağıdaki değerlendirmelerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Teklif ivedilikle görüşülme yasağına ve 48 saat kuralına aykırı kabul edildiğinden şekil denetimine konu olabilir.",
+        "B": "Değişiklik teklifi gizli oylamayla kabul edildiği için aradaki görüşme süresinin kısalması şekil sakatlığı doğurmaz.",
+        "C": "Anayasa değişikliklerine karşı hiçbir şart altında iptal davası açılamayacağı için yargısal denetim yolu kapalıdır.",
+        "D": "Bu durumda yalnızca siyasi parti grupları Resmî Gazete yayımından itibaren 60 gün içinde iptal davası açabilir.",
+        "E": "Şekil sakatlığı iddiasını yalnızca TBMM Başkanlık Divanı re'sen inceleyerek değişikliği yürürlükten kaldırabilir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 175. maddesine göre iki görüşme arasında en az 48 saat geçmesi zorunludur ve 148. maddeye göre Anayasa değişiklikleri yalnızca şekil bakımından (teklif ve oylama çoğunluğu ile ivedilikle görüşülemeyeceği şartına uyulup uyulmadığı yönünden) denetlenebilir. Şekil denetiminde iptal davası açma süresi 60 gün değil 10 gündür ve siyasi parti grupları şekil iptali davası açamaz.",
+      "ilgili_kavramlar": [
+        "Şekil Denetimi",
+        "48 Saat Kuralı",
+        "İvedilikle Görüşme Yasağı",
+        "Anayasa Değişikliği"
+      ]
+    },
+    {
+      "id": "mev-yasama-t4-s13",
+      "kazanim": "Dokunulmazlık süresince hukuk davası ve ceza zamanaşımı kuralını uygulamalı olayda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir milletvekili hakkında seçimden sonra işlediği iddia edilen bir hakaret fiili nedeniyle hem ceza soruşturması başlatılması hem de mağdur tarafından maddi-manevi tazminat davası açılması istenmektedir. TBMM tarafından bu milletvekilinin dokunulmazlığı kaldırılmamıştır. Anayasa'nın 83. maddesine göre yürütülecek hukuki süreç için aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Dokunulmazlık kaldırılmadıkça mağdur hukuk davası açamaz; ancak ceza soruşturması serbestçe sonuçlandırılır.",
+        "B": "Hem ceza yargılaması hem de hukuk davası derhâl görülür; yalnızca hapis cezasının infazı dönem sonuna ertelenir.",
+        "C": "Ceza davasında zamanaşımı süresi üyelik boyunca kesintisiz işlemeye devam eder ve süre dolarsa dava düşer.",
+        "D": "Dokunulmazlık kararı kaldırılmasa bile savcılık mahkeme kararıyla milletvekilini doğrudan tutuklayabilir.",
+        "E": "Hukuk davası açılmasına engel yoktur; ceza takibi ertelenir ve üyelik süresince ceza zamanaşımı işlemez."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'nın 83. maddesine göre dokunulmazlık yalnızca ceza takibine ilişkindir; milletvekili aleyhine hukuk davası (tazminat) açılmasına engel oluşturmaz. Hakkındaki hükmün yerine getirilmesi ve ceza takibi üyelik sıfatının sona ermesine bırakılır; bu sürede zamanaşımı işlemez.",
+      "ilgili_kavramlar": [
+        "Yasama Dokunulmazlığı",
+        "Hukuk Davası",
+        "Zamanaşımı",
+        "Ceza Takibi"
+      ]
+    },
+    {
+      "id": "mev-yasama-t4-s14",
+      "kazanim": "Meclis soruşturması ve Yüce Divana sevk aşamalarındaki yeter sayılarını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Görevleriyle ilgili bir suç işlediği iddiasıyla bir bakan hakkında 310 milletvekilinin imzasıyla Meclis soruşturması açılması istenmiştir. TBMM Genel Kurulunda yapılan gizli oylama sonucunda önerge 365 oyla kabul edilerek soruşturma komisyonu kurulmuştur. Komisyon raporunun ardından yapılan gizli oylamada Yüce Divana sevk kararı için en az kaç milletvekilinin oyu gereklidir?",
+      "siklar": {
+        "A": "TBMM üye tamsayısının salt çoğunluğu olan 301 oy",
+        "B": "TBMM üye tamsayısının üçte ikisi olan 400 oy",
+        "C": "TBMM üye tamsayısının beşte üçü olan 360 oy",
+        "D": "Toplantıya katılanların beşte üçü olan nitelikli oy",
+        "E": "TBMM üye tamsayısının dörtte üçü olan 450 oy"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 106. maddesi uyarınca Cumhurbaşkanı yardımcıları ve bakanların Yüce Divana sevk edilebilmesi için TBMM üye tamsayısının üçte ikisinin (400) gizli oyu gerekir. 301 oy soruşturma açılmasını istemek, 360 oy ise soruşturma açılmasına karar vermek için aranan yeter sayılardır.",
+      "ilgili_kavramlar": [
+        "Yüce Divana Sevk",
+        "400 Oy",
+        "Meclis Soruşturması",
+        "Gizli Oylama"
+      ]
+    },
+    {
+      "id": "mev-yasama-t4-s15",
+      "kazanim": "Devamsızlık nedeniyle milletvekilliğinin düşmesi usulünü uygulamalı olayda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir milletvekili, aynı ay içinde geçerli bir özrü ve Meclis izni olmaksızın toplam beş birleşim gününe katılmamıştır. Durum TBMM Başkanlık Divanınca tespit edildikten sonra konu Genel Kurul gündemine alınmıştır. Anayasa'nın 84. maddesine göre bu milletvekilinin üyeliğinin düşürülmesine karar verilebilmesi için hangi yeter sayı aranır?",
+      "siklar": {
+        "A": "Başkanlık Divanı üyelerinin oybirliği ile karar alınması",
+        "B": "Genel Kurulda toplantıya katılanların salt çoğunluğu",
+        "C": "TBMM üye tamsayısının salt çoğunluğu olan en az 301 oy",
+        "D": "TBMM üye tamsayısının üçte iki çoğunluğu olan 400 oy",
+        "E": "Sadece siyasi parti grubunun disiplin kurulu kararı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anayasa'nın 84. maddesine göre Meclis çalışmalarına özürsüz veya izinsiz olarak bir ay içerisinde toplam beş birleşim günü katılmayan milletvekilinin üyeliğinin düşmesine, durumun Başkanlık Divanınca tespit edilmesi üzerine Genel Kurulca üye tamsayısının salt çoğunluğunun (301) oyuyla karar verilir. Toplantıya katılanların salt çoğunluğu bu işlem için yeterli değildir.",
+      "ilgili_kavramlar": [
+        "Devamsızlık",
+        "Beş Birleşim Günü",
+        "Üye Tamsayısı Salt Çoğunluğu",
+        "Madde 84"
+      ]
+    }
+  ]
+}

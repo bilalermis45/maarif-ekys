@@ -1,0 +1,265 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-okul-guvenligi",
+  "modul_adi": "Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+  "test_no": 7,
+  "test_adi": "Konu Testi 15 — İş Sağlığı Güvenliği, Afet-Kriz Yönetimi, Zorbalıkla Mücadele ve Okul Sağlığı",
+  "sorular": [
+    {
+      "id": "eb-t7-s01",
+      "kazanim": "Okul güvenliği teorilerinden Kontrol Teorisinin temel varsayımlarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Welsh, Greene ve Jenkins'in öne çıkardığı okul güvenliği teorilerinden; okullardaki şiddet olaylarının temelinde toplumsal ve kültürel değerlerin aile ile okulca yeterince aktarılamamasının yattığını savunan ve güvenli okul için geleneksel amaçlara, başkalarının haklarına ve toplumsal normlara bağlılığı şart koşan teori aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Okul İklimi Teorisi",
+        "B": "Toplumsal Çözülme Teorisi",
+        "C": "Maslow Motivasyon Teorisi",
+        "D": "Likert Sistem 4 Teorisi",
+        "E": "Toplumsal Kontrol Teorisi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kontrol Teorisi, okullardaki şiddetin temelinde toplumsal ve kültürel etkililiğin zayıflığının ve değerlerin çocuklara yeterince aktarılamamasının bulunduğunu savunur; geleneksel amaçlara, başkalarının haklarına, toplumsal etkinliklere ve normlara bağlılıkla güvenli okulun sağlanacağını belirtir. Okul İklimi Teorisi açık ve sağlıklı okul iklimine, Toplumsal Çözülme Teorisi ise toplum ve aile güvenliğinin okula yansımasına odaklanır.",
+      "ilgili_kavramlar": ["Okul Güvenliği Teorileri", "Kontrol Teorisi", "Toplumsal Değerler"]
+    },
+    {
+      "id": "eb-t7-s02",
+      "kazanim": "Güvenli Çevre - Güvenli Okul Projesinin beş alt projesini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Emniyet Genel Müdürlüğü ile MEB tarafından yürütülen Güvenli Çevre – Güvenli Okul Projesi beş alt projeden oluşmaktadır. İl Emniyet Müdürlüğünce amir sınıfından her okula bir rütbeli personel görevlendirilerek okul idaresi ile emniyet birimleri arasında köprü ve diğer kamu kurumlarını harekete geçirmede lokomotif görevi üstlenmesi planlanan alt proje aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Güvenli Okul Çevresi Projesi",
+        "B": "Okul İrtibat Görevlisi Projesi",
+        "C": "Okul-Trafik Güvenliği Projesi",
+        "D": "Acil Müdahale Ekipleri Projesi",
+        "E": "Okul Polisi Görevlendirme Projesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Okul İrtibat Görevlisi Projesi kapsamında İl Emniyet Müdürlüğünce amir sınıfından her okula bir rütbeli personel görevlendirilir; bu personel okul idaresi, okul aile birliği ve emniyet birimleri arasında köprü kurar ve diğer kamu kurumlarını harekete geçirmek için lokomotif işlevi görür. Güvenli Okul Çevresi Projesi okul önlerindeki kesici alet satışı, seyyar satıcı ve internet kafe denetimlerine odaklanır.",
+      "ilgili_kavramlar": ["Güvenli Okul Projesi", "Okul İrtibat Görevlisi", "Emniyet-MEB İş Birliği"]
+    },
+    {
+      "id": "eb-t7-s03",
+      "kazanim": "Okul sağlığı taramalarında işitme kayıplarının temel nedenini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Okul çocuğu sağlığı için yapılan periyodik taramalar kapsamında, ülkemizdeki okullarda %3–10 oranında öğrencide görülebilen ve davranış ile konuşma bozukluklarına yol açabilen işitme kayıplarının en önemli nedeni aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kronik otitis media (orta kulak)",
+        "B": "Görme ve kırma bozuklukları",
+        "C": "Beslenme kaynaklı boy-kilo geriliği",
+        "D": "Yetersiz aydınlatma ve gürültü",
+        "E": "Solunum yolu enfeksiyonları"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Okul sağlığı taramaları görme, işitme, diş sağlığı ve büyüme-gelişme (boy-kilo) başlıklarında yürütülür; ülkemizdeki işitme kayıplarının en önemli nedeni kronik otitis media (kronik orta kulak iltihabı) olup davranış ve konuşma bozukluklarına yol açabilir. En güçlü çeldirici olan gürültü kirliliği çevresel bir risk etmeni olsa da okul taramalarındaki kronik işitme kaybının başlıca nedeni olarak gösterilmez.",
+      "ilgili_kavramlar": ["Okul Sağlığı Taramaları", "İşitme Taramaları", "Kronik Otitis Media"]
+    },
+    {
+      "id": "eb-t7-s04",
+      "kazanim": "Okul çağı ruh sağlığı çalışmalarında davranış bozuklukları ile duygusal bozuklukları ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Okul sağlığı hizmetleri kapsamındaki ruh sağlığı çalışmalarında; huzursuzluk, sinirlilik ve saldırganlık gibi çocuğun çevresini etkileyen sorunlardan ayrı olarak, doğrudan çocuğun kendisini etkileyen kekemelik, tik, gece işemesi ve tırnak yeme gibi belirtiler aşağıdakilerden hangisi altında sınıflandırılır?",
+      "siklar": {
+        "A": "Çevreyi etkileyen davranış bozuklukları",
+        "B": "Akran zorbalığı ve vandalizm tepkileri",
+        "C": "Bireyi etkileyen duygusal bozukluklar",
+        "D": "Büyüme geriliğine bağlı fiziksel sorunlar",
+        "E": "Toplumsal çözülmeden doğan uyum sorunları"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Okul çağında en sık görülen ruhsal sorunlar iki grupta ele alınır: Çocuğun çevresini etkileyen huzursuzluk, sinirlilik ve saldırganlık davranış bozuklukları; doğrudan çocuğun kendisini etkileyen kekemelik, tik, gece işemesi ve tırnak yeme ise duygusal bozukluklardır. En güçlü çeldirici olan davranış bozuklukları dışa dönük olup çevreyi doğrudan etkilediği için bu belirtilerden ayrılır.",
+      "ilgili_kavramlar": ["Okul Ruh Sağlığı", "Duygusal Bozukluklar", "Davranış Bozuklukları"]
+    },
+    {
+      "id": "eb-t7-s05",
+      "kazanim": "Okul güvenliğinin mekânsal alanlarını ve İSG kültür bilinci esaslarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul güvenliği kavramı ve okullarda İş Sağlığı ve Güvenliği (İSG) kültür bilincine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Okul güvenliği mekân açısından ele alındığında okul ile ev arasındaki güvenlik, okul içinde güvenlik ve sınıfta güvenlik olmak üzere üç temel alanı kapsar.\nII. MEB'e bağlı okullarda İSG kültür bilinci için kaza-hastalık risklerinin ortadan kaldırılması veya azaltılması, ilk yardım altyapısının kurulması ve küçük yaştan itibaren sağlık-güvenlik bilincinin geliştirilmesi gerekir.\nIII. Okul güvenliği yalnızca fiziksel şiddet ve saldırganlık olaylarıyla sınırlı bir kavram olup psikolojik ve duygusal güvenlik boyutlarını içermez.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Okul güvenliği çocuğun evden çıkışından eve dönüşüne dek üç mekânsal alanı (ev-okul arası, okul içi, sınıf) kapsar; İSG kültür bilinci de risklerin azaltılması, ilk yardım altyapısı ve erken yaşta güvenlik bilinci üzerine kurulur. III. öncül yanlıştır çünkü okul güvenliği yalnızca fiziksel şiddetle sınırlanamayacak kadar geniş olup psikolojik ve duygusal güvenliği de kapsayan çok boyutlu bir olgudur.",
+      "ilgili_kavramlar": ["Okul Güvenliği Kapsamı", "İş Sağlığı ve Güvenliği", "Psikolojik Güvenlik"]
+    },
+    {
+      "id": "eb-t7-s06",
+      "kazanim": "2018/10 sayılı MEB Okullarda Güvenlik Önlemleri Genelgesinin temel hükümlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "MEB'in 2018/10 sayılı Okullarda Güvenlik Önlemleri Genelgesi'ne ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Okul ziyaretçileri kayıt altında, giriş kartı verilerek ve kontrolden geçirilerek okula alınır; okul ve kurumlardaki tehlikeli iş ekipmanlarının periyodik kontrolleri İl İSGB'lerdeki yetkili Periyodik Kontrol Uzmanlarınca yapılır.\nII. Okullarda görev alacak özel güvenlik görevlilerinin her eğitim-öğretim dönemi başında güvenlik tahkikatları yaptırılır ve kendilerine ilgili iş birliği protokolü kapsamında her yıl eğitim verilir.\nIII. Derslik, laboratuvar gibi eğitim-öğretim faaliyetlerinin yürütüldüğü alanlarda öğrencilerin kişisel iletişim araçlarını serbestçe kullanmalarına izin verilir.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "2018/10 sayılı Genelge; ziyaretçilerin kayıt ve giriş kartıyla alınmasını, tehlikeli ekipmanların İl İSGB yetkili uzmanlarınca periyodik kontrolünü, özel güvenlik görevlilerinin her dönem başında güvenlik tahkikatının yapılmasını ve her yıl eğitilmesini hükme bağlar. III. öncül yanlıştır çünkü aynı genelgenin (y) bendi, derslik ve laboratuvar gibi eğitim-öğretim alanlarında iletişim araçlarının kullanılmasına izin verilmemesini emreder.",
+      "ilgili_kavramlar": ["2018/10 Güvenlik Genelgesi", "İl İSGB", "Özel Güvenlik Görevlileri"]
+    },
+    {
+      "id": "eb-t7-s07",
+      "kazanim": "2017/10 sayılı Okul Sağlığı Genelgesi ve MEB-Sağlık Bakanlığı protokolü hükümlerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "MEB ve Sağlık Bakanlığı arasında imzalanan Okul Sağlığı Hizmetleri İşbirliği Protokolü ile 2017/10 sayılı Okul Sağlığı Genelgesi hakkında aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Okulda Sağlığın Korunması ve Geliştirilmesi Programı kapsamında öğrencilerin yıllık periyodik muayene ve izlemleri kayıtlı oldukları aile hekimleri tarafından yapılmaya devam edilir.\nII. Beyaz Bayrak ve Beslenme Dostu Okul sertifikası alan okul ve kurumların e-Okul modülüne girişleri eksiksiz biçimde yapılır.\nIII. Okul müdürlüklerince oluşturulan okul denetim ekibi; kantin, yemekhane, kafeterya, büfe ve çay ocağı işletmelerinde satılacak gıdalar ve hijyen yönünden denetimler gerçekleştirir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "2016 tarihli protokol ve 2017/10 sayılı 18 maddelik Genelge uyarınca; öğrencilerin yıllık periyodik muayene/izlemleri kayıtlı aile hekimlerince yürütülür, Beyaz Bayrak ve Beslenme Dostu Okul sertifikaları e-Okul modülüne işlenir ve okul denetim ekibi kantin-yemekhane gibi tüm gıda işletmelerini hijyen ve satılacak gıdalar yönünden denetler. I ve II'yi seçen B seçeneği, okul denetim ekibinin gıda ve hijyen denetimi görevini dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": ["2017/10 Okul Sağlığı Genelgesi", "Beyaz Bayrak", "Beslenme Dostu Okul", "Aile Hekimi"]
+    },
+    {
+      "id": "eb-t7-s08",
+      "kazanim": "Krizin temel özelliklerini ve kriz sırasında dolaylı etkilenen risk gruplarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okullarda kriz kavramı, krizin etkileri ve krizden etkilenen gruplara ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Kriz; saptanabilir başlangıç ve sonu bulunan, etkileri uzun sürse bile zamanla sınırlı ve ani, sıradan deneyimlerin dışında gelişen ve gerginliğe yol açan psikolojik bir travmadır.\nII. Bir krizi bizzat yaşamasa bile olaya yakından tanık olanlar, daha önce başka travmatik olaylar yaşamış olanlar ve ağır aile içi sıkıntı yaşayanlar en az krizi doğrudan yaşayanlar kadar etkilenebilir.\nIII. Kriz tepkileri okulda herkesçe paylaşıldığı için kriz anında bireylerin birbirlerine yardım etme gücü artar ve okulun normal işleyişi aksamadan sürer.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Kriz; ani, zamanla sınırlı, sıradan deneyim dışı ve çok kişiyi etkileyen bir travma durumudur; önceki travmaları, kronik hastalığı, çökkünlüğü olan veya olaya yakından tanık olan bireyler dolaylı olarak ağır biçimde etkilenebilir. III. öncül yanlıştır çünkü bir kriz olduğunda okulun normal işleyişi bozulur veya duraksar ve kriz tepkileri herkesçe yaşandığı için kişilerin birbirine yardım etme gücü azalır.",
+      "ilgili_kavramlar": ["Kriz Yönetimi", "Krizin Özellikleri", "Risk Grupları"]
+    },
+    {
+      "id": "eb-t7-s09",
+      "kazanim": "Okul kriz ekibinin yapısını ve üyelerinin görev dağılımını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okullarda oluşturulan kriz müdahale ekibi ve ekip üyelerinin görevlerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Kriz ekibinde okul yöneticileri, psikolojik danışman, öğretmenler, okul sağlık görevlisi, Okul Aile Birliği temsilcisi, okul personeli ve Sivil Savunma Kulübünden bir kişi yer alabilir.\nII. Rehber öğretmenin görevleri arasında krizden en çok etkilenen sınıfları belirleyip ziyaret etmek, etkilenen öğrencilerin aileleriyle bağlantı kurmak, öğretmenlere destek vermek ve izleme kayıtları tutmak bulunur.\nIII. Öğretmenler kriz sonrasında sınıfta duyguların ifade edilmesini tamamen engellemeli ve travma etkisini azaltmak amacıyla sanat, resim, yazma ve müzik gibi etkinliklerden uzak durmalıdır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Okul kriz ekibi yönetici, rehber öğretmen, öğretmenler, sağlık görevlisi, OAB temsilcisi, okul personeli ve Sivil Savunma Kulübü temsilcisinden oluşur; rehber öğretmen ise etkilenen sınıf ziyaretleri, aile iletişimi, öğretmen desteği ve izleme kayıtlarını yürütür. III. öncül yanlıştır çünkü öğretmenin krizdeki rolü tam tersine her türlü duygunun ifade edilmesine izin vermek ve travmayı azaltıcı sanat, resim, yazma ve müzik etkinlikleri yapmaktır.",
+      "ilgili_kavramlar": ["Kriz Müdahale Ekibi", "Rehber Öğretmen Görevleri", "Öğretmenin Kriz Rolü"]
+    },
+    {
+      "id": "eb-t7-s10",
+      "kazanim": "Krizden etkilenenlere yaklaşım, medya ilişkileri ve şiddet haberleri ilkelerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Kriz yönetimi sürecinde travma yaşayan bireylere yaklaşım ve medya ilişkilerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Krizden etkilenen bir kişiye yaklaşırken yargılamadan, öğüt vermeden ve emir cümleleri kurmadan dinlemek, göz kontağı kurmak ve asla tutulamayacak sözler vermemek gerekir.\nII. Medyayla ilişkilerde saklanan bir şeyler varmış izlenimi oluşturacağı için 'yorum yok' türü cevaplardan kaçınılmalı, sözel açıklamaları destekleyen yazılı bültenler hazırlanmalıdır.\nIII. Okuldaki şiddet olaylarına ilişkin basın haberlerinde olayın ayrıntılı biçimde, duygusallaştırılarak ve tekrar tekrar yayımlanması önleyici etki oluşturur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Krizden etkilenen bireylere karşı sakin, sabırlı, yargısız ve dürüst olmak; medyaya ise 'yorum yok' demeden MEM onaylı düzenli yazılı bülten sunmak temel kriz ilkeleridir. III. öncül yanlıştır çünkü şiddet olaylarının abartılarak tekrar tekrar verilmesi, duygusallaştırılması, nasıl yapıldığının detaylandırılması ve faillerin yüceltilmesi şiddet haberlerinde kesinlikle kaçınılması gereken hususlardır.",
+      "ilgili_kavramlar": ["Kriz İletişimi", "Medya İlişkileri", "Şiddet Haberleri İlkeleri"]
+    },
+    {
+      "id": "eb-t7-s11",
+      "kazanim": "Okul İklimi Teorisini bir okul güvenliği iyileştirme senaryosunda teşhis etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda disiplin olaylarının artması üzerine yapılan değerlendirmede, öğretmen ve öğrenciler arasındaki iletişim kopukluğunun, düşük akademik başarı beklentilerinin ve okul içindeki kapalı-gergin atmosferin kabul edilemez öğrenci davranışlarını tetiklediği saptanmıştır. Okul müdürü bu doğrultuda fiziki tedbirlerin ötesine geçerek okul içinde açık, sağlıklı ve destekleyici bir kurumsal ortam inşa etmeye öncelik vermiştir.\n\nOkul müdürünün sorunu çözümleme biçimi, aşağıdaki okul güvenliği teorilerinden hangisinin temel savıyla doğrudan örtüşmektedir?",
+      "siklar": {
+        "A": "Değer odaklı Kontrol Teorisi",
+        "B": "Okul İklimi Teorisi",
+        "C": "Toplumsal Çözülme Teorisi",
+        "D": "Klasik Bürokrasi Teorisi",
+        "E": "Bilimsel Yönetim Teorisi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Okul İklimi Teorisi, okulun sağlıklı ve açık bir iklime sahip olmasıyla okul güvenliği arasında doğrudan bir ilişki olduğunu savunur; kabul edilebilir öğrenci davranışlarını belirleyen temel unsurun okul iklimi olduğunu ve düşük başarı beklentisi ile olumsuz iklimin suça yönelimi artırdığını belirtir. Toplumsal Çözülme Teorisi ise sorunun kaynağını okul içinden ziyade toplum ve aile güvenliğinde arar.",
+      "ilgili_kavramlar": ["Okul İklimi Teorisi", "Okul Güvenliği", "Açık Okul İklimi"]
+    },
+    {
+      "id": "eb-t7-s12",
+      "kazanim": "Krize müdahale adımlarının öncelik sırasını acil durum senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir mesleki ve teknik Anadolu lisesinin kimya atölyesinde ders sırasında küçük çaplı bir gaz kaçağı ve alevlenme meydana gelmiş, öğrenciler arasında panik başlamıştır. Okul yönetimi ve kriz ekibi, krize müdahale adımlarını aksatmadan ve doğru sırayla uygulamaya koymuştur.\n\nKrize müdahale adımlarına göre bu olayda okul yönetiminin **en önce** gerçekleştirmesi gereken işlem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "MEM onayıyla yazılı basın bülteni paylaşmak",
+        "B": "Etkilenen öğretmenlerle destek toplantısı yapmak",
+        "C": "Velileri davet edip bilgi broşürü dağıtmak",
+        "D": "Okulu ve olay mahallini güvenli hâle getirmek",
+        "E": "Gün sonunda kriz ekibiyle değerlendirme yapmak"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Krize müdahale adımlarının ilk basamağı 'öncelikle okulu ve olay mahallini güvenli bir hâle getirecek adımların atılması'dır. Ardından okul müdürü kriz ekibini toplar, Millî Eğitim Müdürlüğünü, çalışanları, ilgili sağlık-kolluk birimlerini, öğrencileri ve velileri bilgilendirir; basın açıklaması, öğretmen destek toplantısı ve gün sonu değerlendirmesi sonraki aşamalarda yürütülür.",
+      "ilgili_kavramlar": ["Krize Müdahale Adımları", "Olay Mahalli Güvenliği", "Acil Durum Yönetimi"]
+    },
+    {
+      "id": "eb-t7-s13",
+      "kazanim": "Üçüncü derece kriz müdahalesini kriz sonrası uzun vadeli okul uygulamalarında ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bölgede yaşanan yıkıcı bir sel felaketinin ardından eğitime yeniden başlayan bir ilkokulda; okul müdürü ve rehberlik servisi, felaketi takip eden haftalar ve aylar boyunca sürecek psikososyal destek hizmetleri planlamıştır. Bu süreçte okul dışından uzmanlarla iş birliği sürdürülmüş, öğrencilerle her gün ilgilenen öğretmenlere hizmet içi eğitim ile kaynak sağlanmış ve benzer bir yağışta eski travmatik duyguların yeniden canlanmasına karşı izleme planı oluşturulmuştur.\n\nOkulun yürüttüğü bu çalışmalar, krize müdahale düzeylerinden hangisi kapsamında yer alır?",
+      "siklar": {
+        "A": "Üçüncü derecede müdahale",
+        "B": "Kriz öncesi temel müdahale",
+        "C": "İkinci derecede müdahale",
+        "D": "İSG risk analizi çalışması",
+        "E": "Acil çıkış tahliye tatbikatı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Üçüncü Derecede Müdahale, kriz sonrasında haftalar, aylar ve hatta yıllar boyunca yürütülen uzun süreli destek etkinliklerini kapsar; sürekli hizmetlerin planlanması, dış uzman bağlantısı, öğretmenlere hizmet içi eğitim ve eski duyguların tetiklenebileceği tepkilerin öngörülmesi bu düzeydedir. Temel müdahale kriz öncesine, ikinci derece müdahale ise kriz anına yöneliktir.",
+      "ilgili_kavramlar": ["Krize Müdahale Düzeyleri", "Üçüncü Derece Müdahale", "Kriz Sonrası İzleme"]
+    },
+    {
+      "id": "eb-t7-s14",
+      "kazanim": "Travma yaşayan öğrenciye yönelik uygun iletişim cümlelerini ve kaçınılması gereken tutumları senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okul bahçesinde yaşanan ani bir kazaya yakından tanık olduğu için yoğun korku ve üzüntü yaşayan 7. sınıf öğrencisiyle görüşen sınıf rehber öğretmeni, travma yaşayan bireylere karşı genel davranış ilkelerini gözeterek öğrenciye destek olmak istemektedir.\n\nKriz iletişim ilkelerine göre öğretmenin bu görüşmede aşağıdaki cümlelerden hangisini kurması **uygun değildir**?",
+      "siklar": {
+        "A": "Benimle duygularını paylaştığın ve konuştuğun için memnunum.",
+        "B": "Kim olsa böyle sarsıcı bir olay karşısında kendini kötü hissederdi.",
+        "C": "Şu an güvenli bir ortamdasın ve yanında destek alabileceğin kişiler var.",
+        "D": "Zamanla şimdikinden daha iyi olacağına ve toparlanacağına inanıyorum.",
+        "E": "Hemen sakinleş, ağlamayı kes ve bu olayı bir daha aklına getirme."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Krizden etkilenen birine yaklaşırken sakin, anlayışlı ve sabırlı olmak, çocuğun duygularını ifade etmesini desteklemek, yargılamamak, öğüt vermemek ve kesinlikle emir cümleleri kurmamak gerekir. 'Hemen sakinleş, ağlamayı kes' ifadesi hem emir cümlesi içerdiği hem de duyguların ifade edilmesini bastırdığı için uygun değildir; diğer seçenekler ise travma sonrası önerilen destekleyici ifadelerle uyumludur.",
+      "ilgili_kavramlar": ["Travma İletişimi", "Genel Davranış İlkeleri", "Psikososyal Destek"]
+    },
+    {
+      "id": "eb-t7-s15",
+      "kazanim": "Öğretmenin kriz sonrası rolünde 'öğretilebilir an' kavramını uygulama senaryosunda tanıma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okul önündeki yaya geçidinde yaşanan ve öğrencileri derinden etkileyen bir trafik kazasının ardından, 5. sınıf öğretmeni sınıfta öğrencilere abartısız ve doğru bilgi verip duygularını resim yoluyla ifade etmelerine olanak tanımıştır. Ardından öğrencilerin olaya yönelik yüksek dikkat ve duyarlılığını değerlendirerek trafik kuralları, güvenli geçiş ve kişisel korunma becerileri konusunda kalıcı bir önleme eğitimi gerçekleştirmiştir.\n\nÖğretmenin kriz sonrasında önleme ve güvenlik konularını işlemek için değerlendirdiği bu eğitsel fırsat, kriz yönetimi literatüründe aşağıdakilerden hangisiyle adlandırılır?",
+      "siklar": {
+        "A": "Genel anonsla bilgilendirme aşaması",
+        "B": "Bürokratik durum saptama süreci",
+        "C": "Öğretilebilir an fırsatı",
+        "D": "Zorunlu müfredat telafi süreci",
+        "E": "Medya bülteni ve sözcülük fırsatı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kriz yönetiminde öğretmenin temel rollerinden biri de krizin yarattığı yüksek farkındalık ortamında önleme ve güvenlik konularını işlemek üzere öğretilebilir an fırsatından yararlanmaktır. Bürokratik durum saptama ise yönetim ve denetim sürecinin bir aşaması olup öğrencilerin farkındalığını önleme eğitimine dönüştürmeyi ifade etmez.",
+      "ilgili_kavramlar": ["Öğretmenin Kriz Rolü", "Öğretilebilir An", "Önleme ve Güvenlik Eğitimi"]
+    }
+  ]
+}

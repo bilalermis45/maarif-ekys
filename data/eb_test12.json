@@ -1,0 +1,325 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-yeterlilik",
+  "modul_adi": "Eğitim Yöneticilerinin Yeterlilik Alanları",
+  "test_no": 12,
+  "test_adi": "Yönetici Yeterlilikleri — Seri 2 (Öğretimsel Liderlik, Etik, İletişim ve Okul-Çevre)",
+  "sorular": [
+    {
+      "id": "eb-t12-s01",
+      "kazanim": "Öğretimsel liderliğin temel odak noktasını ve özgün yönünü tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Okul dışı örgütlerdeki çalışmalardan ziyade doğrudan okul örgütüne dayalı olarak geliştirilen ve temel odak noktası öğrenme-öğretme süreçlerinin iyileştirilmesi olan liderlik yaklaşımı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Bürokratik yetki temelli liderlik",
+        "B": "Karizmatik etkileşimli liderlik",
+        "C": "Öğretimsel liderlik yaklaşımı",
+        "D": "Kültürel sembolik liderlik",
+        "E": "Piyasa odaklı girişimci liderlik"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Öğretimsel liderlik, tamamen eğitim kurumlarına özgü olarak kavramlaştırılmış olup öğretmenlerin öğretme ve öğrencilerin öğrenme süreçlerini geliştirmeye odaklanır. En güçlü çeldirici olan kültürel sembolik liderlik ise okulun değer, gelenek ve törenlerini güçlendirmeye ağırlık verir; doğrudan öğretim programı ve yöntem geliştirme merkezli değildir.",
+      "ilgili_kavramlar": [
+        "Öğretimsel Liderlik",
+        "Öğretim Geliştirme",
+        "Okul Liderliği"
+      ]
+    },
+    {
+      "id": "eb-t12-s02",
+      "kazanim": "Sosyal adalet liderliği kavramını tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Okullarda çeşitliliğe değer vererek azınlık, kadın ve ekonomik açıdan dezavantajlı öğrencilerin eğitim süreçlerinden dışlanmamasına ve başarılarının artırılmasına odaklanan liderlik yaklaşımı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sosyal adalet odaklı liderlik",
+        "B": "Klasik otokratik liderlik",
+        "C": "Teknokratik süreç liderliği",
+        "D": "Geleneksel hiyerarşik liderlik",
+        "E": "Bürokratik denetim liderliği"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Sosyal adalet liderliği; fırsat eşitliği, kapsayıcılık ve haklar temelinde dezavantajlı grupların okul ortamında eşit destek görmesini ve akademik başarılarını yükseltmesini hedefler. En güçlü çeldirici olan teknokratik süreç liderliği ise toplumsal eşitlikten ziyade teknik kurallar ve prosedürel verimlilik üzerinde yoğunlaşır.",
+      "ilgili_kavramlar": [
+        "Sosyal Adalet Liderliği",
+        "Kapsayıcı Eğitim",
+        "Fırsat Eşitliği"
+      ]
+    },
+    {
+      "id": "eb-t12-s03",
+      "kazanim": "Yönetsel etik kavramının kapsamını belirleme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Yöneticilerin karar verirken tutarlı ve tarafsız olmalarını; eylemlerinde adalet, eşitlik, dürüstlük, sorumluluk ve demokrasi gibi evrensel değerleri temel almalarını sağlayan davranış ilkeleri aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kurumsal disiplin kuralları",
+        "B": "Bürokratik kırtasiye ilkeleri",
+        "C": "Mali hesap verebilirlik ölçütleri",
+        "D": "Toplumsal gelenek standartları",
+        "E": "Yönetsel etik ilke ve kuralları"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Yönetsel etik, karar alma süreçlerinde adalet, tarafsızlık, dürüstlük ve bireylerin bütünlüğüne saygı gibi evrensel değerleri rehber edinmeyi ifade eder. En güçlü çeldirici olan kurumsal disiplin kuralları ise sadece yazılı yaptırımlara uyulmasını denetler; ahlaki yargı ve evrensel değer boyutunu kapsamaz.",
+      "ilgili_kavramlar": [
+        "Yönetsel Etik",
+        "Evrensel Değerler",
+        "Tarafsızlık"
+      ]
+    },
+    {
+      "id": "eb-t12-s04",
+      "kazanim": "Örgütsel etik kavramını yönetsel etikten ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Yasal bir dayanağa bağlı olarak çalışanlarda ortak davranış biçimlerinin yerleşmesini sağlayan ve örgütün topluma karşı üstlendiği toplumsal sorumlulukları yansıtan ilkeler dizisi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Bireysel vicdan yargıları",
+        "B": "Örgütsel etik ilkeler dizisi",
+        "C": "Mesleki kariyer standartları",
+        "D": "Kişisel gelişim yönergeleri",
+        "E": "Zümre içi iletişim kuralları"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Örgütsel etik, kurumun yasal çerçeve içinde çalışanlarda tutarlı davranış standartları oluşturmasını ve topluma karşı sorumluluk bilinciyle hareket etmesini sağlar. En güçlü çeldirici olan bireysel vicdan yargıları ise kurum çapında ortak ve yasal dayanaklı bir standart oluşturmaz; kişiden kişiye değişiklik gösterir.",
+      "ilgili_kavramlar": [
+        "Örgütsel Etik",
+        "Toplumsal Sorumluluk",
+        "Ortak Davranış"
+      ]
+    },
+    {
+      "id": "eb-t12-s05",
+      "kazanim": "Mesleki etik kurallarının üç temel işlevini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Literatürde tanımlanan mesleki etik kuralları ve ilkelerinin üç temel işlevi arasında aşağıdakilerden hangileri yer alır?\n\nI. Yetersiz ve ilkesiz üyeleri meslekten ayırmak\nII. Meslek içi rekabeti düzenlemek\nIII. Mesleki hizmet ideallerini korumak",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Mesleki etik ilkelerinin üç temel işlevi yetersiz ve ilkesiz üyeleri ayırmak, meslek içi haksız rekabeti önleyip düzenlemek ve mesleğin hizmet ideallerini korumaktır. I ve II seçeneğini işaretlemek, etik ilkelerin topluma sunulan hizmetin nitelik ve idealini koruma boyutunu eksik bırakır.",
+      "ilgili_kavramlar": [
+        "Mesleki Etik",
+        "Meslek İçi Rekabet",
+        "Hizmet İdeali"
+      ]
+    },
+    {
+      "id": "eb-t12-s06",
+      "kazanim": "Okul müdürünün beş liderlik rolünü ve öğretimsel liderliği analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul yönetiminde müdürlerin liderlik yeterlilikleri ve rolleriyle ilgili olarak;\n\nI. Teknik, insani, eğitsel, sembolik ve kültürel liderlik olmak üzere beş temel rol tanımlanmıştır.\nII. Öğretimsel liderlik, müdürün sadece teknik mevzuatı bilmesini değil insanlarla etkili çalışmasını da gerektirir.\nIII. Okul müdürü okuldaki tek öğretimsel lider olduğundan lider öğretmenlerle işbirliği yapmamalıdır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Okul müdürünün beş liderlik rolü teknik, insani, eğitsel, sembolik ve kültürel liderliktir; öğretimsel lider hem yasal-teknik bilgiye hem de güçlü insan ilişkilerine sahip olmalıdır. En güçlü çeldirici olan III. öncül yanlıştır çünkü iyi bir müdür okuldaki tek öğretimsel lider değildir; öğrenme topluluğu kurarak lider öğretmenlerle işbirliği yapar.",
+      "ilgili_kavramlar": [
+        "Beş Liderlik Rolü",
+        "Öğrenme Topluluğu",
+        "Lider Öğretmen"
+      ]
+    },
+    {
+      "id": "eb-t12-s07",
+      "kazanim": "Öğretmenlik meslek etiği ilkelerini ve mesleki etik ilkelerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Öğretmenlik meslek etiği ilkeleri kapsamında aşağıdakilerden hangileri yer alır?\n\nI. Hizmette sorumluluk, adalet ve eşitlik\nII. Menfaat sağlamama ve tarafsızlık\nIII. Kaynakların etkili kullanımı ve sürekli gelişme",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Öğretmenlik meslek etiği ilkeleri; profesyonellik, hizmette sorumluluk, adalet, eşitlik, güvenli ortam, dürüstlük, menfaat sağlamama, tarafsızlık, mesleki bağlılık-sürekli gelişme, saygı ve kaynakların etkili kullanımını kapsar. Sadece I ve II'yi seçmek kamu kaynaklarının verimli kullanılması ve mesleki gelişim yükümlülüklerini göz ardı eder.",
+      "ilgili_kavramlar": [
+        "Öğretmenlik Meslek Etiği",
+        "Menfaat Sağlamama",
+        "Kaynakların Etkili Kullanımı"
+      ]
+    },
+    {
+      "id": "eb-t12-s08",
+      "kazanim": "Katz'ın teknik ve kavramsal yeterlik alanlarını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Katz'ın yönetici yeterlikleri sınıflandırmasına göre aşağıdakilerden hangileri doğrudur?\n\nI. Teknik yeterlikler; yöntem, süreç ve işlemlerle ilgili somut uzmanlık bilgi ve becerilerini kapsar.\nII. Kavramsal yeterlikler, örgütü bir bütün olarak görebilme ve çevreyle ilişkileri dengeleme becerisidir.\nIII. Okul yöneticisinin muhasebe, mevzuat ve öğretim süreçlerindeki bilgisi kavramsal yeterlik değil teknik yeterlik örneğidir.",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "Yalnız II"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Katz'a göre teknik yeterlikler belirli bir alandaki somut süreç ve uzmanlık bilgisini (muhasebe, mevzuat, öğretim teknikleri), kavramsal yeterlikler ise örgütü bütün olarak görüp farklı paydaş beklentilerini bağdaştırmayı kapsar. Yalnızca I ve II'yi seçmek III. öncüldeki doğru eşleştirmeyi atlamaya neden olur.",
+      "ilgili_kavramlar": [
+        "Katz Yeterlikleri",
+        "Teknik Yeterlik",
+        "Kavramsal Yeterlik"
+      ]
+    },
+    {
+      "id": "eb-t12-s09",
+      "kazanim": "Etik liderliğin temel uygulama boyutlarını belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitim yönetiminde etik liderlik anlayışının temel bağlantıları arasında aşağıdakilerden hangileri bulunur?\n\nI. Okul kaynaklarının etkin ve yerinde kullanılması\nII. Eğitimin her kademesinde bulunan paydaşlara adil davranılması\nIII. Öğrenme sürecinde işbirliğinin ve öğrenci başarısının sağlanması",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Etik liderlik; kaynakların etkin kullanımı, tüm paydaşlara adil yaklaşım, öğrenci başarısını yükseltme ve okul katılımı ile öğrenmede işbirliği sağlama ilkeleriyle doğrudan bağlantılıdır. I ve II'yi seçmek etik liderliğin akademik başarı ve işbirliği sorumluluğunu dışarıda bırakır.",
+      "ilgili_kavramlar": [
+        "Etik Liderlik",
+        "Adil Yönetim",
+        "Paydaş İşbirliği"
+      ]
+    },
+    {
+      "id": "eb-t12-s10",
+      "kazanim": "Okul-çevre ilişkilerinde bülten ve medya kullanımının işlevlerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul-toplum ilişkilerini güçlendirmek amacıyla yürütülen halkla ilişkiler uygulamalarıyla ilgili olarak;\n\nI. Başarı ve etkinliklerin yerel medyaya haber bülteni olarak gönderilmesi olumlu okul imajını destekler.\nII. Periyodik bültenler sadece velilere değil okul-aile birliği ve yerel iş liderlerine de ulaştırılabilir.\nIII. Okulun sosyal medya hesapları yalnızca kapalı tutularak dış çevreden gelen katılımlar engellenmelidir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Yerel basınla haber bülteni paylaşımı ve okul-aile birliği ile topluluk liderlerine periyodik bülten sunulması olumlu okul imajı ve işbirliği üretir. En güçlü çeldirici olan III. öncül yanlıştır çünkü çağdaş okul-çevre ilişkilerinde okul topluluğu üyeleri sosyal medya ağlarına katılımı genişletmeye teşvik edilir.",
+      "ilgili_kavramlar": [
+        "Haber Bülteni",
+        "Sosyal Medya İletişimi",
+        "Okul İmajı"
+      ]
+    },
+    {
+      "id": "eb-t12-s11",
+      "kazanim": "Öğretimsel lider olan okul müdürünün rol sınırlarını senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Sözel alandan yetişmiş bir ortaokul müdürü, fen ve matematik zümrelerindeki öğretmenlerin öğretim süreçlerini desteklemekte zorlanacağını düşünerek endişelenmektedir. Öğretimsel liderlik anlayışına göre bu müdürün kendisini geliştirmesi ve okulda etkili olması için aşağıdakilerden hangisi en doğru yaklaşımdır?",
+      "siklar": {
+        "A": "Programı zenginleştirip uygun öğretim süreçlerini kolaylaştırmak",
+        "B": "Tüm derslerin alan sınavlarına tek tek girip uzmanlaşmak",
+        "C": "Sadece kendi branşındaki öğretmenlerin derslerini denetlemek",
+        "D": "Sayısal zümrelerin etkinliklerini tümüyle denetim dışı bırakmak",
+        "E": "Öğretmenlerden tüm derslerde aynı yöntemi kullanmalarını istemek"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Öğretimsel lider olarak okul müdürünün yabancı dil, matematik veya fen gibi her dersin alan uzmanı olması gerekmez; önemli olan müfredatı zenginleştirmek ve gelişimsel olarak uygun öğretim süreçlerini anlayıp kolaylaştırmaktır. En güçlü çeldirici olan tüm branşlarda uzmanlaşmaya çalışmak gerçekçi olmadığı gibi yönetsel kaynakların verimsiz dağılımına yol açar.",
+      "ilgili_kavramlar": [
+        "Öğretimsel Liderlik",
+        "Program Zenginleştirme",
+        "Öğretim Süreci"
+      ]
+    },
+    {
+      "id": "eb-t12-s12",
+      "kazanim": "Kapsayıcı eğitim ve sosyal adalet liderliğini okul senaryosunda teşhis etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul müdürü, okul kaynaklarının dağıtımında ekonomik açıdan dezavantajlı ailelerin çocuklarına ve farklı kültürel geçmişe sahip öğrencilere ek destek programları sunmakta, cinsiyet ve sosyoekonomik statü nedeniyle hiçbir öğrencinin etkinliklerden dışlanmaması için aktif önlemler almaktadır. Müdürün bu uygulaması aşağıdaki liderlik yaklaşımlarından hangisini en güçlü biçimde temsil eder?",
+      "siklar": {
+        "A": "Yalnızca verimlilik odaklı klasik liderlik",
+        "B": "Kuralları katı uygulayan bürokratik liderlik",
+        "C": "Geleneksel törenlere dayalı sembolik liderlik",
+        "D": "İşlemleri standartlaştıran işlemci liderlik",
+        "E": "Kapsayıcı sosyal adalet liderliği"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Sosyal adalet liderliği, dezavantajlı ve farklı geçmişlere sahip öğrencilerin eğitim süreçlerinden dışlanmamasını ve okul kaynaklarının paylaşımsal, iletişimsel ve kültürel eşitliğe uygun kullanılmasını sağlar. En güçlü çeldirici olan sembolik liderlik ise eşitlikçi kaynak dağıtımından ziyade okul kültürünü tören ve hikâyelerle pekiştirmeye odaklanır.",
+      "ilgili_kavramlar": [
+        "Sosyal Adalet Liderliği",
+        "Dezavantajlı Öğrenciler",
+        "Kültürel Eşitlik"
+      ]
+    },
+    {
+      "id": "eb-t12-s13",
+      "kazanim": "Etik davranışları teşvik etmede okul müdürünün en etkili stratejisini belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü, öğretmenler ve diğer okul personelinde mesleki etik bilincini kalıcı biçimde güçlendirmek ve dürüstlük, tarafsızlık ile hakkaniyet değerlerini kurum kültürüne yerleştirmek istemektedir. Bu amaçla müdürün sergileyeceği aşağıdaki davranışlardan hangisi en etkili stratejidir?",
+      "siklar": {
+        "A": "Her yıl personele uzun etik mevzuat metni dağıtmak",
+        "B": "Kişilik ve meslek etiğinde güçlü rol model olmak",
+        "C": "İhlalleri gizli tutarak kurum içi söylentiyi önlemek",
+        "D": "Etik dışı davranışları yalnızca ağır cezayla bastırmak",
+        "E": "Sorumluluğu tümüyle rehberlik servisine devretmek"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Bir okul müdürünün çalışanları etik davranışa teşvik etmede kullanabileceği en etkili strateji, karar ve tutumlarıyla kişilik ve meslek etiği bakımından tutarlı ve güçlü bir rol model olmaktır. En güçlü çeldirici olan ağır cezayla bastırma yaklaşımı ise etik değerlerin içselleştirilmesini değil yalnızca korku temelli kısa süreli uyumu doğurur.",
+      "ilgili_kavramlar": [
+        "Etik Rol Model",
+        "Kurum Kültürü",
+        "Hakkaniyet"
+      ]
+    },
+    {
+      "id": "eb-t12-s14",
+      "kazanim": "Yönetici iletişiminde çatışma çözme adımlarını senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okulda iki müdür yardımcısı arasında görev paylaşımı nedeniyle gergin bir tartışma yaşanmıştır. Tarafları odasına davet eden okul müdürünün sağlıklı bir iletişim ve çözüm ortamı oluşturması için sergileyeceği aşağıdaki davranışlardan hangisi uygun **değildir**?",
+      "siklar": {
+        "A": "Tarafların kendi bakış açılarını açıkça ifade etmelerini istemek",
+        "B": "Çatışmanın çözümü için uygulanabilir seçenekleri birlikte tartışmak",
+        "C": "Dinledikten sonra olayı yalnızca kendi bakış açısıyla özetlemek",
+        "D": "Tarafların öncelikle duygularını kontrol altına almasına yardım etmek",
+        "E": "Müdür yardımcılarının durumu mantıklı biçimde değerlendirmesini sağlamak"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Etkili yönetsel iletişimde arabuluculuk yapan müdür, tarafların bakış açılarını tarafsız biçimde yansıtmalı ve ortak çözüm seçeneklerini tartışmalıdır; olayı yalnızca kendi bakış açısıyla özetlemek iletişimi zedeler. En güçlü çeldirici olan duyguları kontrol altına alma girişimi ise yapıcı diyalog ortamının kurulması için doğru ve gerekli bir adımdır.",
+      "ilgili_kavramlar": [
+        "Yönetsel İletişim",
+        "Tarafsız Özetleme",
+        "Arabuluculuk"
+      ]
+    },
+    {
+      "id": "eb-t12-s15",
+      "kazanim": "Yerel işletmelerle işbirliği stratejilerinin okul-çevre etkisini analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, yerel esnaf ve işletmelerle anlaşarak onur panosunda yer alan ya da üstün başarı gösteren öğrencilere belirli dönemlerde indirim sağlayan sponsorluk kartları hazırlatmıştır. Bu uygulamanın temel amacı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Okul disiplin kurallarında öğrencilere ayrıcalık tanımak",
+        "B": "Öğrencilerin ders dışı sosyal etkinliklerini sınırlandırmak",
+        "C": "Öğretmenlerin ders yükünü yerel esnafa devretmek",
+        "D": "Başarıyı teşvik ederken işletmelerle bağları güçlendirmek",
+        "E": "Okul-aile birliği toplantılarını tamamen sona erdirmek"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Yerel işletmelerin sponsor olduğu öğrenci indirim kartları, bir yandan akademik ve sosyal başarıyı somut biçimde ödüllendirip teşvik ederken diğer yandan okul ile yerel çevre/iş dünyası arasındaki bağları güçlendirir. En güçlü çeldirici olan disiplin ayrıcalığı sağlama ise etik ve eşitlik ilkelerine aykırı olduğundan kesinlikle hedeflenemez.",
+      "ilgili_kavramlar": [
+        "Okul-Çevre İlişkileri",
+        "Yerel İşletme İşbirliği",
+        "Başarı Teşviki"
+      ]
+    }
+  ]
+}

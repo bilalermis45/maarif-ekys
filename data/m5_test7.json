@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-5",
+  "modul_adi": "Farklılaştırma ve Kapsayıcılık (Zenginleştirme, Destekleme, Okul Temelli Planlama)",
+  "test_no": 7,
+  "test_adi": "Destekleme Yaklaşımı II — Öğrenme İçin Evrensel Tasarım İlkeleri ve Bireyselleştirme Ögeleri (İçerik ve Süreç)",
+  "sorular": [
+    {
+      "id": "m5-t7-s01",
+      "kazanim": "Destekleme tablolarının iki temel sütun yapısını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde destekleme yaklaşımına ilişkin içerik, süreç, ürün ve öğrenme ortamı tabloları hangi iki temel başlık (sütun) altında yapılandırılmıştır?",
+      "siklar": {
+        "A": "Soyutluk İlkeleri ve Karmaşıklık Ögeleri",
+        "B": "Öğrenme İçin Evrensel Tasarım İlkeleri ve Bireyselleştirme Ögeleri",
+        "C": "Temel Kabuller, Ön Değerlendirme ve Köprü Kurma Ögeleri",
+        "D": "Süreç Detaylı Tasarım İlkeleri ve Esnek Tasarıma Dayalı Program Ögeleri",
+        "E": "Sosyal Sorumluluk Programı İlkeleri ve Hayat Boyu Öğrenme Ögeleri"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'deki destekleme tablolarında İçerik, Süreç, Ürün ve Öğrenme Ortamı boyutlarının her biri 'Öğrenme İçin Evrensel Tasarım İlkeleri' ve 'Bireyselleştirme Ögeleri' olmak üzere iki sütun hâlinde sunulur. Soyutluk ve karmaşıklık zenginleştirme tablosuna, temel kabuller ise öğrenme-öğretme yaşantılarına aittir.",
+      "ilgili_kavramlar": ["Öğrenme İçin Evrensel Tasarım İlkeleri", "Bireyselleştirme Ögeleri", "Destekleme Tabloları"]
+    },
+    {
+      "id": "m5-t7-s02",
+      "kazanim": "Destekleme İçerik tablosunda Öğrenme İçin Evrensel Tasarım İlkelerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'deki destekleme **İçerik** tablosuna göre aşağıdakilerden hangisi **Öğrenme İçin Evrensel Tasarım İlkeleri** sütununda yer alan uygulamalardan biridir?",
+      "siklar": {
+        "A": "Öğrenme sürecini oyunlaştırarak öğrencilerin motivasyonunu artırmak",
+        "B": "İçeriği küçük parçalara bölerek her bir kavramı adım adım açıklamak",
+        "C": "Basamaklandırılmış talimatlar ve kontrol listeleriyle rehberlik sunmak",
+        "D": "Sesli kitaplar ve alt yazılı videolar kullanarak içeriği çeşitli formatlarda sunmak",
+        "E": "Öğrencilerin kendi ilerlemelerini görselleştirebilecekleri portfolyolar oluşturmalarını sağlamak"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Destekleme İçerik tablosunun Öğrenme İçin Evrensel Tasarım İlkeleri sütununda sesli kitaplar ve alt yazılı videolarla içeriği çeşitli formatlarda sunmak, ortalamanın gerisindeki öğrenciler için özelleştirilmiş okuma materyalleri sağlamak ve simgeler ile görsel ipuçları kullanmak yer alır. İçeriği küçük parçalara bölerek adım adım açıklamak ise aynı tablonun Bireyselleştirme Ögeleri sütunundadır.",
+      "ilgili_kavramlar": ["Evrensel Tasarım İlkeleri", "İçerik Uyarlaması", "Sesli Kitap ve Alt Yazılı Video"]
+    },
+    {
+      "id": "m5-t7-s03",
+      "kazanim": "Destekleme Süreç tablosunda Bireyselleştirme Ögelerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'deki destekleme **Süreç** tablosuna göre 'Basamaklandırılmış talimatlar ve kontrol listeleri kullanarak öğrencilere yapılandırılmış rehberlik sunun' önerisi hangi sütunda yer alır?",
+      "siklar": {
+        "A": "Süreç — Bireyselleştirme Ögeleri",
+        "B": "Süreç — Öğrenme İçin Evrensel Tasarım İlkeleri",
+        "C": "İçerik — Öğrenme İçin Evrensel Tasarım İlkeleri",
+        "D": "Ürün — Öğrenme İçin Evrensel Tasarım İlkeleri",
+        "E": "Öğrenme Ortamı — Öğrenme İçin Evrensel Tasarım İlkeleri"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Destekleme Süreç tablosunun Bireyselleştirme Ögeleri sütununda oyunlaştırma, akran geri bildirimi ile iş birlikçi öğrenme fırsatları ve basamaklandırılmış talimatlar ile kontrol listeleri kullanarak yapılandırılmış rehberlik sunma yer alır. Süreç boyutunun Evrensel Tasarım İlkeleri sütununda ise kendi hızında ilerleme, erişimde esneklik ve bireyselleştirilmiş öğrenme planları bulunur.",
+      "ilgili_kavramlar": ["Basamaklandırılmış Talimatlar", "Kontrol Listeleri", "Yapılandırılmış Rehberlik", "Bireyselleştirme Ögeleri"]
+    },
+    {
+      "id": "m5-t7-s04",
+      "kazanim": "Destekleme İçerik tablosundaki Bireyselleştirme Ögelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ortak Metin'deki destekleme **İçerik** tablosunun **Bireyselleştirme Ögeleri** sütununda aşağıdakilerden hangileri yer alır?\n\nI. İçeriği küçük parçalara bölerek sunmak ve her bir kavramı adım adım açıklamak\nII. Görsel ve işitsel materyallerle dersleri zenginleştirmek\nIII. Öğrencilerin kendi hızlarında ilerlemelerine olanak tanıyan etkileşimli öğrenme araçları kullanmak",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'deki destekleme İçerik tablosunun Bireyselleştirme Ögeleri sütunu tam olarak bu üç uygulamadan oluşur: içeriği küçük parçalara bölüp adım adım açıklama, görsel-işitsel materyallerle dersleri zenginleştirme ve kendi hızlarında ilerlemelerine olanak tanıyan etkileşimli öğrenme araçları kullanma. Üç öncülün hepsi doğru olduğu için kısmi seçenekler eksiktir.",
+      "ilgili_kavramlar": ["İçerik Bireyselleştirme Ögeleri", "Etkileşimli Öğrenme Araçları", "Küçük Parçalara Bölme"]
+    },
+    {
+      "id": "m5-t7-s05",
+      "kazanim": "Destekleme Süreç tablosundaki Evrensel Tasarım İlkeleri ile Bireyselleştirme Ögelerini ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'deki destekleme **Süreç** tablosuna göre aşağıdakilerden hangisi **Öğrenme İçin Evrensel Tasarım İlkeleri** sütununda **yer almaz**?",
+      "siklar": {
+        "A": "Öğrencilere kendi öğrenme hızlarında ilerleme fırsatı sunmak",
+        "B": "Dijital kopyalar ve interaktif uygulamalarla öğrenme materyallerine erişimde esneklik sağlamak",
+        "C": "Öğrenme sürecini oyunlaştırarak öğrencilerin motivasyonunu artırmak",
+        "D": "Bireyselleştirilmiş öğrenme planları oluşturarak her öğrencinin bireysel ihtiyaçlarına uygun hedefler belirlemek",
+        "E": "Öğrenme materyallerine farklı kanallardan erişimi kolaylaştıran esnek süreç düzenlemeleri yapmak"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Destekleme Süreç tablosunda öğrenme sürecini oyunlaştırarak motivasyonu artırmak, Öğrenme İçin Evrensel Tasarım İlkeleri sütununda değil Bireyselleştirme Ögeleri sütununda yer alır. Kendi hızında ilerleme fırsatı, materyallere erişimde esneklik ve bireyselleştirilmiş öğrenme planları oluşturma ise Evrensel Tasarım İlkeleri sütunundadır.",
+      "ilgili_kavramlar": ["Süreç Uyarlaması", "Oyunlaştırma", "Evrensel Tasarım İlkeleri", "Bireyselleştirme Ögeleri"]
+    },
+    {
+      "id": "m5-t7-s06",
+      "kazanim": "Süreç tablosundaki Öğrenme İçin Evrensel Tasarım İlkelerinin bileşenlerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ortak Metin'deki destekleme **Süreç** tablosunun **Öğrenme İçin Evrensel Tasarım İlkeleri** sütununa ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Öğrencilere kendi öğrenme hızlarında ilerleme fırsatı sunulması öngörülür.\nII. Dijital kopyalar ve interaktif uygulamalar aracılığıyla materyallere erişimde esneklik sağlanır.\nIII. Bireyselleştirilmiş öğrenme planları oluşturularak öğrencilerin bireysel ihtiyaçlarına uygun hedefler belirlenir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'deki destekleme Süreç tablosunun Öğrenme İçin Evrensel Tasarım İlkeleri sütunu tam olarak kendi öğrenme hızında ilerleme fırsatı, dijital kopyalar ve interaktif uygulamalarla erişimde esneklik ve bireyselleştirilmiş öğrenme planlarıyla bireysel ihtiyaçlara uygun hedef belirleme maddelerini içerir. Üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["Süreç Evrensel Tasarım İlkeleri", "Erişimde Esneklik", "Bireyselleştirilmiş Öğrenme Planı"]
+    },
+    {
+      "id": "m5-t7-s07",
+      "kazanim": "İçerik ve Süreç tablolarındaki maddelerin boyut-sütun eşleştirmesini yapma",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Destekleme tablolarında yer alan 'İçeriği anlamayı kolaylaştırmak için simgeler ve görsel ipuçları kullanın' maddesi ile 'Akran geri bildirimi ve iş birlikçi öğrenme fırsatları sağlayarak öğrencilerin birbirlerinden öğrenmelerini teşvik edin' maddesi sırasıyla hangi boyut ve sütunlarda yer alır?",
+      "siklar": {
+        "A": "İçerik (Evrensel Tasarım İlkeleri) — Süreç (Bireyselleştirme Ögeleri)",
+        "B": "İçerik (Bireyselleştirme Ögeleri) — Süreç (Evrensel Tasarım İlkeleri)",
+        "C": "Süreç (Evrensel Tasarım İlkeleri) — Öğrenme Ortamı (Bireyselleştirme Ögeleri)",
+        "D": "Ürün (Evrensel Tasarım İlkeleri) — İçerik (Bireyselleştirme Ögeleri)",
+        "E": "Öğrenme Ortamı (Evrensel Tasarım İlkeleri) — Ürün (Bireyselleştirme Ögeleri)"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Simgeler ve görsel ipuçları kullanmak Destekleme İçerik tablosunun Öğrenme İçin Evrensel Tasarım İlkeleri sütununda; akran geri bildirimi ve iş birlikçi öğrenme fırsatları sağlamak ise Süreç tablosunun Bireyselleştirme Ögeleri sütununda yer alır. Sütunların yer değiştirdiği ikinci seçenek en güçlü çeldiricidir.",
+      "ilgili_kavramlar": ["Simgeler ve Görsel İpuçları", "Akran Geri Bildirimi", "İş Birlikçi Öğrenme"]
+    },
+    {
+      "id": "m5-t7-s08",
+      "kazanim": "İçerik boyutundaki Evrensel Tasarım İlkelerini yabancı dil dersi senaryosunda tanıma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul İngilizce öğretmeni, metinleri anlamakta zorlanan destekleme grubu öğrencileri için aynı ünitenin okuma metinlerini hem sesli kitap hem alt yazılı video biçiminde hazırlamış; ayrıca metinlerin kenarına anlamayı kolaylaştıran simgeler ve görsel ipuçları ekleyerek özelleştirilmiş okuma materyalleri dağıtmıştır.\n\nBu öğretmenin yaptığı uyarlamalar destekleme tablolarındaki hangi boyut ve sütunla birebir örtüşmektedir?",
+      "siklar": {
+        "A": "Ürün boyutu — Bireyselleştirme Ögeleri sütunuyla",
+        "B": "Süreç boyutu — Bireyselleştirme Ögeleri sütunuyla",
+        "C": "İçerik boyutu — Öğrenme İçin Evrensel Tasarım İlkeleri sütunuyla",
+        "D": "Öğrenme Ortamı boyutu — Bireyselleştirme Ögeleri sütunuyla",
+        "E": "Öğrenme Ortamı boyutu — Öğrenme İçin Evrensel Tasarım İlkeleri sütunuyla"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Sesli kitap ve alt yazılı videolarla çeşitli formatlarda sunum, ortalamanın gerisindeki öğrenciler için özelleştirilmiş okuma materyalleri sağlama ve simgeler ile görsel ipuçları kullanma, Destekleme İçerik tablosundaki Öğrenme İçin Evrensel Tasarım İlkeleri sütununun üç maddesini birebir karşılamaktadır. Süreç Bireyselleştirme sütunu ise oyunlaştırma, akran geri bildirimi ve kontrol listelerini içerir.",
+      "ilgili_kavramlar": ["Özelleştirilmiş Okuma Materyali", "Sesli Kitap", "Alt Yazılı Video", "Simgeler ve Görsel İpuçları"]
+    },
+    {
+      "id": "m5-t7-s09",
+      "kazanim": "İçerik ve Süreç boyutlarındaki Bireyselleştirme Ögelerini matematik senaryosunda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul öğretmeni, kesirler konusunda daha fazla tekrara ihtiyaç duyan öğrencileri için konuyu küçük alt parçalara bölerek her kavramı adım adım açıklamıştır. Öğrencilerin kendi hızlarında ilerleyebilecekleri etkileşimli dijital alıştırmalar sunmuş; uygulama aşamasında ise her adımın işaretlenebileceği basamaklandırılmış talimatlar ve kontrol listeleri vererek yapılandırılmış rehberlik sağlamıştır.\n\nÖğretmenin bu uygulamaları destekleme tablolarında hangi sütun kapsamında değerlendirilir?",
+      "siklar": {
+        "A": "Yalnızca Öğrenme Ortamı — Öğrenme İçin Evrensel Tasarım İlkeleri kapsamında",
+        "B": "Yalnızca Ürün — Öğrenme İçin Evrensel Tasarım İlkeleri kapsamında",
+        "C": "Zenginleştirme — Süreç ve Ürün boyutları kapsamında",
+        "D": "İçerik ve Süreç boyutlarının Bireyselleştirme Ögeleri sütunları kapsamında",
+        "E": "Okul Temelli Planlama — Yerel ve bölgesel etkinlikler kapsamında"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "İçeriği küçük parçalara bölüp adım adım açıklama ile etkileşimli öğrenme araçları kullanma İçerik boyutunun Bireyselleştirme Ögeleri sütununda; basamaklandırılmış talimatlar ve kontrol listeleriyle yapılandırılmış rehberlik sunma ise Süreç boyutunun Bireyselleştirme Ögeleri sütununda yer alır. Zenginleştirme ise kısa anlatım ve tekrardan kaçınmayı esas alır.",
+      "ilgili_kavramlar": ["Bireyselleştirme Ögeleri", "Basamaklandırılmış Talimatlar", "Kontrol Listeleri", "Küçük Parçalara Bölme"]
+    },
+    {
+      "id": "m5-t7-s10",
+      "kazanim": "Süreç boyutundaki Evrensel Tasarım ve Bireyselleştirme uyarlamalarını birlikte değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul fen bilimleri öğretmeni, destekleme sürecinde ders notlarının dijital kopyalarını ve interaktif uygulamaları okul portalına yükleyerek öğrencilerin materyallere diledikleri zaman erişmesini sağlamıştır. Sınıf içinde ise öğrenme sürecini puanlı görev kartlarıyla oyunlaştırmış ve öğrencilerin birbirlerinden öğrenmeleri için akran geri bildirimi ile iş birlikçi çalışma eşleştirmeleri yapmıştır.\n\nBu senaryoda öğretmen destekleme tablolarındaki hangi boyutun her iki sütunundan da yararlanmıştır?",
+      "siklar": {
+        "A": "Yalnızca Desteklemenin İçerik boyutunun her iki sütunundan",
+        "B": "Yalnızca Desteklemenin Ürün boyutunun her iki sütunundan",
+        "C": "Yalnızca Desteklemenin Öğrenme Ortamı boyutunun her iki sütunundan",
+        "D": "Zenginleştirmenin İçerik, Ürün ve Öğrenme Ortamı alt boyutlarından",
+        "E": "Desteklemenin Süreç boyutunun her iki sütunundan"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Dijital kopyalar ve interaktif uygulamalarla materyallere erişimde esneklik sağlamak Destekleme Süreç tablosunun Öğrenme İçin Evrensel Tasarım İlkeleri sütununda; süreci oyunlaştırarak motivasyonu artırmak ve akran geri bildirimi ile iş birlikçi öğrenme fırsatları sunmak ise aynı tablonun Bireyselleştirme Ögeleri sütununda yer alır. Diğer boyutlar bu eşleşmeyi karşılamaz.",
+      "ilgili_kavramlar": ["Süreç Boyutu", "Erişimde Esneklik", "Oyunlaştırma", "Akran Geri Bildirimi"]
+    }
+  ]
+}

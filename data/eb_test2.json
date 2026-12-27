@@ -1,0 +1,180 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-uygulamalar",
+  "modul_adi": "Eğitim-Öğretim Uygulamaları ve Okul Güvenliği",
+  "test_no": 2,
+  "test_adi": "Program Türleri, Öğretim Uygulamaları, Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+  "sorular": [
+    {
+      "id": "eb-t2-s01",
+      "kazanim": "Posner'in beş program çeşidini ve ayırt edici özelliklerini kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Posner'in program sınıflandırmasına göre; resmî programda yer almayan, yazılı olmayan ve okuldaki sosyal-psikolojik etkileşim, okul kültürü, iklimi ile disiplin anlayışından kendiliğinden doğan öğrenmeleri kapsayan program türü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Uygulanan (öğretilen) program",
+        "B": "İhmal edilen (görmezlikten gelinen) program",
+        "C": "Örtük program",
+        "D": "Extra (fazladan) program",
+        "E": "Çerçeve (resmî) program"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Posner'e göre örtük program; resmî programda yazılı olmayan, okuldaki kültür, iklim, disiplin anlayışı, değerler ve kişiler arası etkileşimler yoluyla kendiliğinden oluşan yan ve informal öğrenmeleri kapsar. Extra (fazladan) program ise örtük programdan farklı olarak planlı, öğretmen gözetiminde ve gönüllülük esasıyla yürütülen kulüp, koro ve konferans gibi etkinliklerdir.",
+      "ilgili_kavramlar": ["Posner Program Çeşitleri", "Örtük Program", "Extra Program"]
+    },
+    {
+      "id": "eb-t2-s02",
+      "kazanim": "Öğretim stratejilerinin temsilcilerini, hedef düzeylerini ve akıl yürütme yollarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Öğretim stratejilerinden 'Buluş Yoluyla Öğretim' stratejisinin öncüsü, ağırlıklı hedef düzeyi ve temel akıl yürütme yolu aşağıdakilerin hangisinde doğru olarak birlikte verilmiştir?",
+      "siklar": {
+        "A": "Bruner – Kavrama ve üstü – Tümevarım",
+        "B": "Ausubel – Bilgi düzeyi – Tümdengelim",
+        "C": "John Dewey – Uygulama ve üstü – Tümdengelim ve tümevarım",
+        "D": "Skinner – Ezber düzeyi – Küçük adımlar ve pekiştirme",
+        "E": "Carroll – Yalnızca bilgi düzeyi – Ek zaman ve tekrar"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Buluş yoluyla öğretim stratejisinin temsilcisi Jerome Bruner olup kavrama ve üstü hedefler için uygundur; öğrenciye örneklerden ilke ve genellemelere ulaştığı tümevarım yoluyla bilgiyi keşfettirir. Ausubel bilgi düzeyinde tümdengelimle işleyen Sunuş stratejisinin, John Dewey ise uygulama ve üstü düzeyde tümevarım-tümdengelimi birlikte kullanan Araştırma-İnceleme stratejisinin temsilcisidir.",
+      "ilgili_kavramlar": ["Öğretim Stratejileri", "Buluş Yoluyla Öğretim", "Bruner"]
+    },
+    {
+      "id": "eb-t2-s03",
+      "kazanim": "Okul zorbalığının üç temel ölçütünü ve okul güvenliği kavramını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Okullarda yaşanan bir saldırgan davranışın 'okul zorbalığı' olarak tanımlanabilmesi için bulunması gereken üç temel ölçüt arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Kasıtlı olarak zarar verme amacı güden saldırgan davranışlar olması",
+        "B": "Davranışın belirli bir zaman boyunca süreklilik özelliği taşıması",
+        "C": "Taraflar arasında eşit olmayan bir güç dengesinin bulunması",
+        "D": "Saldırganlığın fiziksel, sözel veya duygusal zarar verme biçiminde olması",
+        "E": "Eylemin yalnızca fiziksel şiddet içerip okul dışında yaşanması"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Bir eylemin okul zorbalığı sayılabilmesi için kasıtlı zarar verme amacı taşıması, süreklilik göstermesi ve taraflar arasında eşit olmayan bir güç dengesi bulunması gerekir; zorbalığın yalnızca fiziksel şiddetle veya okul dışıyla sınırlı olması gibi bir ölçüt yoktur. Okul güvenliği yaklaşımında şiddet ve zorbalık fiziksel, psikolojik ve duygusal boyutlarıyla çok yönlü ele alınır.",
+      "ilgili_kavramlar": ["Okul Zorbalığı", "Okul Güvenliği", "Güç Dengesizliği"]
+    },
+    {
+      "id": "eb-t2-s04",
+      "kazanim": "Örgün ve yaygın eğitimin farkları ile eğitim programlarının özelliklerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitim türleri ve eğitim programlarının özellikleri hakkında aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Örgün eğitimde bir kademeyi bitirmeden bir sonraki kademeye geçilemez ve süreç sonunda diploma verilir.\nII. Yaygın eğitimde yaş sınırlaması ve önceki eğitim kurumunu bitirme şartı aranmaz; eğitim sonunda sertifika verilir.\nIII. Eğitim programının 'esneklik' özelliği, programın tüm ülke genelinde yerel ve öğrenci farkları gözetilmeden tek tip uygulanmasını ifade eder.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Örgün eğitim kademeli (kesitli) olup diploma ile sonuçlanırken, yaygın eğitimde yaş sınırı ve ön kademe şartı bulunmaz ve süreç sonunda sertifika verilir. III. öncül yanlıştır çünkü esneklik özelliği programın yörenin ekonomik-sosyal özelliklerine ve öğrencilerin ilgi-ihtiyaçlarına göre uyarlanabilmesini ifade eder; tüm ülkede ortak işlenmesi gereken konular ise 'değişmez ve genel olma' özelliğidir.",
+      "ilgili_kavramlar": ["Örgün Eğitim", "Yaygın Eğitim", "Eğitim Programı Özellikleri"]
+    },
+    {
+      "id": "eb-t2-s05",
+      "kazanim": "Tartışma yönteminin çeşitlerini (Münazara, Panel, Zıt Panel, Sempozyum, Forum, Kollegyum) ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Dinleyiciler karşısında oluşturulan 3-4'er kişilik iki panel grubundan önce konuya ilgi duyan öğrenci/dinleyici temsilcilerinin, ardından uzman kişiler grubunun konuşması esasına dayanan tartışma tekniği aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sempozyum (bilgi şöleni)",
+        "B": "Zıt panel tekniği",
+        "C": "Açık oturum tekniği",
+        "D": "Kollegyum tekniği",
+        "E": "Münazara tekniği"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kollegyum, her biri 3-4 kişiden oluşan iki panel grubunun dinleyiciler önünde yer aldığı ve önce öğrenci/dinleyici temsilcilerinin, ardından uzmanlar grubunun konuştuğu tartışma tekniğidir. Zıt panel işlenmiş konuların tekrarı için sınıfın soru soran ve cevap veren gruplara ayrılmasına; sempozyum ise 3-6 kişilik uzmanların bir konunun farklı yönlerini seri hâlde sunmasına dayanır.",
+      "ilgili_kavramlar": ["Tartışma Yöntemi", "Kollegyum", "Sempozyum", "Zıt Panel"]
+    },
+    {
+      "id": "eb-t2-s06",
+      "kazanim": "2018/10 Güvenlik Genelgesi ve 2017/10 Okul Sağlığı Genelgesi hükümlerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "MEB'in 2018/10 sayılı Okullarda Güvenlik Önlemleri Genelgesi ile 2017/10 sayılı Okul Sağlığı Genelgesi hükümlerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Okulun Acil Durum Planı MEBBİS İSGB modülüne yüklenir, her değişiklik en geç üç iş günü içinde sisteme yansıtılır ve yılda en az bir kez tatbikat yapılır.\nII. Okuldaki ilk yardım dolabında acil durumlara karşı doktor tavsiyesi gerektiren reçeteli ilaçların düzenli olarak bulundurulması zorunludur.\nIII. Beden Eğitimi ve Spor öğretmenleri tarafından öğrencilerin Sağlıkla İlgili Fiziksel Aktivite Uygunluk Karne ölçümleri yılda iki kez yapılarak e-Okul modülüne işlenir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "2018/10 sayılı Genelge'ye göre Acil Durum Planı MEBBİS İSGB modülüne yüklenir, değişiklikler üç iş günü içinde sisteme yansıtılır ve yılda en az bir tatbikat yapılır; 2017/10 sayılı Genelge uyarınca da Sağlıkla İlgili Fiziksel Aktivite Uygunluk Karne ölçümleri yılda iki kez e-Okul'a girilir. II. öncül yanlıştır çünkü 2018/10 sayılı Genelge, ilk yardım dolabında doktor reçetesi veya doktor tavsiyesine göre kullanılması gereken ilaçların bulundurulmasını açıkça yasaklar.",
+      "ilgili_kavramlar": ["2018/10 Güvenlik Genelgesi", "2017/10 Okul Sağlığı Genelgesi", "MEBBİS İSGB"]
+    },
+    {
+      "id": "eb-t2-s07",
+      "kazanim": "Öğretim materyali tasarım ilkelerinden yapısal ve yerleşim öğelerini ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Öğretim materyallerinin yerleşim ilkelerinden biri olan 'yatay veya dikey eksenin her iki tarafına ağırlık olarak eşit ancak birbirinden farklı öğeler yerleştirilerek tasarıma hareketlilik kazandırılması' aşağıdakilerden hangisiyle adlandırılır?",
+      "siklar": {
+        "A": "İnformal (simetrik olmayan) denge",
+        "B": "Formal (simetrik) denge",
+        "C": "Ritim (devamlılık) ilkesi",
+        "D": "Oran ve ölçeklendirme ilkesi",
+        "E": "Hizalama ve kenar bütünlüğü ilkesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Materyal tasarımında denge ikiye ayrılır: Formal (simetrik) dengede eksenin iki tarafına birbirinin aynı öğeler yerleştirilirken; informal (simetrik olmayan) dengede her iki taraf görsel ağırlık bakımından eşittir ancak kullanılan öğeler farklıdır ve bu durum materyale hareketlilik kazandırır. Ritim gözün bir objeden diğerine rahatça kayabilmesini, oran-ölçek ise nesnelerin büyüklüklerinin tanıdık bir objeyle karşılaştırılmasını ifade eder.",
+      "ilgili_kavramlar": ["Materyal Tasarımı", "İnformal Denge", "Formal Denge", "Yerleşim İlkeleri"]
+    },
+    {
+      "id": "eb-t2-s08",
+      "kazanim": "İşbirlikli öğrenme tekniklerini ve bilgi işleme süreçlerini sınıf içi senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Sosyal Bilgiler öğretmeni sınıfı heterojen asıl gruplara ayırır ve her gruba 'Türkiye'nin Coğrafi Bölgeleri' ünitesinin farklı bir alt başlığını verir. Aynı alt başlığı alan öğrenciler bir araya gelerek kendi konularını derinlemesine tartışıp uzmanlaştıktan sonra, öğrendiklerini arkadaşlarına öğretmek üzere asıl gruplarına geri dönerler; sürecin sonunda sınav yapılıp grup puanı hesaplanır.\n\nÖğretmenin sınıfında uyguladığı bu işbirlikli öğrenme tekniği aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Karşılıklı sorgulama tekniği",
+        "B": "Akran öğretimi tekniği",
+        "C": "Takım-turnuva tekniği",
+        "D": "Ayrılıp birleşme tekniği",
+        "E": "Öğrenci takımları başarı bölümleri"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ayrılıp birleşme tekniğinde her öğrenciye uzmanlaşacağı bir alt konu verilir; aynı alt konuyu alan öğrenciler 'uzman gruplarında' toplanıp tartıştıktan sonra öğrendiklerini arkadaşlarına öğretmek için asıl gruplarına dönerler ve değerlendirme sonucunda grup puanı hesaplanır. Karşılıklı sorgulama ikili-üçlü grupların birbirine soru sormasına, akran öğretimi ise konuyu daha iyi bilen öğrencinin az bilen arkadaşına destek olmasına dayanır.",
+      "ilgili_kavramlar": ["İşbirlikli Öğrenme", "Ayrılıp Birleşme Tekniği", "Heterojen Grup"]
+    },
+    {
+      "id": "eb-t2-s09",
+      "kazanim": "Okullarda kriz yönetimi müdahale düzeylerini (Temel, İkinci, Üçüncü) okul senaryosunda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda eğitim-öğretim yılı başında hiçbir olumsuz olay yaşanmamışken okul müdürü ve rehber öğretmen; okul kriz ekibini kurmuş, kriz eylem planını hazırlamış, öğrencilere sorun çözme ve duygularını ifade etme becerileri kazandırmaya yönelik etkinlikler planlamış ve okul çalışanlarına krizler konusunda farkındalık eğitimi vermiştir.\n\nOkul yönetiminin yürüttüğü bu çalışmalar, krize müdahale düzeylerinden hangisi kapsamına girer?",
+      "siklar": {
+        "A": "İkinci derecede müdahale (kriz anı uygulaması)",
+        "B": "Temel müdahale (kriz öncesi önleme)",
+        "C": "Üçüncü derecede müdahale (kriz sonrası izleme)",
+        "D": "Bürokratik durum saptama ve raporlama",
+        "E": "Olay sonrası uzun süreli rehabilitasyon"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Krize müdahale üç düzeyde yürütülür: Temel Müdahale, bir kriz henüz oluşmadan önce krizi önlemeye ve hazırlıklı olmaya yönelik etkinlikleri (ruh sağlığını güçlendirme, baş etme becerileri, kriz ekibi ve planı oluşturma) kapsar. İkinci derece müdahale kriz anında eylem planını devreye sokarak olumsuz etkileri azaltmayı, üçüncü derece müdahale ise kriz sonrası haftalar ve aylar süren uzun vadeli destek çalışmalarını ifade eder.",
+      "ilgili_kavramlar": ["Kriz Yönetimi", "Temel Müdahale", "Kriz Eylem Planı"]
+    },
+    {
+      "id": "eb-t2-s10",
+      "kazanim": "Kriz anında olayın duyurulması ve medya ilişkileri ilkelerini yönetici senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede görev yapan sevilen bir öğretmenin ani vefatı üzerine okul kriz ekibi toplanmıştır. Okul müdürü, öğrencilerin ve velilerin doğru bilgilendirilmesi ve travmanın derinleşmemesi için kriz iletişim ilkelerini uygulamaya koymuştur.\n\nKriz yönetimi ve medya ilişkileri ilkelerine göre bu okul müdürünün aşağıdaki davranışlardan hangisini yapması **beklenmez**?",
+      "siklar": {
+        "A": "Olay okul dışındayken gerçekleştiyse öğretmenleri telefon zinciriyle önceden haberdar etmek",
+        "B": "İlçe Millî Eğitim Müdürlüğünün onayını aldıktan sonra kısa yazılı bir basın bülteni paylaşmak",
+        "C": "Medya mensuplarını okul binası dışında tutarak öğrencileri velisi olmadan görüştürmemek",
+        "D": "Söylentileri önlemek için öğretmenlerin sınıflarda eş zamanlı ve doğru bilgi vermesini sağlamak",
+        "E": "Tüm öğrencilerin hızlıca öğrenmesi için ölüm haberini okulun genel ses sisteminden anons etmek"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Okullarda kriz yönetimi ilkelerine göre ölüm ve intihar olayları kesinlikle genel mikrofon veya toplu anonslarla duyurulmamalıdır; bunun yerine öğretmenler aracılığıyla sınıflarda mümkün olduğunca aynı anda, sakin ve doğru biçimde bilgilendirme yapılmalıdır. Telefon zinciriyle öğretmenleri önceden bilgilendirmek, medyayı okul binası dışında tutmak ve MEM onayıyla yazılı bülten sunmak ise doğru kriz iletişim adımlarıdır.",
+      "ilgili_kavramlar": ["Kriz İletişimi", "Olayın Duyurulması", "Medya İlişkileri"]
+    }
+  ]
+}

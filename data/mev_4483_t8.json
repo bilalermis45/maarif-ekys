@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4483",
+  "modul_adi": "4483 Sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+  "test_no": 8,
+  "test_adi": "4483 Sayılı Kanun — Karar Süresi (30+15 Gün) ve Soruşturma İzninin Kapsamı (m.7–8)",
+  "sorular": [
+    {
+      "id": "mev-4483-t8-s01",
+      "kazanim": "Yetkili merciin soruşturma izni konusundaki olağan karar süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 7. maddesine göre yetkili merci, soruşturma izni konusundaki kararını suçun öğrenilmesinden itibaren ön inceleme dâhil kural olarak en geç kaç gün içinde verir?",
+      "siklar": {
+        "A": "On beş iş günü içinde",
+        "B": "Yirmi takvim günü içinde",
+        "C": "Otuz gün içinde",
+        "D": "Kırk beş gün içinde",
+        "E": "Altmış gün içinde"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'un 7. maddesinin birinci fıkrasına göre yetkili merci, soruşturma izni konusundaki kararını suçun 5. maddenin birinci fıkrasına göre öğrenilmesinden itibaren ön inceleme dâhil en geç otuz (30) gün içinde verir. En güçlü çeldirici olan D şıkkındaki kırk beş gün, zorunlu hâllerde on beş günlük uzatma eklendiğinde ulaşılan azami toplam süredir; kural süre 30 gündür.",
+      "ilgili_kavramlar": [
+        "4483 m.7/1",
+        "30 Günlük Karar Süresi",
+        "Ön İnceleme Dâhil Süre"
+      ]
+    },
+    {
+      "id": "mev-4483-t8-s02",
+      "kazanim": "4483 m.7 uyarınca karar süresinin uzatılma şartını ve sınırını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 7. maddesine göre soruşturma izni konusundaki otuz günlük karar süresi, zorunlu hâllerde en fazla ne kadar ve kaç defa uzatılabilir?",
+      "siklar": {
+        "A": "Otuz günü geçmemek üzere en fazla iki defa",
+        "B": "Yirmi günü geçmemek üzere en fazla bir defa",
+        "C": "On beş günü geçmemek üzere en fazla iki defa",
+        "D": "On beş günü geçmemek üzere bir defa",
+        "E": "On günü geçmemek üzere en fazla üç defa"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'un 7. maddesinin birinci fıkrası 'Bu süre, zorunlu hallerde onbeş günü geçmemek üzere bir defa uzatılabilir.' hükmünü içermektedir. Dolayısıyla uzatma süresi 15 gün ile ve yalnızca bir defa ile sınırlıdır; toplam süre en çok 45 gün olabilir. En güçlü çeldirici olan C şıkkı, uzatmanın iki defa yapılabileceği yanılgısına dayanmaktadır.",
+      "ilgili_kavramlar": [
+        "4483 m.7/1",
+        "15 Günlük Uzatma",
+        "En Çok 45 Gün"
+      ]
+    },
+    {
+      "id": "mev-4483-t8-s03",
+      "kazanim": "Suçun hukuki niteliğinin değişmesinin soruşturma iznine etkisini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 8. maddesinin son fıkrasına göre soruşturma sırasında suçun hukuki niteliğinin değişmesi hâlinde aşağıdakilerden hangisi geçerlidir?",
+      "siklar": {
+        "A": "Yeniden soruşturma izni alınması gerekmez.",
+        "B": "Yetkili merciden on beş gün içinde ek izin alınması zorunludur.",
+        "C": "Mevcut soruşturma izni kendiliğinden hükümsüz hâle gelir.",
+        "D": "Dosya derhâl bölge idare mahkemesine gönderilerek yeniden onay istenir.",
+        "E": "Ön inceleme raporu yeni suç vasfına göre baştan düzenlenir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 8. maddesinin son fıkrası açıkça 'Suçun hukuki niteliğinin değişmesi, yeniden izin alınmasını gerektirmez.' hükmünü koymuştur. Örneğin görevi ihmal fiili için verilen izin sonrasında savcılık aynı fiili görevi kötüye kullanma olarak nitelendirirse yeniden izin istenmez. En güçlü çeldirici olan B şıkkı, hukuki nitelik değişimini tamamen ayrı yeni bir suç fiiliyle karıştırdığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.8/3",
+        "Hukuki Nitelik Değişimi",
+        "Yeniden İzin Gerekmemesi"
+      ]
+    },
+    {
+      "id": "mev-4483-t8-s04",
+      "kazanim": "4483 m.7'deki süre başlangıcı, kapsamı ve karar verme zorunluluğunu analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 7. maddesinde düzenlenen karar süresiyle ilgili;\nI. Otuz günlük süreye ön inceleme aşaması da dâhildir.\nII. Süre, suçun işlendiği tarihten değil yetkili merci tarafından öğrenildiği tarihten itibaren başlar.\nIII. Yetkili merci, belirlenen süreler içinde izin verilmesi veya verilmemesi konusunda karar vermek zorundadır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'un 7. maddesine göre otuz günlük süre suçun 5/1 maddesi uyarınca öğrenilmesinden itibaren başlar, ön inceleme süresini de kapsar ve yetkili merci herhâlde bu süreler içinde olumlu veya olumsuz bir karar vermek zorundadır. Üç öncülün üçü de Kanun metniyle birebir örtüşmektedir; C şıkkı karar verme zorunluluğunu dışladığı, E şıkkı ise ön incelemenin 30 güne dâhil olduğunu göz ardı ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.7",
+        "Öğrenme Tarihi",
+        "Karar Verme Zorunluluğu"
+      ]
+    },
+    {
+      "id": "mev-4483-t8-s05",
+      "kazanim": "4483 m.8 uyarınca soruşturma izninin kapsamını ve yeniden izin şartını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 8. maddesi hükümlerine göre;\nI. Soruşturma izni, şikâyet, ihbar veya iddia konusu olaylar ile bunlara bağlı olarak ileride soruşturma sırasında ortaya çıkabilecek konuları kapsar.\nII. İzin verilen olay ve konudan tamamen ayrı veya farklı bir suç olarak nitelendirilebilecek bir fiil ortaya çıktığında yeniden izin alınması zorunludur.\nIII. Olay aynı kalmak şartıyla suçun hukuki niteliğinin değişmesi durumunda yeniden izin alınması zorunludur.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'un 8. maddesinin ilk iki fıkrası uyarınca soruşturma izni iddia konusu olaylara bağlı olarak ileride ortaya çıkabilecek konuları da kapsar; ancak izin verilen olaydan tamamen ayrı veya farklı bir suç olarak nitelendirilebilecek yeni bir fiil ortaya çıkarsa yeniden izin alınması zorunludur (I ve II doğru). III. öncül, m.8/son'daki 'suçun hukuki niteliğinin değişmesi yeniden izin alınmasını gerektirmez' kuralına aykırıdır.",
+      "ilgili_kavramlar": [
+        "4483 m.8",
+        "Soruşturma İzninin Kapsamı",
+        "Tamamen Ayrı Yeni Fiil"
+      ]
+    },
+    {
+      "id": "mev-4483-t8-s06",
+      "kazanim": "4483 m.7'deki sürelere ilişkin yaygın yanılgıları ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 7. maddesindeki sürelere ilişkin;\nI. Ön inceleme için ayrı bir 30 gün, karar verme aşaması için ayrıca 30 gün olmak üzere toplam 60 günlük olağan süre tanınmıştır.\nII. Zorunlu hâllerde yapılan uzatma ile birlikte toplam süre en çok kırk beş gün olabilir.\nIII. Süre uzatımı yetkili merci tarafından yalnızca bir defa yapılabilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'un 7. maddesine göre olağan 30 günlük süreye ön inceleme dâhildir; zorunlu hâllerde 15 günü geçmemek üzere yalnızca bir defa uzatılabileceğinden toplam azami süre 45 gündür (II ve III doğru). I. öncül, ön inceleme ve karar aşamaları için ayrı ayrı 30'ar gün öngörüldüğü yanılgısını taşıdığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.7/1",
+        "Azami 45 Gün",
+        "Tek Seferlik Uzatma"
+      ]
+    },
+    {
+      "id": "mev-4483-t8-s07",
+      "kazanim": "Soruşturma sırasında yeni failler veya yeni fiiller ortaya çıkmasını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Bir memur hakkında 4483 sayılı Kanun'a göre soruşturma izni verilip kesinleştikten sonra yürütülen hazırlık soruşturmasında;\nI. İzin verilen olaya doğrudan bağlı olarak ortaya çıkan yeni bir konu için yeniden izin alınmasına gerek yoktur.\nII. İzin verilen konudan tamamen bağımsız başka bir ihale dönemine ait ayrı bir suç fiili tespit edilirse yeniden izin alınması zorunludur.\nIII. Savcılık, aynı fiilin Türk Ceza Kanunu'ndaki suç vasfını değiştirirse yeni izin istemeden soruşturmaya devam eder.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'un 8. maddesi üç durumu da netleştirmiştir: izin verilen olaya bağlı ortaya çıkan konular mevcut iznin kapsamındadır (I doğru); tamamen ayrı ve farklı bir suç fiili için yeniden izin alınması zorunludur (II doğru); aynı fiilin hukuki niteliğinin değişmesi ise yeniden izin gerektirmez (III doğru). D ve E şıkları doğru ilkelerden birini dışladığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.8",
+        "Bağlı Konular",
+        "Ayrı Suç Fiili"
+      ]
+    },
+    {
+      "id": "mev-4483-t8-s08",
+      "kazanim": "4483 m.7 süre hesabını tarihli bir vaka senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe kaymakamı, ilçedeki bir okul müdürü hakkındaki görev suçu ihbarını 1 Mart tarihinde öğrenmiş ve aynı gün ön inceleme başlatmıştır. İncelemenin kapsamlı olması nedeniyle 25 Mart'ta zorunlu hâl gerekçesiyle Kanun'un tanıdığı azami ek süreyi kullanarak uzatma kararı almıştır. 4483 sayılı Kanun m.7'ye göre kaymakamın soruşturma izni kararını vermesi gereken toplam azami süre ve uzatma hakkı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Toplam en çok 45 gün; ikinci bir uzatma yapılamaz.",
+        "B": "Toplam en çok 60 gün; bir kez daha 15 gün uzatılabilir.",
+        "C": "Ön inceleme hariç 45 gün; karar için ayrıca 15 gün eklenir.",
+        "D": "Toplam en çok 30 iş günü; resmî tatiller süreden düşülür.",
+        "E": "Toplam en çok 45 gün; valinin onayıyla bir kez daha uzatılabilir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 7. maddesine göre suçun öğrenilmesinden itibaren ön inceleme dâhil en geç 30 gün içinde karar verilir; bu süre zorunlu hâllerde 15 günü geçmemek üzere yalnızca bir defa uzatılabilir. Dolayısıyla toplam azami süre 30+15=45 gündür ve valinin onayıyla dahi ikinci bir uzatma yapılamaz. En güçlü çeldirici olan E şıkkı, valinin onayıyla ikinci kez uzatma yapılabileceği yanılgısına dayanmaktadır.",
+      "ilgili_kavramlar": [
+        "4483 m.7/1",
+        "30+15 Gün Hesabı",
+        "İkinci Uzatma Yasağı"
+      ]
+    },
+    {
+      "id": "mev-4483-t8-s09",
+      "kazanim": "Hazırlık soruşturmasında suç vasfının değişmesini vaka üzerinden çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğünde görevli şef hakkında 'görevi ihmal' iddiasıyla vali tarafından soruşturma izni verilmiş ve karar kesinleşmiştir. Cumhuriyet savcısı, hazırlık soruşturması sırasında aynı olaydaki belgeleri incelediğinde fiilin 'görevi ihmal' değil 'görevi kötüye kullanma' suçunu oluşturduğu kanaatine varmıştır. 4483 sayılı Kanun m.8'e göre savcının izlemesi gereken doğru yol hangisidir?",
+      "siklar": {
+        "A": "Soruşturmayı durdurup yeni suç vasfı için validen yeniden soruşturma izni istemelidir.",
+        "B": "Dosyayı kapatarak valilikten yeni bir ön inceleme raporu düzenlenmesini talep etmelidir.",
+        "C": "Bölge idare mahkemesine başvurarak mevcut iznin kapsamının genişletilmesini istemelidir.",
+        "D": "Şüphelinin rızası olmadan suç vasfını değiştiremeyeceği için görevi ihmalden dava açmalıdır.",
+        "E": "Yeniden izin almaksızın hazırlık soruşturmasına yeni hukuki nitelikle devam etmelidir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'un 8. maddesinin son fıkrasına göre suçun hukuki niteliğinin değişmesi yeniden soruşturma izni alınmasını gerektirmez. Olay ve fiil aynı kalıp yalnızca suçun hukuki vasfı (görevi ihmalden görevi kötüye kullanmaya) değiştiğinden Cumhuriyet savcısı yeniden izin almaksızın soruşturmaya devam eder. En güçlü çeldirici olan A şıkkı, yeni fiil ile hukuki nitelik değişimini birbirine karıştırmaktadır.",
+      "ilgili_kavramlar": [
+        "4483 m.8/3",
+        "Suç Vasfının Değişmesi",
+        "Hazırlık Soruşturması"
+      ]
+    },
+    {
+      "id": "mev-4483-t8-s10",
+      "kazanim": "Hazırlık soruşturması sırasında tamamen ayrı yeni bir suç fiilinin tespitini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe okul müdürü hakkında 2024 yılı okul taşıma ihalesindeki usulsüzlük sebebiyle kaymakam tarafından verilen soruşturma izni kesinleşmiştir. Cumhuriyet savcısı soruşturmayı yürütürken, okul müdürünün 2022 yılında tamamen ayrı bir yapım işinde gerçeğe aykırı hakediş düzenleyerek başka bir görev suçu daha işlediğini tespit etmiştir. 4483 sayılı Kanun m.8'e göre savcı bu 2022 yılı fiili için ne yapmalıdır?",
+      "siklar": {
+        "A": "Mevcut izin aynı okul müdürü hakkında verildiği için 2022 fiilini de doğrudan iddianameye eklemelidir.",
+        "B": "Tamamen ayrı ve farklı bir fiil olduğundan 2022 olayı için kaymakamdan yeniden izin istemelidir.",
+        "C": "2022 yılı fiili daha eski tarihli olduğu için 4483 kapsamı dışında doğrudan dava açmalıdır.",
+        "D": "Her iki fiil aynı memur tarafından işlendiğinden suçun hukuki niteliği değişmiş sayılır ve izin aranmaz.",
+        "E": "Yeni fiilin tespiti nedeniyle 2024 yılına ilişkin kesinleşmiş soruşturma izni de iptal edilmelidir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'un 8. maddesinin ikinci fıkrası uyarınca soruşturma sırasında izin verilen olay ve konudan tamamen ayrı veya farklı bir suç olarak nitelendirilebilecek bir fiil ortaya çıktığında yeniden izin alınması zorunludur. 2022 yılındaki yapım işi, 2024 taşıma ihalesinden tamamen ayrı bir olay olduğundan savcı kaymakamdan yeniden soruşturma izni istemelidir. A şıkkı iznin kişiye değil olaya özgü olduğu kuralını göz ardı etmektedir.",
+      "ilgili_kavramlar": [
+        "4483 m.8/2",
+        "Tamamen Ayrı Suç Fiili",
+        "Yeniden İzin Zorunluluğu"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-4",
+  "modul_adi": "Öğrenme-Öğretme Yaşantıları",
+  "test_no": 1,
+  "test_adi": "Öğrenme Çıktıları Oluşturma Kuralları",
+  "sorular": [
+    {
+      "id": "m4-t1-s01",
+      "kazanim": "Öğrenme çıktısının temel tanımını ve oluşturulma yöntemini kavrar.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ne göre hazırlanan öğretim programlarında dersin hedeflerini ifade eden öğrenme çıktıları temel olarak hangi iki bileşenin birleştirilmesiyle oluşturulur?",
+      "siklar": {
+        "A": "Ünite, tema ya da öğrenme alanı kapsamındaki bilgi kümesi ile ilişkili alan becerileri ya da kavramsal becerilerin birleştirilmesiyle",
+        "B": "Öğrencilerin sosyoekonomik düzeylerine göre belirlenen temel kabuller ile yalnızca program dışı etkinliklerde yer alan sosyal sorumluluk görevlerinin birleştirilmesiyle",
+        "C": "Öğretmen yansıtmalarından elde edilen gözlem verileri ile zümre öğretmenler kurulunun dönem başında kararlaştırdığı ölçme araçlarının birleştirilmesiyle",
+        "D": "Kapsamlı Gelişimsel Rehberlik Programı kazanımları ile okulun fiziki imkânlarına göre düzenlenmiş geleneksel sınıf içi materyallerinin birleştirilmesiyle",
+        "E": "Farklı sınıf düzeylerindeki ders kitaplarında yer alan etkinlik yönergeleri ile yalnızca ulusal sınavlarda ölçülen bilgi kataloglarının birleştirilmesiyle"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'e göre öğrenme çıktıları, öğretim programında yer alan ünite/tema/öğrenme alanı kapsamındaki bilgi kümesinin ilişkili alan becerileri ya da kavramsal beceriler ile birleştirilmesi yoluyla oluşturulur. Bilgi kataloğu yaklaşımı veya yalnızca temel kabuller ile program dışı etkinliklerin birleştirilmesi öğrenme çıktısı oluşturma yöntemini yansıtmaz.",
+      "ilgili_kavramlar": ["öğrenme çıktıları", "bilgi kümesi", "alan becerileri", "kavramsal beceriler"]
+    },
+    {
+      "id": "m4-t1-s02",
+      "kazanim": "Temel becerilerle oluşturulan öğrenme çıktılarında süreç bileşeni yazım kuralını bilir.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ne göre temel beceriler kullanılarak oluşturulan öğrenme çıktılarının yazımına ilişkin aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Her temel beceri için en az üç farklı bütünleşik beceri seçilerek öğrenme çıktısının altına zorunlu süreç bileşeni listesi mutlaka eklenmelidir.",
+        "B": "Temel becerilerle oluşturulan öğrenme çıktılarına süreç bileşeni yazılmaz; takip edilmesi gereken süreçlere uygulamalarda yer verilir.",
+        "C": "Temel beceriler yalnızca ortaöğretim düzeyindeki seçmeli derslerde kullanılmalı ve bunların süreç bileşenleri öğretmenler tarafından her derste yeniden tasarlanmalıdır.",
+        "D": "Temel becerilerle yazılan öğrenme çıktılarında süreç bileşenleri mutlaka eklenmeli, ancak bu süreçlerin sınıf içi uygulamalarda ölçülmesi zorunlu tutulmamalıdır.",
+        "E": "Temel beceriler kavramsal becerilerin alt adımları olarak tanımlandığı için bu çıktılara yalnızca üst düzey düşünme becerilerine ait süreç bileşenleri eklenmelidir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de temel beceriler ile oluşturulan öğrenme çıktılarına süreç bileşeni yazılmaması gerektiği açıkça belirtilmiştir; kademe, ders veya öğrenci özelliklerinden kaynaklanan takip edilmesi gereken süreçler bulunuyorsa bunlara öğrenme-öğretme uygulamalarında yer verilir. Temel becerilere zorunlu süreç bileşeni eklenmesi veya bunların yalnızca ortaöğretimde kullanılması metinle çelişir.",
+      "ilgili_kavramlar": ["temel beceriler", "süreç bileşenleri", "öğrenme-öğretme uygulamaları"]
+    },
+    {
+      "id": "m4-t1-s03",
+      "kazanim": "Kavramsal becerilerden öğrenme çıktısı üretme ilkesini bilir.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir kavramsal beceriden öğrenme çıktısı üretilirken süreç bileşenlerinin kullanımıyla ilgili temel kural aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğretmenin ders süresine göre yeni süreç bileşenleri eklemesi ve gereksiz gördüğü mevcut bileşenleri çıktıdan çıkarması beklenir.",
+        "B": "Yalnızca ilk iki süreç bileşeni öğrenme çıktısına aktarılır, kalan bileşenler ise değerlendirme bölümünde serbest bırakılır.",
+        "C": "Türkiye Yüzyılı Maarif Modeli'nde yer verilen süreç bileşenleri kullanılır; yeni bir süreç bileşeni eklenmez veya herhangi bir süreç bileşeni çıkarılmaz.",
+        "D": "Kavramsal becerinin süreç bileşenleri yerine, ilgili ünitenin farklılaştırma bölümünde belirlenen disiplinler arası temalar süreç bileşeni olarak yazılır.",
+        "E": "Sınıf düzeyi yükseldikçe kavramsal becerinin süreç bileşenleri tamamen kaldırılır ve yerlerine yalnızca işlemsel bilgi basamakları eklenir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'e göre bir kavramsal beceriden öğrenme çıktısı üretilirken söz konusu kavramsal becerinin Türkiye Yüzyılı Maarif Modeli'nde yer verilen süreç bileşenleri kullanılır; yeni bir süreç bileşeni eklenmez veya herhangi bir süreç bileşeni çıkarılmaz. Süreç bileşenlerinin ders süresine göre rastgele azaltılması ya da değiştirilmesi beceri yapısının bütünlüğünü bozar.",
+      "ilgili_kavramlar": ["kavramsal beceriler", "süreç bileşenleri", "öğrenme çıktıları"]
+    },
+    {
+      "id": "m4-t1-s04",
+      "kazanim": "Alan becerilerinin öğrenme çıktısına dönüştürülme biçimlerini analiz eder.",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde bir alan becerisi (çatı beceri) öğrenme çıktısı olarak ifade edilmek istendiğinde uyulması gereken esaslarla ilgili,\nI. İlgili alan becerisinin bütünleşik becerileri, öğrenme çıktısının süreç bileşenleri olarak yer alır.\nII. Öğrenme çıktısının süreç bileşenine dönüşen bütünleşik becerinin süreç bileşenlerinin tümü öğrenme-öğretme uygulamalarında işe koşulmalıdır.\nIII. İlgili program özelinde alan becerisinin bütünleşik becerilerinin bir kısmına ihtiyaç duyulmuyorsa yalnızca ilgili bütünleşik beceriler süreç bileşeni olarak verilebilir.\nIV. Bir alan becerisinin yalnızca tek bir bütünleşik becerisi ile öğrenme çıktısı yazılması modelin bütüncül yapısına aykırıdır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "II ve IV",
+        "C": "I, II ve III",
+        "D": "I, III ve IV",
+        "E": "II, III ve IV"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'e göre bir alan becerisi öğrenme çıktısı olarak yazıldığında bütünleşik becerileri süreç bileşeni olur, bu bütünleşik becerilerin süreç bileşenlerinin tümü uygulamalarda işe koşulur ve ihtiyaç duyulmadığında yalnızca ilgili bütünleşik beceriler süreç bileşeni olarak verilebilir (I, II ve III doğrudur). Metinde bir alan becerisinin tek bir bütünleşik becerisi ile de öğrenme çıktısı yazılabileceği açıkça belirtildiği için IV. yargı yanlıştır.",
+      "ilgili_kavramlar": ["alan becerileri", "bütünleşik beceriler", "süreç bileşenleri"]
+    },
+    {
+      "id": "m4-t1-s05",
+      "kazanim": "TTK onaylı programlardan hareketle süreç bileşenlerinde uyarlama ilkelerini ayırt eder.",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde Talim ve Terbiye Kurulu Başkanlığı onaylı programlardan hareketle öğrenme çıktıları tasarlanırken süreç bileşenlerinde yapılabilecek uyarlamalara ilişkin aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Disiplinin doğasına ve içerik yapısına bağlı olarak beceriye götüren öğrenme yolu zaman zaman genişleyebilir ya da sadeleşebilir.",
+        "B": "Yapılacak uyarlamalar, öğrenciyi hedeflenen beceriye götüren öğrenme yolunu sekteye uğratmayacak biçimde kurgulanmalıdır.",
+        "C": "Uyarlamaların konu alanı açısından anlamlı ve beceri çerçevesi açısından yapısal tutarlılıkla bütünleşik olması gereklidir.",
+        "D": "Öğretim programı geliştirme süreci, bağlamsal farkındalıkla yürütülen tasarlama, uyarlama ve yeniden yapılandırma etkileşimini içeren dinamik bir yapılanmadır.",
+        "E": "Uyarlama esnekliği, her öğretmenin kendi sınıfında süreç bileşenlerinin sırasını ve kapsamını programdan bağımsız olarak değiştirebilmesi anlamına gelir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'e göre süreç bileşenlerinde uyarlama, TTK onaylı öğretim programlarının geliştirilmesi bağlamında disiplinin doğasına göre yapılan, öğrenme yolunu sekteye uğratmayan ve yapısal tutarlılıkla bütünleşik bir dinamik yapılanmadır. Öğretmenlerin programdan bağımsız olarak süreç bileşenlerini keyfi biçimde değiştirmesi değil, programdaki öğrenme çıktıları ve süreç bileşenlerini dikkate alarak süreci planlaması esastır.",
+      "ilgili_kavramlar": ["TTK uyarlama ilkeleri", "öğrenme yolu", "yapısal tutarlılık"]
+    },
+    {
+      "id": "m4-t1-s06",
+      "kazanim": "Öğrenme çıktılarının yapılandırılmasında gözetilen ilkeleri değerlendirir.",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde öğrenme çıktılarının belirlenmesi ve yapılandırılması sürecine ilişkin,\nI. Süreç bileşenleri yapılandırılırken konu ve bilginin yapısı, sınıf düzeyi ve öğrencilerin özellikleri dikkate alınır.\nII. Öğrenme çıktıları süreç temellidir; öğrencilerin süreçteki ilerlemesini nitelik ve nicelik kapsamında ölçülebilir kılar.\nIII. Dikey ve yatay olarak düzeye uygunluk, ön koşulluluk ve karmaşıklık açısından bağlantılı olmasına önem verilir.\nIV. Öğretim programlarının genel amaçları ile ilgili dersin özel amaçlarından bağımsız, yalnızca ünite başlığına göre belirlenir.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "I, II ve III",
+        "C": "I, III ve IV",
+        "D": "II, III ve IV",
+        "E": "I, II, III ve IV"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de süreç bileşenlerinin konu-bilgi yapısı, sınıf düzeyi ve öğrenci özelliklerine göre yapılandırıldığı; öğrenme çıktılarının süreç temelli, nitelik-nicelik kapsamında ölçülebilir ve dikey-yatay bağlantılı (düzeye uygunluk, ön koşulluluk, karmaşıklık) olduğu vurgulanır. Öğrenme çıktıları programların genel amaçları ve dersin özel amaçları ile tutarlı belirlenir; bağımsız belirlenmesi söz konusu değildir.",
+      "ilgili_kavramlar": ["süreç temellilik", "ön koşulluluk", "ölçülebilirlik", "genel ve özel amaçlar"]
+    },
+    {
+      "id": "m4-t1-s07",
+      "kazanim": "Temel eğitim düzeyinde süreç bileşeninin öğrenme çıktısına dönüştürülme kuralını ayırt eder.",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Özellikle temel eğitim düzeyinde (okul öncesi, ilkokul ve ortaokul) okutulan derslerde bir becerinin yalnızca bir süreç bileşeninin öğrenme çıktısına dönüştürülmesi ihtiyacı ortaya çıktığında aşağıdakilerden hangisi yapılmalıdır?",
+      "siklar": {
+        "A": "İlgili süreç bileşeni olduğu gibi öğrenme çıktısı başlığına yazılmalı ve altına başka bir disiplinden alınan alan becerilerinin süreç adımları eklenmelidir.",
+        "B": "Söz konusu süreç bileşeni öğrenme çıktısı yerine yalnızca dersin ön değerlendirme bölümünde temel kabul olarak tanımlanıp uygulama dışına bırakılmalıdır.",
+        "C": "İlgili becerinin geri kalan süreç bileşenleri sınıf düzeyinden bağımsız biçimde zorunlu olarak çıktıya dâhil edilip sınav kapsamında ölçülmelidir.",
+        "D": "İlgili süreç bileşenine karşılık gelen ya da gelebilecek bir temel beceri tespit ve tercih edilmelidir.",
+        "E": "Süreç bileşeni doğrudan üst düzey düşünme becerisi olarak yeniden adlandırılmalı ve yalnızca zenginleştirme etkinliklerinde kullanılmak üzere ayrılmalıdır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'e göre özellikle temel eğitim düzeyinde (okul öncesi, ilkokul ve ortaokul) bir becerinin bir süreç bileşeninin öğrenme çıktısına dönüştürülmesi ihtiyacı oluştuğunda ilgili süreç bileşenine karşılık gelen/gelebilecek bir temel beceri tespit ve tercih edilmelidir. Süreç bileşenini doğrudan temel kabul olarak bırakmak ya da üst düzey düşünme becerisine dönüştürmek bu kurala uymaz.",
+      "ilgili_kavramlar": ["temel eğitim", "temel beceri", "süreç bileşeni", "öğrenme çıktısı"]
+    },
+    {
+      "id": "m4-t1-s08",
+      "kazanim": "Okul yöneticisi/program geliştirici gözüyle alan becerisi ve süreç bileşeni ilişkisini uygular.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda zümre toplantısına başkanlık eden okul müdürü, fen bilimleri öğretmenlerinin bir alan becerisiyle oluşturulan öğrenme çıktısını işlerken çıktının süreç bileşenine dönüşen bütünleşik becerinin alt basamaklarından ikisini 'zaman kısıtlılığı' gerekçesiyle sınıf içi uygulamalarda atladıklarını fark etmiştir. Okul müdürünün Türkiye Yüzyılı Maarif Modeli doğrultusunda zümreye yapması gereken en doğru yönlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Zaman kısıtlılığı yaşandığında yalnızca bilgi kümesinin aktarılması yeterlidir; bütünleşik becerinin alt süreç bileşenleri dönem sonundaki proje ödevlerine ertelenmelidir.",
+        "B": "Öğrenme çıktısının süreç bileşenine dönüşen bütünleşik becerinin süreç bileşenlerinin bütünü öğrenme-öğretme uygulamalarında işe koşulmalıdır.",
+        "C": "Alan becerisinin süreç bileşenleri yalnızca üst düzey akademik başarı gösteren öğrenciler için uygulanmalı, diğer öğrenciler temel beceri düzeyinde tutulmalıdır.",
+        "D": "Süreç bileşenlerinden hangilerinin uygulanacağına öğretmenler zümre kararıyla serbestçe karar verebilir; önemli olan ünite sonundaki test sonuçlarının yüksek çıkmasıdır.",
+        "E": "Atlanan süreç bileşenleri yerine öğretim programında yer almayan yeni süreç adımları eklenerek bir sonraki ünitenin öğrenme çıktıları yeniden yazılmalıdır."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'e göre bir alan becerisinin bütünleşik becerileri öğrenme çıktısının süreç bileşeni olduğunda, bu bütünleşik becerinin süreç bileşenlerinin bütünü öğrenme-öğretme uygulamalarında işe koşulmalıdır. Zümre kararıyla süreç bileşenlerini atlamak veya bunları yalnızca belli öğrenci gruplarına sınırlamak beceri yapısının bütüncül işleyişini sekteye uğratır.",
+      "ilgili_kavramlar": ["alan becerisi", "bütünleşik beceri", "öğrenme-öğretme uygulamaları", "planlama"]
+    },
+    {
+      "id": "m4-t1-s09",
+      "kazanim": "Öğretmen planlamasında öğrenme çıktılarının rolünü senaryo üzerinde çözümler.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yeni atanan bir sosyal bilgiler öğretmeni, yıllık ve günlük ders planlarını hazırlarken yalnızca ünite konu başlıklarını merkeze almış; öğrenme çıktılarını ise sadece yazılı sınav sorularını hazırlarken incelemiştir. Ders gözlemi sonrası bu durumu tespit eden okul müdürünün, Türkiye Yüzyılı Maarif Modeli'ne göre öğretmene vermesi gereken geri bildirim aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğrenme çıktıları yalnızca ölçme değerlendirme aşamasını düzenler; ders planlamasında sadece içerik çerçevesindeki anahtar kavramlara odaklanmak yeterlidir.",
+        "B": "Öğrenme çıktıları öğrencilerin dönem sonundaki genel not ortalamasını belirleyen idari hedefler olduğundan ders içi etkinliklerle ilişkilendirilmesi zorunlu değildir.",
+        "C": "Ünite başlıklarını takip etmek esastır; öğrenme çıktılarının süreç bileşenleri ancak öğrenciler sınavda başarısız olursa telafi derslerinde dikkate alınmalıdır.",
+        "D": "Öğrenme çıktıları ve süreç bileşenleri hem öğrenme-öğretme süreçlerinin düzenlenmesinde hem ölçme değerlendirmede yol göstericidir.",
+        "E": "Ders planlarında öğrenme çıktıları yerine yalnızca program dışı etkinlik hedefleri yazılmalı, sınıf içi uygulamalar öğrencilerin anlık tercihlerine göre şekillendirilmelidir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de öğretmenlerin öğrenme-öğretme sürecini planlarken öğrenme çıktılarını ve bunlara ait süreç bileşenlerini dikkate alması, süreci bu çıktılara ulaşacak şekilde yapılandırması gerektiği vurgulanır; öğrenme çıktıları hem öğrenme-öğretme süreçlerinin düzenlenmesinde hem de ölçme değerlendirmenin yapılandırılmasında yol göstericidir. Öğrenme çıktılarını yalnızca sınav aşamasına indirgemek modelin süreç temelli yapısıyla bağdaşmaz.",
+      "ilgili_kavramlar": ["öğrenme çıktıları", "süreç planlama", "ölçme değerlendirme"]
+    },
+    {
+      "id": "m4-t1-s10",
+      "kazanim": "Üst düzey düşünme becerileri ve ders düzeyine uygun bütünleşik beceri seçimini senaryoda değerlendirir.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "İlkokul 3. sınıf düzeyinde yeni bir ders modülü tasarlayan program geliştirme ekibi, çatı nitelikteki bir alan becerisinin içerdiği beş bütünleşik beceriden yalnızca ikisinin öğrenci seviyesine ve ünite yapısına uygun olduğunu belirlemiştir. Ekibin Türkiye Yüzyılı Maarif Modeli öğrenme çıktısı yazım kurallarına göre izlemesi gereken en uygun yol aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yalnızca ilgili iki bütünleşik beceriyi süreç bileşeni olarak verip bu becerilerin süreç bileşenlerinin tümünü uygulamalarda işe koşmak",
+        "B": "Çatı alan becerisinin bütünlüğünü korumak adına öğrenci seviyesinin üstünde kalan diğer üç bütünleşik beceriyi de öğrenme çıktısına ekleyip zorunlu ölçme kriteri hâline getirmek",
+        "C": "Alan becerisini tamamen terk ederek yalnızca kavramsal becerilerden rastgele seçilen birkaç süreç bileşenini birleştirip yeni bir süreç bileşeni listesi oluşturmak",
+        "D": "Seçilen iki bütünleşik beceriyi temel beceri sınıfına indirgeyerek bunlara ait alt süreç bileşenlerini hem öğrenme çıktısından hem de sınıf içi uygulamalardan çıkarmak",
+        "E": "Beş bütünleşik becerinin her birinden birer cümle alarak yeni bir karma alan becerisi tanımlamak ve süreç bileşenlerini program dışına bırakmak"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'e göre bir alan becerisi (çatı beceri) öğrenme çıktısı olarak ifade edilirken tüm bütünleşik becerilere ihtiyaç duyulmuyorsa, dersin veya öğrencinin seviyesine uygun olarak yalnızca ilgili bütünleşik beceriler süreç bileşeni olarak verilmeli ve bu bütünleşik becerilerin süreç bileşenlerinin tümü öğrenme-öğretme uygulamalarında işe koşulmalıdır. Seviye üstü becerileri zorla eklemek ya da kavramsal becerilere rastgele süreç bileşeni eklemek kurallara aykırıdır.",
+      "ilgili_kavramlar": ["çatı beceri", "bütünleşik beceri", "düzeye uygunluk", "süreç bileşenleri"]
+    }
+  ]
+}

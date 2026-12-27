@@ -1,0 +1,265 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-guncel",
+  "modul_adi": "Güncel Olaylar ve Genel Kültür",
+  "test_no": 13,
+  "test_adi": "Güncel & Kültür — Seri 4 (UNESCO Miras, Türk Dünyası, Bilim Ödülleri ve Uluslararası Örgütler)",
+  "sorular": [
+    {
+      "id": "gk-t13-s01",
+      "kazanim": "Türkiye'deki UNESCO Dünya Mirası alanlarını ve illerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "2021 yılında UNESCO Dünya Mirası Listesi'ne dâhil edilen ve Anadolu'nun en eski saray kompleksi ile bürokratik devlet izlerini barındıran Arslantepe Höyüğü aşağıdaki illerimizden hangisinde yer alır?",
+      "siklar": {
+        "A": "Doğu Anadolu'da Malatya",
+        "B": "Güneydoğu'daki Şanlıurfa ili",
+        "C": "İç Anadolu'daki Ankara ili",
+        "D": "Orta Anadolu'daki Çorum ili",
+        "E": "Kuzeydoğu'daki Kars ili"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Arslantepe Höyüğü Malatya'da bulunur ve 2021 yılında UNESCO Dünya Mirası Listesi'ne kaydedilmiştir. En güçlü çeldirici olan Şanlıurfa ise 2018 yılında listeye eklenen Göbeklitepe arkeolojik alanına ev sahipliği yapar; Ankara'daki Gordion ise 2023 yılında listeye dâhil edilmiştir.",
+      "ilgili_kavramlar": ["Arslantepe Höyüğü", "UNESCO", "Malatya"]
+    },
+    {
+      "id": "gk-t13-s02",
+      "kazanim": "Temel uluslararası ekonomi ve finans kavramlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir ülke parasının uluslararası piyasalarda diğer ülke paralarına ya da altın gibi kıymetli madenlere kolayca dönüştürülebilme özelliğini ifade eden ekonomi kavramı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Paranın değer kaybı devalüasyon",
+        "B": "Dönüşüm gücü konvertibilite",
+        "C": "Üretim daralması resesyon",
+        "D": "Fiyatlar düşüşü deflasyon",
+        "E": "Durgun enflasyon stagflasyon"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Konvertibilite, ulusal para biriminin serbestçe yabancı para birimlerine veya kıymetli madenlere çevrilebilme yeteneğini tanımlar. En güçlü çeldirici olan devalüasyon ise sabit kur rejiminde ulusal paranın yabancı paralar karşısındaki değerinin resmî kararla düşürülmesidir.",
+      "ilgili_kavramlar": ["Konvertibilite", "Uluslararası Finans", "Ekonomi"]
+    },
+    {
+      "id": "gk-t13-s03",
+      "kazanim": "Türkiye'nin doğal ve bilimsel değer taşıyan göllerini güncel kültür bilgisiyle tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Burdur il sınırlarında yer alan; beyaz kumsalı, turkuaz rengi berrak suyu ve Mars yüzeyine benzer jeolojik özellikleriyle 'Türkiye'nin Maldivleri' olarak anılan göl aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İç Anadolu'daki tektonik Tuz Gölü",
+        "B": "Bolu'daki heyelan Abant Gölü",
+        "C": "Burdur'daki Salda Gölü",
+        "D": "Bitlis'teki krater Nemrut Gölü",
+        "E": "Muğla'daki kıyı Köyceğiz Gölü"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Salda Gölü, Burdur'da yer alan, yüksek bilimsel değere sahip ve hidromanyezit oluşumlarıyla Mars'taki Jezero Krateri'ne benzetilen doğal mirastır. En güçlü çeldirici olan Nemrut Gölü ise Bitlis'te bulunan volkanik bir kaldera/krater gölüdür.",
+      "ilgili_kavramlar": ["Salda Gölü", "Burdur", "Doğal Miras"]
+    },
+    {
+      "id": "gk-t13-s04",
+      "kazanim": "Uluslararası örgütlerin temel görev alanlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Birleşmiş Milletler çatısı altında eğitim, bilim ve kültür alanlarında iş birliği geliştirerek insanlığın ortak mirası olan doğal ve kültürel varlıkları korumakla görevli kuruluş aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Dünya Sağlık Örgütü WHO",
+        "B": "Uluslararası Çalışma Örgütü ILO",
+        "C": "Çocuklara Yardım Fonu UNICEF",
+        "D": "Eğitim ve Kültür Örgütü UNESCO",
+        "E": "Gıda ve Tarım Örgütü FAO"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "UNESCO, dünya genelinde evrensel değere sahip kültürel ve doğal miras alanlarını koruma altına almanın yanı sıra eğitim ve bilim politikalarını destekler. En güçlü çeldirici olan UNICEF ise yine Birleşmiş Milletlere bağlı olmakla birlikte öncelikle çocuk hakları, sağlık ve insani yardım faaliyetlerine odaklanır.",
+      "ilgili_kavramlar": ["UNESCO", "Birleşmiş Milletler", "Kültürel Miras"]
+    },
+    {
+      "id": "gk-t13-s05",
+      "kazanim": "Türkiye'nin UNESCO Dünya Mirası Listesi'ne eklenen güncel varlıklarını kronolojik analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'den UNESCO Dünya Mirası Listesi'ne kaydedilen alanlardan,\nI. Şanlıurfa'daki Göbeklitepe arkeolojik alanının 2018 yılında listeye alınması,\nII. Malatya'daki Arslantepe Höyüğü'nün 2021 yılında listeye dâhil edilmesi,\nIII. Ankara'daki Gordion Antik Kenti ile Ahşap Hipostil Camilerin 2023 yılında listeye eklenmesi\nbilgilerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Göbeklitepe 2018'de, Arslantepe Höyüğü 2021'de, Ankara Gordion Antik Kenti ve Anadolu'nun Ortaçağ Dönemi Ahşap Hipostil Camileri ise 2023'te UNESCO Dünya Mirası Listesi'ne girmiştir. En güçlü çeldirici olan I ve II seçeneği, 2023 yılına ait Gordion ve Ahşap Hipostil Camiler bilgisini dışarıda bırakmaktadır.",
+      "ilgili_kavramlar": ["Göbeklitepe", "Arslantepe", "Gordion"]
+    },
+    {
+      "id": "gk-t13-s06",
+      "kazanim": "Türk dünyası kültür kurumları ve ortak başkent uygulamalarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türk dünyasının kültürel iş birliği ve tanıtım çalışmalarıyla ilgili,\nI. Azerbaycan'ın Şuşa kentinin TÜRKSOY tarafından 2023 Türk Dünyası Kültür Başkenti seçilmesi,\nII. Yunus Emre Enstitüsü'nün yurt dışında Türk dili, tarihi ve sanatını tanıtan faaliyetler yürütmesi,\nIII. TİKA'nın Türkiye'nin dış yardımları ve tarihî eser restorasyonlarını koordine eden ajans olması\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "Yalnız I",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Şuşa 2023 yılında Türk Dünyası Kültür Başkenti ilan edilmiştir; Yunus Emre Enstitüsü kültürel diplomasi ve Türkçe öğretimini, TİKA ise dış kalkınma yardımları ve restorasyonları koordine eder. En güçlü çeldirici olan I ve II seçeneği, kalkınma ve dış yardım boyutunu yürüten TİKA'yı eksik bıraktığı için doğru değildir.",
+      "ilgili_kavramlar": ["TÜRKSOY", "Yunus Emre Enstitüsü", "TİKA"]
+    },
+    {
+      "id": "gk-t13-s07",
+      "kazanim": "Türkiye'nin millî savunma ve havacılık teknolojisindeki gelişmelerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'nin millî teknoloji ve savunma sanayii projeleri hakkında,\nI. TCG Anadolu'nun dünyanın ilk SİHA gemisi olarak 10 Nisan 2023'te Türk Deniz Kuvvetleri'ne teslim edilmesi,\nII. Cezeri projesinin şehir içi ulaşım ve lojistik destek amacıyla uçan araba olarak geliştirilmesi,\nIII. HÜRKUŞ projesinin yalnızca insansız denizaltı aracı olarak tasarlanması\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "TCG Anadolu 2023'te teslim edilen dünyanın ilk SİHA gemisidir; Cezeri ise uçan araba konseptiyle geliştirilmiştir. HÜRKUŞ denizaltı değil, TUSAŞ tarafından geliştirilen yeni nesil temel eğitim uçağı olduğundan III. öncül yanlıştır ve I, II ve III çeldiricisi elenir.",
+      "ilgili_kavramlar": ["TCG Anadolu", "Cezeri", "HÜRKUŞ"]
+    },
+    {
+      "id": "gk-t13-s08",
+      "kazanim": "Küresel ekonomik ve siyasi örgütlerin üyelik ve işlev yapılarını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Uluslararası örgütlerin yapısı ve işleyişine ilişkin,\nI. G-20 platformunda Türkiye ile birlikte Avrupa Birliği Komisyonu'nun da üye olarak yer alması,\nII. D-8 Ekonomik İşbirliği Teşkilatı'nın gelişmekte olan ülkeler arasında ekonomik dayanışmayı hedeflemesi,\nIII. Birleşmiş Milletlerin yalnızca Avrupa kıtasındaki ülkeleri kapsayan bölgesel bir askerî ittifak olması\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "G-20, 19 ülke ve Avrupa Birliği Komisyonu'ndan (ve güncel genişlemeyle Afrika Birliği'nden) oluşur ve Türkiye kurucu üyedir; D-8 ise kalkınma odaklı ekonomik iş birliği örgütüdür. Birleşmiş Milletler küresel barış ve iş birliği örgütü olduğundan III. öncül yanlıştır ve I, II ve III güçlü çeldiricisi elenir.",
+      "ilgili_kavramlar": ["G-20", "D-8", "Birleşmiş Milletler"]
+    },
+    {
+      "id": "gk-t13-s09",
+      "kazanim": "Uluslararası bilim ödülleri ve dünya kültür mirası örneklerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Bilim ödülleri ve dünya kültür mirasıyla ilgili,\nI. Prof. Dr. Aziz Sancar'ın DNA onarımı hakkındaki çalışmasıyla 2015 Nobel Kimya Ödülü'nü kazanması,\nII. Ürdün'deki Petra Antik Kenti ile Peru'daki Machu Picchu'nun Dünyanın Yeni Yedi Harikası arasında yer alması,\nIII. 2024 Yaz Olimpiyat Oyunları'nın Çin'in Pekin kentinde düzenlenmiş olması\nbilgilerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Prof. Dr. Aziz Sancar 2015 Nobel Kimya Ödülü'nü DNA onarımı çalışmasıyla kazanmıştır; Petra Antik Kenti ve Machu Picchu da Dünyanın Yeni Yedi Harikası arasındadır. 2024 Yaz Olimpiyatları Çin'de değil Fransa'nın başkenti Paris'te düzenlendiği için III. öncül yanlıştır ve I, II ve III seçeneği elenir.",
+      "ilgili_kavramlar": ["Aziz Sancar", "Nobel Kimya", "Yeni Yedi Harika"]
+    },
+    {
+      "id": "gk-t13-s10",
+      "kazanim": "Dünya sanat tarihinin önde gelen ressamlarını başyapıtlarıyla eşleştirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Dünya sanat tarihinde iz bırakan ressamlar ve ünlü eserleri arasındaki,\nI. Johannes Vermeer — Kuzeyin Mona Lisa'sı olarak da anılan İnci Küpeli Kız tablosu,\nII. Sandro Botticelli — Rönesans döneminin simge eserlerinden Venüs'ün Doğuşu tablosu,\nIII. Pablo Picasso — İspanya İç Savaşı'nın yıkımını anlatan Guernica adlı başyapıt\neşleştirmelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "İnci Küpeli Kız Johannes Vermeer'in, Venüs'ün Doğuşu Sandro Botticelli'nin, Guernica ise kübizmin öncüsü Pablo Picasso'nun en tanınmış eserleridir. En güçlü çeldirici olan I ve II seçeneği, çağdaş sanatın en önemli savaş karşıtı eserlerinden Guernica eşleştirmesini dışarıda bırakmaktadır.",
+      "ilgili_kavramlar": ["Johannes Vermeer", "Sandro Botticelli", "Pablo Picasso"]
+    },
+    {
+      "id": "gk-t13-s11",
+      "kazanim": "Kültür diplomasisi kurumunun görevlerini okul etkinliği senaryosunda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yurt dışındaki kardeş okullarla kültürel değişim programı planlayan bir okul müdürü, 'Türk dilini, kültürünü ve sanatını yurt dışında tanıtmak ve Türkçe öğrenmek isteyenlere eğitim vermek amacıyla kurulmuş vakıf/kurum hangisidir?' sorusunu öğretmenlere yöneltmiştir. Bu sorunun doğru cevabı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kültür kurumu Yunus Emre Enstitüsü",
+        "B": "Kalkınma ve yardım TİKA Başkanlığı",
+        "C": "Güvenlik ittifakı NATO Merkezi",
+        "D": "Ekonomi forumu G-20 Sekreteryası",
+        "E": "Çocuk fonu UNICEF Temsilciliği"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Yunus Emre Enstitüsü, yurt dışındaki kültür merkezleri aracılığıyla Türkiye'yi, Türkçeyi, Türk tarihini ve sanatını tanıtan kamu diplomasisi kurumudur. En güçlü çeldirici olan TİKA ise daha çok yurt dışında tarihî eser restorasyonu, tarım, sağlık ve altyapı destekli kalkınma yardımlarını koordine eder.",
+      "ilgili_kavramlar": ["Yunus Emre Enstitüsü", "Kültür Diplomasisi", "Türkçe Öğretimi"]
+    },
+    {
+      "id": "gk-t13-s12",
+      "kazanim": "Türkiye'nin güncel ulaştırma mühendisliği projelerini okul projesinde değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede düzenlenen 'Türkiye'nin Stratejik Ulaşım Projeleri' sergisinde öğrenciler, '18 Mart 2022 tarihinde hizmete açılmış olup orta açıklığı bakımından dünyanın en uzun asma köprüsü unvanını taşımaktadır.' bilgisini içeren bir maket sergilemiştir. Maketi yapılan yapı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İzmit Körfezi Osmangazi Köprüsü",
+        "B": "Çanakkale Boğazı 1915 Köprüsü",
+        "C": "İstanbul Boğazı Yavuz Selim Köprüsü",
+        "D": "İstanbul Boğazı Fatih Köprüsü",
+        "E": "İstanbul Boğazı 15 Temmuz Köprüsü"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1915 Çanakkale Köprüsü, Çanakkale Deniz Zaferi'nin 107. yıl dönümü olan 18 Mart 2022'de açılmıştır ve 2023 metrelik orta açıklığıyla dünyanın en uzun orta açıklıklı asma köprüsüdür. En güçlü çeldirici olan Osmangazi Köprüsü ise İzmit Körfezi üzerinde yer alan daha erken tarihli bir geçiş projesidir.",
+      "ilgili_kavramlar": ["1915 Çanakkale Köprüsü", "Ulaştırma Projeleri", "Güncel Bilgi"]
+    },
+    {
+      "id": "gk-t13-s13",
+      "kazanim": "Dünya edebiyatının klasik yazarlarını eserleriyle kütüphane etkinliğinde eşleştirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okul kütüphanesi edebiyat kulübünün hazırladığı kitap tanıtım panosunda, 'Çanlar Kimin İçin Çalıyor, Yaşlı Adam ve Deniz ile Silahlara Veda adlı ölümsüz eserlerin sahibi Amerikalı yazar kimdir?' sorusuna yer verilmiştir. Öğrencilerin seçmesi gereken doğru yanıt aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İngiliz roman yazarı Charles Dickens",
+        "B": "Rus klasik yazarı Lev Tolstoy",
+        "C": "Amerikalı yazar Ernest Hemingway",
+        "D": "Fransız roman yazarı Victor Hugo",
+        "E": "Alman edebiyatçı Franz Kafka"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Çanlar Kimin İçin Çalıyor, Yaşlı Adam ve Deniz ve Silahlara Veda eserleri Nobel Edebiyat Ödüllü Amerikalı yazar Ernest Hemingway'e aittir. En güçlü çeldirici olan Victor Hugo ise Sefiller ve Notre Dame'ın Kamburu gibi klasiklerin Fransız yazarıdır.",
+      "ilgili_kavramlar": ["Ernest Hemingway", "Dünya Edebiyatı", "Klasik Eserler"]
+    },
+    {
+      "id": "gk-t13-s14",
+      "kazanim": "Yakın dönem dünya tarihindeki simge liderleri kültür seminerinde tanıma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda düzenlenen 'Yakın Tarih ve Barış Kültürü' seminerinde konuşmacı, 'Bağımsız Bosna-Hersek'in ilk Cumhurbaşkanı olmuş, düşünür kimliği ve zor dönemdeki liderliği nedeniyle Bilge Kral unvanıyla anılmıştır.' bilgisini paylaşmıştır. Konuşmacının söz ettiği devlet adamı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Pakistan kurucusu Muhammed Cinnah",
+        "B": "Hindistan lideri Mahatma Gandhi",
+        "C": "Güney Afrika lideri Nelson Mandela",
+        "D": "Bosna lideri Aliya İzzetbegoviç",
+        "E": "Azerbaycan lideri Haydar Aliyev"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Bağımsız Bosna-Hersek'in ilk Cumhurbaşkanı olan ve entelektüel derinliği nedeniyle Bilge Kral olarak tanınan devlet adamı Aliya İzzetbegoviç'tir. En güçlü çeldirici olan Nelson Mandela ise Güney Afrika'da ırk ayrımcılığına (apartheid) karşı verdiği mücadeleyle Nobel Barış Ödülü almış liderdir.",
+      "ilgili_kavramlar": ["Aliya İzzetbegoviç", "Bilge Kral", "Bosna-Hersek"]
+    },
+    {
+      "id": "gk-t13-s15",
+      "kazanim": "Genç Türk öğrencilerin güncel bilim ve uzay projelerini eğitim etkinliğinde değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Fen bilimleri öğretmeni, kız öğrencilerin bilim ve teknolojiye ilgisini artırmak amacıyla düzenlenen söyleşide, 'Mars'a gönderilecek keşif aracı tasarım yarışmasında başarı kazanarak projeye dâhil olan Elif Ada Güneş'in kız çocuklarına destek olmak için hazırladığı projenin adı nedir?' sorusunu sormuştur. Doğru cevap aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yıldızlararası Köprü projesi",
+        "B": "Gökyüzü İzleri projesi",
+        "C": "Mavi Gezegen projesi",
+        "D": "Kızıl Ufuklar projesi",
+        "E": "Kelebek Etkisi projesi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Mars keşif aracı tasarım yarışmasını kazanan ekibe dâhil olan Elif Ada Güneş'in kız çocuklarına destek olmak amacıyla geliştirdiği proje Kelebek Etkisi'dir. En güçlü çeldirici olan Kızıl Ufuklar ismi Mars temasına çağrışım yapsa da gerçek projenin adı Kelebek Etkisi'dir.",
+      "ilgili_kavramlar": ["Elif Ada Güneş", "Kelebek Etkisi", "Bilim ve Uzay"]
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-222",
+  "modul_adi": "222 Sayılı İlköğretim ve Eğitim Kanunu",
+  "test_no": 13,
+  "test_adi": "222 Okul Arsaları, 100 Metre Kuralı, Öğretmen Lojmanları, Uygulama Bahçeleri ve Kamulaştırma Karma",
+  "sorular": [
+    {
+      "id": "mev-222-t13-s01",
+      "kazanim": "222 sayılı Kanun m.60 uyarınca okul uygulama bahçesinin asgari ve azami büyüklük sınırlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 60'ıncı maddesine göre her köy okulunun bitişiğinde veya yakınında kurulacak uygulama bahçesinin büyüklüğü ne kadar olmalıdır?",
+      "siklar": {
+        "A": "En az 1 dekardan, en çok 5 dekardan fazla olmamalıdır.",
+        "B": "2 dekardan az, 10 dekardan çok olmamalıdır.",
+        "C": "5 dekardan az, 20 dekardan çok olmamalıdır.",
+        "D": "10 dekardan az, 50 dekardan çok olmamalıdır.",
+        "E": "3 dekardan az, 15 dekardan çok olmamalıdır."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 60'ıncı maddesine göre şehir, kasaba ve köy okulları arsalarıyla köy okullarına gelir sağlayacak arazi ve uygulama bahçeleri için gerekli topraklar ayrılır; her köy okulunun bitişiğinde veya yakınında bulunacak uygulama bahçesi 2 dekardan az ve 10 dekardan çok olamaz. En güçlü çeldirici olan D şıkkındaki 50 dekar sınırı, uygulama bahçesine değil köy okullarına gelir sağlamak üzere tahsis edilecek araziye (en çok 50 dekar) aittir.",
+      "ilgili_kavramlar": [
+        "Uygulama Bahçesi",
+        "2-10 Dekar Sınırı",
+        "Köy Okulu Arsası",
+        "222 Madde 60"
+      ]
+    },
+    {
+      "id": "mev-222-t13-s02",
+      "kazanim": "222 sayılı Kanun m.61 uyarınca umuma açık istirahat ve eğlence yerlerinin okullara kapıdan kapıya asgari mesafesini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 61'inci maddesine göre meyhane, kahvehane, kıraathane, bar, elektronik oyun merkezleri gibi umuma açık yerler ile açık alkollü içki satılan yerler okul binalarından kapıdan kapıya en az kaç metre uzaklıkta bulunmalıdır?",
+      "siklar": {
+        "A": "En az 50 metre uzaklıkta bulunmalıdır.",
+        "B": "En az 75 metre uzaklıkta bulunmalıdır.",
+        "C": "En az 150 metre uzaklıkta bulunmalıdır.",
+        "D": "En az 100 metre uzaklıkta bulunmalıdır.",
+        "E": "En az 200 metre uzaklıkta bulunmalıdır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 61'inci maddesine göre meyhane, kahvehane, kıraathane, bar, elektronik oyun merkezleri gibi umuma açık yerler ile açık alkollü içki satılan yerlerin okul binalarından kapıdan kapıya en az 100 metre uzaklıkta bulunması zorunludur; ancak turizmin yoğun olduğu yörelerdeki okulların tatil olduğu dönemlerde bu mesafe şartı aranmaz. En güçlü çeldirici olan E şıkkındaki 200 metre sınırı Kanun metninde yer almayan bir uzaklıktır.",
+      "ilgili_kavramlar": [
+        "100 Metre Kuralı",
+        "Kapıdan Kapıya Mesafe",
+        "Umuma Açık Yerler",
+        "222 Madde 61"
+      ]
+    },
+    {
+      "id": "mev-222-t13-s03",
+      "kazanim": "222 sayılı Kanun m.65 uyarınca köy okullarına gelir sağlamak üzere tahsis edilebilecek arazinin üst sınırını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 65'inci maddesine göre okul bulunan köylerde Devlete, özel idarelere veya köy tüzel kişiliğine ait araziden, okulun tarım dersleri uygulamalarına elverişli ve okula gelir sağlamak üzere en fazla kaç dekara kadar arazi tahsis edilebilir?",
+      "siklar": {
+        "A": "50 dekardan fazla olmamak üzere tahsis edilebilir.",
+        "B": "10 dekardan fazla olmamak üzere tahsis edilebilir.",
+        "C": "25 dekardan fazla olmamak üzere tahsis edilebilir.",
+        "D": "100 dekardan fazla olmamak üzere tahsis edilebilir.",
+        "E": "75 dekardan fazla olmamak üzere tahsis edilebilir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 65'inci maddesine göre köy okullarına gelir sağlamak üzere tahsis edilecek arazinin miktarı 50 dekardan fazla olamaz. Bu arazi okulun tarım uygulamaları ve gelir temini amacıyla kullanılır. En güçlü çeldirici olan B şıkkındaki 10 dekar sınırı, gelir getirici araziye değil 60'ıncı maddede düzenlenen okul uygulama bahçesinin azami büyüklüğüne aittir.",
+      "ilgili_kavramlar": [
+        "Gelir Sağlayıcı Arazi",
+        "50 Dekar Üst Sınırı",
+        "Köy Okulu Arazisi",
+        "222 Madde 65"
+      ]
+    },
+    {
+      "id": "mev-222-t13-s04",
+      "kazanim": "222 sayılı Kanun m.60-61 uyarınca okul arsası seçim kurulu ile mesafe kuralının istisnasını öncüllü yapıda çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 60 ve 61'inci maddelerine göre okul arsalarının seçimi ve çevresiyle ilgili olarak:\nI. Okul binalarının sağlık, eğitim-öğretim ve ulaşım bakımından elverişli bir mahalde olması göz önünde bulundurulur.\nII. Turizmin yoğun olduğu yörelerdeki okulların tatil olduğu dönemlerde, umuma açık yerler ile okullar arasında aranan 100 metre uzaklık şartı aranmaz.\nIII. Okul açılacak yerlerin seçimi ilçe millî eğitim müdürlüğünün tek başına alacağı kararla kesinleşir; başka bir kurul oluşturulmaz.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 61'inci maddesi okul binalarının sağlık, eğitim-öğretim ve ulaşım bakımından elverişli bir mahalde olmasını ve turizmin yoğun olduğu yörelerdeki okulların tatil olduğu dönemlerde 100 metre uzaklık şartının aranmamasını hükme bağlar. III. öncül yanlıştır; çünkü 60'ıncı maddeye göre okul arsaları il veya ilçe düzeyinde oluşturulan ilgili komisyonca seçilip mülki amirin onayına sunulur.",
+      "ilgili_kavramlar": [
+        "Okul Yeri Seçimi",
+        "Turizm Bölgesi İstisnası",
+        "100 Metre Şartı",
+        "222 Madde 60–61"
+      ]
+    },
+    {
+      "id": "mev-222-t13-s05",
+      "kazanim": "222 sayılı Kanun m.65 uyarınca okul arsalarının parasız tahsisi ve amaç dışı kullanım yasağını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 65'inci maddesine göre okullar için ayrılan arsa ve arazilerin hukuki statüsü hakkında:\nI. Okullar için tahsis, satın alma veya kamulaştırma yoluyla sağlanan topraklarla bu topraklar üzerinde yapılacak bina veya tesisler, bulundukları yerlere göre köy veya özel idareler adına tapuya tescil edilir.\nII. Devlete, özel idarelere, belediyelere veya köy tüzel kişiliğine ait araziden okul için elverişli olanlar parasız olarak tahsis olunur.\nIII. Okula gelir sağlamak maksadıyla seçilen topraklar, elli dekardan fazla olamaz ve ilköğretim dışında başka amaçla kullanılamaz.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 65'inci maddesi her üç hükmü de açıkça düzenler: Okullar için sağlanan topraklar ve üzerlerindeki bina-tesisler bulundukları yerlere göre köy veya özel idareler adına tapuya tescil edilir; kamu tüzel kişiliklerine ait elverişli araziler okula parasız tahsis olunur; gelir sağlayıcı arazi 50 dekardan fazla olamaz ve bu yerler ilköğretim dışında başka bir amaçla kullanılamaz. En güçlü çeldirici olan B şıkkı, amaç dışı kullanım yasağını göz ardı etmektedir.",
+      "ilgili_kavramlar": [
+        "Parasız Tahsis",
+        "Tapuya Tescil",
+        "Amaç Dışı Kullanım Yasağı",
+        "222 Madde 65"
+      ]
+    },
+    {
+      "id": "mev-222-t13-s06",
+      "kazanim": "222 sayılı Kanun m.60 ve m.66 uyarınca köy ve şehir öğretmen lojmanlarının hukuki durumunu çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 60 ve 66'ncı maddelerine göre öğretmen lojmanlarıyla ilgili olarak:\nI. Köy okullarına bitişik öğretmen lojmanları ile müstakil öğretmen lojmanlarının dolayında her ev için birer bahçe ayrılır.\nII. Köy okulları ile öğretmen lojmanlarının yapım, bakım ve onarımlarında köy bütçesi ve imece imkânlarından yararlanılabilir.\nIII. Köy öğretmenlerine tahsis edilen lojmanlar, köy muhtarının izniyle başka kamu kurumlarının misafirhanesi olarak kiraya verilebilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 60'ıncı maddesi köy okullarına bitişik veya müstakil öğretmen lojmanlarının etrafında bahçe ayrılmasını öngörür; ayrıca köy okulu ve lojmanların yapım-bakımında köy imkânlarından yararlanılır. III. öncül 65 ve 66'ncı maddelere aykırıdır; çünkü ilköğretime tahsis edilen bina, lojman ve araziler başka amaçla kullanılamaz ve kiraya verilemez.",
+      "ilgili_kavramlar": [
+        "Öğretmen Lojmanları",
+        "Lojman Bahçesi",
+        "Amaç Dışı Kullanım Yasağı",
+        "222 Madde 60 ve 66"
+      ]
+    },
+    {
+      "id": "mev-222-t13-s07",
+      "kazanim": "222 sayılı Kanun'da okul arsalarının kamulaştırılması ve bedelsiz devir hükümlerini (m.62-65) ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 62-65'inci maddelerinde yer alan okul arsaları ve kamulaştırma hükümlerine göre aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Okul için gerekli topraklar tahsis, satın alma veya kamulaştırma yollarıyla sağlanabilir.",
+        "B": "Okul arsaları imar planı bulunan yerlerde öncelikle bu planlara uygun olarak ayrılır.",
+        "C": "Okul için ayrılan Hazine arazileri yalnızca rayiç bedelinin peşin ödenmesi hâlinde okula devredilebilir.",
+        "D": "Köy okullarına ait uygulama bahçelerinin işletilmesi ve bakımı okulun tarım eğitimiyle ilişkilendirilir.",
+        "E": "Okullar için sağlanan araziler üzerinde yapılan binalar bulundukları yere göre köy veya özel idare adına tescil edilir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 65'inci maddesine göre Devlete (Hazineye), özel idarelere, belediyelere veya köy tüzel kişiliğine ait araziden okul için elverişli olanlar bedelsiz (parasız) olarak tahsis edilir; rayiç bedelinin peşin ödenmesi şartı yoktur. Dolayısıyla C şıkkı Kanun'un açık hükmüne aykırıdır. En güçlü çeldirici olan E şıkkı, 65'inci maddedeki köy veya özel idare adına tapuya tescil kuralını doğru yansıtmaktadır.",
+      "ilgili_kavramlar": [
+        "Hazine Arazisi Tahsisi",
+        "Bedelsiz Devir",
+        "Kamulaştırma",
+        "222 Madde 62–65"
+      ]
+    },
+    {
+      "id": "mev-222-t13-s08",
+      "kazanim": "222 m.61'deki 100 metre kuralı ve turizm bölgesi istisnasını somut bir ruhsat senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe merkezinde bulunan ilkokul binasının giriş kapısına kapıdan kapıya 85 metre mesafede bir elektronik oyun merkezi açılmak istenmektedir. İşletme sahibi, ilçenin turizm bölgesi olmadığını kabul etmekle birlikte yalnızca hafta sonları ve akşam saatlerinde açık olacağını ileri sürerek ruhsat talep etmektedir. 222 sayılı İlköğretim ve Eğitim Kanunu'nun 61'inci maddesine göre bu ruhsat talebi hakkında doğru değerlendirme hangisidir?",
+      "siklar": {
+        "A": "İşletme yalnızca akşamları açık olacağından 100 metre mesafe şartı uygulanmaz ve ruhsat verilir.",
+        "B": "Elektronik oyun merkezleri 61'inci madde kapsamında olmadığından yalnızca 50 metre kuralı aranır.",
+        "C": "Okul müdürünün ve okul-aile birliğinin yazılı muvafakati alınırsa 85 metrede ruhsat düzenlenebilir.",
+        "D": "Ruhsat verilemez; oyun merkezleri okullardan kapıdan kapıya en az 100 metre uzakta olmalıdır.",
+        "E": "Ruhsat geçici olarak verilir; yalnızca okulun yarıyıl tatili boyunca işletmenin kapalı kalması istenir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 61'inci maddesi açıkça meyhane, kahvehane, kıraathane, bar ve elektronik oyun merkezleri gibi umuma açık yerler ile açık alkollü içki satılan yerlerin okul binalarından kapıdan kapıya en az 100 metre uzaklıkta bulunmasını zorunlu kılar. İstisna yalnızca turizmin yoğun olduğu yörelerdeki okulların tatil olduğu dönemler içindir; turizm bölgesi olmayan bir yerde akşam açılma gerekçesiyle ruhsat verilemez. En güçlü çeldirici olan A şıkkı, Kanun'da bulunmayan bir 'çalışma saati istisnası' üretmektedir.",
+      "ilgili_kavramlar": [
+        "Elektronik Oyun Merkezi",
+        "Kapıdan Kapıya 100 Metre",
+        "Ruhsat Yasağı",
+        "222 Madde 61"
+      ]
+    },
+    {
+      "id": "mev-222-t13-s09",
+      "kazanim": "222 m.60 ve m.65'teki uygulama bahçesi (2-10 dekar) ile gelir getirici arazi (en çok 50 dekar) ayrımını senaryoda çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir köyde yeni yapılacak ilkokul için hazırlanan arazi tahsis dosyasında iki ayrı parsel planlanmıştır: Okulun hemen bitişiğinde uygulama bahçesi olarak 14 dekar, köyün tarım bölgesinde ise okula gelir sağlamak amacıyla 45 dekar arazi ayrılmıştır. 222 sayılı İlköğretim ve Eğitim Kanunu'nun 60 ve 65'inci maddelerine göre bu tahsis planındaki hukuki durum aşağıdakilerden hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Her iki parsel de Kanun'a uygundur; çünkü toplam arazi miktarı 60 dekardan azdır.",
+        "B": "Uygulama bahçesi Kanun'a uygundur; ancak gelir getirici arazi 30 dekardan fazla olamaz.",
+        "C": "Her iki parsel de Kanun'a aykırıdır; uygulama bahçesi en çok 5 dekar, gelir arazisi en çok 25 dekar olabilir.",
+        "D": "Gelir getirici arazi Kanun'a aykırıdır; çünkü köy okullarına tarım arazisi tahsis edilemez.",
+        "E": "45 dekar gelir arazisi uygundur; ancak 14 dekar uygulama bahçesi 10 dekar sınırını aşmaktadır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 60'ıncı maddesine göre köy okullarının uygulama bahçesi 2 dekardan az ve 10 dekardan çok olamaz; dolayısıyla 14 dekarlık uygulama bahçesi 10 dekar üst sınırını aşmaktadır. 65'inci maddeye göre köy okullarına gelir sağlamak üzere tahsis edilecek arazi ise 50 dekardan fazla olamayacağından 45 dekarlık arazi Kanun'a uygundur. En güçlü çeldirici olan A şıkkı, iki alanın ayrı yasal üst sınırlarını tek bir toplam gibi değerlendirdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Uygulama Bahçesi 10 Dekar Sınırı",
+        "Gelir Arazisi 50 Dekar Sınırı",
+        "Köy Okulu Tahsisi",
+        "222 Madde 60 ve 65"
+      ]
+    },
+    {
+      "id": "mev-222-t13-s10",
+      "kazanim": "222 m.65 uyarınca okul adına tahsis edilen arsanın başka amaçla kullanılması yasağını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir köyde 222 sayılı Kanun kapsamında ilkokula tahsis edilmiş ve köy tüzel kişiliği adına tapuya tescil edilmiş olan okul arazisinin kullanılmayan bir bölümüne, köy ihtiyar heyeti kararıyla özel bir kooperatifin tarım ürünleri deposunu inşa etmesine izin verilmek istenmektedir. 222 sayılı İlköğretim ve Eğitim Kanunu'nun 65'inci maddesine göre bu girişim hakkında doğru hukuki değerlendirme hangisidir?",
+      "siklar": {
+        "A": "Kanun'a aykırıdır; ilköğretime tahsis edilen topraklar başka amaçla kullanılamaz.",
+        "B": "Kanun'a uygundur; tapu köy tüzel kişiliği adına olduğu için ihtiyar heyeti serbestçe tasarruf edebilir.",
+        "C": "Kanun'a uygundur; kooperatifin yıllık kira bedelini köy bütçesine yatırması yeterlidir.",
+        "D": "Kanun'a uygundur; ancak depo inşaatı için yalnızca okul müdürünün sözlü izni alınmalıdır.",
+        "E": "Kanun'a aykırıdır; ancak yalnızca ilçe belediye meclisi kararıyla bu arsa kooperatife devredilebilir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 65'inci maddesi gereğince okullar için tahsis, satın alma veya kamulaştırma yoluyla sağlanan topraklar ve üzerlerindeki tesisler bulundukları yerlere göre köy veya özel idare adına tapuya tescil edilse bile ilköğretim dışında başka bir amaçla kullanılamaz. En güçlü çeldirici olan B şıkkı, tapunun köy tüzel kişiliği adına olmasını sınırsız tasarruf yetkisi gibi yorumlayarak 65'inci maddedeki tahsis amacına bağlılık kuralını ihlal etmektedir.",
+      "ilgili_kavramlar": [
+        "Tahsis Amacına Bağlılık",
+        "Köy Tüzel Kişiliği Tapusu",
+        "Başka Amaçla Kullanım Yasağı",
+        "222 Madde 65"
+      ]
+    }
+  ]
+}

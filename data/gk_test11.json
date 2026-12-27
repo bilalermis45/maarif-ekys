@@ -1,0 +1,265 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-tarih",
+  "modul_adi": "Tarih (Kültür ve Medeniyet)",
+  "test_no": 11,
+  "test_adi": "Tarih — Seri 4 (Türk-İslam Bilginleri, Beylikler, Sanat, Mimari ve Vakıf Kültürü)",
+  "sorular": [
+    {
+      "id": "gk-t11-s01",
+      "kazanim": "I. Dönem Anadolu Beyliklerinin mimari mirasını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Erzincan ve Divriği çevresinde hüküm süren Mengücekliler Dönemi'nde inşa edilen ve Anadolu'daki taş işçiliğinin şaheserleri arasında yer alan külliye aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Divriği Ulu Camii ve Darüşşifası",
+        "B": "Erzurum Mama Hatun Kümbeti ve Hanı",
+        "C": "Kayseri Gevher Nesibe Darüşşifası",
+        "D": "Sivas Gök Medrese ve İmarethanesi",
+        "E": "Konya Karatay Medresesi ve Mescidi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Divriği Ulu Camii ve Darüşşifası, Mengücekliler Dönemi'nde yaptırılmış olup Anadolu'daki en seçkin taş oymacılığı örneklerindendir ve UNESCO Dünya Mirası Listesi'nde yer alır. En güçlü çeldirici olan Mama Hatun Kümbeti ise Erzurum merkezli Saltuklulara ait önemli bir anıt mezar yapısıdır.",
+      "ilgili_kavramlar": ["Mengücekliler", "Divriği Ulu Camii", "Anadolu Beylikleri"]
+    },
+    {
+      "id": "gk-t11-s02",
+      "kazanim": "Türk-İslam tıp bilginlerini ve temel eserlerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Batı dünyasında 'Avicenna' adıyla tanınan, 'Şeyhü'r-Reis' ve 'Tababetin Hükümdarı' unvanlarıyla anılan Türk-İslam bilgininin Avrupa üniversitelerinde asırlarca ders kitabı olarak okutulan eseri aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İhyâü Ulûmi'd-Dîn adlı kitap",
+        "B": "El-Kanun fi't-Tıp adlı eser",
+        "C": "Asâr-ı Bâkiye adlı çalışma",
+        "D": "Kitâbü'l-Bahriye adlı yapıt",
+        "E": "Muhakemetü'l-Lügateyn kitabı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "İbn-i Sina (Avicenna), tıp ve eczacılık alanındaki derin birikimini El-Kanun fi't-Tıp ve Kitabü'ş-Şifa adlı eserlerinde toplamış, Avrupa üniversitelerinde uzun yıllar temel tıp kaynağı olarak kullanılmıştır. En güçlü çeldirici olan İhyâü Ulûmi'd-Dîn ise Gazali'nin din, ahlak ve tasavvuf alanındaki başyapıtıdır.",
+      "ilgili_kavramlar": ["İbn-i Sina", "El-Kanun fi't-Tıp", "Türk-İslam Bilimi"]
+    },
+    {
+      "id": "gk-t11-s03",
+      "kazanim": "Artuklular Dönemi'nde sibernetik ve mekanik alanındaki öncü bilginini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Artuklular Dönemi'nde Diyarbakır ve Cizre çevresinde çalışmalar yürüten, su saatleri ile otomatik mekanizmalar tasarlayarak sibernetik biliminin öncüsü kabul edilen bilgin aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Astronom Ali Kuşçu",
+        "B": "Matematikçi Harezmi",
+        "C": "Mühendis El-Cezeri",
+        "D": "Tarihçi İbn Haldun",
+        "E": "Coğrafyacı Piri Reis"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "El-Cezeri, Artuklular Dönemi'nde yaşamış; su gücüyle çalışan otomatik makineler, fıskiyeler ve fillerden oluşan saat gibi icatlarıyla sibernetik ve robotik biliminin kurucularından sayılmıştır. En güçlü çeldirici olan Harezmi ise Abbasilerin Bağdat'taki Beytülhikme'sinde çalışan cebir biliminin kurucusudur.",
+      "ilgili_kavramlar": ["El-Cezeri", "Artuklular", "Sibernetik"]
+    },
+    {
+      "id": "gk-t11-s04",
+      "kazanim": "Türk-İslam vakıf teşkilatındaki görevli kavramını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türk-İslam ve Osmanlı devletlerinde gelirleri cami, medrese, darüşşifa ve imarethane gibi hayır kurumlarına ayrılan vakıfların idari ve mali işlerini yürütmekle görevli yöneticiye ne ad verilir?",
+      "siklar": {
+        "A": "Medrese hocası müderris",
+        "B": "Esnaf lideri şeyhülbezzaz",
+        "C": "Hazine görevlisi defterdar",
+        "D": "Vakıf yöneticisi mütevelli",
+        "E": "Yüksek yargıç kazasker"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Vakıf teşkilatının başında bulunan ve vakfiye şartlarına göre gelirlerin hayır hizmetlerine aktarılmasını sağlayan yöneticiye mütevelli adı verilir. En güçlü çeldirici olan müderris ise vakıf gelirleriyle desteklenen medreselerde ders veren öğretim görevlisidir.",
+      "ilgili_kavramlar": ["Vakıf Kültürü", "Mütevelli", "Vakfiye"]
+    },
+    {
+      "id": "gk-t11-s05",
+      "kazanim": "Divanü Lügati't-Türk'ün yazılış tarihini ve niteliklerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Kaşgarlı Mahmud tarafından kaleme alınan Divanü Lügati't-Türk ile ilgili olarak,\nI. 1072–1074 yılları arasında Bağdat'ta tamamlanarak Abbasi Halifesi'ne sunulmuştur.\nII. Araplara Türkçeyi öğretmek ve Türkçenin zenginliğini kanıtlamak amacıyla hazırlanmıştır.\nIII. İçerisinde dönemin Türk boylarının yerleşim alanlarını gösteren bir Türk dünyası haritası yer alır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Divanü Lügati't-Türk 1072–1074 yılları arasında Kaşgarlı Mahmud tarafından yazılmış ilk ansiklopedik Türkçe sözlüktür; Araplara Türkçeyi öğretmeyi amaçlar ve Türk dünyası haritasını içerir. En güçlü çeldirici olan I ve II seçeneği, eserin tarihî-coğrafi açıdan eşsiz kıldığı Türk dünyası haritası bilgisini dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": ["Divanü Lügati't-Türk", "Kaşgarlı Mahmud", "1072-1074"]
+    },
+    {
+      "id": "gk-t11-s06",
+      "kazanim": "I. Dönem Anadolu Beyliklerinin kurulduğu bölgeleri ve eserlerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Malazgirt Zaferi'nin ardından Anadolu'da kurulan I. Dönem Beylikleri ile ilgili,\nI. Saltukluların Erzurum merkezli olarak kurulup Kale Camii ve Tepsi Minare gibi eserler bırakması,\nII. Artukluların Diyarbakır, Mardin ve Hasankeyf bölgesinde hüküm sürüp Malabadi Köprüsü'nü inşa etmesi,\nIII. Danişmentlilerin İzmir çevresinde ilk Türk donanmasını kurarak denizcilik faaliyetlerine öncülük etmesi\nbilgilerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Saltuklular Erzurum'da, Artuklular ise Güneydoğu Anadolu'da (Malabadi Köprüsü) önemli mimari eserler bırakmıştır. Ancak İzmir çevresinde ilk Türk denizcilik faaliyetlerini başlatan beylik Danişmentliler değil, Çaka Beyliği olduğu için III. öncül yanlıştır ve I, II ve III güçlü çeldiricisi elenir.",
+      "ilgili_kavramlar": ["Saltuklular", "Artuklular", "Çaka Beyliği"]
+    },
+    {
+      "id": "gk-t11-s07",
+      "kazanim": "Türk-İslam astronomi ve matematik bilginlerini eserleriyle karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türk-İslam bilim tarihinde matematik ve astronomi alanlarında öne çıkan bilginler hakkında,\nI. Harezmi'nin Bağdat'taki Beytülhikme'de çalışarak cebir biliminin temellerini atması,\nII. Ömer Hayyam'ın Büyük Selçuklu Devleti döneminde Celali Takvimi hazırlayan komisyonda yer alması,\nIII. Uluğ Bey'in Semerkant'ta rasathane kurarak Zic adı verilen yıldız katalogunu hazırlaması\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Harezmi cebir alanındaki öncü çalışmalarıyla, Ömer Hayyam Celali (Meliki) Takvimi ile, Uluğ Bey ise Semerkant Rasathanesi ve Zic adlı eseriyle bilim tarihine geçmiştir. En güçlü çeldirici olan I ve II seçeneği, Timur Dönemi'nin büyük astronomu Uluğ Bey'e ait doğru bilgiyi dışarıda bırakmaktadır.",
+      "ilgili_kavramlar": ["Harezmi", "Ömer Hayyam", "Uluğ Bey"]
+    },
+    {
+      "id": "gk-t11-s08",
+      "kazanim": "Türk-İslam şehirlerindeki ticari ve sosyal mimari yapıları işlevlerine göre ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türk-İslam ve Osmanlı şehir mimarisinde yer alan yapılar ve işlevleri arasındaki,\nI. Darüşşifa — Tolunoğullarında maristan adıyla da anılan ve halka sağlık hizmeti sunan kurum,\nII. Arasta — Çoğunlukla aynı esnaf grubuna ait dükkânların karşılıklı sıralandığı ticari çarşı,\nIII. Bedesten — Değerli eşya, mücevher ve kumaşların korunduğu ve alınıp satıldığı kapalı yapı\neşleştirmelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Darüşşifa (maristan/bimarhane) sağlık hizmetlerini, arasta aynı meslek grubuna ait düzenli çarşıları, bedesten ise kıymetli malların güvenle saklanıp satıldığı kubbeli ticaret yapılarını ifade eder. En güçlü çeldirici olan II ve III seçeneği, Tolunoğullarındaki maristan-darüşşifa eşleştirmesini eksik bıraktığı için doğru değildir.",
+      "ilgili_kavramlar": ["Darüşşifa", "Arasta", "Bedesten"]
+    },
+    {
+      "id": "gk-t11-s09",
+      "kazanim": "Geleneksel Türk-İslam kitap ve süsleme sanatlarının teknik özelliklerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Osmanlı ve Türk-İslam kültür hayatında gelişen geleneksel süsleme sanatlarıyla ilgili,\nI. Tezhip sanatının el yazması eserlerin kenarlarını altın varak ve boyalarla süsleme tekniği olması,\nII. Minyatür sanatında derinlik, gölgeleme ve perspektif kurallarının katı biçimde uygulanması,\nIII. Ebru sanatının kitre ile yoğunlaştırılmış su yüzeyine serpilmiş boyaların kâğıda aktarılmasıyla yapılması\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Tezhip kitap sayfalarını altın tozu ve ince motiflerle süsleme sanatıdır; ebru ise yoğunlaştırılmış su yüzeyindeki boya desenlerinin kâğıda alınmasına dayanır. Minyatür sanatında Batı resminin aksine perspektif, ışık ve gölge kuralları uygulanmadığı için II. öncül yanlıştır ve I, II ve III seçeneği elenir.",
+      "ilgili_kavramlar": ["Tezhip", "Minyatür", "Ebru"]
+    },
+    {
+      "id": "gk-t11-s10",
+      "kazanim": "II. Dönem Anadolu Beylikleri ve Türkçenin resmî dil olmasını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Anadolu'da Moğol istilası sonrasında kurulan II. Dönem Beylikleri hakkında,\nI. Karamanoğullarının kendisini Anadolu Selçuklu Devleti'nin mirasçısı sayarak Osmanlı'yı en çok uğraştıran beylik olması,\nII. Karesioğullarının Osmanlı'ya katılmasıyla ilk deniz gücü ve Rumeli'ye geçiş kolaylığının elde edilmesi,\nIII. Germiyanoğulları'nın Kütahya ve çevresinde hüküm sürüp bir kısım toprağını çeyiz yoluyla Osmanlı'ya bırakması\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Karamanoğulları Selçuklu varisi iddiasıyla Osmanlı ile en uzun mücadeleyi yürütmüş; Karesioğulları ilk donanmayı ve Rumeli geçişini sağlamış; Germiyanoğulları ise çeyiz yoluyla Kütahya çevresini bırakmıştır. En güçlü çeldirici olan I ve II seçeneği, Germiyanoğulları'nın barışçıl katılım biçimini dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": ["Karamanoğulları", "Karesioğulları", "Germiyanoğulları"]
+    },
+    {
+      "id": "gk-t11-s11",
+      "kazanim": "Denizci Anadolu beyliklerinin konum ve önemini okul etkinliği senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda 'Anadolu Beylikleri ve Denizcilik Mirası' temalı pano hazırlayan tarih öğretmeni, öğrencilerine kıyı şeridinde donanma kuran beyliklere örnek vermelerini istemiştir. Öğrencilerin seçtiği aşağıdaki beyliklerden hangisinin bu panoda yer alması uygun **değildir**?",
+      "siklar": {
+        "A": "Konya merkezli Karamanoğulları",
+        "B": "Balıkesir çevresindeki Karesioğulları",
+        "C": "Aydın ve İzmir'deki Aydınoğulları",
+        "D": "Muğla bölgesindeki Menteşeoğulları",
+        "E": "Sinop ve Kastamonu'da Candaroğulları"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Karesioğulları, Aydınoğulları, Menteşeoğulları ve Candaroğulları Ege veya Karadeniz kıyılarında kurulmuş denizci beyliklerdir. En güçlü çeldirici olan Candaroğulları Karadeniz kıyısındaki Sinop tersanesiyle denizcilikte öne çıkarken; Karamanoğulları iç kesimdeki Konya-Karaman merkezli kara beyliğidir.",
+      "ilgili_kavramlar": ["Denizci Beylikler", "Karamanoğulları", "Candaroğulları"]
+    },
+    {
+      "id": "gk-t11-s12",
+      "kazanim": "Vakıf arazilerinin hukuki statüsünü eğitim yönetimi senaryosunda açıklama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede düzenlenen 'Türk-İslam Vakıf Kültürü ve Sosyal Dayanışma' panelinde okul müdürü, vakıf arazilerinin kamu yararını koruyan hukuki özelliklerini vurgulamıştır. Buna göre aşağıdakilerden hangisi müdürün doğru biçimde aktaracağı özelliklerden biri **değildir**?",
+      "siklar": {
+        "A": "Vakıf malları bireysel mülkiyete devredilemez",
+        "B": "Vakıf gelirleri keyfî olarak devletçe toplanır",
+        "C": "Vakıf arazilerinden olağan vergi alınmaz",
+        "D": "Vakıf gelirleri sosyal hizmetlere tahsis edilir",
+        "E": "Vakıf şartları vakfiye ile güvenceye alınır"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Vakıf arazileri alınıp satılamaz, devlet tarafından el konulamaz, vergi alınmaz ve vakfiyede belirlenen eğitim, sağlık, bayındırlık gibi amaçlara harcanır. En güçlü çeldirici olan olağan vergi muafiyeti doğru bir hukuki özelliktir; ancak devletin vakıf gelirlerini keyfî biçimde toplaması vakıf hukukuyla çelişir.",
+      "ilgili_kavramlar": ["Vakıf Arazileri", "Vakfiye", "Sosyal Hizmet"]
+    },
+    {
+      "id": "gk-t11-s13",
+      "kazanim": "Geleneksel kitap sanatları ustalarını görevlerine göre senaryoda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okul kütüphanesinde eski el yazması eserlerin tanıtıldığı bir atölyede öğretmen, 'El yazması kitabın dış kapağını deriyle kaplayarak, şemse ve motiflerle koruyucu cilt hâline getiren ustaya ne ad verilir?' sorusunu yöneltmiştir. Bu sorunun doğru cevabı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Güzel yazı ustası hattat",
+        "B": "Altın bezeme ustası müzehhip",
+        "C": "Kitap cildi ustası mücellit",
+        "D": "Minyatür ressamı nakkaş",
+        "E": "Ahşap oymacısı neccar"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "El yazması kitapların sayfalarını birleştirip deri ve motiflerle ciltleyen sanatçıya mücellit adı verilir. En güçlü çeldirici olan müzehhip ise kitabın sayfa kenarlarını ve başlıklarını altın varak ve boyalarla tezhipleyen ustadır; hattat güzel yazı, nakkaş ise minyatür ve bezeme yapar.",
+      "ilgili_kavramlar": ["Mücellit", "Müzehhip", "El Yazması Sanatlar"]
+    },
+    {
+      "id": "gk-t11-s14",
+      "kazanim": "Gazali'nin düşünce ve eğitim tarihindeki yerini sempozyum senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir eğitim sempozyumunda sunum yapan tarihçi, 'Hocası Cüveyni tarafından derin bir deniz olarak nitelendirilmiş, Bağdat'taki Nizamiye Medresesi'nde müderrislik yapmış ve Nasihatü'l-Mülük adlı siyasetnameyi Büyük Selçuklu Sultanı Sencer'e sunmuştur.' bilgisini paylaşmıştır. Sözü edilen bilgin aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sosyolog tarihçi İbn Haldun",
+        "B": "Felsefeci ve tabip İbn-i Sina",
+        "C": "Astronom bilgin El-Biruni",
+        "D": "Düşünür müderris Gazali",
+        "E": "Dil bilgini Kaşgarlı Mahmud"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Nizamiye Medresesi'nde müderrislik yapan, Cüveyni'nin öğrencisi olan ve Nasihatü'l-Mülük ile İhyâü Ulûmi'd-Dîn gibi eserleri kaleme alan büyük düşünür İmam Gazali'dir. En güçlü çeldirici olan İbn-i Sina ise tıp ve felsefe alanındaki çalışmalarıyla öne çıkmış, Nizamiye Medresesi'nde görev almamıştır.",
+      "ilgili_kavramlar": ["Gazali", "Nizamiye Medresesi", "Nasihatü'l-Mülük"]
+    },
+    {
+      "id": "gk-t11-s15",
+      "kazanim": "Anadolu Selçuklu kervansaray geleneğini gezi senaryosunda yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Kayseri ile Aksaray arasındaki kültür gezisinde rehber, öğrencilere 'Anadolu Selçuklu Devleti'nin ilk kervansarayı olan bu yapıda yolcuların ilk üç gün konaklama ve yemek giderleri ücretsiz karşılanmış, din ve milliyet ayrımı gözetilmemiştir.' açıklamasını yapmıştır. Rehberin tanıttığı kervansaray aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Aksaray yakınındaki Sultanhanı Kervansarayı",
+        "B": "Kayseri bölgesindeki Karatay Kervansarayı",
+        "C": "Konya çevresindeki Zazadın Kervansarayı",
+        "D": "Isparta yolundaki Eğirdir Kervansarayı",
+        "E": "Aksaray yolundaki Alayhan Kervansarayı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anadolu Selçuklu Devleti'nde inşa edilen ilk kervansaray, II. Kılıçarslan Dönemi'nde Kayseri-Aksaray yolu üzerinde yaptırılan Alayhan Kervansarayı'dır. En güçlü çeldirici olan Sultanhanı Kervansarayı ise aynı güzergâhta I. Alâeddin Keykubat Dönemi'nde yaptırılan Anadolu'nun en büyük kervansarayıdır.",
+      "ilgili_kavramlar": ["Alayhan Kervansarayı", "Anadolu Selçuklu", "Ticaret Ağları"]
+    }
+  ]
+}

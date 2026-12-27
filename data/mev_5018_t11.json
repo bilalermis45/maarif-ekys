@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5018",
+  "modul_adi": "5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+  "test_no": 11,
+  "test_adi": "5018 Sayılı Kanun — Test 11 (İç Kontrol Sistemi, Ön Malî Kontrol, Malî Hizmetler Birimi ve İç Denetim)",
+  "sorular": [
+    {
+      "id": "mev-5018-t11-s01",
+      "kazanim": "5018 sayılı Kanun'da düzenlenen kontrolün yapısı ve bileşenlerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre aşağıdakilerden hangisi kamu idarelerinin malî yönetim ve kontrol sistemini oluşturan unsurlar arasında **yer almaz**?",
+      "siklar": {
+        "A": "Harcama birimleri ve harcama yetkilileri",
+        "B": "Sayıştay tarafından yürütülen dış denetim",
+        "C": "Muhasebe ve malî hizmetler birimleri",
+        "D": "İdare içinde yürütülen ön malî kontrol",
+        "E": "Bağımsız iç denetçilerce yapılan iç denetim"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'un 57'nci maddesine göre kamu idarelerinin malî yönetim ve kontrol sistemleri; harcama birimleri, muhasebe ve malî hizmetler ile ön malî kontrol ve iç denetimden oluşur. B şıkkındaki Sayıştay tarafından yürütülen dış denetim, idarenin iç malî yönetim ve kontrol sisteminin bir parçası olmayıp Kanun'un 68'inci maddesinde ayrıca düzenlenen harici denetim mekanizmasıdır; en güçlü çeldirici olan E şıkkındaki iç denetim ise sistemin asli bileşenidir.",
+      "ilgili_kavramlar": [
+        "Kontrolün Yapısı",
+        "İç Kontrol",
+        "Ön Malî Kontrol",
+        "5018 Madde 57"
+      ]
+    },
+    {
+      "id": "mev-5018-t11-s02",
+      "kazanim": "İç denetim raporları ile bunlar üzerine yapılan işlemlerin İDKK'ye gönderilme süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre iç denetim raporları ile bunlar üzerine yapılan işlemler, üst yönetici tarafından en geç ne kadar süre içinde İç Denetim Koordinasyon Kuruluna gönderilir?",
+      "siklar": {
+        "A": "Raporun sunumundan itibaren en geç on beş gün içinde",
+        "B": "Raporun sunumundan itibaren en geç bir ay içinde",
+        "C": "Raporun sunumundan itibaren en geç üç ay içinde",
+        "D": "Raporun sunumundan itibaren en geç iki ay içinde",
+        "E": "Raporun sunumundan itibaren en geç altı ay içinde"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'un 64'üncü maddesi uyarınca iç denetçiler raporlarını doğrudan üst yöneticiye sunar; bu raporlar ile bunlar üzerine yapılan işlemler de üst yönetici tarafından en geç iki ay içinde İç Denetim Koordinasyon Kuruluna (İDKK) gönderilir. En güçlü çeldirici olan B şıkkındaki bir aylık süre mahsup dönemi ve malî istatistik ek süresi gibi başka düzenlemelerle karıştırılmaktadır.",
+      "ilgili_kavramlar": [
+        "İç Denetim Raporları",
+        "İki Ay",
+        "İç Denetim Koordinasyon Kurulu",
+        "5018 Madde 64"
+      ]
+    },
+    {
+      "id": "mev-5018-t11-s03",
+      "kazanim": "İç denetim birimi başkanlığının kurulma şartını ve bağlılık hattını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre kamu idarelerinin yapısı ve personel sayısı dikkate alınarak doğrudan üst yöneticiye bağlı iç denetim birimi başkanlıkları hangi merciin uygun görüşü üzerine kurulabilir?",
+      "siklar": {
+        "A": "İç Denetim Koordinasyon Kurulunun uygun görüşü üzerine",
+        "B": "Sayıştay Genel Kurulunun bağlayıcı uygun görüşü üzerine",
+        "C": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığının görüşü üzerine",
+        "D": "Hazine ve Maliye Bakanlığı Teftiş Başkanlığının oluru üzerine",
+        "E": "Türkiye Büyük Millet Meclisi Plan ve Bütçe Komisyonu kararıyla"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'un 63'üncü maddesine göre kamu idarelerinin yapısı ve personel sayısı dikkate alınmak suretiyle, İç Denetim Koordinasyon Kurulunun (İDKK) uygun görüşü üzerine doğrudan üst yöneticiye bağlı iç denetim birimi başkanlıkları kurulabilir. En güçlü çeldirici olan C şıkkındaki Strateji ve Bütçe Başkanlığı ise bütçe ve yatırım süreçlerinde görevli olup iç denetim teşkilatlanmasında uygun görüş mercii değildir.",
+      "ilgili_kavramlar": [
+        "İç Denetim Birimi Başkanlığı",
+        "İDKK Uygun Görüşü",
+        "Doğrudan Üst Yönetici",
+        "5018 Madde 63"
+      ]
+    },
+    {
+      "id": "mev-5018-t11-s04",
+      "kazanim": "Ön malî kontrolün kapsamı ve yürütüldüğü birimleri öncüllü yapıda çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nda düzenlenen ön malî kontrol ile ilgili olarak:\nI. Harcama birimlerinde işlemlerin gerçekleştirilmesi aşamasında yapılan kontroller ile malî hizmetler birimi tarafından yapılan kontrolleri kapsar.\nII. Malî karar ve işlemlerin hazırlanması, yüklenmeye girişilmesi, iş ve işlemlerin gerçekleştirilmesi ve belgelendirilmesinden oluşur.\nIII. Malî hizmetler biriminde ön malî kontrol görevini yürütenler, üst yöneticinin yazılı izniyle malî işlem sürecinde de görev alabilirler.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'un 58'inci maddesine göre ön malî kontrol, harcama birimleri ve malî hizmetler birimi tarafından yapılan kontrolleri kapsar; karar ve işlemlerin hazırlanması, yüklenme, gerçekleştirme ve belgelendirme aşamalarından oluşur. III. öncül yanlıştır; çünkü 60'ıncı madde uyarınca malî hizmetler biriminde ön malî kontrol görevini yürütenler hiçbir surette malî işlem sürecinde görev alamazlar.",
+      "ilgili_kavramlar": [
+        "Ön Malî Kontrol",
+        "Görevler Ayrılığı",
+        "Harcama Birimi",
+        "5018 Madde 58"
+      ]
+    },
+    {
+      "id": "mev-5018-t11-s05",
+      "kazanim": "Malî hizmetler biriminin 5018 sayılı Kanun'daki görevlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre aşağıdakilerden hangileri malî hizmetler biriminin görevleri arasında yer alır?\nI. Harcama birimleri tarafından hazırlanan birim faaliyet raporlarını da esas alarak idarenin faaliyet raporunu hazırlamak\nII. Genel bütçe kapsamı dışında kalan idarelerde muhasebe hizmetlerini yürütmek\nIII. İdarenin mülkiyetinde veya kullanımında bulunan taşınır ve taşınmazlara ilişkin icmal cetvellerini düzenlemek",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'un 60'ıncı maddesinde malî hizmetler biriminin görevleri sayılmış olup idare faaliyet raporunu hazırlamak, genel bütçe kapsamı dışındaki idarelerde muhasebe hizmetlerini yürütmek ve idarenin mülkiyetinde veya kullanımında bulunan taşınır ve taşınmazlara ilişkin icmal cetvellerini düzenlemek bu görevler arasındadır. D şıkkını seçtiren en yaygın yanılgı, muhasebe hizmetinin özel bütçeli idarelerde de Hazine ve Maliye Bakanlığınca yürütüldüğünü sanmaktır.",
+      "ilgili_kavramlar": [
+        "Malî Hizmetler Birimi",
+        "İdare Faaliyet Raporu",
+        "İcmal Cetveli",
+        "5018 Madde 60"
+      ]
+    },
+    {
+      "id": "mev-5018-t11-s06",
+      "kazanim": "İç denetçinin görevlerini ve yıllık iç denetim programının onay sürecini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre iç denetçilerin görev ve çalışma usulleriyle ilgili olarak:\nI. Kamu idarelerinin yıllık iç denetim programı üst yöneticinin önerileri de dikkate alınarak iç denetçiler tarafından hazırlanır ve üst yönetici tarafından onaylanır.\nII. İç denetçi harcama sonrasında yasal uygunluk denetimi ile malî yönetim ve kontrol süreçlerinin sistem denetimini yapar.\nIII. İç denetçi, denetim sırasında soruşturma açılmasını gerektirecek bir duruma rastladığında bunu doğrudan Cumhuriyet başsavcılığına bildirmekle yükümlüdür.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'un 64'üncü maddesine göre yıllık iç denetim programı üst yöneticinin önerileri dikkate alınarak iç denetçilerce hazırlanır ve üst yönetici tarafından onaylanır; iç denetçi harcama sonrası uygunluk denetimi ve sistem denetimi yapar. III. öncül yanlıştır; çünkü Kanun'a göre soruşturma açılmasını gerektiren bir duruma rastlandığında iç denetçi bunu doğrudan savcılığa değil, ilgili idarenin en üst amirine bildirir.",
+      "ilgili_kavramlar": [
+        "İç Denetçi Görevleri",
+        "Yıllık İç Denetim Programı",
+        "En Üst Amire Bildirim",
+        "5018 Madde 64"
+      ]
+    },
+    {
+      "id": "mev-5018-t11-s07",
+      "kazanim": "İç Denetim Koordinasyon Kurulunun görev alanını öncüllü yapıda çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre aşağıdakilerden hangileri İç Denetim Koordinasyon Kurulunun (İDKK) görevleri arasında yer alır?\nI. İç denetçiler ile üst yöneticiler arasında görüş ayrılığı bulunması hâlinde anlaşmazlığın giderilmesine yardımcı olmak\nII. İşlem hacimleri ve personel sayıları dikkate alınarak ilçe ve belde belediyeleri için iç denetçi atanıp atanmayacağına karar vermek\nIII. Risk içeren alanlarda iç denetçilere program dışı özel denetim yaptırılması için kamu idarelerine önerilerde bulunmak",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'un 67'nci maddesine göre İDKK; iç denetçilerle üst yöneticiler arasındaki görüş ayrılıklarının giderilmesine yardımcı olur, işlem hacmi ve personel sayısına göre ilçe ve belde belediyelerine iç denetçi atanıp atanmayacağına karar verir ve riskli alanlarda program dışı özel denetim yaptırılması için idarelere öneride bulunur. E şıkkı belediyelere ilişkin yetkiyi İçişleri Bakanlığına ait sanma yanılgısından doğan güçlü bir çeldiricidir.",
+      "ilgili_kavramlar": [
+        "İç Denetim Koordinasyon Kurulu",
+        "Görüş Ayrılığı",
+        "Özel Denetim Önerisi",
+        "5018 Madde 67"
+      ]
+    },
+    {
+      "id": "mev-5018-t11-s08",
+      "kazanim": "İç denetçinin soruşturma gerektiren bulguyu bildirme hattını ve bağımsızlık ilkesini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir bakanlıkta görev yapan iç denetçi, harcama sonrası uygunluk denetimi sırasında bir harcama biriminde sahte fatura düzenlenerek ödeme yapıldığına ve disiplin/ceza soruşturması açılması gerektiğine dair güçlü bulgulara ulaşmıştır. İlgili genel müdür, konunun kurum dışına yansımaması için raporun yalnızca kendisine verilmesini istemiştir. 5018 sayılı Kanun'a göre iç denetçi nasıl hareket etmelidir?",
+      "siklar": {
+        "A": "Durumu ilgili idarenin en üst amirine bildirmeli, denetim raporunu da doğrudan üst yöneticiye sunmalıdır.",
+        "B": "Genel müdürün talebine uyarak raporu ona teslim etmeli ve soruşturma açılıp açılmayacağını beklemelidir.",
+        "C": "Kendi yetkisiyle disiplin soruşturması başlatmalı ve ifade tutanaklarını doğrudan Sayıştay Başkanlığına göndermelidir.",
+        "D": "Raporu gizli tutarak yalnızca İç Denetim Koordinasyon Kuruluna iletmeli, üst yöneticiye bilgi vermemelidir.",
+        "E": "Ön malî kontrol birimiyle ortak komisyon kurarak harcama yetkilisine idari para cezası tebliğ etmelidir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'un 64'üncü maddesine göre iç denetçi görevinde bağımsızdır, raporlarını doğrudan üst yöneticiye sunar ve denetim sırasında veya denetim sonuçlarına göre soruşturma açılmasını gerektirecek bir duruma rastladığında bunu ilgili idarenin en üst amirine bildirir. En güçlü çeldirici olan C şıkkı ise iç denetçiye müfettiş gibi doğrudan disiplin soruşturması yürütme yetkisi tanıdığı için 5018 sistemine aykırıdır.",
+      "ilgili_kavramlar": [
+        "İç Denetçi Bağımsızlığı",
+        "En Üst Amire Bildirim",
+        "Soruşturma Gerektiren Durum",
+        "Üst Yöneticiye Raporlama"
+      ]
+    },
+    {
+      "id": "mev-5018-t11-s09",
+      "kazanim": "İç kontrol sisteminin amaçları ile malî hizmetler biriminin danışmanlık ve kontrol rolünü senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yeni atanan bir il millî eğitim müdürü, müdürlük bünyesindeki malî karar ve işlemlerde usulsüzlüklerin önlenmesi, varlıkların israfının engellenmesi ve güvenilir yönetim bilgisinin zamanında üretilmesi için bir yapı kurmak istemektedir. 5018 sayılı Kanun'a göre bu amaçlara hizmet eden sistem hangisidir ve bu sistemin kurulması ile standartlarının uygulanması çalışmalarını idarede hangi birim yürütür?",
+      "siklar": {
+        "A": "Dış denetim sistemi olup bu çalışmaları doğrudan Sayıştay denetçileri yürütür.",
+        "B": "Kesin hesap sistemi olup bu çalışmaları yalnızca muhasebe yetkilisi mutemedi yürütür.",
+        "C": "İç kontrol sistemi olup bu çalışmaları idarede malî hizmetler birimi yürütür.",
+        "D": "Performans denetim sistemi olup bu çalışmaları yalnızca destek hizmetleri birimi yürütür.",
+        "E": "Teftiş ve tahkikat sistemi olup bu çalışmaları yalnızca il maarif müfettişleri yürütür."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'un 56'ncı maddesine göre usulsüzlük ve yolsuzluğun önlenmesi, varlıkların kötüye kullanılması ve israfının önlenmesi ile düzenli ve güvenilir rapor edinilmesi iç kontrolün temel amaçlarıdır; 60'ıncı madde uyarınca da iç kontrol sisteminin kurulması, standartlarının uygulanması ve geliştirilmesi konularında çalışmalar yapmak malî hizmetler biriminin görevidir. En güçlü çeldirici olan E şıkkı iç kontrolü klasik teftiş faaliyetiyle karıştırmaktadır.",
+      "ilgili_kavramlar": [
+        "İç Kontrolün Amacı",
+        "Malî Hizmetler Birimi",
+        "İç Kontrol Standartları",
+        "5018 Madde 56"
+      ]
+    },
+    {
+      "id": "mev-5018-t11-s10",
+      "kazanim": "İç denetim raporları ve üst yönetici ile iç denetçi arasındaki görüş ayrılığı çözüm yolunu senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir üniversitede görev yapan iç denetçi ile üniversitenin üst yöneticisi olan rektör arasında, iç denetim raporunda yer alan bir sistem iyileştirme önerisinin uygulanması konusunda ciddi bir görüş ayrılığı ortaya çıkmıştır. 5018 sayılı Kanun'a göre bu anlaşmazlığın giderilmesine yardımcı olmakla görevli kurul aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yükseköğretim Denetleme Kurulu ve Üniversitelerarası Kurul ortak komisyonu",
+        "B": "Sayıştay Temyiz Kurulu ve Dış Denetim Değerlendirme Dairesi",
+        "C": "Devlet Muhasebesi Standartları Kurulu ve Strateji Geliştirme Başkanlığı",
+        "D": "Danıştay İdari İşler Kurulu ve Hazine Kontrolörleri Kurulu",
+        "E": "Hazine ve Maliye Bakanlığına bağlı İç Denetim Koordinasyon Kurulu"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'un 66 ve 67'nci maddelerine göre Hazine ve Maliye Bakanlığına bağlı olarak görev yapan İç Denetim Koordinasyon Kurulunun (İDKK) açık görevlerinden biri de iç denetçiler ile üst yöneticiler arasında görüş ayrılığı bulunması hâlinde anlaşmazlığın giderilmesine yardımcı olmaktır. En güçlü çeldirici olan A şıkkındaki Yükseköğretim Denetleme Kurulu ise üniversitelerin akademik ve idari denetiminde yetkili olup 5018 kapsamındaki iç denetim anlaşmazlıklarında görevli değildir.",
+      "ilgili_kavramlar": [
+        "İç Denetim Koordinasyon Kurulu",
+        "Görüş Ayrılığı",
+        "Üst Yönetici",
+        "5018 Madde 66-67"
+      ]
+    }
+  ]
+}

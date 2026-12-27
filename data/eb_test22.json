@@ -1,0 +1,265 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-yeterlilik",
+  "modul_adi": "Eğitim Yöneticilerinin Yeterlilik Alanları",
+  "test_no": 22,
+  "test_adi": "Yönetici Yeterlilikleri — Seri 4 (Stratejik Planlama, Paydaş Katılımı ve Liderlik)",
+  "sorular": [
+    {
+      "id": "eb-t22-s01",
+      "kazanim": "Stratejik liderliğin temel odak alanlarını tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Stratejik değişimi sağlamak için stratejik yönü belirleyen, tüm paydaşlar için değer üreten süreçler geliştiren ve sürdürülebilir bir örgüt kültürü oluşturmaya odaklanan liderlik türü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Otokratik liderlik",
+        "B": "Paternalist liderlik",
+        "C": "Stratejik liderlik",
+        "D": "Tam serbestlikçi liderlik",
+        "E": "Klasik bürokratik yönetim"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Stratejik liderlik; stratejik yönün belirlenmesi, temel yeteneklerin geliştirilmesi, paydaşlara değer üretilmesi, etik değerlerin örgüt kültürüne yerleştirilmesi ve stratejik faaliyetlerin kontrolünü merkeze alır. En güçlü çeldirici olan klasik bürokratik yönetim ise uzun vadeli stratejik değişimden ziyade mevcut kural ve prosedürlerin eksiksiz uygulanmasına odaklanır.",
+      "ilgili_kavramlar": ["Stratejik Liderlik", "Paydaş Değeri", "Örgüt Kültürü"]
+    },
+    {
+      "id": "eb-t22-s02",
+      "kazanim": "Okul geliştirme sürecinin beş aşamasını sırasıyla bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Uzun vadeli bir süreç olan okul geliştirmenin beş temel aşaması aşağıdakilerden hangisinde doğru sırayla verilmiştir?",
+      "siklar": {
+        "A": "Hazırlık – Tanılama – Stratejik planlama – Geliştirme – Değerlendirme",
+        "B": "Değerlendirme – Hazırlık – Stratejik planlama – Tanılama – Geliştirme",
+        "C": "Stratejik planlama – Hazırlık – Değerlendirme – Tanılama – Geliştirme",
+        "D": "Tanılama – Geliştirme – Hazırlık – Değerlendirme – Stratejik planlama",
+        "E": "Geliştirme – Tanılama – Hazırlık – Stratejik planlama – Değerlendirme"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Etkili okul geliştirme süreci sırasıyla hazırlık, tanılama, stratejik planlama, geliştirme ve değerlendirme aşamalarından oluşur. Bu döngüde tanılama yapılmadan stratejik planlamaya geçilmesi veya değerlendirmenin sürecin başına alınması aşama mantığına aykırıdır.",
+      "ilgili_kavramlar": ["Okul Geliştirme", "Stratejik Planlama", "Tanılama"]
+    },
+    {
+      "id": "eb-t22-s03",
+      "kazanim": "Okulun gevşek yapılı örgüt özelliğini kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Okulları toplumdaki diğer pek çok bürokratik örgütten ayıran, bireylerin eğitime bakış açılarının ve değerlerinin farklılık göstermesi ile birimlerin görece özerk çalışmasını ifade eden örgütsel özellik aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Tek tip üretim hattı yapısı",
+        "B": "Mutlak merkeziyetçi emir yapısı",
+        "C": "Kapalı sistem örgüt modeli",
+        "D": "Kısa vadeli proje geçiciliği",
+        "E": "Gevşek yapılı örgüt özelliği"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Okullar, birbirinden farklı değerlere ve eğitime bakış açılarına sahip bireylerden oluşan ve sınıfların görece özerk işlediği gevşek yapılı örgütlerdir. Bu nedenle okul geliştirme çalışmalarında eşgüdüm ve paylaşılan liderlik kritik bir öneme sahiptir; mutlak merkeziyetçi emir yapısı okulların bu doğasını yansıtmaz.",
+      "ilgili_kavramlar": ["Gevşek Yapılı Örgüt", "Okul Geliştirme", "Paylaşılan Liderlik"]
+    },
+    {
+      "id": "eb-t22-s04",
+      "kazanim": "Paternalist (babacan) liderliğin temel özelliğini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Daha çok kolektivist toplumlarda görülen, ast-üst arasındaki ilişkinin baba ve çocuk arasındaki yakın koruyucu ilişkiye benzetildiği liderlik yaklaşımı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İşlemsel (etkileşimci) liderlik",
+        "B": "Tam serbestlik tanıyan liderlik",
+        "C": "Dağıtılmış öğretimsel liderlik",
+        "D": "Paternalist (babacan) liderlik",
+        "E": "Yalnızca veriye dayalı liderlik"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Paternalist (babacan) liderlikte lider, çalışanlarla yakın sosyal ilişkiler kurar ve ast-üst ilişkisini koruyucu bir aile bağına benzer biçimde yürütür. En güçlü çeldirici olan işlemsel liderlik ise duygusal koruyuculuktan çok hedef belirleme, standart koyma ve performans-ödül değiş tokuşuna dayanır.",
+      "ilgili_kavramlar": ["Paternalist Liderlik", "Kolektivist Kültür", "Liderlik Tarzları"]
+    },
+    {
+      "id": "eb-t22-s05",
+      "kazanim": "Etkili eğitim liderinin yönetim ve kaynak stratejilerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Etkili bir okul yöneticisinin okulun misyon ve vizyonunu gerçekleştirmek için yürüttüğü yönetimsel süreçlere ilişkin;\n\nI. Okulun maddi kaynaklarını kullanırken açık, şeffaf ve hesap verebilir davranır.\nII. Sınıf ve okul gelişimini desteklemek amacıyla veri temelli bir yönetim anlayışını benimser.\nIII. Kaynakların stratejik kullanımında paydaş bilgilendirmesini yalnızca denetim dönemleriyle sınırlandırır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Etkili eğitim lideri maddi ve insani kaynakları stratejik olarak yönetir, şeffaf ve hesap verebilir davranır, ayrıca okul gelişiminde veri temelli yönetim anlayışı izler. Üçüncü öncül yanlıştır; çünkü şeffaflık ve hesap verebilirlik yalnızca denetim zamanlarına değil, yıl boyunca sürekli işleyen bir yönetim kültürüne dayanır.",
+      "ilgili_kavramlar": ["Şeffaflık", "Hesap Verebilirlik", "Veri Temelli Yönetim"]
+    },
+    {
+      "id": "eb-t22-s06",
+      "kazanim": "Okul geliştirme sürecindeki tanılama ve stratejik planlama ilkelerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul geliştirme çalışmalarında tanılama ve stratejik planlama aşamalarıyla ilgili;\n\nI. Tanılama aşamasında yalnızca okul içi görüşlere dayanmak yeterli olmayıp kapsamlı çalışmalardan yararlanılmalıdır.\nII. Stratejik planlama aşamasının öncelikli odağı, okul gelişimi için öğrenme-öğretme süreci olmalıdır.\nIII. Önceliklerin belirlendiği planlama sürecinde rekabetçi ve bireysel bir kültür yerine iş birlikçi bir kültür oluşturulmalıdır.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Tanılama sürecinde yalnızca okul içi fikirler yeterli görülmeyip geniş kapsamlı verilerden faydalanılmalı, stratejik planlama öğrenme-öğretme sürecini merkeze almalı ve planlama iş birlikçi bir kültürle yürütülmelidir. Dolayısıyla verilen üç ifade de etkili okul geliştirme ilkeleriyle tam uyum içindedir.",
+      "ilgili_kavramlar": ["Tanılama", "Stratejik Planlama", "İş Birlikçi Kültür"]
+    },
+    {
+      "id": "eb-t22-s07",
+      "kazanim": "İşlemsel (etkileşimci) liderlik davranışlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "İşlemsel (etkileşimci) liderlik tarzıyla ilgili olarak;\n\nI. Görev odaklı olup performans ve ödül arasındaki ilişkiyi açıkça tanımlar.\nII. Hedef belirleme, standart oluşturma ve ödül sistemi geliştirme davranışları öne çıkar.\nIII. Örgütün tüm varsayımlarını kökten değiştirerek çalışanları yüksek ideallere yöneltmek temel önceliğidir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "İşlemsel liderler hedef belirleme, standart oluşturma ve performans-ödül ilişkisi kurma gibi görev odaklı davranışlar sergiler. Üçüncü öncül işlemsel değil, örgütü ve çalışanları ortak bir vizyon etrafında kökten dönüştürmeye odaklanan dönüştürücü liderliğin temel özelliğidir.",
+      "ilgili_kavramlar": ["İşlemsel Liderlik", "Performans-Ödül", "Dönüştürücü Liderlik"]
+    },
+    {
+      "id": "eb-t22-s08",
+      "kazanim": "Okul yöneticisinin yeterlilik alanlarını (teknik, insancıl, kavramsal) karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitim yöneticisinin sahip olması gereken temel yeterlilik alanlarıyla ilgili;\n\nI. Teknik yeterlilik, belirli bir yöntemi, mevzuatı veya araç-gereci kullanma bilgi ve becerisini ifade eder.\nII. İnsancıl yeterlilik, çalışanlarla etkili iletişim kurma, onları anlama ve iş birliği geliştirme becerisidir.\nIII. Kavramsal yeterlilik, okulu yalnızca tek bir ders zümresinden ibaret görüp çevreyle bağlantısını yok saymaktır.\n\nyargılarından hangileri **yanlıştır**?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Teknik yeterlilik araç-yöntem bilgisini, insancıl yeterlilik ise kişilerarası etkili iletişim ve iş birliği becerisini kapsar. Üçüncü öncül yanlıştır; çünkü kavramsal yeterlilik tam tersine okulu bir bütün olarak görme ve çevresel faktörlerle ilişkisini stratejik düzeyde kavrayabilme becerisidir.",
+      "ilgili_kavramlar": ["Teknik Yeterlilik", "İnsancıl Yeterlilik", "Kavramsal Yeterlilik"]
+    },
+    {
+      "id": "eb-t22-s09",
+      "kazanim": "Liderlik ve yöneticilik arasındaki farkları analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Liderlik ve yöneticilik kavramları arasındaki temel farklılıklara ilişkin;\n\nI. Liderlik 'niçin' sorusuna yanıt arayarak strateji geliştirmeye ve yeniliğe odaklanır.\nII. Yönetici daha çok mevcut yapıda verimlilik, performans ve işlerin kurallara uygun yürütülmesine odaklanır.\nIII. Liderlikte ortak 'biz' bilinci oluşturmak yerine yalnızca bireysel yarış ve rekabet teşvik edilir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Liderlik vizyon, strateji ve niçin sorusuna odaklanırken yöneticilik performans, süreç kontrolü ve kuralların işleyişini sağlamaya yöneliktir. Üçüncü öncül yanlıştır; çünkü lider bireysel yarış yerine ekip içinde ortak 'biz' bilinci oluşturarak insanları amaç etrafında toplar.",
+      "ilgili_kavramlar": ["Liderlik", "Yöneticilik", "Biz Bilinci"]
+    },
+    {
+      "id": "eb-t22-s10",
+      "kazanim": "Paydaş katılımı ve mesleki öğrenme yaklaşımını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Etkili okullarda mesleki gelişim ve paydaş katılımıyla ilgili olarak;\n\nI. Öğretmenler ve diğer çalışanların mesleki öğrenme süreçleri sistematik ve bütüncül bir yaklaşımla planlanır.\nII. Okul geliştirme çalışmalarında öğrenciler, veliler ve okul toplumunun diğer üyelerini kapsayan politikalar izlenir.\nIII. Okul liderliği yalnızca müdürün tekelinde tutulmalı; öğretmenlerle kesinlikle paylaşılmamalıdır.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Etkili okullarda personelin mesleki gelişimi sistematik ve bütüncül yürütülür; öğrenci, veli ve çevreyi içeren kapsayıcı bir politika uygulanır. Üçüncü öncül yanlıştır; çünkü etkili okulların ayırt edici özelliklerinden biri okul liderliğinin paydaşlarla paylaşılmasıdır.",
+      "ilgili_kavramlar": ["Mesleki Öğrenme", "Paydaş Katılımı", "Paylaşılan Liderlik"]
+    },
+    {
+      "id": "eb-t22-s11",
+      "kazanim": "Okul-toplum ilişkilerini geliştirme stratejilerini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yeni atandığı bir ortaokulda okul-çevre ilişkilerini güçlendirmek isteyen okul müdürü, mahalledeki esnafla, sivil toplum temsilcileriyle, muhtarla ve veli gönüllüleriyle düzenli olarak yüz yüze gayriresmî temaslar kurarak okulun ihtiyaçlarını ve ortak proje imkânlarını konuşmaktadır. Müdürün bu yaklaşımı hangi yeterlilik alanı kapsamında değerlendirilir?",
+      "siklar": {
+        "A": "Yalnızca bürokratik evrak denetimi",
+        "B": "Finansal muhasebe ve bütçe hesabı",
+        "C": "Teknik bilişim donanım bakımı",
+        "D": "Okul-toplum ve paydaş ilişkileri",
+        "E": "Merkeziyetçi yazılı tebligat yönetimi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Okul çevresindeki bireyler, kuruluşlar ve işletmelerle sık ve samimi informal temaslar kurmak, okul-toplum ilişkilerinin ve paydaş güveninin geliştirilmesine en yüksek katkıyı sağlar. En güçlü çeldirici olan merkeziyetçi yazılı tebligat yönetimi ise karşılıklı güven ve iş birliği üreten canlı çevre iletişimini sağlamaz.",
+      "ilgili_kavramlar": ["Okul-Toplum İlişkileri", "Paydaş Katılımı", "İnformal Temas"]
+    },
+    {
+      "id": "eb-t22-s12",
+      "kazanim": "Sürekli okul geliştirme ve veri temelli sorgulamayı senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesi müdürü, okulda devam devamsızlık ve ders başarı oranlarının son iki yılda düştüğünü fark edince hemen bir çalışma grubu kurmuştur. Ekip önce yalnızca öğretmen görüşleriyle yetinmeyip öğrenci, veli anketleri ile devam-başarı istatistiklerini toplamış ve iyileştirme hedeflerini öğrenme-öğretme süreçleri üzerine kurgulamıştır. Müdürün bu uygulaması okul geliştirme sürecinin hangi özelliğini öne çıkarır?",
+      "siklar": {
+        "A": "Kararları yalnız sezgisel deneyimle alma",
+        "B": "Süreci kısa vadeli günlük tedbirle bitirme",
+        "C": "Veriye dayalı sorgulama ve tanılama yapma",
+        "D": "Sorunları yalnızca disiplin cezasıyla çözme",
+        "E": "Paydaş görüşlerini planlama dışında bırakma"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Okul geliştirme sürecinde etkili liderler paydaşları veriye dayalı sorgulama yapmaya yöneltir ve tanılama aşamasında okul içi fikirlerle yetinmeyerek çok yönlü verilerden yararlanır. En güçlü çeldirici olan kısa vadeli günlük tedbir yaklaşımı ise okul geliştirmenin uzun vadeli ve sistematik doğasıyla çelişir.",
+      "ilgili_kavramlar": ["Veriye Dayalı Sorgulama", "Tanılama", "Okul Geliştirme"]
+    },
+    {
+      "id": "eb-t22-s13",
+      "kazanim": "Eğitim yöneticisinin çatışma ve kaynak yönetiminde adalet ilkesini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulda laboratuvar ve etkileşimli tahta bütçesinin hangi sınıflara öncelikli tahsis edileceği konusunda branş öğretmenleri ile okul-aile birliği arasında görüş ayrılığı çıkmıştır. Okul müdürü, tüm tarafları dinleyerek ihtiyaç verilerini açık biçimde paylaşmış, ölçütlere dayalı şeffaf bir öncelik sırası oluşturmuş ve süreci hesap verebilir biçimde duyurmuştur. Müdürün bu davranışı hangi liderlik ilkesiyle en doğrudan örtüşür?",
+      "siklar": {
+        "A": "Kararları gizli ve tek taraflı alma",
+        "B": "Kaynakları en kıdemli gruba tahsis etme",
+        "C": "Çatışmayı görmezden gelip erteleme",
+        "D": "Bütçeyi yalnızca fiziksel dış cepheye ayırma",
+        "E": "Kaynak yönetiminde şeffaflık ve adalet"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Etkili eğitim lideri okulun maddi kaynaklarını kullanırken açık ve şeffaf davranır, hesap vermeye hazır olur ve paydaşlar arasında yaşanan çatışmalarda adil bir tutum sergiler. En güçlü çeldirici olan kaynakları kıdemli gruba tahsis etme yaklaşımı ise nesnel ihtiyaç ölçütlerini ve örgütsel adaleti zedeler.",
+      "ilgili_kavramlar": ["Şeffaflık", "Adil Tutum", "Stratejik Kaynak Yönetimi"]
+    },
+    {
+      "id": "eb-t22-s14",
+      "kazanim": "Stratejik liderlik ile okul vizyonunu ilişkilendirme senaryosu",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir bilim ve sanat merkezi müdürü, kurumun önümüzdeki beş yıllık yönünü belirlemek için öğretmen, öğrenci ve velilerle ortak değerler belirlemiş; etik ilkeleri kurum kültürüne yerleştirmiş ve belirlenen stratejik faaliyetlerin düzenli aralıklarla izlenmesini sağlayacak göstergeler oluşturmuştur. Bu yöneticinin sergilediği liderlik yaklaşımı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Stratejik liderlik yaklaşımı",
+        "B": "Otokratik ve baskıcı liderlik",
+        "C": "Sadece kriz anlık müdahalesi",
+        "D": "Tam serbestlik tanıyan liderlik",
+        "E": "Klasik denetleyici bürokratlık"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Stratejik yön belirleme, paydaşlar için değer oluşturma, etik değerleri örgüt kültürüne yerleştirme ve stratejik faaliyetleri izleme doğrudan stratejik liderliğin temel bileşenleridir. En güçlü çeldirici olan klasik denetleyici bürokratlık ise uzun vadeli vizyon ve kültürel dönüşümden ziyade mevcut kurallara uyumu denetlemeye odaklanır.",
+      "ilgili_kavramlar": ["Stratejik Liderlik", "Etik Değerler", "Stratejik İzleme"]
+    },
+    {
+      "id": "eb-t22-s15",
+      "kazanim": "Eğitim yöneticisinin insancıl ve kavramsal yeterlilik dengesini senaryoda analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe millî eğitim müdürlüğünün düzenlediği hizmet içi eğitimde görev alan okul müdürü, resmi izinleri ve program çizelgesini eksiksiz hazırlamasına rağmen katılımcı öğretmenlerle empatik iletişim kurmamış, sorulara sert yanıtlar vermiştir. Eğitim sonunda katılımcılar müdürün tutumunu olumsuz değerlendirmiştir. Bu durum müdürün öncelikle hangi yeterlilik alanında eksiklik yaşadığını gösterir?",
+      "siklar": {
+        "A": "Resmî yazışma ve evrak takibi",
+        "B": "İnsancıl ve kişilerarası yeterlilik",
+        "C": "Teknik mevzuat ve izin bilgisi",
+        "D": "Fiziksel salon düzeni ve donanım becerisi",
+        "E": "Bütçe ve harcama planlama bilgisi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "İzinleri ve çizelgeyi eksiksiz hazırlamak teknik ve idari yeterliliğe işaret etse de katılımcılarla empatik iletişim kuramamak ve sert üslup kullanmak doğrudan insancıl (kişilerarası) yeterlilik alanındaki eksikliği gösterir. En güçlü çeldirici olan teknik mevzuat bilgisi ise senaryoda zaten başarıyla yerine getirilmiş bir boyuttur.",
+      "ilgili_kavramlar": ["İnsancıl Yeterlilik", "Empati", "Yönetici Yeterlilikleri"]
+    }
+  ]
+}

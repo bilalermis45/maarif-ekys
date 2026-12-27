@@ -1,0 +1,333 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-anayasa",
+  "modul_adi": "T.C. Anayasası",
+  "test_no": 22,
+  "test_adi": "Yürütme — Seri 1 (Cumhurbaşkanı Görev/Yetkileri, CBK ve OHAL)",
+  "sorular": [
+    {
+      "id": "mev-yurutme-t1-s01",
+      "kazanim": "Cumhurbaşkanı seçilme yeterliliği şartlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre aşağıdakilerden hangisi Cumhurbaşkanı seçilebilmek için aranan temel yeterlilik şartları arasında **yer almaz**?",
+      "siklar": {
+        "A": "Kırk yaşını doldurmuş ve milletvekili seçilme yeterliliğine sahip olmak",
+        "B": "Yükseköğretim mezuniyetini tamamlamış ve Türk vatandaşı olmak",
+        "C": "Adaylık başvurusunda herhangi bir siyasi partiye üye bulunmamak",
+        "D": "Genel seçimlerde aranan kamu hizmetlerinden yasaklı olmama şartı",
+        "E": "Anayasa'da öngörülen aday gösterme usullerinden biriyle aday olmak"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "2017 Anayasa değişikliği ile Cumhurbaşkanının partisiz olması şartı kaldırılmış ve partili Cumhurbaşkanlığı düzenlenmiştir. Kırk yaşını doldurmuş olmak, yükseköğretim yapmış olmak ve Türk vatandaşı olup milletvekili seçilme yeterliliğine sahip bulunmak ise aranan temel şartlardandır.",
+      "ilgili_kavramlar": [
+        "Cumhurbaşkanı Seçilme Yeterliliği",
+        "2017 Değişikliği",
+        "Partili Cumhurbaşkanlığı"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t1-s02",
+      "kazanim": "Cumhurbaşkanının yüksek yargı ve denetim organlarına üye seçme yetkisini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre Cumhurbaşkanının yüksek yargı organları ile üst kurullara ilişkin atama ve seçme yetkileri hakkında aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Anayasa Mahkemesine 12 üye ve HSK'ye 4 üye seçer",
+        "B": "Anayasa Mahkemesine 3 üye ve HSK'ye 7 üye seçer",
+        "C": "Danıştay üyelerinin dörtte üçünü doğrudan atamaktadır",
+        "D": "Sayıştay başkan ve üyelerini tek başına seçmektedir",
+        "E": "Kamu Başdenetçisini dört yıllığına kendisi atamaktadır"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'ya göre Cumhurbaşkanı, Anayasa Mahkemesine 12 üye, Hâkimler ve Savcılar Kuruluna 4 üye ve Danıştay üyelerinin dörtte birini seçer. Anayasa Mahkemesine 3 üye, HSK'ye 7 üye, Sayıştay başkan ve üyeleri ile Kamu Başdenetçisini seçmek ise TBMM'nin yetkisi içindedir.",
+      "ilgili_kavramlar": [
+        "Cumhurbaşkanı Yetkileri",
+        "Anayasa Mahkemesi",
+        "HSK",
+        "Danıştay"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t1-s03",
+      "kazanim": "Cumhurbaşkanlığına aday gösterme yollarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre Cumhurbaşkanlığına aday gösterme yetkisine sahip olanlar arasında aşağıdakilerden hangisi **bulunmaz**?",
+      "siklar": {
+        "A": "TBMM'de grubu bulunan her bir siyasi parti grubu",
+        "B": "Son genel seçimde tek başına en az %5 oy alan parti",
+        "C": "En az yüz bin seçmenin imzasıyla desteklenen başvuru",
+        "D": "Son genel seçimde birlikte en az %5 oy alan partiler",
+        "E": "En az yirmi milletvekilinin yazılı teklifi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1982 Anayasası'nın 2017 değişikliğine (m. 101) göre Cumhurbaşkanlığına siyasi parti grupları, en son genel seçimlerde toplam geçerli oyların tek başına veya birlikte en az yüzde beşini alan siyasi partiler ile en az yüz bin seçmen aday gösterebilir. 2017 öncesinde yer alan en az yirmi milletvekilinin yazılı teklifiyle aday gösterme usulü ise yürürlükten kaldırılmıştır.",
+      "ilgili_kavramlar": [
+        "Aday Gösterme",
+        "100 Bin Seçmen",
+        "Siyasi Parti Grubu",
+        "Cumhurbaşkanlığı Seçimi"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t1-s04",
+      "kazanim": "Devlet Denetleme Kurulunun (DDK) denetim kapsamını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Cumhurbaşkanlığına bağlı olarak görev yapan Devlet Denetleme Kurulu (DDK), aşağıda belirtilen kurum ve kuruluşlardan hangisinde inceleme ve denetleme **yapamaz**?",
+      "siklar": {
+        "A": "Kamu kurumu niteliğindeki meslek kuruluşlarında",
+        "B": "Anayasa'da güvence altına alınmış yargı organlarında",
+        "C": "Her düzeydeki işçi ve işveren meslek teşekküllerinde",
+        "D": "Kamuya yararlı dernekler ile ilgili vakıflarda",
+        "E": "Türk Silahlı Kuvvetleri bünyesindeki tüm birimlerde"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1982 Anayasası'na göre Devlet Denetleme Kurulu, yargı organları dışında kalan tüm kamu kurum ve kuruluşlarını, kamu kurumu niteliğindeki meslek kuruluşlarını, işçi ve işveren teşekküllerini, kamuya yararlı dernek ve vakıfları ile Türk Silahlı Kuvvetlerini denetleyebilir. Yargı organları, yargı bağımsızlığı gereği DDK'nın denetim kapsamı dışındadır.",
+      "ilgili_kavramlar": [
+        "Devlet Denetleme Kurulu",
+        "Yargı Organları",
+        "İdari Denetim",
+        "Cumhurbaşkanlığı"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t1-s05",
+      "kazanim": "Olağan dönem ve OHAL Cumhurbaşkanlığı Kararnamelerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nda düzenlenen Cumhurbaşkanlığı Kararnameleri (CBK) ile ilgili olarak,\nI. Olağan dönemlerde çıkarılan CBK'lerle kişi hakları ile siyasi haklar ve ödevler düzenlenemez.\nII. CBK ile kanunlarda farklı hükümler bulunması durumunda kanun hükümleri uygulanır.\nIII. Olağanüstü hal dönemlerinde çıkarılan CBK'ler hakkında Anayasa Mahkemesinde iptal davası açılabilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Olağan dönem CBK'leri ile temel haklar, kişi hakları ve siyasi haklar düzenlenemez; ayrıca bir kanunla çelişen CBK karşısında kanun hükümleri uygulanır. III. öncül yanlıştır çünkü olağanüstü hal ve savaş hallerinde çıkarılan Cumhurbaşkanlığı kararnamelerinin yargısal denetimi (iptal davası) yapılamaz.",
+      "ilgili_kavramlar": [
+        "Cumhurbaşkanlığı Kararnamesi",
+        "OHAL CBK",
+        "Normlar Hiyerarşisi",
+        "Yargı Denetimi"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t1-s06",
+      "kazanim": "Millî Güvenlik Kurulunun (MGK) yapısını ve çalışma esaslarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Millî Güvenlik Kurulu (MGK) ile ilgili olarak,\nI. İki ayda bir toplanır ve aldığı kararlar tavsiye niteliği taşır.\nII. Cumhurbaşkanının katılamadığı toplantılara Genelkurmay Başkanı başkanlık eder.\nIII. MGK Genel Sekreteri kurul üyesi **değildir**; toplantılara katılır ancak oy kullanamaz.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "Yalnız II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "MGK iki ayda bir toplanır, kararları tavsiye niteliğindedir ve Genel Sekreter kurul üyesi olmadığı için oy kullanmadan toplantılara katılır. II. öncül yanlıştır çünkü Cumhurbaşkanının katılamadığı MGK toplantılarına Genelkurmay Başkanı değil Cumhurbaşkanı yardımcısı başkanlık eder.",
+      "ilgili_kavramlar": [
+        "Millî Güvenlik Kurulu",
+        "Cumhurbaşkanı Yardımcısı",
+        "MGK Genel Sekreteri"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t1-s07",
+      "kazanim": "Cumhurbaşkanının cezai sorumluluğu ve Yüce Divan sürecini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Cumhurbaşkanının cezai sorumluluğuna ilişkin olarak,\nI. TBMM üye tamsayısının salt çoğunluğu (301) önergesiyle soruşturma açılması istenebilir.\nII. Soruşturma açılmasına üye tamsayısının beşte üçünün (360) gizli oyuyla karar verilir.\nIII. Yüce Divan'a sevk kararı üye tamsayısının üçte ikisinin (400) gizli oyuyla alınır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "Yalnız II"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 105. maddesine göre Cumhurbaşkanı hakkında soruşturma önergesi 301 milletvekiliyle verilir, soruşturma açılması kararı 360 gizli oyla alınır ve 15 kişilik komisyon raporu sonrası Yüce Divan'a sevk kararı 400 gizli oyla verilir. Ayrıca hakkında soruşturma açılmasına karar verilen Cumhurbaşkanı seçim kararı alamaz.",
+      "ilgili_kavramlar": [
+        "Cezai Sorumluluk",
+        "Yüce Divan",
+        "Meclis Soruşturması",
+        "Gizli Oy"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t1-s08",
+      "kazanim": "Olağanüstü hal (OHAL) ilanı ve uzatılması kurallarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'na göre olağanüstü hal (OHAL) yönetimiyle ilgili olarak,\nI. Cumhurbaşkanı tarafından yurdun tamamında veya bir bölgesinde en fazla 6 ay süreyle ilan edilir.\nII. İlan kararı verildiği gün Resmî Gazete'de yayımlanır ve aynı gün TBMM'nin onayına sunulur.\nIII. TBMM, Cumhurbaşkanının istemi üzerine süreyi her defasında 4 ayı geçmemek üzere uzatabilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'nın 119. maddesine göre OHAL Cumhurbaşkanınca en çok altı ay süreyle ilan edilir, aynı gün Resmî Gazete'de yayımlanıp TBMM'ye sunulur ve Meclis tarafından her defasında dört ayı geçmemek üzere uzatılabilir. Savaş hallerinde ise dört aylık uzatma sınırı aranmaz; ayrıca sıkıyönetim 2017 değişikliğiyle Anayasa'dan çıkarılmıştır.",
+      "ilgili_kavramlar": [
+        "OHAL",
+        "6 Ay İlan",
+        "4 Ay Uzatma",
+        "TBMM Onayı"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t1-s09",
+      "kazanim": "Başkomutanlık, Genelkurmay Başkanlığı ve Millî Savunma Bakanlığı ilişkilerini bilme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Millî savunma teşkilatına ilişkin 1982 Anayasası ve yürürlükteki hükümlere göre,\nI. Silahlı kuvvetlerin yurt savunmasına hazırlanmasında TBMM'ye karşı Cumhurbaşkanı sorumludur.\nII. Genelkurmay Başkanı savaşta Başkomutanlık görevlerini Cumhurbaşkanı namına yerine getirir.\nIII. Genelkurmay Başkanlığı doğrudan TBMM Başkanlığına bağlı olarak görev yapmaktadır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Türk Silahlı Kuvvetlerinin yurt savunmasına hazırlanmasından TBMM'ye karşı Cumhurbaşkanı sorumludur ve Genelkurmay Başkanı savaşta Başkomutanlık görevini Cumhurbaşkanı namına yürütür. III. öncül yanlıştır çünkü Genelkurmay Başkanlığı TBMM Başkanlığına değil Millî Savunma Bakanlığına bağlıdır.",
+      "ilgili_kavramlar": [
+        "Başkomutanlık",
+        "Genelkurmay Başkanı",
+        "Millî Savunma Bakanlığı"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t1-s10",
+      "kazanim": "Cumhurbaşkanlığı seçimi turları ve tek aday kalması kuralını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Genel oyla yapılan Cumhurbaşkanlığı seçiminin usulüyle ilgili olarak,\nI. İlk turda geçerli oyların salt çoğunluğunu alan aday Cumhurbaşkanı seçilir.\nII. İlk turda salt çoğunluk sağlanamazsa iki hafta sonraki ilk pazar günü ikinci tur yapılır.\nIII. Oylamaya tek adayın kalması durumunda seçim referandum şeklinde gerçekleştirilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'ya göre Cumhurbaşkanlığı seçiminde ilk turda geçerli oyların salt çoğunluğunu alan kazanır; sağlanamazsa iki hafta sonraki ilk pazar ikinci tur yapılır. Tek adayın kalması halinde ise oylama referandum şeklinde gerçekleştirilir ve geçerli oyların salt çoğunluğunu alması gerekir.",
+      "ilgili_kavramlar": [
+        "İki Turlu Seçim",
+        "Referandum",
+        "Salt Çoğunluk",
+        "Cumhurbaşkanlığı Seçimi"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t1-s11",
+      "kazanim": "Cumhurbaşkanlığı makamının boşalması halinde uygulanacak seçim ve vekâlet takvimini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Genel seçimlerin yapılmasına 18 ay gibi bir sürenin kaldığı bir dönemde Cumhurbaşkanlığı makamı beklenmedik bir şekilde boşalmıştır. 1982 T.C. Anayasası'na göre bu durumda uygulanacak seçim takvimi ve vekâlet süreci aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "TBMM Başkanı vekâlet eder ve seçim 60 gün sonra TBMM ile birlikte yapılır",
+        "B": "En yaşlı bakan vekâlet eder ve seçim 90 gün içinde yenilenerek yapılır",
+        "C": "Cumhurbaşkanı yardımcısı vekâlet eder ve 18 ay sonraki genel seçimi bekler",
+        "D": "Genelkurmay Başkanı vekâlet eder ve OHAL ilan edilip seçim ertelenir",
+        "E": "Cumhurbaşkanı yardımcısı vekâlet eder ve seçim 45 gün içinde yapılır"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Cumhurbaşkanlığı makamının boşalması halinde yenisi seçilene kadar Cumhurbaşkanı yardımcısı vekâlet eder. Genel seçime bir yıldan fazla süre kalmışsa (örnekte 18 ay) Cumhurbaşkanı seçimi makamın boşaldığı günden itibaren kırk beş gün içinde tek başına gerçekleştirilir.",
+      "ilgili_kavramlar": [
+        "Cumhurbaşkanlığına Vekâlet",
+        "45 Gün Seçim",
+        "Cumhurbaşkanı Yardımcısı"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t1-s12",
+      "kazanim": "Cumhurbaşkanlığı Kararnamesi ile kanun çatışmasını senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir bakanlığın taşra teşkilatındaki öğretmen görevlendirme süresine ilişkin olarak yürürlükteki bir Cumhurbaşkanlığı Kararnamesi 6 aylık süre öngörürken, TBMM'nin daha sonra aynı konuda çıkardığı yeni bir kanun 3 aylık süre belirlemiştir. Bir il millî eğitim müdürünün bu durumda uygulaması gereken kural aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yürürlükten kalkana dek 6 aylık kararname süresini uygulamak",
+        "B": "İki sürenin ortalamasını alarak 4,5 aylık geçiş süresi belirlemek",
+        "C": "TBMM aynı konuda kanun çıkardığı için 3 aylık kanun hükmünü uygulamak",
+        "D": "Konuyu Anayasa Mahkemesine taşıyarak yürütmeyi durdurma istemek",
+        "E": "Cumhurbaşkanlığından yeniden yazılı talimat gelene dek işlemi durdurmak"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1982 T.C. Anayasası'nın 104. maddesine göre TBMM'nin aynı konuda kanun çıkarması durumunda Cumhurbaşkanlığı Kararnamesi hükümsüz hale gelir; ayrıca iki norm arasında farklı hükümler bulunduğunda kanun hükümleri uygulanır. Dolayısıyla müdür 3 aylık kanun hükmünü uygulamakla yükümlüdür.",
+      "ilgili_kavramlar": [
+        "Normlar Hiyerarşisi",
+        "CBK ve Kanun Çatışması",
+        "Hükümsüzlük"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t1-s13",
+      "kazanim": "Cumhurbaşkanının geçici yokluğunda vekâlet yetkisinin kapsamını uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Cumhurbaşkanı yurt dışı resmî temasları nedeniyle bir haftalığına görevinden geçici olarak ayrılmıştır. Bu süre zarfında acilen onaylanması gereken bir milletlerarası antlaşma ile üst kademe atama işlemleri gündeme gelmiştir. 1982 Anayasası'na göre bu yetkilerin kullanılmasıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "TBMM Başkanı geçici olarak Cumhurbaşkanının yetkilerini kullanır",
+        "B": "Hiçbir bakan veya yardımcı imza atamaz; işlemler dönüşe bırakılır",
+        "C": "Dışişleri Bakanı antlaşmayı Cumhurbaşkanı adına onaylayıp yayımlar",
+        "D": "Cumhurbaşkanı yardımcısı vekâlet ederek bu yetkileri kullanabilir",
+        "E": "Danıştay Genel Kurulu acil durumlarda atama onayı vermeye yetkilidir"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'nın 106. maddesine göre Cumhurbaşkanının hastalık ve yurt dışına çıkma gibi sebeplerle geçici olarak görevinden ayrılması hallerinde Cumhurbaşkanı yardımcısı Cumhurbaşkanına vekâlet eder ve Cumhurbaşkanına ait yetkileri kullanır. 2017 değişikliği öncesindeki TBMM Başkanının vekâlet etme usulü yürürlükten kaldırılmıştır.",
+      "ilgili_kavramlar": [
+        "Geçici Vekâlet",
+        "Cumhurbaşkanı Yardımcısı",
+        "Yurt Dışına Çıkma"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t1-s14",
+      "kazanim": "TBMM'nin OHAL kararnameleri ve süresi üzerindeki yetkisini değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Ülkenin doğu bölgelerindeki büyük bir deprem nedeniyle Cumhurbaşkanı dört ilde 6 ay süreyle OHAL ilan etmiştir. Dört ayın sonunda kamu düzeni büyük ölçüde sağlandığından, OHAL süresinin kısaltılması veya tamamen kaldırılması gündeme gelmiştir. Anayasa'ya göre bu konuda yetkili merci aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yalnızca deprem bölgesindeki valilerin oluşturduğu ortak koordinasyon kurulu",
+        "B": "Türkiye Büyük Millet Meclisi gerekli görürse süreyi kısaltıp kaldırabilir",
+        "C": "Millî Güvenlik Kurulu bağlayıcı kararıyla OHAL'i doğrudan sona erdirir",
+        "D": "Anayasa Mahkemesi iptal kararıyla OHAL ilanını derhâl ortadan kaldırır",
+        "E": "İçişleri Bakanlığı genelgesiyle illerdeki OHAL süresi bir ay kısaltılır"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'ya göre OHAL ilanı aynı gün TBMM'nin onayına sunulur; TBMM gerekli gördüğü takdirde olağanüstü halin süresini kısaltabilir, uzatabilir veya olağanüstü hali kaldırabilir. Millî Güvenlik Kurulunun kararları ise tavsiye niteliğinde olup bağlayıcı bir kaldırma yetkisi yoktur.",
+      "ilgili_kavramlar": [
+        "OHAL Kaldırma",
+        "TBMM Yetkisi",
+        "Süre Kısaltma"
+      ]
+    },
+    {
+      "id": "mev-yurutme-t1-s15",
+      "kazanim": "Cumhurbaşkanının bireysel af (özel af) yetkisinin kapsamını uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Anayasa'nın 104. maddesi uyarınca Cumhurbaşkanının, Adli Tıp Kurumu raporuyla sabit olan sürekli hastalık nedeniyle cezaevinde bulunan belirli bir hükümlünün cezasını hafifletmesi veya kaldırması işlemi aşağıdakilerden hangisiyle uyumludur?",
+      "siklar": {
+        "A": "Sürekli hastalık, sakatlık ve kocama sebebiyle belirli kişilerin cezalarıdır",
+        "B": "Ülkedeki tüm cezaevlerini kapsayan genel af niteliğindeki bir düzenlemedir",
+        "C": "Yargı organlarının kesinleşmiş kararlarını bütünüyle bozan temyiz işlemidir",
+        "D": "TBMM'nin 360 oyla kabul ettiği orman suçlarını kapsayan özel bir af kararıdır",
+        "E": "Anayasa Mahkemesine başvurmadan yürütülen bir bireysel başvuru incelemesidir"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Cumhurbaşkanı, Anayasa'nın 104. maddesi gereği sürekli hastalık, sakatlık ve kocama sebebiyle belirli kişilerin cezalarını hafifletebilir veya kaldırabilir. Bu yetki yalnızca bireysel ve belirtilen tıbbi/insani sebeplere özgüdür; genel af ilan etme yetkisi ise münhasıran TBMM'ye (3/5 çoğunlukla) aittir.",
+      "ilgili_kavramlar": [
+        "Bireysel Af",
+        "Sürekli Hastalık",
+        "Sakatlık ve Kocama",
+        "Cumhurbaşkanı Yetkisi"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-anayasa",
+  "modul_adi": "1982 T.C. Anayasası ve Temel Yurttaşlık",
+  "test_no": 15,
+  "test_adi": "1982 Anayasası Temel Hak ve Ödevler, Yasama-Yürütme-Yargı Karma Tekrar & İdare Hukuku İlkeleri",
+  "sorular": [
+    {
+      "id": "mev-ana-t15-s01",
+      "kazanim": "1982 Anayasası'na göre temel hak ve hürriyetlerin olağan dönemde sınırlandırılma rejiminin temel şartlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'nın 13. maddesine göre temel hak ve hürriyetler, özlerine dokunulmaksızın yalnızca Anayasa'nın ilgili maddelerinde belirtilen sebeplere bağlı olarak ve aşağıdakilerden hangisiyle sınırlanabilir?",
+      "siklar": {
+        "A": "Cumhurbaşkanlığı kararnamesi ve yönetmeliklerle",
+        "B": "Ancak kanunla",
+        "C": "İçişleri Bakanlığının genelge ve talimatlarıyla",
+        "D": "TBMM İçtüzüğü hükümleri çerçevesinde",
+        "E": "Yüksek yargı organlarının içtihat kararlarıyla"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1982 Anayasası'nın 13. maddesine göre temel hak ve hürriyetler, özlerine dokunulmaksızın yalnızca Anayasa'nın ilgili maddelerinde belirtilen sebeplere bağlı olarak ve ancak kanunla sınırlanabilir. Olağan dönemlerde Cumhurbaşkanlığı kararnamesi, yönetmelik veya genelge ile temel hak sınırlaması yapılamaz; bu durum kanunilik ilkesinin zorunlu sonucudur.",
+      "ilgili_kavramlar": [
+        "Temel Hakların Sınırlandırılması",
+        "Kanunilik İlkesi",
+        "Öze Dokunma Yasağı",
+        "Madde 13"
+      ]
+    },
+    {
+      "id": "mev-ana-t15-s02",
+      "kazanim": "1982 Anayasası'nda idarenin kuruluş ve görevlerine ilişkin anayasal ilkeleri bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'nın 123. maddesine göre idarenin kuruluş ve görevleri hangi iki esas üzerine kuruludur?",
+      "siklar": {
+        "A": "Kuvvetler ayrılığı ve yargı bağımsızlığı esasları",
+        "B": "Hukuk devleti ve sosyal devlet ilkeleri esasları",
+        "C": "Yerel özerklik ve mali bağımsızlık esasları",
+        "D": "Merkezden yönetim ve yerinden yönetim esasları",
+        "E": "Yetki genişliği ve idari vesayet denetimi esasları"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1982 Anayasası'nın 123. maddesine göre idare, kuruluş ve görevleriyle bir bütündür ve kanunla düzenlenir; idarenin kuruluş ve görevleri merkezden yönetim ve yerinden yönetim esaslarına dayanır. Yetki genişliği merkezden yönetimin taşra örgütündeki bir aracı, idari vesayet ise merkez ile yerinden yönetim arasındaki bütünlük denetimidir; temel kuruluş esasları değildir.",
+      "ilgili_kavramlar": [
+        "İdarenin Bütünlüğü",
+        "Merkezden Yönetim",
+        "Yerinden Yönetim",
+        "Madde 123"
+      ]
+    },
+    {
+      "id": "mev-ana-t15-s03",
+      "kazanim": "1982 Anayasası'na göre yetki genişliği ilkesinin uygulandığı idari birimi bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'nın 126. maddesine göre Türkiye, merkezi idare kuruluşu bakımından coğrafya durumuna, ekonomik şartlara ve kamu hizmetlerinin gereklerine göre illere ayrılır; illerin idaresi hangi esasa dayanır?",
+      "siklar": {
+        "A": "Yetki genişliği esasına",
+        "B": "İdari vesayet ve yerel özerklik esasına",
+        "C": "Hizmet yerinden yönetimi ve özerklik esasına",
+        "D": "Belediye meclislerinin genel karar esasına",
+        "E": "Bölgesel federatif yönetim ilkeleri esasına"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1982 Anayasası'nın 126. maddesi uyarınca illerin idaresi yetki genişliği esasına dayanır. Yetki genişliği, merkezi idarenin ildeki temsilcisi olan valinin merkeze danışmadan merkez adına karar alıp uygulayabilmesini ifade eder. İdari vesayet ise merkezi idarenin mahalli idareler üzerindeki denetim yetkisi olup il idaresinin kuruluş esası değildir.",
+      "ilgili_kavramlar": [
+        "Yetki Genişliği",
+        "İl İdaresi",
+        "Merkezi İdare",
+        "Madde 126"
+      ]
+    },
+    {
+      "id": "mev-ana-t15-s04",
+      "kazanim": "1982 Anayasası'nın 15. maddesindeki sert çekirdek hakları (olağanüstü hallerde dahi dokunulamayacak hakları) analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 15. maddesine göre savaş, seferberlik veya olağanüstü hâllerde dahi aşağıda verilen hak ve ilkelerden hangilerine dokunulamaz?\n\nI. Kimsenin din, vicdan, düşünce ve kanaatlerini açıklamaya zorlanamaması\nII. Suç ve cezaların geçmişe yürütülememesi\nIII. Suçluluğu mahkeme kararı ile saptanıncaya kadar kimsenin suçlu sayılamaması",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1982 Anayasası'nın 15. maddesinde savaş, seferberlik veya olağanüstü hâllerde dahi dokunulamayacak çekirdek haklar sayılmıştır. Buna göre kişinin yaşama hakkına, maddi ve manevi varlığının bütünlüğüne dokunulamaz; kimse din, vicdan, düşünce ve kanaatlerini açıklamaya zorlanamaz; suç ve cezalar geçmişe yürütülemez ve masumiyet karinesi ihlal edilemez. Dolayısıyla üç öncül de çekirdek haklar kapsamındadır.",
+      "ilgili_kavramlar": [
+        "Çekirdek Haklar",
+        "Masumiyet Karinesi",
+        "Olağanüstü Hâl",
+        "Madde 15"
+      ]
+    },
+    {
+      "id": "mev-ana-t15-s05",
+      "kazanim": "1982 Anayasası'na göre yasama ve yürütme organlarının görev ve yetki sınırlarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'na göre Cumhurbaşkanlığı kararnamesi ile ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Cumhurbaşkanı yürütme yetkisine ilişkin konularda Cumhurbaşkanlığı kararnamesi çıkarabilir.",
+        "B": "Kanunda açıkça düzenlenen konularda Cumhurbaşkanlığı kararnamesi çıkarılamaz.",
+        "C": "Cumhurbaşkanlığı kararnamesi ile kanunlarda farklı hükümler bulunması hâlinde kanun hükümleri uygulanır.",
+        "D": "TBMM'nin aynı konuda kanun çıkarması durumunda Cumhurbaşkanlığı kararnamesi hükümsüz hâle gelir.",
+        "E": "Kişi hakları ve siyasi haklar olağan dönem Cumhurbaşkanlığı kararnamesiyle düzenlenebilir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1982 Anayasası'nın 104. maddesinin 17. fıkrasına göre Anayasa'nın ikinci kısmının birinci ve ikinci bölümlerinde yer alan temel haklar, kişi hakları ve ödevleriyle dördüncü bölümde yer alan siyasi haklar ve ödevler olağan dönem Cumhurbaşkanlığı kararnamesiyle düzenlenemez; yalnızca üçüncü bölümdeki sosyal ve ekonomik haklar düzenlenebilir. Diğer dört seçenek 104. maddenin açık hükümleridir.",
+      "ilgili_kavramlar": [
+        "Cumhurbaşkanlığı Kararnamesi",
+        "Yasak Alan",
+        "Kanunun Üstünlüğü",
+        "Madde 104"
+      ]
+    },
+    {
+      "id": "mev-ana-t15-s06",
+      "kazanim": "TBMM'nin görev ve yetkileri ile milletvekilliğinin düşmesi hallerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 84. maddesine göre aşağıdaki durumların hangilerinde milletvekilliğinin düşmesi için Türkiye Büyük Millet Meclisi Genel Kurulunun oylama yaparak karar vermesi gerekir?\n\nI. İstifa eden milletvekilinin istifasının geçerli olduğunun tespitinden sonra\nII. Meclis çalışmalarına özürsüz veya izinsiz olarak bir ay içerisinde toplam beş birleşim günü katılmama\nIII. Kesin hüküm giyme veya kısıtlanma hâlinin Genel Kurula bildirilmesi",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1982 Anayasası'nın 84. maddesine göre istifa hâlinde milletvekilliğinin düşmesi, istifanın geçerli olduğu TBMM Başkanlık Divanınca tespit edildikten sonra TBMM Genel Kurulunca kararlaştırılır (I). Devamsızlık hâlinde ise üye tamsayısının salt çoğunluğuyla Genel Kurul kararı gerekir (II). Kesin hüküm giyme veya kısıtlanma hâlinde ise (III) oylama yapılmaz; kesin mahkeme kararının Genel Kurula bildirilmesiyle milletvekilliği kendiliğinden düşer.",
+      "ilgili_kavramlar": [
+        "Milletvekilliğinin Düşmesi",
+        "TBMM Genel Kurulu",
+        "Devamsızlık",
+        "Madde 84"
+      ]
+    },
+    {
+      "id": "mev-ana-t15-s07",
+      "kazanim": "İdare hukukunun temel ilkelerinden hiyerarşi ve idari vesayet ayrımını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası ve idare hukuku ilkelerine göre hiyerarşi yetkisi ile idari vesayet yetkisi arasındaki farklara ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Hiyerarşi yetkisi aynı kamu tüzel kişiliği içinde, idari vesayet ise merkezi idare ile yerinden yönetim kuruluşları arasında uygulanır.\nII. İdari vesayet istisnai bir yetki olup yalnızca kanunla açıkça öngörülen hâllerde kullanılabilir.\nIII. Hiyerarşi yetkisi kapsamında üst makam, kural olarak astın yerine geçerek doğrudan işlem tesis edemez.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "İdare hukukunda hiyerarşi aynı tüzel kişilik içinde (örneğin Millî Eğitim Bakanlığı içinde bakan ile okul müdürü arasında) kendiliğinden var olan genel bir yetkidir; ancak hiyerarşik üst, astın yerine geçip doğrudan onun görev alanındaki işlemi tesis edemez (ikame yasağı). İdari vesayet ise Anayasa m.127 uyarınca merkezi idarenin mahalli idareler üzerindeki kanunla sınırlı, istisnai denetim yetkisidir. Üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "Hiyerarşi Yetkisi",
+        "İdari Vesayet",
+        "İkame Yasağı",
+        "Madde 127"
+      ]
+    },
+    {
+      "id": "mev-ana-t15-s08",
+      "kazanim": "1982 Anayasası'nın 125. maddesi kapsamında yargı denetimi ve yerindelik denetimi yasağını bir vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğünün okul müdürü görevlendirmesine ilişkin idari işlemi aleyhine idare mahkemesinde iptal davası açılmıştır. Mahkeme, işlemin hukuka uygunluğunu denetlemekle kalmayıp idarenin takdir yetkisini kaldıracak biçimde başka bir adayın okul müdürü olarak atanmasına doğrudan karar vermiştir.\n\n1982 T.C. Anayasası'nın 125. maddesine göre idare mahkemesinin bu kararı aşağıdaki anayasal ilkelerden hangisine açıkça aykırıdır?",
+      "siklar": {
+        "A": "İdarenin kendi eylem ve işlemlerinden doğan zararları ödeme yükümlülüğüne",
+        "B": "Yargı yetkisinin yerindelik denetimi yapamaması ve idari işlem niteliğinde karar verememesine",
+        "C": "İdari işlemlere karşı açılacak iptal davalarında sürenin yazılı bildirim tarihinden itibaren başlamasına",
+        "D": "Olağanüstü hâllerde yürütmenin durdurulması kararının kanunla sınırlandırılabilmesine",
+        "E": "Yüksek Askerî Şûranın terfi işlemlerinin yargı denetimi dışında bırakılması kuralına"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1982 Anayasası'nın 125. maddesinin 4. fıkrasına göre yargı yetkisi, idari eylem ve işlemlerin hukuka uygunluğunun denetimi ile sınırlı olup hiçbir surette yerindelik denetimi şeklinde kullanılamaz; yürütme görevinin kanunlarda gösterilen şekil ve esaslara uygun olarak yerine getirilmesini kısıtlayacak, idari eylem ve işlem niteliğinde veya takdir yetkisini kaldıracak biçimde yargı kararı verilemez. Mahkemenin doğrudan başka bir adayı ataması bu yasağı ihlal eder.",
+      "ilgili_kavramlar": [
+        "Yargı Yolu",
+        "Yerindelik Denetimi Yasağı",
+        "Takdir Yetkisi",
+        "Madde 125"
+      ]
+    },
+    {
+      "id": "mev-ana-t15-s09",
+      "kazanim": "1982 Anayasası'nın 129. maddesi kapsamında memurlara savunma hakkı ve disiplin cezalarının yargı denetimine tabi olmasını vaka üzerinden yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda görev yapan öğretmene, okul yönetimi tarafından yazılı savunması alınmaksızın uyarma disiplin cezası verilmiş ve tebliğ yazısında uyarma cezasının yargı denetimine kapalı olduğu belirtilmiştir.\n\n1982 T.C. Anayasası'nın 129. maddesi çerçevesinde bu işlemle ilgili aşağıdaki değerlendirmelerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Uyarma cezası en hafif disiplin cezası olduğundan savunma alınmadan verilmesi hukuka uygundur.",
+        "B": "Savunma alınmaması usul hatasıdır ancak uyarma ve kınama cezaları yargı denetimi dışındadır.",
+        "C": "Öğretmen yalnızca üst disiplin amirine itiraz edebilir, idari yargıya kesinlikle başvuramaz.",
+        "D": "Savunma hakkı yalnızca aylıktan kesme ve üzeri ağır disiplin cezaları için öngörülen bir anayasal zorunluluktur.",
+        "E": "Savunma alınmadan disiplin cezası verilemez ve uyarma dâhil tüm disiplin kararları yargı denetimine tabidir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1982 Anayasası'nın 129. maddesinin 2. fıkrasına göre memurlar ve diğer kamu görevlileri hakkında savunma hakkı tanınmadıkça disiplin cezası verilemez. Ayrıca 2010 Anayasa değişikliği ile 129. maddenin 3. fıkrası yeniden düzenlenerek 'Disiplin kararları yargı denetimi dışında bırakılamaz' hükmü getirilmiştir. Dolayısıyla uyarma ve kınama cezaları da dâhil olmak üzere savunma alınması zorunlu ve yargı yolu açıktır.",
+      "ilgili_kavramlar": [
+        "Savunma Hakkı",
+        "Disiplin Cezaları",
+        "Yargı Denetimi",
+        "Madde 129"
+      ]
+    },
+    {
+      "id": "mev-ana-t15-s10",
+      "kazanim": "1982 Anayasası'nın 137. maddesindeki kanunsuz emir kurallarını bir okul yöneticisi senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, kendisine üst amir tarafından sözlü olarak verilen bir emrin yürürlükteki yönetmeliğe aykırı olduğunu tespit ederek bunu amirine bildirmiştir. Üst amir emrinde ısrar etmiş ve emri yazılı olarak yenilemiştir; ancak emrin konusu Türk Ceza Kanunu'na göre açıkça suç teşkil etmektedir.\n\n1982 T.C. Anayasası'nın 137. maddesine göre okul müdürünün izlemesi gereken hukuki yol aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Emir yazılı olarak yenilendiği için derhâl yerine getirmeli, doğacak sorumluluğu amirine bırakmalıdır.",
+        "B": "Emri yerine getirdikten sonra yedi gün içinde yazılı olarak il millî eğitim müdürlüğüne itiraz etmelidir.",
+        "C": "Konusu suç teşkil eden emri yazılı olarak yinelense dahi kesinlikle yerine getirmemelidir.",
+        "D": "Emrin uygulanmasını erteleyip idare mahkemesinden yürütmenin durdurulması kararı talep etmelidir.",
+        "E": "Okul aile birliği ve öğretmenler kurulundan görüş alarak çoğunluk kararına göre hareket etmelidir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1982 Anayasası'nın 137. maddesine göre konusu yalnızca yönetmelik, Cumhurbaşkanlığı kararnamesi, kanun veya Anayasa hükümlerine aykırı olan emir yazılı olarak yenilenirse yerine getirilir ve sorumluluk emri verene ait olur. Ancak konusu suç teşkil eden emir hiçbir suretle yerine getirilmez; yazılı olarak yinelense dahi yerine getiren kimse sorumluluktan kurtulamaz. Bu nedenle A seçeneği yalnızca suç teşkil etmeyen aykırılıklar için geçerlidir.",
+      "ilgili_kavramlar": [
+        "Kanunsuz Emir",
+        "Suç Teşkil Eden Emir",
+        "Yazılı Yenileme",
+        "Madde 137"
+      ]
+    }
+  ]
+}

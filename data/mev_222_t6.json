@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-222",
+  "modul_adi": "222 Sayılı İlköğretim ve Eğitim Kanunu",
+  "test_no": 6,
+  "test_adi": "222 İlköğretim Kurumlarının Açılması, Kapanması, Öğretime Ara Verme ve Ders Yılı/Tatil Hükümleri (m.15–45)",
+  "sorular": [
+    {
+      "id": "mev-222-t6-s01",
+      "kazanim": "222 sayılı Kanun'da bir öğretim yılının başlangıç ve bitiş süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre bir öğretim yılı aşağıdakilerin hangisinde doğru tanımlanmıştır?",
+      "siklar": {
+        "A": "Derslerin başlamasından bir hafta önceki tarihten, son sınıf sınavlarının bittiği güne kadarki süredir.",
+        "B": "Eylül ayının birinci iş gününden, haziran ayının son cuma gününe kadar devam eden takvim süresidir.",
+        "C": "Öğretmenlerin yaz tatilinden döndüğü tarihten, yeni öğretim yılının ders zili çalıncaya kadarki süredir.",
+        "D": "Derslerin fiilen başladığı günden, karnelerin öğrencilere dağıtıldığı güne kadar süren çalışma dönemidir.",
+        "E": "İlköğretim Haftasının başladığı pazartesi gününden, bütünleme sınavlarının tamamlandığı güne kadarki süredir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 45'inci maddesine göre bir öğretim yılı, derslerin başlamasından bir hafta önceki tarihten son sınıf sınavlarının bittiği güne kadarki süredir. En güçlü çeldirici olan D şıkkı öğretim yılını yalnızca derslerin fiilen başladığı gün ile karne dağıtım günü arasına sıkıştırdığı için yanlıştır; çünkü derslerin başlamasından önceki bir haftalık hazırlık dönemi de öğretim yılına dâhildir.",
+      "ilgili_kavramlar": [
+        "Öğretim Yılı",
+        "Bir Hafta Önce",
+        "Son Sınıf Sınavları",
+        "Madde 45"
+      ]
+    },
+    {
+      "id": "mev-222-t6-s02",
+      "kazanim": "İlköğretim kurumlarının açılma, kapanma ve öğretime ara verme zamanlarının düzenlenme usulünü bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre ilköğretim kurumlarının açılma, kapanma ve öğretime ara verme zamanları aşağıdakilerden hangisi ile düzenlenir?",
+      "siklar": {
+        "A": "İl genel meclislerinin her yıl ağustos ayında alacağı bağlayıcı il kararları ile",
+        "B": "Valiliklerin il millî eğitim müdürlüğü önerisiyle yayımlayacağı genel emirler ile",
+        "C": "Bölge ilköğretim müfettişleri kurulunun hazırlayacağı yıllık çalışma takvimi ile",
+        "D": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığının onaylayacağı genelge ile",
+        "E": "Millî Eğitim Bakanlığınca çıkarılacak yönetmelikle düzenlenir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 43'üncü maddesine göre ilköğretim kurumlarının açılma, kapanma ve öğretime ara verme zamanları Millî Eğitim Bakanlığınca çıkarılacak yönetmelikle düzenlenir. En güçlü çeldirici olan B şıkkındaki valilik genel emirleri yalnızca olağanüstü hava şartları gibi yerel durumlarda geçici tatil kararlarıyla karıştırılsa da, açılma-kapanma ve ara verme zamanlarının genel düzenlemesi doğrudan MEB yönetmeliğine bırakılmıştır.",
+      "ilgili_kavramlar": [
+        "Açılma ve Kapanma",
+        "Öğretime Ara Verme",
+        "MEB Yönetmeliği",
+        "Madde 43"
+      ]
+    },
+    {
+      "id": "mev-222-t6-s03",
+      "kazanim": "222 sayılı Kanun'da öğretmenlerin yaz tatili izni süresini ve niteliğini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 43'üncü maddesine göre ilköğretim kurumlarında görev yapan öğretmenlerin yaz tatili izniyle ilgili temel kural aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğretmenler yaz tatilinde en fazla kırk beş gün süreyle ve iki parça hâlinde izin kullanabilirler.",
+        "B": "Öğretmenler yaz tatilinde yalnızca bir ay izinlidirler; kalan sürede okulda nöbet tutarlar.",
+        "C": "Öğretmenler yaz tatilinde aralıksız iki ay izinlidirler.",
+        "D": "Öğretmenlerin izin süresi kıdem yıllarına göre yirmi veya otuz iş günü olarak belirlenir.",
+        "E": "Öğretmenler yaz tatilinde okul müdürünün takdirine bağlı olarak en çok altmış iş günü izinlidirler."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 43'üncü maddesine göre ilköğretim kurumlarında öğretmenler yaz tatilinde aralıksız iki ay izinlidirler. Bununla birlikte bu iki aylık izin süresi dışında kalan tatil zamanlarında öğretmenler yönetmelikle belirlenecek meslekle ilgili çalışmalara katılmakla yükümlüdürler. En güçlü çeldirici olan D şıkkı, 657 sayılı Kanun'daki genel memur yıllık izin sürelerini öğretmenlerin 222 sayılı Kanun'da düzenlenen özel yaz tatili izniyle karıştırmaktadır.",
+      "ilgili_kavramlar": [
+        "Aralıksız İki Ay İzin",
+        "Yaz Tatili",
+        "Öğretmen İzinleri",
+        "Madde 43"
+      ]
+    },
+    {
+      "id": "mev-222-t6-s04",
+      "kazanim": "Okul müdürleri, müdür yardımcıları ve tek öğretmenli okul öğretmenlerinin izin esaslarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 43'üncü maddesinde yer alan izin hükümlerine göre:\nI. Tek öğretmenli okullarda görevli öğretmenlerin yaz tatili izinleri, bölge ilköğretim müfettişleriyle ilçe eğitim müdürü tarafından okul ve kurumların korunması da göz önünde tutularak ayarlanır.\nII. Okul müdürleriyle müdür yardımcıları izinlerini tatil aylarında okul işlerini ayarlamak ve düzenlemek şartı ile ve sıra ile kullanırlar.\nIII. Okul müdürleri ile müdür yardımcıları yaz tatilinde tüm okul personeliyle aynı tarihlerde topluca iki ay aralıksız izin kullanmak zorundadırlar.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 43'üncü maddesi uyarınca tek öğretmenli okullarda öğretmenlerin yaz tatili izinleri, okul ve kurumların korunması da gözetilerek bölge ilköğretim müfettişleriyle ilçe eğitim müdürü tarafından ayarlanır; okul müdürleriyle müdür yardımcıları ise izinlerini tatil aylarında okul işlerini ayarlamak ve düzenlemek şartı ile ve sıra ile kullanırlar. III. öncül okul yöneticilerinin izinlerini sıra ile kullanma şartıyla çeliştiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Tek Öğretmenli Okul",
+        "Bölge İlköğretim Müfettişi",
+        "Müdür ve Müdür Yardımcısı İzni",
+        "Sıra ile İzin"
+      ]
+    },
+    {
+      "id": "mev-222-t6-s05",
+      "kazanim": "Yaz tatili, öğretim yılı ve mesleki çalışma dönemleri arasındaki ilişkiyi analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 43 ve 45'inci maddelerine göre:\nI. İlköğretim okullarında yaz tatili, sınavların bitimi tarihinden yeni öğretim yılının başına kadardır.\nII. Öğretmenler, aralıksız iki aylık izin süresi dışındaki tatil zamanlarında yönetmelikle belirlenecek meslekle ilgili çalışmalara katılmakla yükümlüdürler.\nIII. Öğretim yılı, derslerin başlamasından bir hafta önceki tarihten son sınıf sınavlarının bittiği güne kadarki süreyi kapsar.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 43'üncü maddesi yaz tatilinin sınavların bitiminden yeni öğretim yılının başına kadar olduğunu ve öğretmenlerin iki aylık aralıksız izin dışındaki tatil zamanlarında yönetmelikle belirlenecek mesleki çalışmalara katılmakla yükümlü bulunduğunu düzenler. 45'inci madde ise öğretim yılının derslerin başlamasından 1 hafta önce başlayıp son sınıf sınavlarının bittiği gün sona erdiğini hükme bağlar. En güçlü çeldirici olan C şıkkı mesleki çalışma yükümlülüğünü atladığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "Yaz Tatili",
+        "Mesleki Çalışmalar",
+        "Öğretim Yılı",
+        "Madde 43 ve 45"
+      ]
+    },
+    {
+      "id": "mev-222-t6-s06",
+      "kazanim": "222 sayılı Kanun'da aile başkanı kavramının kapsamını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 45'inci maddesi kapsamında 'Aile Başkanı' sayılabilmek için, veli veya vasi durumunda bulunmadığı hâlde ilköğretime devama mecbur çocukları sürekli olarak:\nI. Yanında bulunduran,\nII. Barındıran,\nIII. Çalıştıran\nkişilerden hangileri bu deyimin kapsamına girer?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 45'inci maddesinde 'Aile Başkanı' deyimi; veli veya vasi durumunda bulunmadığı hâlde ilköğretime devama mecbur çocukları sürekli olarak yanında bulunduran veya barındıran yahut da çalıştıran kişi olarak tanımlanmıştır. En güçlü çeldirici olan B şıkkı, çocuğu sürekli olarak çalıştıran kişinin de Kanun'da aile başkanı sayıldığını ve devama ilişkin yükümlülük taşıdığını gözden kaçırmaktadır.",
+      "ilgili_kavramlar": [
+        "Aile Başkanı",
+        "Yanında Bulunduran",
+        "Barındıran",
+        "Çalıştıran"
+      ]
+    },
+    {
+      "id": "mev-222-t6-s07",
+      "kazanim": "İlköğretim okullarının açılma-kapanma esasları ile tatil dönemindeki okul koruma sorumluluğunu değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun tatil ve izin hükümlerine göre:\nI. Tek öğretmenli okullarda öğretmenlerin yaz tatili izinleri düzenlenirken okul ve kurumların korunması hususu da göz önünde tutulur.\nII. Müdür ve müdür yardımcılarının izinlerini tatil aylarında kullanmaları, okul işlerini ayarlama ve düzenleme şartına bağlanmıştır.\nIII. Yaz tatili süresince öğretmenlere hiçbir hâlde meslekle ilgili çalışma veya seminer görevi verilemez.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 43'üncü maddesine göre tek öğretmenli okullarda öğretmenlerin yaz tatili izinleri okul ve kurumların korunması göz önünde tutularak ayarlanır; müdür ve müdür yardımcıları da izinlerini tatil aylarında okul işlerini ayarlamak ve düzenlemek şartıyla ve sıra ile kullanırlar. III. öncül yanlıştır; çünkü öğretmenlerin aralıksız iki aylık izin süresi dışında kalan tatil zamanlarında yönetmelikle belirlenecek meslekle ilgili çalışmalara katılma yükümlülüğü bulunmaktadır.",
+      "ilgili_kavramlar": [
+        "Okulların Korunması",
+        "Tatil Aylarında İzin",
+        "Mesleki Çalışma Yükümlülüğü",
+        "Madde 43"
+      ]
+    },
+    {
+      "id": "mev-222-t6-s08",
+      "kazanim": "Okul müdürü ve müdür yardımcılarının yaz tatili izin planlamasını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulda görev yapan okul müdürü ile iki müdür yardımcısı, yaz tatilinin başlamasıyla birlikte aynı tarihte tatile çıkmak ve okulu iki ay boyunca tamamen kapalı tutmak için ilçe millî eğitim müdürlüğüne ortak dilekçe vermişlerdir. 222 sayılı İlköğretim ve Eğitim Kanunu'na göre ilçe millî eğitim müdürlüğünün bu talebe vereceği hukuki yanıt aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yöneticiler yaz tatilinde yalnızca temmuz ayında ve okul hizmetlisini nöbetçi bırakmak kaydıyla topluca izin kullanabilirler.",
+        "B": "Okul müdürleri yaz tatilinde izin kullanamaz; yalnızca müdür yardımcıları birer ay süreyle dönüşümlü izne ayrılabilirler.",
+        "C": "Öğretmenler gibi yöneticiler de iki ay aralıksız ve aynı tarihlerde izin kullanma hakkına sahip olduğundan talep onaylanır.",
+        "D": "Okul müdürleriyle müdür yardımcıları izinlerini tatil aylarında okul işlerini ayarlamak şartı ile sıra ile kullanır.",
+        "E": "Yöneticilerin yaz tatili izinleri ancak bölge ilköğretim müfettişleri ve köy muhtarının ortak onayıyla aynı döneme verilebilir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 43'üncü maddesine göre okul müdürleriyle müdür yardımcıları izinlerini tatil aylarında okul işlerini ayarlamak ve düzenlemek şartı ile ve sıra ile kullanırlar. Bu nedenle okul yöneticilerinin aynı anda topluca izne ayrılarak okul işlerini aksatmaları Kanun'a aykırıdır. En güçlü çeldirici olan C şıkkı, öğretmenlere tanınan aralıksız iki aylık yaz tatili izni kuralını okul yöneticilerine de aynı şekilde uygulamaya çalıştığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Okul Yöneticisi İzni",
+        "Sıra ile Kullanma",
+        "Okul İşlerinin Düzenlenmesi",
+        "Madde 43"
+      ]
+    },
+    {
+      "id": "mev-222-t6-s09",
+      "kazanim": "Tek öğretmenli köy okulunda öğretmenin yaz tatili iznini ayarlayacak mercileri senaryoda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Kırsal bir ilçeye bağlı tek öğretmenli bir köy ilkokulunda görev yapan sınıf öğretmeni, sınavların bitmesinin ardından yaz tatili iznini hangi tarihlerde kullanacağını ve izin süresince okul binasının korunmasına ilişkin düzenlemenin kimler tarafından yapılacağını öğrenmek istemektedir. 222 sayılı İlköğretim ve Eğitim Kanunu'na göre bu öğretmenin yaz tatili iznini ayarlamaya yetkili merciler aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Köy ihtiyar heyeti ile il özel idaresi genel sekreteri tarafından",
+        "B": "İl millî eğitim müdürü ile ilçe kaymakamı tarafından müştereken",
+        "C": "Bölge ilköğretim müfettişleriyle ilçe eğitim müdürü tarafından",
+        "D": "Köy muhtarı ile okulun bağlı olduğu bölge okulu müdürü tarafından",
+        "E": "İlçe millî eğitim şube müdürü ile belediye zabıta amiri tarafından"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 43'üncü maddesine göre tek öğretmenli okullarda görevli öğretmenlerin yaz tatili izinleri, okul ve kurumların korunması da göz önünde tutularak bölge ilköğretim müfettişleriyle ilçe eğitim müdürü tarafından ayarlanır. En güçlü çeldirici olan B şıkkı, izin ayarlama yetkisini mülki amir ve il millî eğitim müdürüne verdiği için Kanun'un açık hükmüne aykırıdır.",
+      "ilgili_kavramlar": [
+        "Tek Öğretmenli Okul",
+        "Bölge İlköğretim Müfettişleri",
+        "İlçe Eğitim Müdürü",
+        "Okulun Korunması"
+      ]
+    },
+    {
+      "id": "mev-222-t6-s10",
+      "kazanim": "Öğretim yılının başlangıcı ile yaz tatilinin bitişi arasındaki tarih hesabını senaryoda çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Millî Eğitim Bakanlığı çalışma takvimine göre bir ilköğretim okulunda son sınıf sınavları 19 Haziran Cuma günü sona ermiş, yeni dönemin derslerinin ise 14 Eylül Pazartesi günü başlayacağı ilan edilmiştir. 222 sayılı İlköğretim ve Eğitim Kanunu hükümleri esas alındığında, bu okulda yaz tatilinin bitişi ile yeni öğretim yılının başlangıç tarihi aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Yaz tatili 14 Eylül'de biter; yeni öğretim yılı da derslerin başladığı 14 Eylül Pazartesi günü başlar.",
+        "B": "Yaz tatili 7 Eylül'de biter; yeni öğretim yılı 7 Eylül Pazartesi günü başlar.",
+        "C": "Yaz tatili 31 Ağustos'ta biter; yeni öğretim yılı 1 Eylül günü resmen başlar.",
+        "D": "Yaz tatili 19 Ağustos'ta biter; yeni öğretim yılı Eylül ayının üçüncü haftasında başlar.",
+        "E": "Yaz tatili 21 Eylül'de biter; yeni öğretim yılı İlköğretim Haftası ile birlikte başlar."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 43'üncü maddesine göre yaz tatili sınavların bitimi tarihinden yeni öğretim yılının başına kadardır. 45'inci maddeye göre ise bir öğretim yılı, derslerin başlamasından bir hafta önceki tarihten son sınıf sınavlarının bittiği güne kadarki süredir. Dersler 14 Eylül Pazartesi başlayacağına göre yeni öğretim yılı bir hafta önce 7 Eylül Pazartesi başlar ve yaz tatili de bu tarihte sona erer. En güçlü çeldirici olan A şıkkı öğretim yılı başlangıcını derslerin başlama günüyle özdeşleştirdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Yaz Tatilinin Bitişi",
+        "Öğretim Yılı Başlangıcı",
+        "Bir Hafta Önce Kuralı",
+        "Madde 43-45"
+      ]
+    }
+  ]
+}

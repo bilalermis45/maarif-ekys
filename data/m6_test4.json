@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-6",
+  "modul_adi": "Ölçme ve Değerlendirme",
+  "test_no": 4,
+  "test_adi": "Öz, Akran, Grup Değerlendirme ve Öğrencinin Aktif Katılımı",
+  "sorular": [
+    {
+      "id": "m6-t4-s01",
+      "kazanim": "Öğrencilerin öğrenme-öğretme sürecine aktif katılımının ölçme-değerlendirmeye etkisini kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre öğrencilerin öğrenme-öğretme sürecine aktif katılımının gerçekleştirilen ölçme ve değerlendirme faaliyetleri üzerindeki temel etkisi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğretmenlerin ders içi gözlem ve rehberlik sorumluluklarını büyük ölçüde ortadan kaldırması",
+        "B": "Gerçekleştirilen ölçme ve değerlendirme faaliyetlerinin anlamlı olmasını sağlaması",
+        "C": "Sınav sonuçlarının yalnızca norm referanslı sıralamaya göre yorumlanmasını zorunlu kılması",
+        "D": "Ünite sonunda uygulanması gereken performans görevi sayısını bire indirmesini engellemesi",
+        "E": "Öğrenme kanıtlarının yalnızca yazılı sınav kâğıtlarıyla sınırlandırılmasına zemin hazırlaması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de öğrencilerin öğrenme-öğretme sürecine aktif katılımının, gerçekleştirilen ölçme ve değerlendirme faaliyetlerinin anlamlı olmasını sağladığı açıkça ifade edilir. Aktif katılım öğretmen rehberliğini ortadan kaldırmaz; aksine öğretmenin öğrenciyle ölçüt belirleme ve strateji geliştirme süreçlerinde rehberlik etmesini gerektirir.",
+      "ilgili_kavramlar": ["Aktif Katılım", "Anlamlı Değerlendirme", "Öz Değerlendirme"]
+    },
+    {
+      "id": "m6-t4-s02",
+      "kazanim": "Öz değerlendirme ve akran değerlendirmenin sağladığı temel bilgiyi tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre öğrenme kanıtlarında yer alan öz değerlendirme ve akran değerlendirme uygulamaları, öğrencilerin öğrenmeleri hakkında aşağıdakilerden hangisine dair doğrudan bilgi verir?",
+      "siklar": {
+        "A": "Bir sonraki aşamaya hazır olup olmadıkları veya daha fazla öğrenme deneyimine ihtiyaç duyup duymadıkları",
+        "B": "Ülke çapındaki merkezi sınavlarda hangi yüzdelik dilime yerleşecekleri ve okullar arası sıralama farkları",
+        "C": "Öğretmenlerin yıl boyunca hazırlayacağı zümre ve şube öğretmenler kurulu raporlarının biçimsel doğruluğu",
+        "D": "Okul yönetimlerinin fiziksel sınıf düzenlemeleri için ayırması gereken yıllık donanım ve materyal bütçesi",
+        "E": "Mezuniyet sonrası yükseköğretim kurumlarındaki alan tercihlerinde hangi puan türünü seçecekleri"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de öz değerlendirme ve akran değerlendirmenin, öğrencilerin öğrenmelerinin bir sonraki aşamasına hazır olup olmadıkları veya bilgi ve becerilerini pekiştirmek için daha fazla öğrenme deneyimine ihtiyaç duyup duymadıkları konusunda bilgi verdiği belirtilir. Ülke çapında sıralama ise norm referanslı raporlama sisteminin kapsamına girer.",
+      "ilgili_kavramlar": ["Öz Değerlendirme", "Akran Değerlendirme", "Hazır Bulunuşluk", "Öğrenme Deneyimi"]
+    },
+    {
+      "id": "m6-t4-s03",
+      "kazanim": "Öz değerlendirmenin gerçekleşebilmesi için öğretmenin yerine getirmesi gereken rehberlik adımlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre öz değerlendirmenin gerçekleşebilmesi için öğretmenin öğrencilere yardımcı olması gereken hususlar arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Öğrenme çıktılarının amacını anlamalarına rehberlik etme",
+        "B": "Hedeflenen öğrenme çıktısına ulaşma ölçütlerini kavramalarını sağlama",
+        "C": "Kendi öğrenme sürecini değerlendirme ölçütlerini öğretmen ile belirlemelerine destek olma",
+        "D": "Kendi öğrenme süreçlerini düzenlemeleri için strateji geliştirmelerine yardımcı olma",
+        "E": "Arkadaşlarının gizli puanlarını kıyaslayarak başarı sıralaması oluşturmalarını isteme"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de öz değerlendirme için öğretmenin; öğrenme çıktılarının amacını anlama, ulaşma ölçütlerini kavrama, öğrenmeleri hakkında değerlendirmede bulunma, değerlendirme ölçütlerini öğretmenle belirleme ve düzenleme stratejisi geliştirme konularında öğrencilere yardımcı olması gerektiği vurgulanır. Arkadaşların gizli puanlarını sıralamak öz değerlendirme değil, yarışmacı karşılaştırmadır.",
+      "ilgili_kavramlar": ["Öz Değerlendirme", "Öğrenme Çıktısı Ölçütleri", "Öz Düzenleme Stratejileri"]
+    },
+    {
+      "id": "m6-t4-s04",
+      "kazanim": "Öz düzenleme gelişimi ile yansıtıcı uygulamalar arasındaki bağı analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde öğrencilerin ve paydaşların değerlendirme sürecine katılımına ilişkin olarak;\nI. Öğrencilerin özellikle kendi öğrenmelerini değerlendirmede sürece dâhil olması teşvik edilmelidir.\nII. Paydaşlar, etkili öğrenmenin bir özelliği olan öz düzenlemenin gelişimini desteklemek amacıyla yansıtıcı uygulamalara dâhil edilmelidir.\nIII. Grup değerlendirmesi ve sınıf içi tartışmalar, nesnel veri üretemeyeceği için öğrenme kanıtı kapsamı dışında bırakılmıştır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin, öğrencilerin kendi öğrenmelerini değerlendirmeye dâhil edilmesinin teşvik edilmesini ve etkili öğrenmenin bir özelliği olan öz düzenlemenin gelişimi için paydaşların yansıtıcı uygulamalara dâhil edilmesini vurgular. III. öncül yanlıştır; çünkü grup çalışması, sınıf içi tartışmalar ve öz/akran/grup değerlendirmeleri Ortak Metin'de açıkça öğrenme kanıtları arasında sayılmıştır.",
+      "ilgili_kavramlar": ["Öz Düzenleme", "Yansıtıcı Uygulamalar", "Grup Değerlendirme", "Aktif Katılım"]
+    },
+    {
+      "id": "m6-t4-s05",
+      "kazanim": "Öz değerlendirme sürecinde ölçüt belirlemenin işbirlikli niteliğini kavrama",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ne göre öz değerlendirme sürecinde 'kendi öğrenme sürecini değerlendirme ölçütlerinin' belirlenmesine ilişkin en doğru yaklaşım aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ölçütlerin yalnızca okul yönetimi tarafından belirlenip dönem sonunda öğrencilere duyurulması",
+        "B": "Ölçütlerin tamamen öğrencinin keyfi tercihine bırakılarak öğrenme çıktılarından bağımsız kurulması",
+        "C": "Ölçütlerin yalnızca merkezi sınav yönergelerinden alınarak tüm sınıflarda değişmez biçimde uygulanması",
+        "D": "Öğrencilerin kendi öğrenme sürecini değerlendirme ölçütlerini öğretmen ile birlikte belirlemesi",
+        "E": "Ölçüt belirleme aşamasının zaman kaybı sayılması ve sadece öğretmen kanaatinin esas alınması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de öz değerlendirmenin gerçekleşebilmesi için öğretmenin, öğrencilerin kendi öğrenme sürecini değerlendirme ölçütlerini öğretmen ile belirlemelerine ve düzenlemeleri için strateji geliştirmelerine yardımcı olması gerektiği belirtilir. Ölçütleri yalnızca idarenin belirlemesi ya da öğrenme çıktılarından tamamen bağımsız bırakmak bu işbirlikli ve hedef odaklı ilkeyle örtüşmez.",
+      "ilgili_kavramlar": ["Öz Değerlendirme", "Ölçüt Belirleme", "Öğretmen Rehberliği"]
+    },
+    {
+      "id": "m6-t4-s06",
+      "kazanim": "Öğrencilerin aktif katılımını destekleyen ölçme-değerlendirme koşullarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ortak Metin'e göre ölçme ve değerlendirme sürecinde aktif bir öğrenme sürecini destekleyen uygulamalar arasında;\nI. Öğrencilere ilgi çekici, yakın veya uzak çevresinde karşılaşabileceği problemler ve görevler verilmesi,\nII. Yargılayıcı tutumdan uzak ve motive edici geri bildirimler sağlanması,\nIII. Dijital teknolojilerin ölçme ve değerlendirme sürecinde kullanılması\n\nunsurlarından hangileri yer alır?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de ölçme ve değerlendirme sürecinde öğrencilere ilgi çekici, yakın veya uzak çevresinde karşılaşabileceği problemler/görevler verilmesinin, yargılayıcı tutumdan uzak ve motive edici geri bildirimler sağlanmasının ve dijital teknolojilerin kullanılmasının aktif bir öğrenme sürecini desteklediği doğrudan belirtilmiştir. Dolayısıyla üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["Aktif Öğrenme", "Yakın-Uzak Çevre Problemleri", "Motive Edici Geri Bildirim", "Dijital Teknolojiler"]
+    },
+    {
+      "id": "m6-t4-s07",
+      "kazanim": "Öğrenme İçin Evrensel Tasarım ilkeleri ile öz değerlendirme ve portfolyo ilişkisini çözümleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "TYMM Ortak Metni'ndeki 'Öğrenme İçin Evrensel Tasarım İlkeleri - Bireyselleştirme Ögeleri' incelendiğinde, öğrencinin kendi öğrenme sürecini aktif biçimde izlemesine ve değerlendirmesine doğrudan hizmet eden uygulama aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğrencilere kendi hedeflerini belirleme, çalışmalarını değerlendirme ve ilerlemelerini görselleştirecek portfolyolar oluşturma fırsatı sunmak",
+        "B": "Sınıf içindeki tüm öğrencilerin aynı sürede ve yalnızca kapalı uçlu testlerle sınanmasını sağlayarak alternatif ölçme biçimlerini elemek",
+        "C": "Öğrencilerin kendi çalışmalarını değerlendirmesini engelleyerek yalnızca dışsal denetmenlerin hazırladığı puanlama çizelgelerini kullanmak",
+        "D": "Geri bildirimlerin yalnızca dönem sonu yazılı karne notu biçiminde iletilmesini sağlayarak çoklu ortam kullanımını sınırlandırmak",
+        "E": "Farklı öğrenme hızına sahip öğrencilere ek zaman veya alternatif görev tamamlama seçenekleri tanımadan standart süreyi katı biçimde uygulamak"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de Öğrenme İçin Evrensel Tasarım bireyselleştirme ögeleri arasında öğrencilere kendi hedeflerini belirleme ve kendi çalışmalarını değerlendirme fırsatları sunmak ile kendi ilerlemelerini görselleştirebilecekleri portfolyolar oluşturmalarına yardımcı olmak yer alır. Alternatif ölçme biçimlerini veya çoklu ortam geri bildirimlerini elemek bu ilkelerin tam tersidir.",
+      "ilgili_kavramlar": ["Öğrenme İçin Evrensel Tasarım", "Portfolyo", "Hedef Belirleme", "Öz Değerlendirme"]
+    },
+    {
+      "id": "m6-t4-s08",
+      "kazanim": "Öz değerlendirme adımlarını sınıf içi senaryoda doğru biçimde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "İngilizce öğretmeni Zeynep Hanım, konuşma becerisi etkinliğinin sonunda öğrencilerine yalnızca 'Kendine 10 üzerinden kaç puan veriyorsun?' diye sormuş, ancak öğrencilerin çoğu ölçütleri bilmediği için ya rastgele en yüksek puanı yazmış ya da kendine çok düşük puan vermiştir. TYMM Ortak Metni'ne göre Zeynep Hanım'ın öz değerlendirmeyi etkili kılmak için yapması gereken en doğru düzenleme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öz değerlendirme uygulamasının ortaokul düzeyinde işe yaramadığını kabul ederek bu yöntemi planlarından çıkarmak",
+        "B": "Öğrencilerin sadece birbirine puan vermesini isteyerek öğretmen değerlendirmesinin yerine akran puanlamasını koymak",
+        "C": "Öğrencilerin kendine yüksek puan vermesini engellemek amacıyla öz değerlendirme formlarını yıl sonu not ortalamasına doğrudan yansıtmak",
+        "D": "Öğrenme çıktısı amacı ve ölçütlerini kavratıp ölçütleri birlikte belirlemek ve düzenleme stratejisi geliştirmelerine rehberlik etmek",
+        "E": "Öğrencilerin yazılı bir metni ezberleyip okumasını isteyerek konuşma becerisinin süreç bileşenlerini değerlendirme dışı bırakmak"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'e göre öz değerlendirmenin gerçekleşebilmesi için öğretmen; öğrencilerin öğrenme çıktılarının amacını anlamalarına, ulaşma ölçütlerini kavramalarına, değerlendirme ölçütlerini öğretmenle belirlemelerine ve öğrenme süreçlerini düzenlemek için strateji geliştirmelerine yardımcı olmalıdır. Ölçütsüz puan istemek veya öz değerlendirmeyi terk etmek bu rehberlik sürecinin ihmal edilmesidir.",
+      "ilgili_kavramlar": ["Öz Değerlendirme", "Ölçüt Belirleme", "Strateji Geliştirme", "Öğrenme Çıktıları"]
+    },
+    {
+      "id": "m6-t4-s09",
+      "kazanim": "Akran ve grup değerlendirmesinin sonraki aşamaya hazırlık işlevini sınıf içi senaryoda analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Biyoloji öğretmeni Hakan Bey, laboratuvar destekli grup çalışmasının ardından hem akran değerlendirme hem de grup değerlendirme formlarını uygulamıştır. Değerlendirme sonuçları, iki grubun hipotez kurma basamağında pekiştirmeye ihtiyaç duyduğunu, diğer grupların ise deney tasarlama aşamasına hazır olduğunu göstermiştir. Hakan Bey'in bu verileri TYMM ilkeleri doğrultusunda nasıl değerlendirmesi beklenir?",
+      "siklar": {
+        "A": "Akran ve grup değerlendirme sonuçlarını sadece disiplin puanı olarak kaydedip tüm sınıfla deney tasarlama aşamasına aynı hızda geçmek",
+        "B": "Pekiştirmeye ihtiyaç duyan gruplara ek öğrenme deneyimleri sunarken hazır olan grupları bir sonraki aşamaya yönlendirmek",
+        "C": "Akran değerlendirme verilerini öznel olduğu gerekçesiyle yok sayıp hipotez kurma konusunu yalnızca dönem sonu sınavında ölçmek",
+        "D": "Zorlanan öğrencileri grup çalışmasından çıkararak dönem sonuna kadar sadece bireysel çoktan seçmeli test çözmeye yönlendirmek",
+        "E": "Gruplar arasındaki farkı azaltmak amacıyla hazır olan grupların ilerlemesini durdurup tüm sınıfı tekrar başa almak"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de öz ve akran değerlendirmenin, öğrencilerin öğrenmelerinin bir sonraki aşamasına hazır olup olmadıkları veya bilgi ve becerilerini pekiştirmek için daha fazla öğrenme deneyimine ihtiyaç duyup duymadıkları konusunda bilgi verdiği belirtilir. Bu veriye göre ihtiyaç duyanlara ek öğrenme deneyimi sunmak, hazır olanları ilerletmek hem süreç izleme hem de farklılaştırma anlayışıyla tam uyumludur.",
+      "ilgili_kavramlar": ["Akran Değerlendirme", "Grup Değerlendirme", "Ek Öğrenme Deneyimi", "Süreç İzleme"]
+    },
+    {
+      "id": "m6-t4-s10",
+      "kazanim": "Öğrencinin kendi hedefleriyle öğrenme çıktılarını karşılaştırmasının anlamlı öğrenmeye katkısını okul bağlamında yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda zümre öğretmenleri, ön değerlendirme sürecinin son aşamasında öğrencilerin kendi kişisel öğrenme hedeflerini yazmalarını ve bunları ünitenin öğrenme çıktılarıyla karşılaştırmalarını sağlamaktadır. Ayrıca ünite sonunda öğrenciler yansıtma yazılarıyla hedeflerine ne ölçüde ulaştıklarını değerlendirmektedir. Okul yöneticisinin bu uygulamayı TYMM Ortak Metni açısından değerlendirirken yapacağı en isabetli tespit aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğrencilerin hedeflerini öğrenme çıktılarıyla karşılaştırması programın merkezi yapısını bozduğu için yalnızca lise düzeyinde uygulanmalıdır.",
+        "B": "Yansıtma yazıları ölçülebilir bir öğrenme kanıtı sayılamayacağından resmi zümre kararlarında yer verilmemesi daha uygundur.",
+        "C": "Öğrencilerin kendi hedeflerini öğrenme çıktılarıyla ilişkilendirmesi ve yansıtıcı süreçlere katılması öğrenmeyi anlamlı ve kalıcı kılar.",
+        "D": "Bu uygulama yalnızca ön değerlendirme aşamasında kullanılmalı, ünite sonundaki ölçme ve değerlendirme süreçleriyle ilişkilendirilmemelidir.",
+        "E": "Öz değerlendirme ve hedef karşılaştırma etkinlikleri sadece üstün yetenekli öğrencilerin zenginleştirme programlarıyla sınırlandırılmalıdır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'in ön değerlendirme bölümünde son aşamada öğrencilerin kendi hedefleriyle öğrenme çıktılarını karşılaştırarak süreci kendileri için anlamlı hâle getirmelerinin öğrenmenin anlamlı ve kalıcı olmasına katkı sağladığı; öğrenme kanıtlarında da yansıtma yazıları ve yansıtıcı uygulamaların öz düzenlemeyi desteklediği vurgulanır. Bu uygulamanın yalnızca belirli öğrenci gruplarıyla sınırlandırılması veya kanıt sayılmaması metinle çelişir.",
+      "ilgili_kavramlar": ["Hedef Karşılaştırma", "Yansıtma Yazıları", "Anlamlı ve Kalıcı Öğrenme", "Öz Düzenleme"]
+    }
+  ]
+}

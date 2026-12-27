@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4688",
+  "modul_adi": "4688 Sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+  "test_no": 10,
+  "test_adi": "4688 Sayılı Kanun — Test 10 (Toplu Sözleşmenin Kapsamı, Tarafları, 15 Mayıs Üye Tespiti ve Kamu Görevlileri Sendikaları Heyeti)",
+  "sorular": [
+    {
+      "id": "mev-4688-t10-s01",
+      "kazanim": "Kamu Görevlileri Sendikaları Heyetinin toplam üye sayısını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 29'uncu maddesine göre toplu sözleşme görüşmelerine kamu görevlileri adına katılan Kamu Görevlileri Sendikaları Heyeti toplam kaç üyeden oluşur?",
+      "siklar": {
+        "A": "Toplam on bir üyeden oluşur",
+        "B": "Toplam on iki üyeden oluşur",
+        "C": "Toplam on üç üyeden oluşur",
+        "D": "Toplam on yedi üyeden oluşur",
+        "E": "Toplam on beş üyeden oluşur"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'un 29'uncu maddesine göre Kamu Görevlileri Sendikaları Heyeti; en fazla üyeli konfederasyonun Heyet Başkanı olarak belirlediği 1 temsilci, 11 hizmet kolunda en fazla üyeli sendikaların 1'er temsilcisi ve toplam üye sayısında ilk üç sıradaki konfederasyonların 1'er temsilcisi olmak üzere toplam 15 üyeden oluşur. On bir üye sayısı ise Kamu Görevlileri Hakem Kuruluna aittir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Kamu Görevlileri Sendikaları Heyeti",
+        "On Beş Üye",
+        "Madde 29"
+      ]
+    },
+    {
+      "id": "mev-4688-t10-s02",
+      "kazanim": "15 Mayıs üye sayısı tespit sonuçlarının Resmî Gazete'de yayımlanma zamanını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 30'uncu maddesine göre Çalışma ve Sosyal Güvenlik Bakanlığı, her yıl 15 Mayıs tarihi itibarıyla belirlenen sendika ve konfederasyon üye sayılarına ilişkin sonuçları ne zaman Resmî Gazete'de yayımlar?",
+      "siklar": {
+        "A": "Her yıl haziran ayının ilk haftasında yayımlar",
+        "B": "Her yıl mayıs ayının son iş gününde yayımlar",
+        "C": "Her yıl temmuz ayının ilk haftasında yayımlar",
+        "D": "Her yıl ağustos ayının ilk iş gününde yayımlar",
+        "E": "Her yıl haziran ayının son haftasında yayımlar"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'un 30'uncu maddesine göre Çalışma ve Sosyal Güvenlik Bakanlığı, 15 Mayıs tarihi itibarıyla hizmet kollarındaki kamu görevlileri ile sendika ve konfederasyonların toplam üye sayılarını tespit eder ve sonuçları her yıl temmuz ayının ilk haftasında Resmî Gazete'de yayımlar. Mayısın son iş günü ise kurum merkezlerinin tutanakları Bakanlığa gönderme son tarihidir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "15 Mayıs Tespiti",
+        "Temmuz İlk Haftası",
+        "Resmî Gazete"
+      ]
+    },
+    {
+      "id": "mev-4688-t10-s03",
+      "kazanim": "Resmî Gazete'de yayımlanan üye sayısı tespit sonuçlarına itiraz süresini ve yetkili mahkemeyi bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 30'uncu maddesine göre Resmî Gazete'de yayımlanan üye sayısı tespit sonuçlarının yanlışlığı iddiasıyla sendika ve konfederasyonlar kaç gün içinde hangi mahkemeye itiraz edebilirler?",
+      "siklar": {
+        "A": "On iş günü içinde Danıştaya itiraz edebilirler",
+        "B": "Beş iş günü içinde Ankara İş Mahkemesine itiraz edebilirler",
+        "C": "On beş gün içinde Ankara İdare Mahkemesine itiraz edebilirler",
+        "D": "Yedi iş günü içinde Yargıtay ilgili dairesine itiraz edebilirler",
+        "E": "Otuz gün içinde Anayasa Mahkemesine itiraz edebilirler"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'un 30'uncu maddesine göre sonuçların Resmî Gazete'de yayımı tarihinden itibaren beş iş günü içinde sendika ve konfederasyonlarca Ankara İş Mahkemesine itiraz edilebilir; mahkeme itirazı on beş gün içinde karara bağlar. Danıştay veya Ankara İdare Mahkemesi bu uyuşmazlıkta görevli değildir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Ankara İş Mahkemesi",
+        "Beş İş Günü İtiraz",
+        "On Beş Günde Karar"
+      ]
+    },
+    {
+      "id": "mev-4688-t10-s04",
+      "kazanim": "Toplu sözleşmenin kapsamına giren mali ve sosyal haklar ile eşit uygulama kuralını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 28'inci maddesine göre toplu sözleşmenin kapsamı ve uygulanmasına ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Katsayı ve göstergeler, aylık ve ücretler, zam ve tazminatlar, ek ödeme, fazla çalışma ücreti, harcırah ile aile yardımı ödeneklerini kapsar.\nII. Toplu sözleşme ikramiyesi hariç olmak üzere hükümlerin uygulanmasında sendika üyesi olan ve olmayanlar arasında ayrım yapılamaz.\nIII. Toplu sözleşme hükümleri, sözleşmenin yapıldığı tarihi takip eden iki mali yıl için geçerlidir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'un 28'inci maddesi toplu sözleşmenin kapsamını mali ve sosyal haklar çerçevesinde ayrıntılı saymış; toplu sözleşme ikramiyesi hariç sendikalı ve sendikasız kamu görevlileri arasında ayrım yapılamayacağını ve hükümlerin izleyen iki mali yıl geçerli olacağını açıkça hükme bağlamıştır. Bu nedenle üç öncülün tümü doğrudur.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Toplu Sözleşme Kapsamı",
+        "İki Mali Yıl",
+        "Ayrım Yasağı"
+      ]
+    },
+    {
+      "id": "mev-4688-t10-s05",
+      "kazanim": "Toplu sözleşmeyi imzalamaya yetkili tarafları ve imzalanan bölümlerin hukuki sonucunu analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 29'uncu maddesine göre toplu sözleşmenin imzalanması yetkisine ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Kamu idaresi adına sözleşmeyi Kamu İşveren Heyeti Başkanı imzalar.\nII. Kamu görevlilerinin geneline yönelik bölümü Kamu Görevlileri Sendikaları Heyeti Başkanı, hizmet kollarına yönelik bölümleri ilgili sendika temsilcisi imzalar.\nIII. Toplu sözleşmenin imzalanan bölümlerine ilişkin olarak da Kamu Görevlileri Hakem Kuruluna başvurulabilir.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'un 29'uncu maddesine göre toplu sözleşmeyi kamu idaresi adına Kamu İşveren Heyeti Başkanı; kamu görevlileri adına genel bölüm için Kamu Görevlileri Sendikaları Heyeti Başkanı, hizmet kolu bölümleri için ilgili sendika temsilcisi imzalar. Üçüncü öncül yanlıştır; çünkü m.29 uyarınca toplu sözleşmenin imzalanan bölümlerine ilişkin Kamu Görevlileri Hakem Kuruluna başvurulamaz.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "İmza Yetkisi",
+        "Kamu İşveren Heyeti",
+        "Hakem Kuruluna Başvuru Sınırı"
+      ]
+    },
+    {
+      "id": "mev-4688-t10-s06",
+      "kazanim": "15 Mayıs üye tespiti toplantısının katılımcılarını ve takvimini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 30'uncu maddesine göre kurumlarca yapılacak üye sayısı tespiti toplantısına ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Toplantıya kurumun işveren vekili, tahakkuk memuru veya mali hizmetler birimi yetkilisi ile kurumun hizmet kolunda faaliyette bulunan sendikalardan birer temsilci katılır.\nII. Toplantı her yıl 15 Mayıs tarihinden sonra beş iş günü içerisinde kurumca belirlenerek sendikalara bildirilen yer ve günde yapılır.\nIII. Toplantıda 15 Mayıs itibarıyla çalışan kamu görevlileri listesi ile aidat kesintisi yapılan sendika üye listeleri değerlendirilerek tutanak imzalanır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'un 30'uncu maddesine göre kurum düzeyinde üye tespit toplantısı 15 Mayıs'tan sonraki beş iş günü içinde kurum işveren vekili, tahakkuk memuru/mali hizmetler yetkilisi ve hizmet kolundaki sendikaların birer temsilcisinin katılımıyla yapılır; listeler karşılaştırılarak toplam kamu görevlisi ve sendika üye sayıları tutanağa bağlanır. Üç öncülün tümü kanuna uygundur.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "15 Mayıs Tespiti",
+        "Beş İş Günü",
+        "Tespit Tutanağı"
+      ]
+    },
+    {
+      "id": "mev-4688-t10-s07",
+      "kazanim": "Kamu İşveren Heyeti ile Kamu Görevlileri Sendikaları Heyetinin yapısını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 29'uncu maddesi uyarınca toplu sözleşmenin taraflarına ilişkin aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Kamu İşveren Heyetine Cumhurbaşkanının görevlendireceği Cumhurbaşkanı yardımcısı veya bakan başkanlık eder",
+        "B": "Kamu İşveren Heyetinde Cumhurbaşkanınca belirlenen bakanlıklar ile kamu kurumlarının temsilcileri yer alır",
+        "C": "Kamu Görevlileri Sendikaları Heyetine yalnızca en fazla üyeye sahip birinci konfederasyon temsilci verir",
+        "D": "Her bir hizmet kolunda en fazla üyeye sahip kamu görevlileri sendikası heyete birer temsilci belirler",
+        "E": "Heyet Başkanı ve temsilciler görüşmeler başlamadan on beş gün önce ilgili bakanlığa bildirilir"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'un 29'uncu maddesine göre Kamu Görevlileri Sendikaları Heyetine yalnızca birinci konfederasyon değil; toplam üye sayısı itibarıyla birinci, ikinci ve üçüncü sırada bulunan konfederasyonlar da birer temsilci verir (birinci konfederasyon ayrıca Heyet Başkanını belirler). Dolayısıyla yalnız birinci konfederasyonun temsilci verdiği ifadesi yanlıştır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Toplu Sözleşme Tarafları",
+        "İlk Üç Konfederasyon",
+        "Kamu İşveren Heyeti"
+      ]
+    },
+    {
+      "id": "mev-4688-t10-s08",
+      "kazanim": "15 Mayıs tespitinde sendika üyeliğinin esas alınacak belgesini ve okul düzeyindeki uygulamayı vaka üzerinde çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe millî eğitim müdürlüğünde 18 Mayıs tarihinde yapılan üye tespit toplantısında, bir sendika temsilcisi 16 Mayıs günü yeni üye yaptığı dört öğretmenin de 15 Mayıs sayımına dâhil edilmesini talep etmiştir. Ancak bu dört öğretmenin Mayıs ayı maaşlarından ilgili sendika adına aidat kesintisi yapılmamıştır. 4688 sayılı Kanun'un 30'uncu maddesine göre bu talep nasıl karşılanmalıdır?",
+      "siklar": {
+        "A": "Üyelik formu Mayıs ayında doldurulduğu için dördü de sayıma eklenir",
+        "B": "15 Mayıs itibarıyla aidat kesintisi yapılmadığından sayıma eklenmez",
+        "C": "İlçe millî eğitim müdürünün onayıyla iki öğretmen sayıma katılır",
+        "D": "Diğer sendikaların çoğunluğu onay verirse dördü de tutanağa yazılır",
+        "E": "Öğretmenlerin yazılı dilekçe vermesi hâlinde tutanak sonradan düzeltilir"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'un 30'uncu maddesine göre 15 Mayıs tespitinde esas alınan belgeler, 15 Mayıs tarihi itibarıyla kurumda çalışan kamu görevlileri listesi ile üyelerinden aidat kesintisi yapılan sendikaların üyelerini gösteren listedir. 16 Mayıs'ta yapılan ve Mayıs maaşından aidat kesintisi bulunmayan üyelikler 15 Mayıs tespitine dâhil edilemez; müdür onayı veya diğer sendikaların rızasıyla bu kural esnetilemez.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "15 Mayıs Tespiti",
+        "Aidat Kesinti Listesi",
+        "Üye Sayımı"
+      ]
+    },
+    {
+      "id": "mev-4688-t10-s09",
+      "kazanim": "Toplu sözleşme hükümlerinin sendika üyesi olmayan öğretmenlere uygulanması kuralını vaka üzerinde çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "İmzalanan yeni dönem toplu sözleşmede öğretmenlerin öğretim yılına hazırlık ödeneğinde artış yapılmış ve ek ders ücretlerine ilişkin yeni bir düzenleme getirilmiştir. Hiçbir sendikaya üye olmayan matematik öğretmeni Zeynep Hanım, bu artışlardan yararlanıp yararlanamayacağını okul müdürüne sormuştur. 4688 sayılı Kanun'un 28'inci maddesine göre okul müdürünün vereceği doğru bilgi nedir?",
+      "siklar": {
+        "A": "Yalnızca yetkili sendika üyeleri bu mali artışlardan yararlanabilir",
+        "B": "Herhangi bir sendikaya üye olmadıkça hiçbir mali artıştan yararlanamaz",
+        "C": "Dayanışma aidatı öderse yalnızca öğretim yılına hazırlık ödeneğini alabilir",
+        "D": "Toplu sözleşme ikramiyesi hariç diğer tüm mali haklardan yararlanır",
+        "E": "Sendikasız öğretmenler bu artışların yalnızca yarısından yararlanabilir"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'un 28'inci maddesinin ikinci fıkrasına göre toplu sözleşme ikramiyesi hariç olmak üzere toplu sözleşme hükümlerinin uygulanmasında sendika üyesi olan ve sendika üyesi olmayan kamu görevlileri arasında ayrım yapılamaz. Dolayısıyla Zeynep Hanım öğretim yılına hazırlık ödeneği ve ek ders artışlarından sendikalı meslektaşlarıyla eşit biçimde yararlanır. 4688'de işçi sendikalarındaki gibi dayanışma aidatı mekanizması yoktur.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Toplu Sözleşme İkramiyesi",
+        "Eşit Uygulama",
+        "Sendikasız Kamu Görevlisi"
+      ]
+    },
+    {
+      "id": "mev-4688-t10-s10",
+      "kazanim": "Toplu sözleşmenin eğitim hizmet kolu bölümü imzalandıktan sonra Hakem Kuruluna başvuru yasağını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Ağustos ayında yürütülen toplu sözleşme görüşmelerinde kamu görevlilerinin geneline ilişkin bölümde uzlaşma sağlanamamış, ancak eğitim, öğretim ve bilim hizmetleri koluna ilişkin bölüm yetkili sendika temsilcisi ile Kamu İşveren Heyeti Başkanı tarafından imzalanmıştır. İki gün sonra eğitim hizmet kolu yetkili sendikası, imzaladığı bölümdeki bir maddenin iyileştirilmesi için Kamu Görevlileri Hakem Kuruluna başvurmak istemiştir. 4688 sayılı Kanun'a göre bu başvuru mümkün müdür?",
+      "siklar": {
+        "A": "İmzalanan bölümler için Hakem Kuruluna başvurulamaz",
+        "B": "Üç iş günü dolmadığı için imzalanan madde yeniden görüşülür",
+        "C": "Genel bölümde uzlaşma olmadığı için tüm bölümler kurula gider",
+        "D": "Kamu İşveren Heyeti izin verirse imzalı madde değiştirilebilir",
+        "E": "Hakem Kurulu yalnızca eğitim hizmet kolu talebini inceleyebilir"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'un 29'uncu maddesinin son fıkrasına göre toplu sözleşmenin imzalanan bölümlerine ilişkin Kamu Görevlileri Hakem Kuruluna başvurulamaz. Hakem Kuruluna yalnızca üzerinde uzlaşma sağlanamayan ve toplantı veya tespit tutanağına konu olan bölümler için üç iş günü içinde başvurulabilir; imzalanıp kesinleşen bölüm için başvuru yolu kapalıdır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "İmzalanan Bölüm",
+        "Hakem Kurulu Başvuru Yasağı",
+        "Hizmet Kolu Sözleşmesi"
+      ]
+    }
+  ]
+}

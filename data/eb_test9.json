@@ -1,0 +1,265 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-okul-guvenligi",
+  "modul_adi": "Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+  "test_no": 9,
+  "test_adi": "Konu Testi 15 (Seri 2) — Kriz Aşamaları, İSG Risk Analizi, Psikososyal Destek ve Güvenli Okul",
+  "sorular": [
+    {
+      "id": "eb-t9-s01",
+      "kazanim": "Kriz yönetiminin temel aşamalarını ve ilk adımını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Okullarda kriz yönetimi sürecinde; olası tehlikelerin önceden öngörülmesi, kriz uyarı sinyallerinin yakalanması ve önleyici tedbirlerin planlanarak krizin ortaya çıkmasının engellenmeye çalışıldığı ilk aşama aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Acil ekiplerin yönlendirildiği müdahale",
+        "B": "Normalsizliği gideren iyileştirme aşaması",
+        "C": "Hasar tespiti yapılan onarım aşaması",
+        "D": "Sinyalleri algılama ve hazırlık aşaması",
+        "E": "Ders çıkarılan yeniden yapılandırma"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kriz yönetiminin ilk aşaması kriz sinyallerinin algılanması, risklerin belirlenmesi ve önleyici hazırlıkların yapılmasıdır. En güçlü çeldirici olan müdahale aşaması ise kriz gerçekleştikten sonra zararı en aza indirmek için yürütülen acil eylemleri kapsar.",
+      "ilgili_kavramlar": ["Kriz Yönetimi", "Kriz Sinyalleri", "Hazırlık Aşaması"]
+    },
+    {
+      "id": "eb-t9-s02",
+      "kazanim": "İSG risk değerlendirmesinde tehlike ve risk kavramlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu kapsamında, bir okulun laboratuvarında veya bahçesinde var olan ve çalışana ya da öğrenciye zarar verme potansiyeli bulunan her türlü durum veya madde aşağıdakilerden hangisiyle ifade edilir?",
+      "siklar": {
+        "A": "Zarar potansiyeli taşıyan tehlike",
+        "B": "İhtimal ve şiddet ölçen risk düzeyi",
+        "C": "Kaza sonrası olay inceleme tutanağı",
+        "D": "Tahliye tatbikatı değerlendirmesi",
+        "E": "Koruyucu donanım kullanım düzeyi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "6331 sayılı Kanun'da tehlike, iş yerinde var olan ya da dışarıdan gelebilecek, çalışanı veya çevreyi etkileyebilecek zarar ya da hasar verme potansiyelidir. En güçlü çeldirici olan risk ise bu tehlikeden kaynaklanacak kayıp, yaralanma veya zararlı sonuçların meydana gelme ihtimalini ifade eder.",
+      "ilgili_kavramlar": ["İSG", "Tehlike", "Risk Değerlendirmesi"]
+    },
+    {
+      "id": "eb-t9-s03",
+      "kazanim": "Psikolojik ilk yardımın temel ilkelerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Afet veya ağır bir kriz sonrasında öğrencilere ve velilere sunulan Psikolojik İlk Yardım (PİY) uygulamasının üç temel eylem ilkesi aşağıdakilerden hangisinde doğru sırayla verilmiştir?",
+      "siklar": {
+        "A": "Müdahale – Tanı – Yönlendirme",
+        "B": "Sorgula – Tespit – Disiplin",
+        "C": "İzle – Dinle – Bağ kur",
+        "D": "Yargıla – Rahatlat – Terapi",
+        "E": "Gözlem – Rapor – Basın"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Psikolojik İlk Yardım (PİY), klinik terapi değildir; İzle, Dinle, Bağ kur ilkelerine dayanan insani ve destekleyici bir ilk müdahaledir. En güçlü çeldirici olan A seçeneğindeki tanı koyma ve ilaç tedavisine yönlendirme yalnızca uzman klinik personelin yetkisindedir.",
+      "ilgili_kavramlar": ["Psikolojik İlk Yardım", "Psikososyal Destek", "Kriz Müdahalesi"]
+    },
+    {
+      "id": "eb-t9-s04",
+      "kazanim": "Akran zorbalığının temel ayırt edici özelliklerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Okullarda görülen herhangi bir tartışma veya çatışmadan farklı olarak, bir davranışın akran zorbalığı olarak nitelendirilebilmesi için aşağıdaki özelliklerden hangisinin bulunması gerekir?",
+      "siklar": {
+        "A": "Eşit güçteki tarafların anlık anlaşmazlığı olması",
+        "B": "Kasıtlı, sürekli ve güç dengesizliği içermesi",
+        "C": "Sadece sınıf içi ders saatlerinde ortaya çıkması",
+        "D": "Özür dilenerek sona eren şakalaşma olması",
+        "E": "Akademik başarı düşüşünden kaynaklanması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Akran zorbalığı üç temel ölçütle tanımlanır: kasıtlılık (bilerek zarar verme amacı), süreklilik/tekrarlanabilirlik ve güç dengesizliği. En güçlü çeldirici olan eşit güçteki tarafların anlık anlaşmazlığı ise zorbalık değil sıradan bir akran çatışmasıdır.",
+      "ilgili_kavramlar": ["Akran Zorbalığı", "Güç Dengesizliği", "Okul Güvenliği"]
+    },
+    {
+      "id": "eb-t9-s05",
+      "kazanim": "Afet ve acil durum planlarında yer alan ekiplerin görevlerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okullarda oluşturulan Sivil Savunma ve Acil Durum Ekiplerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Söndürme ekibi, yangın veya benzeri tehlikelerde ilk müdahaleyi yaparak tehlikenin yayılmasını önlemeye çalışır.\nII. Kurtarma ekibi, acil durumlarda can ve öncelikli malzemelerin güvenli biçimde tahliyesini sağlar.\nIII. İlkyardım ekibi, yaralanan kişilere tıbbi destek gelene kadar temel ilk yardım uygulamalarını yürütür.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Okul acil durum planlarında söndürme ekibi ilk müdahaleyi, kurtarma ekibi tahliyeyi ve ilkyardım ekibi temel tıbbi desteği yürütür. Yalnızca I ve II'yi içeren B seçeneği, tıbbi destek gelene kadar ilk yardım sağlayan ekibi dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": ["Acil Durum Ekipleri", "Sivil Savunma", "Okul Güvenliği"]
+    },
+    {
+      "id": "eb-t9-s06",
+      "kazanim": "İSG risk kontrol hiyerarşisini doğru sıralama ve çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "İş sağlığı ve güvenliğinde risk kontrol hiyerarşisine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. En etkili ve öncelikli kontrol adımı, tehlikeyi kaynağında ortadan kaldırmaktır.\nII. Mühendislik ve idari önlemler, yerine koyma (ikame) adımından önce başvurulması gereken en üst basamaklardır.\nIII. Kişisel koruyucu donanım kullanımı, diğer tüm kontrol önlemleri yetersiz kaldığında son çare olarak uygulanır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "İSG risk kontrol hiyerarşisinde sıra; ortadan kaldırma, yerine koyma (ikame), mühendislik önlemleri, idari önlemler ve son çare olarak kişisel koruyucu donanımdır. II. öncül yanlıştır çünkü yerine koyma (ikame) adımı mühendislik ve idari önlemlerden daha önceliklidir.",
+      "ilgili_kavramlar": ["Risk Kontrol Hiyerarşisi", "İSG", "Kişisel Koruyucu Donanım"]
+    },
+    {
+      "id": "eb-t9-s07",
+      "kazanim": "Okul iklimi ile güvenli okul arasındaki ilişkiyi analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Güvenli bir okul ortamının oluşturulmasına yönelik aşağıdaki yargılardan hangileri doğrudur?\n\nI. Okul güvenliği, yalnızca kamera ve güvenlik görevlisi sayısını artırmakla sınırlı olmayıp olumlu bir okul iklimi ve adil kural uygulamasını gerektirir.\nII. Öğrencilerin kendilerini değerli, saygı gören ve dinlenen bireyler olarak hissetmeleri şiddet ve zorbalık eğilimini azaltır.\nIII. Okul güvenliği, riskli davranışların önlenmesinde öğretmen ve rehberlik servisinin katkısından bağımsız biçimde yalnızca özel güvenlik birimlerince sağlanabilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Güvenli okul; fiziksel önlemlerin yanında olumlu iklim, adil kurallar ve öğrencilerin aidiyet duygusunu kapsar. III. öncül yanlıştır çünkü okul güvenliği yönetim, öğretmenler, rehberlik servisi, veliler ve çevre kurumların ortak sorumluluğunda yürütülen çok paydaşlı bir süreçtir.",
+      "ilgili_kavramlar": ["Güvenli Okul", "Okul İklimi", "Paydaş İş Birliği"]
+    },
+    {
+      "id": "eb-t9-s08",
+      "kazanim": "Siber zorbalık ve dijital güvenlik önlemlerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okullarda siber zorbalığın önlenmesi ve müdahale sürecine ilişkin;\n\nI. Siber zorbalık, geleneksel zorbalıktan farklı olarak okul saatleri dışında ve geniş bir izleyici kitlesi önünde 7/24 sürdürülebilir.\nII. Dijital kanıtların (ekran görüntüsü vb.) silinmeden saklanması ve okul rehberlik servisi ile velilerin sürece dâhil edilmesi müdahale açısından önemlidir.\nIII. Siber zorbalık yalnızca fiziksel temas içermediği için öğrencilerin ruh sağlığı üzerinde kalıcı bir etki oluşturmaz.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Siber zorbalık zaman ve mekân sınırı tanımadan geniş kitlelere yayılabilir ve müdahalede dijital kanıtların korunması ile aile-okul iş birliği kritik önem taşır. III. öncül yanlıştır çünkü siber zorbalık kaygı, depresyon ve okuldan soğuma gibi ciddi psikolojik etkiler doğurabilir.",
+      "ilgili_kavramlar": ["Siber Zorbalık", "Dijital Güvenlik", "Psikososyal Destek"]
+    },
+    {
+      "id": "eb-t9-s09",
+      "kazanim": "Kriz sonrası psikososyal destek sürecinin ilkelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Kriz veya afet sonrasında okullarda yürütülen psikososyal destek çalışmalarına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Öğrencilerin duygularını ifade etmelerine güvenli bir ortam sağlamak ve günlük rutinlere aşamalı dönüşü desteklemek temel amaçlardandır.\nII. Her öğrenci aynı olaya aynı tepkiyi verdiğinden psikososyal destek planları tüm sınıflarda birebir aynı standartta ve bireysel farklılık gözetilmeksizin uygulanmalıdır.\nIII. Uzun süreli travma belirtileri gösteren öğrenciler, okul dışındaki ilgili uzman sağlık kurumlarına yönlendirilmelidir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Psikososyal destek güvenli ifade ortamı sunmayı, rutinlere dönüşü desteklemeyi ve ağır belirtilerde uzman yönlendirmesi yapmayı içerir. II. öncül yanlıştır çünkü krizlere verilen tepkiler yaşa, gelişim düzeyine ve bireysel özelliklere göre farklılık gösterir.",
+      "ilgili_kavramlar": ["Psikososyal Destek", "Travma", "Uzman Yönlendirmesi"]
+    },
+    {
+      "id": "eb-t9-s10",
+      "kazanim": "Okul sağlığı ve hijyen uygulamalarında sorumlulukları belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul sağlığı hizmetleri kapsamında bulaşıcı hastalıkların yayılmasını önlemeye yönelik aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Dersliklerin düzenli havalandırılması ile kantin ve yemekhanelerde gıda güvenliği ve hijyen standartlarının periyodik denetimi temel koruyucu önlemlerdendir.\nII. Ateş ve bulaşıcı hastalık şüphesi taşıyan öğrencilerin velisiyle iletişime geçilerek gerekli sağlık kuruluşuna yönlendirilmesi gerekir.\nIII. Devamsızlık kaybını önlemek adına bulaşıcı hastalık şüphesi bulunan öğrenciler belirtiler geçene kadar sınıfta tutulmaya devam edilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Havalandırma, gıda güvenliği-hijyen denetimi ve bulaşıcı hastalık şüphesi taşıyan öğrencilerin veliyle iş birliği içinde sağlık yönlendirmesinin yapılması koruyucu okul sağlığı ilkelerindendir. III. öncül yanlıştır çünkü şüpheli vakaların sınıfta tutulması bulaşma ve salgın riskini artırır.",
+      "ilgili_kavramlar": ["Okul Sağlığı", "Bulaşıcı Hastalıklar", "Hijyen"]
+    },
+    {
+      "id": "eb-t9-s11",
+      "kazanim": "Okul içi kriz anında okul müdürünün iletişim ve koordinasyon görevlerini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisenin fen laboratuvarında deney sırasında küçük çaplı bir kimyasal duman sızıntısı meydana gelir ve öğrenciler koridora çıkmaya başlar. Okul müdürü bu kriz anında paniği önlemek ve güvenliği sağlamak için öncelikle hangi adımı atmalıdır?",
+      "siklar": {
+        "A": "MEM onayıyla yazılı basın bülteni hazırlayıp kamuoyuna sunmak",
+        "B": "Kriz ekibiyle gün sonu değerlendirme toplantısını başlatmak",
+        "C": "Tahliyeyi başlatıp güvenli alana alarak acil birimleri aramak",
+        "D": "Öğretmenlere yönelik psikolojik destek toplantısı düzenlemek",
+        "E": "Olay yerindeki öğrencilerin yazılı ifadelerini tutanağa geçirmek"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kriz müdahale aşamasında ilk öncelik insan hayatının ve olay mahalli güvenliğinin korunmasıdır; bu nedenle tahliyenin başlatılması, güvenli toplanma alanına geçilmesi ve acil birimlere haber verilmesi gerekir. En güçlü çeldirici olan yazılı ifade alma ve MEM onaylı basın bülteni ise can güvenliği sağlandıktan sonraki aşamalarda yürütülür.",
+      "ilgili_kavramlar": ["Kriz Müdahalesi", "Tahliye", "Acil Durum Yönetimi"]
+    },
+    {
+      "id": "eb-t9-s12",
+      "kazanim": "Okul bahçesindeki fiziksel riskleri İSG bakış açısıyla önceliklendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulda yapılan İSG risk değerlendirmesinde; (1) bahçedeki elektrik panosunun kapağının kırık ve açık olduğu, (2) kantin panosundaki yazıların solduğu ve (3) spor odasındaki minderlerin kenarlarında küçük yıpranmalar bulunduğu tespit edilmiştir.\n\nOkul müdürü kaynaklarını önceliklendirirken risk kontrol ilkelerine göre ilk olarak hangi tedbiri almalıdır?",
+      "siklar": {
+        "A": "Panonun enerjisini kestirip kapağını onartarak tehlikeyi gidermek",
+        "B": "Panonun etrafına güvenlik şeridi çekip yalnızca uyarı levhası asmak",
+        "C": "Spor minderlerini yenileyip pano onarımını sonraki döneme bırakmak",
+        "D": "Öğretmenlerden teneffüste panonun önünde nöbet tutmalarını istemek",
+        "E": "Öğrencilere panodan uzak durmaları yönünde toplu uyarı yapmak"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Risk değerlendirmesinde olasılık ve şiddet düzeyi en yüksek olan, hayati tehlike doğuran açık elektrik panosu İSG kontrol hiyerarşisine göre derhâl kaynağında giderilmelidir. En güçlü çeldirici olan güvenlik şeridi ve uyarı levhası idari önlem düzeyinde kaldığı için enerjiyi kesip onarım yapmanın yerini tutamaz.",
+      "ilgili_kavramlar": ["İSG Risk Önceliklendirme", "Fiziksel Riskler", "Okul Güvenliği"]
+    },
+    {
+      "id": "eb-t9-s13",
+      "kazanim": "Akran zorbalığı olayında okul yönetiminin izlemesi gereken doğru yolu belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda bir öğrencinin teneffüslerde sürekli olarak bir grup tarafından alaya alındığı ve eşyalarının saklandığı bilgisi sınıf öğretmenine ulaşır. Bu durum karşısında okul yönetimi ve rehberlik servisi aşağıdaki yaklaşımlardan hangisini sergilemelidir?",
+      "siklar": {
+        "A": "Önce disiplin cezası uygulayıp veli bilgilendirmesini ertelemek",
+        "B": "Tarafları rehberlikte yüzleştirip karşılıklı özür dilemelerini istemek",
+        "C": "Mağduru koruyup şubeler arası değişiklikle gerginliği azaltmak",
+        "D": "Ayrı görüşüp rehberlik planlamak ve veliyle iş birliği kurmak",
+        "E": "Sınıf öğretmeninden süreci gözlemlemesini isteyip müdahale etmemek"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Akran zorbalığına müdahalede taraflarla ayrı ayrı görüşülmesi, mağdurun güvende hissettirilmesi, zorbalık yapan öğrenciye yönelik davranış değiştirici rehberlik yapılması ve veli iş birliği esastır. En güçlü çeldirici olan tarafları yüzleştirerek özür diletme yaklaşımı güç dengesizliği nedeniyle mağdurda ikincil travmaya yol açabileceğinden önerilmez.",
+      "ilgili_kavramlar": ["Akran Zorbalığı", "Rehberlik Müdahalesi", "Veli İş Birliği"]
+    },
+    {
+      "id": "eb-t9-s14",
+      "kazanim": "Deprem sonrası okulun yeniden açılma ve psikososyal destek sürecini planlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bölgede yaşanan bir deprem sonrasında binaların yapısal güvenliği uzman ekiplerce onaylanarak eğitime yeniden başlanmasına karar verilmiştir. Okul müdürü, öğrencilerin okula uyumunu ve psikolojik iyi oluşlarını desteklemek için ilk hafta hangi uygulamaya ağırlık vermelidir?",
+      "siklar": {
+        "A": "Ders eksiklerini kapatmak için hızlandırılmış telafi programı başlatmak",
+        "B": "Psikososyal destek etkinlikleri ve rutinlere aşamalı dönüş planlamak",
+        "C": "Önceki akademik düzeyi görmek amacıyla hazırbulunuşluk sınavı yapmak",
+        "D": "Sınıflarda deprem tatbikatını ve tahliye provasını sıkça tekrarlamak",
+        "E": "Afet konusunu gündemde tutmadan doğrudan yıllık plana devam etmek"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Afet sonrası iyileştirme aşamasında öncelik akademik baskı kurmak değil, öğrencilerin güven duygusunu yeniden inşa etmek, psikososyal destek sağlamak ve günlük rutinlere kademeli geçişi kolaylaştırmaktır. En güçlü çeldirici olan hızlandırılmış telafi programı veya hazırbulunuşluk sınavı ise erken dönemde öğrencilerde ek kaygı ve tükenmişlik yaratabilir.",
+      "ilgili_kavramlar": ["Afet Sonrası İyileştirme", "Psikososyal Destek", "Okula Uyum"]
+    },
+    {
+      "id": "eb-t9-s15",
+      "kazanim": "Okul-veli-emniyet iş birliğiyle güvenli okul çevresi oluşturma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okul çıkış saatlerinde okul kapısı önünde yetkisiz kişilerin beklediğini ve trafik akışının öğrencilerin güvenliğini tehdit ettiğini gözlemleyen bir okul müdürü, sorunu kalıcı olarak çözmek için aşağıdakilerden hangisini yapmalıdır?",
+      "siklar": {
+        "A": "Kapı önündeki nöbetçi öğretmen sayısını artırıp ek talimat vermek",
+        "B": "Çıkış saatlerini kademelendirerek okul içi yoğunluğu azaltmak",
+        "C": "Okul girişine uyarı levhaları yerleştirip kamera kayıtlarını incelemek",
+        "D": "Veli bilgilendirme toplantısı yapıp çocukları zamanında almayı istemek",
+        "E": "OAB, emniyet ve yerel yönetimle giriş-çıkış ve trafik düzeni kurmak"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Güvenli Çevre - Güvenli Okul yaklaşımı, okul çevresindeki trafik ve asayiş sorunlarının okul yönetimi, okul aile birliği, emniyet ve yerel yönetim iş birliğiyle kalıcı biçimde çözülmesini öngörür. En güçlü çeldirici olan nöbetçi öğretmen sayısını artırmak veya çıkışları kademelendirmek okul içi bir tedbir olduğundan okul dışındaki yetkisiz kişileri ve trafik riskini kalıcı olarak çözmez.",
+      "ilgili_kavramlar": ["Güvenli Okul Çevresi", "Kurumlar Arası İş Birliği", "Okul Trafik Güvenliği"]
+    }
+  ]
+}

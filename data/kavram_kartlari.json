@@ -1,0 +1,724 @@
+{
+  "kartlar": [
+    {
+      "id": "kk-m1-01",
+      "modul_id": "modul-1",
+      "kavram": "Ontolojik Bütünlük (Ruh ve Beden Bütünlüğü)",
+      "tanim": "İnsanın ruh ve bedenden oluşan bir varlık olarak bedensel, zihinsel, ruhsal ve sosyal yönlerinin dengeli geliştirilmesini ifade eder. Kişinin kendi kendini yönetmesi temel koşul olup akıl ve vicdanın birlikte hareket etmesiyle sağlanır.",
+      "karistirilan_kavram": "Aksiyolojik Olgunluk",
+      "farki": "Ontolojik bütünlük insana bakışı, ruh-beden sağlığını ve akıl-vicdan dengesiyle öz yönetimi ifade ederken; aksiyolojik olgunluk değerlere bakışı, etik-estetik yargıların olgunlaşmasını kapsar ve Erdem-Değer-Eylem Çerçevesi'nin temelini oluşturur."
+    },
+    {
+      "id": "kk-m1-02",
+      "modul_id": "modul-1",
+      "kavram": "Epistemolojik Bütünlük (Bilgi ve Bilgelik)",
+      "tanim": "Çok yönlü düşünmeyi amaçlar; öğrencinin nasıl düşündüğü, bilgiye nasıl eriştiği ve bilgiyi günlük sorunları çözme ile ahlaki karar almada nasıl kullandığıyla ilgilidir. Bilgi ve erdemin birleşiminden doğan 'bilgelik' ile tamamlanır.",
+      "karistirilan_kavram": "Zamansal Bütünlük",
+      "farki": "Epistemolojik bütünlük bilgiye bakış (bilgi + erdem = bilgelik) boyutudur; zamansal bütünlük ise eğitim sürecine bakış olup eğitimin geçmişten geleceğe uzanmasını ve toplumun tarihsel tecrübesinin sürece dâhil edilmesini ifade eder."
+    },
+    {
+      "id": "kk-m1-03",
+      "modul_id": "modul-1",
+      "kavram": "Yetkinlik vs. Erdem",
+      "tanim": "TYMM öğrenci profilinin merkezindeki birbirini tamamlayan iki değerdir. Yetkinlik, belli bir alanda gerekli bilgi ve becerilere sahip olmayı; erdem ise ruhsal olgunluğu ve ahlaken övülen meziyetleri kapsar.",
+      "karistirilan_kavram": "Akademik Başarı / Karakter İkiliği",
+      "farki": "Modelde yetkinlik salt sınav başarısına, erdem ise soyut bir temenniye indirgenmez; bilgi, beceri, eğilim ve değerler birlikte gözetilerek 'Yetkin ve Erdemli İnsan' profili bütünleştirilir."
+    },
+    {
+      "id": "kk-m1-04",
+      "modul_id": "modul-1",
+      "kavram": "Beden Sağlığı vs. Ruh Sağlığı Faktörleri",
+      "tanim": "Ontolojik bütünlükte sağlık; bedenen, ruhen ve sosyal açıdan iyilik hâlidir. Beden sağlığı beslenme, uyku, egzersiz ve bağımlılıktan kaçınmaya; ruh sağlığı sorumluluk, irade, disiplin, ahlaki değerler, inanç, vatanseverlik, merhamet, şefkat ve seçiciliğe bağlıdır.",
+      "karistirilan_kavram": "Ruh Kavramının Yalnızca Duygusal Boyut Sanılması",
+      "farki": "Ortak Metin'de 'ruh' yalnızca duygusal alanı değil, kişinin benliğini meydana getiren entelektüel, ahlaki ve duygusal yetilerin tümünü ifade eder; 'Sağlıklı' profili de manevi sağlığı korumayı doğrudan içerir."
+    },
+    {
+      "id": "kk-m1-05",
+      "modul_id": "modul-1",
+      "kavram": "Aklıselim, Kalbiselim, Zevkiselim ve Beş Temel Denge",
+      "tanim": "TYMM; medeniyetimizin üzerine inşa edildiği aklıselim, kalbiselim ve zevkiselim nesiller yetiştirmek için beş temel dengeyi gözetir: madde-mana, akıl-duygu, nefis-vicdan, insan-toplum ve zaman-mekân dengesi.",
+      "karistirilan_kavram": "Birey-Ekonomi veya Yalnızca Bilişsel Denge Çeldiricileri",
+      "farki": "Beş dengenin tam listesi madde-mana, akıl-duygu, nefis-vicdan, insan-toplum ve zaman-mekândır; piyasa/ekonomi eksenli ifadeler bu beş temel denge arasında yer almaz."
+    },
+    {
+      "id": "kk-m1-06",
+      "modul_id": "modul-1",
+      "kavram": "Eğitim Hakkı ve Eğitim Ödevi",
+      "tanim": "TYMM'de eğitim herkesin hayat boyu erişiminin teminat altına alındığı temel bir 'hak'; toplumsal güvenlik, refah ve birlikteliğimizin pekiştirilmesi bağlamında ise aynı zamanda bir 'ödev' olarak görülür.",
+      "karistirilan_kavram": "Farklılıkları Görmezden Gelen Tek Tip Eşitlik",
+      "farki": "Model fırsat eşitliğini farklılıkları yok sayarak değil; inanç, kimlik veya sosyoekonomik durum kaynaklı olası dezavantajları giderici tedbirlerle adil bir eğitim sürecini tahkim ederek sağlar."
+    },
+    {
+      "id": "kk-m1-07",
+      "modul_id": "modul-1",
+      "kavram": "Bilme ve Sorumluluk Bütünlüğü",
+      "tanim": "TYMM'de bilme ile sorumluluk birbirini bütünleyen iki temel kavramdır. Bilginin kendisi kadar bilgiye sahip olmayla üstlenilen sorumluluk da esastır; sorumluluk kişinin kendisiyle birlikte çevreye, topluma, insanlığa ve tüm kâinata yöneliktir.",
+      "karistirilan_kavram": "Yalnızca Bireysel Görev Sorumluluğu",
+      "farki": "Buradaki sorumluluk sadece ödev/görev tamamlamak değil, sahip olunan bilgi ve mefkûre ile toplumu ve ülkesini imar eden ahlaki eylemlere yönelmektir."
+    },
+    {
+      "id": "kk-m1-08",
+      "modul_id": "modul-1",
+      "kavram": "Disiplinler Arası vs. Disiplinler Üstü / Ötesi Yaklaşımlar",
+      "tanim": "TYMM'de eğitim süreçlerini zenginleştirmek üzere disiplinler arası yaklaşımlar esas alınır; ancak bununla sınırlı kalınmayıp gerektiğinde disiplinler üstü ve disiplinler ötesi yaklaşımlardan da yararlanılır.",
+      "karistirilan_kavram": "Yalnızca Disiplinler Arası Yaklaşımla Sınırlılık",
+      "farki": "Sınavlarda 'disiplinler üstü ve ötesi yaklaşımlardan kaçınılır' çeldiricisi sık kullanılır; oysa Ortak Metin hem temel yaklaşımda hem program dışı etkinliklerde bu yaklaşımlardan yararlanıldığını açıkça yazar."
+    },
+    {
+      "id": "kk-m1-09",
+      "modul_id": "modul-1",
+      "kavram": "Süreç Detaylı vs. Esnek Tasarıma Dayalı Öğretim Programı",
+      "tanim": "Süreç detaylı yapı, tutarlılık ve uygulama birliğinin kritik olduğu derslerde tüm sürece ayrıntılı rehberlik eder. Esnek tasarıma dayalı yapı ise çıktı, içerik ve programlar arası bileşenleri belirleyip yaşantı ve ölçme kurgusunda öğretmene hareket alanı tanır.",
+      "karistirilan_kavram": "Esnek Yapıda Eğilimlerin İsteğe Bağlı Olduğu Yanılgısı",
+      "farki": "Esnek tasarıma dayalı öğretim programında dahi öğrenme-öğretme uygulamaları tasarlanırken eğilimleri ve programlar arası bileşenleri dikkate almak zorunludur."
+    },
+    {
+      "id": "kk-m1-10",
+      "modul_id": "modul-1",
+      "kavram": "Çerçeve Öğretim Programları vs. Ders Bilgi Formları",
+      "tanim": "Mesleki ve teknik eğitimde ulusal meslek standartlarına uygun ve sektör iş birliğiyle TYMM beceri örgüsüne göre 'çerçeve öğretim programları' geliştirilir; yeterliklerin öğrenme-öğretme süreçleriyle bütünleştirilmesi ise 'ders bilgi formlarında' detaylandırılır.",
+      "karistirilan_kavram": "Genel Eğitim Süreç Detaylı Programları",
+      "farki": "Mesleki eğitimde alan/dal temel becerileri yine eğilim, değer, kavramsal beceri, okuryazarlık ve SDB ile ilişkilendirilir; uygulama detayı ise ders bilgi formlarında yer alır."
+    },
+    {
+      "id": "kk-m1-11",
+      "modul_id": "modul-1",
+      "kavram": "Bütüncül Eğitim Yaklaşımı → TYMM → Program Tasarımı",
+      "tanim": "Bütüncül eğitim yaklaşımı TYMM'nin kuramsal temelidir; TYMM tüm bileşenleri sistematik yapıda birleştiren modeldir; Program Tasarımı ise bu temel yaklaşımı ve öğrenci profilini gerçekleştiren ilke ve yapıdır.",
+      "karistirilan_kavram": "Kuram, Model ve Tasarım Katmanlarının Karıştırılması",
+      "farki": "En üst kuramsal temel 'Bütüncül Eğitim Yaklaşımı', onu bileşenlere dönüştüren çatı 'Türkiye Yüzyılı Maarif Modeli', ders programlarına yansıtan uygulama katmanı ise 'Program Tasarımı'dır."
+    },
+    {
+      "id": "kk-m1-12",
+      "modul_id": "modul-1",
+      "kavram": "Estetik Profili vs. Bilge Profili",
+      "tanim": "Estetik profili; güzelliğe duyarlı, olgun, seçici, zarif, ölçülü ve sanatsal yeteneklerini bilen-kullanan bileşenlerini içerir. Bilge profili ise bağımsız-özgür düşünen, belagat sahibi, bilgilerini paylaşan, ilme ulaşan ve estetik duyarlılık sahibi bileşenlerinden oluşur.",
+      "karistirilan_kavram": "'Estetik Duyarlılık Sahibi' ve 'Belagat Sahibi' Yerleşimi",
+      "farki": "Adında estetik geçmesine rağmen 'Estetik duyarlılık sahibi' alt bileşeni Bilge profilinde yer alır; 'Güzelliğe duyarlı, seçici, zarif, ölçülü, olgun' ise Estetik profilindedir."
+    },
+    {
+      "id": "kk-m1-13",
+      "modul_id": "modul-1",
+      "kavram": "Cesaretli Profili vs. İradeli Profili",
+      "tanim": "Cesaretli; yiğit-mert, risk alan, inisiyatif alan, öfkesini kontrol eden, destekleyici ve girişimci bileşenlerinden oluşur. İradeli; kararlı-iddialı, tutarlı, ilkeli, kendine güvenen, öfkesini kontrol eden ve sorumluluk alan bileşenlerini içerir.",
+      "karistirilan_kavram": "'Öfkesini Kontrol Eden' ve 'Kendine Güvenen' Bileşenleri",
+      "farki": "'Öfkesini kontrol eden' hem Cesaretli hem İradeli altında ortak yer alan tek bileşendir. 'Kendine güvenen' ve 'sorumluluk alan' İradeli'ye; 'risk alan, inisiyatif alan, destekleyici ve girişimci' ise Cesaretli'ye aittir."
+    },
+    {
+      "id": "kk-m1-14",
+      "modul_id": "modul-1",
+      "kavram": "Sorgulayıcı Profili vs. Üretken Profili",
+      "tanim": "Sorgulayıcı; meraklı, eleştirel düşünen, araştırmacı, esnek, iş birliği yapan ve problem çözen bileşenlerini taşır. Üretken; hayal-hedefleri olan, çalışkan, öğrenmeye istekli, azimli-sabırlı, iletişime-dayanışmaya açık ve yaratıcı bileşenlerinden oluşur.",
+      "karistirilan_kavram": "'Yaratıcı' ve 'İş Birliği Yapan' Yerleşimi",
+      "farki": "'İş birliği yapan' ve 'esnek' Sorgulayıcı profilinde yer alırken; 'yaratıcı', 'öğrenmeye istekli' ve 'iletişime-dayanışmaya açık' Üretken profilinde yer alır."
+    },
+    {
+      "id": "kk-m1-15",
+      "modul_id": "modul-1",
+      "kavram": "Vatansever Profili vs. Ahlaklı Profili",
+      "tanim": "Vatansever; bayrağını seven, Türkçeye sahip çıkan, vatanını-milletini seven ve savunan, gelişmiş devlet bilincine sahip, ülke çıkarlarını üstün tutan, vatandaşlık hak-sorumluluklarını bilen ve millî kültüre bağlı bileşenlerini kapsar.",
+      "karistirilan_kavram": "'Türkçeye Sahip Çıkan' ve 'Toplumsal Sorunlara Duyarlı' Ayrımı",
+      "farki": "'Türkçeye sahip çıkan' Bilge değil Vatansever profilindedir; buna karşılık 'Tabiata ve toplumsal sorunlara duyarlı' bileşeni Vatansever değil Ahlaklı profili altında yer alır."
+    },
+    {
+      "id": "kk-m2-01",
+      "modul_id": "modul-2",
+      "kavram": "Erdem — Değer — Eylem Zinciri",
+      "tanim": "Erdemler eğitim-öğretim sonucunda kazandırılması hedeflenen kişiliğin güçlü yanlarıdır; değerler yaşantılarla geliştirilip kişiyi erdemlere ulaştıran yapılardır; eylemler ise sahip olunan değerlerin gözlemlenebilir davranışlara yansımasıdır.",
+      "karistirilan_kavram": "Soyut Tanımdan Eyleme Tek Yönlü Öğretim",
+      "farki": "Modelin ana akışı 'eylemlerden değerlere, değerlerden erdemli insana' ve oradan 'Huzurlu Aile ve Toplum' ile 'Yaşanabilir Çevrede Huzurlu İnsan' nihai hedeflerine ulaşmaktır; değerler yalnızca soyut tanımla değil yaşantı ve eylemle içselleştirilir."
+    },
+    {
+      "id": "kk-m2-02",
+      "modul_id": "modul-2",
+      "kavram": "Sade — Tutarlı — Kullanılabilir (Tasarım İlkeleri)",
+      "tanim": "Erdem-Değer-Eylem Çerçevesi; eğitim-öğretimde mutlaka yer alması gereken değerleri içermesi açısından 'sade', değer alanları ve değerlerin birbirleriyle ilişkileri açısından 'tutarlı', kolay uygulanabilir olması açısından da 'kullanılabilir' tasarlanmıştır.",
+      "karistirilan_kavram": "Tasarım İlkelerinin Gerekçelerinin Birbirine Karıştırılması",
+      "farki": "'Sade' ilkesi uygulama kolaylığını değil mutlaka yer alması gereken değerleri içermeyi; 'tutarlı' ilkesi değer alanları ve değerler arası ilişki bütünlüğünü; 'kullanılabilir' ilkesi ise kolay uygulanabilirliği ifade eder."
+    },
+    {
+      "id": "kk-m2-03",
+      "modul_id": "modul-2",
+      "kavram": "Kaynaşık ve Birikimli Yapı",
+      "tanim": "Değerler ve eylemleri öğretim programında alan içeriğinden ve becerilerden ayrık değil 'programa kaynaşık' olarak işlenir; dikey düzlemde ise öğrencilerin gelişim özellikleri gözetilerek 'birikimli' ve sarmal bir yapıda desteklenir.",
+      "karistirilan_kavram": "Ayrık Ders ve Hiyerarşik Kademe Sıralaması",
+      "farki": "Ortak Metin, değerlerin dikey düzlemde 'hiyerarşik bir yapıda değil' birikimli olarak işlendiğini ve tek bir ders, ünite ya da kademede bitmeyip okul öncesinden ortaöğretim sonuna kadar sarmal sürdürüldüğünü açıkça belirtir."
+    },
+    {
+      "id": "kk-m2-04",
+      "modul_id": "modul-2",
+      "kavram": "Üç Çatı Değer (Saygı, Sorumluluk, Adalet)",
+      "tanim": "Diğer bütün değerler ile yoğun kesişim noktaları bulunan ve çerçevedeki tüm değer alanlarını kuşatan üç temel değer yapısıdır: Saygı (D14), Sorumluluk (D16) ve Adalet (D1).",
+      "karistirilan_kavram": "Sevgi, Dürüstlük veya Vatanseverliğin Çatı Değer Sanılması",
+      "farki": "Sevgi, dürüstlük ve vatanseverlik çok önemli olmalarına rağmen çatı değer değildir; bunlar 'Aile ve Sosyal Çevre (Huzurlu Aile ve Toplum)' değer alanında yer alır. Çatı değerler yalnızca Saygı, Sorumluluk ve Adalet'tir."
+    },
+    {
+      "id": "kk-m2-05",
+      "modul_id": "modul-2",
+      "kavram": "Merhamet (Fiziksel Çevre Alanı)",
+      "tanim": "İnsanlara ve diğer canlılara karşı vicdanlı, şefkatli, sevgi dolu, duyarlı ve sorumlu olmayı kapsar (D9). Alt boyutları: vicdanlı olmak, şefkatli olmak, insanı ve doğayı sevmek.",
+      "karistirilan_kavram": "Merhamet'in Aile ve Sosyal Çevre Alanında Sanılması",
+      "farki": "Günlük çağrışımı sosyal ilişkiler olsa da Ortak Metin'de Merhamet, doğa ve tüm canlılara şefkat boyutuyla 'Fiziksel Çevre (Yaşanabilir Çevre)' alanındaki 4 değerden (Temizlik, Duyarlılık, Estetik, Merhamet) biri olarak sınıflandırılmıştır."
+    },
+    {
+      "id": "kk-m2-06",
+      "modul_id": "modul-2",
+      "kavram": "Tasarruf (İnsan / Huzurlu İnsan Alanı)",
+      "tanim": "Maddi kaynakları planlı ve kontrollü harcamayı, israftan kaçınmayı, tutumlu olmayı, birikim yapmayı, sahip olduklarının değerini bilmeyi ve bilinçli tüketici olmayı kapsar (D17).",
+      "karistirilan_kavram": "Tasarruf'un Fiziksel Çevre Alanında Sanılması",
+      "farki": "Enerji tasarrufu, doğal kaynaklar ve geri dönüşüm göstergeleri içerse de Ortak Metin'de Tasarruf 'daha çok katkı sağladığı alan' ölçütüyle Fiziksel Çevre değil 'İnsan (Huzurlu İnsan)' değer alanına yerleştirilmiştir."
+    },
+    {
+      "id": "kk-m2-07",
+      "modul_id": "modul-2",
+      "kavram": "D16. Sorumluluk (Çatı Değer) vs. E2.2. Sorumluluk (Sosyal Eğilim)",
+      "tanim": "D16. Sorumluluk, kendisine ve çevresine karşı görevlerini tam ve zamanında yerine getirmeyi ve sonuçlarını kabul etmeyi kapsayan çatı değerdir; E2.2. Sorumluluk ise karar ve eylemlerin sonuçlarını üstlenip gerektiğinde hesap vermeye ilişkin zihinsel örüntüleri ifade eden sosyal eğilimdir.",
+      "karistirilan_kavram": "İki Kavramın Tek Bir Bileşene İndirgenmesi",
+      "farki": "TYMM'nin döngüsel örgüsünde Sorumluluk hem Programlar Arası Bileşenlerde çatı değer (D16), hem Eğilimlerde sosyal eğilim (E2.2), hem de SDB3.3'te 'Sorumlu Karar Verme' becerisi olarak farklı katmanlarda birbirini besler."
+    },
+    {
+      "id": "kk-m2-08",
+      "modul_id": "modul-2",
+      "kavram": "Adalet ve Eşitlik Ayrımı ile Adalet-Merhamet Dengesi (D1.3)",
+      "tanim": "D1. Adalet değerinin 'Ölçülü ve dengeli olmak' alt boyutunda (D1.3) adalet ve merhamet arasındaki dengeyi sağlama (D1.3.1), davranışları hukuki ve ahlaki değerlendirme (D1.3.3) ile adalet ve eşitlik kavramlarını ayırt etme (D1.3.4) yer alır.",
+      "karistirilan_kavram": "Adaletin Herkese Mekanik Olarak Aynı Muameleyi Yapmak Sanılması",
+      "farki": "Ek-12, adalet ile eşitliğin aynı şey olmadığını ayırt etmeyi (D1.3.4) ve görev paylaşımında yeterliği esas alan liyakati (D1.4) doğrudan Adalet değerinin kurucu göstergeleri arasında tanımlar."
+    },
+    {
+      "id": "kk-m2-09",
+      "modul_id": "modul-2",
+      "kavram": "D8.3.3 Mahremiyet ve Suç Bildirimi Sınırı",
+      "tanim": "D8. Mahremiyet değeri kişisel alanı, dijital bilgi gizliliğini, aile içi özel alanı ve sosyal ilişkilerdeki sınırları korumayı kapsar; İnsan (Huzurlu İnsan) alanında yer alır.",
+      "karistirilan_kavram": "Aile İçi Gizliliğin Suç Durumlarını da Örtbas Etmeyi Gerektirdiği Yanılgısı",
+      "farki": "Ek-12'deki D8.3.3 göstergesi çok net bir sınır çizer: Aile içi ilişkilerde gizliliğe önem verir, ancak suç teşkil edecek bir durumu gizli tutmamasını gizliliğin bir ihlali değil gereği olarak değerlendirir."
+    },
+    {
+      "id": "kk-m2-10",
+      "modul_id": "modul-2",
+      "kavram": "D12. Sabır — Bilinçli Bekleyiş ve Yanlışla Mücadele",
+      "tanim": "Olumlu bakış açısına sahip olmayı, zor durumlara dayanmayı, istikrarlı davranmayı, süreci yönetmeyi ve duygu-düşünce-eylem kontrolünü kapsar (D12). İnsan (Huzurlu İnsan) alanında yer alır.",
+      "karistirilan_kavram": "Sabrın Edilgenlik ve Haksızlığa Boyun Eğme Sanılması",
+      "farki": "Ek-12'de D12.3.4 'Sabrın yanlışa boyun eğmek değil onunla mücadele etmek anlamına geldiğini bilir' ve D12.3.5 'Sabrın bilinçli ve etkin bir bekleyiş süreci olduğunu fark eder' ifadeleriyle sabrın aktif niteliğini vurgular."
+    },
+    {
+      "id": "kk-m2-11",
+      "modul_id": "modul-2",
+      "kavram": "D3. Çalışkanlık — Hırs vs. Azim ve Akademik Dürüstlük",
+      "tanim": "Disiplinli, planlı, istikrarlı olmayı; bilimselliğe önem vermeyi, iç motivasyon (ilgi, merak, gelişim, özerklik, keşif) ve hayat boyu öğrenmeyi kapsar. İnsan (Huzurlu İnsan) alanındadır.",
+      "karistirilan_kavram": "Akademik Dürüstlüğün Yalnızca D6. Dürüstlük Altında Sanılması",
+      "farki": "Ek-12'de hırs ile azim ayrımı D3.1.1 altında, ödev ve sorumluluklarını akademik dürüstlüğe uygun yerine getirme ise D6. Dürüstlük değil D3.3.7 koduyla Çalışkanlık (Araştırmacı ve sorgulayıcı olmak) altında yer alır."
+    },
+    {
+      "id": "kk-m2-12",
+      "modul_id": "modul-2",
+      "kavram": "D10. Mütevazılık — Öz Güven vs. Kibir Ayrımı",
+      "tanim": "Kendini bilmeyi; gösterişten ve kibirden uzak, sade, sabırlı, saygılı, duyarlı ve yapıcı olmayı kapsar (D10). Özgeci (diğerkâm) davranışları ve hataları değerlendirmeyi içerir.",
+      "karistirilan_kavram": "Mütevazılığın Öz Saygı veya Öz Güven Eksikliği Sanılması",
+      "farki": "Ek-12'ye göre mütevazı insanlar öz saygıya sahiptir (D10.1.2), kibir ile öz güven ayrımını yapar (D10.2.3) ve başarı ile yeteneklerini küçümsemeden nesnel olarak değerlendirir (D10.2.2)."
+    },
+    {
+      "id": "kk-m2-13",
+      "modul_id": "modul-2",
+      "kavram": "D15.5 Misafirperverlik (Sevgi) vs. D20. Yardımseverlik",
+      "tanim": "Misafirperverlik, kültürümüzde misafir ağırlamanın yerini bilmeyi, güler yüzlü olmayı, turist/göçmen/mülteci/sığınmacılara konuksever davranmayı ve ikramda bulunmayı kapsayan D15. Sevgi alt boyutudur.",
+      "karistirilan_kavram": "Misafirperverliğin D20. Yardımseverlik Alt Boyutu Sanılması",
+      "farki": "D20. Yardımseverlik; cömertlik, dayanışma-fedakârlık, iyilikseverlik ve gönüllülükten oluşur (yardımda mahremiyet D20.3.7 buradadır). Misafirperverlik ve konukseverlik göstergeleri ise Ek-12'de D15.5 koduyla Sevgi değerinin altındadır."
+    },
+    {
+      "id": "kk-m2-14",
+      "modul_id": "modul-2",
+      "kavram": "D5.3 Afet Bilinci (Duyarlılık) vs. D18. Temizlik ve D13. Sağlıklı Yaşam",
+      "tanim": "D5. Duyarlılık; insana-topluma değer verme (şiddete karşı çıkma dâhil), çevreye-canlılara değer verme ve afet bilinci (afet öncesi-esnası-sonrası, stres-kaygı yönetimi) boyutlarından oluşur ve Fiziksel Çevre alanındadır.",
+      "karistirilan_kavram": "Afet Bilincinin Yalnızca Sorumluluk, Kişisel Bakımın Yalnızca Sağlıklı Yaşam Altında Sanılması",
+      "farki": "Afet bilinci alt başlığı D5.3 (Duyarlılık) altındadır. Kişisel temizlik ve bakım alt başlığı D18.1 (Temizlik — Fiziksel Çevre) altında yer alırken, beslenme, uyku, ergonomi ve davranış bağımlılığı D13 (Sağlıklı Yaşam — İnsan) altındadır."
+    },
+    {
+      "id": "kk-m2-15",
+      "modul_id": "modul-2",
+      "kavram": "D11. Özgürlük — Gerçek Cesaret ve Özgürlük Sınırları",
+      "tanim": "Cesur, girişimci ve kararlı olmayı; özgürlüklerini kullanırken kişisel ve toplumsal haklara saygı göstermeyi kapsar (D11). Aile ve Sosyal Çevre alanında yer alır.",
+      "karistirilan_kavram": "Özgürlüğün Sınırsız Tercih Hakkı veya D8. Mahremiyet ile Aynı Şey Sanılması",
+      "farki": "D11. Özgürlük; gerçek cesaretin akıl ve irade birleşimi olduğunu (D11.1.6), gruba ait olmak için kendisi olmaktan ödün vermemeyi ve hayır diyebilmeyi (D11.2.3, D11.2.7) ve kendine zarar verecek davranışların özgürlükle bağdaşmadığını (D11.3.4) vurgular."
+    },
+    {
+      "id": "kk-m3-01",
+      "modul_id": "modul-3",
+      "kavram": "Temel Beceriler (KB1)",
+      "tanim": "Karmaşık bir süreç gerektirmeden edinilen, doğrudan gözlenebilen eylemleri (saymak, okumak, yazmak, çizmek, bulmak, seçmek, belirlemek, işaret etmek, ölçmek, sunmak, çevirmek, kaydetmek) ifade eder.",
+      "karistirilan_kavram": "Bütünleşik Beceriler (KB2)",
+      "farki": "Temel beceriler karmaşık süreç modellemesi gerektirmezken bütünleşik beceriler süreç bileşenleriyle modellenebilen 20 eylemden oluşur; ayrıca ikisi arasında katı bir aşamalılık ilişkisi bulunmaz."
+    },
+    {
+      "id": "kk-m3-02",
+      "modul_id": "modul-3",
+      "kavram": "Gözleme Dayalı Tahmin Etme (KB2.11)",
+      "tanim": "Mevcut olay, konu veya durum ile ilgili ön gözlemlerden ya da deneyimlerden yola çıkarak ilişkilendirme, çıkarım yapma ve buna ilişkin yargıda bulunma becerisidir.",
+      "karistirilan_kavram": "Mevcut Bilgiye/Veriye Dayalı Tahmin Etme (KB2.12)",
+      "farki": "KB2.11 ön gözlem ve deneyimlere dayalı çıkarım yaparken, KB2.12 eldeki veriler üzerinde kurala dayalı hesaplamalar yaparak ileriye yönelik yargıda bulunmayı gerektirir."
+    },
+    {
+      "id": "kk-m3-03",
+      "modul_id": "modul-3",
+      "kavram": "Yapılandırma Becerisi (KB2.13)",
+      "tanim": "Mevcut olayı inceleyerek hiyerarşik, nedensel ya da mantıksal ilişkiler ortaya koyma ve tespit edilen ilişkilerle ön bilgilerden yararlanarak uyumlu bir bütün oluşturma sürecidir.",
+      "karistirilan_kavram": "Sentezleme Becerisi (KB2.20)",
+      "farki": "Yapılandırma mevcut ilişkileri ön bilgilerle uyumlu bir bütüne dönüştürürken, Sentezleme parçaları belirleyip aralarında ilişki kurarak özgün (yeni) bir bütün oluşturmayı hedefler."
+    },
+    {
+      "id": "kk-m3-04",
+      "modul_id": "modul-3",
+      "kavram": "Yorumlama Becerisi (KB2.14)",
+      "tanim": "Mevcut olayı, konuyu veya durumu inceleyip bağlamından koparmadan dönüştürerek kendi ifadeleriyle nesnel, doğru ve anlamı değiştirmeyecek şekilde yeniden ifade etmektir.",
+      "karistirilan_kavram": "Yansıtma Becerisi (KB2.15)",
+      "farki": "Yorumlama mevcut bir olayı bağlamını koruyarak yeniden açıklamaya odaklanırken, Yansıtma bir durumu gelecekteki durumlara uygulamak için deneyimi gözden geçirme, çıkarım yapma ve değerlendirme sürecidir."
+    },
+    {
+      "id": "kk-m3-05",
+      "modul_id": "modul-3",
+      "kavram": "Çelişki Giderme Becerisi (KB2.1)",
+      "tanim": "İki veya daha fazla olay, konu ya da durum arasındaki tutarsızlığın yerini belirleyip olası yolları araştırarak uygun yolu seçip uygulama ve elde edilen çözümü değerlendirme çabasıdır.",
+      "karistirilan_kavram": "Tartışma Becerisi (KB2.18)",
+      "farki": "Çelişki giderme durumlar arasındaki tutarsızlığı çözmeye dönük eylem planına odaklanırken, Tartışma görüşleri mantıksal temellendirme, başka görüşlerle kıyaslayıp çelişkileri tespit etme ve çürütme veya kabul etme sürecidir."
+    },
+    {
+      "id": "kk-m3-06",
+      "modul_id": "modul-3",
+      "kavram": "Değerlendirme Becerisi (KB2.17)",
+      "tanim": "Mevcut olaya, konuya veya duruma ilişkin ölçüt belirleyerek ölçme yapmayı ve ölçme sonuçlarını belirlenen ölçütlerle karşılaştırarak yargıda bulunmayı ifade eder.",
+      "karistirilan_kavram": "Mantıksal Denetleme Becerisi (KB2.19)",
+      "farki": "Değerlendirme ölçüt belirleyip ölçme sonuçlarını karşılaştırmaya dayanırken, Mantıksal Denetleme bir önerme veya çıkarımı formel (biçimsel) olarak akıl ilkeleri ve akıl yürütme biçimlerine göre dönüştürüp kuralları uygulayarak yargılamayı ifade eder."
+    },
+    {
+      "id": "kk-m3-07",
+      "modul_id": "modul-3",
+      "kavram": "Karar Verme Becerisi (KB3.1)",
+      "tanim": "İhtiyaç hâlinde amaç belirleme, bilgi arama/toplama, alternatif seçenekler oluşturma, mantıksal denetleme yapma, seçim yapma ve kararın sonuçları üzerinde yansıtma yapmayı kapsayan üst düzey düşünme becerisidir.",
+      "karistirilan_kavram": "Sorumlu Karar Verme Becerisi (SDB3.3)",
+      "farki": "KB3.1 kavramsal ve mantıksal denetleme odaklı üst düzey düşünme becerisidir; SDB3.3 ise ahlaki sorumluluk çerçevesinde kişisel davranış ve sosyal etkileşimler hakkında özenli ve yapıcı seçimler yapmaya odaklanan ortak/birleşik SDB'dir."
+    },
+    {
+      "id": "kk-m3-08",
+      "modul_id": "modul-3",
+      "kavram": "Mizaç ve Karakter",
+      "tanim": "Mizaç doğuştan gelen nitelikleri, karakter ise mizacın ve çevrenin etkilediği yapıyı ifade eder; ikisinin etkileşimi gelişimsel ve çok boyutlu kişiliği oluşturur.",
+      "karistirilan_kavram": "Şahsiyet",
+      "farki": "Kişilik mizaç ile karakterin etkileşiminden oluşan içsel çok boyutlu yapı iken, şahsiyet bireyin eğilimleri, sosyal-duygusal öğrenme becerileri, erdem ve değerlerinin toplumsal yaşamdaki yansımaları ve tezahürleridir."
+    },
+    {
+      "id": "kk-m3-09",
+      "modul_id": "modul-3",
+      "kavram": "Kendine İnanma / Öz Yeterlilik (E1.4)",
+      "tanim": "Belirlenen hedefleri gerçekleştirme sürecinde gerekli eylemleri planlama ve yürütme becerisine olan kişisel inanca ilişkin zihinsel örüntüleri ifade eder.",
+      "karistirilan_kavram": "Kendine Güvenme / Öz Güven (E1.5)",
+      "farki": "Kendine inanma (öz yeterlilik) hedef için gerekli eylemleri planlama ve yürütme becerisine olan kişisel inancı; kendine güvenme (öz güven) ise hedefin veya işin gerçekleştirilebileceğine ilişkin yeteneğe, kapasiteye ve yargılara olan inancı vurgular."
+    },
+    {
+      "id": "kk-m3-10",
+      "modul_id": "modul-3",
+      "kavram": "Bağımsızlık (E1.2)",
+      "tanim": "Başka kişi, grup ya da otoritenin etkisi ve baskısı olmadan düşünce, ifade ve eylemlerde özgür seçimler yaparak bunların sorumluluğunu alabilmeye ilişkin benlik eğilimidir.",
+      "karistirilan_kavram": "Girişkenlik (E2.3)",
+      "farki": "Bağımsızlık bir benlik eğilimi (E1) olarak baskısız özgür seçim ve sorumluluğa odaklanırken, Girişkenlik bir sosyal eğilim (E2) olarak başkalarının haklarına saygılı olmak koşuluyla belirli sınırlar içinde yapmak istediğini ve istemediğini belirleyebilme gücüdür."
+    },
+    {
+      "id": "kk-m3-11",
+      "modul_id": "modul-3",
+      "kavram": "Analitiklik (E3.6)",
+      "tanim": "Problemlerin çözümünde meydana gelebilecek durumları öngörerek nesnel kanıtlar kullanma ve akıl yürütme yoluyla çözüme ulaşabilmeye ilişkin entelektüel eğilimdir.",
+      "karistirilan_kavram": "Şüphe Duyma (E3.9)",
+      "farki": "Analitiklik olası durumları öngörüp nesnel kanıtlarla çözüme gitmeye odaklanırken, Şüphe Duyma sunulan bilgiden emin olamama durumundan hareketle bilgiyi en küçük parçalarına bölüp her aşamada kontrol ederek emin olduğu adımdan üst basamağa çıkmayı hedefler."
+    },
+    {
+      "id": "kk-m3-12",
+      "modul_id": "modul-3",
+      "kavram": "Bütüncül Yaklaşım (Yabancı Dil)",
+      "tanim": "Görsel, işitsel ve bedensel destekli etkinliklerle dilin doğal akışında ve anlam odaklı olarak sunulduğu durumlarda tercih edilen yabancı dil öğretim yaklaşımıdır.",
+      "karistirilan_kavram": "Yarı Bütüncül–Yarı Tümevarımsal Yaklaşım",
+      "farki": "Bütüncül yaklaşımda dil doğrudan doğal akışında anlam odaklı sunulurken, yarı bütüncül–yarı tümevarımsal yaklaşımda hem bağlam üzerinden genel anlam kavranır hem de bağlam içindeki dilsel yapıların işlevi bilinçli bir çözümleme süreciyle fark ettirilir."
+    },
+    {
+      "id": "kk-m3-13",
+      "modul_id": "modul-3",
+      "kavram": "Kendini Düzenleme / Öz Düzenleme (SDB1.2)",
+      "tanim": "Kişisel hedeflere ulaşabilmek için hedef belirleme, motivasyonu ayarlama, duygu-düşünce-davranışları izleme-yönetme ve öğrenme durumunu geliştirme yoluyla kontrol sağlamayı ifade eder.",
+      "karistirilan_kavram": "Kendine Uyarlama / Öz Yansıtma (SDB1.3)",
+      "farki": "Kendini düzenleme hedefe giderken motivasyon ve stratejileri izleyip pekiştirerek kontrol etmeye odaklanırken, Kendine uyarlama mevcut duygu, düşünce ve davranışları değerlendirip bunları ortaya çıkaran faktörleri tanıyarak yeni durumlara uyumda dönüştürmeyi (ve TAB'de dil kimliği oluşturmayı) ifade eder."
+    },
+    {
+      "id": "kk-m3-14",
+      "modul_id": "modul-3",
+      "kavram": "Uyum Becerisi (SDB3.1)",
+      "tanim": "Hem benlik hem de çevreyle dengeli bir ilişki kurulup sürdürülmesi için yeni, değişen ve belirsiz durumlarda düşünce biçimini, davranış derecesini ve duygusal tepkileri ayarlama becerisidir.",
+      "karistirilan_kavram": "Esneklik Becerisi (SDB3.2)",
+      "farki": "Uyum benlik ile çevre arasında dengeli ilişki kurup sürdürmeye odaklanırken, Esneklik ortaya çıkan yeni ve zor durumlarda katı düşünmekten kaçınarak mevcut çözümleri güncelleyip farklı alternatif çözümler üretebilmeyi vurgular."
+    },
+    {
+      "id": "kk-m3-15",
+      "modul_id": "modul-3",
+      "kavram": "İşlevsellik Düzeyi (Okuryazarlık)",
+      "tanim": "Öğrencilerin ilgili okuryazarlık türünde geçen temel bilgi, terim, kavram ve olgulara yönelik bütüncül ilişkiyi fark etmelerine yönelik ikinci okuryazarlık düzeyidir.",
+      "karistirilan_kavram": "Eylemsellik Düzeyi (Okuryazarlık)",
+      "farki": "İşlevsellik bütüncül ilişkiyi kavrama aşaması olup süreç bazı durumlarda eylemselliğe geçmeden burada kalıp daha geniş bir farkındalığa dönüşebilir; Eylemsellik ise edinilen bilgilere yönelik doğrudan eyleme geçilen (hak arama, kültürü sürdürme, performans sergileme vb.) düzeydir."
+    },
+    {
+      "id": "kk-m4-01",
+      "modul_id": "modul-4",
+      "kavram": "Kavramsal Beceriyle Öğrenme Çıktısı Yazımı",
+      "tanim": "Bir kavramsal beceriden öğrenme çıktısı üretilirken Türkiye Yüzyılı Maarif Modeli'nde yer verilen süreç bileşenlerinin aynen kullanılması; yeni süreç bileşeni eklenmemesi ve çıkarılmaması ilkesidir.",
+      "karistirilan_kavram": "Temel Beceriyle Öğrenme Çıktısı Yazımı",
+      "farki": "Kavramsal beceri çıktılarında modeldeki tüm süreç bileşenleri çıktıya aynen yazılırken; temel becerilerle oluşturulan öğrenme çıktılarına süreç bileşeni yazılmaz, takip edilmesi gereken süreçler öğrenme-öğretme uygulamalarında yer alır."
+    },
+    {
+      "id": "kk-m4-02",
+      "modul_id": "modul-4",
+      "kavram": "Alan Becerisi (Çatı Beceri) Öğrenme Çıktısı",
+      "tanim": "Bir alan becerisi öğrenme çıktısı olarak ifade edildiğinde ilgili alan becerisinin (veya ihtiyaç duyulan ilgili) bütünleşik becerilerinin öğrenme çıktısının süreç bileşenleri olarak yer almasıdır.",
+      "karistirilan_kavram": "Temel Eğitimde Süreç Bileşeninin Çıktıya Dönüştürülmesi",
+      "farki": "Alan becerisinde bütünleşik beceriler süreç bileşeni olur ve bu bütünleşik becerilerin tüm süreç bileşenleri uygulamalarda işe koşulur; temel eğitimde bir becerinin tek bir süreç bileşeni çıktıya dönüştürülecekse ona karşılık gelen bir temel beceri tercih edilir."
+    },
+    {
+      "id": "kk-m4-03",
+      "modul_id": "modul-4",
+      "kavram": "İçerik Çerçevesinde Yatay Boyut",
+      "tanim": "Öğretim programlarında içerik düzenlenirken aynı düzeydeki farklı konu alanları arasındaki ilişkiyi gösteren içerik boyutudur.",
+      "karistirilan_kavram": "İçerik Çerçevesinde Dikey Boyut",
+      "farki": "Yatay boyut farklı konu alanları arasındaki bağlantıyı ifade ederken; dikey boyut herhangi bir konu alanının farklı sınıf düzeylerine göre seviyesini, derinleşmesini ve sürekliliğini ifade eder."
+    },
+    {
+      "id": "kk-m4-04",
+      "modul_id": "modul-4",
+      "kavram": "Epistemik Bilgi",
+      "tanim": "Alan uzmanlarının nasıl çalıştığını ve düşündüğünü anlamaya yardımcı olan; öğrencilerin öğrenmenin amacını bulmasını, öğrenme uygulamalarını anlamasını ve öğrenmeyi derinleştirmesini sağlayan bilgi kümesidir.",
+      "karistirilan_kavram": "İşlemsel Bilgi",
+      "farki": "Epistemik bilgi bir disiplindeki uzmanların düşünme ve çalışma doğasını kavramaya odaklanırken; işlemsel bilgi bir şeyin yapılma sürecini ve bir hedefe ulaşmak için gerçekleştirilen eylem adımlarını anlamayı sağlar."
+    },
+    {
+      "id": "kk-m4-05",
+      "modul_id": "modul-4",
+      "kavram": "Disipline Özgü Bilgi",
+      "tanim": "Öğrencilerin dünyayı anlamasına ve diğer bilgi türlerini içselleştirmesine olanak sağlayan; disipline özgü genelleme, ilke, anahtar kavramlar ve sembollere yönelik geliştirilen derin anlayıştır.",
+      "karistirilan_kavram": "Disiplinler Arası Bilgi",
+      "farki": "Disipline özgü bilgi tek bir disiplinin temel yapı taşlarında derinleşerek diğer bilgi türlerine zemin hazırlarken; disiplinler arası bilgi bir disiplinin konu ve kavramlarını farklı disiplinlerle ilişkilendirerek transfer sağlamayı ifade eder."
+    },
+    {
+      "id": "kk-m4-06",
+      "modul_id": "modul-4",
+      "kavram": "Disiplinler Arası İlişkiler",
+      "tanim": "Yapaylıktan uzak biçimde farklı disiplinlerin konu alanlarının anlamlı bir bütünlük içinde bir arada kullanılması; öğrenme-öğretme uygulamaları ve/veya farklılaştırma bölümlerinde somut yaşantılara dönüştürülmesidir.",
+      "karistirilan_kavram": "Beceriler Arası İlişkiler",
+      "farki": "Disiplinler arası ilişkiler farklı disiplinlerin konu alanları arasında bağlantı ve çoklu bakış açısı kurarken; beceriler arası ilişkiler öğrenme çıktılarında kullanılmayan kavramsal ve alan becerilerinin uygulamalarda odağa alınan beceriyle ilişkilendirilerek sürece katılmasıdır."
+    },
+    {
+      "id": "kk-m4-07",
+      "modul_id": "modul-4",
+      "kavram": "Yaşantı Temelli Öğrenme",
+      "tanim": "Öğrenmeyi deneyimlerle şekillenen döngüsel bir süreç olarak gören; bilginin değiştirilip dönüştürüldüğü ve öğrencinin döngünün kendisine uygun aşamasından başlayarak süreci yapılandırabildiği yaklaşımdır.",
+      "karistirilan_kavram": "Bağlam Temelli Öğrenme",
+      "farki": "Yaşantı temelli öğrenme deneyimlerin döngüsel olarak kavramsallaştırılması ve dönüştürülmesine odaklanırken; bağlam temelli öğrenme gerçek yaşam durumlarını içeren bir senaryo ya da örnek olayı bilgiyi yapılandırmak için arayüz olarak kullanır."
+    },
+    {
+      "id": "kk-m4-08",
+      "modul_id": "modul-4",
+      "kavram": "Proje Temelli Öğrenme",
+      "tanim": "Öğrencilerin farklı disiplinlerde öğrendikleri ön bilgileri sentezleyerek bilimsel araştırma basamaklarıyla yeni bilgiyi yapılandırmalarını ve bir ürün oluşturmalarını odağa alan yaklaşımdır.",
+      "karistirilan_kavram": "Sorgulamaya Dayalı Öğrenme",
+      "farki": "Proje temelli öğrenmede kişisel veya grup hâlinde disiplinler arası sentez ve somut öğrenme ürünü oluşturma ön plandayken; sorgulamaya dayalı öğrenme bir temel soruyla başlayıp yeni sorularla bilimsel yöntem izleyerek bilgi oluşturulan 'yaşayan sınıflar' kurmaya odaklanır."
+    },
+    {
+      "id": "kk-m4-09",
+      "modul_id": "modul-4",
+      "kavram": "Temel Kabuller",
+      "tanim": "Öğrencilerin ünite, tema veya öğrenme alanı ile ilgili ihtiyaç duyacağı ve bildiği kabul edilen ön öğrenmeleri (kavram, ilke, genelleme, teorem ve ilgili becerilerin süreç bileşenlerini) ifade eder.",
+      "karistirilan_kavram": "Ön Değerlendirme Süreci",
+      "farki": "Temel kabuller öğrencinin sahip olması beklenen ön bilgi ve becerilerin ne olduğunu tanımlarken; ön değerlendirme süreci öğrencilerin bu temel kabullere sahip olup olmadığının, ilgi-ihtiyaçlarının ve derse hazırlığının nasıl değerlendirileceğini ifade eder."
+    },
+    {
+      "id": "kk-m4-10",
+      "modul_id": "modul-4",
+      "kavram": "Köprü Kurma",
+      "tanim": "Öğrencilerin mevcut bilgi ve becerileri ile edinecekleri bilgi ve beceriler arasında bağlantı oluşturma ve sınıfta öğrenilenleri günlük hayatla ilişkilendirme sürecidir; düşünme sürecini başlatıcı rol üstlenir.",
+      "karistirilan_kavram": "Ön Değerlendirme Süreci",
+      "farki": "Ön değerlendirme öğrencilerin mevcut düzeyini, beklentilerini ve hazırbulunuşluğunu yoklayarak içeriği özelleştirmeye hizmet ederken; köprü kurma metaforlar, somut örnekler ve akran iş birliğiyle eski-yeni öğrenmeler ve gerçek yaşam arasında anlamlı transfer bağı kurar."
+    },
+    {
+      "id": "kk-m4-11",
+      "modul_id": "modul-4",
+      "kavram": "Örgütsel Düzenleyiciler",
+      "tanim": "Öğrenme-öğretme süreçlerinde anlamlı öğrenmeyi desteklemek amacıyla kullanılan kavram haritaları, akış diyagramları ve sınıflandırma tabloları gibi yapılandırıcı araçlardır.",
+      "karistirilan_kavram": "Çoklu Kanal Materyalleri ve Teknoloji Temelli Yaklaşımlar",
+      "farki": "Kavram haritası, akış diyagramı ve sınıflandırma tablosu örgütsel düzenleyici iken; video, animasyon ve ses kayıtları çoklu kanal materyalleri, dijital öyküleme ve karma öğretim ise teknoloji temelli yaklaşımlar kategorisinde yer alır."
+    },
+    {
+      "id": "kk-m4-12",
+      "modul_id": "modul-4",
+      "kavram": "Artırılmış Gerçeklik (AR) Tabanlı Öğrenme Ortamları",
+      "tanim": "Artırılmış gerçeklik teknolojisi kullanılarak mevcut fiziksel dünyaya dijital içerikler eklenmesi yoluyla oluşturulan öğrenme ortamlarıdır.",
+      "karistirilan_kavram": "Sanal Gerçeklik (VR) Tabanlı Öğrenme Ortamları",
+      "farki": "Artırılmış gerçeklik (AR) gerçek fiziksel dünyayı koruyarak onun üzerine dijital içerik katmanı eklerken; sanal gerçeklik (VR) sanal gerçeklik teknolojisiyle doğrudan sanal öğrenme alanı oluşturur."
+    },
+    {
+      "id": "kk-m4-13",
+      "modul_id": "modul-4",
+      "kavram": "Sosyal Öğrenme Ortamları",
+      "tanim": "Öğrencilerin bir araya gelerek etkileşimde bulunduğu topluluk tabanlı öğrenme ortamları ile ortak ilgi alanlarına sahip öğrencilerin buluştuğu kulüp ve organizasyonları kapsayan ortamlardır.",
+      "karistirilan_kavram": "Açık Alan/Sınıf Dışı Öğrenme Ortamları",
+      "farki": "Sosyal öğrenme ortamları topluluk etkileşimi, kulüp ve organizasyonlara odaklanırken; açık alan/sınıf dışı ortamlar doğal çevreler ile müze, bilim kurumları, galeri ve spor eğitimi merkezleri gibi mekânları kapsar."
+    },
+    {
+      "id": "kk-m4-14",
+      "modul_id": "modul-4",
+      "kavram": "Sosyal Sorumluluk Programı",
+      "tanim": "Eğitim, kültür, spor, sağlık, sosyal hizmetler, çevre koruma, afet ve acil durum yönetimi alanlarında toplumsal sorunlara çözüm üretmeyi, sosyal girişimciliği ve benzer kuruluşlarla dayanışma/ağ kurmayı kapsayan program dışı boyuttur.",
+      "karistirilan_kavram": "Hayat Boyu Öğrenme",
+      "farki": "Sosyal sorumluluk programı topluma hizmet, sosyal girişimcilik ve toplumsal problemlere çözüm üretmeye odaklanırken; hayat boyu öğrenme kişinin bilgiyi içsel motivasyonla arayışını, öğrenmeyi öğrenme, liderlik, inisiyatif alma, kariyer keşfi ve istihdam öncelikli yaklaşımı kapsar."
+    },
+    {
+      "id": "kk-m4-15",
+      "modul_id": "modul-4",
+      "kavram": "Kapsamlı Gelişimsel Rehberlik Programı (KGRP)",
+      "tanim": "Hem programlı hem program dışı etkinliklerde yer alan; TYMM öğrenci profilini dayanak alarak öğrencilere çıktı temelli, somut ve kanıtlanabilir sosyal-duygusal, eğitsel ve mesleki beceriler kazandıran RPD programıdır.",
+      "karistirilan_kavram": "Öğretmen Yansıtmaları",
+      "farki": "KGRP öğrencilerin önleyici-gelişimsel rehberlikle ruh ve beden bütünlüğünde yetişmesine odaklanırken; öğretmen yansıtmaları öğretmenlerin hem kendilerinin hem öğretim programlarının güçlü ve geliştirilecek yönlerini çeşitli veri kaynakları ve paydaş geri bildirimleriyle değerlendirerek öğretimi iyileştirmesidir."
+    },
+    {
+      "id": "kk-m5-01",
+      "modul_id": "modul-5",
+      "kavram": "Farklılaştırılmış Öğretim (Çatı Kavram)",
+      "tanim": "Tüm öğrencilerin ilgi, yetenek, hazırbulunuşluk ve öğrenme profillerini gözeterek içerik, süreç ve ürün boyutlarını özelleştiren, bireyselleştirilmiş, esnek ve kapsayıcı eğitim ortamı oluşturan çatı yaklaşımdır.",
+      "karistirilan_kavram": "Her Öğrenciye Ayrı ve Özel Plan Hazırlama Yanılgısı",
+      "farki": "Ortak Metin'de farklılaştırmanın kişilere odaklanmasına karşın hedefinin her öğrenci için özel bir plan yapmak olmadığı açıkça belirtilir; uygulamalar sınıfın düzeyine göre bireysel, ikili, grup veya tüm sınıf hâlinde yürütülür."
+    },
+    {
+      "id": "kk-m5-02",
+      "modul_id": "modul-5",
+      "kavram": "Esneklik İlkesi (En Önemli Özellik)",
+      "tanim": "Farklılaştırılmış öğretimin altı ilkesinden ilki ve en önemli özelliğidir. Yer, zaman, materyal, gruplama ve öğretim açısından uyumlu ve esnek yaklaşımlar kullanılmasını; sınıfta sürekli aynı yol haritasının izlenmemesini gerektirir.",
+      "karistirilan_kavram": "Plansızlık veya Kuralsız Ders İşleme",
+      "farki": "Esneklik programsızlık değil, öğrenme çıktıları ve sürekli tanıya dayalı değerlendirme ışığında yer, zaman, materyal ve gruplama düzenlemelerini öğrenci ihtiyaçlarına göre bilinçli biçimde uyarlamaktır."
+    },
+    {
+      "id": "kk-m5-03",
+      "modul_id": "modul-5",
+      "kavram": "Esnek Gruplama",
+      "tanim": "Öğrencilerin farklı becerileri, ihtiyaçları, hazırbulunuşlukları, ilgileri ve öğrenme tercihleri ile verilen görev ve konunun yapısı dikkate alınarak dinamik biçimde bireysel, ikili, küçük grup veya tüm sınıf düzeyinde gruplama yapılmasıdır.",
+      "karistirilan_kavram": "Sabit Başarı Gruplaması (Ayrıştırıcı Kümeleme)",
+      "farki": "Sabit başarı gruplaması öğrencileri yıl boyu etiketleyip ayrıştırırken; esnek gruplama yarıştırıcı ve ayrıştırıcı anlayıştan uzak durur, görev ve konuya göre gruplar arası dinamik geçiş sağlar."
+    },
+    {
+      "id": "kk-m5-04",
+      "modul_id": "modul-5",
+      "kavram": "Zenginleştirme vs. Destekleme",
+      "tanim": "Zenginleştirme akranlarına göre daha ileri düzeyde ve programın temel bileşenlerine hâkim öğrenciler için genişletilmiş-derinleştirilmiş fırsatlar sunarken; destekleme daha fazla zaman ve tekrara ihtiyaç duyan öğrencilerin akranlarına yetişmesini hedefler.",
+      "karistirilan_kavram": "Zenginleştirmenin Sadece Ek Ödev, Desteklemenin Düşük Kapasite Etiketi Sanılması",
+      "farki": "Her iki yaklaşım da bireysel farklılıkları merkeze alarak adil ve eşit şartlarda en üst düzey gelişimi hedefler; destekleme ihtiyacı düşük öğrenme becerisi anlamına gelmez, zenginleştirme de basit tekrar değil kavramsal derinleşmedir."
+    },
+    {
+      "id": "kk-m5-05",
+      "modul_id": "modul-5",
+      "kavram": "Soyutluk (Zenginleştirme — İçerik)",
+      "tanim": "Bilgi seviyeleri (veri, kavram, genelleme, teori) arasında denge kurarak daha az veriye, daha çok soyut kavram ve genellemeye odaklanmayı ifade eden zenginleştirme içerik alt bölümüdür.",
+      "karistirilan_kavram": "Karmaşıklık (Zenginleştirme — İçerik)",
+      "farki": "Soyutluk tekil veriyi azaltıp soyut kavram ve genellemeye yönelmeyi vurgular; Karmaşıklık ise teori ve genellemelerin soyut kavramları, ilişkileri ve disiplinler arası bağlantıları kapsamasını ifade eder."
+    },
+    {
+      "id": "kk-m5-06",
+      "modul_id": "modul-5",
+      "kavram": "Çeşitlilik (Zenginleştirme — İçerik)",
+      "tanim": "Zenginleştirmenin İçerik boyutunda öğretim programının dışındaki konu, ders ve disiplinlere yer verilmesini ifade eden alt bölümdür.",
+      "karistirilan_kavram": "Organizasyon (Zenginleştirme — İçerik) ve Üründe Çeşitlilik (Ürün)",
+      "farki": "Çeşitlilik program dışındaki konu, ders ve disiplinleri içeriğe dâhil ederken; Organizasyon içeriğin temel kavramlar ve disiplinler arası bağlantılar etrafında düzenlenmesini, Üründe Çeşitlilik ise ürün türlerinin çeşitlendirilmesini anlatır."
+    },
+    {
+      "id": "kk-m5-07",
+      "modul_id": "modul-5",
+      "kavram": "Seçkin Kişiler ve Ekonomiklik (Zenginleştirme — İçerik)",
+      "tanim": "Seçkin Kişiler önemli kişilikler ve dehâlar üzerine yoğunlaşılarak çalışma fırsatları sunulmasını; Ekonomiklik ise program içeriğinde zaman ve kaynakların etkin biçimde kullanılmasını ifade eder.",
+      "karistirilan_kavram": "Yöntemler (Zenginleştirme — İçerik)",
+      "farki": "Seçkin Kişiler bilim/sanat/düşünce dehâlarını, Ekonomiklik zaman ve kaynak verimliliğini odağa alırken; Yöntemler araştırma yöntemlerinin öğretilmesini ve pratik uygulamalarla desteklenmesini kapsar."
+    },
+    {
+      "id": "kk-m5-08",
+      "modul_id": "modul-5",
+      "kavram": "Açık Uçluluk ve Seçimde Özgürlük (Zenginleştirme — Süreç)",
+      "tanim": "Açık Uçluluk birden fazla çözüm yolu sunan problemlere odaklanmayı; Seçimde Özgürlük ise öğrencilere kendi öğrenme yollarını seçme özgürlüğü tanınmasını ifade eder.",
+      "karistirilan_kavram": "Süreç Çeşitlendirmesi ve Keşifçi Öğrenme (Zenginleştirme — Süreç)",
+      "farki": "Açık Uçluluk problemin çoklu çözüm yapısına, Seçimde Özgürlük öğrencinin yol seçimine odaklanırken; Süreç Çeşitlendirmesi farklı öğrenme-öğretme yöntemlerini kullanmayı, Keşifçi Öğrenme ise gözlem, deney ve veri toplamayı ifade eder."
+    },
+    {
+      "id": "kk-m5-09",
+      "modul_id": "modul-5",
+      "kavram": "Öğretim Hızı (Zenginleştirme — Süreç)",
+      "tanim": "Akranlarına göre ileri düzeydeki öğrencilere yönelik zenginleştirme sürecinde anlatımın kısa tutulmasını ve tekrarlardan kaçınılmasını öngören alt bölümdür.",
+      "karistirilan_kavram": "Desteklemedeki Zaman ve Tekrar İhtiyacı",
+      "farki": "Zenginleştirmede Öğretim Hızı anlatımı kısaltıp tekrarları azaltırken; destekleme yaklaşımı öğrenme sürecinde daha fazla zaman ve tekrara ihtiyaç duyan öğrencilere adım adım ilerleme ve uzatılmış zaman desteği sunar."
+    },
+    {
+      "id": "kk-m5-10",
+      "modul_id": "modul-5",
+      "kavram": "Sentez Ürün (Zenginleştirme — Ürün)",
+      "tanim": "Zenginleştirmenin Ürün boyutunda öğrencilerin yaratıcı ve orijinal ürünler ortaya koymasına odaklanmayı ifade eden alt bölümdür.",
+      "karistirilan_kavram": "Dönüşümler (Zenginleştirme — Ürün)",
+      "farki": "Sentez Ürün sıfırdan yaratıcı ve orijinal ürün geliştirmeye odaklanırken; Dönüşümler mevcut ürünlerin yeni bağlamlarda kullanılmasını ve değiştirilmesini ifade eder."
+    },
+    {
+      "id": "kk-m5-11",
+      "modul_id": "modul-5",
+      "kavram": "Gerçek Alıcı Kitle ve Ürün Değerlendirmesi (Zenginleştirme — Ürün)",
+      "tanim": "Zenginleştirmede projelerin gerçek hedef kitlelere sunulmasını (Gerçek Alıcı Kitle) ve değerlendirmelerin profesyonel ürün kriterlerine göre yapılmasını (Ürün Değerlendirmesi) ifade eder.",
+      "karistirilan_kavram": "Destekleme Ürün Uyarlamaları (Uzatılmış Zaman ve Portfolyo)",
+      "farki": "Zenginleştirme profesyonel kriterler ve gerçek dış hedef kitleyle üst düzey performans ararken; destekleme ürün boyutunda proje/sunum/sözlü sınav seçenekleri, uzatılmış zaman, çoklu ortam geri bildirimi ve ilerlemeyi görselleştiren portfolyo sunar."
+    },
+    {
+      "id": "kk-m5-12",
+      "modul_id": "modul-5",
+      "kavram": "Öğrenme İçin Evrensel Tasarım İlkeleri (Destekleme)",
+      "tanim": "Destekleme tablolarının sol sütunudur; sesli kitap/alt yazılı video, özelleştirilmiş okuma, simge-görsel ipuçları (İçerik); kendi hızı, dijital erişim esnekliği, bireyselleştirilmiş plan (Süreç); farklı görev seçenekleri, uzatılmış zaman, çoklu ortam geri bildirimi (Ürün); erişilebilir teknoloji, rahat düzen, sessiz alan (Ortam) ögelerini içerir.",
+      "karistirilan_kavram": "Bireyselleştirme Ögeleri (Destekleme Sağ Sütun)",
+      "farki": "Bireyselleştirme Ögeleri sağ sütunda yer alır ve küçük parçalara bölme, etkileşimli araç (İçerik); oyunlaştırma, akran geri bildirimi, basamaklandırılmış talimat-kontrol listesi (Süreç); kendi hedefini belirleme, portfolyo, yaratıcı/uygulamalı görev (Ürün); açık-düzenli alanlar, akran öğrenimi alanı ve yapılandırılmış günlük rutin (Ortam) uygulamalarını kapsar."
+    },
+    {
+      "id": "kk-m5-13",
+      "modul_id": "modul-5",
+      "kavram": "Destekleme ve SDB Benlik Becerileri İlişkisi",
+      "tanim": "Destekleme yaklaşımında içerik ve öğrenme ortamlarının sosyal-duygusal öğrenme becerilerindeki kendini tanıma (öz farkındalık), kendini düzenleme (öz düzenleme) ve kendine uyarlama (öz yansıtma) becerilerini geliştirmesi ve süreç temelli değerlendirme yapılması esas unsurlardandır.",
+      "karistirilan_kavram": "Dar Beceri Odaklı Telafi Anlayışı",
+      "farki": "Ortak Metin, ortalamanın gerisindeki öğrenciler için hedeflerin sadece belirli dar becerilere sıkıştırılmamasını, mevcut bilgi-becerileri temel alarak öğrenme sürecinin bütününü kapsayacak şekilde genişletilmesini ve öğrencilerin öz güveninin inşa edilmesini öngörür."
+    },
+    {
+      "id": "kk-m5-14",
+      "modul_id": "modul-5",
+      "kavram": "Okul Temelli Planlama",
+      "tanim": "Zümre öğretmenler kurulu tarafından ders kapsamında kararlaştırılan araştırma-gözlem, sosyal etkinlik, proje, yerel çalışma ve okuma etkinliklerine ayrılan; süre tablolarında belirtilip yıllık planlarda ifade edilen, 1739 sayılı Kanun ve öğrenme çıktılarıyla uyumlu esnek ve özerk tamamlama alanıdır.",
+      "karistirilan_kavram": "Program Dışı Etkinlikler",
+      "farki": "Okul temelli planlama her ders özelinde ünite/tema süre tablolarında ayrılan ders saatlerinde zümre kararıyla yıllık plana işlenen ders içi tamamlayıcı alandır; program dışı etkinlikler ise sosyal sorumluluk ve hayat boyu öğrenme ekseninde ders/okul sınırlarını aşan okul dışı deneyimlerdir."
+    },
+    {
+      "id": "kk-m5-15",
+      "modul_id": "modul-5",
+      "kavram": "Okul Temelli Planlama Sistematik Döngüsü",
+      "tanim": "Okul temelli planlamanın gerektirdiği üç aşamalı sistematik yaklaşımdır: (1) İhtiyaçların net olarak belirlenmesi, (2) Bu ihtiyacı giderecek uygun eğitim öğretim faaliyetlerinin yürütülmesi ve (3) Bu faaliyetlerin etkisine yönelik değerlendirme yapılması.",
+      "karistirilan_kavram": "Plansız Ek Ders veya Yalnızca Sınav Testi Çözümü",
+      "farki": "Okul temelli planlama öğretmenin tek başına plansız test çözümü yapacağı boş saat değildir; zümre iş birliğiyle yerel/bölgesel ihtiyaçlara göre öğrenci katılımını, yaparak-yaşayarak öğrenmeyi ve bütüncül gelişimi destekleyen, etki değerlendirmesiyle tamamlanan sistematik bir süreçtir."
+    },
+    {
+      "id": "kk-m6-01",
+      "modul_id": "modul-6",
+      "kavram": "Geliştirici (Biçimlendirici) Değerlendirme",
+      "tanim": "Öğretim süreci devam ederken öğrencilerin öğrenme düzeylerini sürekli izlemek, öğrenmeleri iyileştirmek, etkili geri bildirim sağlamak ve öğrenme sürecinde derinleşmeyi teşvik etmek amacıyla yürütülen değerlendirme yaklaşımıdır.",
+      "karistirilan_kavram": "Beceri Odaklı Sonuç Değerlendirme",
+      "farki": "Geliştirici değerlendirme süreç boyunca anlık iyileştirme ve destekleme odaklı işlerken; beceri odaklı sonuç değerlendirme öğretim sonunda bilgi ve becerilere ulaşma düzeyini belirler. TYMM her ikisini birlikte barındırır ancak süreç içi geliştirici değerlendirmeyi merkeze alır."
+    },
+    {
+      "id": "kk-m6-02",
+      "modul_id": "modul-6",
+      "kavram": "Öğrenme Kanıtları",
+      "tanim": "Öğrencilerin bilgi ve beceri yetkinlikleri ile eğilim ve değerlerdeki gelişimlerini nesnel ve açık biçimde değerlendirmek için kullanılan portfolyo, performans görevi, gözlem formu, yansıtma yazısı, sınav ve mezun anketi gibi çok çeşitli ölçme verileridir.",
+      "karistirilan_kavram": "Yalnızca Yazılı Sınav Notu",
+      "farki": "Yazılı sınav notu tek boyutlu ve çoğunlukla sonuç odaklı bir sayısal gösterge iken; öğrenme kanıtları birden fazla ölçme yönteminden elde edilir ve öğretimin planlama, tasarım ve uygulama aşamalarının tamamında kullanılır."
+    },
+    {
+      "id": "kk-m6-03",
+      "modul_id": "modul-6",
+      "kavram": "Performans Görevleri",
+      "tanim": "Beceriye dayalı öğrenme çıktılarının ölçülmesi için her ünitede/temada/öğrenme alanında en az bir tane verilen; mümkün olduğunca sınıf içinde yapılandırılan, gerçek hayatla ilişkili, transfer ve esneklik sağlayan görevlerdir.",
+      "karistirilan_kavram": "Geleneksel Ev Ödevi",
+      "farki": "Geleneksel ev ödevleri genellikle sınıf dışında ve destek kontrolü olmadan yapılırken; TYMM performans görevleri mümkün olduğunca sınıf ortamında süreç içinde izlenecek biçimde, açık değerlendirme kriterleriyle ve bireysel ilgi-ihtiyaçlara göre esnek yapılandırılır."
+    },
+    {
+      "id": "kk-m6-04",
+      "modul_id": "modul-6",
+      "kavram": "Öz Değerlendirme",
+      "tanim": "Öğrencinin öğrenme çıktılarının amacını ve ölçütlerini kavrayarak kendi öğrenme sürecini değerlendirmesi, değerlendirme ölçütlerini öğretmenle birlikte belirlemesi ve düzenleme stratejisi geliştirmesidir.",
+      "karistirilan_kavram": "Akran Değerlendirme",
+      "farki": "Öz değerlendirmede öğrenci doğrudan kendi öğrenme sürecini ve çıktısını ölçütlere göre değerlendirirken; akran değerlendirmede öğrenciler birbirlerinin ürün veya performanslarını ölçütler ışığında değerlendirerek sonraki aşamaya hazırlık hakkında bilgi üretir."
+    },
+    {
+      "id": "kk-m6-05",
+      "modul_id": "modul-6",
+      "kavram": "Grup Değerlendirme",
+      "tanim": "İşbirlikli öğrenme ve grup çalışmaları sonucunda öğrencilerin grup hâlinde öğrenmelerini, ilerlemelerini ve ortak ürün/süreç performanslarını birlikte değerlendirmelerine dayanan öğrenme kanıtı türüdür.",
+      "karistirilan_kavram": "Bireysel Performans Değerlendirmesi",
+      "farki": "Bireysel değerlendirme tek bir öğrencinin kişisel ilerlemesine odaklanırken; grup değerlendirme öğrencilerin grup hâlinde öğrenme ve ilerleme süreçlerini izlemeyi hedefler. Ortak Metin her iki boyutun da kararlarda dikkate alınmasını ister."
+    },
+    {
+      "id": "kk-m6-06",
+      "modul_id": "modul-6",
+      "kavram": "Çift Yönlü Geri Bildirim",
+      "tanim": "Öğretim süreci devam ederken öğretmenin öğrenciye açık, anlaşılır, yargılayıcı olmayan geri bildirim vermesinin yanında öğrenciden de geri bildirim alarak öğretim tasarımında düzenlemeler yapmasıdır.",
+      "karistirilan_kavram": "Tek Yönlü Not Bildirimi",
+      "farki": "Tek yönlü not bildirimi yalnızca puanın öğrenciye iletilmesiyle sınırlı kalırken; çift yönlü geri bildirim hem öğrenciyi motive edip mevcut durumunu gösterir hem de öğrencinin yansıtmalarıyla öğretim tasarımını sürekli iyileştirir."
+    },
+    {
+      "id": "kk-m6-07",
+      "modul_id": "modul-6",
+      "kavram": "Bireyselleştirilmiş Geri Bildirim",
+      "tanim": "Öğrencinin hangi becerilerde gelişim gösterdiğini ve hangi becerinin hangi sürecinde zorlandığını somutlaştırarak paydaşların öğrenci durumunu anlamasına ve geliştirmesine yardımcı olan geri bildirim türüdür.",
+      "karistirilan_kavram": "Genel Sınıf Ortalaması Bilgilendirmesi",
+      "farki": "Genel sınıf ortalaması öğrencinin kişisel beceri süreçlerindeki zorlanma noktasını gizlerken; bireyselleştirilmiş geri bildirim her öğrencinin güçlü-zayıf yönlerini, gelişim alanlarını ve potansiyelini ayrı ayrı yansıtır."
+    },
+    {
+      "id": "kk-m6-08",
+      "modul_id": "modul-6",
+      "kavram": "Norm Referanslı Raporlama Sistemi",
+      "tanim": "Öğrencinin hem ülke çapında diğer öğrencilere göre durumunu hem de kişisel olarak yıllara göre boylamsal gelişimini eğitimin tüm paydaşlarına objektif biçimde sunan raporlama sistemidir.",
+      "karistirilan_kavram": "Sınıf Bazlı Değerlendirme",
+      "farki": "Sınıf bazlı değerlendirme öğrenciyi yalnızca kendi sınıfı içindeki durumla sınırlı gösterirken; norm referanslı raporlama geniş ölçekli sınav beklemeden ülke çapında konum ve yıllara göre kişisel gelişim hakkında objektif bilgi sağlar."
+    },
+    {
+      "id": "kk-m6-09",
+      "modul_id": "modul-6",
+      "kavram": "Ünite/Tema Bazlı Gelişim Raporlaması",
+      "tanim": "Ölçme ve değerlendirme sonuçlarının dönem sonunu beklemeden ünite, tema veya öğrenme alanı bazında, sade dil, açık başarı kriterleri ve somut gelişim önerileriyle elektronik platformlarda paydaşlarla paylaşılmasıdır.",
+      "karistirilan_kavram": "Yalnızca Sonuç Odaklı Karne Notu",
+      "farki": "Sonuç odaklı karne notu yalnızca geçmiş performansın sayısal özetini verirken; ünite bazlı gelişim raporlaması öğrencinin nasıl gelişebileceğine dair öneriler sunarak veli ve öğrencilerin somut hedefler belirlemesine yardımcı olur."
+    },
+    {
+      "id": "kk-m6-10",
+      "modul_id": "modul-6",
+      "kavram": "Aşamalı Ölçme Araçları",
+      "tanim": "Ölçülmek istenen bilgi ve beceri yapısına uygun olarak öğretim programlarında tanımlanan öğrenme çıktılarının süreç bileşenlerini kademeli biçimde yoklayan ölçme araçlarıdır.",
+      "karistirilan_kavram": "Tek Basamaklı Sonuç Ölçümü",
+      "farki": "Tek basamaklı ölçüm yalnızca son cevaba bakarak öğrencinin hangi ara adımda zorlandığını gizlerken; aşamalı ölçme araçları bir becerinin her süreç bileşenindeki gelişimi sistematik olarak ortaya çıkarır."
+    },
+    {
+      "id": "kk-m6-11",
+      "modul_id": "modul-6",
+      "kavram": "Ön Değerlendirme Süreci",
+      "tanim": "Ünite/tema/öğrenme alanı başında temel kabullere sahip olma durumunu, ön bilgileri, materyal erişim-kullanım becerisini, beklentileri ve ilgi-ihtiyaçları yoklayarak içeriği özelleştirmeye zemin hazırlayan tanısal süreçtir.",
+      "karistirilan_kavram": "Ünite Sonu Başarı Sınavı",
+      "farki": "Ünite sonu sınavı öğretim sonunda öğrenme çıktısına ulaşma düzeyini ölçerken; ön değerlendirme öğretim başlamadan önce fiziksel, duygusal, zihinsel ve derse hazırlık boyutlarıyla farklılaştırmaya veri sağlar."
+    },
+    {
+      "id": "kk-m6-12",
+      "modul_id": "modul-6",
+      "kavram": "Farklılaştırmada Sürekli ve Tanıya Dayalı Ölçme",
+      "tanim": "Zenginleştirme ve destekleme uygulamalarında öğrencilerin öğrenme hızları, stilleri, yetenekleri, ilgi ve ihtiyaçlarını öğretim boyunca kesintisiz tanıyarak planlamayı yönlendiren ölçme yaklaşımıdır.",
+      "karistirilan_kavram": "Statik Başlangıç Düzey Belirleme",
+      "farki": "Statik düzey belirleme öğrenciyi yıl başında sabit bir gruba yerleştirip orada tutarken; sürekli ve tanıya dayalı ölçme öğrencinin süreç içindeki değişen ihtiyaçlarına göre destekleme ve zenginleştirme kararlarını dinamik biçimde günceller."
+    },
+    {
+      "id": "kk-m6-13",
+      "modul_id": "modul-6",
+      "kavram": "Performansa Dayalı Dijital Ölçme",
+      "tanim": "Öğrencilerin kendilerini ifade etmelerini ve bilgiye hızlı ulaşmalarını kolaylaştıran simülasyon, senaryo oluşturma, eğitsel oyun ve çevrim içi öğrenme platformlarıyla zenginleştirilmiş ölçme-değerlendirme uygulamalarıdır.",
+      "karistirilan_kavram": "Kâğıt Testlerin Ekrana Aktarılması",
+      "farki": "Klasik çoktan seçmeli testleri yalnızca ekrana taşımak biçimsel bir değişikliktir; performansa dayalı dijital ölçme ise bireyselleştirilmiş oyun, simülasyon ve senaryolarla gerçek beceri performansını etkileşimli biçimde ölçer."
+    },
+    {
+      "id": "kk-m6-14",
+      "modul_id": "modul-6",
+      "kavram": "Öğrenme İçin Evrensel Tasarım Ölçme Ögeleri",
+      "tanim": "Farklı öğrenme profilleri ve özel gereksinimler için proje/sunum/sözlü sınav seçenekleri, uzatılmış zaman, alternatif ölçme biçimleri, portfolyo ve çoklu ortamlarda geri bildirim sunan bireyselleştirme ilkeleridir.",
+      "karistirilan_kavram": "Tek Tip Standart Ölçme Uygulaması",
+      "farki": "Tek tip standart uygulama herkesi aynı araç ve sürede ölçerek adaleti eşitlik sanarken; Öğrenme İçin Evrensel Tasarım öğrencilerin bilgi ve becerilerini en doğru yansıtabilecekleri çeşitli ve esnek ölçme yolları sunarak gerçek adaleti sağlar."
+    },
+    {
+      "id": "kk-m6-15",
+      "modul_id": "modul-6",
+      "kavram": "Öğretmen Yansıtmaları",
+      "tanim": "Öğretmen ve öğretimin gelişimini desteklemek amacıyla görüşme/öz değerlendirme formları, anekdot kayıtları, günlükler, zümre ve ders raporları, mikro öğretim değerlendirmeleri ve paydaş geri bildirimleriyle hem öğretmenin hem programın güçlü ve iyileştirilecek yönlerinin değerlendirilmesidir.",
+      "karistirilan_kavram": "Öğrenci Değerlendirme Raporu",
+      "farki": "Öğrenci değerlendirme raporu öğrencinin bilgi, beceri, eğilim ve değer gelişimini paydaşlara sunarken; öğretmen yansıtmaları öğretmenin kendi uygulamalarını ve öğretim programının işleyişini analiz ederek daha nitelikli öğrenme deneyimleri tasarlamasını amaçlar."
+    }
+  ]
+}

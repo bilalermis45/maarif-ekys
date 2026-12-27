@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://maarif-ekys.local/schemas/soru_semasi.json",
+  "title": "TYMM EKYS Modül Test Şeması",
+  "description": "Türkiye Yüzyılı Maarif Modeli (TYMM) Ortak Metni EKYS çalışma portalı için standart test JSON şeması.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "modul_id",
+    "modul_adi",
+    "test_no",
+    "sorular"
+  ],
+  "properties": {
+    "modul_id": {
+      "type": "string",
+      "description": "Modülün benzersiz tanımlayıcısı (ör. 'modul-1' .. 'modul-6').",
+      "pattern": "^modul-[1-6]$"
+    },
+    "modul_adi": {
+      "type": "string",
+      "minLength": 3,
+      "description": "Modülün resmî başlığı."
+    },
+    "test_no": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "İlgili modül içindeki test sıra numarası."
+    },
+    "test_adi": {
+      "type": "string",
+      "description": "İsteğe bağlı açıklayıcı test başlığı."
+    },
+    "sorular": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Testi oluşturan sorular listesi.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "kazanim",
+          "zorluk",
+          "tur",
+          "soru_metni",
+          "siklar",
+          "dogru_cevap",
+          "aciklama",
+          "ilgili_kavramlar"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 3,
+            "description": "Portal genelinde benzersiz soru kimliği (ör. 'm1-t1-s01')."
+          },
+          "kazanim": {
+            "type": "string",
+            "minLength": 5,
+            "description": "Sorunun ölçtüğü Ortak Metin kazanımı veya alt konu başlığı."
+          },
+          "zorluk": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4,
+            "description": "Zorluk seviyesi: 1 (Temel/Kavrama), 2 (Öncüllü/Çeldiricili Analiz), 3 (Senaryo/Uygulama), 4 (Üst Düzey Pekiştirme/Sentez)."
+          },
+          "tur": {
+            "type": "string",
+            "enum": [
+              "kavram",
+              "oncul",
+              "senaryo",
+              "pekistirme"
+            ],
+            "description": "Soru türü."
+          },
+          "soru_metni": {
+            "type": "string",
+            "minLength": 15,
+            "description": "Soru kökü ve varsa öncüller/senaryo metni. Olumsuz ifadeler **kalın** markdown biçiminde yazılır."
+          },
+          "siklar": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E"
+            ],
+            "properties": {
+              "A": { "type": "string", "minLength": 1 },
+              "B": { "type": "string", "minLength": 1 },
+              "C": { "type": "string", "minLength": 1 },
+              "D": { "type": "string", "minLength": 1 },
+              "E": { "type": "string", "minLength": 1 }
+            },
+            "description": "A'dan E'ye 5 seçenek. Uzunluklar dengeli olmalı, 'Hepsi'/'Hiçbiri' içermemelidir."
+          },
+          "dogru_cevap": {
+            "type": "string",
+            "enum": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E"
+            ],
+            "description": "Doğru şık harfi."
+          },
+          "aciklama": {
+            "type": "string",
+            "minLength": 30,
+            "description": "Önce doğru cevabın Ortak Metin referanslı gerekçesi, ardından en güçlü çeldiricinin neden yanlış olduğunu açıklayan 2-3 net cümle."
+          },
+          "ilgili_kavramlar": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 2
+            },
+            "description": "Soruda geçen veya çeldirici olarak kullanılan Ortak Metin kavramları."
+          }
+        }
+      }
+    }
+  }
+}

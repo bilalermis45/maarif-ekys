@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-2",
+  "modul_adi": "Erdem-Değer-Eylem Çerçevesi",
+  "test_no": 6,
+  "test_adi": "Aile ve Sosyal Çevre (Huzurlu Aile ve Toplum) Değer Alanı II — Dürüstlük, Özgürlük ve Vatanseverlik",
+  "sorular": [
+    {
+      "id": "m2-t6-s01",
+      "kazanim": "Dürüstlük değerinin Ek-12'deki iki alt boyutunu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ek-12 Erdem-Değer-Eylem Tabloları'nda 'D6. Dürüstlük' değeri aşağıdaki hangi iki alt değer başlığı altında yapılandırılmıştır?",
+      "siklar": {
+        "A": "Samimi olmak — Doğru ve güvenilir olmak",
+        "B": "Hakkaniyetli davranmak — Ölçülü ve dengeli olmak",
+        "C": "Kararlı olmak — Kişisel ve toplumsal haklara saygı göstermek",
+        "D": "Güvene dayalı ilişkiler kurmak — Etkili iletişim kurmak",
+        "E": "Vicdanlı olmak — Söz ve davranışlarında kontrollü olmak"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ek-12'de D6. Dürüstlük değeri; 'Samimi olmak' (D6.1) ve 'Doğru ve güvenilir olmak' (D6.2) olmak üzere iki alt değer başlığıyla tanımlanmıştır. Hakkaniyetli ve ölçülü olmak D1. Adalet, kararlı olmak D11. Özgürlük, güvene dayalı ilişkiler kurmak ise D4. Dostluk değerinin alt boyutudur.",
+      "ilgili_kavramlar": ["D6 Dürüstlük", "Samimi Olmak", "Doğru ve Güvenilir Olmak"]
+    },
+    {
+      "id": "m2-t6-s02",
+      "kazanim": "Özgürlük değerinin Ek-12'deki üç alt boyutunu tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ek-12'ye göre 'D11. Özgürlük' değerinin üç alt boyutu aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Hak ve özgürlüklerini korumak — Bağımsızlığı korumak — Millî bilinç sahibi olmak",
+        "B": "Cesaretli ve girişimci olmak — Kararlı olmak — Kişisel ve toplumsal haklara saygı göstermek",
+        "C": "Kişisel özgürlük alanını korumak — Azimli olmak — Kendi kararlarını bağımsızca almak",
+        "D": "Özgürlük sınırlarını bilmek — Kurallara uymak — Eleştirel ve sorgulayıcı düşünmek",
+        "E": "Kendine karşı görevlerini yerine getirmek — Görev bilincine sahip olmak — Cesaretli ve girişimci olmak"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ek-12'de D11. Özgürlük değeri; cesaretli ve girişimci olmak (D11.1), kararlı olmak (D11.2) ve kişisel ve toplumsal haklara saygı göstermek (D11.3) olmak üzere üç alt değerden oluşur. 'Hak ve özgürlüklerini bilmek ve korumak' D1. Adalet, 'Kişisel özgürlük alanını korumak' ise D8. Mahremiyet değerinin alt boyutudur.",
+      "ilgili_kavramlar": ["D11 Özgürlük", "Cesaretli ve Girişimci Olmak", "Kararlı Olmak"]
+    },
+    {
+      "id": "m2-t6-s03",
+      "kazanim": "Vatanseverlik değerinin Ek-12'deki dört alt boyutunu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ek-12 Erdem-Değer-Eylem Tabloları'na göre 'D19. Vatanseverlik' değerinin alt boyutları arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Millî bilinç sahibi olmak",
+        "B": "Millî kimliğini tanımak",
+        "C": "Ülke varlıklarına sahip çıkmak",
+        "D": "Bağımsızlığı korumak",
+        "E": "Farklı kültürlerle bağ kurmak"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ek-12'de D19. Vatanseverlik değerinin dört alt boyutu; millî bilinç sahibi olmak (D19.1), millî kimliğini tanımak (D19.2), ülke varlıklarına sahip çıkmak (D19.3) ve bağımsızlığı korumak (D19.4) olarak düzenlenmiştir. 'Farklı kültürlerle bağ kurmak' ve uluslararası projelere katılmak (D4.5.4) ise D4. Dostluk değerinin alt boyutudur.",
+      "ilgili_kavramlar": ["D19 Vatanseverlik", "Millî Bilinç", "Millî Kimlik", "Ülke Varlıkları", "Bağımsızlık"]
+    },
+    {
+      "id": "m2-t6-s04",
+      "kazanim": "Özgürlük değerinde gerçek cesaret, kendine yetebilme ve özgürlük sınırlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ek-12'deki 'D11. Özgürlük' değerinin eylem göstergeleri hakkında aşağıdakilerden hangileri doğrudur?\n\nI. Gerçek cesaretin akıl ve irade birleşiminin bir sonucu olduğunu bilir.\nII. Kişinin bağımsız olabilmesinin kendine yetebilmesi ile mümkün olduğunu fark eder.\nIII. Kendine zarar verecek duygu, düşünce ve davranışların özgürlükle bağdaşmadığını bilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ek-12'de D11. Özgürlük değeri; bağımsızlığın kendine yetebilmeyle mümkün olduğunu fark etmeyi (D11.1.1), gerçek cesaretin akıl ve irade birleşiminin sonucu olduğunu bilmeyi (D11.1.6) ve kendine zarar verecek duygu, düşünce ve davranışların özgürlükle bağdaşmadığını bilmeyi (D11.3.4) açıkça içerir. Bu üç gösterge, modelde özgürlüğün sınırsız başıboşluk değil akıl, irade ve sorumlulukla bütünleşen bir erdem olduğunu ortaya koyar.",
+      "ilgili_kavramlar": ["D11 Özgürlük", "Gerçek Cesaret", "Kendine Yetebilme", "Özgürlüğün Sınırları"]
+    },
+    {
+      "id": "m2-t6-s05",
+      "kazanim": "Dürüstlük değerinin samimiyet, emanete sahip çıkma ve gıybetten kaçınma göstergelerini çözümleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ek-12'deki 'D6. Dürüstlük' değerinin eylem göstergeleri dikkate alındığında aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "İnsanların arkasından, duyduklarında onları rahatsız edecek şekilde konuşmamak doğru ve güvenilir olmak göstergesidir.",
+        "B": "Kendisine emanet edilenlere sahip çıkmak ve söz, inanç, davranışlarında tutarlı olmak bu değer kapsamındadır.",
+        "C": "Kişisel çıkar gözetmeksizin doğruları söylemek ve ikilem durumlarında iyi niyetli davranmak samimi olmak boyutundadır.",
+        "D": "Haksızlıklar karşısında hukuki süreç yeterli olup toplumda dürüstlüğün yaygınlaşması için çaba gösterilmez.",
+        "E": "Bilgi ve tecrübesini toplumun yararı için kullanmak ile sosyal ilişkilerde tarafsız davranmak samimi olmak göstergelerindendir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ek-12'de D6.1.4 göstergesi açıkça 'Dürüstlük değerinin toplum hayatında yaygınlaşması için harekete geçer' ifadesini içerir; dolayısıyla dürüstlük bireysel bir tutumla sınırlı kalmayıp toplumsal yaygınlaştırma eylemini de gerektirir. İnsanların arkasından rahatsız olacakları şekilde konuşmama (D6.2.7), emanete sahip çıkma (D6.2.3) ve bilgi-tecrübeyi toplum yararına kullanma (D6.1.2) ise D6'nın resmi göstergeleridir.",
+      "ilgili_kavramlar": ["D6 Dürüstlük", "Emanete Sahip Çıkma", "Söz-Davranış Tutarlılığı", "Samimiyet"]
+    },
+    {
+      "id": "m2-t6-s06",
+      "kazanim": "Vatanseverlik değerinin Türkçeyi doğru kullanma, işini iyi yapma ve kültürel miras göstergelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ek-12'deki 'D19. Vatanseverlik' değerinin eylem göstergeleri arasında aşağıdakilerden hangileri yer alır?\n\nI. Türkçeyi kurallarına uygun kullanır ve vatanını sevmenin işini en iyi şekilde yapmayı gerektirdiğini bilir.\nII. Koruma alanları, müzeler, el işleri gibi somut; ninniler, türküler, destanlar gibi somut olmayan kültürel mirasını tanır.\nIII. Yerli ve millî ürünleri kullanmayı tercih eder ve ülke kaynaklarını sürdürülebilir kullanmanın gerekliliğini fark eder.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ek-12'ye göre Türkçeyi kurallarına uygun kullanmak (D19.1.4), vatanını sevmenin işini en iyi şekilde yapmayı gerektirdiğini bilmek (D19.1.5), somut ve somut olmayan kültürel mirası tanıyıp geleceğe aktarmak (D19.3.2), ülke kaynaklarını sürdürülebilir kullanmak (D19.4.1) ve yerli-millî ürünleri tercih etmek (D19.4.3) D19. Vatanseverlik değerinin doğrudan göstergeleridir.",
+      "ilgili_kavramlar": ["D19 Vatanseverlik", "Türkçeyi Doğru Kullanma", "Somut ve Somut Olmayan Kültürel Miras", "Yerli ve Millî Ürünler"]
+    },
+    {
+      "id": "m2-t6-s07",
+      "kazanim": "Özgürlük değerindeki akran baskısına direnme ve hayır diyebilme göstergelerini alt boyutlarıyla eşleştirme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ek-12'de yer alan 'Bir gruba ait olmak için kendisi olmaktan ödün vermez' ve 'Gerektiğinde hayır diyebilme becerisi sergiler' eylem göstergeleri aşağıdaki hangi değer ve alt boyutu altında yer almaktadır?",
+      "siklar": {
+        "A": "D4. Dostluk — Güvene dayalı ilişkiler kurmak",
+        "B": "D11. Özgürlük — Kararlı olmak",
+        "C": "D8. Mahremiyet — Kişisel özgürlük alanını korumak",
+        "D": "D14. Saygı — Kendisine saygı duymak ve öz saygı geliştirmek",
+        "E": "D16. Sorumluluk — Kendine karşı görevlerini yerine getirmek"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ek-12'de 'Bir gruba ait olmak için kendisi olmaktan ödün vermez' (D11.2.3) ve 'Gerektiğinde hayır diyebilme becerisi sergiler' (D11.2.7) eylem göstergeleri doğrudan D11. Özgürlük değerinin 'Kararlı olmak' alt boyutunda yer alır. D4.3.4 'Değerlerinden ödün vermez' maddesi Dostluk altında yer alsa da grup baskısına karşı kendisi olmaktan ödün vermeme ve hayır diyebilme doğrudan D11.2 kapsamındadır.",
+      "ilgili_kavramlar": ["D11.2 Kararlı Olmak", "Hayır Diyebilme", "Kendisi Olmaktan Ödün Vermeme", "D11 Özgürlük"]
+    },
+    {
+      "id": "m2-t6-s08",
+      "kazanim": "Vatanseverlik değerinin kültürel miras ve işini iyi yapma göstergelerini okul projesi senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, yıl boyu yürütülecek disiplinler arası bir proje kapsamında öğrencilerin yöredeki endemik bitki türlerini ve tarihî eserleri araştırmasını, yöresel türkü, ninni ve destanları derleyerek dijital arşive aktarmasını, ayrıca bu çalışmalarda Türkçeyi özenle kullanmalarını planlamıştır. Bu projenin temel odak değeri ve değer alanı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "D7. Estetik — Fiziksel Çevre (Yaşanabilir Çevre)",
+        "B": "D5. Duyarlılık — Fiziksel Çevre (Yaşanabilir Çevre)",
+        "C": "D19. Vatanseverlik — Aile ve Sosyal Çevre (Huzurlu Aile ve Toplum)",
+        "D": "D15. Sevgi — Aile ve Sosyal Çevre (Huzurlu Aile ve Toplum) ve Kültürel Vefa",
+        "E": "D3. Çalışkanlık — İnsan (Huzurlu İnsan) ve Bilimsel Araştırma"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Türkçeyi kurallarına uygun kullanma (D19.1.4), somut ve somut olmayan kültürel mirası (müzeler, ninniler, türküler, destanlar) tanıyıp geleceğe aktarma (D19.3.2) ve ülkesinin doğal güzellikleri ile endemik bitki örtüsünü bilip koruma (D19.3.3) doğrudan D19. Vatanseverlik değerinin göstergeleridir; Vatanseverlik ise 'Aile ve Sosyal Çevre (Huzurlu Aile ve Toplum)' alanında yer alır. Endemik bitki ifadesi Fiziksel Çevre'deki Duyarlılık değerini çağrıştırsa da somut/somut olmayan miras ve Türkçe kullanımı bütünüyle Vatanseverlik altındadır.",
+      "ilgili_kavramlar": ["D19 Vatanseverlik", "Endemik Bitki Örtüsü", "Kültürel Miras", "Aile ve Sosyal Çevre"]
+    },
+    {
+      "id": "m2-t6-s09",
+      "kazanim": "Özgürlük değerinin akran baskısı, karar sorumluluğu ve hak sınırları boyutlarını rehberlik senaryosunda analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede rehberlik servisi, ergenlik dönemindeki öğrencilerin arkadaş grubu baskısıyla kendilerine zarar verecek riskli alışkanlıklara yönelmesini önlemek için bir farkındalık programı hazırlamıştır. Programda öğrencilerin gruba uyum uğruna kendisi olmaktan ödün vermemesi, gerektiğinde hayır diyebilmesi, kendi kararlarının sorumluluğunu alması ve kendine zarar veren davranışların özgürlükle bağdaşmadığını kavraması hedeflenmiştir. Bu program Ek-12'deki hangi değerin alt boyutlarını doğrudan desteklemektedir?",
+      "siklar": {
+        "A": "D13. Sağlıklı Yaşam",
+        "B": "D8. Mahremiyet",
+        "C": "D12. Sabır",
+        "D": "D11. Özgürlük",
+        "E": "D16. Sorumluluk ve Öz Denetim"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Senaryodaki bir gruba ait olmak için kendisi olmaktan ödün vermeme (D11.2.3), verdiği kararların sorumluluğunu alma (D11.2.5), gerektiğinde hayır diyebilme (D11.2.7) ve kendine zarar verecek duygu, düşünce ve davranışların özgürlükle bağdaşmadığını bilme (D11.3.4) eylemleri doğrudan D11. Özgürlük değerinin göstergeleridir. Riskli alışkanlık ifadesi Sağlıklı Yaşam değerini çağrıştırsa da karar alma özerkliği, hayır diyebilme ve özgürlük sınırı bütünüyle D11 altındadır.",
+      "ilgili_kavramlar": ["D11 Özgürlük", "Hayır Diyebilme", "Özgürlük Sınırı", "Karar Sorumluluğu"]
+    },
+    {
+      "id": "m2-t6-s10",
+      "kazanim": "Dürüstlük değerinin yönetici tutarlılığı ve ikilem yönetimi boyutlarını senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, okul kantini ihalesinde yakın bir tanıdığının teklif sunduğunu öğrenince kişisel çıkar ve yakınlık gözetmeksizin ihale sürecinde tam tarafsızlık sergilemiş; süreçte ortaya çıkan bir ikilemde doğruları açıkça ifade etmiş, okulun kendisine emanet ettiği bütçeye sahip çıkmış ve öğretmenler odasında bulunmayan personelin arkasından konuşulmasına engel olmuştur. Müdürün bu davranışları Ek-12'deki hangi değerle doğrudan örtüşmektedir?",
+      "siklar": {
+        "A": "D10. Mütevazılık",
+        "B": "D14. Saygı",
+        "C": "D6. Dürüstlük",
+        "D": "D17. Tasarruf ve Kaynak Koruma",
+        "E": "D1. Adalet ve Liyakat Ölçütü"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Sosyal ilişkilerde tarafsız davranma (D6.1.3), ikilem durumlarında iyi niyetli ve doğru sözlü davranma (D6.1.5), kişisel çıkar gözetmeksizin doğruları söyleme (D6.1.6), kendisine emanet edilenlere sahip çıkma (D6.2.3) ve insanların arkasından onları rahatsız edecek şekilde konuşmama (D6.2.7) eylemlerinin tümü D6. Dürüstlük değerinin resmi göstergeleridir. Adalet değeri tarafsızlıkla kesişse de emanete sahip çıkma ve insanların arkasından konuşmama doğrudan D6 kapsamındadır.",
+      "ilgili_kavramlar": ["D6 Dürüstlük", "Emanete Sahip Çıkma", "İkilem Yönetimi", "Tarafsızlık"]
+    }
+  ]
+}

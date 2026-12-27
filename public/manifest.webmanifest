@@ -1,0 +1,20 @@
+{
+  "name": "MEB EKYS — Yapay Zekâ Çalışma Portalı",
+  "short_name": "EKYS AI",
+  "description": "Tüm MEB EKYS dersleri için etkileşimli konu anlatımı, hafıza şifreleri, ÖSYM test motoru, genel deneme ve canlı AI analizi.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FFFFFF",
+  "theme_color": "#1E3A5F",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-3071",
+  "modul_adi": "3071 Sayılı Dilekçe Hakkı Kanunu",
+  "test_no": 10,
+  "test_adi": "3071 4982 Sayılı Bilgi Edinme Hakkı (15/30 İş Günü) ile 3071 Dilekçe Hakkı (30/60 Gün) Karşılaştırmalı Analiz",
+  "sorular": [
+    {
+      "id": "mev-3071-t10-s01",
+      "kazanim": "4982 ve 3071 sayılı kanunlardaki standart idari cevap sürelerini karşılaştırma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4982 sayılı Bilgi Edinme Hakkı Kanunu ile 3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun karşılaştırıldığında, yetkili idari makama yapılan standart bir başvuruya cevap verme süreleri aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "4982'de 15 iş günü — 3071'de 30 gün",
+        "B": "4982'de 30 takvim günü — 3071'de 60 iş günü",
+        "C": "4982'de 15 takvim günü — 3071'de 15 iş günü",
+        "D": "4982'de 60 takvim günü — 3071'de 30 iş günü",
+        "E": "4982'de 10 iş günü — 3071'de 45 takvim günü"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4982 sayılı Kanun'un 11. maddesine göre kurum ve kuruluşlar bilgi edinme başvurularına kural olarak 15 iş günü içinde cevap verirler. 3071 sayılı Kanun'un 7. maddesine göre ise yetkili idari makamlar dilekçelere en geç 30 gün (takvim günü) içinde gerekçeli cevap vermek zorundadır. En güçlü çeldirici olan C şıkkı, 4982'deki süreyi takvim günü, 3071'deki süreyi ise 15 iş günü şeklinde ters ve hatalı gösterdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Madde 7",
+        "4982 Madde 11",
+        "Süre Karşılaştırması"
+      ]
+    },
+    {
+      "id": "mev-3071-t10-s02",
+      "kazanim": "4982 sayılı Kanun'da uzatılmış cevap süresini ve şartını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4982 sayılı Bilgi Edinme Hakkı Kanunu'nun 11. maddesine göre, istenen bilgi veya belgenin başka bir birimden sağlanması ya da başka bir kurumun görüşünün alınmasının gerekmesi hâlinde bilgi veya belgeye erişim en geç ne kadar sürede sağlanır?",
+      "siklar": {
+        "A": "Altmış takvim günü içinde sağlanır.",
+        "B": "Kırk beş takvim günü içinde sağlanır.",
+        "C": "Otuz iş günü içinde sağlanır.",
+        "D": "Yirmi beş iş günü içinde sağlanır.",
+        "E": "Doksan takvim günü içinde sağlanır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4982 sayılı Kanun'un 11. maddesi uyarınca istenen bilgi veya belgenin başvurulan kurum içindeki başka bir birimden sağlanması, başka bir kurumun görüşünün alınması veya başvurunun birden fazla kurumu ilgilendirmesi hâllerinde erişim 30 iş günü içinde sağlanır; uzatma gerekçesi 15 iş günü dolmadan yazılı bildirilir. En güçlü çeldirici olan A şıkkındaki 60 gün ise 3071 sayılı Kanun'da TBMM Dilekçe Komisyonunun karar süresidir.",
+      "ilgili_kavramlar": [
+        "4982 Madde 11",
+        "30 İş Günü",
+        "Süre Uzatımı"
+      ]
+    },
+    {
+      "id": "mev-3071-t10-s03",
+      "kazanim": "4982 sayılı Kanun'da bilgi edinme isteminin reddine karşı başvurulacak kurulu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4982 sayılı Bilgi Edinme Hakkı Kanunu'nun 13. maddesine göre bilgi edinme istemi reddedilen bir başvuru sahibi, yargı yoluna başvurmadan önce kararın tebliğinden itibaren 15 gün içinde aşağıdakilerden hangisine itiraz edebilir?",
+      "siklar": {
+        "A": "Türkiye Büyük Millet Meclisi Dilekçe Komisyonuna",
+        "B": "Cumhurbaşkanlığı Devlet Denetleme Kuruluna",
+        "C": "Danıştay İdari Dava Daireleri Genel Kuruluna",
+        "D": "Bilgi Edinme Değerlendirme Kuruluna",
+        "E": "Kamu Görevlileri Etik İnceleme Kuruluna"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4982 sayılı Kanun'un 13. maddesine göre bilgi edinme istemi reddedilen başvuru sahibi, yargı yoluna başvurmadan önce kararın tebliğinden itibaren 15 gün içinde Bilgi Edinme Değerlendirme Kuruluna (BEDK) itiraz edebilir ve Kurul bu konuda 30 iş günü içinde karar verir. En güçlü çeldirici olan A şıkkındaki TBMM Dilekçe Komisyonu ise 3071 sayılı Kanun kapsamında TBMM'ye gönderilen dilekçeleri inceleyen organdır.",
+      "ilgili_kavramlar": [
+        "4982 Madde 13",
+        "Bilgi Edinme Değerlendirme Kurulu",
+        "İtiraz Yolu"
+      ]
+    },
+    {
+      "id": "mev-3071-t10-s04",
+      "kazanim": "3071 ve 4982 sayılı kanunların ortak ve farklı yönlerini öncüllerle çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun ile 4982 sayılı Bilgi Edinme Hakkı Kanunu karşılaştırıldığında aşağıdakilerden hangileri doğrudur?\n\nI. Her iki hak da 1982 Anayasası'nın 74. maddesinde anayasal güvence altına alınmıştır.\nII. 3071'deki 30 ve 60 günlük süreler takvim günü iken 4982'deki 15 ve 30 günlük cevap süreleri iş günüdür.\nIII. 3071 dilek ve şikâyetleri kapsarken 4982 kurumların elindeki mevcut bilgi ve belgelere erişimi düzenler.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1982 Anayasası'nın 74. maddesi dilekçe hakkı, bilgi edinme hakkı ve kamu denetçisine başvurma hakkını birlikte güvence altına alır (I). 3071 sayılı Kanun'da idari cevap (30 gün) ve TBMM karar (60 gün) süreleri takvim günü olarak, 4982 sayılı Kanun'da bilgiye erişim süreleri (15 ve 30) ise iş günü olarak düzenlenmiştir (II). Ayrıca 3071 dilek ve şikâyetlere, 4982 mevcut bilgi ve belgelere erişime ilişkindir (III). B şıkkı konu farkını atladığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "Anayasa Madde 74",
+        "3071 ve 4982 Karşılaştırması",
+        "İş Günü - Takvim Günü"
+      ]
+    },
+    {
+      "id": "mev-3071-t10-s05",
+      "kazanim": "3071 ve 4982 sayılı kanunlarda yabancıların yararlanma koşullarını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Yabancıların hak kullanımı açısından 3071 sayılı Kanun (m.3) ile 4982 sayılı Kanun (m.4) karşılaştırıldığında aşağıdakilerden hangileri doğrudur?\n\nI. Her iki kanunda da yabancıların yararlanması için karşılıklılık esası aranır.\nII. 4982 sayılı Kanun, Türkiye'de faaliyette bulunan yabancı tüzel kişileri de kapsar.\nIII. 3071 sayılı Kanun'da yabancıların dilekçelerini Türkçe yazmaları açıkça şart koşulmuştur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Hem 3071 sayılı Kanun'un 3. maddesi hem de 4982 sayılı Kanun'un 4. maddesi yabancıların haktan yararlanmasını karşılıklılık esasına bağlamıştır (I). 4982 m.4, Türkiye'de ikamet eden yabancılarla birlikte Türkiye'de faaliyette bulunan yabancı tüzel kişileri de kapsarken (II); 3071 m.3, Türkiye'de ikamet eden yabancıların dilekçelerinin Türkçe yazılmasını açıkça şart koşmuştur (III). En güçlü çeldirici olan D şıkkı 4982'deki yabancı tüzel kişi hükmünü atladığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "3071 Madde 3",
+        "4982 Madde 4",
+        "Yabancıların Başvurusu"
+      ]
+    },
+    {
+      "id": "mev-3071-t10-s06",
+      "kazanim": "3071 ve 4982 sayılı kanunlar arasındaki yanlış karşılaştırmayı ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun ile 4982 sayılı Bilgi Edinme Hakkı Kanunu'nun karşılaştırılmasıyla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "3071 kapsamında idari makama yapılan dilekçe başvuruları en geç 30 takvim günü içinde cevaplanır.",
+        "B": "4982 kapsamında kurumlar erişim maliyetine karşılık başvuru sahibinden ücret talep edebilirler.",
+        "C": "4982 kapsamında başka kurumun görüşü gerektiğinde cevap süresi 60 takvim gününe uzatılabilir.",
+        "D": "3071 kapsamında TBMM'ye gönderilen dilekçeler Dilekçe Komisyonunca 60 gün içinde karara bağlanır.",
+        "E": "4982 kapsamında bilgi edinme isteminin reddine karşı 15 gün içinde BEDK'ya itiraz edilebilir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4982 sayılı Kanun'un 11. maddesine göre başka bir birimin veya kurumun görüşünün alınması gereken hâllerde 15 iş günlük süre 60 takvim gününe değil, en fazla 30 iş gününe uzatılır ve bu uzatma gerekçesiyle birlikte 15 iş günü dolmadan yazılı olarak bildirilir. Bu nedenle C şıkkı yanlıştır. En güçlü çeldirici olan B şıkkı, 4982 m.10-11'deki erişim maliyeti ücreti düzenlemesini doğru yansıtmaktadır.",
+      "ilgili_kavramlar": [
+        "4982 Madde 11",
+        "3071 Madde 8",
+        "Süre Uzatımı Farkı"
+      ]
+    },
+    {
+      "id": "mev-3071-t10-s07",
+      "kazanim": "4982'de süre uzatımı ve ücret kesintisi kuralları ile 3071'deki safahat bildirimini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "İdarenin başvuru sahibine bildirim yükümlülükleri bakımından 3071 ve 4982 sayılı kanunlar incelendiğinde aşağıdakilerden hangileri doğrudur?\n\nI. 4982'de 15 iş günlük süre 30 iş gününe uzatılacaksa, uzatma ve gerekçesi 15 iş günü dolmadan yazılı bildirilir.\nII. 3071'de 30 gün içinde işlemin safahatı duyurulmuşsa, alınan nihai sonuç ayrıca dilekçe sahibine bildirilir.\nIII. 4982'de bilgi veya belgeye erişim için ücret istenmesi hâlinde 15 iş günlük süre kesilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4982 sayılı Kanun'un 11. maddesi gereğince cevap süresinin 30 iş gününe uzatılması hâlinde bu durum ve gerekçesi 15 iş günü bitmeden başvuru sahibine yazılı bildirilir (I); ayrıca erişim için ücret istenmesi hâlinde 15 iş günlük süre kesilir (III). 3071 sayılı Kanun'un 7. maddesine göre de 30 gün içinde işlem safahatının duyurulması hâlinde alınan nihai sonuç ayrıca bildirilir (II). En güçlü çeldirici olan B şıkkı ücret kesintisi kuralını atladığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "4982 Madde 11",
+        "3071 Madde 7",
+        "Süre Kesilmesi ve Safahat"
+      ]
+    },
+    {
+      "id": "mev-3071-t10-s08",
+      "kazanim": "Okul müdürlüğüne aynı gün gelen 3071 dilekçesi ile 4982 bilgi edinme başvurusunun sürelerini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesi müdürlüğüne aynı gün iki ayrı başvuru ulaşmıştır. Birinci başvuru, okul bahçesindeki spor alanının genişletilmesine ilişkin bir veli dilekçesidir (3071). İkinci başvuru ise okulun geçen yıla ait onaylı okul aile birliği gelir-gider cetvelinin bir örneğinin verilmesine ilişkin bilgi edinme başvurusudur (4982). İkinci başvuru başka bir birimin görüşünü gerektirmemektedir. Okul müdürlüğünün her iki başvuru için uyması gereken yasal üst süreler aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+      "siklar": {
+        "A": "Birinci başvuru: 15 iş günü — İkinci başvuru: 30 takvim günü",
+        "B": "Birinci başvuru: 60 takvim günü — İkinci başvuru: 30 iş günü",
+        "C": "Birinci başvuru: 30 iş günü — İkinci başvuru: 15 takvim günü",
+        "D": "Birinci başvuru: 30 gün — İkinci başvuru: 15 iş günü",
+        "E": "Birinci başvuru: 45 takvim günü — İkinci başvuru: 10 iş günü"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Birinci başvuru bir talep/dilek niteliğinde olduğundan 3071 sayılı Kanun'un 7. maddesi kapsamındadır ve yetkili idari makamca en geç 30 gün (takvim günü) içinde gerekçeli olarak cevaplanmalıdır. İkinci başvuru ise mevcut bir belgeye erişim talebi olduğundan 4982 sayılı Kanun'un 11. maddesi kapsamındadır ve başka birim/kurum görüşü gerektirmediği için 15 iş günü içinde sonuçlandırılmalıdır. En güçlü çeldirici olan C şıkkı gün türlerini ters çevirdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Madde 7",
+        "4982 Madde 11",
+        "Okul Uygulaması"
+      ]
+    },
+    {
+      "id": "mev-3071-t10-s09",
+      "kazanim": "4982'de kurumlar arası görüş gerektiren başvuruda 30 iş günü ve 15 iş günü öncesi bildirim kuralını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe millî eğitim müdürlüğüne 4982 sayılı Kanun kapsamında yapılan bir bilgi edinme başvurusu, hem okul müdürlüğünü hem de belediyeyi ilgilendirdiği için başka kurumun görüşünün alınmasını gerektirmektedir. İlçe müdürlüğü, başvurunun 20. iş gününde başvuru sahibine yazı göndererek sürenin 30 iş gününe uzatıldığını bildirmiştir. 4982 sayılı Kanun'un 11. maddesine göre bu işlemde yapılan usul hatası aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Süre uzatımı ve gerekçesi 15 iş günü bitmeden yazılı olarak bildirilmeliydi.",
+        "B": "Başka kurum görüşü gerektiğinde süre en fazla 60 takvim gününe uzatılmalıydı.",
+        "C": "Başvuru başka kurumu ilgilendirdiği için 3071 m.5 gereğince belediyeye devredilmeliydi.",
+        "D": "Süre uzatımı için öncelikle Bilgi Edinme Değerlendirme Kurulundan onay alınmalıydı.",
+        "E": "Birden fazla kurumu ilgilendiren bilgi edinme başvuruları hiçbir hâlde cevaplanmamalıydı."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4982 sayılı Kanun'un 11. maddesine göre birden fazla kurum ve kuruluşu ilgilendiren veya başka kurumun görüşünü gerektiren bilgi edinme başvurularında erişim süresi 30 iş gününe çıkar; ancak sürenin uzatılması ve bunun gerekçesi başvuru sahibine yazılı olarak ve 15 iş günlük sürenin bitiminden önce bildirilmek zorundadır. 20. iş gününde yapılan bildirim bu kurala aykırıdır. En güçlü çeldirici olan D şıkkı Kanun'da yer almayan bir BEDK ön onayı şartı ileri sürdüğü için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4982 Madde 11",
+        "Uzatma Bildirimi",
+        "15 İş Günü Sınırı"
+      ]
+    },
+    {
+      "id": "mev-3071-t10-s10",
+      "kazanim": "3071 ile 4982 arasındaki itiraz ve başvuru kapsamı farkını senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir veli, il millî eğitim müdürlüğüne 4982 sayılı Kanun kapsamında başvurarak ilçedeki okul servis ihalesine ilişkin kamuya açık ihale sonuç belgesini talep etmiş; ancak idare talebi gerekçesiz olarak reddetmiştir. Veli, yargı yoluna gitmeden önce idari itiraz hakkını kullanmak istemektedir. 4982 sayılı Kanun'un 13. maddesine göre velinin izlemesi gereken doğru yol aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Reddin tebliğinden itibaren 30 gün içinde doğrudan TBMM Dilekçe Komisyonuna itiraz etmelidir.",
+        "B": "Tebliğden itibaren 15 gün içinde Bilgi Edinme Değerlendirme Kuruluna itiraz etmelidir.",
+        "C": "Tebliğden itibaren 60 gün içinde Millî Eğitim Bakanlığı Teftiş Kuruluna başvurmalıdır.",
+        "D": "Aynı talebi 3071 sayılı Kanun uyarınca ilçe kaymakamlığına yeniden vererek 30 gün beklemelidir.",
+        "E": "Tebliğden itibaren 10 iş günü içinde yalnızca noter aracılığıyla okul müdürlüğüne itiraz etmelidir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4982 sayılı Kanun'un 13. maddesine göre bilgi edinme istemi reddedilen başvuru sahibi, yargı yoluna başvurmadan önce kararın tebliğinden itibaren 15 gün içinde Bilgi Edinme Değerlendirme Kuruluna (BEDK) itiraz edebilir; Kurul bu konuda 30 iş günü içinde karar verir. Bu özel itiraz yolu 4982'ye özgüdür. En güçlü çeldirici olan A şıkkındaki TBMM Dilekçe Komisyonu, 3071 sayılı Kanun'un organıdır ve 4982 ret kararlarının itiraz mercii değildir.",
+      "ilgili_kavramlar": [
+        "4982 Madde 13",
+        "BEDK İtiraz Süresi",
+        "3071-4982 Ayrımı"
+      ]
+    }
+  ]
+}

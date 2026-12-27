@@ -1,0 +1,325 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5018",
+  "modul_adi": "5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+  "test_no": 36,
+  "test_adi": "5018 Sayılı Kanun — Derinlik Testi 1 (Bütçe Türleri, Görevler Ayrılığı, İç Kontrol ve Kesin Hesap)",
+  "sorular": [
+    {
+      "id": "mev-5018-t1-s01",
+      "kazanim": "5018 sayılı Kanun'a göre bütçe türlerini ve ekli cetvellerin kapsamını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre aşağıdakilerden hangisi '(III) Sayılı Cetvel'de yer alan düzenleyici ve denetleyici kurumlardan biridir?",
+      "siklar": {
+        "A": "Türkiye İş Kurumu Genel Müdürlüğü",
+        "B": "Kamu İhale Kurumu Başkanlığı",
+        "C": "Türkiye Bilimler Akademisi Başkanlığı",
+        "D": "Gelir İdaresi Başkanlığı teşkilatı",
+        "E": "Vakıflar Genel Müdürlüğü teşkilatı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'a ekli (III) Sayılı Cetvel düzenleyici ve denetleyici kurumları kapsar; Kamu İhale Kurumu, RTÜK, BTK, SPK, BDDK ve EPDK bu cetveldedir. En güçlü çeldirici olan A şıkkındaki Türkiye İş Kurumu Genel Müdürlüğü (IV) Sayılı Cetvelde (sosyal güvenlik kurumları), C ve E şıkları (II) Sayılı Cetvelde (özel bütçeli), D şıkkındaki Gelir İdaresi Başkanlığı ise (I) Sayılı Cetvelde (genel bütçe) yer alır.",
+      "ilgili_kavramlar": [
+        "Bütçe Türleri",
+        "III Sayılı Cetvel",
+        "Düzenleyici ve Denetleyici Kurumlar"
+      ]
+    },
+    {
+      "id": "mev-5018-t1-s02",
+      "kazanim": "5018 sayılı Kanun'da yer alan kesin hesap kanun teklifinin hazırlanma ve TBMM'ye sunulma takvimini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kanun'a göre Hazine ve Maliye Bakanlığınca hazırlanan kesin hesap kanunu teklifi, en geç ne zaman Cumhurbaşkanı tarafından Türkiye Büyük Millet Meclisine sunulur?",
+      "siklar": {
+        "A": "İzleyen malî yılın mart ayı sonuna kadardır",
+        "B": "İzleyen malî yılın nisan ayı sonuna kadardır",
+        "C": "İzleyen malî yılın mayıs ayı sonuna kadardır",
+        "D": "Malî yılbaşından en az yetmiş beş gün öncedir",
+        "E": "İzleyen malî yılın haziran ayı sonuna kadar"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'a göre Hazine ve Maliye Bakanlığınca hazırlanan kesin hesap kanunu teklifi, izleyen malî yılın haziran ayı sonuna kadar Cumhurbaşkanı tarafından TBMM'ye sunulur ve bir örneği Sayıştaya gönderilir. En güçlü çeldirici olan D şıkkındaki yetmiş beş gün öncesi, kesin hesap kanununa değil merkezî yönetim bütçe kanunu teklifine ait sunum süresidir.",
+      "ilgili_kavramlar": [
+        "Kesin Hesap Kanunu",
+        "Haziran Ayı Sonu",
+        "Hazine ve Maliye Bakanlığı"
+      ]
+    },
+    {
+      "id": "mev-5018-t1-s03",
+      "kazanim": "5018 sayılı Kanun'da düzenlenen İç Denetim Koordinasyon Kurulunun yapısını ve bağlılığını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kanun'a göre İç Denetim Koordinasyon Kurulu hangi kuruma bağlıdır ve kaç üyeden oluşur?",
+      "siklar": {
+        "A": "Sayıştay Başkanlığına bağlı; beş üyeden",
+        "B": "Cumhurbaşkanlığına bağlı; dokuz üyeden",
+        "C": "Hazine ve Maliye Bakanlığına bağlı; yedi üyeden",
+        "D": "TBMM Başkanlığına bağlı; on bir üyeden",
+        "E": "Strateji ve Bütçe Başkanlığına bağlı; yedi üyeden"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'a göre İç Denetim Koordinasyon Kurulu, Hazine ve Maliye Bakanlığına bağlı olup yedi üyeden oluşur ve idarelerin iç denetim raporlarını konsolide ederek yıllık rapor hâlinde Hazine ve Maliye Bakanına sunar. En güçlü çeldirici olan E şıkkı üye sayısını doğru verse de bağlılık kurumunu hatalı belirtmiştir.",
+      "ilgili_kavramlar": [
+        "İç Denetim Koordinasyon Kurulu",
+        "Hazine ve Maliye Bakanlığı",
+        "7 Üye"
+      ]
+    },
+    {
+      "id": "mev-5018-t1-s04",
+      "kazanim": "5018 sayılı Kanun'da tanımlanan ön ödeme avans ve kredi mahsup sürelerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kanun'a göre ilgili kanunlarında özel bir süre belirtilmemişse, her mutemet ön ödemelerden harcadığı tutara ilişkin kanıtlayıcı belgeleri muhasebe yetkilisine ne kadar sürede verip artan tutarı iade etmekle yükümlüdür?",
+      "siklar": {
+        "A": "Avanslarda bir ay, kredilerde üç ay içinde",
+        "B": "Avanslarda on beş gün, kredilerde bir ay içinde",
+        "C": "Avanslarda iki ay, kredilerde altı ay içinde",
+        "D": "Avanslarda üç ay, kredilerde bir ay içinde",
+        "E": "Avanslarda yedi gün, kredilerde on beş gün içinde"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun uyarınca mutemet, ön ödemelerden harcadığı tutara ilişkin kanıtlayıcı belgeleri avanslarda bir ay, kredilerde üç ay içinde muhasebe yetkilisine vermek ve artan tutarı iade etmekle yükümlüdür. En güçlü çeldirici olan D şıkkı avans ve kredi sürelerini ters vererek kavram karmaşası oluşturmaktadır.",
+      "ilgili_kavramlar": [
+        "Ön Ödeme",
+        "Avans Mahsup Süresi",
+        "Kredi Mahsup Süresi"
+      ]
+    },
+    {
+      "id": "mev-5018-t1-s05",
+      "kazanim": "5018 sayılı Kanun'da bütçe ilkelerini analiz ederek hatalı ifadeyi ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kanun'da düzenlenen bütçe ilkeleriyle ilgili;\nI. Tüm gelir ve giderler gayri safi olarak bütçelerde gösterilir.\nII. Belirli gelirlerin belirli giderlere tahsis edilmemesi esastır.\nIII. Bütçelerde, bütçeyi ilgilendirmeyen hususlara da yer verilebilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'a göre bütçelerde tüm gelir ve giderler gayri safi olarak gösterilir ve belirli gelirlerin belirli giderlere tahsis edilmemesi esastır. III. öncül yanlıştır çünkü bütçe ilkeleri gereği bütçelerde, bütçeyi ilgilendirmeyen hususlara yer verilmez.",
+      "ilgili_kavramlar": [
+        "Bütçe İlkeleri",
+        "Gayri Safi İlkesi",
+        "Adem-i Tahsis"
+      ]
+    },
+    {
+      "id": "mev-5018-t1-s06",
+      "kazanim": "5018 sayılı Kanun'a göre görevler ayrılığı ilkesini ve mali hizmetler biriminin kısıtlarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kanun'un 'görevler ayrılığı' ve kontrol yapısına ilişkin hükümleriyle ilgili;\nI. Harcama yetkilisi ile muhasebe yetkilisi görevi aynı kişide birleşemez.\nII. Malî hizmetler biriminde ön malî kontrol görevini yürütenler malî işlem sürecinde görev alamazlar.\nIII. Harcama yetkisinin devredilmesi, yetkiyi devredenin idari sorumluluğunu tamamen ortadan kaldırır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'a göre harcama yetkilisi ile muhasebe yetkilisi görevi aynı kişide birleşemez ve mali hizmetler biriminde ön mali kontrol görevini yürütenler mali işlem sürecinde görev alamazlar. III. öncül yanlıştır çünkü harcama yetkisinin devredilmesi, yetkiyi devredenin idari sorumluluğunu ortadan kaldırmaz.",
+      "ilgili_kavramlar": [
+        "Görevler Ayrılığı",
+        "Ön Malî Kontrol",
+        "Yetki Devri"
+      ]
+    },
+    {
+      "id": "mev-5018-t1-s07",
+      "kazanim": "5018 sayılı Kanun'a göre merkezî yönetim bütçesinin süresinde yürürlüğe girememesi hâlindeki süreci analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kanun'a göre merkezî yönetim bütçe kanununun süresinde yürürlüğe konulamaması hâliyle ilgili;\nI. Geçici bütçe kanunu çıkarılır.\nII. Geçici bütçe kanununun da çıkarılamaması durumunda yeni bütçe kabul edilinceye kadar bir önceki yılın bütçesi yeniden değerleme oranına göre artırılarak uygulanır.\nIII. Cari yıl bütçesi yürürlüğe girdiğinde, geçici bütçe döneminde yapılan harcamalar ayrı bir hesaba alınır ve cari yıl bütçesine dâhil edilmez.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'a göre bütçe süresinde yürürlüğe konulamazsa geçici bütçe kanunu çıkarılır; geçici bütçe de çıkarılamazsa önceki yılın bütçesi yeniden değerleme oranına göre artırılarak uygulanır. III. öncül yanlıştır çünkü cari yıl bütçesinin yürürlüğe girmesiyle o tarihe kadar yapılan harcamalar ve tahsil edilen gelirler cari yıl bütçesine dâhil edilir.",
+      "ilgili_kavramlar": [
+        "Geçici Bütçe",
+        "Yeniden Değerleme Oranı",
+        "Cari Yıl Bütçesi"
+      ]
+    },
+    {
+      "id": "mev-5018-t1-s08",
+      "kazanim": "5018 sayılı Kanun'da düzenlenen iç kontrol sisteminin tanımı ve amaçlarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kanun'a göre aşağıdakilerden hangileri iç kontrolün temel amaçları arasındadır?\nI. Kamu gelir, gider, varlık ve yükümlülüklerinin etkili, ekonomik ve verimli yönetilmesini sağlamak\nII. Her türlü malî karar ve işlemlerde usulsüzlük ve yolsuzluğun önlenmesini sağlamak\nIII. Varlıkların kötüye kullanılması ve israfını önleyip kayıplara karşı korunmasını sağlamak",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'a göre iç kontrol; kaynakların etkili, ekonomik ve verimli yönetilmesini, kanunlara uygunluğu, mali karar ve işlemlerde usulsüzlük ve yolsuzluğun önlenmesini, güvenilir rapor edinilmesini ve varlıkların israf ile kayıplara karşı korunmasını amaçlar. Üç öncülün tamamı doğrudan iç kontrolün yasal amaçlarındandır.",
+      "ilgili_kavramlar": [
+        "İç Kontrol Sistemi",
+        "Usulsüzlük ve Yolsuzluk",
+        "Varlıkların Korunması"
+      ]
+    },
+    {
+      "id": "mev-5018-t1-s09",
+      "kazanim": "5018 sayılı Kanun'da kesin hesap kanunu ve genel uygunluk bildiriminin hukuki sonuçlarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kanun'un kesin hesap ve genel uygunluk bildirimi hükümleriyle ilgili;\nI. Sayıştay, genel uygunluk bildirimini kesin hesap kanunu teklifinin verilmesinden itibaren en geç yetmiş beş gün içinde TBMM'ye sunar.\nII. Genel uygunluk bildirimi; dış denetim raporları, idare faaliyet raporları ve genel faaliyet raporu dikkate alınarak hazırlanır.\nIII. Kesin hesap teklifi ile genel uygunluk bildiriminin TBMM'ye verilmiş olması, ilgili yıla ait Sayıştayca sonuçlandırılmamış denetimleri sona erdirir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'a göre Sayıştay genel uygunluk bildirimini 75 gün içinde TBMM'ye sunar ve bu bildirimi dış denetim, idare faaliyet ve genel faaliyet raporlarını dikkate alarak hazırlar. III. öncül yanlıştır çünkü bu belgelerin TBMM'ye sunulması Sayıştayca sonuçlandırılmamış denetimleri önlemez ve hesapların kesin hükme bağlandığı anlamına gelmez.",
+      "ilgili_kavramlar": [
+        "Genel Uygunluk Bildirimi",
+        "Sayıştay",
+        "75 Gün Süresi"
+      ]
+    },
+    {
+      "id": "mev-5018-t1-s10",
+      "kazanim": "5018 sayılı Kanun kapsamında yedek ödenek oranı, yetkisi ve mali yıl sonu ilanını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kanun'da düzenlenen yedek ödenek hükümleriyle ilgili;\nI. Genel bütçe ödeneklerinin yüzde ikisine kadar yedek ödenek konulabilir.\nII. Yedek ödenekten aktarma yapmaya Cumhurbaşkanı yetkilidir.\nIII. Yedek ödenekten aktarma yapılmış tertiplerden diğer tertiplere yeniden aktarma yapılabilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'a göre genel bütçe ödeneklerinin yüzde ikisine kadar yedek ödenek konulabilir ve bu ödenekten aktarma yapmaya Cumhurbaşkanı yetkilidir; ayrıca yıl içinde yapılan aktarmalar yılı takip eden 15 gün içinde ilan edilir. III. öncül yanlıştır çünkü personel giderleri tertiplerinden, aktarma yapılmış tertiplerden ve yedek ödenekten aktarma yapılmış tertiplerden diğer tertiplere aktarma yapılamaz.",
+      "ilgili_kavramlar": [
+        "Yedek Ödenek",
+        "Yüzde İki Sınırı",
+        "Ödenek Aktarma Yasağı"
+      ]
+    },
+    {
+      "id": "mev-5018-t1-s11",
+      "kazanim": "5018 sayılı Kanun'da ertesi yıla geçen yüklenmelerde Millî Eğitim Bakanlığına tanınan özel istisnayı senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğü, yeni eğitim-öğretim yılının kesintisiz devamı için ertesi yıla geçen yüklenme kapsamında taşıma, güvenlik, temizlik ve yemek hizmetleri ihalesi yapacaktır. İhale tutarı mevcut yıl bütçesinde öngörülen ödeneğin yüzde altmışına denk gelmektedir. 5018 sayılı Kanun'a göre bu yüklenmenin hukuki durumu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yüzde elli sınırı aşıldığı için ihale hiçbir koşulda yapılamaz",
+        "B": "Yüzde elli sınırı yalnızca Hazine ve Maliye Bakanı onayıyla aşılır",
+        "C": "Yüzde elli şartı MEB için aranmadığından yüklenme yapılabilir",
+        "D": "Ertesi yıla geçen yüklenme yalnızca iki yıl üstü işlerde geçerlidir",
+        "E": "Bu alımlarda yalnızca genel bütçe dışı özel ödenek kullanılabilir"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun'a göre sürekliliği bulunan taşıma, koruma ve güvenlik, temizlik ve yemek hizmetleri gibi işlerde kural olarak bütçe ödeneğinin yüzde ellisini geçmemek üzere ertesi yıla geçen yüklenmeye girişilebilir; ancak ödeneklerin yüzde ellisinin aşılamayacağı şartı Millî Eğitim Bakanlığı için aranmaz. En güçlü çeldirici olan A şıkkı genel kuralı mutlak sayarak MEB istisnasını göz ardı etmektedir.",
+      "ilgili_kavramlar": [
+        "Ertesi Yıla Geçen Yüklenme",
+        "MEB İstisnası",
+        "Yüzde Elli Sınırı"
+      ]
+    },
+    {
+      "id": "mev-5018-t1-s12",
+      "kazanim": "5018 sayılı Kanun'da verilen para cezasının yetkili mercii ve aylık kesinti oranını senaryoda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir kamu idaresinde harcama yetkilisine, ödenek miktarını aşan harcama talimatı verdiği gerekçesiyle 5018 sayılı Kanun uyarınca idari para cezası verilmesine karar verilmiştir. Bu cezanın hangi merci tarafından verileceği ve aylıklarından hangi oranda kesilerek tahsil edileceği aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Sayıştay Başkanı tarafından verilir; net aylığın yarısı kesilir",
+        "B": "Muhasebe yetkilisi tarafından verilir; net aylığın üçte ikisi kesilir",
+        "C": "Hazine ve Maliye Bakanı tarafından verilir; net aylığın üçte biri kesilir",
+        "D": "Cumhuriyet savcısı tarafından verilir; net aylığın yüzde onu kesilir",
+        "E": "İlgili üst yönetici tarafından verilir; net aylığın dörtte biri kesilir"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun'a göre Kanun'da belirtilen para cezaları ilgili kamu idaresinin üst yöneticisi tarafından verilir ve karar verilmesini izleyen aybaşından başlamak üzere herhangi bir hüküm almaya gerek kalmaksızın her türlü aylık, ödenek, zam ve tazminat dâhil bir aylık net ödemelerin dörtte biri oranında kesilerek tahsil olunur. En güçlü çeldirici olan A şıkkı dış denetim organı olan Sayıştayı ceza mercii olarak göstererek yanılgı oluşturmaktadır.",
+      "ilgili_kavramlar": [
+        "Para Cezası",
+        "Üst Yönetici",
+        "Dörtte Bir Kesinti"
+      ]
+    },
+    {
+      "id": "mev-5018-t1-s13",
+      "kazanim": "5018 sayılı Kanun'da ödeme emri belgesinde hata veya eksiklik bulunması hâlinde muhasebe yetkilisinin izleyeceği süreci uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulun mal alımına ilişkin ödeme emri belgesi muhasebe yetkilisine ulaştığında belgede maddi hata ve imza eksikliği olduğu tespit edilmiştir. 5018 sayılı Kanun'a göre muhasebe yetkilisinin bu durumda yapması gereken işlem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ödemeyi yaparak eksikliği yıl sonunda Sayıştay raporunda belirtmelidir",
+        "B": "Belgeyi en geç bir iş günü içinde gerekçesiyle harcama yetkilisine iade eder",
+        "C": "Belgeyi doğrudan iptal ederek ödenek tutarını emanet hesabına aktarmalıdır",
+        "D": "Ödemeyi askıya alıp konuyu yedi gün içinde Hazine ve Maliye Bakanlığına bildirir",
+        "E": "Eksik imzayı kendi imzasıyla tamamlayarak hak sahibine ödeme yapmalıdır"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun uyarınca muhasebe yetkilisi ödeme aşamasında yetkililerin imzasını, belgelerin tamlığını, maddi hata bulunup bulunmadığını ve hak sahibinin kimliğini kontrol eder; hata veya eksiklik hâlinde ödeme yapamaz ve belgeyi düzeltilmek üzere en geç bir iş günü içinde gerekçeleriyle birlikte harcama yetkilisine yazılı olarak gönderir. En güçlü çeldirici olan C şıkkı, emanete alma usulünü hatalı belgeyle karıştırarak yanılgı oluşturmaktadır.",
+      "ilgili_kavramlar": [
+        "Muhasebe Yetkilisi",
+        "Bir İş Günü İade",
+        "Maddi Hata Kontrolü"
+      ]
+    },
+    {
+      "id": "mev-5018-t1-s14",
+      "kazanim": "5018 sayılı Kanun'da iç denetim raporlarının İç Denetim Koordinasyon Kuruluna gönderilme süresini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir bakanlıkta görevli iç denetçi, sistem denetimi sonunda hazırladığı iç denetim raporunu doğrudan üst yöneticiye sunmuştur. 5018 sayılı Kanun'a göre üst yönetici, bu rapor ile rapor üzerine yapılan işlemleri ne kadar süre içinde hangi kurula göndermekle yükümlüdür?",
+      "siklar": {
+        "A": "En geç iki ay içinde İç Denetim Koordinasyon Kuruluna göndermelidir",
+        "B": "En geç bir ay içinde Devlet Muhasebesi Standartları Kuruluna göndermelidir",
+        "C": "En geç üç ay içinde doğrudan Türkiye Büyük Millet Meclisine göndermelidir",
+        "D": "En geç on beş gün içinde Hazine ve Maliye Bakanlığı teftiş kuruluna göndermelidir",
+        "E": "En geç kırk beş gün içinde Sayıştay dış denetim daire başkanlığına göndermelidir"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'a göre iç denetçiler raporlarını doğrudan üst yöneticiye sunar; iç denetim raporları ile bunlar üzerine yapılan işlemler de üst yönetici tarafından en geç iki ay içinde Hazine ve Maliye Bakanlığına bağlı İç Denetim Koordinasyon Kuruluna gönderilir. En güçlü çeldirici olan E şıkkı, iç denetim raporlarını talep üzerine dış denetimde görebilen Sayıştayı doğrudan gönderim mercii gibi göstermektedir.",
+      "ilgili_kavramlar": [
+        "İç Denetim Raporu",
+        "İki Ay Süre",
+        "İDKK"
+      ]
+    },
+    {
+      "id": "mev-5018-t1-s15",
+      "kazanim": "5018 sayılı Kanun'da kamu zararı ve para cezalarında zamanaşımı başlangıcı ve süresini senaryoda hesaplama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir kamu idaresinde 2024 yılı içinde gerçekleşen mevzuata aykırı bir işlem sonucunda kamu zararı oluştuğu tespit edilmiştir. 5018 sayılı Kanun'a göre zamanaşımını kesen veya durduran bir sebep bulunmadığı varsayıldığında, bu kamu zararı hangi yılın sonuna kadar tespit ve tahsil edilmezse zamanaşımına uğrar?",
+      "siklar": {
+        "A": "Fiilin işlendiği yılı takip eden beşinci yıl olan 2029 yılı sonuna kadar",
+        "B": "Fiilin işlendiği yıl dâhil yedi yıl sonraki 2030 yılının sonuna kadar",
+        "C": "Fiilin işlendiği yılı takip eden üçüncü yıl olan 2027 yılı sonuna kadar",
+        "D": "İzleyen malî yıl başından itibaren onuncu yıl olan 2034 yılı sonuna kadar",
+        "E": "İzleyen malî yıl başından itibaren on beşinci yıl olan 2039 yılı sonuna kadar"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'a göre kamu zararının meydana geldiği yılı izleyen malî yılın başından (1 Ocak 2025) başlamak üzere onuncu yılın sonuna (31 Aralık 2034) kadar tespit ve tahsil edilemeyen kamu zararları ile para cezaları zamanaşımına uğrar. En güçlü çeldirici olan A şıkkındaki beş yıllık süre, kamu zararı zamanaşımı değil alacaklıların emanetteki veya idare borcundaki haklarını talep zamanaşımı süresidir.",
+      "ilgili_kavramlar": [
+        "Kamu Zararı",
+        "10 Yıl Zamanaşımı",
+        "İzleyen Malî Yıl"
+      ]
+    }
+  ]
+}

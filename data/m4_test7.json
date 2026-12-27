@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-4",
+  "modul_adi": "Öğrenme-Öğretme Yaşantıları",
+  "test_no": 7,
+  "test_adi": "Öğrenme Ortamları Seçiminde 8 Amaç ve 5 Bütüncül Öğrenme Ortamı Sınıflandırması",
+  "sorular": [
+    {
+      "id": "m4-t7-s01",
+      "kazanim": "Becerilerin kazanılmasında kullanılacak öğrenme ortamlarının temel dayanaklarını bilir.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ne göre öğretim programlarında yer alan becerilerin kazanılması ve geliştirilmesinde kullanılacak öğrenme ortamları hangi beş temel süreç üzerine inşa edilmelidir?",
+      "siklar": {
+        "A": "Araştırma, üretim, sunum, iş birliği ve etkileşim",
+        "B": "Ezberleme, bireysel tekrar, yazılı yoklama, sıralama ve sessiz dinleme",
+        "C": "Denetim, disiplin yaptırımı, tek yönlü aktarım, ödev kontrolü ve karneleme",
+        "D": "Yalnızca sanal sınav, video izleme, not tutma, soru çözme ve özet çıkarma",
+        "E": "Kayıt tutma, arşivleme, idari raporlama, zümre onaylama ve veli bilgilendirme"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de öğretim programlarında yer alan becerilerin kazanılması ve geliştirilmesinde 'araştırma, üretim, sunum, iş birliği ve etkileşimi' temel alan öğrenme ortamlarının kullanılması gerektiği belirtilir. Tek yönlü aktarım, ezberleme veya idari raporlama öğrenme ortamlarının beceri geliştirme temelleri arasında yer almaz.",
+      "ilgili_kavramlar": ["öğrenme ortamları", "araştırma", "üretim", "iş birliği", "etkileşim"]
+    },
+    {
+      "id": "m4-t7-s02",
+      "kazanim": "Öğrenme ortamlarının seçiminde amaçlanan 8 hususu ayırt eder.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Aşağıdakilerden hangisi Türkiye Yüzyılı Maarif Modeli'nde öğrenme ortamlarının seçiminde amaçlanan sekiz husustan biri **değildir**?",
+      "siklar": {
+        "A": "Öğrenme deneyimlerini şekillendirme ve öğrenmeyi somutlaştırma",
+        "B": "Öğrenci katılım ve motivasyonunu artırma ve öğrenmeyi farklılaştırma",
+        "C": "Öğrenmede dayanışmayı teşvik etme ve teknolojiyi kullanma",
+        "D": "Öğrenciler arasında rekabeti artırarak tek tip başarı ölçütü oluşturma",
+        "E": "Değerlendirme ve geri bildirim sağlama ile çevre duyarlılığını ve ahlaki gelişimi destekleme"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de öğrenme ortamları seçiminde amaçlanan sekiz husus; öğrenme deneyimlerini şekillendirme, katılım-motivasyonu artırma, farklılaştırma, somutlaştırma, dayanışmayı teşvik etme, teknolojiyi kullanma, değerlendirme-geri bildirim sağlama ile çevre duyarlılığını ve ahlaki gelişimi destekleme olarak sıralanır. Mutlak rekabeti keskinleştirme ve tek tip ölçüt oluşturma bu amaçlarla çelişir.",
+      "ilgili_kavramlar": ["öğrenme ortamı seçimi", "dayanışma", "çevre duyarlılığı", "ahlaki gelişim"]
+    },
+    {
+      "id": "m4-t7-s03",
+      "kazanim": "VR ve AR tabanlı öğrenme ortamları arasındaki farkı bilir.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki bütüncül öğrenme ortamları sınıflandırmasına göre 'fiziksel dünyaya dijital içerikler eklenerek oluşturulan öğrenme ortamları' aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sanal sınıflar ve web seminerleri",
+        "B": "Artırılmış Gerçeklik (AR) Tabanlı Öğrenme Ortamları",
+        "C": "Topluluk Tabanlı Sosyal Öğrenme Ortamları",
+        "D": "Geleneksel Fiziksel Laboratuvar ve Atölye Ortamları",
+        "E": "Sanal Gerçeklik (VR) Tabanlı Tamamen Kurgusal Ortamlar"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de Artırılmış Gerçeklik (AR) Tabanlı Öğrenme Ortamları 'artırılmış gerçeklik teknolojisi ile fiziksel dünyaya dijital içerikler eklenerek oluşturulan öğrenme ortamları' olarak tanımlanır. Sanal Gerçeklik (VR) ise sanal gerçeklik teknolojisiyle oluşturulan öğrenme alanlarını ifade eder; sanal sınıflar ise çevrim içi platformlarda yapılan canlı derslerdir.",
+      "ilgili_kavramlar": ["artırılmış gerçeklik", "sanal gerçeklik", "öğrenme ortamları"]
+    },
+    {
+      "id": "m4-t7-s04",
+      "kazanim": "Geleneksel fiziksel ve çevrim içi öğrenme ortamlarının alt bileşenlerini analiz eder.",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki bütüncül öğrenme ortamları sınıflandırmasına göre aşağıdaki eşleştirmelerden hangileri doğrudur?\nI. Atölyeler — Geleneksel Fiziksel Öğrenme Ortamları\nII. Web Seminerleri — Çevrim İçi Öğrenme Ortamları\nIII. Kulüp ve Organizasyonlar — Sosyal Öğrenme Ortamları\nIV. Kütüphaneler — Açık Alan/Sınıf Dışı Öğrenme Ortamları",
+      "siklar": {
+        "A": "I ve II",
+        "B": "II ve IV",
+        "C": "I, II ve III",
+        "D": "I, III ve IV",
+        "E": "II, III ve IV"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin sınıflandırmasına göre atölyeler Geleneksel Fiziksel Öğrenme Ortamları, web seminerleri Çevrim İçi Öğrenme Ortamları, kulüp ve organizasyonlar ise Sosyal Öğrenme Ortamları başlığı altında yer alır (I, II, III doğru). Kütüphaneler ise Açık Alan/Sınıf Dışı değil, Geleneksel Fiziksel Öğrenme Ortamları (sınıflar, laboratuvarlar, kütüphaneler, atölyeler) içinde sınıflandırıldığı için IV. eşleştirme yanlıştır.",
+      "ilgili_kavramlar": ["geleneksel fiziksel ortamlar", "çevrim içi ortamlar", "sosyal öğrenme ortamları", "kütüphaneler"]
+    },
+    {
+      "id": "m4-t7-s05",
+      "kazanim": "Çevrim içi öğrenme ortamlarının alt türlerini tanımlarıyla ayırt eder.",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde yer alan 'Çevrim İçi Öğrenme Ortamları' sınıflandırmasındaki alt bileşenlerle ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Sanal sınıflar, çevrim içi platformlar üzerinde gerçekleşen canlı dersleri ifade eder.",
+        "B": "Eğitim portalleri, öğrencilerin çeşitli ders içeriklerine erişebildiği çevrim içi platformlardır.",
+        "C": "Eğitim uygulamaları, web tabanlı veya mobil öğrenme uygulamalarını kapsamaktadır.",
+        "D": "Web seminerleri, çevrim içi sunum ve tartışmaların gerçekleştiği etkinlikleri ifade eder.",
+        "E": "Eğitim portalleri yalnızca fiziksel dünyaya dijital içerik ekleyen AR uygulamalarıdır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de çevrim içi öğrenme ortamları dört alt başlıkta tanımlanır: sanal sınıflar (canlı dersler), eğitim portalleri (ders içeriklerine erişilen çevrim içi platformlar), eğitim uygulamaları (web tabanlı/mobil uygulamalar) ve web seminerleri (çevrim içi sunum ve tartışmalar). Fiziksel dünyaya dijital içerik ekleyen ortamlar ise eğitim portalleri değil, Artırılmış Gerçeklik (AR) Tabanlı Öğrenme Ortamlarıdır.",
+      "ilgili_kavramlar": ["sanal sınıflar", "eğitim portalleri", "eğitim uygulamaları", "web seminerleri"]
+    },
+    {
+      "id": "m4-t7-s06",
+      "kazanim": "Açık alan/sınıf dışı öğrenme ortamları ile sosyal öğrenme ortamları arasındaki farkı çözümler.",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki 'Sosyal Öğrenme Ortamları' ile 'Açık Alan/Sınıf Dışı Öğrenme Ortamları' karşılaştırıldığında aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Müze, bilim kurumları ve galeriler Açık Alan/Sınıf Dışı; topluluk tabanlı ortamlar ile kulüpler ise Sosyal Öğrenme Ortamlarıdır.",
+        "B": "Doğal çevreler ve açık hava alanları Sosyal Öğrenme Ortamları altında; laboratuvarlar ve kütüphaneler ise Açık Alan/Sınıf Dışı Öğrenme Ortamları altında yer alır.",
+        "C": "Sosyal Öğrenme Ortamları yalnızca sanal gerçeklik teknolojisiyle kurgulanan platformları, Açık Alan Ortamları ise yalnızca okul bahçesindeki geleneksel spor sahalarını kapsar.",
+        "D": "Kulüp ve organizasyonlar Geleneksel Fiziksel Ortamlar içinde; müze ve galeriler ise Çevrim İçi Eğitim Portalleri başlığı altında tanımlanmıştır.",
+        "E": "Açık Alan/Sınıf Dışı Öğrenme Ortamları yalnızca fen bilimleri derslerinde, Sosyal Öğrenme Ortamları ise yalnızca rehberlik saatlerinde kullanılmak üzere sınırlandırılmıştır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de Sosyal Öğrenme Ortamları (1) Topluluk Tabanlı Öğrenme Ortamları ve (2) Kulüp ve Organizasyonlar olarak; Açık Alan/Sınıf Dışı Öğrenme Ortamları ise (1) Doğal Çevreler ve (2) Sanatsal, Bilimsel, Kültürel ve Sportif Mekânlar (müze, bilim kurumları, spor eğitimi merkezleri, galeri vb.) olarak sınıflandırılmıştır. Doğal çevrelerin sosyal ortama veya kütüphanelerin açık alana yazılması sınıflandırmayla çelişir.",
+      "ilgili_kavramlar": ["sosyal öğrenme ortamları", "açık alan ortamları", "topluluk tabanlı", "kültürel ve sportif mekânlar"]
+    },
+    {
+      "id": "m4-t7-s07",
+      "kazanim": "Öğrenme ortamlarının iki ana başlığını ve seçim kriterlerini analiz eder.",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde öğrenme ortamlarının genel yapısına ve kullanımına ilişkin,\nI. Öğrenme ortamları günümüzde fiziksel ortamlar ve sanal ortamlar olmak üzere iki ana başlıkta toplanmaktadır.\nII. Farklı öğrenme ortamları, öğretim programlarının bir parçası olarak öğrencilere zengin ve çeşitli öğrenme deneyimleri sunmak amacıyla kullanılır.\nIII. Bütüncül öğrenme ortamlarının hazırlanmasında öğrenme çıktıları ve öğrenci özellikleri birlikte dikkate alınır.\nIV. Öğrenme ortamları yalnızca öğrencilerin ders içeriklerini pasif biçimde izlemeleri için tek bir standart kalıpta tasarlanır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "II ve IV",
+        "C": "I, II ve III",
+        "D": "I, III ve IV",
+        "E": "I, II, III ve IV"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de öğrenme ortamlarının fiziksel ve sanal ortamlar olmak üzere iki ana başlıkta toplandığı, öğretim programlarının bir parçası olarak zengin ve çeşitli deneyimler sunduğu ve öğrenme çıktıları ile öğrenci özellikleri dikkate alınarak bütüncül biçimde hazırlandığı vurgulanır. Tek bir standart kalıpta pasif izlemeye yönelik tasarım (IV) modelin anlayışına tamamen aykırıdır.",
+      "ilgili_kavramlar": ["fiziksel ve sanal ortamlar", "bütüncül öğrenme ortamları", "öğrenci profilleri"]
+    },
+    {
+      "id": "m4-t7-s08",
+      "kazanim": "Okul yöneticisi gözüyle öğrenme ortamlarının çeşitlendirilmesini senaryoda çözümler.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, fen ve sosyal bilgiler zümreleriyle yaptığı planlamada şu üç etkinliği onaylamıştır: (1) Öğrencilerin pratik becerilerini geliştirmek için okulun tasarım ve ahşap atölyesinde çalışma yapmaları, (2) Öğrencilerin bir bilim merkezi ve arkeoloji müzesinde inceleme gerçekleştirmeleri, (3) Öğrencilerin tablet kameralarını okul bahçesindeki ağaçlara tutarak ekran üzerinde canlı dijital anatomi ve ekosistem bilgilerini görmeleri. Bu üç etkinlik sırasıyla hangi öğrenme ortamı kategorilerine örnek oluşturur?",
+      "siklar": {
+        "A": "Sosyal Öğrenme Ortamı — Çevrim İçi Öğrenme Ortamı — Sanal Gerçeklik (VR) Tabanlı Öğrenme Ortamı",
+        "B": "Geleneksel Fiziksel Ortam — Açık Alan/Sınıf Dışı Ortam — Artırılmış Gerçeklik (AR) Ortamı",
+        "C": "Açık Alan/Sınıf Dışı Öğrenme Ortamı — Geleneksel Fiziksel Öğrenme Ortamı — Çevrim İçi Eğitim Portalı",
+        "D": "Çevrim İçi Öğrenme Ortamı — Sosyal Öğrenme Ortamı — Geleneksel Fiziksel Laboratuvar Ortamı",
+        "E": "Sanal Gerçeklik (VR) Tabanlı Ortam — Topluluk Tabanlı Sosyal Ortam — Geleneksel Sınıf Ortamı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin sınıflandırmasına göre atölyeler (pratik becerilerin öğrenildiği alanlar) Geleneksel Fiziksel Öğrenme Ortamı; müze ve bilim kurumları Açık Alan/Sınıf Dışı Öğrenme Ortamı; fiziksel dünyaya (gerçek ağaçlara) dijital içerikler eklenmesi ise Artırılmış Gerçeklik (AR) Tabanlı Öğrenme Ortamı kapsamındadır. Sanal Gerçeklik (VR) fiziksel dünyaya katman eklemekten ziyade tamamen sanal bir ortam oluşturur.",
+      "ilgili_kavramlar": ["atölyeler", "bilim merkezi ve müze", "artırılmış gerçeklik", "bütüncül ortam sınıflandırması"]
+    },
+    {
+      "id": "m4-t7-s09",
+      "kazanim": "Öğrenme ortamı seçimindeki 8. amacı (çevre duyarlılığı ve ahlaki gelişim) senaryoda uygular.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede çevre kulübü danışman öğretmeni ile coğrafya öğretmeni, öğrencileri yakın bölgedeki sulak alan ekosistemine götürerek doğada gözlem yaptırmış; öğrencilerin yalnızca bilimsel veri toplamasını değil, aynı zamanda canlı yaşamına saygı, sorumluluk ve ortak dayanışma bilinci kazanmasını hedeflemiştir. Bu etkinlik tasarımında öğrenme ortamı seçiminin özellikle hangi amaçlarının öne çıktığı söylenebilir?",
+      "siklar": {
+        "A": "Yalnızca sanal sınıflar üzerinden canlı ders yaparak teknolojiyi kullanma ve sınav süresini kısaltma",
+        "B": "Yalnızca kütüphane kaynaklarına erişerek bireysel araştırma raporlarını hızlandırma",
+        "C": "Yalnızca öğrencilerin ulusal merkezi sınavlardaki hızını artıracak test çözme pratiği oluşturma",
+        "D": "Öğrenmeyi somutlaştırma, dayanışmayı teşvik etme ve çevre duyarlılığıyla ahlaki gelişimi destekleme",
+        "E": "Yalnızca çevrim içi web seminerleriyle farklı şehirlerdeki akademisyenlerden teorik sunum dinleme"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Doğal çevrede yapılan bu uygulama, Ortak Metin'deki öğrenme ortamı seçim amaçlarından 'öğrenmeyi somutlaştırma', 'öğrenmede dayanışmayı teşvik etme' ve 'çevre duyarlılığını ve ahlaki gelişimi destekleme' amaçlarını doğrudan karşılar. Diğer seçeneklerdeki kütüphane, sanal sınıf veya web semineri uygulamaları senaryoda verilen doğal çevre ve ahlaki duyarlılık odağını yansıtmaz.",
+      "ilgili_kavramlar": ["doğal çevreler", "öğrenmeyi somutlaştırma", "çevre duyarlılığı", "ahlaki gelişim"]
+    },
+    {
+      "id": "m4-t7-s10",
+      "kazanim": "Okul yöneticisinin sanal ve sosyal öğrenme ortamlarını birlikte planlamasını değerlendirir.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe millî eğitim müdürlüğünün desteklediği proje kapsamında okul müdürü, ortak ilgi alanlarına sahip öğrencilerin bir araya geldiği bilim-kültür kulüplerini kurmuş; ayrıca farklı okullardaki öğrencilerin çevrim içi sunum ve tartışmalara katıldığı canlı etkinlikler ile içeriklere istedikleri zaman ulaşabilecekleri dijital ders platformları oluşturmuştur. Okul müdürünün bu çalışmasında aşağıdaki öğrenme ortamlarından hangisine yer **verilmemiştir**?",
+      "siklar": {
+        "A": "Kulüp ve organizasyonlar (Sosyal Öğrenme Ortamları)",
+        "B": "Web seminerleri (Çevrim İçi Öğrenme Ortamları)",
+        "C": "Eğitim portalleri (Çevrim İçi Öğrenme Ortamları)",
+        "D": "Topluluk etkileşimi ve çevrim içi sunum-tartışma alanları",
+        "E": "Sanal Gerçeklik (VR) Tabanlı Öğrenme Ortamları"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Senaryoda bilim-kültür kulüpleri (Kulüp ve Organizasyonlar), çevrim içi sunum ve tartışma etkinlikleri (Web Seminerleri) ve öğrencilerin ders içeriklerine eriştiği dijital platformlar (Eğitim Portalleri) açıkça yer almaktadır. Sanal gerçeklik teknolojisiyle oluşturulan öğrenme alanlarına (VR) ise senaryoda hiç değinilmemiştir.",
+      "ilgili_kavramlar": ["kulüp ve organizasyonlar", "web seminerleri", "eğitim portalleri", "VR tabanlı ortamlar"]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-3",
+  "modul_adi": "Beceriler Çerçevesi (Kavramsal Beceriler, Eğilimler, SDB, Okuryazarlık)",
+  "test_no": 5,
+  "test_adi": "Eğilimler II (Entelektüel Eğilimler E3.1–E3.10 ve Eğilim-Beceri-Değer Etkileşimi)",
+  "sorular": [
+    {
+      "id": "m3-t5-s01",
+      "kazanim": "TYMM'de eğilimlerin beceriler ve değerler üzerindeki ikili işlevini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre eğilimler; öğrenmenin niteliği ve eğitimin niteliği açısından sırasıyla hangi iki temel rolü üstlenmektedir?",
+      "siklar": {
+        "A": "Becerileri sınırlayıcı – Değerleri ayrıştırıcı rol",
+        "B": "Becerileri tetikleyici – Değerleri besleyici rol",
+        "C": "Becerileri ikame edici – Değerleri ölçümleyici rol",
+        "D": "Becerileri erteleyici – Değerleri tekdüzeleştirici rol",
+        "E": "Becerileri soyutlayıcı – Değerleri dışsallaştırıcı rol"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 22. sayfasında eğilimlerin 'öğrenmenin niteliği açısından becerileri tetikleyici, eğitimin niteliği açısından değerleri besleyici bir rol üstlendiği' açıkça belirtilir. Eğilimler becerilerin yerine geçmez (ikame etmez); aksine becerilerin harekete geçirilmesini tetikler, öğrenilmesini kolaylaştırır ve niteliğini zenginleştirir.",
+      "ilgili_kavramlar": ["Eğilimler", "Becerileri Tetikleyici Rol", "Değerleri Besleyici Rol"]
+    },
+    {
+      "id": "m3-t5-s02",
+      "kazanim": "On Entelektüel Eğilimi (E3.1–E3.10) diğer eğilim kategorilerinden ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde kişinin zihinsel ve düşünsel birikimlerini sergileyeceği becerilere yansıtmasını ifade eden on Entelektüel Eğilim (E3) arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Gerçeği arama",
+        "B": "Açık fikirlilik",
+        "C": "Sistematiklik",
+        "D": "Seçicilik",
+        "E": "Eleştirel bakma"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de Entelektüel Eğilimler (E3); muhakeme, odaklanma, yaratıcılık, gerçeği arama, açık fikirlilik, analitiklik, sistematiklik, soru sorma, şüphe duyma ve eleştirel bakma olmak üzere on eğilimden oluşur. Seçicilik (E1.6) ise zihinsel eleme içermesine karşın Entelektüel Eğilimler içinde değil, Benlik Eğilimleri (E1) altında yer alır.",
+      "ilgili_kavramlar": ["Entelektüel Eğilimler (E3)", "Seçicilik (E1.6)", "Benlik Eğilimleri (E1)"]
+    },
+    {
+      "id": "m3-t5-s03",
+      "kazanim": "E3.9 Şüphe Duyma entelektüel eğiliminin resmi tanımını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde 'kendisine sunulan bir bilgi karşısında emin olamama durumundan hareketle bu bilgiyi en küçük parçalarına kadar bölmesini ve her aşamada işlemlerini kontrol ederek emin olduğu her adımda bir üst basamağa çıkmasını hedefleyen zihinsel örüntüler' olarak tanımlanan entelektüel eğilim aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Şüphe duyma",
+        "B": "Sistematiklik",
+        "C": "Analitiklik eğilimi",
+        "D": "Gerçeği arama eğilimi",
+        "E": "Eleştirel bakma eğilimi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de E3.9 Şüphe Duyma; sunulan bilgi karşısında emin olamama durumundan hareketle bilgiyi en küçük parçalarına kadar bölme ve her aşamada işlemlerini kontrol ederek emin olduğu her adımda bir üst basamağa çıkma örüntüsüdür. Analitiklik (E3.6) ise problemlerin çözümünde oluşabilecek durumları öngörerek nesnel kanıtlar kullanma ve akıl yürütme yoluyla çözüme ulaşma eğilimidir.",
+      "ilgili_kavramlar": ["Şüphe Duyma (E3.9)", "Analitiklik (E3.6)", "Entelektüel Eğilimler"]
+    },
+    {
+      "id": "m3-t5-s04",
+      "kazanim": "Eğilimlerin gelişimsel doğasını ve programlarda seçilme ölçütünü analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde eğilimlerin doğasına ve öğretim programlarındaki kullanımına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Eğilimler hem doğuştan gelen hem de çevresel etkilerle öğrenilebilen, geliştirilebilen ve zamanla kararlı kişilik yapısına dönüşen özelliklerdir.\nII. İlgili ünite/tema veya öğrenme alanında hangi eğilimin geliştirileceğine, öğrenme çıktısına dönüştürülen kavramsal beceriler ve/veya alan becerileriyle kurduğu kuramsal ilişki temel alınarak karar verilir.\nIII. Bireyde var olan eğilimler doğuştan sabit olduğundan sosyal çevrenin etkisiyle güçlenmez veya zayıflamaz.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de eğilimlerin hem doğuştan gelen hem çevresel etkilerle öğrenilip geliştirilebilen ve zamanla kararlı kişilik yapısına dönüşen özellikler olduğu; ünitede hangi eğilimin seçileceğine kavramsal/alan becerileriyle kurduğu kuramsal ilişki temel alınarak karar verileceği belirtilir. III. öncül yanlıştır çünkü metin, eğilimlerin içinde bulunulan sosyal çevrenin etkisiyle gelişebileceğini, güçlenebileceğini ya da zayıflayabileceğini açıkça ifade eder.",
+      "ilgili_kavramlar": ["Eğilimlerin Doğası", "Kuramsal İlişki", "Kişilik Yapısı"]
+    },
+    {
+      "id": "m3-t5-s05",
+      "kazanim": "E3.4 Gerçeği Arama, E3.5 Açık Fikirlilik, E3.6 Analitiklik ve E3.7 Sistematiklik tanımlarını ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde 'problemlerin çözümünde meydana gelebilecek durumları öngörerek nesnel kanıtlar kullanma ve akıl yürütme yoluyla çözüme ulaşılabilmesine ilişkin zihinsel örüntüler' olarak tanımlanan entelektüel eğilim aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Gerçeği arama eğilimi",
+        "B": "Sistematiklik eğilimi",
+        "C": "Analitiklik",
+        "D": "Açık fikirlilik eğilimi",
+        "E": "Soru sorma eğilimi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de E3.6 Analitiklik; problemlerin çözümünde meydana gelebilecek durumları öngörerek nesnel kanıtlar kullanma ve akıl yürütme yoluyla çözüme ulaşabilmeye ilişkin zihinsel örüntüler olarak tanımlanır. Sistematiklik (E3.7) ise çeşitli durumların belirli bir yöntemle düzenli, örgütlü, odaklı ve gayretli şekilde ele alınmasını ifade eder.",
+      "ilgili_kavramlar": ["Analitiklik (E3.6)", "Sistematiklik (E3.7)", "Gerçeği Arama (E3.4)"]
+    },
+    {
+      "id": "m3-t5-s06",
+      "kazanim": "E3.1 Muhakeme, E3.2 Odaklanma ve E3.3 Yaratıcılık eğilimlerinin kapsamını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki Entelektüel Eğilimler (E3) kapsamında aşağıdaki açıklamalardan hangileri doğrudur?\n\nI. Muhakeme (E3.1), bilgi, veri ve unsurları dikkatle değerlendirerek mantıklı, tutarlı sonuçlara ulaşma ve kavramlar arasında anlamlı bağlantılar kurma süreçlerini tutum ve davranışa dönüştürmeyi ifade eder.\nII. Odaklanma (E3.2), belirlenen bir hedefe ulaşmak için gereken çabanın, zihinsel ve bedensel enerjinin en iyi düzeyde kullanılmasına ilişkin zihinsel örüntülerdir.\nIII. Yaratıcılık (E3.3), geçmiş deneyimleri de işe katarak alışılagelmiş kalıpların dışında yeni durumlara uyum sağlayıp özgün ürün, fikir ve çözümler üretilmesini ifade eder.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de E3.1 Muhakeme, E3.2 Odaklanma ve E3.3 Yaratıcılık eğilimlerinin tanımları her üç öncülde de eksiksiz ve doğru biçimde yer almaktadır. Özellikle odaklanmanın yalnızca zihinsel değil 'zihinsel ve bedensel enerjinin' en iyi düzeyde kullanımını, yaratıcılığın ise 'geçmiş deneyimleri de işe katarak' kalıpların dışında özgün fikir/ürün üretmeyi kapsadığına dikkat edilmelidir.",
+      "ilgili_kavramlar": ["Muhakeme (E3.1)", "Odaklanma (E3.2)", "Yaratıcılık (E3.3)"]
+    },
+    {
+      "id": "m3-t5-s07",
+      "kazanim": "E3.8 Soru Sorma, E3.10 Eleştirel Bakma ve E3.4 Gerçeği Arama eğilimlerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde 'bir düşünce, argüman ve bilginin doğruluğunun değerlendirilmesi; ifadelerin çelişik olup olmadığının yargılanması, güvenilir olup olmadığının tespiti ve kesin yargılarla ortaya konulup konulmadığının belirlenmesi' biçiminde tanımlanan entelektüel eğilim aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Soru sorma eğilimi",
+        "B": "Gerçeği arama eğilimi",
+        "C": "Şüphe duyma eğilimi",
+        "D": "Açık fikirlilik eğilimi",
+        "E": "Eleştirel bakma"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de E3.10 Eleştirel Bakma; düşünce, argüman ve bilginin doğruluğunun değerlendirilmesi, etkili biçimde elde edilip karşılaştırılması, ifadelerin çelişik ve güvenilir olup olmadığının yargılanması ve kesin yargılarla ortaya konulup konulmadığının belirlenmesi şeklinde tanımlanır. Gerçeği arama (E3.4) ise doğruya ulaşmak için nesnel, dürüst ve kararlı bir yaklaşım sergilemeye odaklanır.",
+      "ilgili_kavramlar": ["Eleştirel Bakma (E3.10)", "Gerçeği Arama (E3.4)", "Şüphe Duyma (E3.9)"]
+    },
+    {
+      "id": "m3-t5-s08",
+      "kazanim": "Okul yöneticisinin ünite planında eğilim seçimi ve öğrenme ortamı tasarımına ilişkin rehberliğini belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulda yapılan plan incelemesinde, bir zümrenin ilgili temadaki kavramsal becerilerle ilişkisini gözetmeksizin 21 eğilimin tamamını tek bir ünite planına eklediği ve bunları yalnızca sözel öğütlerle aktarmayı planladığı görülmüştür. Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre okul müdürünün bu zümreye yapması gereken en doğru rehberlik aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğrenme çıktılarındaki becerilerle kuramsal ilişkisi bulunan eğilimler seçilmeli ve bunların somut eylemlere dönüşeceği ortamlar hazırlanmalıdır.",
+        "B": "Tüm eğilimlerin her ünitede eksiksiz yazılması zorunlu olduğundan sadece sözel öğütlerin süresi uzatılarak uygulama sürdürülmelidir.",
+        "C": "Eğilimler yalnızca öğrencinin doğuştan getirdiği değişmez nitelikler olduğu için ünite planlarından tamamen çıkarılarak rehberlik servisine bırakılmalıdır.",
+        "D": "Ünite planlarında yalnız entelektüel eğilimlere yer verilmeli, benlik ve sosyal eğilimler ders dışı etkinliklere ayrılmalıdır.",
+        "E": "Eğilimler becerilerden bağımsız olarak değerlendirilip her dönemin sonunda yalnız çoktan seçmeli bilgi testleriyle ölçülmelidir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de ilgili ünitede/temada hangi eğilimin geliştirileceğine öğrenme çıktısına dönüştürülen kavramsal beceriler ve/veya alan becerileriyle kurduğu kuramsal ilişki temel alınarak karar verilmesi; ayrıca eğilimlerin somut eylemlere dönüştürülmesine ve gözlenmesine fırsat sunan öğrenme ortamları ve deneyimlerinin oluşturulması gerektiği belirtilir. Tüm eğilimleri gelişigüzel listelemek veya yalnızca sözel öğütle yetinmek bu ilkeye aykırıdır.",
+      "ilgili_kavramlar": ["Eğilim-Beceri İlişkisi", "Öğrenme Ortamları", "Okul Yöneticisi Rehberliği"]
+    },
+    {
+      "id": "m3-t5-s09",
+      "kazanim": "Öğrenci çalışma senaryosunda E3.7 Sistematiklik ve E3.4 Gerçeği Arama eğilimlerini ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen bilimleri projesi yürüten öğrenci, veri toplama aşamasından raporlamaya kadar tüm basamakları belirli bir yöntemle düzenli, örgütlü, odaklı ve gayretli biçimde sürdürmüş; kendi hipotezini desteklemeyen verilerle karşılaştığında dahi bunları gizlemeden nesnel ve dürüstçe doğruya ulaşmak için kararlılıkla çalışmaya devam etmiştir. Bu öğrencinin sergilediği iki entelektüel eğilim sırasıyla aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Analitiklik – Şüphe duyma eğilimi",
+        "B": "Odaklanma – Eleştirel bakma eğilimi",
+        "C": "Sistematiklik – Gerçeği arama",
+        "D": "Muhakeme – Açık fikirlilik eğilimi",
+        "E": "Yaratıcılık – Soru sorma eğilimi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Öğrencinin süreci belirli bir yöntemle düzenli, örgütlü, odaklı ve gayretli şekilde ele alması E3.7 Sistematiklik eğilimine; kendi beklentisine uymayan verileri bile nesnel ve dürüstçe değerlendirerek doğruya ulaşmak için kararlılıkla hareket etmesi ise E3.4 Gerçeği Arama eğilimine karşılık gelir. Analitiklik ise olası durumları öngörerek nesnel kanıtlarla akıl yürütme yoluyla çözüme ulaşmayı vurgular.",
+      "ilgili_kavramlar": ["Sistematiklik (E3.7)", "Gerçeği Arama (E3.4)", "Entelektüel Eğilimler"]
+    },
+    {
+      "id": "m3-t5-s10",
+      "kazanim": "Sınıf içi uygulama senaryosunda E3.5 Açık Fikirlilik ile E3.8 Soru Sorma eğilimlerini belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir sosyal bilgiler öğretmeni, derste farklı kültürlerin yaşam biçimlerini işlerken öğrencilerin kalıpların dışına çıkarak farklı deneyim, fikir ve önerilere saygılı ve ön yargısız bakmalarını sağlamış; ayrıca kendisine, çevresine ve evrene ilişkin bilme ve anlama ihtiyacıyla özgürce sorgulamalar yapmalarını teşvik etmiştir. Öğretmenin bu derste ön plana çıkardığı entelektüel eğilim çifti aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Gerçeği arama – Sistematiklik eğilimi",
+        "B": "Yaratıcılık – Odaklanma eğilimi",
+        "C": "Şüphe duyma – Analitiklik eğilimi",
+        "D": "Açık fikirlilik – Soru sorma",
+        "E": "Eleştirel bakma – Muhakeme eğilimi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de olaylar ve durumlara kalıpların dışına çıkarak meraklı, saygılı ve ön yargısız bakıp farklı deneyim, fikir ve önerilere açık olmak E3.5 Açık Fikirlilik; kendisine, çevresine ve evrene ilişkin bilme ve anlama ihtiyacına yönelik keşfetme arzusuyla özgürce sorgulamalar yapabilmek ise E3.8 Soru Sorma entelektüel eğilimi olarak tanımlanır. Yaratıcılık ise özgün ürün ve fikir üretimine odaklandığı için farklıdır.",
+      "ilgili_kavramlar": ["Açık Fikirlilik (E3.5)", "Soru Sorma (E3.8)", "Entelektüel Eğilimler"]
+    }
+  ]
+}

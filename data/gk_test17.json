@@ -1,0 +1,265 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-cografya",
+  "modul_adi": "Türkiye Coğrafyası (Fiziki, Ekonomik, Beşerî)",
+  "test_no": 17,
+  "test_adi": "Coğrafya — Seri 6 (Türkiye’nin Bölge Özellikleri, Doğal Afetler ve Çevre Koruma)",
+  "sorular": [
+    {
+      "id": "gk-t17-s01",
+      "kazanim": "Türkiye'de görülen deprem türlerini oluşumlarına göre ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Karstik arazilerin geniş yer tuttuğu Antalya çevresi ile maden ocaklarının yoğunlaştığı Zonguldak yöresinde mağara veya galeri tavanlarının göçmesiyle meydana gelen dar alanlı depremlere ne ad verilir?",
+      "siklar": {
+        "A": "Derin kırıklardaki tektonik depremler",
+        "B": "Deniz tabanındaki tsunami dalgaları",
+        "C": "Aktif lav çıkışlı volkanik depremler",
+        "D": "Tavan göçmeli çöküntü depremleri",
+        "E": "Fay kuşağına bağlı artçı sarsıntılar"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Çöküntü (göçme) depremleri, karstik arazilerde yer altı boşluklarının veya maden ocaklarındaki galerilerin çökmesi sonucu dar alanlarda hissedilen sarsıntılardır. Tektonik depremler ise yer kabuğundaki kırık hatları boyunca oluşur ve en fazla can ve mal kaybına yol açar. Türkiye'de aktif volkanizma bulunmadığından volkanik depremler görülmez.",
+      "ilgili_kavramlar": ["Çöküntü Depremi", "Karstik Arazi", "Zonguldak"]
+    },
+    {
+      "id": "gk-t17-s02",
+      "kazanim": "Türkiye'de sel afetinin en fazla görüldüğü bölge ve dönemleri bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye'de meydana gelen sel ve taşkın olaylarının yarısından fazlasının (%51) gerçekleştiği mevsimsel dönem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İlkbahar sonu ve yaz başları",
+        "B": "Kış mevsimi ortası ve şubat sonları",
+        "C": "Sonbahar başları ve ekim ortaları",
+        "D": "Yaz sonları ve eylül ayı başları",
+        "E": "Aralık ayı ve ocak başları dönemi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Türkiye'de sel olaylarının yaklaşık %51'i ilkbahar sonları ile yaz başları arasında kar erimeleri ve sağanak yağışların etkisiyle meydana gelmektedir. Kış mevsimi bu oranın ardından gelirken sonbaharda sel oranı daha düşüktür. Sel olaylarının en fazla görüldüğü bölgeler ise sırasıyla Karadeniz, Akdeniz ve Marmara'dır.",
+      "ilgili_kavramlar": ["Sel ve Taşkın", "İlkbahar Yağışları", "Doğal Afetler"]
+    },
+    {
+      "id": "gk-t17-s03",
+      "kazanim": "Türkiye'de orman varlığının bölgesel dağılışını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye topraklarının yaklaşık %29,4'sını kaplayan orman varlığının en fazla ve en az bulunduğu coğrafi bölgeler aşağıdakilerden hangisinde doğru sırayla verilmiştir?",
+      "siklar": {
+        "A": "En fazla Akdeniz, en az İç Anadolu",
+        "B": "En fazla Ege, en az Doğu Anadolu",
+        "C": "En fazla Marmara, en az İç Anadolu",
+        "D": "En fazla Akdeniz, en az Doğu Anadolu",
+        "E": "En fazla Karadeniz, en az Güneydoğu"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Türkiye'deki ormanların yaklaşık %80'i kıyı bölgelerinin denize bakan nemli yamaçlarında yer alır; en fazla orman Karadeniz Bölgesi'nde, en az orman ise kuraklık ve buharlaşma şiddetinin yüksek olduğu Güneydoğu Anadolu Bölgesi'nde bulunur. İç Anadolu ise orman azlığında Güneydoğu Anadolu'yu izler.",
+      "ilgili_kavramlar": ["Orman Varlığı", "Karadeniz Bölgesi", "Güneydoğu Anadolu"]
+    },
+    {
+      "id": "gk-t17-s04",
+      "kazanim": "Tahribat sonucu oluşan çalı ve ot formasyonlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Akdeniz ikliminin etkili olduğu sahalarda maki bitki örtüsünün beşerî etkilerle tahrip edilmesi ve toprağın zayıflaması sonucunda ortaya çıkan kısa boylu, kurakçıl ve cılız çalı topluluğuna ne ad verilir?",
+      "siklar": {
+        "A": "Karadeniz kıyılarında görülen psödomaki",
+        "B": "Maki tahribatıyla gelişen garig örtüsü",
+        "C": "Yüksek dağlarda bulunan çayır kuşağı",
+        "D": "Orman açmasıyla oluşan antropojen step",
+        "E": "Kızılçam altı klasik maki topluluğu"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Garig, yaz kuraklığının belirgin olduğu Akdeniz iklim sahalarında makilerin tahribi ve toprak örtüsünün süpürülmesiyle ortaya çıkan cılız ve kurakçıl çalı topluluğudur. Psödomaki Karadeniz kıyılarındaki orman tahribatıyla oluşan yalancı makidir. Antropojen step (bozkır) ise iç bölgelerde ormanların tahrip edilmesiyle gelişen ot formasyonudur.",
+      "ilgili_kavramlar": ["Garig", "Maki", "Bitki Formasyonları"]
+    },
+    {
+      "id": "gk-t17-s05",
+      "kazanim": "Türkiye'nin tektonik yapısı, fay hatları ve deprem riskini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'deki deprem kuşakları ve risk dağılışına ilişkin;\n\nI. Kuzey Anadolu Fay Hattı, batıda Saros Körfezi'nden başlayıp doğuda Muş-Varto'ya kadar uzanır.\nII. Konya-Karaman çevresi, Taşeli yöresi, Şanlıurfa ve Mardin çevresi deprem riskinin görece az olduğu alanlardandır.\nIII. Türkiye çevresindeki denizlerde tsunami oluşumu bilimsel kayıtlara göre bugüne dek hiç gözlenmemiştir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kuzey Anadolu Fay Hattı Saros Körfezi'nden Muş-Varto'ya uzanır; Konya-Karaman, Taşeli, Şanlıurfa ve Mardin çevresi ise deprem riskinin düşük olduğu sahalar arasındadır. Bilimsel araştırmalar Türkiye çevresindeki denizlerde son 3000 yılda kayda geçmiş en az 90 tsunami olduğunu ortaya koyduğundan üçüncü ifade yanlıştır.",
+      "ilgili_kavramlar": ["Kuzey Anadolu Fay Hattı", "Tsunami", "Deprem Riski"]
+    },
+    {
+      "id": "gk-t17-s06",
+      "kazanim": "Türkiye'de doğal bitki örtüsü çeşitliliğinin nedenlerini yorumlama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'nin yaklaşık 12.000 bitki türüyle Avrupa kıtasına yakın bir çeşitliliğe sahip olmasında;\n\nI. Kısa mesafelerde iklim özelliklerinin değişiklik göstermesi,\nII. Jeomorfolojik özellikler ve toprak tiplerinin çeşitlilik sunması,\nIII. Geçmiş dönemlerde yaşanan iklim değişimlerinin bazı türlerin yayılış alanını daraltıp bazılarını genişletmesi\n\netkenlerinden hangileri belirleyici olmuştur?",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "Yalnız I",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Türkiye'deki yüksek bitki çeşitliliği; kısa mesafelerde değişen iklim koşulları, zengin yer şekli ve toprak çeşitliliği ile geçmiş jeolojik dönemlerdeki iklim salınımlarının bir arada etkisiyle oluşmuştur. Bu üç coğrafi faktörün tamamı endemik ve farklı bitki formasyonlarının aynı ülke sınırları içinde barınmasını sağlamıştır.",
+      "ilgili_kavramlar": ["Biyoçeşitlilik", "Bitki Coğrafyası", "İklim Değişimi"]
+    },
+    {
+      "id": "gk-t17-s07",
+      "kazanim": "Türkiye'de orman yangınlarının doğal ve beşerî nedenlerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de görülen orman yangınlarıyla ilgili;\n\nI. Yıldırım düşmesi ve yüksek sıcaklık doğal nedenler arasında yer alır.\nII. Anız yakma, bağ-bahçe temizliği, enerji nakil hattı arızaları ve piknik ateşi beşerî nedenlere örnektir.\nIII. Nedeni bilinen orman yangınlarının tamamına yakını yalnızca aktif volkanik patlamalardan kaynaklanır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Orman yangınları doğal olarak yıldırım düşmesi ve aşırı sıcaklık nedeniyle çıkarken; beşerî açıdan anız yakma, çöp yakma, enerji nakil hattı arızaları ve söndürülmemiş piknik/çoban ateşi başlıca etkenlerdir. Türkiye'de aktif volkanizma olmadığından üçüncü yargı gerçeği yansıtmaz.",
+      "ilgili_kavramlar": ["Orman Yangını", "Anız Yakma", "Çevre Koruma"]
+    },
+    {
+      "id": "gk-t17-s08",
+      "kazanim": "Türkiye'nin coğrafi bölgelerindeki plato türlerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'deki platoların oluşum özellikleri ve bölgesel dağılışına ilişkin;\n\nI. Erzurum-Kars ve Ardahan platoları lav örtülü platolar olup büyükbaş hayvancılık açısından elverişlidir.\nII. Akdeniz Bölgesi'ndeki Teke ve Taşeli platoları karstik platolara örnektir.\nIII. Çatalca-Kocaeli ve Perşembe platoları aşınım platolarıdır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Doğu Anadolu'daki Erzurum-Kars ve Ardahan platoları lav örtülü yüksek platolardır ve yaz yağışlarıyla oluşan çayırlar büyükbaş hayvancılığı destekler. Teke ve Taşeli karstik platolar, Marmara'daki Çatalca-Kocaeli ile Karadeniz'deki Perşembe ise aşınım platolarıdır.",
+      "ilgili_kavramlar": ["Platolar", "Karstik Plato", "Aşınım Platosu"]
+    },
+    {
+      "id": "gk-t17-s09",
+      "kazanim": "Türkiye'nin bölgesel nüfus ve kentleşme özelliklerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'nin coğrafi bölgelerindeki nüfuslanma ve yerleşme özelliklerine ilişkin;\n\nI. Tuz Gölü çevresi, yer şekilleri sade olmasına karşın yağış yetersizliği nedeniyle seyrek nüfusludur.\nII. Kentleşme oranının en düşük olduğu coğrafi bölge Karadeniz Bölgesi'dir.\nIII. İç göçler, özellikle sanayileşme ve hizmet sektörünün geliştiği illere doğru yoğunlaşmaktadır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Tektonik oluşumlu Tuz Gölü çevresi sade yer şekillerine rağmen yetersiz yağış ve kuraklık yüzünden seyrek nüfusludur. Karadeniz Bölgesi dağınık yerleşme ve engebeli arazi nedeniyle en düşük kentleşme oranına sahip bölgedir. İç göçler ise İstanbul, Ankara, İzmir, Bursa, Adana gibi sanayi ve hizmet merkezlerine yönelmektedir.",
+      "ilgili_kavramlar": ["Seyrek Nüfus", "Tuz Gölü", "Kentleşme Oranı"]
+    },
+    {
+      "id": "gk-t17-s10",
+      "kazanim": "Türkiye'de doğal ve beşerî kaynaklı bozkır alanlarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de görülen ot formasyonlarıyla ilgili;\n\nI. Doğal bozkırlar, yağışın çoğunlukla 250-300 mm'yi aşmadığı Tuz Gölü çevresi, Konya-Ereğli arası ve Iğdır Ovası'nda görülür.\nII. Antropojen bozkırlar, ormanların beşerî faktörlerle tahrip edilmesi sonucunda ortaya çıkmış ikincil step alanlarıdır.\nIII. Türkiye'de en yaygın bitki örtüsü, Akdeniz iklim kuşağında yer alması nedeniyle her bölgede makidir.\n\nyargılarından hangileri **yanlıştır**?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Türkiye'de doğal bozkırlar kurak iç havzalarda (Tuz Gölü çevresi, Konya-Ereğli, Güneydoğu'nun güneyi ve Iğdır Ovası), antropojen bozkırlar ise orman tahribatının yaşandığı iç bölgelerde ve Ergene havzasında görülür. Türkiye Akdeniz iklim kuşağında bulunmasına rağmen yer şekilleri nedeniyle en yaygın iklim karasal, en yaygın bitki örtüsü bozkırdır.",
+      "ilgili_kavramlar": ["Antropojen Bozkır", "Doğal Bozkır", "Bozkır İklimi"]
+    },
+    {
+      "id": "gk-t17-s11",
+      "kazanim": "Okul afet yönetimi bağlamında Türkiye'nin sel riskli bölgelerini tanıma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "MEB bünyesinde okul afet ve acil durum planı hazırlayan bir eğitim yöneticisi, Türkiye'de sel olaylarının yarıdan fazlasının (%52) toplandığı üç bölgeye öncelik vererek ilkbahar sonu ve yaz başı tatbikatlarını planlamaktadır. Yönetici bu öncelik listesini aşağıdaki hangi üç coğrafi bölge için oluşturmalıdır?",
+      "siklar": {
+        "A": "Ege, İç Anadolu ve Güneydoğu",
+        "B": "Karadeniz, Akdeniz ve Marmara",
+        "C": "İç Anadolu, Doğu ve Güneydoğu",
+        "D": "Ege, Marmara ve Doğu Anadolu",
+        "E": "Akdeniz, İç Anadolu ve Ege"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Türkiye'de sel ve taşkın olaylarının en fazla görüldüğü bölgeler sırasıyla Karadeniz, Akdeniz ve Marmara bölgeleri olup ülkedeki sellerin %52'si bu üç bölgede yaşanmaktadır. İç Anadolu ve Güneydoğu Anadolu ise daha az yağış aldıkları için sel sıklığında bu kıyı bölgelerinin gerisinde kalır.",
+      "ilgili_kavramlar": ["Sel Riski", "Afet Yönetimi", "Bölgesel Dağılış"]
+    },
+    {
+      "id": "gk-t17-s12",
+      "kazanim": "Deprem riski görece düşük alanları bir yatırım/planlama senaryosunda seçme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürü, ulusal veri yedekleme ve arşiv merkezinin tektonik deprem riskinin en düşük olduğu yörelerden birine kurulmasına yönelik teknik rapor hazırlatmaktadır. Coğrafya öğretmenlerinin yer aldığı komisyonun rapora aşağıdaki hangi alanı önermesi en uygundur?",
+      "siklar": {
+        "A": "Marmara'nın güneyindeki fay hattı",
+        "B": "Van Gölü güneyindeki kesişim alanı",
+        "C": "Saros Körfezi ve çevresi kuşağı",
+        "D": "Konya-Karaman ve Mardin çevresi",
+        "E": "İskenderun Körfezi ve Amik Ovası"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Türkiye'de deprem riskinin en düşük olduğu başlıca alanlar Konya-Karaman çevresi, Taşeli yöresi, Şanlıurfa ve Mardin çevresidir. Saros Körfezi Kuzey Anadolu Fay Hattı üzerinde, İskenderun-Amik Ovası ve Van Gölü güneyi ise Doğu/Güneydoğu Anadolu Fay Hattı kuşağındadır; bu nedenle yüksek deprem riski taşırlar.",
+      "ilgili_kavramlar": ["Deprem Riski", "Konya-Karaman", "Fay Hatları"]
+    },
+    {
+      "id": "gk-t17-s13",
+      "kazanim": "Bölgesel arazi kullanımını çevre koruma senaryosunda yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulun Doğa ve Çevre Koruma Kulübü öğrencileri, Burdur Gölü, Salda Gölü ve Acıgöl çevresinde ağaçsız step görünümlerinin arttığını gözlemleyip bunun nedenini araştırır. Kulüp danışman öğretmeni, bu alanların doğal iklim yetersizliğinden değil beşerî tahribattan kaynaklandığını belirtir. Bu alanlardaki bitki örtüsü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Akdeniz kıyısındaki kızılçam ormanı",
+        "B": "Kıyı şeridinde oluşan maki çalısı",
+        "C": "Doğu Anadolu yüksek dağ çayırları",
+        "D": "Karadeniz kıyısındaki psödomaki",
+        "E": "Tahribat kaynaklı antropojen bozkır"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Burdur Gölü, Acıgöl ve Salda Gölü çevresinde görülen ağaçsız alanlar, beşerî etkenlerle orman örtüsünün tahrip edilmesi sonucu ortaya çıkan antropojen bozkır (ikincil step) sahalarıdır. Psödomaki Karadeniz kıyısındaki orman tahribatı sonucu oluşan çalı topluluğudur; yüksek dağ çayırları ise yaz yağışı alan yüksek platolarda gelişir.",
+      "ilgili_kavramlar": ["Antropojen Bozkır", "Burdur Gölü", "Çevre Tahribatı"]
+    },
+    {
+      "id": "gk-t17-s14",
+      "kazanim": "Eğitim gezisinde bölgesel kıyı ve yer şekli özelliklerini ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Doğu Karadeniz Bölümü'ne düzenlenen bir okul gezisinde öğrencilere, dağların kıyıya paralel uzanmasının bölgenin ulaşım, iklim ve liman özellikleri üzerindeki etkileri anlatılır. Buna göre aşağıdaki gözlemlerden hangisi Karadeniz kıyılarına özgü özellikler arasında **yer almaz**?",
+      "siklar": {
+        "A": "Kıyıda girinti çıkıntının fazla olması",
+        "B": "Dağların kıyı çizgisine paralel uzanması",
+        "C": "Kıyı ile iç kesim arasında iklim farkı",
+        "D": "Kıta sahanlığının oldukça dar olması",
+        "E": "Limanların hinterlandının dar kalması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Karadeniz kıyılarında dağlar kıyıya paralel uzandığı için boyuna kıyı tipi oluşur; bu durum kıta sahanlığının ve liman hinterlandının daralmasına, nemli havanın iç kesimlere sokulamamasına yol açar. Girinti çıkıntının, koy ve körfez sayısının fazla olması ise dağların kıyıya dik uzandığı Ege Bölgesi kıyılarına özgü bir özelliktir.",
+      "ilgili_kavramlar": ["Boyuna Kıyı", "Karadeniz Kıyıları", "Hinterland"]
+    },
+    {
+      "id": "gk-t17-s15",
+      "kazanim": "Çevre bilinci etkinliğinde orman yangınlarını önleme adımlarını değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe millî eğitim müdürlüğü, yaz mevsimi öncesinde kırsal okullarda 'Ormanlarımızı Koruyalım' farkındalık semineri düzenler. Seminerde, istatistiklere göre orman yangınlarının önemli bir bölümünün insan kaynaklı olduğu vurgulanır. Öğretmenlerin öğrencilere aktaracağı aşağıdaki önlemlerden hangisi doğrudan beşerî kaynaklı yangın riskini azaltmaya yönelik **değildir**?",
+      "siklar": {
+        "A": "Hasat sonrasında tarlada anız yakılmaması",
+        "B": "Ormanlık alanlara cam ve çöp atılmaması",
+        "C": "Yıldırım düşmesine bağlı doğal kıvılcım",
+        "D": "Piknik ve çoban ateşinin söndürülmesi",
+        "E": "Enerji nakil hatlarının bakımının yapılması"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Yıldırım düşmesi ve aşırı yüksek sıcaklık gibi etkenler orman yangınlarının doğal nedenleri arasında yer alır; dolayısıyla yıldırım düşmesine bağlı kıvılcım beşerî kaynaklı değildir. Anız yakılmaması, çöp bırakılmaması, piknik ve çoban ateşinin söndürülmesi ile enerji nakil hatlarının bakımı ise doğrudan insan kaynaklı riskleri azaltan önlemlerdir.",
+      "ilgili_kavramlar": ["Orman Yangını", "Doğal Nedenler", "Çevre Eğitimi"]
+    }
+  ]
+}

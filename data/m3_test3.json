@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-3",
+  "modul_adi": "Beceriler Çerçevesi (Kavramsal Beceriler, Eğilimler, SDB, Okuryazarlık)",
+  "test_no": 3,
+  "test_adi": "Bütünleşik Beceriler II (KB2.13–KB2.20) ve Üst Düzey Düşünme Becerileri (KB3.1–KB3.3)",
+  "sorular": [
+    {
+      "id": "m3-t3-s01",
+      "kazanim": "KB2.14 Yorumlama Becerisinin tanımını ve bağlam koruma koşulunu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde 'mevcut olayı/konuyu/durumu bağlamından koparmadan yeniden açıklama' ve kendi ifadeleriyle nesnel, doğru, anlamı değiştirmeyecek şekilde ifade etme süreci olarak tanımlanan beceri aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yansıtma becerisi",
+        "B": "Yorumlama becerisi",
+        "C": "Sentezleme becerisi",
+        "D": "Yapılandırma becerisi",
+        "E": "Değerlendirme becerisi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de KB2.14 Yorumlama Becerisi, mevcut olayı/konuyu/durumu inceleyip bağlamdan kopmadan dönüştürerek kendi ifadeleriyle nesnel, doğru ve anlamı değiştirmeyecek şekilde yeniden ifade etmek olarak tanımlanır. Yansıtma becerisi ise bir durumu gelecekteki durumlara uygulamak için deneyimlerden yola çıkarak gözden geçirme, çıkarım yapma ve değerlendirme sürecidir.",
+      "ilgili_kavramlar": ["Yorumlama (KB2.14)", "Yansıtma (KB2.15)", "Bütünleşik Beceriler"]
+    },
+    {
+      "id": "m3-t3-s02",
+      "kazanim": "Üst Düzey Düşünme Becerileri (KB3) ile Bütünleşik Beceriler (KB2) ayrımını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde Üst Düzey Düşünme Becerileri (KB3) başlığı altında tanımlanan üç beceri göz önünde bulundurulduğunda aşağıdakilerden hangisi KB3 kapsamında **yer almaz**?",
+      "siklar": {
+        "A": "Karar verme becerisi",
+        "B": "Problem çözme becerisi",
+        "C": "Eleştirel düşünme becerisi",
+        "D": "Sentezleme becerisi",
+        "E": "Çok boyutlu zihinsel süreç gerektiren KB3 eylemleri"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de Üst Düzey Düşünme Becerileri (KB3) başlığı altında yalnızca karar verme (KB3.1), problem çözme (KB3.2) ve eleştirel düşünme (KB3.3) olmak üzere üç beceri tanımlanmıştır. Sentezleme becerisi (KB2.20) üst düzey düşünme becerileri içinde değil, yirmi bütünleşik beceri (KB2) arasında yer almaktadır.",
+      "ilgili_kavramlar": ["Üst Düzey Düşünme Becerileri (KB3)", "Sentezleme (KB2.20)", "Karar Verme", "Problem Çözme", "Eleştirel Düşünme"]
+    },
+    {
+      "id": "m3-t3-s03",
+      "kazanim": "KB2.16 Muhakeme (Akıl Yürütme) Becerisinin üç alt türünü ve Analojik Akıl Yürütmeyi tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde Muhakeme (Akıl Yürütme) Becerisinin alt türlerinden biri olan ve 'en az mevcut iki olay/konu/durum arasındaki yapısal ve işlevsel benzerliklerden hareketle düşünme' şeklinde tanımlanan beceri aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Analojik akıl yürütme becerisi",
+        "B": "Tümevarımsal akıl yürütme becerisi",
+        "C": "Tümdengelimsel akıl yürütme becerisi",
+        "D": "Mantıksal denetleme becerisi",
+        "E": "Gözleme dayalı tahmin etme becerisi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de KB2.16 Muhakeme Becerisi; tümevarımsal (KB2.16.1), tümdengelimsel (KB2.16.2) ve analojik (KB2.16.3) akıl yürütme olmak üzere üç alt türden oluşur ve iki olay/durum arasındaki yapısal ve işlevsel benzerliklerden çıkarım yapma Analojik Akıl Yürütme olarak tanımlanır. Tümdengelimsel akıl yürütme ise genelden genele veya genelden özele bütün-bütün/bütün-parça ilişkisi kurarak çıkarım yapmayı ifade eder.",
+      "ilgili_kavramlar": ["Muhakeme (KB2.16)", "Analojik Akıl Yürütme (KB2.16.3)", "Tümevarımsal Akıl Yürütme", "Tümdengelimsel Akıl Yürütme"]
+    },
+    {
+      "id": "m3-t3-s04",
+      "kazanim": "KB2.13 Yapılandırma ile KB2.20 Sentezleme becerileri arasındaki kavramsal farkı analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki KB2.13 Yapılandırma ve KB2.20 Sentezleme becerilerine ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Yapılandırma becerisinde mevcut olayı inceleyerek hiyerarşik, nedensel ya da mantıksal ilişkiler ortaya koyma ve ön bilgilerle uyumlu bir bütün oluşturma esastır.\nII. Sentezleme becerisinde parçaları belirleme, parçalar arası ilişki kurma ve parçaları birleştirerek özgün bir bütün oluşturma süreç bileşenleri yer alır.\nIII. Sentezleme becerisi, Üst Düzey Düşünme Becerileri (KB3) kategorisinin dördüncü becerisi olarak sınıflandırılmıştır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de Yapılandırma (KB2.13) hiyerarşik, nedensel ya da mantıksal ilişkiler üzerinden ön bilgilerle uyumlu bir bütün oluşturmayı; Sentezleme (KB2.20) ise parçaları birleştirerek özgün bir bütün oluşturmayı ifade eder. III. öncül yanlıştır çünkü sentezleme KB3 değil KB2.20 olarak bütünleşik beceriler arasında yer alır.",
+      "ilgili_kavramlar": ["Yapılandırma (KB2.13)", "Sentezleme (KB2.20)", "Üst Düzey Düşünme Becerileri"]
+    },
+    {
+      "id": "m3-t3-s05",
+      "kazanim": "KB2.17 Değerlendirme, KB2.18 Tartışma ve KB2.19 Mantıksal Denetleme becerilerini ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde 'bir önerme ya da çıkarımı formel (biçimsel) olarak akıl ilkeleri ve akıl yürütme biçimlerine uygun şekilde işe koşma' olarak tanımlanan ve önermeleri dönüştürme, ölçüt bağlamında kuralları uygulama ile yargıda bulunma bileşenlerini içeren beceri aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Değerlendirme becerisi",
+        "B": "Tartışma becerisi",
+        "C": "Mantıksal denetleme becerisi",
+        "D": "Tümdengelimsel akıl yürütme becerisi",
+        "E": "Eleştirel düşünme becerisi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de KB2.19 Mantıksal Denetleme Becerisi; bir önerme veya çıkarımı formel (biçimsel) olarak akıl ilkeleri ve akıl yürütme biçimlerine uygun şekilde işe koşma şeklinde tanımlanır ve önermeleri dönüştürmek, ölçüt bağlamında kuralları uygulamak ile ölçüt bağlamında yargıda bulunmak bileşenlerinden oluşur. Değerlendirme (KB2.17) ise ölçüt belirleyip ölçme yaparak ölçme sonuçlarını ölçütlerle karşılaştırma ve yargıda bulunma sürecidir.",
+      "ilgili_kavramlar": ["Mantıksal Denetleme (KB2.19)", "Değerlendirme (KB2.17)", "Tartışma (KB2.18)"]
+    },
+    {
+      "id": "m3-t3-s06",
+      "kazanim": "KB3.1 Karar Verme Becerisinin süreç bileşenlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde yer alan KB3.1 Karar Verme Becerisinin süreç bileşenleri arasında aşağıdakilerden hangileri yer alır?\n\nI. Karar durumuna ilişkin amacı belirlemek ve bilgi aramak/toplamak\nII. Karara ilişkin olası alternatif önermeler/seçenekler oluşturmak ve bunlar üzerinde mantıksal denetleme yapmak\nIII. Ulaşılan yapıya dayalı seçim yapmak ve kararın sonuçları üzerinde yansıtma yapmak",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de KB3.1 Karar Verme Becerisinin altı süreç bileşeni; amacı belirlemek (SB1), bilgi aramak/toplamak (SB2), alternatif önermeler/seçenekler oluşturmak (SB3), bunlar üzerinde mantıksal denetleme yapmak (SB4), ulaştığı yapıya dayalı seçim yapmak (SB5) ve kararının sonuçları üzerinde yansıtma yapmak (SB6) biçiminde sıralanır. Dolayısıyla üç öncülün tamamı doğrudur.",
+      "ilgili_kavramlar": ["Karar Verme (KB3.1)", "Mantıksal Denetleme", "Yansıtma"]
+    },
+    {
+      "id": "m3-t3-s07",
+      "kazanim": "KB3.2 Problem Çözme ile KB3.3 Eleştirel Düşünme süreç bileşenlerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki KB3.2 Problem Çözme ve KB3.3 Eleştirel Düşünme becerilerinin süreç bileşenleri karşılaştırıldığında aşağıdakilerden hangisi yalnızca KB3.3 Eleştirel Düşünme Becerisinin ilk süreç bileşeni olarak tanımlanmıştır?",
+      "siklar": {
+        "A": "Olayı/konuyu/problemi veya durumu sorgulamak",
+        "B": "Problemi yapılandırmak ve özetlemek",
+        "C": "Çözüme yönelik gözleme/veriye dayalı tahminde bulunmak",
+        "D": "Çözüme yönelik önermeler üzerinden akıl yürütmek",
+        "E": "Çözüme ilişkin yansıtmada/değerlendirmede bulunmak"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de KB3.3 Eleştirel Düşünme Becerisi üç süreç bileşeninden oluşur: olayı/konuyu/problemi veya durumu sorgulamak (SB1), ilgili durum hakkında akıl yürütmek (SB2) ve ulaştığı çıkarımları yansıtmak (SB3). Problemi yapılandırmak, özetlemek ve tahminde bulunmak ise KB3.2 Problem Çözme Becerisinin süreç bileşenleridir.",
+      "ilgili_kavramlar": ["Eleştirel Düşünme (KB3.3)", "Problem Çözme (KB3.2)", "Sorgulama"]
+    },
+    {
+      "id": "m3-t3-s08",
+      "kazanim": "Okul içi değerlendirme senaryosunda KB2.15 Yansıtma Becerisini ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, dönem sonunda yürütülen okuma kültürü projesini gelecek eğitim-öğretim yılında daha etkili uygulayabilmek amacıyla öğretmenlerden yaşadıkları uygulama deneyimini gözden geçirmelerini, bu deneyime dayalı çıkarımlar yapmalarını ve ulaştıkları çıkarımları değerlendirmelerini istemiştir. Bu süreçte işe koşulan bütünleşik beceri aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yorumlama becerisi",
+        "B": "Yapılandırma becerisi",
+        "C": "Sentezleme becerisi",
+        "D": "Yansıtma becerisi",
+        "E": "Tartışma becerisi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de KB2.15 Yansıtma Becerisi, bir durumu gelecekteki durumlara uygulamak için deneyimlerden yola çıkarak deneyimi gözden geçirmek (SB1), deneyime dayalı çıkarım yapmak (SB2) ve ulaşılan çıkarımları değerlendirmek (SB3) olarak tanımlanır. Yorumlama becerisi ise deneyim değerlendirmesi değil, mevcut bir olayı bağlamından kopmadan nesnel biçimde yeniden ifade etme sürecidir.",
+      "ilgili_kavramlar": ["Yansıtma (KB2.15)", "Deneyimi Gözden Geçirme", "Okul Yönetimi"]
+    },
+    {
+      "id": "m3-t3-s09",
+      "kazanim": "Sınıf içi tartışma senaryosunda KB2.18 Tartışma Becerisinin süreç bileşenlerini tanıma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir felsefe öğretmeni, sınıfta yapay zekâ etiği konusunda farklı görüşlere sahip öğrencilerin önce kendi savlarına ilişkin mantıksal temellendirme yapmalarını, ardından karşıt görüşlerdeki mantıksal çelişki ve tutarsızlıkları tespit ederek bu görüşleri çürütmelerini veya kabul etmelerini sağlamıştır. Bu etkinlikte doğrudan hedeflenen bütünleşik beceri aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Çelişki giderme becerisi",
+        "B": "Değerlendirme becerisi",
+        "C": "Tartışma becerisi",
+        "D": "Yapılandırma becerisi",
+        "E": "Analojik akıl yürütme becerisi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de KB2.18 Tartışma Becerisinin süreç bileşenleri; mantıksal temellendirme yapmak (SB1), mantıksal çelişkileri ve/veya tutarsızlıkları tespit etmek (SB2) ve çürütmek veya kabul etmek (SB3) olarak tanımlanmıştır. Çelişki giderme (KB2.1) ise farklı görüşleri kıyaslayıp çürütmek yerine iki durum arasındaki tutarsızlığı çözmeye yönelik hedef ve yol belirleme sürecini ifade eder.",
+      "ilgili_kavramlar": ["Tartışma (KB2.18)", "Mantıksal Temellendirme", "Çelişki Giderme (KB2.1)"]
+    },
+    {
+      "id": "m3-t3-s10",
+      "kazanim": "Okul yönetimi senaryosunda KB3.1 Karar Verme Becerisi ile KB3.2 Problem Çözme Becerisini ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul yöneticisi, okulda seçmeli ders havuzunun oluşturulması ihtiyacına yönelik önce amacı belirlemiş, öğrenci ve veli taleplerine ilişkin bilgi toplamış, olası alternatif ders paketi seçenekleri oluşturmuş, bu seçenekleri mevzuat ve öğretmen normu açısından mantıksal denetlemeden geçirerek en uygun yapıyı seçmiş ve dönem sonunda kararının sonuçları üzerinde yansıtma yapmıştır. Yöneticinin yürüttüğü bu üst düzey düşünme süreci aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Karar verme becerisi",
+        "B": "Problem çözme becerisi",
+        "C": "Eleştirel düşünme becerisi",
+        "D": "Tümevarımsal akıl yürütme becerisi",
+        "E": "Ölçüt belirleyerek değerlendirme becerisi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Senaryodaki altı aşama (amaç belirleme, bilgi arama/toplama, alternatif seçenekler oluşturma, mantıksal denetleme yapma, seçim yapma ve sonuçları üzerinde yansıtma yapma) KB3.1 Karar Verme Becerisinin süreç bileşenleriyle birebir örtüşmektedir. Problem çözme (KB3.2) ise problemi yapılandırma, özetleme, tahmin etme, akıl yürütme ve yansıtma/değerlendirme adımlarından oluşur.",
+      "ilgili_kavramlar": ["Karar Verme (KB3.1)", "Problem Çözme (KB3.2)", "Üst Düzey Düşünme Becerileri"]
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-222",
+  "modul_adi": "222 Sayılı İlköğretim ve Eğitim Kanunu",
+  "test_no": 11,
+  "test_adi": "222 Mecburi Öğrenim, Özel Eğitim ve Yetiştirici Sınıflar, Gezici Okullar ve Yatılı Bölge Okulları",
+  "sorular": [
+    {
+      "id": "mev-222-t11-s01",
+      "kazanim": "222 sayılı Kanun'da mecburi ilköğretim çağının yaş sınırları ile başlangıç ve bitiş zamanını (m.3) bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 3'üncü maddesine göre mecburi ilköğretim çağı hangi yaş grubunu kapsar ve ne zaman başlar?",
+      "siklar": {
+        "A": "7-15 yaş grubunu kapsar; çocuğun 6 yaşını doldurduğu yılın ekim ayı sonunda başlar.",
+        "B": "5-13 yaş grubunu kapsar; çocuğun 5 yaşını doldurduğu yılın ağustos ayı sonunda başlar.",
+        "C": "6-13 yaş grubunu kapsar; çocuğun 6 yaşını doldurduğu yılın eylül ayı başında başlar.",
+        "D": "6-14 yaş grubunu kapsar; çocuğun 5 yaşını doldurduğu yılın eylül ayı sonunda başlar.",
+        "E": "7-14 yaş grubunu kapsar; çocuğun 6 yaşını doldurduğu yılın eylül ayı sonunda başlar."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 3'üncü maddesine göre mecburi ilköğretim çağı 6-14 yaş grubundaki çocukları kapsar; bu çağ çocuğun 5 yaşını bitirdiği yılın eylül ayı sonunda başlar, 14 yaşını bitirip 15 yaşına girdiği öğretim yılı sonunda biter. En güçlü çeldirici olan E şıkkı, 6287 sayılı Kanun değişikliğinden önceki 7-14 yaş sınırını yansıttığı için güncel hükme aykırıdır.",
+      "ilgili_kavramlar": [
+        "Mecburi İlköğretim Çağı",
+        "6-14 Yaş Grubu",
+        "Eylül Ayı Sonu",
+        "222 Madde 3"
+      ]
+    },
+    {
+      "id": "mev-222-t11-s02",
+      "kazanim": "222 sayılı Kanun'da isteğe bağlı ilköğretim kurumlarını (m.6) mecburi olanlardan ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 6'ncı maddesine göre aşağıdakilerden hangisi isteğe bağlı ilköğretim kurumları arasında yer alır?",
+      "siklar": {
+        "A": "Yatılı ilköğretim bölge okulları ile pansiyonlu ilköğretim okulları",
+        "B": "Okul öncesi eğitim kurumları ile tamamlayıcı sınıflar ve kurslar",
+        "C": "Gündüzlü ilköğretim okulları ile özel eğitime muhtaç çocuklar için açılan okullar",
+        "D": "Gezici ilköğretim okulları ile bölge ilköğretim okulları",
+        "E": "Yetiştirici sınıflar ile gezici öğretmenlerin görev yaptığı köy okulları"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 6'ncı maddesi ilköğretim kurumlarını mecburi olanlar ve isteğe bağlı olanlar şeklinde ikiye ayırır; isteğe bağlı olanlar 'Okul öncesi eğitim kurumları' ile 'Tamamlayıcı sınıflar ve kurslar'dır. En güçlü çeldirici olan E şıkkındaki yetiştirici sınıflar ve gezici okullar mecburi ilköğretim kurumları arasında yer aldığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "İsteğe Bağlı Kurumlar",
+        "Okul Öncesi Eğitim",
+        "Tamamlayıcı Sınıflar ve Kurslar",
+        "222 Madde 6"
+      ]
+    },
+    {
+      "id": "mev-222-t11-s03",
+      "kazanim": "222 sayılı Kanun'da özel eğitime muhtaç çocuklar için açılacak okulların dayanağını (m.12) bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 12'nci maddesine göre mecburi ilköğretim çağında bulundukları hâlde zihnen, bedenen, ruhen ve sosyal bakımdan engelli olan çocukların özel eğitim ve öğretim görmeleri nasıl sağlanır?",
+      "siklar": {
+        "A": "Bu çocuklar mecburi ilköğretim kapsamından çıkarılarak yalnızca evde aile eğitimine bırakılırlar.",
+        "B": "Bu çocukların eğitimi yalnızca özel sektörce açılan ücretli rehabilitasyon merkezlerine devredilir.",
+        "C": "Bu çocuklar on iki yaşını doldurduktan sonra yalnızca yaygın eğitim kurslarına kaydedilirler.",
+        "D": "Bu çocukların eğitimi belediyelerin sosyal yardım müdürlükleri tarafından isteğe bağlı yürütülür.",
+        "E": "Bu çocukların özel eğitim ve öğretim görmeleri mecburi kurumlar kapsamında sağlanır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 12'nci maddesine göre mecburi ilköğretim çağında bulundukları hâlde zihnen, bedenen, ruhen ve sosyal bakımdan engelli olan çocukların özel eğitim ve öğretim görmeleri sağlanır; 6'ncı maddede de özel eğitime muhtaç çocuklar için kurulacak okullar ve sınıflar mecburi ilköğretim kurumları arasında sayılmıştır. En güçlü çeldirici olan B şıkkı, Devletin mecburi eğitim sorumluluğunu özel sektöre devrediyormuş gibi gösterdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Özel Eğitime Muhtaç Çocuklar",
+        "Mecburi Kurumlar",
+        "Özel Eğitim Sınıfları",
+        "222 Madde 6 ve 12"
+      ]
+    },
+    {
+      "id": "mev-222-t11-s04",
+      "kazanim": "222 sayılı Kanun m.9 kapsamında bölge okulları, yatılı ilköğretim bölge okulları ve gezici okulların kuruluş şartlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 9'uncu maddesine göre:\nI. Nüfusu az veya dağınık olan yerlerde köyler gruplaştırılarak merkezî durumda olan veya durumu uygun bulunan köylerde ilköğretim bölge okulları ve bunlara bağlı pansiyonlar kurulabilir.\nII. Gruplaştırmanın mümkün olmadığı yerlerde yatılı ilköğretim bölge okulları veya gezici okullar açılabilir.\nIII. Gezici okullarda yalnızca emekli öğretmenler görevlendirilebilir; kadrolu gezici öğretmen istihdam edilemez.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 9'uncu maddesine göre nüfusu az veya dağınık olan yerlerde köyler gruplaştırılarak merkezî veya uygun köylerde ilköğretim bölge okulları ve bunlara bağlı pansiyonlar, gruplaştırmanın mümkün olmadığı yerlerde ise yatılı ilköğretim bölge okulları veya gezici okullar açılabilir; gezici okullarda gezici öğretmenler görevlendirilir. III. öncül Kanun'da yer almayan bir kısıtlama getirdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "İlköğretim Bölge Okulu",
+        "Yatılı Bölge Okulu",
+        "Gezici Okullar ve Öğretmenler",
+        "222 Madde 9"
+      ]
+    },
+    {
+      "id": "mev-222-t11-s05",
+      "kazanim": "Yetiştirici ve tamamlayıcı sınıflar ve kursların kuruluş amaçlarını (m.10-11) öncüllü yapıda çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 10 ve 11'inci maddelerine göre yetiştirici ve tamamlayıcı sınıflar ve kurslarla ilgili olarak:\nI. Yetiştirici sınıflar ve kurslar, mecburi ilköğretim çağında bulundukları hâlde öğrenimlerini yaşıtlarıyla birlikte zamanında yapamamış çocuklara kısa yoldan ilköğretim vermek amacıyla açılır.\nII. Tamamlayıcı sınıflar ve kurslar, ilköğretim çağını geçmiş olup da ilköğretimlerini tamamlayamamış vatandaşların genel bilgilerini artırmak ve mesleki yeterliklerini geliştirmek üzere açılır.\nIII. Bu sınıflar ve kurslar gerçek ve tüzel kişilerce, belediyelerce, özel idarelerce ve Devletçe açılabilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 10 ve 11'inci maddelerine göre yetiştirici sınıflar ve kurslar, mecburi çağda olup öğrenimlerini yaşıtlarıyla birlikte zamanında yapamamış çocuklara kısa yoldan ilköğretim vermek; tamamlayıcı sınıflar ve kurslar ise ilköğretimlerini tamamlayamamış veya çağını geçmiş vatandaşların bilgilerini artırmak ve geçim şartlarını iyileştirmek amacıyla gerçek ve tüzel kişiler, belediyeler, özel idareler ve Devletçe açılabilir. En güçlü çeldirici olan B şıkkı, gerçek ve tüzel kişilerin bu kursları açabilme yetkisini gözden kaçırmaktadır.",
+      "ilgili_kavramlar": [
+        "Yetiştirici Sınıflar",
+        "Tamamlayıcı Kurslar",
+        "Kurucu Merciler",
+        "222 Madde 10–11"
+      ]
+    },
+    {
+      "id": "mev-222-t11-s06",
+      "kazanim": "İlköğretim kurumlarında okul öncesi eğitim, birleştirilmiş sınıflar ve öğretim hizmetlerinin temel ilkelerini (m.1-8) analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun genel hükümlerine göre:\nI. İlköğretim, kadın erkek bütün Türklerin millî gayelere uygun olarak bedeni, zihni ve ahlaki gelişmelerine ve yetişmelerine hizmet eden temel eğitim ve öğretimdir.\nII. İlköğretim, ilköğretim kurumlarında verilir; öğrenim çağında bulunan kız ve erkek çocuklar için mecburi, Devlet okullarında parasızdır.\nIII. Türk vatandaşlarının ilköğretimlerini kendi dillerinde yapmaları esastır; ancak yabancı uyruklu çocuklar Türkiye'deki ilköğretim okullarına hiçbir şekilde kabul edilemezler.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 1 ve 2'nci maddeleri, ilköğretimin kadın-erkek bütün Türklerin millî gayelere uygun olarak bedeni, zihni ve ahlaki gelişmesine hizmet eden temel eğitim olduğunu, kız ve erkek çocuklar için mecburi ve Devlet okullarında parasız olduğunu açıkça belirtir. III. öncüldeki yabancı uyruklu çocukların Türkiye'deki ilköğretim okullarına hiçbir şekilde kabul edilemeyeceği iddiası Kanun'da yer almadığı gibi eğitim hakkına da aykırıdır.",
+      "ilgili_kavramlar": [
+        "İlköğretimin Tanımı",
+        "Devlet Okullarında Parasızlık",
+        "Mecburi Öğrenim",
+        "222 Madde 1–2"
+      ]
+    },
+    {
+      "id": "mev-222-t11-s07",
+      "kazanim": "222 sayılı Kanun'da ilköğretim kurumlarının açılma, kapanma ve öğretime ara verme yetkisi ile kurum türlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu hükümlerine göre aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Şehir ve kasabalarda da ihtiyaca göre yatılı veya pansiyonlu ilköğretim okulları kurulabilir.",
+        "B": "Okul öncesi eğitim kurumları 222 sayılı Kanun'da mecburi kurumlar arasında sayılır.",
+        "C": "Köy ve şehir ilköğretim okulları mecburi ilköğretim kurumları kapsamında yer alır.",
+        "D": "Nüfusu az ve dağınık yerleşim yerlerinde köyler gruplaştırılarak bölge okulları açılabilir.",
+        "E": "Özel eğitime muhtaç çocuklar için kurulacak okullar ve sınıflar mecburi kurumlar arasındadır."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 6'ncı maddesine göre okul öncesi eğitim kurumları mecburi ilköğretim kurumları arasında değil, 'isteğe bağlı olanlar' başlığı altında yer alır. Dolayısıyla B şıkkı yanlıştır. En güçlü çeldirici olan A şıkkı, 9'uncu maddede yer alan şehir ve kasabalarda da ihtiyaca göre yatılı veya pansiyonlu okullar kurulabilmesi hükmünü doğru biçimde aktarmaktadır.",
+      "ilgili_kavramlar": [
+        "Okul Öncesi Eğitim",
+        "İsteğe Bağlı Kurumlar",
+        "Yatılı ve Pansiyonlu Okullar",
+        "222 Madde 6 ve 9"
+      ]
+    },
+    {
+      "id": "mev-222-t11-s08",
+      "kazanim": "Nüfusu az ve dağınık dağ köylerinde okul örgütlenmesine dair 222 m.9 hükmünü senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçeye bağlı, birbirine uzak ve kış aylarında ulaşımı güç olan yedi dağ köyünde her bir köyde yalnızca 5-8 arasında ilköğretim çağında çocuk bulunmaktadır. İlçe millî eğitim müdürü, bu köylerde ayrı ayrı tam teşekküllü okul açmanın mümkün olmadığını belirterek 222 sayılı Kanun çerçevesinde çözüm üretmek istemektedir. 222 sayılı İlköğretim ve Eğitim Kanunu'nun 9'uncu maddesine göre en uygun yasal çözüm aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Köyler gruplaştırılıp bölge okulu ve pansiyon, olmazsa yatılı bölge veya gezici okul açılır.",
+        "B": "Bu köylerdeki çocuklar on iki yaşına kadar öğrenimden muaf tutulur ve sonrasında yaygın eğitime alınır.",
+        "C": "Köy muhtarları tarafından yalnızca yaz aylarında iki aylık gönüllü okuma-yazma kursu düzenlenir.",
+        "D": "Her köyde ayrı bir ilköğretim okulu açılması mecburi olduğundan başka bir model uygulanamaz.",
+        "E": "Bu köylerdeki çocukların eğitimi yalnızca ilçe merkezindeki özel okullara burslu kayıtla sağlanabilir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 9'uncu maddesine göre nüfusu az veya dağınık olan yerlerde köyler gruplaştırılarak merkezî durumda olan veya durumu uygun bulunan köylerde ilköğretim bölge okulları ve bunlara bağlı pansiyonlar, gruplaştırmanın mümkün olmadığı yerlerde ise yatılı ilköğretim bölge okulları veya gezici okullar kurulabilir. En güçlü çeldirici olan D şıkkı, Kanun'un dağınık yerleşimler için öngördüğü esnek örgütlenme modellerini göz ardı etmektedir.",
+      "ilgili_kavramlar": [
+        "Köylerin Gruplaştırılması",
+        "Yatılı İlköğretim Bölge Okulu",
+        "Gezici Okul",
+        "222 Madde 9"
+      ]
+    },
+    {
+      "id": "mev-222-t11-s09",
+      "kazanim": "Mecburi çağda olup öğrenimini yaşıtlarıyla zamanında yapamamış çocuklarla çağını geçmiş bireylerin sınıf ayrımını senaryoda çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe millî eğitim müdürlüğüne iki farklı başvuru yapılmıştır: İlk grupta 11-13 yaşlarında olup mevsimlik tarım işçiliği nedeniyle öğrenimlerini yaşıtlarıyla zamanında yapamamış çocuklar; ikinci grupta ise 17-19 yaşlarında olup ilköğretimini tamamlayamamış gençler bulunmaktadır. 222 sayılı İlköğretim ve Eğitim Kanunu'nun 10 ve 11'inci maddelerine göre bu iki gruba yönelik açılması gereken sınıflar hangisinde doğru eşleştirilmiştir?",
+      "siklar": {
+        "A": "İlk grup için tamamlayıcı sınıflar, ikinci grup için ise yetiştirici sınıflar açılır.",
+        "B": "Her iki grup için de yalnızca özel eğitim okulları bünyesinde kaynaştırma sınıfları açılır.",
+        "C": "İlk grup için gezici okullar, ikinci grup için ise yatılı ilköğretim bölge okulları açılır.",
+        "D": "İlk grup için yetiştirici sınıflar/kurslar, ikinci grup için tamamlayıcı sınıflar/kurslar açılır.",
+        "E": "İlk grup için okul öncesi uygulama sınıfları, ikinci grup için ise bölge ilköğretim okulları açılır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 10'uncu maddesine göre mecburi ilköğretim çağında bulundukları hâlde öğrenimlerini yaşıtlarıyla birlikte zamanında yapamamış çocuklar için kısa yoldan ilköğretim vermek üzere 'yetiştirici sınıflar ve kurslar' açılır. 11'inci maddeye göre ise ilköğretim çağını geçmiş olup öğrenimlerini tamamlayamamış vatandaşlar için 'tamamlayıcı sınıflar ve kurslar' düzenlenir. En güçlü çeldirici olan A şıkkı iki kavramı birbirinin yerine koyduğu için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Yetiştirici Sınıflar ve Kurslar",
+        "Tamamlayıcı Sınıflar ve Kurslar",
+        "Yaş ve Çağ Ayrımı",
+        "222 Madde 10–11"
+      ]
+    },
+    {
+      "id": "mev-222-t11-s10",
+      "kazanim": "Mecburi ilköğretim çağının sona erme zamanını ve öğrenim süresini somut yaş senaryosunda hesaplama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "2012 yılı mart ayında doğan bir öğrenci, 2026-2027 öğretim yılı içerisinde 14 yaşını bitirip 15 yaşına girmiştir. Çocuğun velisi, doğum gününün hemen ertesi günü çocuğunun mecburi ilköğretim çağının bittiğini ileri sürerek okul müdüründen kaydın derhâl silinmesini talep etmiştir. 222 sayılı İlköğretim ve Eğitim Kanunu'nun 3'üncü maddesine göre okul müdürünün vereceği doğru yanıt hangisidir?",
+      "siklar": {
+        "A": "Veli haklıdır; çocuğun 14 yaşını doldurduğu gün mecburi ilköğretim çağı sona erer.",
+        "B": "Veli haklıdır; 15 yaşına girdiği ayın sonunda öğrencinin okuldan ayrılması yasal zorunluluktur.",
+        "C": "Talep reddedilir; mecburi çağ 14 yaşını bitirip 15 yaşına girdiği öğretim yılı sonunda biter.",
+        "D": "Talep reddedilir; mecburi ilköğretim çağı çocuk 16 yaşını doldurduğu öğretim yılı sonunda biter.",
+        "E": "Öğrenci 15 yaşına girdiği için yalnızca muhtar ve kaymakam onayıyla yıl ortasında ayrılabilir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 3'üncü maddesine göre mecburi ilköğretim çağı, çocuğun 5 yaşını bitirdiği yılın eylül ayı sonunda başlar ve 14 yaşını bitirip 15 yaşına girdiği öğretim yılı sonunda biter. Dolayısıyla çocuğun 15 yaşına girdiği gün değil, o öğretim yılının sonunda mecburi çağı tamamlanır; okul müdürü kaydın yıl ortasında silinmesi talebini reddetmelidir. En güçlü çeldirici olan A şıkkı, öğretim yılı sonu kuralını göz ardı ederek yaş gününü esas almaktadır.",
+      "ilgili_kavramlar": [
+        "Mecburi Çağın Bitişi",
+        "14 Yaşını Bitirip 15 Yaşına Girme",
+        "Öğretim Yılı Sonu",
+        "222 Madde 3"
+      ]
+    }
+  ]
+}

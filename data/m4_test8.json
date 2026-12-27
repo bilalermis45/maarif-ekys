@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-4",
+  "modul_adi": "Öğrenme-Öğretme Yaşantıları",
+  "test_no": 8,
+  "test_adi": "Program Dışı Etkinlikler, Sosyal Sorumluluk ve Hayat Boyu Öğrenme",
+  "sorular": [
+    {
+      "id": "m4-t8-s01",
+      "kazanim": "Program dışı etkinliklerin öğretim programlarında ele alındığı iki boyutu bilir.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ne göre öğretim programlarında yer verilen program dışı etkinlikler aşağıdaki hangi iki boyutta ele alınmaktadır?",
+      "siklar": {
+        "A": "Sosyal sorumluluk ile hayat boyu öğrenme",
+        "B": "Ön değerlendirme ile köprü kurma süreçleri",
+        "C": "Geleneksel fiziksel ortamlar ile sanal gerçeklik ortamları",
+        "D": "Yatay içerik düzenleme ile dikey içerik düzenleme",
+        "E": "Disipline özgü bilgi ile epistemik bilgi kümeleri"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de öğretim programlarında yer verilen program dışı etkinliklerin 'sosyal sorumluluk' ile 'hayat boyu öğrenme' olmak üzere iki boyutta ele alındığı açıkça belirtilir. Diğer seçeneklerdeki kavramlar içerik çerçevesi, öğrenme-öğretme yaşantıları veya öğrenme ortamlarına aittir.",
+      "ilgili_kavramlar": ["program dışı etkinlikler", "sosyal sorumluluk", "hayat boyu öğrenme"]
+    },
+    {
+      "id": "m4-t8-s02",
+      "kazanim": "Hayat boyu öğrenmenin modeldeki temel tanımını bilir.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde öğrenen toplumun ve bilgi toplumunun bir yansıması olan 'hayat boyu öğrenme' genel olarak aşağıdakilerden hangisiyle tanımlanmaktadır?",
+      "siklar": {
+        "A": "Öğrencilerin yalnızca zorunlu ilköğretim ve ortaöğretim kademelerindeki sınavlara hazırlanma süreci",
+        "B": "Kişinin bilgiyi içsel bir motivasyonla arayışı",
+        "C": "Öğretmenlerin yıl sonunda okul idaresine sundukları ders raporlarının arşivlenmesi",
+        "D": "Sadece üniversite mezunlarının katılabildiği zorunlu mesleki sertifika sınavları",
+        "E": "Okul rehberlik servisinin yalnızca disiplin sorunu yaşayan öğrencilere uyguladığı görüşme programı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'e göre hayat boyu öğrenme, öğrenen toplumun ve bilgi toplumunun bir yansıması olup genel olarak 'kişinin bilgiyi içsel bir motivasyonla arayışı' olarak tanımlanır ve öğrenme olanaklarının hayatın tümüne yayılmasını sağlar. Zorunlu okul sınavlarıyla veya yalnızca mezuniyet sonrası sertifikalarla sınırlandırılması bu tanıma aykırıdır.",
+      "ilgili_kavramlar": ["hayat boyu öğrenme", "içsel motivasyon", "öğrenen toplum", "bilgi toplumu"]
+    },
+    {
+      "id": "m4-t8-s03",
+      "kazanim": "Program dışı etkinliklerin katkı sağladığı 5 gelişim alanını tanır.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde program dışı etkinliklerin öğrencilerin bütüncül gelişimlerine katkı sağladığı beş gelişim alanı aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Akademik sınav, idari liderlik, teknolojik üretim, finansal okuryazarlık ve kariyer gelişimi",
+        "B": "Yalnızca zihinsel, sanatsal, dijital, mesleki ve kurumsal iletişim gelişimi",
+        "C": "Bireysel, zihinsel, sosyal-duygusal, fiziksel ve ahlaki gelişimin desteklenmesi",
+        "D": "Disipline özgü, disiplinler arası, epistemik, işlemsel ve kavramsal gelişim",
+        "E": "Ön değerlendirme, köprü kurma, uygulama, farklılaştırma ve yansıtma gelişimi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de program dışı etkinliklerin katkı sağladığı beş alan; bireysel gelişimin desteklenmesi, zihinsel gelişimin desteklenmesi, sosyal-duygusal gelişimin desteklenmesi, fiziksel gelişimin desteklenmesi ve ahlaki gelişimin desteklenmesi olarak sıralanır. Diğer seçenekler bilgi kümelerini veya öğretim aşamalarını içermektedir.",
+      "ilgili_kavramlar": ["program dışı etkinlikler", "bütüncül gelişim", "beş gelişim alanı"]
+    },
+    {
+      "id": "m4-t8-s04",
+      "kazanim": "Program dışı etkinliklerin gelişim alanlarıyla eşleşmesini analiz eder.",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde program dışı etkinliklerin desteklediği gelişim alanlarına ilişkin aşağıdaki açıklamalardan hangileri doğrudur?\nI. Bireysel gelişim: İlgi ve yetenekleri keşfetme, öz güven oluşturma, güçlü bir şahsiyet geliştirme ve yeni ufuklar keşfetme fırsatı sunar.\nII. Zihinsel gelişim: Akademik başarının yanı sıra karar vermeyi, eleştirel düşünmeyi ve problem çözmeyi geliştirir.\nIII. Sosyal-duygusal gelişim: Stres, kaygı ve zorluklarla başa çıkma, çatışmaları çözme, takımın parçası olarak çalışma ve saygılı iletişim kurmayı kazandırır.\nIV. Ahlaki gelişim: Yalnızca fiziksel zorlukların üstesinden gelerek sağlıklı bir hayat tarzı benimsemeyi hedefler.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "II ve IV",
+        "C": "I, III ve IV",
+        "D": "I, II ve III",
+        "E": "I, II, III ve IV"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'e göre bireysel, zihinsel ve sosyal-duygusal gelişim alanlarının açıklamaları I, II ve III. öncüllerde doğru verilmiştir. IV. öncülde tanımlanan fiziksel zorlukların üstesinden gelme ve sağlıklı hayat tarzı benimseme ahlaki gelişime değil, fiziksel gelişimin desteklenmesine aittir; ahlaki gelişim vicdan, adalet, dürüstlük, merhamet, adil rekabet ve toplumsal sorumluluk bilinciyle ilgilidir.",
+      "ilgili_kavramlar": ["bireysel gelişim", "zihinsel gelişim", "sosyal-duygusal gelişim", "fiziksel ve ahlaki gelişim"]
+    },
+    {
+      "id": "m4-t8-s05",
+      "kazanim": "Sosyal Sorumluluk Programı ve sosyal girişimciliğin temel özelliklerini kavrar.",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde yer alan 'Sosyal Sorumluluk Programı' ve 'sosyal girişimcilik' ile ilgili aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Proje ve faaliyetler eğitim, kültür, spor, sağlık, sosyal hizmetler, çevre koruma, afet ve acil durum yönetimi gibi farklı alanlarda gerçekleştirilebilir.",
+        "B": "Sosyal sorumluluk çalışmaları öğrencilerin mesleki, akademik ve kişisel hayatı üzerinde büyük bir etkiye sahiptir.",
+        "C": "Sosyal girişimcilikle tanışan öğrenciler, toplumsal problemlere çözüm aramak için motivasyona ve özverili çalışma isteğine sahip olurlar.",
+        "D": "Sosyal sorumluluk programları, benzer düşüncelere sahip kişi ve kuruluşlarla dayanışma ve ağ oluşturmayı gerektirir.",
+        "E": "Sosyal girişimcilik yalnızca ticari kâr elde etmeye odaklandığından program dışı etkinliklerin topluma hizmet boyutundan ayrı tutulur."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de sosyal girişimcilikle tanışan öğrencilerin toplumsal problemlere çözüm aramak için motivasyona ve özverili çalışma isteğine sahip olduğu, çevrelerine katkıda bulunma ve öğrendiklerini uygulama sorumluluğu hissettiği vurgulanır. Sosyal girişimcilik ticari kâr odaklı değil, toplumsal problemlere çözüm üretme ve topluma hizmet odaklıdır.",
+      "ilgili_kavramlar": ["sosyal sorumluluk programı", "sosyal girişimcilik", "dayanışma ve ağ oluşturma"]
+    },
+    {
+      "id": "m4-t8-s06",
+      "kazanim": "Hayat boyu öğrenmenin öğrencilere kazandırdığı temel deneyim alanlarını ayırt eder.",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde 'hayat boyu öğrenme' yaklaşımının öğrenciler açısından önemine ilişkin,\nI. Öğrenmenin sorumluluğunu üstlenerek bireysel ve toplumsal gelişimin yanı sıra istihdam öncelikli bir yaklaşımı destekler.\nII. Öğrencilerin öğrenmeyi öğrenme, liderlik, kariyer gelişimi ve inisiyatif alma konularında deneyim kazanmaları açısından önemli görülür.\nIII. Sanatsal etkinlikler veya spor gibi farklı ilgi alanlarına yönelik etkinliklere katılmak farklı kariyer alanlarının keşfedilmesine yardımcı olur.\nIV. Yalnızca sınıf içi akademik ders saatlerinin artırılmasıyla sınırlandırılmış bir uygulama biçimidir.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "II ve IV",
+        "C": "I, III ve IV",
+        "D": "II, III ve IV",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de hayat boyu öğrenmenin istihdam öncelikli bir yaklaşımı desteklediği; öğrenmeyi öğrenme, liderlik, kariyer gelişimi ve inisiyatif alma konularında deneyim kazandırdığı ve sanatsal/sportif etkinliklerle farklı kariyer alanlarının keşfine yardımcı olduğu belirtilir (I, II, III doğru). Hayat boyu öğrenme sınıfın dışına uzanan bir öğrenme sevgisi kazandırmayı amaçladığından IV. yargı yanlıştır.",
+      "ilgili_kavramlar": ["hayat boyu öğrenme", "istihdam öncelikli yaklaşım", "öğrenmeyi öğrenme", "inisiyatif alma"]
+    },
+    {
+      "id": "m4-t8-s07",
+      "kazanim": "Program dışı etkinliklerin genel amaçlarını ve paydaş sorumluluğunu çözümler.",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde program dışı etkinliklerin işlevi ve amaçlarıyla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Kazanılan becerilerin gerçek hayatta uygulanmasına olanak tanımak ve okullarda yürütülen akademik çalışmaları zenginleştirmek amaçlanır.",
+        "B": "Zamanı etkili kullanmak, estetik duyarlılığı artırmak ve öğrencilerin kendilerini tanıyarak yaşam becerilerini keşfetmelerini sağlamak hedeflenir.",
+        "C": "Program dışı etkinlikler eğitimi sınıf ve okul sınırlarının ötesine taşıyarak öğrencileri gelecekte karşılaşacakları zorluk ve fırsatlara hazırlar.",
+        "D": "Program dışı etkinliklere katılımı teşvik etmek yalnızca okul rehber öğretmeninin görevidir; diğer paydaşlar dışarıda tutulur.",
+        "E": "Modelde beceri, eğilim ve değerler; sorumlu karar verme süreciyle uyumlu bir bütün oluşturur."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de program dışı etkinliklerin öğrencileri gelecekteki zorluk ve fırsatlara hazırladığı, bu nedenle 'eğitim sürecindeki tüm paydaşların' program dışı etkinliklere katılımı teşvik edip desteklemelerinin önemli olduğu açıkça vurgulanır. Bu sorumluluğu yalnızca rehber öğretmene indirgemek metinle çelişir.",
+      "ilgili_kavramlar": ["program dışı etkinlikler", "estetik duyarlılık", "sorumlu karar verme", "paydaş desteği"]
+    },
+    {
+      "id": "m4-t8-s08",
+      "kazanim": "Program dışı etkinliklerde ahlaki gelişim ve sosyal sorumluluk uygulamasını senaryoda analiz eder.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü, okul öğrencilerinin afet ve acil durum bilinci kazanmaları için yerel sivil toplum kuruluşları ve belediye birimleriyle ortak bir çalışma ağı kurmuştur. Öğrenciler bu kapsamda hem afet öncesi hazırlık kampanyaları tasarlamış hem de mahalledeki yaşlı ve ihtiyaç sahibi komşular için gönüllü destek ekipleri oluşturmuştur. Süreç içinde öğrenciler merhamet, dayanışma, yardımlaşma ve toplumsal sorumluluk değerlerini doğrudan deneyimleyerek içselleştirmiştir. Bu senaryo Türkiye Yüzyılı Maarif Modeli'nde en doğrudan hangi iki unsurun bütünleşmesini örnekler?",
+      "siklar": {
+        "A": "Ön değerlendirme sürecinin fiziksel hazırlık aşaması ile epistemik bilgi kümesinin öğretimi",
+        "B": "Sosyal Sorumluluk Programı ile program dışı etkinliklerin ahlaki gelişimi destekleme boyutu",
+        "C": "Geleneksel fiziksel laboratuvar uygulamaları ile kavramsal becerilerin süreç bileşeni yazım kuralları",
+        "D": "Öğretmen yansıtmaları veri kaynaklarından mikro öğretim ile ders raporlarının değerlendirilmesi",
+        "E": "İçerik çerçevesinin dikey boyut düzenlemesi ile temel becerilerin ölçme değerlendirme ilkeleri"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Senaryoda afet ve acil durum yönetimi ile sosyal hizmetler alanlarında proje yürütülmesi ve benzer amaçlı kuruluşlarla dayanışma/ağ oluşturması Sosyal Sorumluluk Programı'nı; merhamet, dayanışma, yardımlaşma ve toplumsal sorumluluk değerlerinin deneyimlenip içselleştirilmesi ise program dışı etkinliklerin 'ahlaki gelişimin desteklenmesi' boyutunu doğrudan örneklemektedir.",
+      "ilgili_kavramlar": ["sosyal sorumluluk programı", "afet ve acil durum yönetimi", "ağ oluşturma", "ahlaki gelişim"]
+    },
+    {
+      "id": "m4-t8-s09",
+      "kazanim": "Hayat boyu öğrenmenin kariyer keşfi ve inisiyatif alma boyutunu okul senaryosunda değerlendirir.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda haftasonu açılan geleneksel el sanatları ve robotik tasarım atölyelerine içsel bir merakla katılan 8. sınıf öğrencisi Kerem, zamanla kendi proje ekibini organize etmiş, yeni beceriler öğrenmek için çevrim içi kaynakları kendi başına araştırmış ve bu deneyim sayesinde gelecekte endüstriyel tasarım alanında eğitim alma hedefi geliştirmiştir. Kerem'in yaşadığı bu gelişim süreci Türkiye Yüzyılı Maarif Modeli'ndeki 'hayat boyu öğrenme' yaklaşımının hangi katkılarını doğrudan yansıtmaktadır?",
+      "siklar": {
+        "A": "İçsel motivasyonla öğrenmeyi öğrenme, liderlik, inisiyatif alma ve kariyer alanlarının keşfi",
+        "B": "Yalnızca öğretmen yönlendirmesiyle zorunlu sınav başarısını artırma ve temel kabulleri tekrarlama",
+        "C": "Sadece fiziksel dayanıklılığı artırarak sportif müsabakalarda derece elde etme ve rekabeti büyütme",
+        "D": "Okul yönetim kurulunun zümre raporlarına katkı sunma ve ders içi not ortalamasını yükseltme",
+        "E": "Disiplinler arası bilgi aktarımından kaçınarak yalnızca tek bir ders kitabına bağlı kalma"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'e göre hayat boyu öğrenme kişinin bilgiyi içsel motivasyonla arayışıdır; sanatsal veya farklı ilgi alanlarına yönelik etkinlikler farklı kariyer alanlarının keşfine yardımcı olur ve öğrencilere öğrenmeyi öğrenme, liderlik, kariyer gelişimi ve inisiyatif alma konularında deneyim kazandırır. Senaryodaki Kerem'in süreci bu niteliklerin tamamını örneklendirmektedir.",
+      "ilgili_kavramlar": ["hayat boyu öğrenme", "içsel motivasyon", "liderlik", "kariyer gelişimi", "inisiyatif alma"]
+    },
+    {
+      "id": "m4-t8-s10",
+      "kazanim": "Okul yöneticisi gözüyle program dışı etkinliklerde fiziksel ve sosyal-duygusal gelişim dengesini çözümler.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, okulun program dışı etkinlik planını incelerken yalnızca sınavlara yönelik etüt çalışmalarının yer aldığını; spor, sanat, toplum hizmeti ve takım etkinliklerine hiç yer verilmediğini görmüştür. Müdür, 'Program dışı etkinlikler yalnızca akademik tekrar saati olarak görülmemelidir; öğrencinin stresle baş etmesi, sağlıklı yaşam tarzı benimsemesi, adil rekabeti öğrenmesi ve sınırlarını zorlayarak öz güven kazanması gerekir.' diyerek planı yeniletmiştir. Müdürün bu gerekçeleri program dışı etkinliklerin hangi gelişim alanlarını birlikte gözetmektedir?",
+      "siklar": {
+        "A": "Yalnızca akademik başarıyı ölçen zihinsel gelişim ile mesleki sertifikasyon alanlarını",
+        "B": "Yalnızca bireysel çalışma hızını artıran işlemsel bilgi ve epistemik bilgi alanlarını",
+        "C": "Sosyal-duygusal, fiziksel, ahlaki ve bireysel gelişim alanlarını birlikte",
+        "D": "Yalnızca öğretmen yansıtmaları kapsamındaki veli geri bildirimi ve zümre değerlendirme alanlarını",
+        "E": "Yalnızca çevrim içi eğitim portalleri üzerinden yürütülen uzaktan ders takip alanlarını"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de stres-kaygı-zorluklarla baş etme sosyal-duygusal gelişim; sağlıklı hayat tarzı benimseme ve fiziksel zorlukların üstesinden gelip sınırlarını zorlama fiziksel gelişim; adil rekabeti deneyimleme ahlaki gelişim; öz güven oluşturma ve sınırlarını zorlayıp yeni ufuklar keşfetme ise bireysel gelişim altında yer alır. Müdürün yaklaşımı bütüncül gelişimi merkeze almaktadır.",
+      "ilgili_kavramlar": ["sosyal-duygusal gelişim", "fiziksel gelişim", "ahlaki gelişim", "bireysel gelişim", "adil rekabet"]
+    }
+  ]
+}

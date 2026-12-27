@@ -1,0 +1,325 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-cbk1",
+  "modul_adi": "1 Sayılı Cumhurbaşkanlığı Kararnamesi (MEB)",
+  "test_no": 47,
+  "test_adi": "1 Sayılı CBK (MEB) — Derinlik Testi 2 (Genel Müdürlükler, Teftiş, Yurt Dışı ve Koordinasyon)",
+  "sorular": [
+    {
+      "id": "mev-cbk1-t2-s01",
+      "kazanim": "Ortaöğretim Genel Müdürlüğünün barınma ve maddi destek görevini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'nin 305. maddesine göre, ortaöğretim öğrencilerinin barınma ihtiyaçlarının giderilmesi ve maddi yönden desteklenmesi ile ilgili iş ve işlemleri yürütmek hangi hizmet biriminin görevidir?",
+      "siklar": {
+        "A": "Destek Hizmetleri Genel Müdürlüğünün görevi",
+        "B": "Özel Öğretim Kurumları Genel Müdürlüğünün görevi",
+        "C": "Temel Eğitim Genel Müdürlüğünün görevi",
+        "D": "Ortaöğretim Genel Müdürlüğünün görevi",
+        "E": "Strateji Geliştirme Başkanlığının asli görevi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1 Sayılı CBK'nin 305. maddesi uyarınca ortaöğretim öğrencilerinin barınma ihtiyaçlarının giderilmesi ve maddi yönden desteklenmesi ile ilgili iş ve işlemler Ortaöğretim Genel Müdürlüğüne verilmiştir. Temel Eğitim Genel Müdürlüğü ise aynı görevi yalnızca ilköğretim öğrencileri için yürütür. En güçlü çeldirici olan A şıkkındaki Destek Hizmetleri Genel Müdürlüğü ise öğretmenevi, misafirhane ve genel sosyal tesis işlerinden sorumludur.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "Ortaöğretim GM",
+        "Barınma ve Maddi Destek"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t2-s02",
+      "kazanim": "Mesleki ve Teknik Eğitim Genel Müdürlüğünün 3308 sayılı Kanun kapsamındaki görevini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre, 3308 sayılı Mesleki Eğitim Kanunu uyarınca aday çırak, çırak, kalfa ve ustaların genel ve mesleki eğitimlerini sağlamak hangi birimin görevleri arasındadır?",
+      "siklar": {
+        "A": "Hayat Boyu Öğrenme Genel Müdürlüğünün",
+        "B": "Mesleki ve Teknik Eğitim Genel Müdürlüğünün",
+        "C": "Yükseköğretim ve Yurt Dışı Eğitim Müdürlüğünün",
+        "D": "Ölçme, Değerlendirme ve Sınav Hizmetleri Biriminin",
+        "E": "Özel Eğitim ve Rehberlik Hizmetleri Biriminin"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1 Sayılı CBK'nin 306. maddesine göre eğitim-istihdam ilişkisini güçlendirecek politika ve stratejiler geliştirmek ile 3308 sayılı Mesleki Eğitim Kanunu'na göre aday çırak, çırak, kalfa ve ustaların genel ve mesleki eğitimlerini sağlamak Mesleki ve Teknik Eğitim Genel Müdürlüğünün görevidir. A şıkkındaki Hayat Boyu Öğrenme Genel Müdürlüğü ise zorunlu eğitim dışında yaygın eğitim ve açık öğretim hizmetlerini yürütür.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "Mesleki ve Teknik Eğitim GM",
+        "3308 Sayılı Kanun"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t2-s03",
+      "kazanim": "Teftiş Kurulu Başkanlığının görev merkezi ve çalışma merkezlerinin kurulma usulünü bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Teftiş Kurulu Başkanlığının görev merkezi ile gerekli görülen illerde çalışma merkezlerinin kurulmasına onay veren merci aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ankara merkezli olup çalışma merkezleri Bakan onayıyla kurulur.",
+        "B": "İstanbul merkezli olup çalışma merkezleri Vali onayıyla kurulur.",
+        "C": "Ankara merkezli olup çalışma merkezleri TBMM kararıyla kurulur.",
+        "D": "Her bölge ilinde ayrı merkez kurulup Sayıştay onayıyla çalışır.",
+        "E": "Ankara merkezli olup çalışma merkezleri YÖK kararıyla kurulur."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1 Sayılı CBK uyarınca Teftiş Kurulu Başkanlığının görev merkezi Ankara'dır ve Bakanlık tarafından veya Bakanlığın denetiminde sunulan hizmetlerin rehberlik ve teftişini sağlamak amacıyla gerekli görülen illerde Bakan onayı ile çalışma merkezleri kurulabilir. Ankara aynı zamanda Başkanlık birimlerinde görevlendirilen müfettişlerin çalışma merkezidir. B şıkkındaki Vali onayı taşradaki çalışma merkezleri için geçerli değildir.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "Teftiş Kurulu Başkanlığı",
+        "Çalışma Merkezleri"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t2-s04",
+      "kazanim": "4982 sayılı Bilgi Edinme Hakkı Kanunu kapsamındaki görevli MEB birimini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre, 4982 sayılı Bilgi Edinme Hakkı Kanunu uyarınca yapılacak başvuruları etkin, süratli ve doğru biçimde sonuçlandırmak üzere gerekli tedbirleri alma görevi hangi birime aittir?",
+      "siklar": {
+        "A": "Hukuk Hizmetleri Genel Müdürlüğüne aittir.",
+        "B": "Özel Kalem Müdürlüğünün asli görevidir.",
+        "C": "Bilgi İşlem Genel Müdürlüğüne verilmiştir.",
+        "D": "Strateji Geliştirme Başkanlığına bırakılmıştır.",
+        "E": "Basın ve Halkla İlişkiler Müşavirliğine aittir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1 Sayılı CBK'ye göre Basın ve Halkla İlişkiler Müşavirliği, Bakanlığın basın ve halkla ilişkiler faaliyetlerini planlamanın yanında 4982 sayılı Bilgi Edinme Hakkı Kanunu kapsamında yapılacak bilgi edinme başvurularını etkin, süratli ve doğru biçimde sonuçlandırmak için gerekli tedbirleri almakla görevlidir. B şıkkındaki Özel Kalem Müdürlüğü ise Bakanın çalışma programı, resmî/özel yazışmaları ve protokol işlerini yürütür.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "Basın ve Halkla İlişkiler",
+        "4982 Bilgi Edinme"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t2-s05",
+      "kazanim": "Özel Eğitim ve Rehberlik Hizmetleri GM ile Hayat Boyu Öğrenme GM görevlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre aşağıda verilen görevlerden hangileri Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğünün yetki alanına girer?\n\nI. İlgili bakanlıklarla iş birliği içinde rehberlik ve araştırma merkezleri ile iş eğitim merkezlerinin yönetimine yönelik çalışmalar yapmak\nII. Zorunlu eğitim dışında eğitim ve öğretimi hayat boyu devam edecek şekilde yaygınlaştırmak ve açık öğretim hizmetlerini yürütmek\nIII. Özel eğitim okul ve kurumlarının eğitim ve öğretim programlarını, ders kitaplarını ve araç-gereçlerini hazırlayıp Talim ve Terbiye Kuruluna sunmak",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1 Sayılı CBK'nin 308. maddesine göre Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü; özel eğitim sınıfları, özel eğitim okulları, rehberlik ve araştırma merkezleri, iş okulları ve iş eğitim merkezlerinin yönetimini yürütür (I) ve bunların program ile ders kitaplarını hazırlayıp Talim ve Terbiye Kuruluna sunar (III). II numaralı öncüldeki yaygın eğitim ve açık öğretim hizmetleri ise 309. madde uyarınca Hayat Boyu Öğrenme Genel Müdürlüğünün görevidir.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "Özel Eğitim ve Rehberlik",
+        "Hayat Boyu Öğrenme"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t2-s06",
+      "kazanim": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğünün güncel görev alanlarını belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Yenilik ve Eğitim Teknolojileri Genel Müdürlüğünün görev ve yetkileri arasında aşağıdakilerden hangileri yer alır?\n\nI. Eğitim ve öğretimde yapay zekâ ile bilgi ve iletişim teknolojileri alanlarında proje geliştirip yürütmek\nII. Eğitim ve öğretimde siber güvenlik ile bilgi ve iletişim teknolojilerinin etik ve güvenli kullanımı konularında strateji geliştirmek\nIII. Eğitim ve öğretim teknolojileri sektörünü izlemek, yönlendirmek ve sektördeki girişimcilik faaliyetlerini özendirmek",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1 Sayılı CBK uyarınca Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü; eğitimde yapay zekâ ve bilişim teknolojileri projeleri geliştirme (I), eğitimde siber güvenlik ile etik ve güvenli teknoloji kullanımı stratejileri belirleyip veli, öğrenci ve çalışanları bilinçlendirme (II) ve eğitim teknolojileri sektörünü izleyip yönlendirme (III) görevlerinin tamamına sahiptir. Bu nedenle en güçlü çeldirici olan B şıkkı III numaralı öncülü dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "YEĞİTEK",
+        "Siber Güvenlik ve Yapay Zekâ"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t2-s07",
+      "kazanim": "Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğünün görevlerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğünün görevleriyle ilgili olarak aşağıdakilerden hangileri doğrudur?\n\nI. Kamu kurum ve kuruluşları ile özel hukuk tüzel kişilerinin talep ettiği mesleğe giriş, yeterlik ve görevde yükselme sınavlarını yürütmek\nII. Yürütülen sınav ve yerleştirme hizmet bedellerini belirlemek, tahsil etmek ve döner sermaye hesabında tutmak\nIII. Bakanlığın internet sayfaları, elektronik imza uygulamaları, MEBBİS ve e-Okul sistemlerini işletmek",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1 Sayılı CBK'ye göre Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü talep üzerine mesleğe giriş, yeterlik ve görevde yükselme sınavlarını yürütür (I) ve bu hizmetlerin bedellerini belirleyip döner sermaye hesabında tutar (II). III numaralı öncülde sayılan internet sayfaları, e-imza, MEBBİS ve e-Okul uygulamalarını yürütme görevi ise Bilgi İşlem Genel Müdürlüğüne aittir; dolayısıyla III yanlıştır.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "ÖDSGM",
+        "Döner Sermaye ve Sınavlar"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t2-s08",
+      "kazanim": "Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğünün kanuni görevlerini belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğünün görev ve yetkileri arasında aşağıdakilerden hangileri bulunur?\n\nI. 1416 sayılı Kanun uyarınca yurt dışına yükseköğrenim için gönderileceklerin sayısı, alanları ve nitelikleriyle ilgili işleri yürütmek\nII. Yurt dışında bulunan vatandaşlarımızın eğitim hizmetlerini yürütmek ve yurda dönüşlerinde eğitim sistemimize uyumlarını sağlamak\nIII. Yabancı hükümetlerden sağlanan burslarla ülkemize öğrenim için gelen yabancı uyruklu öğrencilerin hizmetlerini yürütmek",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1 Sayılı CBK uyarınca Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü; 1416 sayılı Ecnebi Memleketlere Gönderilecek Talebe Hakkında Kanun kapsamındaki işleri yürütür (I) ve yurt dışındaki vatandaşlarımızın eğitim hizmetleri ile yurda dönüş uyum tedbirlerini alır (II). Buna karşılık ülkemize öğrenim için gelen yabancı uyruklu öğrencilere ilişkin görevler (III) Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğüne verilmiştir.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "1416 Sayılı Kanun",
+        "Yurt Dışı Eğitim"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t2-s09",
+      "kazanim": "Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğünün koordinasyon görevlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre aşağıdakilerden hangileri Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğünün görevleri arasındadır?\n\nI. Bakanlığın diğer kurum ve kuruluşlarla yapacağı protokollere ilişkin koordinasyon çalışmalarını yürütmek\nII. Bakanlık düzeyinde proje geliştirmek ve diğer birimlerce yürütülen ulusal ve uluslararası projelerin koordinasyonunu sağlamak\nIII. 168 sayılı Kanun kapsamında yabancı memleketlerde Türk asıllı ve yabancı uyruklu öğretmenlere sosyal yardım işlerini yürütmek",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü; Bakanlığın diğer kurum ve kuruluşlarla yapacağı protokollere ilişkin koordinasyon çalışmalarını yürütür (I) ve ulusal ile uluslararası projelerin uyumlu uygulanmasını koordine eder (II). III numaralı öncüldeki 168 sayılı Kanun'la Bakanlığa verilen görevler ise Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğüne aittir. Bu nedenle E şıkkı üçüncü öncül nedeniyle yanlıştır.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "AB ve Dış İlişkiler GM",
+        "Protokol ve Proje Koordinasyonu"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t2-s10",
+      "kazanim": "Personel, Hukuk Hizmetleri ve Strateji Geliştirme birimlerinin güncel görevlerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'nde yer alan destekleyici ve mali-hukuki birimlere ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Personel Genel Müdürlüğü, 7528 sayılı Öğretmenlik Mesleği Kanunu kapsamında Millî Eğitim Akademisine alınacak öğretmen adaylarının belirlenmesine yönelik işleri yürütür.\nII. Hukuk Hizmetleri Genel Müdürlüğü, 659 sayılı KHK hükümlerine göre hukuk birimlerine verilen görevleri yerine getirir.\nIII. Strateji Geliştirme Başkanlığı, 5018 sayılı Kanun kapsamındaki mali hizmetlerin yanında okulların kiralama ve kamulaştırma işlemlerini de doğrudan yürütür.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1 Sayılı CBK'ye göre Personel Genel Müdürlüğü, 7528 sayılı Kanun kapsamında Millî Eğitim Akademisinde hazırlık eğitimine alınacak öğretmen adaylarının belirlenmesine yönelik işleri yürütür (I) ve Hukuk Hizmetleri Genel Müdürlüğü 659 sayılı KHK'deki görevleri yapar (II). Kamulaştırma işlemleri İnşaat ve Emlak Genel Müdürlüğüne, kiralama/satın alma ise ilgili hükümler uyarınca Destek Hizmetleri ve İnşaat-Emlak birimlerine ait olduğundan III yanlıştır.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "7528 Sayılı Kanun",
+        "Millî Eğitim Akademisi"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t2-s11",
+      "kazanim": "Merkez ve taşra denetim unvanlarındaki geçiş hükümlerini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bakanlık merkez teşkilatında görev yapan bir denetim görevlisinin önceki kadro unvanı 'Bakanlık Maarif Başmüfettişi', il millî eğitim müdürlüğünde görev yapan bir denetim görevlisinin önceki kadro unvanı ise 'Maarif Müfettişi'dir. 1 Sayılı Cumhurbaşkanlığı Kararnamesi'nin geçiş hükümlerine göre bu iki görevlinin güncel kadro unvanları sırasıyla aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Eğitim Başmüfettişi — Bakanlık Müfettişi",
+        "B": "Başmüfettiş — Eğitim Müfettişi",
+        "C": "Merkez Başmüfettişi — İl Teftiş Uzmanı",
+        "D": "Teftiş Kurulu Müdürü — Maarif Uzmanı",
+        "E": "Başmüfettiş — Bakanlık Müfettiş Yardımcısı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1 Sayılı CBK'nin personele dair geçiş hükümlerine göre 'Bakanlık Maarif Başmüfettişi' unvanlı kadrolar 'Başmüfettiş', 'Bakanlık Maarif Müfettişi' kadroları 'Müfettiş' şeklinde değiştirilmiştir. Taşra teşkilatındaki 'Maarif Müfettişi' ve 'Maarif Müfettiş Yardımcısı' kadroları ise başkaca bir işleme gerek kalmaksızın 'Eğitim Müfettişi' ve 'Eğitim Müfettiş Yardımcısı' unvanına dönüştürülmüştür. A şıkkı merkez ve taşra unvanlarını ters yerleştirdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "Başmüfettiş",
+        "Eğitim Müfettişi"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t2-s12",
+      "kazanim": "Yurt dışındaki okulların program onayı ve finansman usulünü senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Büyükelçilik ve başkonsolosluklar aracılığıyla yurt dışında Bakanlığa bağlı faaliyet gösteren bir okul için yeni bir hizmet binası kiralanması, donatım sağlanması ve yeni ders kitaplarının hazırlanması gündeme gelmiştir. 1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre bu işlemlerle ilgili aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Bina ve donatım giderleri Bakanlık bütçesinden karşılanır; kitaplar Talim ve Terbiye Kurulunun görüşüne sunulur.",
+        "B": "Kira ve kefalet ücretleri Dışişleri Bakanlığı döner sermayesinden ödenir; kitaplar doğrudan valilikçe onaylanır.",
+        "C": "Tüm bina ve kira giderleri yalnızca yerel okul aile birliği gelirleriyle ve bağışlarla karşılanmak zorundadır.",
+        "D": "Ders kitapları hiçbir kurula sunulmadan Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğünce doğrudan yürürlüğe konur.",
+        "E": "Kefalet ücreti dışındaki tüm harcamalar yalnızca ÖDSGM sınav gelirlerinden oluşturulan fondan karşılanır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1 Sayılı CBK uyarınca yurt dışında büyükelçilikler ve başkonsolosluklar aracılığıyla Bakanlığa bağlı okulların hizmet binası yapımı, donatımı, kefalet ücreti ve kira giderleri Bakanlık bütçesine konulacak ödenekten karşılanır. Aynı zamanda Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü bu okulların programlarını, ders kitaplarını ve eğitim araç-gereçlerini hazırlayıp Talim ve Terbiye Kurulunun görüşüne sunar. D şıkkı hem yanlış genel müdürlüğü hem de Kurul görüşünü atladığı için hatalıdır.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "Yurt Dışı Okullar",
+        "Bütçe Ödeneği"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t2-s13",
+      "kazanim": "Öğretmenlerin emeklilik zamanı ve istisna koşullarını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede görev yapan bir kimya öğretmeni, kasım ayında emeklilik dilekçesi vermiştir. 1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre bu öğretmenin Haziran ve Temmuz ayları dışında emeklilik işleminin yapılabilmesi aşağıdakilerden hangisine bağlıdır?",
+      "siklar": {
+        "A": "Yalnızca okul müdürünün olumlu görüş vermesi ve ilçe idare kurulunun oy birliğiyle onayına",
+        "B": "Öğretmenin otuz yıl hizmet süresini doldurup sendika onayı almış olmasına",
+        "C": "Bakanlık onayı aranmaksızın il millî eğitim müdürlüğünün tek taraflı kararına",
+        "D": "İl sınırları içinde branşında öğretmen fazlası bulunması ve Bakanlıkça uygun görülmesine",
+        "E": "Görev yapılan ilçedeki okul aile birliği ve zümre başkanlarının yazılı muvafakatine"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1 Sayılı CBK'ye göre öğretmenlerin emeklilik işlemleri kural olarak Haziran ve Temmuz ayları içinde yapılır. Bu aylar dışında emeklilik işlemi yapılabilmesi ise görev yapılan il sınırları içinde emeklilik talebinde bulunan personelin sınıf ve branşında öğretmen fazlasının bulunması ve işlemin Bakanlıkça uygun görülmesine bağlıdır. C şıkkındaki Bakanlık onayı aranmaksızın işlem yapılabileceği iddiası açıkça maddeye aykırıdır.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "Öğretmenlerin Emekliliği",
+        "Haziran ve Temmuz"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t2-s14",
+      "kazanim": "AB ve Dış İlişkiler GM ile Yükseköğretim ve Yurt Dışı Eğitim GM arasındaki görev ayrımını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bakanlık merkez teşkilatına aynı gün iki dosya ulaşmıştır: İlk dosya yabancı bir hükümetten sağlanan bursla Türkiye'ye okumaya gelecek yabancı uyruklu öğrencilere, ikinci dosya ise 1416 sayılı Kanun kapsamında yurt dışına lisansüstü eğitim için gönderilecek Türk öğrencilere ilişkindir. Bu dosyalar sırasıyla hangi genel müdürlüklere havale edilmelidir?",
+      "siklar": {
+        "A": "Her iki dosya da Personel Genel Müdürlüğüne",
+        "B": "Her iki dosya da Hayat Boyu Öğrenme Genel Müdürlüğüne",
+        "C": "Yükseköğretim ve Yurt Dışı Eğitim GM — AB ve Dış İlişkiler GM",
+        "D": "Özel Öğretim Kurumları GM — Talim ve Terbiye Kurulu Bşk.",
+        "E": "AB ve Dış İlişkiler GM — Yükseköğretim ve Yurt Dışı Eğitim GM"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1 Sayılı CBK'ye göre yabancı hükümet ve kuruluşlardan sağlanan veya ülkemizce yabancılara verilen burslarla ülkemize gelen yabancı uyruklu öğrencilere ilişkin hizmetler Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğünün görevidir. Buna karşılık 1416 sayılı Kanun hükümleri uyarınca yurt dışına yükseköğrenim için gönderileceklerle ilgili işler Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğüne aittir. C şıkkı bu iki birimi ters eşleştirdiği için en güçlü çeldiricidir.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "Görev Ayrımı",
+        "Burslu Öğrenciler"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t2-s15",
+      "kazanim": "Taşra teşkilatının yapılanması ve geçici personel görevlendirme esaslarını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Nüfusu ve öğrenci sayısı hızla artan bir ilçede, ilçe millî eğitim müdürlüğünün statü ve yetkilerinin yeniden düzenlenmesi ile merkez teşkilatta geçici personel çalıştırılması planlanmaktadır. 1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Tüm ilçe müdürlükleri nüfusa ve öğrenci sayısına bakılmaksızın aynı tip ve yetki düzeyinde kurulmalıdır.",
+        "B": "İlçe millî eğitim müdürlükleri görevlerini yürütürken il millî eğitim müdürlüklerine karşı sorumlu değildir.",
+        "C": "Müdürlükler ihtiyaca göre farklı statüde kurulabilir; 375 sayılı KHK ek 25'le geçici personel çalışabilir.",
+        "D": "Bakanlık merkez teşkilatında geçici görevlendirme yoluyla başka kurumlardan personel istihdamı yasaklanmıştır.",
+        "E": "İş durumuna göre ilçe millî eğitim müdürlüklerine bağlı olarak ayrı ilçe birimleri kesinlikle oluşturulamaz."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1 Sayılı CBK'ye göre il ve ilçelerin sosyal ve ekonomik gelişme durumları, nüfusları ve öğrenci sayıları dikkate alınarak millî eğitim müdürlükleri farklı tip ve statülerde kurulabilir, bunlara farklı yetkiler verilebilir ve ihtiyaca göre bağlı ayrı birimler oluşturulabilir. Ayrıca Bakanlıkta 375 sayılı KHK'nin ek 25. maddesi uyarınca geçici personel istihdam edilebilir. A ve E şıkları bu esnek teşkilatlanma hükmüne doğrudan aykırıdır.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "Taşra Teşkilatı",
+        "Geçici Görevlendirme"
+      ]
+    }
+  ]
+}

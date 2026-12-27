@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-3",
+  "modul_adi": "Beceriler Çerçevesi (Kavramsal Beceriler, Eğilimler, SDB, Okuryazarlık)",
+  "test_no": 9,
+  "test_adi": "Sistem Düşüncesi, 6 Sistem Bütünleşik Becerisi ve 9 Okuryazarlık Türü (Ek-13)",
+  "sorular": [
+    {
+      "id": "m3-t9-s01",
+      "kazanim": "TYMM'de okuryazarlık becerilerinin örtük, sarmal ve dersleri zenginleştirici yapısını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre okuryazarlık becerilerinin öğretim programlarındaki kurgusu hakkında aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Öğrenme çıktılarında açıkça ayrı ders olarak yazılıp yalnızca lise kademesinde öğretilir.",
+        "B": "Öğrenme çıktılarında vurgulanmayan örtük yapıda, okul öncesinden itibaren sarmal kazandırılır.",
+        "C": "Sistem düşüncesinden tamamen bağımsız biçimde yalnızca Türkçe ve matematik derslerinde ele alınır.",
+        "D": "Sadece sınıf içi yazılı etkinliklerle sınırlandırılarak okul dışı etkinliklerden ayrılır.",
+        "E": "Her kademede bir kez işlenip sonraki kademelerde tekrar edilmeyen doğrusal bir yapıdadır."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 1.4.4.3 bölümünde okuryazarlık becerilerinin bütün derslerin farklı içerik formlarıyla beslenmesi ve programların zenginleştirilmesi işlevine sahip olduğu, öğrenme çıktılarında vurgulanmayan örtük bir yapıda ele alındığı ve okul öncesinden başlanarak sarmal bir yapı içerisinde kazandırılmasının amaçlandığı belirtilir. Ayrıca sınıf içi ve dışındaki tüm etkinliklere süreç bileşenlerinin nüfuz ettirilmesi esastır.",
+      "ilgili_kavramlar": ["Okuryazarlık Becerileri", "Örtük Yapı", "Sarmal Yapı", "Sistem Düşüncesi"]
+    },
+    {
+      "id": "m3-t9-s02",
+      "kazanim": "Sistem düşüncesinin amaçladığı dört temel durumu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ne göre sistem okuryazarlığı ile geliştirilmek istenen sistem düşüncesi dört temel durumun anlaşılmasını, eylem ve davranışa dönüştürülmesini amaçlamaktadır. Aşağıdakilerden hangisi bu dört temel durum arasında **yer almaz**?",
+      "siklar": {
+        "A": "Sistemin farkında olunması",
+        "B": "Sistemi oluşturan parçaların bilinmesi",
+        "C": "Sistemi oluşturan parçalar arasındaki ilişkilerin belirlenmesi",
+        "D": "Sistemin dışındaki değişkenlerin tamamen yok sayılması",
+        "E": "Sistemin amacının ve işlevinin anlaşılması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de sistem düşüncesinin amaçladığı dört temel durum; sistemin farkında olunması, sistemi oluşturan parçaların bilinmesi, sistemi oluşturan parçalar arasındaki ilişkilerin belirlenmesi ve sistemin amacının ve işlevinin anlaşılması olarak sıralanmıştır. Sistem dışındaki değişkenlerin ortadan kaldırılması sistem düşüncesinin bütüncül ve etkileşimli doğasıyla bağdaşmayan yanlış bir ifadedir.",
+      "ilgili_kavramlar": ["Sistem Düşüncesi", "Sistem Okuryazarlığı", "Dört Temel Durum"]
+    },
+    {
+      "id": "m3-t9-s03",
+      "kazanim": "Okuryazarlık becerilerinin Farkındalık, İşlevsellik ve Eylemsellik düzeylerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde okuryazarlık becerilerine ait süreç bileşenlerinin kazandırılmasında esas alınan üç düzeyden 'öğrencilerin temel bilgi, terim, kavram ve olgulara yönelik bütüncül ilişkiyi fark etmelerine yönelik düzey' aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İşlevsellik düzeyi",
+        "B": "Farkındalık düzeyi",
+        "C": "Eylemsellik düzeyi",
+        "D": "Yansıtma ve değerlendirme düzeyi",
+        "E": "Kavramsal temel beceri düzeyi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de okuryazarlık süreç bileşenleri üç düzeyde kurgulanmıştır: temel bilgi, terim, kavram ve olguları tanımlama, anlama, bunların farkında olma ve duyarlılık gösterme Farkındalık düzeyi; bunlara yönelik bütüncül ilişkiyi fark etme İşlevsellik düzeyi; edinilen bilgilere yönelik eyleme geçme ise Eylemsellik düzeyidir.",
+      "ilgili_kavramlar": ["Farkındalık Düzeyi", "İşlevsellik Düzeyi", "Eylemsellik Düzeyi"]
+    },
+    {
+      "id": "m3-t9-s04",
+      "kazanim": "Okuryazarlık düzeyleri arasındaki sarmal geçiş esnekliğini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde okuryazarlık becerilerinin Farkındalık, İşlevsellik ve Eylemsellik düzeylerinin sarmal işleyişine ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Bu sarmal sürecin farkındalıkla başlayıp eylemsellik ile tamamlanması beklenmektedir.\nII. Bazı durumlarda farkındalıkla başlayan süreç, eylemsellik aşamasına gelmeden işlevsellikte kalabilir.\nIII. İşlevsellik aşamasında kalan süreç, daha ileri düzey ve kapsamı daha geniş bir farkındalığa dönüşerek devam edebilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'in 37. sayfasında gelişime uygun ve sarmal yapıda kurgulanan bu sürecin farkındalıkla başlayıp eylemsellikle tamamlanmasının beklendiği; ancak bazı durumlarda eylemselliğe geçmeden işlevsellikte kalabileceği ve işlevsellik aşamasından daha ileri düzey, kapsamı daha geniş bir farkındalığa dönüşerek devam edebileceği açıkça ifade edilir. Dolayısıyla her üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["Okuryazarlık Düzeyleri", "Sarmal Süreç", "Farkındalık-İşlevsellik-Eylemsellik"]
+    },
+    {
+      "id": "m3-t9-s05",
+      "kazanim": "Altı sistem okuryazarlığı bütünleşik becerisinin süreç bileşenlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde tanımlanan altı sistem okuryazarlığı bütünleşik becerisinden 'Sistemi ve Bileşenlerini Çözümleme' becerisinin süreç bileşenleri arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Sistem parçaları arasındaki ilişkileri anlamak",
+        "B": "Sistem parçaları arasındaki geri bildirim mekanizmalarını anlamak",
+        "C": "Sistem içerisinde yer alan doğrusal ve doğrusal olmayan bağlantıları tanımlamak",
+        "D": "Sistem davranışlarını tahmin etmeye yönelik simülasyonlar yapmak",
+        "E": "Sistemler arasındaki ilişkileri belirlemek"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'in 38. sayfasında 'Sistemi ve Bileşenlerini Çözümleme' becerisinin dört süreç bileşeni; sistem parçaları arasındaki ilişkileri anlamak, geri bildirim mekanizmalarını anlamak, doğrusal ve doğrusal olmayan bağlantıları tanımlamak ve sistemler arasındaki ilişkileri belirlemek olarak verilmiştir. Sistem davranışlarını tahmin etmeye yönelik modellemeler/simülasyonlar yapmak ise 'Sistem Davranışlarını Tahmin Eden Araçları Oluşturma/Seçme/Kullanma' becerisinin süreç bileşenidir.",
+      "ilgili_kavramlar": ["Sistemi ve Bileşenlerini Çözümleme", "Geri Bildirim Mekanizmaları", "Sistem Okuryazarlığı"]
+    },
+    {
+      "id": "m3-t9-s06",
+      "kazanim": "Dokuz okuryazarlık türünün Farkındalık, İşlevsellik ve Eylemsellik düzey eşleştirmelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde dokuz okuryazarlık türünün düzeylere dağılımına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Kültür Okuryazarlığında (OB5) 'Kültürü Kavrama' farkındalık, 'Kültürel Etkileşim' işlevsellik, 'Kültürü Sürdürme' eylemsellik düzeyindedir.\nII. Vatandaşlık Okuryazarlığında (OB6) 'Vatandaşlık Hak ve Sorumluluklarını Kullanma' ile 'Hak Arama' eylemsellik düzeyindedir.\nIII. Bilgi Okuryazarlığında (OB1) 'Bilgi İhtiyacını Fark Etme' eylemsellik, 'Bilgiyi Sentezleme' ise farkındalık düzeyindedir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 40. sayfasındaki tabloda OB5 Kültür Okuryazarlığı sırasıyla Kültürü Kavrama (Farkındalık), Kültürel Etkileşim (İşlevsellik) ve Kültürü Sürdürme (Eylemsellik); OB6 Vatandaşlık Okuryazarlığı ise Vatandaşlığı Anlama (Farkındalık), Hak ve Sorumlulukları Sorgulama (İşlevsellik), Kullanma ve Hak Arama (Eylemsellik) şeklinde yer alır. III. öncül ters verilmiştir; çünkü OB1'de Bilgi İhtiyacını Fark Etme farkındalık, Bilgiyi Sentezleme ise eylemsellik düzeyindedir.",
+      "ilgili_kavramlar": ["OB1 Bilgi Okuryazarlığı", "OB5 Kültür Okuryazarlığı", "OB6 Vatandaşlık Okuryazarlığı"]
+    },
+    {
+      "id": "m3-t9-s07",
+      "kazanim": "Ek-13 Okuryazarlık Becerileri Tablolarındaki okuryazarlık türü ve süreç bileşeni eşleştirmelerini belirleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ek-13 Okuryazarlık Becerileri Tablolarına göre aşağıdaki okuryazarlık türü ve süreç bileşeni eşleştirmelerinden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Dijital Okuryazarlık (OB2) – Fikrî mülkiyet haklarını tanımak ve uygun davranmak",
+        "B": "Finansal Okuryazarlık (OB3) – Borçlanma araçlarını ve kurumlarını toplumsal, dinî, finansal ve hukuki bağlamda değerlendirmek",
+        "C": "Görsel Okuryazarlık (OB4) – Görseli bağlamdan kopmadan dönüştürmek ve özgün görseller oluşturmak",
+        "D": "Veri Okuryazarlığı (OB7) – Veriyi grafik ve harita olarak görselleştirmek ve örüntüleri modellemek",
+        "E": "Sanat Okuryazarlığı (OB9) – Ekosistemin karmaşık ve belirsiz süreçlerinin farkında olmak"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ekosistemin karmaşık, tahmin edilemeyen ve belirsiz süreçlerinin farkında olmak (OB8.2.SB2) Sanat Okuryazarlığının (OB9) değil, Sürdürülebilirlik Okuryazarlığının (OB8) süreç bileşenidir. OB9 Sanat Okuryazarlığı; temel sanat kavramlarını tanımak, sanat eserini betimlemek-çözümlemek-sanatsal yargıda bulunmak, sanatla toplum arasında ilişki kurmak ve performans sergilemek bileşenlerinden oluşur.",
+      "ilgili_kavramlar": ["Ek-13 Tabloları", "OB8 Sürdürülebilirlik Okuryazarlığı", "OB9 Sanat Okuryazarlığı", "OB3 Finansal Okuryazarlık"]
+    },
+    {
+      "id": "m3-t9-s08",
+      "kazanim": "Sınıf içi vatandaşlık projesinde OB6 Okuryazarlık düzeylerinin ardışıklığını analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir sosyal bilgiler öğretmeni, dönem boyu yürüttüğü etkinliklerde öğrencilerin ilk aşamada devlet, fert, devlet kurumları ve toplumsal kuralların farkına varmalarını; ikinci aşamada temel hak ve sorumluluklara ilişkin 5N 1K soruları sorup topladıkları bilgilerin doğruluğunu değerlendirerek çıkarım yapmalarını; üçüncü aşamada ise gönüllü faaliyetlere katılıp resmî başvuru yollarını kullanmalarını sağlamıştır. Öğretmenin OB6 Vatandaşlık Okuryazarlığı kapsamında sırasıyla izlediği düzeyler aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İşlevsellik – Farkındalık – Eylemsellik",
+        "B": "Farkındalık – Eylemsellik – İşlevsellik",
+        "C": "Farkındalık – İşlevsellik – Eylemsellik",
+        "D": "Eylemsellik – İşlevsellik – Farkındalık",
+        "E": "Farkındalık – Yansıtma – Mantıksal denetleme"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ek-13 tablosu ve 40. sayfadaki düzey şemasına göre OB6 Vatandaşlık Okuryazarlığında; Vatandaşlığı Anlama (devlet-fert ve toplumsal kuralları tanıma) Farkındalık düzeyine, Vatandaşlık Hak ve Sorumluluklarını Sorgulama (5N 1K soruları, bilgi toplama ve çıkarım) İşlevsellik düzeyine, Hak ve Sorumluluklarını Kullanma ile Hak Arama (gönüllü faaliyetler ve başvuru yollarını kullanma) ise Eylemsellik düzeyine karşılık gelir.",
+      "ilgili_kavramlar": ["OB6 Vatandaşlık Okuryazarlığı", "Farkındalık", "İşlevsellik", "Eylemsellik"]
+    },
+    {
+      "id": "m3-t9-s09",
+      "kazanim": "Okul çaplı sürdürülebilirlik projesinde sistem okuryazarlığının eylem basamağını teşhis etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede öğrenciler okulun enerji ve su tüketimine ilişkin çözüm önerilerini eyleme dönüştürmek için plan yapmış; eylem planının olası çıktılarının etkilerini belirlemek üzere okul yönetimi, veliler ve yerel yönetimle sosyal etkileşimlerde bulunmuş, düzenledikleri planı uygulayarak sonuçlarının bireysel ve sistemsel değişikliklere olan etkilerini değerlendirmiş ve sistem değişimini başlatmıştır. Bu uygulama hangi sistem okuryazarlığı bütünleşik becerisine karşılık gelmektedir?",
+      "siklar": {
+        "A": "Sistemin parçalarını belirleme",
+        "B": "Sistemi ve bileşenlerini çözümleme",
+        "C": "Sistemi yapılandırma ve ilişkilendirme",
+        "D": "Sistem davranışlarını tahmin eden araçları oluşturma/seçme/kullanma",
+        "E": "Sürdürülebilirlik çözüm önerilerini eyleme dönüştürme"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Senaryodaki beş adım (eyleme dönüştürmek için plan yapmak, olası çıktıların etkilerini belirlemek için farklı taraflarla sosyal etkileşimlerde bulunmak, düzenlediği eylem planını uygulamak, bireysel ve sistemsel değişikliklere olan etkilerini değerlendirmek ve sistem değişimini başlatıp güçlendirmek) 'Sistemlerin Sürdürülebilirliği İçin Geliştirdiği Çözüm Önerilerini Eyleme Dönüştürme' (OB8.8) becerisinin süreç bileşenleridir. Sistemi yapılandırma ise hiyerarşik, nedensel ya da mantıksal ilişkilerle uyumlu bir bütün oluşturma aşamasıdır.",
+      "ilgili_kavramlar": ["Sistem Okuryazarlığı", "OB8 Sürdürülebilirlik Okuryazarlığı", "Sistem Değişimini Başlatma"]
+    },
+    {
+      "id": "m3-t9-s10",
+      "kazanim": "Disiplinler arası proje senaryosunda OB7 Veri Okuryazarlığının işlevsellik ve eylemsellik bileşenlerini ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda matematik ve bilişim öğretmenlerinin rehberliğinde öğrenciler; okul kütüphanesinin kullanım sıklığına yönelik araştırma tasarlayıp veri toplamış, verileri tablo olarak biçimlendirip grafikle görselleştirmiş, istatistiksel değerleri hesaplayarak örüntüleri modellemiş ve bu veriden hareketle okul yönetimine yeni çalışma saatleri öneren gerekçeli bir rapor sunmuştur. Bu süreçte doğrudan geliştirilen okuryazarlık türü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Veri okuryazarlığı",
+        "B": "Finansal okuryazarlık",
+        "C": "Görsel okuryazarlık",
+        "D": "Bilgi okuryazarlığı ve özetleme",
+        "E": "Dijital okuryazarlık ve e-güvenlik"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Araştırma tasarlayıp veri toplama (OB7.2), tablolaştırma (OB7.4), grafikle görselleştirme (OB7.5), istatistiksel değer hesaplama (OB7.6), örüntüleri modelleme (OB7.7) ve veriden hareketle karar gerekçelendirerek eylem ortaya koyma (OB7.9) doğrudan Ek-13'teki OB7 Veri Okuryazarlığının işlevsellik ve eylemsellik bileşenleridir. Görsel okuryazarlık (OB4) ise veri istatistiği ve örüntü modellemesinden ziyade görseli algılama, bağlam içinde yorumlama, sorgulama ve özgün görsel iletişim oluşturma üzerine kuruludur.",
+      "ilgili_kavramlar": ["OB7 Veri Okuryazarlığı", "Veriyi Görselleştirme", "Örüntü Modelleme"]
+    }
+  ]
+}

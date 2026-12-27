@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-1",
+  "modul_adi": "Temel Yaklaşım ve Öğrenci Profili",
+  "test_no": 10,
+  "test_adi": "Bütüncül Eğitim, Program Tasarımı Döngüsel Örgüsü ve 3 Program Yapısı Karma EKYS Denemesi",
+  "sorular": [
+    {
+      "id": "m1-t10-s01",
+      "kazanim": "Bütüncül eğitimin en genel hedefini Ortak Metin'e göre bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'in 11. sayfasında 'bütüncül eğitimin en genel hedefi' aşağıdakilerden hangisi olarak tanımlanmaktadır?",
+      "siklar": {
+        "A": "Öğrencileri yalnızca ulusal ve uluslararası standart testlerde en üst yüzdelik dilime yerleştirmek",
+        "B": "İnsanı temel erdemler doğrultusunda yetiştirmek ve varoluşsal bütünlük içinde hayatı anlamlı kılmak",
+        "C": "Bireyin yalnızca bilişsel ve teknolojik becerilerini geliştirerek iş gücü piyasasına hızlı uyum sağlamak",
+        "D": "Her dersin içeriğini diğer disiplinlerden tamamen yalıtarak yoğun teorik bilgi aktarımı gerçekleştirmek",
+        "E": "Eğitim süreçlerini yalnızca sınıf içi anlatım ve sonuç odaklı yazılı yoklamalarla sınırlandırmak"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 11. sayfasında bütüncül eğitimin en genel hedefi; 'insanı temel erdemler doğrultusunda yetiştirmek, insanın kendisi dâhil tüm varlıkların varoluşunun değerini bir varoluşsal bütünlük içinde kavramasıyla hayatı anlamlı kılmak' şeklinde ifade edilir. Salt sınav başarısı veya tek yönlü teknik uyum bu varoluşsal bütünlüğü karşılamaz.",
+      "ilgili_kavramlar": ["Bütüncül Eğitim Yaklaşımı", "Varoluşsal Bütünlük", "Temel Erdemler"]
+    },
+    {
+      "id": "m1-t10-s02",
+      "kazanim": "Süreç detaylı öğretim programı yapısındaki 'Beceriler Arası İlişkiler' bileşenini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'in 56. sayfasındaki 'Süreç Detaylı Öğretim Programı Yapısı'nda, öğrenme çıktılarında kullanılmayan ancak öğrenme-öğretme uygulamalarında odağa alınan becerilerle ilişkilendirilerek kullanılan kavramsal ve alan becerilerini ifade eden başlık hangisidir?",
+      "siklar": {
+        "A": "Disiplinler arası ilişkiler",
+        "B": "Programlar arası bileşenler",
+        "C": "Beceriler arası ilişkiler",
+        "D": "İçerik çerçevesi bileşenleri",
+        "E": "Öğrenme kanıtları başlığı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'in 56. sayfasında 'Beceriler Arası İlişkiler'; öğrenme çıktılarında kullanılmayan ancak öğrenme-öğretme uygulamalarında, öğrenme çıktılarında odağa alınan becerilerle ilişkilendirilerek kullanılan kavramsal becerileri ve alan becerilerini ifade eder. 'Disiplinler arası ilişkiler' ise birbirleriyle bağlantılı farklı disiplinlere ait bilgi ve becerilerin ilişkilendirilmesidir.",
+      "ilgili_kavramlar": ["Beceriler Arası İlişkiler", "Disiplinler Arası İlişkiler", "Süreç Detaylı Program"]
+    },
+    {
+      "id": "m1-t10-s03",
+      "kazanim": "Öğretmen Yansıtmaları bileşeninin program tasarımındaki işlevini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'de öğretmenlerin hem kendilerinin hem de öğretim programlarının güçlü ve iyileştirilmesi gereken yönlerini değerlendirerek öğretim sürecini iyileştirmelerini sağlayan bileşen aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğretmen yansıtmaları",
+        "B": "Temel kabuller bölümü",
+        "C": "Ön değerlendirme süreci",
+        "D": "İçerik çerçevesi bölümü",
+        "E": "Zenginleştirme uygulamaları"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'in 14 ve 57. sayfalarında 'Öğretmen Yansıtmaları' aracılığıyla öğretmenlerin hem kendilerinin hem de öğretim programlarının güçlü ve iyileştirilmesi gereken yönlerini değerlendirmeleri, böylece öğretim sürecini iyileştirip öğrencilere daha iyi öğrenme deneyimleri sunmaları amaçlanır. Ön değerlendirme ise öğrencilerin ön öğrenmelerini, ilgi ve ihtiyaçlarını belirlemeye yöneliktir.",
+      "ilgili_kavramlar": ["Öğretmen Yansıtmaları", "Program Tasarımı", "Süreç İyileştirme"]
+    },
+    {
+      "id": "m1-t10-s04",
+      "kazanim": "Örgü temelli döngüsel yapıda sorumluluğun çift işlevi ve bütünleşik beceri ilişkilerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ortak Metin'in 14. sayfasında açıklanan Türkiye Yüzyılı Maarif Modeli'nin örgü temelli döngüsel yapısına ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Yapılandırma, özetleme, tahmin etme ve değerlendirme bütünleşik becerileri, problem çözme üst düzey düşünme becerisinin süreç bileşeni olarak işlev görür.\nII. Çözümleme, yorumlama ve çıkarım yapma kavramsal becerileri, matematiksel muhakeme alan becerisinin içinde bütünleşik beceri olarak yer alır.\nIII. Sorumluluk; bir becerinin eyleme dönüştürülmesinde eğilim görevi görürken, kişinin kendisi ve çevresiyle ilişkilerinde duygu, düşünce ve davranışlarını biçimlendirdiğinde değer olarak tanımlanır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'in 14. sayfasında örgü temelindeki kavramsallaştırmanın somut örnekleri olarak problem çözmenin süreç bileşenleri (yapılandırma, özetleme, tahmin etme, değerlendirme), matematiksel muhakemedeki kavramsal beceriler (çözümleme, yorumlama, çıkarım yapma) ve sorumluluğun eğilim-değer biçimindeki ikili işlevi açıkça verilmiştir. Her üç öncül de metinle birebir örtüşmektedir.",
+      "ilgili_kavramlar": ["Örgü Yapı", "Sorumluluk Eğilimi", "Sorumluluk Değeri", "Matematiksel Muhakeme"]
+    },
+    {
+      "id": "m1-t10-s05",
+      "kazanim": "Öğrenme-öğretme yaşantıları ve farklılaştırma bileşenlerinin tanımlarını karşılaştırma",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'in 14 ve 57. sayfalarında yer alan öğrenme-öğretme yaşantıları ve farklılaştırma bileşenlerine ilişkin aşağıdaki tanımlardan hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Temel kabuller: Önceki öğrenme-öğretme süreçlerinden getirildiği kabul edilen bilgi ve becerileri ifade eder.",
+        "B": "Ön değerlendirme süreci: Temel kabullerin değerlendirilmesi ile öğrenme sürecindeki ilgi ve ihtiyaçların belirlenmesidir.",
+        "C": "Köprü kurma: Mevcut ve edinilecek bilgi-beceriler ile günlük hayat deneyimleri arasında bağ kurmayı ifade eder.",
+        "D": "Zenginleştirme: Daha fazla zaman ve tekrara ihtiyaç duyan öğrencilere ortam ve içerik uyarlaması yapılmasını ifade eder.",
+        "E": "Farklılaştırma: Öğrenme profilleri bakımından farklılık gösteren öğrencilere yönelik zenginleştirme ve destekleme yaşantılarıdır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'in 57. sayfasında daha fazla zaman ve tekrara ihtiyaç duyan öğrencilere ortam, içerik, süreç ve ürün bağlamında uyarlanmış yaşantılar sunma 'Zenginleştirme' değil, 'Destekleme' olarak tanımlanır. Zenginleştirme ise akranlarından daha ileri düzeydeki öğrencilere genişletilmiş ve derinlemesine öğrenme fırsatları sunmayı ifade eder.",
+      "ilgili_kavramlar": ["Temel Kabuller", "Ön Değerlendirme", "Köprü Kurma", "Zenginleştirme", "Destekleme"]
+    },
+    {
+      "id": "m1-t10-s06",
+      "kazanim": "Üç farklı öğretim programı yapısının ortak koşulu ve programlar arası bileşen uygulamalarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ortak Metin'in 1.4.14 bölümünde yer alan öğretim programları yapısına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Model; bilgi, beceri, eğilim ve değerlerin örüntülü yapısını korumak kaydıyla okul türü, eğitim kademesi ve dersin özelliğine göre farklı program tasarımlarını mümkün kılar.\nII. Programlar arası bileşenlere yönelik uygulamalar, programlar arası bileşenlerin somutlaştırılması ve görünür olması için yapılandırılmıştır.\nIII. Mesleki ve teknik eğitimdeki çerçeve öğretim programları, TYMM'nin beceri örgüsü yapısından bağımsız olarak yalnızca sektörel teknik görevlerle oluşturulur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 55. sayfasında modelin bilgi, beceri, eğilim ve değerlerin örüntülü yapısını korumak kaydıyla okul türü, eğitim kademesi ve dersin özelliğine göre farklı program tasarımlarına imkân tanıdığı; programlar arası bileşenlere yönelik uygulamaların da bunları somutlaştırmak ve görünür kılmak için yapılandırıldığı belirtilir. III. öncül yanlıştır çünkü mesleki ve teknik eğitimin çerçeve öğretim programları da TYMM'nin beceri örgüsü yapısı esas alınarak oluşturulur.",
+      "ilgili_kavramlar": ["Program Yapıları", "Programlar Arası Bileşenler", "Çerçeve Öğretim Programları"]
+    },
+    {
+      "id": "m1-t10-s07",
+      "kazanim": "Süreç detaylı program yapısındaki Eğilimler, Okuryazarlık, İçerik Çerçevesi ve Programlar Arası Bileşenlerin tanımlarını çözümleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'in 14, 56 ve 57. sayfalarındaki program bileşenlerinin tanımlarına ilişkin aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Eğilimler; sahip olunan becerilerin niyet, duyarlılık, isteklilik ve değerlendirme ögeleri doğrultusunda kullanıldığı zihinsel örüntülerdir.",
+        "B": "Okuryazarlık becerileri; yeni durumlara uyum sağlamayı, değişimi fark etmeyi ve teknolojik yenilikleri günlük hayatta uygulamayı sağlar.",
+        "C": "İçerik çerçevesi; öğrenme-öğretme sürecinde ele alınan bilgi kümesini ve disipline ait genelleme, ilke, anahtar kavramları ifade eder.",
+        "D": "Programlar arası bileşenler; öğretim sürecinin dinamik ilerlemesine ve eğitimin örtük hedeflerinin özetlenmesine yardımcı olur.",
+        "E": "Öğrenme kanıtları; yalnızca dönem sonu yapılan merkezi ve norm referanslı sınav sonuçlarından oluşan tek tip verilerdir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'in 13, 14 ve 57. sayfalarında öğrenme kanıtlarının öğrencilerin öğrenme çıktılarına ulaşma düzeyini belirlemek için kullanılan somut ve gözlemlenebilir veriler ile süreç ve durum temelli ölçme-değerlendirme araçlarını ifade ettiği belirtilir; dönem sonu tek tip merkezi sınavlarla sınırlandırılmaz. A, B, C ve D seçenekleri ise ilgili bileşenlerin metindeki özgün tanımlarıdır.",
+      "ilgili_kavramlar": ["Eğilimler", "Okuryazarlık Becerileri", "İçerik Çerçevesi", "Öğrenme Kanıtları"]
+    },
+    {
+      "id": "m1-t10-s08",
+      "kazanim": "Sınıf içi senaryoda öğrenme-öğretme yaşantıları ve farklılaştırma aşamalarını sıralı biçimde ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen bilimleri öğretmeni yeni üniteye başlarken önce öğrencilerin önceki yıllardan getirdiği ön bilgi-becerileri ile ilgi ve ihtiyaçlarını belirlemiş; ardından yeni kavramları öğrencilerin günlük hayat deneyimleriyle ilişkilendirmiş; süreç içinde daha fazla zaman ve tekrara gereksinim duyan öğrenciler için ortam, içerik, süreç ve ürün uyarlamaları yapmıştır. Öğretmen sırasıyla hangi bileşenleri uygulamıştır?",
+      "siklar": {
+        "A": "Ön değerlendirme süreci — Köprü kurma — Destekleme",
+        "B": "Temel kabuller — Öğretmen yansıtmaları — Zenginleştirme",
+        "C": "Köprü kurma — Ön değerlendirme süreci — Destekleme",
+        "D": "Öğrenme kanıtları — İçerik çerçevesi — Zenginleştirme",
+        "E": "Ön değerlendirme süreci — Disiplinler arası ilişki — Zenginleştirme"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'in 57. sayfasına göre temel kabullerin değerlendirilmesi ile ilgi ve ihtiyaçların belirlenmesi 'Ön değerlendirme süreci'; yeni bilgi-beceriler ile mevcut öğrenmeler ve günlük hayat deneyimleri arasında bağ kurma 'Köprü kurma'; daha fazla zaman ve tekrara ihtiyaç duyan öğrencilere ortam, içerik, süreç ve ürün uyarlaması yapma ise 'Destekleme' bileşenidir. Zenginleştirme ise akranlarından ileri düzeydeki öğrenciler için derinleştirme fırsatları sunar.",
+      "ilgili_kavramlar": ["Ön Değerlendirme Süreci", "Köprü Kurma", "Destekleme", "Farklılaştırma"]
+    },
+    {
+      "id": "m1-t10-s09",
+      "kazanim": "Okul yönetiminde üç farklı öğretim programı yapısını ders ve okul türüne göre doğru konumlandırma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "İlçe zümre koordinasyon toplantısında üç farklı ders grubunun program uygulaması ele alınmıştır: (1) Tutarlılığın ve uygulama birliğinin kritik olduğu, tüm sürece ayrıntılı rehberlik eden temel ders; (2) Öğretmenlere öğrenme yaşantılarını ve ölçme uygulamalarını planlamada geniş hareket alanı tanıyan ders; (3) Ulusal meslek standartlarına uygun olarak sektörle iş birliği içinde geliştirilen ve detayları ders bilgi formlarında açıklanan meslek dersi. Bu üç yapı sırasıyla hangileridir?",
+      "siklar": {
+        "A": "Esnek tasarıma dayalı — Süreç detaylı — Çerçeve öğretim programı",
+        "B": "Süreç detaylı — Çerçeve öğretim programı — Esnek tasarıma dayalı",
+        "C": "Çerçeve öğretim programı — Esnek tasarıma dayalı — Süreç detaylı",
+        "D": "Süreç detaylı — Esnek tasarıma dayalı — Çerçeve öğretim programı",
+        "E": "Esnek tasarıma dayalı — Çerçeve öğretim programı — Süreç detaylı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'in 55. sayfasında tutarlılık ve uygulama birliğinin kritik olduğu dersler için 'süreç detaylı öğretim programı yapısı'; öğretmenlere yaşantı ve ölçme kurgusunda hareket alanı tanıyan dersler için 'esnek tasarıma dayalı öğretim programı yapısı'; mesleki ve teknik eğitimde ulusal meslek standartlarıyla sektör iş birliğinde geliştirilip ders bilgi formlarıyla detaylandırılan alanlar için ise 'çerçeve öğretim programları' tanımlanmıştır.",
+      "ilgili_kavramlar": ["Süreç Detaylı Program", "Esnek Tasarıma Dayalı Program", "Çerçeve Öğretim Programı"]
+    },
+    {
+      "id": "m1-t10-s10",
+      "kazanim": "Okul yönetiminde program dışı etkinlikler ile öğretmen yansıtmalarının bütüncül işlevini değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, yıl içinde öğrencilerin ilgi alanlarını keşfetmeleri, yeteneklerini geliştirmeleri ve toplum bilincine sahip aktif vatandaşlar olmaları için disiplinler arası ve gerektiğinde disiplinler ötesi okul dışı deneyimler planlamış; dönem sonunda ise öğretmenlerden hem kendi uygulamalarının hem de öğretim programlarının güçlü ve iyileştirilmesi gereken yönlerini yazılı değerlendirmelerini istemiştir. Müdür bu iki uygulamayla sırasıyla hangi bileşenleri hayata geçirmiştir?",
+      "siklar": {
+        "A": "Temel kabuller — Ön değerlendirme süreci",
+        "B": "İçerik çerçevesi — Beceriler arası ilişkiler",
+        "C": "Program dışı etkinlikler — Öğretmen yansıtmaları",
+        "D": "Destekleme uygulamaları — Öğrenme kanıtları",
+        "E": "Çerçeve öğretim programları — Ders bilgi formları"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'in 13 ve 14. sayfalarına göre öğrencilerin disiplinler arası/üstü/ötesi okul dışı öğrenme deneyimleriyle ilgi alanlarını keşfedip aktif vatandaşlar olmalarını sağlayan bileşen 'Program dışı etkinlikler'; öğretmenlerin hem kendilerinin hem de öğretim programlarının güçlü ve iyileştirilmesi gereken yönlerini değerlendirdikleri bileşen ise 'Öğretmen yansıtmaları'dır. Destekleme ve ön değerlendirme ise sınıf içi öğrenme yaşantılarının farklı aşamalarına odaklanır.",
+      "ilgili_kavramlar": ["Program Dışı Etkinlikler", "Öğretmen Yansıtmaları", "Aktif Vatandaşlık"]
+    }
+  ]
+}

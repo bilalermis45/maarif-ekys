@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-2",
+  "modul_adi": "Erdem-Değer-Eylem Çerçevesi",
+  "test_no": 2,
+  "test_adi": "Üç Çatı Değer (Saygı, Sorumluluk, Adalet) ve Diğer Değerlerle Kesişimi",
+  "sorular": [
+    {
+      "id": "m2-t2-s01",
+      "kazanim": "Erdem-Değer-Eylem Çerçevesi'ndeki üç çatı değeri ve çatı değer tanımını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Erdem-Değer-Eylem Çerçevesi'nde diğer bütün değerlerle yoğun kesişim noktaları bulunan üç 'çatı değer' aşağıdakilerin hangisinde eksiksiz olarak verilmiştir?",
+      "siklar": {
+        "A": "Saygı, Sorumluluk, Adalet",
+        "B": "Sevgi, Saygı, Dürüstlük",
+        "C": "Adalet, Merhamet, Yardımseverlik",
+        "D": "Sorumluluk, Vatanseverlik, Çalışkanlık",
+        "E": "Adalet, Özgürlük, Duyarlılık ve Merhamet"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de çatı değerler, diğer bütün değerlerle yoğun kesişim noktaları olan değer yapıları olarak tanımlanır ve modelde saygı, sorumluluk ile adalet üç çatı değer olarak belirlenmiştir. Sevgi, dürüstlük ve yardımseverlik aile ve sosyal çevre; merhamet ve duyarlılık ise fiziksel çevre alanında yer alan değerlerdir.",
+      "ilgili_kavramlar": ["Çatı Değerler", "Saygı", "Sorumluluk", "Adalet"]
+    },
+    {
+      "id": "m2-t2-s02",
+      "kazanim": "Adalet değerinin Ek-12'deki alt değer başlıklarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ek-12 Erdem-Değer-Eylem Tabloları'na göre 'D1. Adalet' değerinin alt boyutları arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Hak ve özgürlüklerini bilmek ve korumak",
+        "B": "Hakkaniyetli davranmak",
+        "C": "Ölçülü ve dengeli olmak",
+        "D": "Liyakate önem vermek",
+        "E": "Görev bilincine sahip olmak"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ek-12'de D1. Adalet değerinin dört alt boyutu; hak ve özgürlüklerini bilmek ve korumak (D1.1), hakkaniyetli davranmak (D1.2), ölçülü ve dengeli olmak (D1.3) ve liyakate önem vermek (D1.4) olarak sıralanır. 'Görev bilincine sahip olmak' ise bir diğer çatı değer olan D16. Sorumluluk değerinin (D16.3) alt boyutudur.",
+      "ilgili_kavramlar": ["D1 Adalet", "Liyakat", "Hakkaniyet", "D16 Sorumluluk"]
+    },
+    {
+      "id": "m2-t2-s03",
+      "kazanim": "Saygı ve Sorumluluk çatı değerlerinin Ek-12 alt boyutlarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ek-12 Erdem-Değer-Eylem Tabloları'na göre 'D14. Saygı' değeri aşağıda verilen hangi üç alt değer başlığı altında yapılandırılmıştır?",
+      "siklar": {
+        "A": "Kendine karşı görevlerini yerine getirmek — Topluma karşı görevlerini yerine getirmek — Görev bilincine sahip olmak",
+        "B": "Nezaketli olmak — Kendisine saygı duymak — Çevresine, millî ve manevi değerlerine saygı duymak",
+        "C": "Anlayışlı ve barışçıl olmak — Vefalı olmak — Sadakatli ve özverili olmak",
+        "D": "Samimi olmak — Doğru ve güvenilir olmak — Hakkaniyetli davranmak",
+        "E": "İnsana ve topluma değer vermek — Çevreye ve canlılara değer vermek — Afet bilincine sahip olmak"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ek-12'ye göre D14. Saygı değeri; nezaketli olmak (D14.1), kendisine saygı duymak (D14.2) ve çevresine, millî ve manevi değerlerine saygı duymak (D14.3) olmak üzere üç alt değerden oluşur. Kendine ve topluma karşı görevlerini yerine getirmek ile görev bilinci ise D16. Sorumluluk değerinin alt başlıklarıdır.",
+      "ilgili_kavramlar": ["D14 Saygı", "Nezaket", "Öz Saygı", "Millî ve Manevi Değerler"]
+    },
+    {
+      "id": "m2-t2-s04",
+      "kazanim": "Adalet değerinin ölçülülük, merhamet ve eşitlik ayrımlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ek-12'deki 'D1.3. Ölçülü ve dengeli olmak' alt değerinin eylem göstergeleri arasında aşağıdakilerden hangileri yer alır?\n\nI. Adalet ve merhamet arasındaki dengeyi sağlar.\nII. Adalet ve eşitlik kavramlarını ayırt eder.\nIII. Haksızlık karşısında duygu ve davranışlarını kontrol eder.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ek-12'de D1.3. Ölçülü ve dengeli olmak alt değeri; adalet ve merhamet arasındaki dengeyi sağlama (D1.3.1), haksızlık karşısında duygu ve davranışlarını kontrol etme (D1.3.2), insan davranışlarını hukuki ve ahlaki açıdan değerlendirme (D1.3.3) ve adalet ile eşitlik kavramlarını ayırt etme (D1.3.4) eylemlerinin tümünü içerir. Bu nedenle üç öncülün tamamı doğrudan bu alt değere aittir.",
+      "ilgili_kavramlar": ["D1.3 Ölçülü ve Dengeli Olmak", "Adalet ve Eşitlik", "Adalet ve Merhamet Dengesi"]
+    },
+    {
+      "id": "m2-t2-s05",
+      "kazanim": "Sorumluluk çatı değerinin eylem göstergelerini diğer değerlerle ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ek-12 Erdem-Değer-Eylem Tabloları'na göre 'D16. Sorumluluk' değerinin eylem göstergeleri hakkında aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Vergi vermek, oy kullanmak ve kanunlara uymak gibi vatandaşlık görevlerinin önemini bilmek topluma karşı görevler altındadır.",
+        "B": "Yanlış karar ve davranışlarının telafisi için çaba göstermek görev bilincine sahip olmak boyutunda yer alır.",
+        "C": "Sahip olduğu inancın gereklerini yerine getirmek görev bilincine sahip olmak alt değerinin bir göstergesidir.",
+        "D": "Gıda israfını önlemek ve enerji tasarrufu planı uygulamak Sorumluluk değerinin temel göstergesidir.",
+        "E": "Kararlarını çevresiyle fikir alışverişi yaparak kendisi almak ve öz bakımını zamanında yapmak kendine karşı görevler kapsamındadır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Gıda israfını önlemeye yönelik çalışmalara katılmak (D17.2.2) ve enerji tasarrufuna yönelik planları uygulamak (D17.2.4) doğrudan D17. Tasarruf değerinin 'İsraftan kaçınmak' alt boyutu altında yer alır. Sorumluluk değeri (D16) ise kendine karşı görevler, topluma karşı görevler (vatandaşlık ödevleri, kamu mallarını koruma) ve görev bilinci (telafi, iç motivasyon, inancın gerekleri) göstergelerini kapsar.",
+      "ilgili_kavramlar": ["D16 Sorumluluk", "Vatandaşlık Görevleri", "Görev Bilinci", "D17 Tasarruf"]
+    },
+    {
+      "id": "m2-t2-s06",
+      "kazanim": "Saygı çatı değerinin iletişim, eleştiriye açıklık ve öz bakım kesişimlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ek-12'deki 'D14. Saygı' değerinin eylem göstergeleri incelendiğinde aşağıdaki davranışlardan hangilerinin bu değer altında doğrudan yer aldığı görülür?\n\nI. İnsanlara saygı duymakla birlikte fikirlerinin eleştirilmesine açık olur.\nII. Sağlığına ve öz bakımına dikkat eder.\nIII. Emeğe, başarıya ve fedakârlığa değer verir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ek-12'de D14. Saygı değeri; fikirlerinin eleştirilmesine açık olmayı D14.1.10 (Nezaketli olmak), sağlığına ve öz bakımına dikkat etmeyi D14.2.4 (Kendisine saygı duymak), emeğe, başarıya ve fedakârlığa değer vermeyi ise D14.3.6 (Çevresine, millî ve manevi değerlerine saygı duymak) eylem göstergesi olarak kapsar. Özellikle öz bakım göstergesinin hem Saygı hem Sorumluluk ile kesişmesi çatı değer yapısının önemli bir örneğidir.",
+      "ilgili_kavramlar": ["D14 Saygı", "Eleştiriye Açıklık", "Öz Bakım", "Çatı Değer Kesişimi"]
+    },
+    {
+      "id": "m2-t2-s07",
+      "kazanim": "Çatı değerlerin diğer değerlerle kesişim mekanizmasını çözümleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ek-12'de 'Hakkı olmayanı verilse dahi almaz' ve 'Yeterliğe göre yapılan tercihlerin adil olduğunu fark eder' eylem göstergeleri sırasıyla D1. Adalet değerinin hangi iki alt boyutu altında yer almaktadır?",
+      "siklar": {
+        "A": "Hak ve özgürlüklerini bilmek ve korumak — Ölçülü ve dengeli olmak",
+        "B": "Hakkaniyetli davranmak — Liyakate önem vermek",
+        "C": "Ölçülü ve dengeli olmak — Hakkaniyetli davranmak",
+        "D": "Liyakate önem vermek — Hak ve özgürlüklerini bilmek ve korumak",
+        "E": "Hakkaniyetli davranmak — Hak ve özgürlüklerini bilmek ve korumak"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ek-12'ye göre 'Hakkı olmayanı verilse dahi almaz' göstergesi D1.2.2 koduyla 'Hakkaniyetli davranmak' altında, 'Yeterliğe göre yapılan tercihlerin adil olduğunu fark eder' göstergesi ise D1.4.1 koduyla 'Liyakate önem vermek' alt değerinde yer alır. 'Ölçülü ve dengeli olmak' boyutu ise adalet-merhamet dengesi ve adalet-eşitlik ayrımına odaklanır.",
+      "ilgili_kavramlar": ["D1.2 Hakkaniyetli Davranmak", "D1.4 Liyakate Önem Vermek", "D1 Adalet"]
+    },
+    {
+      "id": "m2-t2-s08",
+      "kazanim": "Adalet değerinin liyakat ve hakkaniyet göstergelerini okul yöneticisi senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesinde okul müdürü, TÜBİTAK proje yürütücülüğü ve okul tören komisyonu görevlendirmelerini yaparken öğretmenlerle kişisel yakınlığını değil alan yeterliklerini, isteklerini ve önceki iş yükü dağılımını esas almış; karar sürecinde ön yargılardan kaçınarak tüm zümrelerin görüşünü dinlemiştir. Okul müdürünün bu yönetsel tutumu Ek-12'de yer alan aşağıdaki hangi alt değer eşleşmesiyle doğrudan örtüşmektedir?",
+      "siklar": {
+        "A": "D1.2. Hakkaniyetli davranmak ve D1.4. Liyakate önem vermek",
+        "B": "D14.1. Nezaketli olmak ve D14.2. Kendisine saygı duymak",
+        "C": "D16.1. Kendine karşı görevlerini yerine getirmek ve D16.2. Topluma karşı görevlerini yerine getirmek",
+        "D": "D6.1. Samimi olmak ve D10.2. Gösteriş ve övünmekten kaçınmak",
+        "E": "D11.1. Cesaretli ve girişimci olmak ve D3.2. Planlı olmak ve zamanı yönetmek"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Senaryoda müdürün yakınlık veya menfaat gözetmeksizin görev paylaşımında adil davranması ve farklı görüşleri dikkate alması D1.2 (Hakkaniyetli davranmak), görev paylaşımında kişilerin yeterliğini dikkate alması ve karar sürecinde ön yargıdan kaçınması ise D1.4 (Liyakate önem vermek) göstergeleridir. Nezaket veya samimiyet değerleri doğrudan liyakat ve görev paylaşımında yeterlik ölçütünü karşılamaz.",
+      "ilgili_kavramlar": ["Liyakat", "Hakkaniyet", "D1 Adalet", "Okul Yönetimi"]
+    },
+    {
+      "id": "m2-t2-s09",
+      "kazanim": "Saygı çatı değerinin nezaket ve eleştiri kültürü göstergelerini yönetici senaryosunda yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Öğretmenler kurulu toplantısında bir müdür yardımcısı, planladığı uygulama hakkında eleştiri getiren genç bir öğretmenin sözünü kesmeden sonuna kadar dinlemiş, eksik bıraktığı bir noktayı fark ederek kurul önünde özür dilemiş ve yapıcı katkısı için öğretmene teşekkür etmiştir. Müdür yardımcısının sergilediği bu davranışlar Ek-12'deki hangi değer ve alt boyutla en doğrudan ilişkilidir?",
+      "siklar": {
+        "A": "D16. Sorumluluk — Topluma karşı görevlerini yerine getirmek",
+        "B": "D1. Adalet — Ölçülü ve dengeli olmak",
+        "C": "D14. Saygı — Nezaketli olmak",
+        "D": "D10. Mütevazılık — Gösteriş ve övünmekten kaçınmak",
+        "E": "D4. Dostluk — Farklı kültürlerle bağ kurmak ve iletişim geliştirmek"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ek-12'de D14.1. Nezaketli olmak alt değeri; söz hakkı verme, söz kesmeme, etkin dinleme (D14.1.2), hata yaptığında özür dilemenin bir erdem olduğunu bilme (D14.1.3), gerektiğinde teşekkür ve takdir etme (D14.1.5) ve fikirlerinin eleştirilmesine açık olma (D14.1.10) göstergelerinin tümünü bir arada barındırır. Mütevazılık değerinin gösterişten kaçınma boyutu ise başarıyı üstünlük aracı yapmamaya odaklandığı için senaryodaki iletişim ve özür-teşekkür bütününü doğrudan karşılamaz.",
+      "ilgili_kavramlar": ["D14.1 Nezaketli Olmak", "Etkin Dinleme", "Özür Dileme", "Eleştiriye Açıklık"]
+    },
+    {
+      "id": "m2-t2-s10",
+      "kazanim": "Sorumluluk çatı değerinin telafi ve toplumsal görev boyutlarını senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulda nöbet görevini aksatan bir sınıf öğretmeni, durumu gizlemek yerine okul idaresine bildirip ertesi gün ek nöbet alarak aksaklığı telafi etmiş; hafta sonu ise öğrencileriyle birlikte okul bahçesindeki kamu alanlarının bakımına ve mahalledeki afet dayanışma etkinliğine katılmıştır. Bu öğretmenin davranışları Ek-12'ye göre D16. Sorumluluk değerinin hangi iki alt boyutunu birlikte örneklendirmektedir?",
+      "siklar": {
+        "A": "Kendine karşı görevlerini yerine getirmek — Nezaketli olmak",
+        "B": "Hakkaniyetli davranmak — Kendisine saygı duymak",
+        "C": "Kendine karşı görevlerini yerine getirmek — Görev bilincine sahip olmak",
+        "D": "Topluma karşı görevlerini yerine getirmek — Görev bilincine sahip olmak",
+        "E": "Çevresine, millî ve manevi değerlerine saygı duymak — Hak ve özgürlüklerini korumak"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Öğretmenin yanlış davranışının telafisi için çaba göstermesi D16.3.3 koduyla 'Görev bilincine sahip olmak' alt boyutuna; kamu mallarını ve ortak yaşam alanlarını özenli kullanması (D16.2.2) ile afet gibi olağanüstü durumlara yönelik dayanışma faaliyetlerine katılması (D16.2.4) ise 'Topluma karşı görevlerini yerine getirmek' alt boyutuna girer. Kendine karşı görevler boyutu ise bireysel gelişim planı ve öz bakım gibi ödevleri kapsar.",
+      "ilgili_kavramlar": ["D16.2 Topluma Karşı Görevler", "D16.3 Görev Bilinci", "Telafi Etme", "Kamu Mallarını Koruma"]
+    }
+  ]
+}

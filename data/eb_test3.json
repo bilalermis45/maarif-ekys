@@ -1,0 +1,265 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-yonetim-denetim",
+  "modul_adi": "Eğitim Yönetimi ve Denetimi",
+  "test_no": 3,
+  "test_adi": "Konu Testi 15 — Yönetim Kuramları, Liderlik, Örgüt Kültürü ve Denetim Yaklaşımları",
+  "sorular": [
+    {
+      "id": "eb-t3-s01",
+      "kazanim": "Yönetim kuramlarının kural koyucu ve betimleyici işlevlerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Eğitim yönetiminde kuramların iki temel işlevi bulunur. Uygulamada karşılaşılan olaylarda olması gerekeni emretmek yerine 'gönüllü iş birliğiyle çalışan ekiplerin zorunlu ekiplere göre daha kolay güdülendiği' örneğinde olduğu gibi var olan durumu açıklamayı amaçlayan kuram işlevi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Betimleyici kuram işlevi",
+        "B": "Kural koyucu kuram işlevi",
+        "C": "Otokratik yönlendirme işlevi",
+        "D": "Merkeziyetçi yapı işlevi",
+        "E": "Bürokratik yetki işlevi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Yönetim kuramları iki temel işlev üstlenir: Kural ve norm koyucu kuram 'olması gerekeni' belirlerken, betimleyici kuram 'var olan durumu' neden-sonuç ilişkisiyle açıklar. Verilen örnek mevcut bir örgütsel olguyu betimlediği için kural ve norm koyucu işlev değil, betimleyici kuram işlevi kapsamında değerlendirilir.",
+      "ilgili_kavramlar": ["Yönetim Kuramları", "Betimleyici Kuram", "Kural Koyucu Kuram"]
+    },
+    {
+      "id": "eb-t3-s02",
+      "kazanim": "Luther Gulick'in POSDCoRB yönetim süreçleri sınıflamasını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Luther Gulick'in yönetim fonksiyonlarını sistemleştirmek için geliştirdiği ve kısaca POSDCoRB olarak bilinen sınıflandırmada aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Kadrolama ve personel yetiştirme",
+        "B": "Raporlama ve kayıt düzeni kurma",
+        "C": "İçsel güdüleme ve kariyer ödülü",
+        "D": "Bütçeleme ve mali planlama yapma",
+        "E": "Eşgüdümleme ve eş zamanlı çalışma"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Luther Gulick'in POSDCoRB sınıflandırması Planlama (Planning), Örgütleme (Organizing), Kadrolama (Staffing), Yöneltme/Emir-komuta (Directing), Eşgüdümleme (Coordinating), Raporlama (Reporting) ve Bütçeleme (Budgeting) işlevlerinden oluşur. İçsel güdüleme ve kariyer ödüllendirmesi Neo-Klasik ve çağdaş insan kaynakları yaklaşımlarının odaklandığı kavramlar olup POSDCoRB başlıkları arasında bulunmaz.",
+      "ilgili_kavramlar": ["Luther Gulick", "POSDCoRB", "Yönetim Süreçleri"]
+    },
+    {
+      "id": "eb-t3-s03",
+      "kazanim": "Örgütleme sürecinin yapıyı kurma, kadrolama ve donatım boyutlarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Yönetim süreçlerinden örgütleme üç grupta incelenir. Çalışanların örgütün amaçlarını verimli biçimde gerçekleştirebilmeleri için gerekli fiziksel koşulların ve çalışma ortamının sağlanması örgütleme sürecinin hangi boyutu kapsamında değerlendirilir?",
+      "siklar": {
+        "A": "Yapıyı kurma ve yetki düzenleme",
+        "B": "Personel seçimi ve kadrolama",
+        "C": "Stratejik yeniden yapılandırma",
+        "D": "Dikey yapıyı merkezileştirme",
+        "E": "Fiziksel koşulları donatım"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Örgütleme süreci yapıyı kurma (işlerin belirlenip basamaklandırılması ve yetki-sorumlulukların saptanması), kadrolama (çalışanların seçimi, işe alınması ve yetiştirilmesi) ve donatım (çalışma ortamının sağlanması) olmak üzere üç gruptan oluşur. Yapıyı kurma iş ve yetki düzenini, kadrolama ise insan kaynağının teminini ifade ettiği için doğru yanıt donatım sürecidir.",
+      "ilgili_kavramlar": ["Örgütleme Süreci", "Donatım", "Kadrolama", "Yapıyı Kurma"]
+    },
+    {
+      "id": "eb-t3-s04",
+      "kazanim": "Eğitim denetiminin çembersel öğelerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Birbirine bağımlı ve çembersel olarak işleyen üç temel öğeden oluşan eğitim denetiminde, 'var olan durumu adeta fotoğrafını çekiyormuş gibi nesnel biçimde ortaya koyma' işlevini yerine getiren öğe aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Seçeneklere ağırlık verme",
+        "B": "Mevcut durumu saptama",
+        "C": "Düzeltme ve geliştirme",
+        "D": "Amaçlılık ve planlılık",
+        "E": "Stratejik değerlendirme"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Eğitim denetimi durum saptama, değerlendirme ve düzeltme-geliştirme olmak üzere üç çembersel öğeden oluşur; durum saptama mevcut işleyişi fotoğraf çeker gibi nesnel biçimde ortaya koymayı ifade eder. Değerlendirme kararlar için veri sağlayıp seçeneklere ağırlık vermeyi, düzeltme-geliştirme ise eksiklikleri giderip sapmaları düzeltmeyi kapsar.",
+      "ilgili_kavramlar": ["Denetim Süreci", "Durum Saptama", "Değerlendirme", "Düzeltme-Geliştirme"]
+    },
+    {
+      "id": "eb-t3-s05",
+      "kazanim": "Bilimsel Yönetim (Taylorizm) yaklaşımının ilkelerini ve sınırlılıklarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Frederick W. Taylor'un öncülüğünü yaptığı Bilimsel Yönetim (Taylorizm) Yaklaşımı hakkında aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Çalışanların öncelikle maddi gereksinimlerini karşılamak için çaba gösterdiğini savunan 'homo economicus' varsayımına dayanır.\nII. Gelişigüzel çalışma yerine bilimsel yöntemleri, parçaların standartlaştırılmasını ve yüksek verimlilik için çalışanların iş başında sürekli eğitimini öngörür.\nIII. İşgörenlerin sosyo-psikolojik ihtiyaçlarını, informel grupları ve duygusal beklentilerini verimliliğin temel belirleyicisi kabul eder.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Bilimsel Yönetim yaklaşımı insanı ekonomik çıkarları doğrultusunda hareket eden 'homo economicus' olarak görür; işlerin parçalanıp standartlaştırılmasını ve çalışanların iş başında sürekli eğitilmesini savunur. III. öncül yanlıştır çünkü insanı yalnızca üretim faktörlerinden biri sayarak çalışanların sosyo-psikolojik gereksinimlerini göz ardı etmesi Taylorizm'in en temel sınırlılığıdır.",
+      "ilgili_kavramlar": ["Bilimsel Yönetim", "Taylorizm", "Homo Economicus"]
+    },
+    {
+      "id": "eb-t3-s06",
+      "kazanim": "Henri Fayol'un Yönetim Süreci ile Taylor'un Bilimsel Yönetim yaklaşımını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Henri Fayol'un geliştirdiği Yönetim Süreci Yaklaşımı ile Taylor'un Bilimsel Yönetim Yaklaşımı karşılaştırıldığında aşağıdaki yargılardan hangileri doğrudur?\n\nI. Yönetim Süreci yaklaşımı, örgütün yalnızca statik yapısıyla değil dinamik yönünü oluşturan yönetimin bütün alanlarıyla ilgili ilkeler geliştirmesi yönüyle Bilimsel Yönetimden ayrılır.\nII. Her iki yaklaşım da klasik yönetim geleneği içinde yer alır ve ekonomik etkinlik ile rasyonellik düşüncesini temel alır.\nIII. Fayol örgütün bütününü ele almak yerine yalnızca alt kademe işçilerinin kas gücü dayanıklılığı ve zaman ölçümlerine odaklanmıştır.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Henri Fayol örgütün bütününü ele alarak hem statik örgüt yapısı hem de planlama, örgütleme, emir-komuta, koordinasyon ve kontrol gibi dinamik yönetim alanları için kalıcı ilkeler geliştirmiştir; ayrıca tıpkı Bilimsel Yönetim gibi ekonomik etkinlik ve rasyonelliği esas almıştır. III. öncül yanlıştır çünkü kas gücü, görev süresi ve işin en küçük parçalara ayrılması Fayol'un değil Taylor'un Bilimsel Yönetim yaklaşımının odak noktasıdır.",
+      "ilgili_kavramlar": ["Henri Fayol", "Yönetim Süreci Yaklaşımı", "Klasik Yönetim Kuramları"]
+    },
+    {
+      "id": "eb-t3-s07",
+      "kazanim": "Bürokratik yapının sakıncalarını ve Neo-Klasik kurama yönelik eleştirileri çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Klasik ve Neo-Klasik yönetim kuramlarının sınırlılıklarına ilişkin aşağıdaki tespitlerden hangileri doğrudur?\n\nI. Bürokratik örgüt yapısında ileri düzeyde biçimsellik; iletişim yetersizliğine, kişisel gelişmenin engellenmesine ve yeni teknolojik gelişmelere uyum sağlamada güçlüğe yol açabilir.\nII. Neo-Klasik yaklaşım, örgütün doğal ve insancıl süreçlerine ağırlık verirken biçimsel örgüt etkenlerini ihmal etmesi ve örgütü 'mutlu bir aile' gibi görmesi nedeniyle eleştirilmiştir.\nIII. Hem Klasik hem de Neo-Klasik kuramcılar, çalışanın kişisel amaçları ile örgütün amaçları arasındaki doğal çelişkiyi görmekte yetersiz kalmıştır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kaynaklara göre bürokratik yapının sakıncaları arasında rol çatışmaları, keyfi kurallar, kişisel gelişmeye olanak verilmemesi, iletişim yetersizliği ve yeni teknolojilere uyum güçlüğü sayılır. Neo-Klasik kuram da biçimsel etkenleri dışlaması, yöneticiyi şefkatli baba olarak kurgulaması ve tıpkı Klasikler gibi çalışan-örgüt amaç çelişkisini görememesi nedeniyle eleştirildiğinden üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["Bürokrasi Sakıncaları", "Neo-Klasik Kuram Eleştirileri", "Örgüt Kuramları"]
+    },
+    {
+      "id": "eb-t3-s08",
+      "kazanim": "Modern yönetim kuramlarından Sistem ve Durumsallık yaklaşımlarının özelliklerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Modern yönetim kuramlarından Sistem Yaklaşımı ve Durumsallık Yaklaşımı ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Sistem yaklaşımı örgütü çevresiyle ilişkili açık bir sistem ve birbirine karşılıklı bağımlı alt sistemlerden oluşan bir bütün olarak değerlendirir.\nII. Durumsallık yaklaşımı kendinden önceki tüm klasik ve davranışsal kuramları tamamen geçersiz sayarak her kurum için değişmez tek bir yönetim reçetesi sunar.\nIII. Durumsallık yaklaşımında sürekli gelişen teknoloji ile yasa, yönetmelik ve çevre baskıları gibi dış etmenler belirleyici iki boyut olarak öne çıkar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Sistem yaklaşımı örgütleri çevreleriyle etkileşen açık bir sistem ve parçaların bütüne katkısı ekseninde inceler; Durumsallık yaklaşımı ise teknoloji ve dış etmenleri dikkate alarak içinde bulunulan şartlara en uygun uygulamayı seçmeyi amaçlar. II. öncül yanlıştır çünkü Durumsallık yaklaşımı diğer kuramların yerini alan reddiyeci bir model değil, onların hangi durumlarda daha etkili olacağını araştıran bütüncül bir yaklaşımdır.",
+      "ilgili_kavramlar": ["Sistem Yaklaşımı", "Durumsallık Yaklaşımı", "Modern Yönetim Kuramları"]
+    },
+    {
+      "id": "eb-t3-s09",
+      "kazanim": "Rensis Likert'in Sistem 1, Sistem 2 ve Sistem 3 yönetim basamaklarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Rensis Likert'in X teorisinden Y teorisine geçişi öneren dört aşamalı yönetim sistemleri modeline ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Sistem 2 (İyiliksever-otokratik) modelinde yönetici astlarına belirli bir güven duyar, nadiren görüşlerini alır ve ara sıra ödüllendirir ancak inisiyatif tanımaz.\nII. Sistem 3 (Katılımcı) modelinde yönetici astlarına oldukça inisiyatif ve sorumluluk tanır, işlerin yürütülmesini astlara bırakır ve biçimsel olmayan örgütün varlığını kabul eder.\nIII. Sistem 1 (İstismarcı-otokratik) modelinde biçimsel olmayan örgüt, biçimsel örgütün verimliliğini artıran uyumlu bir destek unsuru olarak görülür.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Likert'in modelinde Sistem 2'de yönetici astlara güven duymasına ve ara sıra ödüllendirmesine karşın inisiyatif tanımayıp kontrolü üst kademede tutar; Sistem 3'te ise astlara geniş sorumluluk verilir ve biçimsel olmayan örgütün varlığı kabul edilir. III. öncül yanlıştır çünkü Sistem 1'de (İstismarcı-otokratik) biçimsel olmayan örgüt, biçimsel örgüte karşı bir yapı olarak algılanır ve astlar korku-tehdit-ceza ile çalıştırılır.",
+      "ilgili_kavramlar": ["Rensis Likert", "Sistem 1-4 Modeli", "Biçimsel Olmayan Örgüt"]
+    },
+    {
+      "id": "eb-t3-s10",
+      "kazanim": "Geleneksel ve Çağdaş eğitim denetimi modellerinin ortak ve ayrışan yönlerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Geleneksel (Klasik) ve Çağdaş (Modern-Alternatif) eğitim denetimi modellerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Geleneksel denetim anlayışı, öğretmenin gelecekte neleri yapabileceğini geliştirmekten çok neleri yaptığını kontrol eder ve en iyi tek yöntemin varlığını savunur.\nII. Çağdaş denetim modelleri hiyerarşik değil işbirlikçi, yargılayıcı değil betimleyici, didaktik değil diyaloga dayalı bir denetim kültürünü benimser.\nIII. Geleneksel denetim felsefesinin öğretmenlik mesleğinde standartların saptanması bakımından hiçbir olumlu katkısı bulunmamıştır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Geleneksel denetim ürün, evrak ve kontrol odaklıdır; denetçinin 'en iyi ben bilirim' anlayışıyla tek doğru yöntem dayatmasına dayanır. Çağdaş denetim ise eşitlik, ortaklık, yansıtıcı dinleme, destekleyici ve betimleyici rehberlik sunar. III. öncül yanlıştır çünkü kaynaklarda geleneksel denetimin en önemli olumlu yönünün meslekte vazgeçilmez standartları saptaması ve standart sağlaması olduğu açıkça belirtilir.",
+      "ilgili_kavramlar": ["Geleneksel Denetim", "Çağdaş Eğitim Denetimi", "Betimleyici Denetim"]
+    },
+    {
+      "id": "eb-t3-s11",
+      "kazanim": "Eğitim denetimi ilkelerinden bütünlük (sistem görüşü) ilkesini okul senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda dönem sonu değerlendirme toplantısında LGS puanlarının geçen yıla göre düştüğü görülmüştür. Okul müdürü; öğrencilerin aile yapısı, sosyoekonomik koşullar, okulun laboratuvar eksikliği ve devamsızlık verileri gibi çevresel ve kurumsal değişkenleri hiç incelemeden bu düşüşün tek sorumlusunun 8. sınıf öğretmenleri olduğunu belirterek yalnızca onları uyarmıştır.\n\nOkul müdürünün bu tutumu, eğitim denetiminin aşağıdaki ilkelerinden hangisine öncelikle **aykırıdır**?",
+      "siklar": {
+        "A": "Bütünlük (sistem) ilkesine",
+        "B": "Süreklilik ve düzen ilkesine",
+        "C": "Açıklık ve şeffaflık ilkesine",
+        "D": "Planlılık ve yalınlık ilkesine",
+        "E": "Amaçlılık ve hedef ilkesine"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Eğitim denetiminde bütünlük ilkesi, düşünce ve eylemlerde sistem görüşünün gözetilmesini ve karar öncesi sistemin tüm öğeleri ile çevresinin birlikte değerlendirilmesini gerektirir; böylece çok etkenli öğrenci başarısızlığının yalnızca öğretmene bağlanması gibi yanılgılar önlenir. Süreklilik denetimin kesintisiz yapılmasını, açıklık ise beklenti ve süreçlerin şeffaf paylaşılmasını ifade eder.",
+      "ilgili_kavramlar": ["Denetim İlkeleri", "Bütünlük İlkesi", "Sistem Görüşü"]
+    },
+    {
+      "id": "eb-t3-s12",
+      "kazanim": "Öğretimsel denetimin beş aşamasını yönetici uygulaması üzerinde analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul müdürü, yeni atanan bir sınıf öğretmeninin dersine öğretimsel denetim ilkeleri çerçevesinde katılmak istemektedir. Müdür önce öğretmenle tanışıp güven ortamı kurmuş, ardından gözlem öncesi görüşmede dersin kazanımlarını konuşmuş ve belirlenen saatte sınıf gözlemini gerçekleştirerek notlar almıştır. Ancak ders biter bitmez topladığı verileri incelemeden ve geri bildirim planı oluşturmadan teneffüste hemen öğretmenle gözlem sonrası görüşme yapmıştır.\n\nOkul müdürü bu süreçte öğretimsel denetimin aşağıdaki aşamalarından hangisini atlamıştır?",
+      "siklar": {
+        "A": "Gözlem öncesi görüşme aşamasını",
+        "B": "Tanışma ve güven kurma aşamasını",
+        "C": "Gözlem sonrası hazırlık aşamasını",
+        "D": "Sınıf içi veri toplama aşamasını",
+        "E": "Gözlem sonrası değerlendirme aşaması"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Öğretimsel denetim sırasıyla 1) Tanışma, 2) Gözlem Öncesi Görüşme, 3) Sınıf Gözlemi, 4) Gözlem Sonrası Görüşmeye Hazırlık ve 5) Gözlem Sonrası Görüşme olmak üzere beş aşamada yürütülür. Okul müdürü sınıf gözleminden elde ettiği verileri düzenleyip değerlendirmeden hemen görüşmeye geçtiği için 4. aşama olan 'gözlem sonrası görüşmeye hazırlık' basamağını atlamıştır.",
+      "ilgili_kavramlar": ["Öğretimsel Denetim", "Denetim Aşamaları", "Gözlem Sonrası Hazırlık"]
+    },
+    {
+      "id": "eb-t3-s13",
+      "kazanim": "Gelişimsel denetim modelini diğer çağdaş denetim modellerinden senaryoda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesi müdürü, okuldaki öğretmenlerin zihinsel, kavramsal ve benlik gelişim düzeyleri ile mesleki olgunluk aşamalarının birbirinden farklı olduğunu gözlemlemiştir. Bu nedenle tüm öğretmenlere aynı standart denetim davranışını uygulamak yerine, her öğretmenin bulunduğu gelişim basamağını ve bir üst aşamaya geçiş hızını analiz ederek buna uygun düzeyde rehberlik ve denetim desteği sunmaktadır.\n\nOkul müdürünün benimsediği bu yaklaşım aşağıdaki çağdaş denetim modellerinden hangisiyle doğrudan örtüşmektedir?",
+      "siklar": {
+        "A": "Klinik denetim modeliyle",
+        "B": "Farklılaştırılmış denetimle",
+        "C": "Sanatsal denetim modeliyle",
+        "D": "Geleneksel kontrol modeliyle",
+        "E": "Gelişimsel denetim modeliyle"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Gelişimsel denetim; öğretmenlerin farklı bilişsel, kavramsal, ahlaki ve benlik gelişim düzeylerine sahip olduğunu, gelişimin aşamalı ilerlediğini ve geçiş hızlarının bireysel farklılık gösterdiğini kabul ederek öğretmenin gelişim düzeyine uygun denetim davranışı sergilemeyi esas alır. En güçlü çeldirici olan farklılaştırılmış denetim ise öğretmene denetim hizmetlerinin türleri konusunda seçme özgürlüğü sunmasıyla ayrılır.",
+      "ilgili_kavramlar": ["Gelişimsel Denetim", "Çağdaş Denetim Modelleri", "Mesleki Gelişim"]
+    },
+    {
+      "id": "eb-t3-s14",
+      "kazanim": "Yönetim süreçlerinden denetleme (değerlendirme) sürecinin dört aşamasını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen lisesi yönetimi, yıl boyunca yürütülecek laboratuvar uygulamaları için her şubenin ayda en az dört deney yapmasını başarı standardı olarak belirlemiştir. Birinci dönem sonunda laboratuvar defterlerini inceleyen yönetim, 10. sınıfların ayda ortalama iki deney yaptığını sayısal olarak tespit etmiş ve belirlenen standartla arasındaki farkı raporlamıştır. Bunun üzerine ikinci dönem için laboratuvar kullanım çizelgesini yeniden düzenleyerek eksik deneylerin telafisini planlamıştır.\n\nOkul yönetiminin laboratuvar çizelgesini yeniden düzenleyip telafi planlaması yapması, denetleme sürecinin hangi aşamasıdır?",
+      "siklar": {
+        "A": "Ölçüt koyma aşaması",
+        "B": "Düzeltme aşaması",
+        "C": "Sayısal ölçme aşaması",
+        "D": "Karşılaştırma aşaması",
+        "E": "Donatım aşaması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Yönetim süreci olarak denetleme dört aşamadan oluşur: 1) Ölçüt koyma (ayda dört deney standardı), 2) Ölçme (iki deneyin sayısal tespiti), 3) Karşılaştırma (standart ile sonuç arasındaki farkın saptanması) ve 4) Düzeltme (farkın amaca uygun biçimde ortadan kaldırılması). Çizelgenin yeniden düzenlenip telafi yapılması sapmayı ortadan kaldırdığı için düzeltme aşamasıdır; karşılaştırma yalnızca farkın saptanmasıyla sınırlıdır.",
+      "ilgili_kavramlar": ["Denetleme Süreci", "Ölçüt Koyma", "Ölçme", "Karşılaştırma", "Düzeltme"]
+    },
+    {
+      "id": "eb-t3-s15",
+      "kazanim": "Örgütsel iletişim engellerinden korunma engelini okul yönetimi senaryosunda teşhis etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir mesleki ve teknik Anadolu lisesinde alan şeflerinden biri, dönem başındaki zümre toplantısında atölye ders saatlerinin kesinlikle değişmeyeceğine dair arkadaşlarına söz vermiştir. Dönem ortasında öğrenci sayısının artmasıyla okul müdürü iş güvenliği gerekçesiyle saatlerde yeni bir düzenleme önermiş; ancak alan şefi daha önce verdiği sözden geri adım atmamak için müdürün gerekçelerini dinlemeye kapalı kalarak öneriyi doğrudan reddetmiştir.\n\nBu senaryoda sağlıklı bilgi alışverişini engelleyen iletişim engeli aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Fiziksel gürültü ve uzaklık engeli",
+        "B": "Anlam ve semantik yorum engeli",
+        "C": "Sınırlama ve bilgi gizleme engeli",
+        "D": "Korunma ve söze bağlılık engeli",
+        "E": "Hiyerarşik ast-üst iletişim engeli"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Yönetim süreçlerinden iletişimde karşılaşılan 'korunma engeli', bireyin önceden verdiği bir sözü veya taahhüdü savunma eğilimi nedeniyle yeni bilgilere ve önerilere kapanmasını ifade eder. Sınırlama engeli bilginin bilinçli olarak saklanmasından, anlam (semantik) engeli ise kullanılan kavramların farklı yorumlanmasından kaynaklandığı için bu senaryo doğrudan korunma engeline örnektir.",
+      "ilgili_kavramlar": ["İletişim Engelleri", "Korunma Engeli", "Yönetim Süreçleri"]
+    }
+  ]
+}

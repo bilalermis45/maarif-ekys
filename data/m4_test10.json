@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-4",
+  "modul_adi": "Öğrenme-Öğretme Yaşantıları",
+  "test_no": 10,
+  "test_adi": "Öğrenme-Öğretme Yaşantıları Bütüncül Uygulama ve Okul Yöneticisi Karma EKYS Denemesi",
+  "sorular": [
+    {
+      "id": "m4-t10-s01",
+      "kazanim": "Öğrenme-öğretme yaşantılarının dört alt bölümünü ve sırasını kavrar.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli öğretim programlarında 'Öğrenme-Öğretme Yaşantıları' ana başlığı altında sırasıyla yer alan dört temel alt bileşen aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Temel Kabuller — Ön Değerlendirme Süreci — Köprü Kurma — Öğrenme-Öğretme Uygulamaları",
+        "B": "Disiplinler Arası İlişkiler — Beceriler Arası İlişkiler — Sosyal Sorumluluk — Hayat Boyu Öğrenme",
+        "C": "Disipline Özgü Bilgi — Disiplinler Arası Bilgi — Epistemik Bilgi — İşlemsel Bilgi",
+        "D": "Geleneksel Ortamlar — Çevrim İçi Ortamlar — Sosyal Ortamlar — Açık Alan Ortamları",
+        "E": "Bireysel Gelişim — Zihinsel Gelişim — Fiziksel Gelişim — Ahlaki Gelişim"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de 1.4.8 Öğrenme-Öğretme Yaşantıları ana başlığının dört alt bölümü sırasıyla 1.4.8.1 Temel Kabuller, 1.4.8.2 Ön Değerlendirme Süreci, 1.4.8.3 Köprü Kurma ve 1.4.8.4 Öğrenme-Öğretme Uygulamaları biçiminde yapılandırılmıştır. Diğer seçenekler bilgi kümelerini, öğrenme ortamlarını veya gelişim alanlarını sıralamaktadır.",
+      "ilgili_kavramlar": ["temel kabuller", "ön değerlendirme", "köprü kurma", "öğrenme-öğretme uygulamaları"]
+    },
+    {
+      "id": "m4-t10-s02",
+      "kazanim": "İçerik çerçevesi, öğrenme çıktısı ve program dışı etkinlik kavramlarını ayırt eder.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ne göre aşağıdaki kavram-tanım eşleştirmelerinden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "İçerik çerçevesi: Öğrenme sürecinde ele alınan bilgi kümesini temsil eden ve 'Öğrenci ne bilmeli?' sorusuna cevap veren bileşendir.",
+        "B": "Temel kabuller: Öğrencilerin ünite, tema veya öğrenme alanı ile ilgili ihtiyaç duyacağı ve bildiği kabul edilen ön öğrenmelerdir.",
+        "C": "Köprü kurma: Öğrencilerin mevcut bilgi ve becerileri ile edinecekleri bilgi ve beceriler arasında bağlantı kurma ve öğrenilenleri günlük hayatla ilişkilendirme sürecidir.",
+        "D": "Beceriler arası ilişkiler: Öğrenme çıktılarında kullanılmayan ancak öğrenme-öğretme uygulamalarında odağa alınan becerilerle ilişkilendirilerek kullanılan kavramsal ve alan becerileridir.",
+        "E": "Epistemik bilgi: Bir şeyin yapılma sürecini ve bir hedefe ulaşmak için izlenen somut eylem adımlarını gösteren yalnızca teknik bilgi türüdür."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'e göre bir şeyin yapılma sürecini ve bir hedefe ulaşmak için gerçekleştirilen eylem adımlarını anlamayı sağlayan bilgi türü 'epistemik bilgi' değil, 'işlemsel bilgi'dir. Epistemik bilgi ise alan uzmanlarının nasıl çalıştığını ve düşündüğünü anlamaya yardımcı olan bilgi kümesidir.",
+      "ilgili_kavramlar": ["epistemik bilgi", "işlemsel bilgi", "içerik çerçevesi", "köprü kurma"]
+    },
+    {
+      "id": "m4-t10-s03",
+      "kazanim": "Teknoloji temelli yaklaşımlar, çoklu kanal materyalleri ve aktif yöntemleri ayırt eder.",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde öğrenme-öğretme süreçlerinde önerilen 'dijital öyküleme' ve 'karma öğretim' uygulamaları aşağıdaki hangi kategoride sınıflandırılmıştır?",
+      "siklar": {
+        "A": "Anlamlı öğrenmeyi destekleyen örgütsel düzenleyiciler",
+        "B": "Teknoloji temelli yaklaşımlar",
+        "C": "Öğretmen yansıtmaları veri kaynakları",
+        "D": "Geleneksel fiziksel öğrenme ortamları",
+        "E": "Kapsamlı Gelişimsel Rehberlik Programı profilleri"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de dijital öyküleme ve karma öğretim 'teknoloji temelli yaklaşımlar' olarak önerilir. Kavram haritaları, akış diyagramları ve sınıflandırma tabloları örgütsel düzenleyiciler; video, animasyon ve ses kayıtları ise çoklu kanal materyalleri kapsamında ele alınır.",
+      "ilgili_kavramlar": ["dijital öyküleme", "karma öğretim", "teknoloji temelli yaklaşımlar"]
+    },
+    {
+      "id": "m4-t10-s04",
+      "kazanim": "Öğrenme çıktısı yazım kuralları ile beceriler arası ilişkiler arasındaki ince farkı analiz eder.",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki beceri ve öğrenme çıktısı ilişkilerine yönelik,\nI. Bir kavramsal beceriden öğrenme çıktısı üretilirken yeni bir süreç bileşeni eklenmez veya herhangi bir süreç bileşeni çıkarılmaz.\nII. Temel beceriler ile oluşturulan öğrenme çıktılarına süreç bileşeni yazılmaz; takip edilmesi gereken süreçler öğrenme-öğretme uygulamalarında yer alır.\nIII. Öğrenme çıktılarında doğrudan yer verilmeyen kavramsal ve alan becerileri, öğrenme-öğretme uygulamalarında beceriler arası ilişkilendirme yapılarak sürece dâhil edilebilir.\nIV. Disiplinler arası ilişkiler, öğrenme-öğretme uygulamaları ve/veya farklılaştırma bölümlerinde somut yaşantılara dönüştürülür.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "II ve III",
+        "C": "I, II ve III",
+        "D": "I, III ve IV",
+        "E": "I, II, III ve IV"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'in 1.4.2, 1.4.5 ve 1.4.6 bölümleri birlikte incelendiğinde; kavramsal becerilerde süreç bileşeni eklenip çıkarılmaması, temel becerilerde süreç bileşeni yazılmayıp uygulamalara bırakılması, çıktıda olmayan becerilerin uygulamalarda beceriler arası ilişkilendirmeyle sürece katılması ve disiplinler arası ilişkilerin uygulama/farklılaştırmada somut yaşantıya dönüştürülmesi ilkelerinin dördü de doğrudur.",
+      "ilgili_kavramlar": ["öğrenme çıktıları", "temel beceriler", "beceriler arası ilişkiler", "disiplinler arası ilişkiler"]
+    },
+    {
+      "id": "m4-t10-s05",
+      "kazanim": "Ön değerlendirme, köprü kurma ve temel kabullerin kurgulanma düzeyini karşılaştırır.",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde yer alan 'Temel Kabuller', 'Ön Değerlendirme Süreci' ve 'Köprü Kurma' bölümlerinin üçü için de geçerli olan ortak kurgulanma ilkesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Üçü de yalnızca dönem sonunda yazılı karne notunu belirlemek amacıyla okul yönetimi tarafından merkezi olarak hazırlanır.",
+        "B": "Ünite/tema/öğrenme alanı geneline yönelik kurgulanması esas olup gerektiğinde bir veya birkaç çıktıya yönelik kurgulanabilir.",
+        "C": "Üçü de yalnızca temel eğitim kademesinde (okul öncesi, ilkokul ve ortaokul) uygulanır; ortaöğretim öğretim programlarında yer almaz.",
+        "D": "Üçü de yalnızca öğrencilerin evdeki sosyal-duygusal koşullarını incelediği için ders içi bilgi ve beceri hedefleriyle ilişkilendirilmez.",
+        "E": "Üçü de yalnızca geleneksel fiziksel sınıf ortamında ve sadece kağıt-kalem testleri kullanılarak uygulanmak zorundadır."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de Temel Kabuller, Ön Değerlendirme Süreci ve Köprü Kurma bölümlerinin her biri için ortak olarak 'ünitenin/temanın/öğrenme alanının geneline yönelik kurgulanması esas olmakla birlikte konu alanının gerektirdiği ölçülerde bir öğrenme çıktısına ya da birden fazla öğrenme çıktısına yönelik olacak şekilde kurgulanabilir' ilkesi yer alır. Bunların yalnızca temel eğitime veya kâğıt-kalem testine sınırlandırılması yanlıştır.",
+      "ilgili_kavramlar": ["temel kabuller", "ön değerlendirme", "köprü kurma", "kurgulanma ilkesi"]
+    },
+    {
+      "id": "m4-t10-s06",
+      "kazanim": "Program dışı etkinlikler, KGRP ve öğretmen yansıtmaları arasındaki yapısal farkları çözümler.",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki program dışı etkinlikler, KGRP ve öğretmen yansıtmaları bileşenleriyle ilgili,\nI. Hayat boyu öğrenme, bireysel ve toplumsal gelişimin yanı sıra istihdam öncelikli bir yaklaşımı destekler.\nII. Sosyal sorumluluk programları, benzer düşüncelere sahip kişi ve kuruluşlarla dayanışma ve ağ oluşturmayı gerektirir.\nIII. KGRP, öğrencilerin ruh ve beden bütünlüğü içinde gelişimine katkı sağlayan, öğrenme ürünü/çıktısı temelli ve kanıtlanabilir beceriler kazandıran bir programdır.\nIV. Öğretmen yansıtmalarında yalnızca okul içi veriler kullanılır; veli ve akademisyen geri bildirimleri değerlendirme dışı bırakılır.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "II ve IV",
+        "C": "I, II ve III",
+        "D": "I, III ve IV",
+        "E": "II, III ve IV"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de hayat boyu öğrenmenin istihdam öncelikli yaklaşımı desteklediği, sosyal sorumluluk programlarının dayanışma ve ağ oluşturmayı gerektirdiği, KGRP'nin ruh-beden bütünlüğü içinde çıktı temelli ve kanıtlanabilir beceriler kazandırdığı açıkça ifade edilir (I, II, III doğru). Öğretmen yansıtmalarında okul yöneticileri, öğretmenler, veliler ve akademisyenlerin geri bildirimleri de kullanılabildiği için IV. yargı yanlıştır.",
+      "ilgili_kavramlar": ["hayat boyu öğrenme", "sosyal sorumluluk", "KGRP", "öğretmen yansıtmaları"]
+    },
+    {
+      "id": "m4-t10-s07",
+      "kazanim": "Beş temel öğrenme yaklaşımı ile öğrenme ortamlarının bütüncül ilişkisini analiz eder.",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nin öğrenme yaklaşımları ve ortamlarıyla ilgili aşağıdaki yargılardan hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Yaşantı temelli öğrenmede öğrenci, döngüsel sürecin kendisine uygun aşamasından başlayarak öğrenme sürecini istediği adımlar üzerinde yapılandırabilir.",
+        "B": "Proje temelli öğrenmede sınıf içi ve dışı aktiviteler birlikte yer alır; disiplinler arası yaklaşım ve öğrenme ürünü ön plana çıkar.",
+        "C": "Bağlam temelli öğrenmede gerçek yaşam deneyimlerinin çok katmanlı ve sorun temelli yapısı, doğal olarak disiplinler arası ilişkiler ve düşünme becerileri kullanmayı gerektirir.",
+        "D": "Sorgulamaya dayalı öğrenmede süreç bir soruyla başlar; öğrencilerin sınıf içinde dolaşıp tartıştığı, materyal oluşturup sunum yaptığı 'yaşayan sınıflar' oluşur.",
+        "E": "İş birlikli öğrenmede öğrencilerin bireysel farklılıklarını ortadan kaldırmak için her takımda tek bir sabit teknik ve tek tip görev rolü uygulanması esastır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de iş birlikli öğrenmenin pek çok tekniği olması ve bu teknikler kapsamında öğrencilere üstlenebilecekleri farklı roller sunmasının öğrenme sürecine esneklik kazandırdığı vurgulanır. Tek tip görev rolü ve tek sabit teknik dayatması iş birlikli öğrenmenin esneklik ve aktif katılım ilkesiyle bağdaşmaz.",
+      "ilgili_kavramlar": ["iş birlikli öğrenme", "yaşantı temelli", "proje temelli", "bağlam temelli", "sorgulamaya dayalı"]
+    },
+    {
+      "id": "m4-t10-s08",
+      "kazanim": "Okul yöneticisinin bir ünitenin baştan sona uygulama sürecini denetlemesini senaryoda çözümler.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, fen bilimleri öğretmeninin yeni bir üniteye başlama ve yürütme sürecini şu sırayla gözlemlemiştir:\n1. Öğretmen önce laboratuvar masalarını grup çalışmasına uygun düzenlemiş, öğrencilerin derse duygusal-zihinsel hazırbulunuşluğu ile materyal erişimlerini ve temel kabullerini yoklamış, ardından öğrencilerin kendi hedefleriyle öğrenme çıktılarını karşılaştırmasını sağlamıştır.\n2. Sonra öğrencilerin günlük yaşam deneyimleriyle yeni kavramlar arasında metaforlar ve somut örnekler üzerinden bağlantılar kurdurmuştur.\n3. Ardından gerçek bir çevre kirliliği senaryosu üzerinden öğrencilerin bilimsel araştırma basamaklarıyla bir çözüm ürünü geliştirmelerini, akranlarıyla düşünce ve duygularını paylaşarak birbirlerinin yakınsal gelişim bölgesini oluşturmalarını desteklemiştir.\n4. Ünite sonunda ise ders raporu, anekdot kayıtları ve zümre geri bildirimleriyle kendi öğretimini değerlendirmiştir.\nÖğretmenin yürüttüğü bu dört aşama sırasıyla hangi bileşenlere karşılık gelmektedir?",
+      "siklar": {
+        "A": "Köprü Kurma — Öğretmen Yansıtmaları — Ön Değerlendirme Süreci — Temel Kabuller",
+        "B": "Ön Değerlendirme — Köprü Kurma — Öğrenme-Öğretme Uygulamaları — Öğretmen Yansıtmaları",
+        "C": "Sosyal Sorumluluk Programı — Hayat Boyu Öğrenme — KGRP — Disiplinler Arası İlişkiler",
+        "D": "İçerik Çerçevesi — Ön Değerlendirme Süreci — Öğretmen Yansıtmaları — Köprü Kurma Süreci",
+        "E": "Öğrenme-Öğretme Uygulamaları — Temel Kabuller — KGRP — Sosyal Öğrenme Ortamları"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Senaryodaki 1. adım fiziksel düzenlemeden hedef karşılaştırmasına kadar 5 aşamalı Ön Değerlendirme Süreci'ni; 2. adım metafor, somut örnek ve günlük yaşam bağlantısıyla Köprü Kurma'yı; 3. adım senaryo, ürün oluşturma ve yakınsal gelişim bölgesiyle Öğrenme-Öğretme Uygulamaları'nı; 4. adım ise ders raporu, anekdot ve zümre geri bildirimiyle Öğretmen Yansıtmaları'nı birebir yansıtmaktadır.",
+      "ilgili_kavramlar": ["ön değerlendirme", "köprü kurma", "öğrenme-öğretme uygulamaları", "öğretmen yansıtmaları"]
+    },
+    {
+      "id": "m4-t10-s09",
+      "kazanim": "Okul yöneticisinin branşlar arası bütüncül program geliştirme liderliğini senaryoda değerlendirir.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesi müdürü, okul genelinde 'Su ve İklim Okuryazarlığı' temalı bütüncül bir okul projesi başlatmıştır. Proje kapsamında: (a) Kimya, coğrafya ve biyoloji öğretmenleri konu alanlarını yapaylıktan uzak, anlamlı bir bütünlük içinde birleştirerek somut yaşantılar tasarlamış; (b) Öğrenciler yalnızca kavramsal tanım değil, su analizi yapma eylem adımlarını ve bir çevre bilimcinin kanıtları nasıl yorumladığını öğrenmiş; (c) Öğrenciler belediye ve çevre kuruluşlarıyla ağ kurarak yerel su tasarrufu kampanyası yürütmüştür. Bu bütüncül okul projesinde aşağıdaki kavramlardan hangisi doğrudan örneklendirilmiştir?",
+      "siklar": {
+        "A": "Yalnızca geleneksel fiziksel kütüphane kullanımı ve temel becerilerin süreç bileşeni yazımı",
+        "B": "Yalnızca sanal gerçeklik (VR) laboratuvarı ve öğretmenlerin mikro öğretim değerlendirmeleri",
+        "C": "Disiplinler arası ilişkiler, işlemsel ve epistemik bilgi kümeleri ile sosyal sorumluluk programı",
+        "D": "Yalnızca ön değerlendirme sürecinin fiziksel düzenleme aşaması ve KGRP mesleki yönlendirme testleri",
+        "E": "Yalnızca içerik çerçevesinin bilgi kataloğu anlayışı ve standart çoktan seçmeli ölçme araçları"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Senaryoda (a) kimya-coğrafya-biyoloji konularının anlamlı bütünlük içinde birleştirilmesi disiplinler arası ilişkileri; (b) su analizi eylem adımları işlemsel bilgiyi, çevre bilimcisinin nasıl düşündüğünü ve kanıt yorumladığını anlamak epistemik bilgiyi; (c) yerel kuruluşlarla ağ kurarak çevre koruma kampanyası yürütmek ise Sosyal Sorumluluk Programı'nı doğrudan örneklemektedir.",
+      "ilgili_kavramlar": ["disiplinler arası ilişkiler", "işlemsel bilgi", "epistemik bilgi", "sosyal sorumluluk programı"]
+    },
+    {
+      "id": "m4-t10-s10",
+      "kazanim": "Okul yöneticisi bakış açısıyla Türkiye Yüzyılı Maarif Modeli'ne aykırı okul uygulamalarını tespit eder.",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe millî eğitim şube müdürü, Türkiye Yüzyılı Maarif Modeli'nin uygulama izleme ziyareti kapsamında bir okulda beş farklı öğretmen ve idareci uygulamasını incelemiştir. İncelediği aşağıdaki uygulamalardan hangisi modelin Ortak Metin esaslarıyla **çelişmektedir**?",
+      "siklar": {
+        "A": "Rehber öğretmenin KGRP kapsamında hem programlı hem program dışı etkinlikleri kullanarak öğrencilerin sosyal-duygusal, eğitsel ve mesleki becerilerini geliştirmesi",
+        "B": "Matematik öğretmeninin temel kabullerde eksiklik tespit ettiği öğrenciler için ön değerlendirme verilerine dayanarak eğitim içeriğini farklılaştırıp özelleştirmesi",
+        "C": "Türkçe öğretmeninin öğrenme çıktısında doğrudan yer almayan 'eleştirel değerlendirme' becerisini öğrenme-öğretme uygulamalarında odağa alınan beceriyle ilişkilendirerek sürece katması",
+        "D": "Fen öğretmeninin kavramsal beceriden üretilen çıktının iki süreç bileşenini çıkarıp yerine kendi yazdığı yeni bir adımı eklemesi",
+        "E": "Okul müdürünün öğretmen yansıtmalarını güçlendirmek için zümre ve şube öğretmenler kurulu raporları yanında veli ve akademisyen geri bildirimlerinin de dikkate alınmasını teşvik etmesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'e göre bir kavramsal beceriden öğrenme çıktısı üretilirken Türkiye Yüzyılı Maarif Modeli'nde yer verilen süreç bileşenleri kullanılır; yeni bir süreç bileşeni eklenmez veya herhangi bir süreç bileşeni çıkarılmaz ve öğretmenler süreci programdaki çıktının süreç bileşenlerini kapsayacak şekilde planlamalıdır. KGRP'nin bütüncül kullanımı, ön değerlendirmeye göre içeriği özelleştirme, beceriler arası ilişkilendirme ve paydaş geri bildirimli yansıtma ise modele tamamen uygundur.",
+      "ilgili_kavramlar": ["kavramsal beceri", "süreç bileşenleri", "beceriler arası ilişkiler", "KGRP", "öğretmen yansıtmaları"]
+    }
+  ]
+}

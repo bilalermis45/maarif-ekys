@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4483",
+  "modul_adi": "4483 Sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+  "test_no": 5,
+  "test_adi": "4483 Sayılı Kanun — Üst Düzey Yetkili Merciler, Yerel Yönetimler ve Ast-Üst İştiraki (m.3 & m.10)",
+  "sorular": [
+    {
+      "id": "mev-4483-t5-s01",
+      "kazanim": "Cumhurbaşkanı kararıyla atanan memurlar hakkında yetkili mercii bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 3. maddesinin (e) bendine göre Cumhurbaşkanı kararıyla atanan memurlar ve diğer kamu görevlileri hakkında soruşturma izni vermeye yetkili merci aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yalnızca Cumhurbaşkanlığı Genel Sekreteri",
+        "B": "Görev yapılan ilin valisi veya yardımcısı",
+        "C": "Türkiye Büyük Millet Meclisi Başkanı",
+        "D": "Cumhurbaşkanı veya ilgili bakan",
+        "E": "Kuruluşun teftiş kurulu başkanı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'un 3. maddesinin (e) bendinde, Cumhurbaşkanı kararıyla atanan memurlar ve diğer kamu görevlileri hakkında soruşturma izni vermeye yetkili merci 'Cumhurbaşkanı veya ilgili bakan' olarak düzenlenmiştir. En güçlü çeldirici olan A şıkkındaki Cumhurbaşkanlığı Genel Sekreteri ise yalnızca Cumhurbaşkanlığında görevli memurlar ve diğer kamu görevlileri için yetkilidir (m.3/g).",
+      "ilgili_kavramlar": [
+        "4483 m.3/e",
+        "Cumhurbaşkanı Kararıyla Atananlar",
+        "İlgili Bakan"
+      ]
+    },
+    {
+      "id": "mev-4483-t5-s02",
+      "kazanim": "Belediye başkanları ve meclis üyeleri hakkında yetkili mercii belirleme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 3. maddesinin (h) bendine göre büyükşehir, il ve ilçe belediye başkanları ile il genel meclisi üyeleri hakkında soruşturma izni vermeye yetkili merci aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Çevre, Şehircilik ve İklim Değişikliği Bakanı",
+        "B": "Görev yaptıkları ilin valisi veya vekili",
+        "C": "Danıştay İkinci Dairesi Başkanlar Kurulu",
+        "D": "Cumhurbaşkanlığı Yerel Yönetim Politikaları Kurulu",
+        "E": "İçişleri Bakanı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'un 3. maddesinin (h) bendi uyarınca büyükşehir belediye başkanları, il ve ilçe belediye başkanları; büyükşehir, il ve ilçe belediye meclisi üyeleri ile il genel meclisi üyeleri hakkında soruşturma izni vermeye yetkili merci İçişleri Bakanıdır. En güçlü çeldirici olan B şıkkındaki vali yalnızca merkez ilçedeki belde belediye başkanları, belde meclis üyeleri ve muhtarlar için yetkilidir.",
+      "ilgili_kavramlar": [
+        "4483 m.3/h",
+        "İçişleri Bakanı",
+        "Belediye Başkanları"
+      ]
+    },
+    {
+      "id": "mev-4483-t5-s03",
+      "kazanim": "TBMM ve Cumhurbaşkanlığı personelinde yetkili mercileri ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 3. maddesinin (f) bendine göre Türkiye Büyük Millet Meclisinde görevli memurlar ve diğer kamu görevlileri hakkında soruşturma izni vermeye yetkili merci aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Türkiye Büyük Millet Meclisi Başkanlık Divanı",
+        "B": "Türkiye Büyük Millet Meclisi Genel Sekreteri",
+        "C": "Türkiye Büyük Millet Meclisi Başkanı",
+        "D": "Cumhurbaşkanlığı Genel Sekreteri",
+        "E": "Ankara Cumhuriyet Başsavcısı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'un 3. maddesinin (f) bendine göre TBMM'de görevli memurlar ve diğer kamu görevlileri hakkında TBMM Genel Sekreteri; TBMM Genel Sekreteri ve yardımcıları hakkında ise TBMM Başkanı yetkilidir. En güçlü çeldirici olan C şıkkındaki TBMM Başkanı, genel personel için değil yalnızca Genel Sekreter ve yardımcıları için yetkili merci olarak belirlenmiştir.",
+      "ilgili_kavramlar": [
+        "4483 m.3/f",
+        "TBMM Genel Sekreteri",
+        "TBMM Başkanı"
+      ]
+    },
+    {
+      "id": "mev-4483-t5-s04",
+      "kazanim": "Belde belediye başkanları ve muhtarlar hakkındaki yetkili mercileri analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 3. maddesinin (i) ve (j) bentlerine göre aşağıdakilerden hangileri doğrudur?\nI. İlçelerdeki belde belediye başkanları ve belde meclisi üyeleri hakkında kaymakam yetkilidir.\nII. Merkez ilçelerdeki belde belediye başkanları ve köy muhtarları hakkında vali yetkilidir.\nIII. İlçelerdeki mahalle ve köy muhtarları hakkında İçişleri Bakanı yetkilidir.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 3/i bendi ilçelerdeki belde belediye başkanları ve meclis üyeleri için kaymakamı, merkez ilçedekiler için valiyi; 3/j bendi ise köy ve mahalle muhtarları için ilçelerde kaymakamı, merkez ilçelerde valiyi yetkili kılmıştır (I ve II doğru). III. öncül yanlıştır çünkü ilçelerdeki muhtarlar hakkında İçişleri Bakanı değil kaymakam yetkilidir.",
+      "ilgili_kavramlar": [
+        "4483 m.3/i",
+        "4483 m.3/j",
+        "Belde Belediyesi ve Muhtarlar"
+      ]
+    },
+    {
+      "id": "mev-4483-t5-s05",
+      "kazanim": "Bakanlık merkez teşkilatı ve Cumhurbaşkanlığı kuruluşlarındaki yetki kuralını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 3. maddesinin (d) ve (g) bentlerine göre;\nI. Bakanlıkların merkez ve bağlı veya ilgili kuruluşlarında görev yapan diğer memurlar hakkında o kuruluşun en üst idari amiri yetkilidir.\nII. Cumhurbaşkanlığına bağlı, ilgili veya ilişkili kuruluşlarda görev yapan diğer memurlar hakkında Ankara Valisi yetkilidir.\nIII. Cumhurbaşkanlığı Genel Sekreteri (eski adıyla İdari İşler Başkanı) hakkında Cumhurbaşkanı yetkilidir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'un 3/d bendine göre Cumhurbaşkanına veya Cumhurbaşkanlığına bağlı, ilgili veya ilişkili kuruluşlar ile bakanlıkların merkez ve bağlı veya ilgili kuruluşlarında görev yapan diğer memurlar hakkında o kuruluşun en üst idari amiri yetkilidir (I doğru, II yanlış). 3/g bendine göre Cumhurbaşkanlığı Genel Sekreteri hakkında ise Cumhurbaşkanı yetkilidir (III doğru). D şıkkı II. öncülü doğru saydığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.3/d",
+        "4483 m.3/g",
+        "En Üst İdari Amir"
+      ]
+    },
+    {
+      "id": "mev-4483-t5-s06",
+      "kazanim": "4483 m.3/son ve m.10 uyarınca iştirak hâlinde izin ve yargılama kurallarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 3. ve 10. maddelerinde düzenlenen iştirak hâlleriyle ilgili;\nI. Ast memur ile üst memurun aynı fiile iştiraki hâlinde soruşturma izni üst memurun bağlı olduğu merciden istenir.\nII. İştirak hâlinde işlenen suçlarda memur olmayan kişi, memur olanla aynı mahkemede yargılanır.\nIII. İştirak hâlinde işlenen suçlarda ast memur, üst memurla aynı mahkemede yargılanır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'un 3. maddesinin son fıkrası gereğince ast memur ile üst memurun aynı fiile iştiraki hâlinde izin üst memurun bağlı olduğu merciden istenir (I doğru). 10. madde ise iştirak hâlinde işlenen suçlarda memur olmayan kişinin memur olanla, ast memurun da üst memurla aynı mahkemede yargılanacağını öngörür (II ve III doğru). Bu nedenle üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "4483 m.3/son",
+        "4483 m.10",
+        "İştirak Hâlinde Yargılama"
+      ]
+    },
+    {
+      "id": "mev-4483-t5-s07",
+      "kazanim": "Belediye kademelerine göre yetkili merci farklarını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 3. maddesi kapsamında aşağıda verilen yerel yönetim görevlilerinden hangileri hakkında soruşturma izni vermeye yetkili merci **İçişleri Bakanı**dır?\nI. İlçe belediye başkanı\nII. İlçedeki belde belediye başkanı\nIII. Büyükşehir belediye meclisi üyesi",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'un 3. maddesinin (h) bendine göre büyükşehir, il ve ilçe belediye başkanları ile bunların meclis üyeleri ve il genel meclisi üyeleri hakkında İçişleri Bakanı yetkilidir (I ve III doğru). II. öncüldeki ilçedeki belde belediye başkanı hakkında ise m.3/i gereğince İçişleri Bakanı değil ilçe kaymakamı yetkilidir. C ve E şıkları belde belediye başkanını ilçe belediye başkanıyla karıştıran güçlü çeldiricilerdir.",
+      "ilgili_kavramlar": [
+        "4483 m.3/h",
+        "4483 m.3/i",
+        "Belediye Kademeleri"
+      ]
+    },
+    {
+      "id": "mev-4483-t5-s08",
+      "kazanim": "İlçe belediye başkanı ile belediye memurunun iştirak hâlinde yetkili mercii belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe belediyesinde görevli imar memuru (ast) ile ilçe belediye başkanı (üst), görevleriyle bağlantılı aynı imar usulsüzlüğü suçuna birlikte iştirak etmişlerdir. 4483 sayılı Kanun'un 3. ve 10. maddeleri uyarınca bu iki görevli hakkında soruşturma iznini verecek merci aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Her ikisi için de görev yaptıkları ilçenin kaymakamı",
+        "B": "Memur için kaymakam, belediye başkanı için ise il valisi",
+        "C": "Her ikisi için de bağlı bulundukları ilin valisi",
+        "D": "Her ikisi için de İçişleri Bakanı",
+        "E": "Memur için il valisi, belediye başkanı için İçişleri Bakanı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'un 3. maddesinin son fıkrasına göre ast memur ile üst memurun aynı fiile iştiraki hâlinde soruşturma izni, üst memurun bağlı olduğu merciden istenir. İlçe belediye başkanı hakkında m.3/h gereğince İçişleri Bakanı yetkili olduğundan, aynı fiile iştirak eden ilçe belediye memuru için de izin İçişleri Bakanından istenir. E şıkkı ayrı mercilerden izin alınacağı yanılgısını içerdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Ast-Üst İştiraki",
+        "İlçe Belediye Başkanı",
+        "İçişleri Bakanı Yetkisi"
+      ]
+    },
+    {
+      "id": "mev-4483-t5-s09",
+      "kazanim": "Memur ile memur olmayan kişinin iştirak hâlinde yargılanmasını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe kaymakamı ile ilçede faaliyet gösteren özel bir şirketin müdürü (memur olmayan), bir kamu alımında görevle bağlantılı aynı suça birlikte iştirak etmiştir. Kaymakam hakkında vali tarafından verilen soruşturma izni kesinleşmiştir. 4483 sayılı Kanun'un 10. maddesine göre özel şirket müdürünün yargılanacağı mahkeme konusunda doğru ifade hangisidir?",
+      "siklar": {
+        "A": "Kaymakam ile aynı mahkemede yargılanır.",
+        "B": "Memur olmadığı için ilçe asliye ceza mahkemesinde ayrı yargılanır.",
+        "C": "Şirket müdürü hakkında ayrıca İçişleri Bakanından izin alınır.",
+        "D": "Şirket müdürü idari yargıda, kaymakam ise adli yargıda yargılanır.",
+        "E": "İştirak nedeniyle kaymakamın dosyası da şirket müdürünün mahkemesine gönderilir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 10. maddesi açıkça 'Bu Kanun kapsamındaki suçların iştirak halinde işlenmesi durumunda memur olmayan, memur olanla; ast memur, üst memurla aynı mahkemede yargılanır.' hükmünü getirmiştir. Bu nedenle memur olmayan şirket müdürü de kaymakamla aynı mahkemede (il ağır ceza mahkemesinde) yargılanır. B şıkkı iştirakte yargılama birliği kuralını göz ardı ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.10",
+        "Memur Olmayanın İştiraki",
+        "Aynı Mahkemede Yargılama"
+      ]
+    },
+    {
+      "id": "mev-4483-t5-s10",
+      "kazanim": "Bakanlık merkez teşkilatındaki şube müdürü ile genel müdürün yetkili mercilerini ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Millî Eğitim Bakanlığı merkez teşkilatında görev yapan ve Cumhurbaşkanı kararıyla atanmayan bir daire başkanı hakkında görevi sebebiyle işlediği iddia edilen bir suçtan dolayı ihbar yapılmıştır. 4483 sayılı Kanun'un 3. maddesi hükümlerine göre bu görevli hakkında soruşturma izni vermeye yetkili merci aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ankara Valisi veya görevlendireceği vali yardımcısı",
+        "B": "Cumhurbaşkanlığı Genel Sekreteri",
+        "C": "Kuruluşun en üst idari amiri (Millî Eğitim Bakanı)",
+        "D": "Teftiş Kurulu Başkanı ve ilgili genel müdür",
+        "E": "Ankara Cumhuriyet Başsavcısı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'un 3. maddesinin (d) bendine göre bakanlıkların merkez ve bağlı veya ilgili kuruluşlarında görev yapan diğer memur ve kamu görevlileri hakkında 'o kuruluşun en üst idari amiri' (bakanlıklarda ilgili bakan) yetkilidir. En güçlü çeldirici olan A şıkkındaki Ankara Valisi, bakanlıkların merkez teşkilatında değil yalnızca Ankara il ve merkez ilçe taşra teşkilatındaki memurlar için yetkilidir.",
+      "ilgili_kavramlar": [
+        "4483 m.3/d",
+        "Bakanlık Merkez Teşkilatı",
+        "En Üst İdari Amir"
+      ]
+    }
+  ]
+}

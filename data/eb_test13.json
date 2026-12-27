@@ -1,0 +1,325 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-uygulamalar",
+  "modul_adi": "Eğitim ve Öğretim Uygulamaları",
+  "test_no": 13,
+  "test_adi": "Eğitim-Öğretim Uygulamaları — Seri 2 (Yöntem-Teknik, Rehberlik, Sınıf Yönetimi ve Ölçme)",
+  "sorular": [
+    {
+      "id": "eb-t13-s01",
+      "kazanim": "Nominal grup tekniğinin tanımını ve işlevini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Beyin fırtınası veya başka bir yolla üretilen çok sayıda görüşü eşit katılım sağlayarak önem sırasına göre sıralamayı ve hızlı karar birliğine varmayı amaçlayan problem çözme tekniği aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Açık oturum tartışma tekniği",
+        "B": "Karşılıklı münazara tekniği",
+        "C": "Sokratik sorgulama tekniği",
+        "D": "Nominal grup karar tekniği",
+        "E": "Klasik konferans sunum tekniği"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Nominal grup tekniği, grubun eşit katılımıyla üretilen görüşleri önceliklendirip sıralayarak hem düşünce oluşturmayı hem de hızlı fikir birliğini (konsensüsü) sağlar. En güçlü çeldirici olan münazara ise iki zıt görüşü jüri önünde savunma ve kazanma temeline dayanır; sıralama ve uzlaşma amacı taşımaz.",
+      "ilgili_kavramlar": [
+        "Nominal Grup Tekniği",
+        "Konsensüs",
+        "Problem Çözme"
+      ]
+    },
+    {
+      "id": "eb-t13-s02",
+      "kazanim": "Balık kılçığı tekniğinin temel amacını kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir sorunun ana nedenleri ile alt nedenlerini görsel bir şema üzerinde ortaya koyarak öğrencilerin düşüncelerini organize etmesini ve derin neden-sonuç ilişkisi kurmasını sağlayan öğretim tekniği aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Köşeleme tartışma tekniği",
+        "B": "Balık kılçığı analiz tekniği",
+        "C": "Görüş geliştirme tekniği",
+        "D": "Altı şapkalı düşünme tekniği",
+        "E": "İstasyon işbirliği tekniği"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Balık kılçığı tekniği, bir problemin ana ve alt nedenlerini sistematik biçimde sınıflandırarak öğrencilerin nesnel, organize ve neden-sonuç temelli düşünmelerini geliştirir. En güçlü çeldirici olan altı şapkalı düşünme tekniği ise tek bir olayın farklı bakış açıları ve duygusal/mantıksal rollerle irdelenmesine odaklanır.",
+      "ilgili_kavramlar": [
+        "Balık Kılçığı",
+        "Neden-Sonuç İlişkisi",
+        "Analitik Düşünme"
+      ]
+    },
+    {
+      "id": "eb-t13-s03",
+      "kazanim": "Düzey belirleme (özetleyici) değerlendirmenin özelliklerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Öğretim sürecinin sonunda hedeflere ulaşılma derecesini saptamak, not vermek veya geçti-kaldı kararı almak amacıyla uygulanan bitirme ve yeterlilik sınavlarının dayandığı değerlendirme türü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Süreç izleyici biçimlendirici değerlendirme",
+        "B": "Hazırbulunuşluk belirleyici tanıma değerlendirmesi",
+        "C": "Öğrenci merkezli öz değerlendirme yaklaşımı",
+        "D": "Bireysel gelişim odaklı akran değerlendirme",
+        "E": "Düzey belirleyici özetleyici değerlendirme"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Düzey belirleme (özetleyici/summative) değerlendirme öğretim sonunda gerçekleştirilir; not verme, başarı düzeyi saptama ve belgelendirme amacı taşır. En güçlü çeldirici olan biçimlendirici değerlendirme ise öğretim sürerken öğrenme eksiklerini belirleyip tamamlamak amacıyla yapılır ve not kaygısı gütmez.",
+      "ilgili_kavramlar": [
+        "Özetleyici Değerlendirme",
+        "Düzey Belirleme",
+        "Başarı Testleri"
+      ]
+    },
+    {
+      "id": "eb-t13-s04",
+      "kazanim": "Ölçme aracında aranan en önemli nitelik olan geçerliği tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir ölçme aracının ölçme amacına ne derece hizmet ettiğini ve ölçtüğü özelliği başka bir özellikle karıştırmadan ölçebilme düzeyini ifade eden en temel nitelik aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ölçme aracının geçerliği",
+        "B": "Ölçme aracının güvenirliği",
+        "C": "Ölçme aracının kullanışlılığı",
+        "D": "Puanlama sürecinin hızı",
+        "E": "Test maddelerinin zorluğu"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ölçme araçlarında aranan en önemli özellik geçerliktir; çünkü geçerlik aracın amaca uygun ölçme yapıp yapmadığını ve başka değişkenleri karıştırmadan hedef özelliği ölçtüğünü gösterir. En güçlü çeldirici olan güvenirlik ise ölçme sonuçlarının tesadüfi hatadan arınmış, tutarlı ve kararlı olmasını ifade eder.",
+      "ilgili_kavramlar": [
+        "Geçerlik",
+        "Güvenirlik",
+        "Kullanışlılık"
+      ]
+    },
+    {
+      "id": "eb-t13-s05",
+      "kazanim": "Görüş geliştirme tekniğinin özelliklerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Aktif öğrenme uygulamalarında kullanılan görüş geliştirme tekniğiyle ilgili olarak;\n\nI. Düşünceleri zıtlıkların iki ucunda ya da ara noktalarda yer alan öğrencilerin eğilimlerini gerekçelendirmesini sağlar.\nII. Bütün sınıfın etkin katılımını gerektirerek konuşma ve dinleme becerilerini geliştirir.\nIII. Öğrencilerin diğer görüşleri dinledikten sonra düşünce değiştirmelerine ve hoşgörüye kapalı olmalarını hedefler.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Görüş geliştirme, öğrencilerin kendi pozisyonlarını gerekçelendirmelerini ve tüm sınıfın aktif katılımıyla iletişim becerilerini geliştirmelerini sağlar; bu nedenle I ve II doğrudur. En güçlü çeldirici olan III. öncül yanlıştır çünkü bu teknik öğrencilerin değişmeye açık olmasını ve farklı fikirlere hoşgörü göstermesini destekler.",
+      "ilgili_kavramlar": [
+        "Görüş Geliştirme",
+        "Hoşgörü",
+        "Aktif Katılım"
+      ]
+    },
+    {
+      "id": "eb-t13-s06",
+      "kazanim": "İstasyon tekniğinin öğrenciye kazandırdığı özellikleri belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Öğrenci merkezli istasyon tekniğinin sınıf içi kazanımları arasında aşağıdakilerden hangileri yer alır?\n\nI. Başlanmış bir işe katkı getirme ve işi birlikte tamamlama becerisi kazandırması\nII. İşbirliği, yaratıcılık ve iletişim becerilerini geliştirmesi\nIII. Çekingen öğrencilerin sürece etkin biçimde katılmasını kolaylaştırması",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "İstasyon tekniğinde öğrenci grupları masalar arasında dönüşümlü çalışarak yarım kalan işe katkı sunar; bu süreç işbirliği, yaratıcılık, kurallara uyma ve iletişim becerilerini geliştirirken çekingen öğrencilerin de aktif katılımını sağlar. I ve II'yi seçmek, tekniğin çekingen öğrencileri kapsayan sosyal faydasını eksik bırakır.",
+      "ilgili_kavramlar": [
+        "İstasyon Tekniği",
+        "İşbirliği",
+        "Yaratıcılık"
+      ]
+    },
+    {
+      "id": "eb-t13-s07",
+      "kazanim": "Problem çözme yönteminin basamaklarını ve öğretmen rolünü çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Problem çözme yönteminin bilimsel süreç adımları ve etkili uygulanmasıyla ilgili olarak;\n\nI. Öğrencilerin problemi sınırlayarak tanımlaması ve nedenleri hakkında bilgi toplaması beklenir.\nII. Çözüme ilişkin hipotezler geliştirilerek deney ve karşılaştırmalar yoluyla test edilir.\nIII. Öğretmen tüm aşamalarda öğrencilere rehberlik sunmalı ve gerekli kaynakların temininde yardımcı olmalıdır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "Yalnız II"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Problem çözme yöntemi; problemi tanımlama, veri toplama, hipotez kurma, test etme ve sonuca ulaşma basamaklarını izlerken öğretmenin sürekli rehberlik ve kaynak desteği sunmasını gerektirir. Yalnızca I ve II'yi seçmek, etkili bir problem çözme etkinliğinde öğretmenin yönlendirici rehberlik rolünü göz ardı eder.",
+      "ilgili_kavramlar": [
+        "Problem Çözme",
+        "Hipotez Test Etme",
+        "Öğretmen Rehberliği"
+      ]
+    },
+    {
+      "id": "eb-t13-s08",
+      "kazanim": "Yordama, uygunluk ve yapı geçerliği kavramlarını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ölçme araçlarının geçerlik türleriyle ilgili olarak;\n\nI. Yordama geçerliğinde test puanlarının ilişkisi gelecekte elde edilecek ölçüt puanlarla incelenir.\nII. Uygunluk (zamandaş) geçerliğinde ölçüt puanlar test puanlarıyla aynı zamanda veya daha önce elde edilmiştir.\nIII. Yapı geçerliğine ilişkin en güçlü kanıt, testin bilenle bilmeyeni ayırt edebilmesidir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Yordama geçerliği gelecekteki ölçütlere, uygunluk geçerliği ise aynı zamanlı veya önceki ölçütlere dayanır; yapı geçerliğinde ise ölçülen özelliğe yüksek ve düşük düzeyde sahip grupları ayırabilme en güçlü kanıttır. I ve II'yi seçmek yapı geçerliğinin bilen-bilmeyen ayrımı ölçütünü eksik bırakır.",
+      "ilgili_kavramlar": [
+        "Yordama Geçerliği",
+        "Uygunluk Geçerliği",
+        "Yapı Geçerliği"
+      ]
+    },
+    {
+      "id": "eb-t13-s09",
+      "kazanim": "Çetele ölçeği, kontrol listesi ve dereceli ölçeğin işlevlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Performans ölçümünde kullanılan gözlem araçlarıyla ilgili olarak;\n\nI. Çetele ölçeği, davranışın gözlendiği her seferde işaretlenerek gösterilme sıklığını belirlemeye uygundur.\nII. Kontrol listesi, bir davranışın gösterilip gösterilmediğini saptamaya yöneliktir.\nIII. Dereceli ölçek, davranışın yalnızca varlığını yokluğunu gösterir; düzey belirtmez.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Çetele ölçeği davranışın sıklığını, kontrol listesi ise gösterilip gösterilmediğini ölçer; bu yüzden I ve II doğrudur. En güçlü çeldirici olan III. öncül yanlıştır çünkü davranışın sadece var-yok ayrımını yapan kontrol listesidir; dereceli ölçek ise 'geliştirilmeli, orta, iyi, çok iyi' biçiminde düzey bildirir.",
+      "ilgili_kavramlar": [
+        "Çetele Ölçeği",
+        "Kontrol Listesi",
+        "Dereceli Ölçek"
+      ]
+    },
+    {
+      "id": "eb-t13-s10",
+      "kazanim": "Gözlem ve puanlamada yapılan ölçme hatalarını sınıflandırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Performans değerlendirmede karşılaşılan puanlama hatalarıyla ilgili olarak;\n\nI. Yetenek puanlaması yaparken yeteneği ilgi ile karıştırıp aynı dereceye koyma mantık hatasıdır.\nII. Bireyin birkaç davranışını gözleyip gözlenmeyen kısımlarını tahminle puanlama gözlem yetersizliği hatasıdır.\nIII. Puanlayıcının cömertlik, cimrilik veya merkeze kayma eğilimi kişisel yanlılık olarak adlandırılır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ölçülen özellikleri birbirine karıştırma mantık hatası, eksik gözleme dayalı tahminsel puanlama gözlem yetersizliği, cömertlik-cimrilik-merkeze kayma ise kişisel yanlılıktır. Sadece I ve II'yi seçmek, öznel puanlayıcı eğilimlerinin kişisel yanlılık başlığında toplandığını dışarıda bırakır.",
+      "ilgili_kavramlar": [
+        "Mantık Hatası",
+        "Gözlem Yetersizliği",
+        "Kişisel Yanlılık"
+      ]
+    },
+    {
+      "id": "eb-t13-s11",
+      "kazanim": "Örnek olay yönteminin öğretim ilkeleriyle bağlantısını senaryoda teşhis etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir sosyal bilgiler öğretmeni, derste işlediği çevre kirliliği konusunu pekiştirmek için yerel bir gazetede yayımlanan gerçek bir su kirliliği haberini sınıfa getirmiş; öğrencilere 'Sizce sorun nedir?' ve 'Siz olsaydınız ne yapardınız?' sorularını yönelterek grup halinde çözüm önerileri üretmelerini istemiştir. Bu öğretmen aşağıdaki yöntemlerden hangisini kullanmıştır?",
+      "siklar": {
+        "A": "Klasik anlatım ve not alma yöntemi",
+        "B": "Laboratuvar deney uygulama yöntemi",
+        "C": "Bireysel ezber ve tekrar yöntemi",
+        "D": "Yaşam temelli örnek olay yöntemi",
+        "E": "Öğretmen merkezli soru-cevap yöntemi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Gerçek hayatta yaşanmış veya yaşanması muhtemel bir olay üzerinden öğrencilerin verileri analiz edip çözüm önerileri geliştirmesi örnek olay yöntemidir; yaşamca yakınlık ve transfer ilkelerini destekler. En güçlü çeldirici olan öğretmen merkezli soru-cevap ise gerçek bir vaka metni üzerinde grupça analiz ve karar üretme sürecini içermez.",
+      "ilgili_kavramlar": [
+        "Örnek Olay Yöntemi",
+        "Yaşamca Yakınlık",
+        "Transfer İlkesi"
+      ]
+    },
+    {
+      "id": "eb-t13-s12",
+      "kazanim": "Proje yönteminin öğrenci özdenetimi ve sınıf yönetimine katkısını değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen bilimleri öğretmeni, öğrencilerini küçük gruplara ayırarak farklı derslerle bağ kurabilecekleri bir geri dönüşüm düzeneği tasarlama, araştırma, uygulama, raporlaştırma ve sunum süreci başlatmıştır. Bu yöntemin sınıf yönetimi açısından öğretmenin işini kolaylaştırmasının temel nedeni aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İşbirliği ve zaman yönetimi becerisini geliştirmesi",
+        "B": "Ders boyunca öğrencileri sessizce oturtmayı sağlaması",
+        "C": "Tüm değerlendirme sürecini okul idaresine devretmesi",
+        "D": "Sınıf içi iletişim kanallarını en aza indirmesi",
+        "E": "Öğretim programındaki tüm deneyleri iptal ettirmesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Proje yöntemi öğrencilerde araştırmacılık ve yaratıcılığın yanı sıra birlikte iş görme ve zaman yönetimi gibi özdenetim becerilerini geliştirerek sınıf yönetimini kolaylaştırır. En güçlü çeldirici olan öğrencileri sessizce oturtma iddiası proje tabanlı öğrenmenin aktif, katılımcı ve ürün odaklı doğasıyla doğrudan çelişir.",
+      "ilgili_kavramlar": [
+        "Proje Yöntemi",
+        "Özdenetim",
+        "Sınıf Yönetimi"
+      ]
+    },
+    {
+      "id": "eb-t13-s13",
+      "kazanim": "Güvenirlik katsayısından geçerlik katsayısının üst sınırını hesaplama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul rehber öğretmeni ve ölçme ekibi, geliştirdikleri başarı testinin güvenirlik katsayısını 0,81 olarak hesaplamıştır. Buna göre, ölçme kuramındaki geçerlik-güvenirlik ilişkisi kuralı gereğince bu testin geçerlik katsayısı en fazla kaç olabilir?",
+      "siklar": {
+        "A": "0,40",
+        "B": "0,64",
+        "C": "0,81",
+        "D": "0,95",
+        "E": "0,90"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kural olarak bir testin geçerlik katsayısı güvenirlik katsayısının karekökünden yüksek olamaz; 0,81 sayısının karekökü 0,90 olduğu için üst sınır 0,90'dır. En güçlü çeldirici olan 0,81 değeri doğrudan güvenirlik katsayısını tekrarlar; karekök kuralı nedeniyle geçerlik bu değerin üstüne çıkabilir ancak 0,90 sınırını aşamaz.",
+      "ilgili_kavramlar": [
+        "Geçerlik Katsayısı",
+        "Güvenirlik Katsayısı",
+        "Karekök Kuralı"
+      ]
+    },
+    {
+      "id": "eb-t13-s14",
+      "kazanim": "Sözlü sunum performansında uygun ölçme aracını senaryoda seçme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Türkçe öğretmeni, öğrencilerinin sözlü sunum performansındaki göz teması kurma becerisini 'izleyicilerle hiç göz teması kurmadı', 'ara sıra kurdu' ve 'başarılı biçimde kurdu' şeklinde düzeylere ayırarak ayrıntılı performans tanımlarıyla değerlendirmek istemektedir. Öğretmenin bu amaçla kullanması gereken en uygun araç aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sadece evet-hayır yanıtlı kontrol listesi",
+        "B": "Sadece sıklık sayımı yapan çetele ölçeği",
+        "C": "Düzey tanımlı dereceli puanlama anahtarı",
+        "D": "Kısa yanıtlı çoktan seçmeli test formu",
+        "E": "Bireysel görüşme için açık uçlu anket"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Performansı oluşturan davranışların hangi nitelik düzeyinde gösterildiğini sözel performans tanımlarıyla derecelendirerek ölçmek için dereceli ölçek/dereceli puanlama anahtarı (rubrik) kullanılır. En güçlü çeldirici olan kontrol listesi ise yalnızca davranışın gösterilip gösterilmediğini (1/0) kayıt altına alır; nitelik düzeyleri arasındaki ayrımı yansıtmaz.",
+      "ilgili_kavramlar": [
+        "Dereceli Puanlama Anahtarı",
+        "Performans Düzeyi",
+        "Sözlü Sunum"
+      ]
+    },
+    {
+      "id": "eb-t13-s15",
+      "kazanim": "Öğrenci sorunlarını derin ve nesnel analiz etmede uygun tekniği seçme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir rehber öğretmen ve sınıf öğretmeni, okuldaki devamsızlık sorununu öğrencilerle birlikte ele alırken sorunu tahtanın sağındaki bir kutucuğa yazmış ve ana başlıklar altında alt nedenleri dallandırarak öğrencilerin derin, nesnel ve neden-sonuç ilişkisi kuran düşünceler üretmesini sağlamıştır. Bu uygulamada yararlanılan teknik aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sözlü münazara yarışması tekniği",
+        "B": "Balık kılçığı analiz diyagramı",
+        "C": "Yaratıcı drama canlandırma tekniği",
+        "D": "İkili tartışma zıt panel tekniği",
+        "E": "Bireysel kart hazırlama istasyonu"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Sorun ifadesini bir kutucuğa yazıp ana nedenleri ve alt nedenleri dallandırarak neden-sonuç ilişkisi kurma süreci doğrudan balık kılçığı tekniğidir. En güçlü çeldirici olan zıt panel tekniği ise sınıfı soru soran ve cevaplayan iki gruba ayırıp bilgi pekiştirme amacıyla kullanılır; neden-sonuç diyagramı içermez.",
+      "ilgili_kavramlar": [
+        "Balık Kılçığı",
+        "Kök Neden Analizi",
+        "Devamsızlıkla Mücadele"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-2",
+  "modul_adi": "Erdem-Değer-Eylem Çerçevesi",
+  "test_no": 10,
+  "test_adi": "Okul Yöneticisi ve Öğretmen Gözüyle Erdem-Değer-Eylem Kapsamlı EKYS Denemesi",
+  "sorular": [
+    {
+      "id": "m2-t10-s01",
+      "kazanim": "Erdem-Değer-Eylem Çerçevesi'nin sağlıklı kişilik yapısıyla kurduğu üçlü ilişkiyi bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'in Erdem-Değer-Eylem Çerçevesi giriş bölümüne göre 'sağlıklı bir kişilik yapısı' aşağıdaki hangi üç boyutla doğrudan ilişkilendirilmektedir?",
+      "siklar": {
+        "A": "Kişisel anlamda tekâmül — Sosyal açıdan topluma uyum — Fiziksel çevresiyle etkileşim",
+        "B": "Akademik başarı — Mesleki uzmanlaşma — Ekonomik bağımsızlık ve girişimcilik",
+        "C": "Bilişsel beceriler — Psikomotor gelişim — Dijital okuryazarlık ve teknoloji kullanımı",
+        "D": "Sade tasarım — Tutarlı sınıflandırma — Kullanılabilir uygulama ve ölçme süreçleri",
+        "E": "Kültürel miras — Millî bilinç — Uluslararası rekabet ve küresel etkileşim"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de sağlıklı bir kişilik yapısının; insanın kişisel anlamda tekâmülü, sosyal açıdan yaşadığı topluma uyumu ve fiziksel çevresiyle etkileşimi ile doğrudan ilişkili olduğu belirtilir; çerçevedeki üç değer alanı (İnsan, Aile ve Sosyal Çevre, Fiziksel Çevre) da bu üçlü yapı üzerine kurulmuştur. Sade, tutarlı ve kullanılabilir ifadeleri ise kişilik boyutları değil çerçevenin tasarım ilkeleridir.",
+      "ilgili_kavramlar": ["Sağlıklı Kişilik Yapısı", "Kişisel Tekâmül", "Topluma Uyum", "Fiziksel Çevreyle Etkileşim"]
+    },
+    {
+      "id": "m2-t10-s02",
+      "kazanim": "Değerlerin alanlara yerleştirilmesinde kullanılan temel ölçütü bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Erdem-Değer-Eylem Çerçevesi'nde bir değerin insan, aile ve sosyal çevre ya da fiziksel çevre alanlarından hangisinde yer alacağına karar verilirken esas alınan ölçüt aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Değerin hangi öğretim kademesinde daha erken kazandırıldığı",
+        "B": "Değerin hangi alana daha çok katkı sağladığı",
+        "C": "Değerin uluslararası standartlarda en sık sınıflandırıldığı kategori",
+        "D": "Değerin yazılı sınavlarda ölçülebilirlik düzeyi ve puan ağırlığı",
+        "E": "Değerin yalnızca sözel ya da sayısal ders içeriklerine uygunluk derecesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de 'Değerlerin ilgili olduğu alana karar verilirken daha çok katkı sağladığı alan dikkate alınmıştır.' ifadesiyle sınıflandırma ölçütü açıkça ortaya konmuştur. Değerlerin birden fazla alanla etkileşimi olsa da (örneğin Tasarruf'un çevreyle veya Merhamet'in toplumla ilişkisi) temel yerleştirme ölçütü daha çok katkı sağladığı alandır.",
+      "ilgili_kavramlar": ["Değer Alanı Ölçütü", "Daha Çok Katkı Sağladığı Alan", "Değer Alanları"]
+    },
+    {
+      "id": "m2-t10-s03",
+      "kazanim": "Ek-12'deki farklı değerlerin temel tanımlama kapsamlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ek-12'de 'Kendini bilmeyi; gösterişten ve kibirden uzak, sade, sabırlı, saygılı, duyarlı ve yapıcı olmayı kapsar.' şeklinde tanımlanan değer aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "D12. Sabır",
+        "B": "D14. Saygı",
+        "C": "D10. Mütevazılık",
+        "D": "D6. Dürüstlük",
+        "E": "D5. Duyarlılık ve Anlayış"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ek-12'de D10. Mütevazılık değeri tam olarak 'Kendini bilmeyi; gösterişten ve kibirden uzak, sade, sabırlı, saygılı, duyarlı ve yapıcı olmayı kapsar.' biçiminde tanımlanmıştır. Tanımda sabırlı, saygılı ve duyarlı sözcükleri geçtiği için Sabır, Saygı ve Duyarlılık güçlü çeldiricilerdir; ancak 'kendini bilme, gösterişten ve kibirden uzak sade olma' vurgusu doğrudan Mütevazılık değerini belirler.",
+      "ilgili_kavramlar": ["D10 Mütevazılık", "Kendini Bilme", "Gösterişten Uzak Olma", "Ek-12 Tanımları"]
+    },
+    {
+      "id": "m2-t10-s04",
+      "kazanim": "Çatı değerler ile alan değerlerinin yapısal farkını öncüllü olarak analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Erdem-Değer-Eylem Çerçevesi'nin yapısal özelliklerine ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Çatı değerler olan saygı, sorumluluk ve adalet, diğer bütün değerlerle yoğun kesişim noktalarına sahiptir.\nII. Değerler, erdemlerin alt boyutları olarak ele alınır ve eylemler aracılığıyla gözlemlenebilir hâle gelir.\nIII. Çerçevenin nihai hedefleri arasında 'Huzurlu Aile ve Toplum' ile 'Yaşanabilir Çevrede Huzurlu İnsan' yer alır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de çatı değerlerin (saygı, sorumluluk, adalet) diğer bütün değerlerle yoğun kesişim noktalarına sahip olduğu; öğretim programlarının erdemlerin alt boyutları olan değerleri ve eylemlerini programlar arası bileşen olarak ele aldığı ve nihai hedefin 'Huzurlu Aile ve Toplum' ile 'Yaşanabilir Çevrede Huzurlu İnsan' olduğu açıkça belirtilmiştir.",
+      "ilgili_kavramlar": ["Çatı Değerler", "Erdemlerin Alt Boyutları", "Huzurlu Aile ve Toplum", "Yaşanabilir Çevrede Huzurlu İnsan"]
+    },
+    {
+      "id": "m2-t10-s05",
+      "kazanim": "Ek-12'deki dikkat çekici özel göstergeleri doğru değerle eşleştirme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ek-12 Erdem-Değer-Eylem Tabloları'na göre aşağıdaki özel eylem göstergelerinden hangisinin karşısında verilen ana değer **yanlıştır**?",
+      "siklar": {
+        "A": "Aile bağlarını güçlendirmek için mizahı bir araç olarak kullanır — D2. Aile Bütünlüğü",
+        "B": "Suç teşkil edecek bir durumu gizli tutmamasını gizliliğin bir ihlali değil gereği olarak değerlendirir — D8. Mahremiyet",
+        "C": "Affetmenin öz şefkatin bir gereği olduğunu kabul eder — D9. Merhamet",
+        "D": "Sabrın yanlışa boyun eğmek değil onunla mücadele etmek anlamına geldiğini bilir — D12. Sabır",
+        "E": "Hakkı olmayanı verilse dahi almaz ve adalet ile eşitlik kavramlarını ayırt eder — D6. Dürüstlük"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ek-12'de 'Hakkı olmayanı verilse dahi almaz' (D1.2.2) ve 'Adalet ve eşitlik kavramlarını ayırt eder' (D1.3.4) göstergeleri D6. Dürüstlük değil, D1. Adalet çatı değeri altında yer alır. Aile bağlarında mizah (D2.3.6), suç durumunda gizlilik sınırı (D8.3.3), affetme ve öz şefkat (D9.2.7) ve sabrın yanlışla mücadele oluşu (D12.3.4) ise ilgili değerlerle doğru eşleştirilmiştir.",
+      "ilgili_kavramlar": ["D1 Adalet", "D6 Dürüstlük", "D8.3.3", "D9.2.7", "D12.3.4"]
+    },
+    {
+      "id": "m2-t10-s06",
+      "kazanim": "Aynı temaya dokunan farklı değerlerin Ek-12'deki ayrım noktalarını analiz etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Bir öğretmen, 'toplumsal sorunlara ve dezavantajlı gruplara duyarlılık' konusunu işlerken Ek-12'deki göstergeleri incelemiştir. Öğretmenin yaptığı aşağıdaki değer — gösterge eşleştirmelerinden hangisi Ek-12'ye göre doğrudur?",
+      "siklar": {
+        "A": "Özel gereksinimli fertlerin duygularına önem verir — D18. Temizlik",
+        "B": "Hastaların, yaşlıların ve özel gereksinimli kişilerin ihtiyaçlarına öncelik verir — D20. Yardımseverlik",
+        "C": "Yaşlıların ve özel gereksinimli kişilerin toplumsal hayata etkin katılımını destekler — D10. Mütevazılık",
+        "D": "Bireysel farklılıkların haklardan yararlanmaya engel olmaması gerektiğini bilir — D15. Sevgi ve Barış",
+        "E": "İnsanları fiziksel özellik veya sosyoekonomik düzeyine göre ayırmadan davranışlarına göre değerlendirir — D12. Sabır"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ek-12'de hastaların, yaşlıların ve özel gereksinimli kişilerin ihtiyaçlarına öncelik vermek (D20.2.5) doğrudan D20. Yardımseverlik değerine aittir. Özel gereksinimli fertlerin duygularına önem vermek D9.2.5 (Merhamet), toplumsal hayata etkin katılımı desteklemek D5.1.4 (Duyarlılık), bireysel farklılıkların haklara engel olmaması ve ayrımcılık yapmamak ise D1.2.6 ve D1.1.7 (Adalet) göstergeleridir.",
+      "ilgili_kavramlar": ["D20 Yardımseverlik", "D9 Merhamet", "D5 Duyarlılık", "D1 Adalet"]
+    },
+    {
+      "id": "m2-t10-s07",
+      "kazanim": "Erdem-Değer-Eylem Çerçevesi'nin program içi işleniş ilkelerini öncüllü olarak çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Bir okul yöneticisi, öğretmenlerin yıllık planlarında Erdem-Değer-Eylem Çerçevesi'ni doğru yansıtıp yansıtmadığını değerlendirirken aşağıdaki ölçütlerden hangilerini esas almalıdır?\n\nI. Değerlerin ünite, tema ve öğrenme alanıyla tutarlı biçimde öğrenme-öğretme yaşantılarına kaynaşık yerleştirilmesi\nII. Değerlerin dikey düzlemde öğrencilerin gelişim özelliklerini gözeten birikimli bir yaklaşımla desteklenmesi\nIII. Değerlerin yalnızca yıl sonu belirli gün ve haftalar kutlamalarına ayrılıp ders akışından yalıtılması",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de değerlerin ünite/tema/öğrenme alanı ile tutarlı biçimde öğrenme-öğretme yaşantılarında programa kaynaşık işlendiği ve dikey düzlemde öğrencilerin gelişim özellikleri gözetilerek birikimli biçimde desteklendiği vurgulanır. Değerleri ders akışından yalıtıp yalnızca belirli gün ve haftalara sıkıştıran III. öncül ise kaynaşık ve sarmal yapıya aykırıdır.",
+      "ilgili_kavramlar": ["Yıllık Planlama", "Kaynaşık İşleniş", "Birikimli Yapı", "Öğrenme Yaşantıları"]
+    },
+    {
+      "id": "m2-t10-s08",
+      "kazanim": "Aile içi mahremiyet ile suç bildirimi dengesini okul yöneticisi vaka senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulda sınıf öğretmeni, öğrencisinin aile içinde ciddi bir ihmal ve istismar (suç teşkil eden bir durum) yaşadığını fark etmiştir. Ancak öğrenci, 'Ailemizin sırrını kimseye söylememem gerekir.' diyerek durumu okul idaresine bildirmekten çekinmiştir. Okul müdürü ve rehber öğretmen, yasal bildirim sürecini başlatırken öğrencinin kaygısını gidermek için mahremiyetin doğru sınırını açıklamıştır. Bu müdahalenin Ek-12'deki doğrudan dayanağı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "D2. Aile Bütünlüğü gereği aile içindeki her türlü sorunun yalnızca aile içinde çözülmesi zorunluluğu",
+        "B": "D8.3.3 göstergesinde suç teşkil eden durumu gizli tutmamanın gizliliğin ihlali değil gereği sayılması",
+        "C": "D12. Sabır değeri kapsamında öğrencinin yaşadığı olumsuz durumlara sessizce katlanmasının beklenmesi",
+        "D": "D4. Dostluk değeri gereğince özel durumların yalnızca akran grubu içinde paylaşılıp yetişkinlere aktarılmaması",
+        "E": "D14. Saygı değeri çerçevesinde aile büyüklerinin karar ve davranışlarının hiçbir koşulda hukuki açıdan sorgulanamaması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ek-12'de D8.3.3 göstergesi açıkça 'Aile içi ilişkilerde gizliliğe önem verir, suç teşkil edecek bir durumu gizli tutmamasını gizliliğin bir ihlali değil gereği olarak değerlendirir.' hükmünü taşır. Aynı şekilde D12.3.4 de sabrın yanlışa boyun eğmek değil onunla mücadele etmek olduğunu belirttiğinden sessizce katlanmayı savunan çeldirici kesinlikle yanlıştır.",
+      "ilgili_kavramlar": ["D8.3.3 Suç Bildirimi ve Gizlilik", "D8 Mahremiyet", "Çocuk Koruma", "Okul Yönetimi"]
+    },
+    {
+      "id": "m2-t10-s09",
+      "kazanim": "Okul yöneticisinin adalet-merhamet dengesi ve eşitlik-adalet ayrımını disiplin vaka senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda iki farklı öğrenci benzer bir kural ihlali yapmıştır; ancak öğrencilerden birinin yakın zamanda ailesinde ağır bir kayıp yaşadığı ve özel desteğe ihtiyaç duyduğu belirlenmiştir. Okul müdürü, her iki öğrenciye mekanik biçimde aynı yaptırımı uygulamak yerine hukuki ve ahlaki ilkeleri gözeterek adalet ile eşitlik arasındaki farkı dikkate almış, kuralın gereğini yerine getirirken merhamet ve rehberlik dengesini koruyarak ölçülü bir çözüm üretmiştir. Müdürün bu yaklaşımı Ek-12'deki hangi değer ve alt boyutuyla doğrudan örtüşmektedir?",
+      "siklar": {
+        "A": "D1. Adalet — Ölçülü ve dengeli olmak",
+        "B": "D1. Adalet — Liyakate önem vermek ve yeterlik ölçütü uygulamak",
+        "C": "D15. Sevgi — Sadakatli olmak ve güvenilirlik sergilemek",
+        "D": "D10. Mütevazılık — Gösteriş ve övünmekten kaçınmak",
+        "E": "D11. Özgürlük — Cesaretli ve girişimci olmak"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ek-12'de D1.3 'Ölçülü ve dengeli olmak' alt boyutu; adalet ve merhamet arasındaki dengeyi sağlama (D1.3.1), insan davranışlarını hukuki ve ahlaki açıdan değerlendirme (D1.3.3) ve adalet ile eşitlik kavramlarını ayırt etme (D1.3.4) göstergelerini bir arada içerir. Liyakate önem vermek (D1.4) ise görev paylaşımında yeterliği esas almaya yönelik olduğu için bu senaryonun temel odağını oluşturmaz.",
+      "ilgili_kavramlar": ["D1.3 Ölçülü ve Dengeli Olmak", "Adalet ve Merhamet Dengesi", "Adalet ve Eşitlik Ayrımı", "Okul Yönetimi"]
+    },
+    {
+      "id": "m2-t10-s10",
+      "kazanim": "Bütüncül okul kültürü tasarımında üç değer alanı ve üç çatı değeri entegre eden yönetim stratejisini analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yeni atanan bir okul müdürü, 'TYMM Değer Temelli Okul İklimi' eylem planında tüm paydaşlara yönelik şu dört ana ekseni belirlemiştir:\n1. Tüm yönetişim süreçlerinde liyakat, nezaket ve görev bilincini esas almak\n2. Öğrencilerin planlı çalışma, öz denetim, israftan kaçınma ve sağlıklı beslenme alışkanlıklarını güçlendirmek\n3. Aile içi istişareyi, misafirperverliği, kültürel miras bilincini ve gösterişsiz yardımlaşmayı desteklemek\n4. Okul çevresini sanatsal ürünlerle zenginleştirmek, sıfır atık uygulamak ve afet bilinciyle canlılara şefkat kazandırmak\n\nMüdürün belirlediği bu dört eksen, Erdem-Değer-Eylem Çerçevesi'ndeki hangi sırayı birebir karşılamaktadır?",
+      "siklar": {
+        "A": "İnsan — Çatı Değerler — Fiziksel Çevre — Aile ve Sosyal Çevre",
+        "B": "Çatı Değerler — Aile ve Sosyal Çevre — İnsan — Fiziksel Çevre",
+        "C": "Aile ve Sosyal Çevre — İnsan — Çatı Değerler — Fiziksel Çevre",
+        "D": "Çatı Değerler — İnsan — Aile ve Sosyal Çevre — Fiziksel Çevre",
+        "E": "Fiziksel Çevre — İnsan — Aile ve Sosyal Çevre — Çatı Değerler"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Eylem planının 1. ekseni liyakat (Adalet), nezaket (Saygı) ve görev bilinciyle (Sorumluluk) Çatı Değerler'i; 2. ekseni planlı çalışma (Çalışkanlık), israftan kaçınma (Tasarruf) ve sağlıklı beslenmeyle (Sağlıklı Yaşam) İnsan (Huzurlu İnsan) alanını; 3. ekseni aile içi istişare (Aile Bütünlüğü), misafirperverlik (Sevgi), kültürel miras (Vatanseverlik) ve gösterişsiz yardımlaşmayla (Yardımseverlik) Aile ve Sosyal Çevre alanını; 4. ekseni ise estetik, temizlik, duyarlılık (afet bilinci) ve merhametle Fiziksel Çevre alanını birebir karşılamaktadır.",
+      "ilgili_kavramlar": ["Çatı Değerler", "İnsan Alanı", "Aile ve Sosyal Çevre", "Fiziksel Çevre", "Okul İklimi"]
+    }
+  ]
+}

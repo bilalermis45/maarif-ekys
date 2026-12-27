@@ -1,0 +1,325 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-yonetim-denetim",
+  "modul_adi": "Eğitim Yönetimi ve Denetimi",
+  "test_no": 24,
+  "test_adi": "Eğitim Yönetimi — Seri 6 (Çağdaş Denetim, Örgütsel Öğrenme ve Yenilik Yönetimi)",
+  "sorular": [
+    {
+      "id": "eb-t24-s01",
+      "kazanim": "Denetim sürecinin temel öğelerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Eğitim denetiminde var olan durumu fotoğrafını çekiyormuş gibi objektif biçimde ortaya koyma işlemi aşağıdaki denetim öğelerinden hangisiyle tanımlanır?",
+      "siklar": {
+        "A": "Düzeltme ve geliştirme aşaması",
+        "B": "Karar seçeneklerini ağırlıklandırma",
+        "C": "Durum saptama çalışması",
+        "D": "Sürekli izleme ve raporlama",
+        "E": "Kapsamlı performans ölçümü"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Durum saptama, denetim sürecinde var olan durumu fotoğrafını çekiyormuş gibi olduğu biçimde ortaya koyma aşamasıdır. En güçlü çeldirici olan düzeltme ve geliştirme ise değerlendirme sonrasında eksikliklerin giderilmesi ve sapmaların düzeltilmesi etkinliklerini kapsar.",
+      "ilgili_kavramlar": [
+        "Denetim Süreci",
+        "Durum Saptama",
+        "Değerlendirme"
+      ]
+    },
+    {
+      "id": "eb-t24-s02",
+      "kazanim": "Sanatsal denetim modelinin ayırt edici özelliğini tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Öğretmenin tek bir yöntemle değil birçok farklı yol ve yöntemle çalışabileceğini benimseyen, eksiklikleri eleştirmek yerine bireysel farklılıkları ve güçlü yönleri geliştirmeyi amaçlayan çağdaş denetim modeli aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sanatsal denetim yaklaşımı",
+        "B": "Geleneksel kontrol denetimi",
+        "C": "Bürokratik teftiş uygulaması",
+        "D": "Kuralcı ve evrak odaklı denetim",
+        "E": "Hiyerarşik raporlama denetimi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Sanatsal denetim, rehberlik odaklı olup öğretmenin yaratıcı ve bireysel farklılıklarını görerek güçlü yönlerini geliştirmeye ve danışmanlık sunmaya dayanır. En güçlü çeldirici olan bürokratik teftiş ise tek bir doğru yöntem bulunduğunu varsayar ve evrak ile hata odaklı hareket eder.",
+      "ilgili_kavramlar": [
+        "Sanatsal Denetim",
+        "Çağdaş Denetim",
+        "Rehberlik"
+      ]
+    },
+    {
+      "id": "eb-t24-s03",
+      "kazanim": "Farklılaştırılmış denetim modelini tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Denetim ve değerlendirme hizmetlerinin türleri konusunda öğretmenlere farklı seçenekler sunan, özellikle aday veya ciddi sorunları bulunan öğretmenlere yoğun gelişim fırsatları sağlayan çağdaş denetim modeli aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Standartlaştırılmış kontrol denetimi",
+        "B": "Tek tip bürokratik değerlendirme",
+        "C": "Merkeziyetçi ve kuralcı teftiş",
+        "D": "Yalnızca belge inceleme süreci",
+        "E": "Farklılaştırılmış denetim modeli"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Farklılaştırılmış denetim, öğretmenlerin mesleki ihtiyaçlarına göre denetim hizmetlerinde seçenekler sunar ve aday ya da destek ihtiyacı yüksek öğretmenlere yoğun gelişim desteği sağlar. En güçlü çeldirici olan standartlaştırılmış kontrol denetimi ise tüm öğretmenlere tek tip ölçüt ve yöntem uygular.",
+      "ilgili_kavramlar": [
+        "Farklılaştırılmış Denetim",
+        "Profesyonellik",
+        "Mesleki Gelişim"
+      ]
+    },
+    {
+      "id": "eb-t24-s04",
+      "kazanim": "Denetimde durumsallık (görelilik) ilkesini kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Farklı koşullarda çalışan bireylerden aynı sonuçları beklemenin yanıltıcı olacağını savunan ve mutlaklık karşıtı olan denetim ilkesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Nesnellik ve bilimsel ölçüt",
+        "B": "Durumsallık (görelilik) ilkesi",
+        "C": "Süreklilik ve zamanında müdahale",
+        "D": "Açıklık ve şeffaf değerlendirme",
+        "E": "Amaçlılık ve hedef belirleme"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Durumsallık (görelilik) ilkesi, durumsal farklılıkların performansı etkilediğini kabul ederek aynı bireyin farklı koşullarda farklı sonuçlar üretebileceğini dikkate alır. En güçlü çeldirici olan nesnellik ilkesi ise değerlendirmede tarafsız kalmayı ve duygusal davranmamayı vurgular.",
+      "ilgili_kavramlar": [
+        "Durumsallık İlkesi",
+        "Denetim İlkeleri",
+        "Görelilik"
+      ]
+    },
+    {
+      "id": "eb-t24-s05",
+      "kazanim": "Öğretimsel ve klinik denetimin aşamalarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Öğretimsel denetimin aşamaları ve uygulama esaslarıyla ilgili;\n\nI. Süreç tanışma ve gözlem öncesi görüşme ile başlar.\nII. Veriler, öğrenme-öğretme ortamında sınıf gözlemi yoluyla birinci elden toplanır.\nIII. Gözlem sonrası görüşme öncesinde herhangi bir hazırlık yapılmadan doğrudan yargı bildirilir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Öğretimsel denetim; tanışma, gözlem öncesi görüşme, sınıf gözlemi, gözlem sonrası görüşmeye hazırlık ve gözlem sonrası görüşme aşamalarından oluşur ve veriler birinci elden toplanır. Üçüncü öncül yanlıştır; çünkü görüşme öncesinde hazırlık yapılması ve yargılayıcı değil betimleyici, objektif geri bildirim verilmesi esastır.",
+      "ilgili_kavramlar": [
+        "Öğretimsel Denetim",
+        "Klinik Denetim",
+        "Sınıf Gözlemi"
+      ]
+    },
+    {
+      "id": "eb-t24-s06",
+      "kazanim": "Geleneksel ve çağdaş denetim anlayışlarını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Çağdaş eğitim denetimi modellerinin ortak özellikleri arasında;\n\nI. Didaktik değil diyaloğa dayanan bir iletişim kurulması,\nII. Yargılayıcı değil betimleyici ve destekleyici bir tutum sergilenmesi,\nIII. Öğretmenin kendini değerlendirmesi ve yönlendirmesinin engellenmesi\n\nunsurlarından hangileri yer alır?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Çağdaş denetim anlayışı; eşitlik ve ortaklık temelli, katılımcı, diyaloğa dayanan, betimleyici ve destekleyici bir rehberlik süreci olarak tanımlanır. Üçüncü öncül yanlıştır; çünkü çağdaş denetim öğretmenin kendini değerlendirmesini ve yönlendirmesini engellemez, aksine destekler.",
+      "ilgili_kavramlar": [
+        "Çağdaş Denetim",
+        "Geleneksel Denetim",
+        "Yansıtıcı Uygulama"
+      ]
+    },
+    {
+      "id": "eb-t24-s07",
+      "kazanim": "Gelişimsel denetimin temel varsayımlarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Gelişimsel denetim yaklaşımıyla ilgili;\n\nI. Öğretmenlerin bilişsel, kavramsal ve ahlaki gelişim düzeyleri birbirinden farklıdır.\nII. Bireylerin gelişim aşamalarını geçiş hızları aynı olduğundan tüm öğretmenlere tek biçimli denetim uygulanır.\nIII. Denetçinin, öğretmenin gelişim düzeyini analiz ederek bu düzeye uygun denetim davranışı sergilemesi gerekir.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Gelişimsel denetim, öğretmenlerin farklı zihinsel ve gelişimsel düzeylere sahip olduğunu kabul eder ve denetçiden bu düzeye uygun bir yaklaşım sergilemesini bekler. İkinci öncül yanlıştır; çünkü gelişim aşamalarını geçiş hızları bireyden bireye farklılık gösterir ve bu nedenle farklı biçimde denetlenmeleri gerekir.",
+      "ilgili_kavramlar": [
+        "Gelişimsel Denetim",
+        "Gelişim Düzeyi",
+        "Bireysel Farklılık"
+      ]
+    },
+    {
+      "id": "eb-t24-s08",
+      "kazanim": "Okul geliştirme sürecinin aşamalarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Uzun vadeli bir süreç olan okul geliştirme çalışmalarıyla ilgili;\n\nI. Hazırlık, tanılama, stratejik planlama, geliştirme ve değerlendirme aşamalarından oluşur.\nII. Stratejik planlama aşamasının temel önceliği öğrenme-öğretme sürecidir.\nIII. Tanılama aşamasında yalnızca okul yöneticisinin kişisel gözlemleri yeterlidir; başka verilere ihtiyaç duyulmaz.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Okul geliştirme; hazırlık, tanılama, stratejik planlama, geliştirme ve değerlendirme aşamalarını izleyen uzun vadeli bir süreçtir ve stratejik planlamanın merkezinde öğrenme-öğretme süreci yer alır. Üçüncü öncül yanlıştır; çünkü sadece okul içi görüşlere dayalı tanılama yeterli olmayabilir, sistematik verilerden yararlanılması gerekir.",
+      "ilgili_kavramlar": [
+        "Okul Geliştirme",
+        "Stratejik Planlama",
+        "Tanılama"
+      ]
+    },
+    {
+      "id": "eb-t24-s09",
+      "kazanim": "Okul geliştirmede liderin rolünü analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul geliştirme ve örgütsel öğrenme sürecinde eğitim liderinin sergilemesi beklenen davranışlar arasında;\n\nI. Çalışanların katılımıyla ortak bir vizyon belirlemek,\nII. Bilgi ve deneyimden kaynaklanan liderliği yetkiye dayalı liderliğe tercih etmek,\nIII. Gelişim sürecinde ortaya çıkan belirsizlik ve riskler karşısında tüm yenilikçi girişimleri durdurmak\n\nuygulamalarından hangileri yer alır?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Etkili okul lideri, ortak vizyonu çalışanların katılımıyla oluşturur ve yasal yetki yerine bilgi ile deneyime dayalı liderliği öne çıkarır. Üçüncü öncül yanlıştır; çünkü sürekli gelişim odaklı lider belirsizlikleri ve riskleri iyi yöneterek yenilikçi girişimleri ve değişim politikalarını destekler.",
+      "ilgili_kavramlar": [
+        "Okul Liderliği",
+        "Ortak Vizyon",
+        "Yenilik Yönetimi"
+      ]
+    },
+    {
+      "id": "eb-t24-s10",
+      "kazanim": "Denetimde bütünlük ilkesinin işlevini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitim denetiminde bütünlük ilkesinin uygulanmasıyla ilgili;\n\nI. Düşünce ve eylemlerde sistem görüşünün gözetilmesini gerektirir.\nII. Öğrenci başarısızlığının yalnızca öğretmene bağlanması gibi tek yönlü yanılgıları önler.\nIII. Sadece okul içi değişkenleri inceler; çevresel etkenleri değerlendirme dışı bırakır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Bütünlük ilkesi, olguları etkileyen tüm değişkenlerin ve ilişkilerin sistem görüşü içinde birlikte değerlendirilmesini sağlar ve tek yönlü suçlama yanılgılarını önler. Üçüncü öncül yanlıştır; çünkü bütünlük ilkesi karar öncesinde sistem öğeleriyle birlikte sistem çevresinin de değerlendirmeye alınmasını zorunlu kılar.",
+      "ilgili_kavramlar": [
+        "Bütünlük İlkesi",
+        "Sistem Görüşü",
+        "Denetim"
+      ]
+    },
+    {
+      "id": "eb-t24-s11",
+      "kazanim": "Öğretimsel denetimde karşılaşılan bir okul senaryosunu çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, fen bilimleri öğretmeninin laboratuvar derslerinde yaşadığı sınıf yönetimi sorununu çözmek için öncelikle öğretmenle tanışıp beklentileri konuşmuş, ardından dersine konuk olarak birinci elden gözlem notları almış ve görüşme öncesinde bu verileri düzenleyerek öğretmene objektif geri bildirim sunmuştur. Okul müdürünün bu uygulaması aşağıdaki yaklaşımlardan hangisini örneklendirir?",
+      "siklar": {
+        "A": "Geleneksel evrak kontrolü denetimi",
+        "B": "Bürokratik mevzuat teftişi süreci",
+        "C": "Hiyerarşik yaptırım ve ceza denetimi",
+        "D": "Yalnızca üst yönetim raporlama yöntemi",
+        "E": "Klinik ve öğretimsel denetim modeli"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Okul müdürünün yüz yüze iletişim kurması, verileri sınıf gözlemiyle birinci elden toplaması ve görüşme öncesi hazırlık yaparak objektif geri bildirim sunması klinik ve öğretimsel denetimin temel aşamalarını yansıtır. En güçlü çeldirici olan bürokratik mevzuat teftişi ise öğretimi geliştirmeye değil, yalnızca kurala ve evraka uygunluğu kontrol etmeye odaklanır.",
+      "ilgili_kavramlar": [
+        "Klinik Denetim",
+        "Öğretimsel Denetim",
+        "Geri Bildirim"
+      ]
+    },
+    {
+      "id": "eb-t24-s12",
+      "kazanim": "Okul müdürünün sürekli gelişim ve veri temelli karar alma rolünü uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü, dönem sonunda uyguladığı okul geliştirme çalışmasında eylem araştırmaları, zümre toplantıları ve 360 derece değerlendirme sonuçlarını birlikte inceleyerek yeni dönem hedeflerini güncellemiştir. Bu müdürün gerçekleştirdiği uygulama okul geliştirme sürecinin hangi aşamasında yer alır?",
+      "siklar": {
+        "A": "İlk hazırlık ve ekip kurma aşaması",
+        "B": "Mevzuat tarama ve onay alma aşaması",
+        "C": "Fiziksel kaynak tedarik etme aşaması",
+        "D": "Değerlendirme ve dönüt alma aşaması",
+        "E": "Yalnızca bireysel performans puanlama"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Okul geliştirme sürecinin değerlendirme aşamasında eylem araştırmaları, toplantılar ve 360 derece değerlendirme gibi yöntemlerle elde edilen çıktılar analiz edilerek iyileştirme yapılır. En güçlü çeldirici olan ilk hazırlık aşaması ise geliştirme faaliyetleri henüz başlamadan önce gerçekleştirilir.",
+      "ilgili_kavramlar": [
+        "Değerlendirme Aşaması",
+        "Eylem Araştırması",
+        "360 Derece Değerlendirme"
+      ]
+    },
+    {
+      "id": "eb-t24-s13",
+      "kazanim": "Gevşek yapılı örgüt olan okulda eşgüdüm ve değişim yönetimi",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Farklı branş ve değer anlayışlarına sahip öğretmenlerin birbirinden bağımsız çalıştığı bir okulda yeni bir öğretim projesi başlatmak isteyen müdür, yetkisini dayatmak yerine liderliği zümre başkanlarıyla paylaşmış ve planlama toplantılarını işbirlikçi bir kültür içinde yürütmüştür. Müdürün bu stratejisi okul örgütünün hangi temel özelliğine uygun bir yönetim yaklaşımıdır?",
+      "siklar": {
+        "A": "Gevşek yapılı örgüt yapısına",
+        "B": "Katı merkeziyetçi bürokrasiye",
+        "C": "Tek tip üretim hattı düzenine",
+        "D": "Tam kapalı sistem işleyişine",
+        "E": "Otoriter emir-komuta zincirine"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Okullar, değerleri ve bakış açıları farklı çok sayıda bireyden oluşan gevşek yapılı örgütlerdir; bu nedenle liderliğin paylaşılması ve işbirlikçi eşgüdüm kültürü değişimin başarısı için kritik önem taşır. En güçlü çeldirici olan katı merkeziyetçi bürokrasi ise yetki paylaşımını değil tek elden karar almayı esas alır.",
+      "ilgili_kavramlar": [
+        "Gevşek Yapılı Örgüt",
+        "Paylaşılan Liderlik",
+        "İşbirlikçi Kültür"
+      ]
+    },
+    {
+      "id": "eb-t24-s14",
+      "kazanim": "Denetimde süreklilik ilkesine dayalı yönetsel karar alma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul yöneticisi, eğitim-öğretim yılı başında belirlediği hedeflere yönelik izleme ve rehberlik çalışmalarını yalnızca yıl sonunda tek seferde yapmakta; bu nedenle ikinci dönemde ortaya çıkan program aksaklıklarına zamanında müdahale edememektedir. Bu yöneticinin uygulamada ihmal ettiği temel denetim ilkesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Bireysel gizlilik ve özerklik ilkesi",
+        "B": "Süreklilik ve zamanında müdahale",
+        "C": "Sıkı hiyerarşik yaptırım uygulaması",
+        "D": "Standart evrak arşivleme zorunluluğu",
+        "E": "Merkeziyetçi onay mekanizması süreci"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Süreklilik ilkesi gereği denetim kesintisiz sürdürülmelidir; aksi durumda aksaklıkların düzeltilmesi ve gerekli değişikliklerin yapılması için geç kalınmış olur. En güçlü çeldirici olan merkeziyetçi onay mekanizması ise izleme sıklığıyla değil, karar yetkisinin hangi kademede toplandığıyla ilgilidir.",
+      "ilgili_kavramlar": [
+        "Süreklilik İlkesi",
+        "Denetim",
+        "Zamanında Müdahale"
+      ]
+    },
+    {
+      "id": "eb-t24-s15",
+      "kazanim": "Sürekli öğrenen okul lideri davranışını ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yeni atanan bir okul müdürü, hem idari mevzuatı ve yönetim süreçlerini yakından takip etmekte hem de öğretim programındaki yenilikleri öğrenmek amacıyla öğretmenlerle birlikte mesleki öğrenme topluluklarına katılmaktadır. Bu durum etkili okul yönetimine ilişkin aşağıdaki yaklaşımlardan hangisiyle doğrudan **örtüşmez**?",
+      "siklar": {
+        "A": "Yaşam boyu öğrenen liderlik anlayışı",
+        "B": "Öğretimsel liderliğin geliştirilmesi",
+        "C": "Değişime kapalı ve statükocu yönetim",
+        "D": "Paydaşlarla işbirlikçi mesleki gelişim",
+        "E": "Öğrenme odaklı okul kültürünün inşası"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Müdürün kendisini hem yönetsel hem öğretimsel açıdan güncellemesi ve öğretmenlerle birlikte mesleki öğrenme sürecine katılması, değişime kapalı ve statükocu yönetim anlayışıyla taban tabana zıttır. En güçlü çeldirici olan yaşam boyu öğrenen liderlik anlayışı ise senaryodaki davranışın doğrudan karşılığıdır.",
+      "ilgili_kavramlar": [
+        "Öğrenen Lider",
+        "Öğretimsel Liderlik",
+        "Mesleki Öğrenme"
+      ]
+    }
+  ]
+}

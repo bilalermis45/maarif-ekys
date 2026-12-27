@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5442",
+  "modul_adi": "5442 Sayılı İl İdaresi Kanunu",
+  "test_no": 7,
+  "test_adi": "5442 İl İdare Şube Başkanları, İl İdare Kurulu Üyeleri ve Toplantı Usulleri (m.20-26, 57-64)",
+  "sorular": [
+    {
+      "id": "mev-5442-t7-s01",
+      "kazanim": "Valinin il idare şube başkanlarını yılda en az kaç kez heyet hâlinde toplayacağını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 21. maddesine göre vali, idarede birliğin sağlanması ve teşkilatın ahenkli çalışması amacıyla il idare şube başkanlarını yılda en az kaç defa heyet hâlinde toplar?",
+      "siklar": {
+        "A": "Yılda en az bir defa",
+        "B": "Yılda en az iki defa",
+        "C": "Yılda en az üç defa",
+        "D": "Yılda en az altı defa",
+        "E": "Yılda en az dört defa"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı Kanun'un 21. maddesine göre vali, lüzum gördüğü zamanlarda idarede birliğin sağlanması, işlerin gözden geçirilerek düzenleştirilmesi ve teşkilatın ahenkli çalışması için gereken tedbirleri görüşüp kararlaştırmak amacıyla idare şube başkanlarını yılda dört defadan az olmamak üzere heyet hâlinde toplar. En güçlü çeldirici olan A şıkkındaki yılda bir defa kuralı ise 25. maddede düzenlenen kaymakamlar toplantısı için geçerlidir.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 21",
+        "İl İdare Şube Başkanları Toplantısı"
+      ]
+    },
+    {
+      "id": "mev-5442-t7-s02",
+      "kazanim": "Valinin kaymakamları yılda kaç defa toplantıya çağıracağını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 25. maddesine göre vali, ilin genel idaresi ve ilçeler arasındaki iş birliğini görüşmek üzere kaymakamları kural olarak yılda kaç defa toplantıya çağırır?",
+      "siklar": {
+        "A": "Yılda bir defa çağırır.",
+        "B": "Yılda iki defa çağırır.",
+        "C": "Yılda üç defa çağırır.",
+        "D": "Yılda dört defa çağırır.",
+        "E": "Her ay düzenli olarak çağırır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı Kanun'un 25. maddesine göre vali, her yıl bir defa kaymakamları toplantıya çağırır; bu toplantıda ilin genel gidişi, mevzuatın uygulanması ve ilçeler arasındaki koordinasyon konuları görüşülür. En güçlü çeldirici olan D şıkkındaki yılda dört defa sıklığı, 21. maddede düzenlenen il idare şube başkanları heyet toplantısı için öngörülen asgari sayıdır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 25",
+        "Kaymakamlar Toplantısı"
+      ]
+    },
+    {
+      "id": "mev-5442-t7-s03",
+      "kazanim": "İl İdare Kurulu üyelerini kanun metnine göre ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 57. maddesine göre aşağıdakilerden hangisi İl İdare Kurulunun daimî üyeleri arasında **yer almaz**?",
+      "siklar": {
+        "A": "İl hukuk işleri müdürü",
+        "B": "İl emniyet müdürü",
+        "C": "İl millî eğitim müdürü",
+        "D": "İl sağlık müdürü",
+        "E": "Defterdar ve tarım müdürü"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı Kanun'un 57. maddesine göre İl İdare Kurulu, valinin başkanlığı altında hukuk işleri müdürü, defterdar, millî eğitim, bayındırlık (çevre ve şehircilik), sağlık ve sosyal yardım, tarım ve veteriner müdürlerinden teşekkül eder. İl emniyet müdürü kurulun daimî üyesi değildir; yalnızca 59. madde uyarınca kendi idaresine ait idari ve istişari bir iş görüşülürken üye sıfatıyla toplantıya çağrılabilir.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 57",
+        "İl İdare Kurulu"
+      ]
+    },
+    {
+      "id": "mev-5442-t7-s04",
+      "kazanim": "İl idare şube başkanlarının sorumluluğu ve heyet toplantısı kararlarının bağlayıcılığını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 20 ve 21. maddelerine göre il idare şube başkanlarının konumu ve heyet toplantılarına ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. İl idare şube başkanları, kendi dairelerine tevdi edilen görevlerin sürat ve intizam içinde görülmesinden doğrudan doğruya valiye karşı sorumludur.\nII. Valinin yılda en az dört defa yaptığı idare şube başkanları heyet toplantısında alınan kararların yürütülmesi bütün idare şubeleri için mecburidir.\nIII. İl idare şube başkanları kendi dairelerine ait konularda valiye bilgi vermeden doğrudan Cumhurbaşkanlığına yazışma yapabilirler.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı Kanun'un 20. maddesine göre il idare şube başkanları görevlerinin sürat ve intizam dâhilinde görülmesinden doğrudan valiye karşı sorumludur (I). 21. maddeye göre heyet toplantısında alınan kararların yürütülmesi bütün idare şubeleri için mecburidir (II). Ancak 9. madde gereği bakanlıklar ve üst mercilerle yazışma valilik üzerinden yürütüldüğünden şube başkanlarının valiye bilgi vermeden doğrudan Cumhurbaşkanlığına yazması mümkün değildir; III yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 20",
+        "Kararların Mecburiyeti"
+      ]
+    },
+    {
+      "id": "mev-5442-t7-s05",
+      "kazanim": "İl İdare Kurulunun oluşumu ve kurula dâhil olmayan şube başkanlarının katılım usulünü çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 57 ve 59. maddelerine göre İl İdare Kurulunun yapısıyla ilgili aşağıdakilerden hangileri doğrudur?\n\nI. Kurula vali başkanlık eder; hukuk işleri müdürü, defterdar ve millî eğitim müdürü kurulun tabii üyelerindendir.\nII. Kurula dâhil olmayan bir il idare şube başkanı, kendi idaresine ait idari ve istişari bir iş görüşülürken üye sıfatıyla çağrılır ve oya katılır.\nIII. İl belediye başkanı ile il genel meclisi başkanı, İl İdare Kurulunun kanunen zorunlu daimî üyeleridir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı Kanun'un 57. maddesine göre İl İdare Kurulu valinin başkanlığında hukuk işleri müdürü, defterdar, millî eğitim, bayındırlık, sağlık ve sosyal yardım, tarım ve veteriner müdürlerinden oluşur (I). 59. maddeye göre kurula dâhil olmayan idare şube başkanları kendi dairelerine ait idari ve istişari işlerde üye sıfatıyla çağrılarak izahat verir ve oya katılır (II). Belediye başkanı ve il genel meclisi başkanı yerel yönetim organı olduğundan kurul üyesi değildir; III yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 59",
+        "Üye Sıfatıyla Katılım"
+      ]
+    },
+    {
+      "id": "mev-5442-t7-s06",
+      "kazanim": "İdare kurullarının toplantı yeter sayısı, karar nisabı ve oyların eşitliği kuralını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 61 ve 62. maddelerine göre idare kurullarının toplantı ve karar alma usulüne ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. İdare kurulları, üye tam sayısının yarısından fazlasıyla toplanır ve oy çokluğu ile karar verir.\nII. Oylamalarda eşitlik çıkması hâlinde başkanın bulunduğu taraf çoğunluk sayılır.\nIII. Kurul kararlarına muhalif kalan üye, karara muhalefet şerhini yazarak imzalar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı Kanun'un 61. maddesine göre idare kurulları üye tam sayısının yarısından fazlası (salt çoğunluk) ile toplanır, oy çokluğu ile karar verir (I) ve oyların eşitliği hâlinde başkanın bulunduğu taraf çokluk sayılır (II). 62. madde gereği kararlar gerekçeli olarak yazılır ve karara muhalif kalan üyeler muhalefet sebeplerini (şerhlerini) yazarak imzalarlar (III). Bu nedenle üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 61",
+        "Karar Nisabı ve Muhalefet Şerhi"
+      ]
+    },
+    {
+      "id": "mev-5442-t7-s07",
+      "kazanim": "İl İdare Kurulunun görev niteliği ve istizan/emirde ısrar prosedürlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 22, 23 ve 60. maddelerine göre aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "İl idare şube başkanları tereddüt ettikleri hususları valiyi atlayarak bakanlıktan sorar.",
+        "B": "Vali, şube başkanlarının kendisine sorduğu konuda sonuca varamazsa merciinden sorar.",
+        "C": "Valinin re'sen verdiği emri aykırı gören şube başkanı durumu yazılı olarak valiye bildirir.",
+        "D": "Vali aykırı görülen emrinde ısrar ederse yazılı emir verir ve ilgili mercie de yazar.",
+        "E": "İl İdare Kurulu kanunlarla kendisine verilen idari ve istişari görevleri yerine getirir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı Kanun'un 22. maddesine göre il idare şube başkanları ve kaymakamlar istizana muhtaç gördükleri hususları doğrudan bakanlıktan değil, öncelikle validen sorarlar; vali de bir sonuca varamazsa keyfiyeti ilgili merciinden sorar. Dolayısıyla A şıkkı 22. maddenin açık metnine aykırıdır. C ve D şıkları 23. maddedeki emirde ısrar usulünü, E şıkkı ise 60. maddeyi doğru şekilde yansıtmaktadır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 22",
+        "İstizan Usulü"
+      ]
+    },
+    {
+      "id": "mev-5442-t7-s08",
+      "kazanim": "Kurula dâhil olmayan bir il müdürünün İl İdare Kurulu toplantısına katılımını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde İl İdare Kurulu gündemine, il gençlik ve spor müdürlüğünün yürüttüğü yurt ve spor tesislerine ilişkin idari bir konu alınmıştır. Gençlik ve spor il müdürü 57. maddede sayılan daimî üyeler arasında yer almamaktadır. 5442 sayılı Kanun'un 59. maddesine göre bu toplantıda gençlik ve spor il müdürünün statüsü nasıl olmalıdır?",
+      "siklar": {
+        "A": "Daimî üye olmadığından toplantı salonuna yalnızca dinleyici olarak alınabilir, söz alamaz.",
+        "B": "Kendi idaresine ait iş görüşülürken üye sıfatıyla çağrılır, izahat verir ve oya katılır.",
+        "C": "Toplantıya çağrılarak teknik bilgi verir ancak yapılacak oylamada kesinlikle oy kullanamaz.",
+        "D": "Konu ancak gençlik ve spor il müdürlüğü yerine millî eğitim müdürlüğünce oylanabilir.",
+        "E": "Kurula geçici üye olabilmesi için İçişleri Bakanlığından önceden yazılı onay alınmalıdır."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı Kanun'un 59. maddesine göre idare kurullarına dâhil olmayan idare şube başkanları, kendi idarelerine ait idari ve istişari işlerin görüşülmesinde üye sıfatıyla toplantıya çağrılarak izahat verirler ve oya katılırlar. En güçlü çeldirici olan C şıkkı, geçici çağrılan şube başkanının oy hakkı bulunmadığını ileri sürdüğü için 59. maddenin açık hükmüne aykırıdır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 59",
+        "Oya Katılma Hakkı"
+      ]
+    },
+    {
+      "id": "mev-5442-t7-s09",
+      "kazanim": "İl İdare Kurulu toplantısında oyların eşit çıkması ve eksik üyelik kuralını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Valinin başkanlığında toplanan İl İdare Kurulunda, bir idari karar için yapılan oylamada vali dâhil 3 üye kabul, 3 üye ise ret oyu kullanmıştır. 5442 sayılı İl İdaresi Kanunu'nun 61. maddesine göre bu oylamanın hukuki sonucu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Oylar eşit çıktığından teklif otomatik olarak reddedilmiş sayılır ve dosya kapatılır.",
+        "B": "Karar alınabilmesi için konunun bir hafta sonraki toplantıda yeniden oylanması zorunludur.",
+        "C": "Oyların eşitliği hâlinde başkanın bulunduğu taraf çoğunluk sayıldığından kabul kararı çıkar.",
+        "D": "Eşitlik durumunda son sözü söylemek üzere dosya doğrudan İçişleri Bakanlığına gönderilir.",
+        "E": "Hukuk işleri müdürünün kullandığı oyun bulunduğu taraf hukuken üstün tutularak karar verilir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı Kanun'un 61. maddesine göre idare kurullarında kararlar oy çokluğu ile alınır; oyların eşitliği hâlinde başkanın bulunduğu taraf çokluk sayılır. Senaryoda başkan olan vali kabul oyu kullanan 3 üyenin içinde yer aldığından kabul yönünde karar çıkmış olur. En güçlü çeldirici olan B şıkkı, toplantının ertelenmesini zorunlu gösterdiği için 61. maddedeki eşitlik kuralına aykırıdır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Oyların Eşitliği",
+        "Başkanın Oyu"
+      ]
+    },
+    {
+      "id": "mev-5442-t7-s10",
+      "kazanim": "Valinin heyet toplantısında aldığı kararın bağlayıcılığını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Vali, 5442 sayılı Kanun'un 21. maddesi uyarınca il idare şube başkanlarını heyet hâlinde toplamış; okul servis güvenliği ve çevre sağlığı konusunda il millî eğitim, sağlık ve diğer ilgili müdürlüklerin eş güdüm içinde uygulayacağı ortak bir eylem kararı alınmıştır. Toplantı sonrasında bir il müdürü, kendi bakanlığının genelgesinde bu ayrıntının bulunmadığını belirterek kararı uygulamaktan kaçınmak istemektedir. Bu duruma ilişkin hukuki değerlendirme hangisidir?",
+      "siklar": {
+        "A": "Heyet toplantısı yalnızca danışma niteliğinde olduğundan il müdürü kararı uygulamayabilir.",
+        "B": "Kararın bağlayıcı olması için il genel meclisinin ayrıca onayından geçirilmesi gerekir.",
+        "C": "İl müdürü, kararın kendi bakanlığınca yazılı teyidi gelene kadar uygulamayı durdurabilir.",
+        "D": "Heyet toplantısında alınan kararların yürütülmesi bütün idare şubeleri için mecburidir.",
+        "E": "Karar yalnızca toplantıda olumlu oy kullanan şube başkanlarını bağlar; diğerlerini bağlamaz."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı Kanun'un 21. maddesine göre valinin idarede birliğin sağlanması ve teşkilatın ahenkli çalışması amacıyla idare şube başkanlarıyla yaptığı heyet toplantısında alınan kararların yürütülmesi bütün idare şubeleri için mecburidir. En güçlü çeldirici olan A şıkkı, bu toplantıyı bağlayıcılığı olmayan bir danışma kurulu gibi değerlendirdiği için 21. maddeye aykırıdır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "İdarede Birlik",
+        "Bağlayıcı Heyet Kararı"
+      ]
+    }
+  ]
+}

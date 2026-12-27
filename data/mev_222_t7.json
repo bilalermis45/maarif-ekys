@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-222",
+  "modul_adi": "222 Sayılı İlköğretim ve Eğitim Kanunu",
+  "test_no": 7,
+  "test_adi": "222 Kayıt ve Kabul İşlemleri, Öğrenci Çizelgeleri, Okula Geç Kayıt ve Yaş Düzeltmeleri (m.46–51)",
+  "sorular": [
+    {
+      "id": "mev-222-t7-s01",
+      "kazanim": "222 sayılı Kanun'da bir öğretmene düşebilecek azami öğrenci sayısını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 50'nci maddesine göre, birleştirilmiş sınıflar da dâhil olmak üzere bir öğretmene düşen öğrenci sayısı en fazla kaç olabilir?",
+      "siklar": {
+        "A": "Yirmi beş kişiden fazla olamaz.",
+        "B": "Otuz kişiden fazla olamaz.",
+        "C": "Kırk kişiden fazla olamaz.",
+        "D": "Kırk beş kişiden fazla olamaz.",
+        "E": "Elli kişiden fazla olamaz."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 50'nci maddesine göre bir ilköğretim okulunda birleştirilmiş sınıflar da dâhil olmak üzere bir öğretmene düşen öğrenci sayısı 40'tan fazla olamaz. En güçlü çeldirici olan B şıkkındaki 30 sınırı, bazı uluslararası eğitim standartları veya modern sınıf mevcudu hedefleriyle karıştırıldığı için sıkça düşülen bir yanlıştır; Kanun'daki kesin üst sınır 40 öğrencidir.",
+      "ilgili_kavramlar": [
+        "Sınıf Mevcudu",
+        "Birleştirilmiş Sınıflar",
+        "Kırk Öğrenci Sınırı",
+        "Madde 50"
+      ]
+    },
+    {
+      "id": "mev-222-t7-s02",
+      "kazanim": "222 sayılı Kanun'da İlköğretim Haftasının kutlanma zamanını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 51'inci maddesine göre İlköğretim Haftası her yıl hangi zamanda kutlanır?",
+      "siklar": {
+        "A": "Eylül ayının üçüncü haftasında",
+        "B": "Eylül ayının birinci haftasında",
+        "C": "Eylül ayının ikinci haftasında",
+        "D": "Ekim ayının birinci haftasında",
+        "E": "Eylül ayının son haftasında"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 51'inci maddesi gereğince her yıl eylül ayının üçüncü haftası İlköğretim Haftasıdır ve Millî Eğitim Bakanlığınca hazırlanacak programa göre hafta içinde çeşitli törenlerle ilköğretimin önemi belirtilir. En güçlü çeldirici olan C şıkkındaki eylül ayının ikinci haftası, derslerin çoğunlukla o haftada başlaması nedeniyle uygulamada karıştırılmaktadır; oysa Kanun'da açıkça üçüncü hafta denilmiştir.",
+      "ilgili_kavramlar": [
+        "İlköğretim Haftası",
+        "Eylül Ayının Üçüncü Haftası",
+        "MEB Programı",
+        "Madde 51"
+      ]
+    },
+    {
+      "id": "mev-222-t7-s03",
+      "kazanim": "Mecburi öğrenim çağındaki çocukların künye çizelgelerini hazırlama süresini ve nüsha sayısını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 48'inci maddesine göre muhtarlar, okul müdürüyle iş birliği yaparak mecburi öğrenim çağındaki çocukların künyelerini gösteren çizelgeyi derslere başlamadan en az kaç gün önce ve kaç nüsha olarak hazırlarlar?",
+      "siklar": {
+        "A": "En az yedi gün önce — İki nüsha olarak",
+        "B": "En az on gün önce — Üç nüsha olarak",
+        "C": "En az on beş gün önce — İki nüsha olarak",
+        "D": "En az otuz gün önce — Dört nüsha olarak",
+        "E": "En az on beş gün önce — Üç nüsha olarak"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 48'inci maddesine göre her yıl derslere başlamadan en az 15 gün önce muhtarlar, okul müdürüyle iş birliği yaparak köy ve mahallelerindeki mecburi öğrenim çağında bulunan çocukların künyelerini gösterir 3 nüsha çizelge hazırlar; birer nüshasını okul idaresine ve ilçe eğitim müdürlüğüne verir, diğer nüshasını da yanlarında saklarlar. En güçlü çeldirici olan C şıkkı süreyi doğru verip nüsha sayısını ikiye düşürdüğü için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Künye Çizelgesi",
+        "On Beş Gün Önce",
+        "Üç Nüsha",
+        "Madde 48"
+      ]
+    },
+    {
+      "id": "mev-222-t7-s04",
+      "kazanim": "Mecburi çağ sonunda okulu bitiremeyen öğrenciler ile tasdikname işlemlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 46'ncı maddesine göre kayıt, kabul ve okul bitirme süreleri hakkında:\nI. Her çocuk mecburi ilköğrenim çağına girdiği öğretim yılı başında ilköğretim okuluna kayıt ve kabul edilir.\nII. Mecburi öğrenim çağını bitirdiği öğretim yılı sonuna kadar okulunu bitiremeyen çocuklara en çok iki öğretim yılı daha okula devam izni verilir.\nIII. İki yıllık uzatma sonunda da okulu bitiremeyen çocuklara tasdikname verilerek okuldan kayıtları silinir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 46'ncı maddesi uyarınca her çocuk mecburi ilköğrenim çağına girdiği öğretim yılı başında okula kayıt ve kabul edilir; mecburi çağını bitirdiği öğretim yılı sonuna kadar okulunu tamamlayamayanlara en çok iki öğretim yılı daha devam izni verilir ve bu iki yıllık uzatma sonunda da bitiremeyenlere tasdikname verilerek kayıtları silinir. En güçlü çeldirici olan B şıkkı, iki yıllık uzatma sonunda belge verilmeden kayıt silineceğini düşünerek III. öncülü dışlamaktadır.",
+      "ilgili_kavramlar": [
+        "İki Yıllık Uzatma",
+        "Tasdikname",
+        "Kayıt Silme",
+        "Madde 46"
+      ]
+    },
+    {
+      "id": "mev-222-t7-s05",
+      "kazanim": "Okula yazdırılmayan çocukların resen kaydı ve nüfus kaydı bulunmayanların tespitini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 48 ve 49'uncu maddelerine göre:\nI. Mecburi öğrenim çağında olup da belirli zaman içinde okula yazdırılmayan çocukları okul müdürleri kendiliklerinden okula kaydeder ve devam ettirilmesini veli, vasi veya aile başkanlarına bildirirler.\nII. Nüfus hüviyet cüzdanı bulunmayan veya henüz nüfus kaydı yaptırılmamış çocuklar, görülmek suretiyle ihtiyar kurullarınca tayin ve tespit olunarak çizelgeye yazılırlar.\nIII. Belirli zaman içinde okula yazdırılmayan çocukların kaydı, ancak nüfus müdürlüğünden alınacak mahkeme kararı sonrasında yapılabilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 48'inci maddesi belirli zaman içinde yazdırılmayan çocukların okul müdürlerince kendiliklerinden kaydedilmesini ve durumun veli/vasi/aile başkanlarına bildirilmesini emreder; 49'uncu madde de nüfus cüzdanı olmayan veya nüfus kaydı yaptırılmamış çocukların görülerek ihtiyar kurullarınca tespit edilip çizelgeye yazılmasını hükme bağlar. III. öncül okul müdürünün resen kayıt yetkisini mahkeme şartına bağladığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Kendiliğinden Kayıt",
+        "İhtiyar Kurulu Tespiti",
+        "Nüfus Hüviyet Cüzdanı",
+        "Madde 48-49"
+      ]
+    },
+    {
+      "id": "mev-222-t7-s06",
+      "kazanim": "Künye çizelgelerinin dağıtım yerleri ve muhtarın ilan yükümlülüğünü analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 48'inci maddesine göre muhtarların kayıt dönemindeki görevlerine ilişkin:\nI. Hazırlanan üç nüsha künye çizelgesinin birer nüshası okul idarecilerine ve ilçe eğitim müdürlüğüne verilir, üçüncü nüsha muhtarlıkta saklanır.\nII. Muhtarlar, çocuklarını okula yazdırmaları için veli, vasi veya aile başkanlarına ilan yaparak duyuruda bulunurlar.\nIII. Künye çizelgesi yalnızca köy muhtarlarınca hazırlanır; şehir ve kasaba mahalle muhtarlarının böyle bir görevi bulunmamaktadır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 48'inci maddesine göre muhtarlar okul müdürüyle iş birliği yaparak hazırladıkları 3 nüsha çizelgenin birer nüshasını okul idarecilerine ve ilçe eğitim müdürlüğüne verir, bir nüshasını yanlarında saklar ve velilere ilan yaparlar. III. öncül yanlıştır; çünkü Kanun metninde açıkça 'köy ve mahallelerindeki mecburi öğrenim çağında bulunan çocukların' ifadesi yer aldığından hem köy hem de mahalle muhtarları bu görevle yükümlüdür.",
+      "ilgili_kavramlar": [
+        "Köy ve Mahalle Muhtarları",
+        "Çizelge Dağıtımı",
+        "İlan Yükümlülüğü",
+        "Madde 48"
+      ]
+    },
+    {
+      "id": "mev-222-t7-s07",
+      "kazanim": "Kayıt erteleme, erken başlama, geç kayıt ve sınıf mevcudu hükümlerini birlikte değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun kayıt ve kabul hükümlerine göre:\nI. Çocuğun gelişim durumuna bağlı olarak okula erken başlaması veya kaydının ertelenmesi ile ilgili hususlar yönetmelikle düzenlenir.\nII. Birleştirilmiş sınıflarda bir öğretmene düşen öğrenci sayısı, normal sınıflardaki 40 kişilik üst sınırın yarısı olan 20 kişiyle sınırlandırılmıştır.\nIII. Her öğrenci velisi, vasisi veya aile başkanı çocuğunu zamanında ilköğretim okuluna yazdırmakla yükümlüdür.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 3'üncü maddesine göre çocuğun gelişim durumuna bağlı olarak okula erken başlaması veya kaydının ertelenmesine ilişkin hususlar yönetmelikle düzenlenir; 46'ncı madde gereğince de her veli, vasi veya aile başkanı çocuğunu zamanında yazdırmakla yükümlüdür. II. öncül yanlıştır; çünkü 50'nci maddeye göre birleştirilmiş sınıflar da dâhil olmak üzere bir öğretmene düşen öğrenci sayısı 40'tan fazla olamaz, 20 kişilik ayrı bir kanuni sınır yoktur.",
+      "ilgili_kavramlar": [
+        "Kayıt Erteleme",
+        "Erken Başlama",
+        "Birleştirilmiş Sınıf Mevcudu",
+        "Madde 3, 46 ve 50"
+      ]
+    },
+    {
+      "id": "mev-222-t7-s08",
+      "kazanim": "Nüfus kaydı bulunmayan çocuğun tespit ve kayıt sürecini senaryoda çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yeni öğretim yılı öncesinde bir köyde muhtar ve okul müdürü mecburi öğrenim çağındaki çocukların çizelgesini hazırlarken, köyde yaşayan 7 yaş civarındaki bir çocuğun henüz nüfus kaydının yaptırılmadığı ve nüfus hüviyet cüzdanının bulunmadığı anlaşılmıştır. 222 sayılı İlköğretim ve Eğitim Kanunu'na göre bu çocukla ilgili izlenmesi gereken doğru işlem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Çocuk görülerek ihtiyar kurulunca tespit olunur ve mecburi öğrenim çağında olanlar çizelgesine yazılır.",
+        "B": "Nüfus cüzdanı çıkarılıncaya kadar çocuğun kaydı bir sonraki öğretim yılına ertelenir ve çizelgeye alınmaz.",
+        "C": "Okul müdürü çocuğun yaş tespiti için veliyi adli tıp kurumuna sevk eder ve rapor gelmeden hiçbir işlem yapmaz.",
+        "D": "Çocuk yalnızca misafir öğrenci olarak derslere alınır ancak mecburi öğrenim çağında olanlar çizelgesine dâhil edilmez.",
+        "E": "İlçe nüfus müdürlüğü çocuğa kimlik numarası verinceye dek muhtar çizelgeyi ilçe millî eğitim müdürlüğüne teslim edemez."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 49'uncu maddesine göre nüfus hüviyet cüzdanı bulunmayan veya henüz nüfus kaydı yaptırılmamış bulunan çocuklar, görülmek suretiyle ihtiyar kurullarınca tayin ve tespit olunarak mecburi öğrenim çağında olanlar çizelgesine yazılırlar. En güçlü çeldirici olan B şıkkı, nüfus kaydı eksikliği gerekçesiyle çocuğun temel eğitim hakkının bir yıl ertelenmesini öngördüğü için Kanun'a aykırıdır.",
+      "ilgili_kavramlar": [
+        "Nüfus Kaydı Olmayan Çocuk",
+        "İhtiyar Kurulu",
+        "Görülerek Tespit",
+        "Madde 49"
+      ]
+    },
+    {
+      "id": "mev-222-t7-s09",
+      "kazanim": "Belirli zaman içinde okula yazdırılmayan çocuk hakkında okul müdürünün yetkisini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir mahallede muhtar tarafından hazırlanan mecburi öğrenim çağındaki çocuklar çizelgesinde adı yer almasına rağmen, kayıt süresi dolduğu hâlde velisi tarafından okula yazdırılmayan 8 yaşındaki bir çocuk tespit edilmiştir. Okul müdürü bu durumda nasıl hareket edeceği konusunda müdür yardımcısıyla görüşmektedir. 222 sayılı İlköğretim ve Eğitim Kanunu'na göre okul müdürünün yapması gereken doğru işlem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Velinin yazılı rızası olmadan kayıt yapılamayacağından, yalnızca muhtara yazı göndererek velinin gelmesini bekler.",
+        "B": "Çocuğu kendiliğinden okula kaydeder ve okula devam ettirilmesini veli, vasi veya aile başkanına bildirir.",
+        "C": "Kayıt dönemi kapandığı için çocuğu doğrudan açık öğretim sistemine yönlendirir ve okul listesine eklemez.",
+        "D": "Önce kaymakamlıktan idari para cezası kesilmesini talep eder, ceza ödenmeden çocuğun okul kaydını açamaz.",
+        "E": "Çocuğu bir sonraki yarıyıla kadar bekletir ve ancak ikinci dönem başında geçici kayıtla sınıfa kabul eder."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 48'inci maddesi gereğince mecburi öğrenim çağında olup da belirli zaman içerisinde okula yazdırılmayan çocukları okul müdürleri kendiliklerinden okula kaydeder ve devam ettirilmesini veli yahut vasi veya aile başkanlarına bildirirler. En güçlü çeldirici olan A şıkkı, mecburi ilköğretim kaydını velinin yazılı rızasına bağladığı için Kanun'daki resen kayıt hükmüne aykırıdır.",
+      "ilgili_kavramlar": [
+        "Resen Kayıt",
+        "Okul Müdürünün Yetkisi",
+        "Veliye Bildirim",
+        "Madde 48"
+      ]
+    },
+    {
+      "id": "mev-222-t7-s10",
+      "kazanim": "İki yıllık uzatma sonunda okulu bitiremeyen öğrenci hakkında yapılacak işlemi senaryoda çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Mecburi öğrenim çağını tamamladığı öğretim yılı sonunda ilköğretim okulunu bitirememiş olan bir öğrenciye, öğrenimini tamamlaması için Kanun gereğince iki öğretim yılı daha okula devam izni verilmiştir. Ancak öğrenci bu iki yıllık uzatma süresi sonunda da okulunu bitirememiştir. 222 sayılı İlköğretim ve Eğitim Kanunu'na göre okul idaresinin bu öğrenci hakkında uygulayacağı işlem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğrenciye valilik onayıyla bir öğretim yılı daha ek devam hakkı tanınarak sınıf tekrarına izin verilir.",
+        "B": "Öğrenciye hiçbir belge düzenlenmeksizin kaydı silinir ve durumu ilçe millî eğitim müdürlüğüne bildirilir.",
+        "C": "Öğrenci mecburi çağ sınırını aştığı için öğretmenler kurulu kararıyla doğrudan mezun edilerek diploma verilir.",
+        "D": "Öğrenciye tasdikname verilerek okuldan kaydı silinir.",
+        "E": "Öğrencinin kaydı dondurulur ve yetişkinlere yönelik isteğe bağlı okuma-yazma kursuna nakli yapılır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 46'ncı maddesine göre mecburi öğrenim çağını bitirdiği öğretim yılı sonuna kadar ilköğretim okulunu bitiremeyen çocukların ilköğrenimlerini tamamlamak üzere en çok iki öğretim yılı daha okula devamlarına izin verilir; bu iki yıllık uzatma sonunda da okulu bitiremeyen çocuklara tasdikname verilerek kayıtları silinir. En güçlü çeldirici olan B şıkkı, kaydın tasdikname düzenlenmeden silineceğini ileri sürdüğü için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Tasdikname",
+        "İki Yıllık Uzatma Sonu",
+        "Kayıt Silinmesi",
+        "Madde 46"
+      ]
+    }
+  ]
+}

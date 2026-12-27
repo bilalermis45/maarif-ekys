@@ -1,0 +1,265 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-1739",
+  "modul_adi": "1739 Sayılı Millî Eğitim Temel Kanunu",
+  "test_no": 33,
+  "test_adi": "1739 METK — Derinlik Testi 1 (14 Temel İlke, Örgün/Yaygın Eğitim ve Öğretmenlik)",
+  "sorular": [
+    {
+      "id": "mev-1739-t1-s01",
+      "kazanim": "1739 sayılı Kanun'daki eğitim hakkı ilkesini diğer temel ilkelerden ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'na göre 'İlköğretim görmek her Türk vatandaşının hakkıdır. İlköğretim kurumlarından sonraki eğitim kurumlarından vatandaşlar ilgi, istidat ve kabiliyetleri ölçüsünde yararlanırlar.' hükmü aşağıdaki temel ilkelerden hangisine aittir?",
+      "siklar": {
+        "A": "Fırsat ve imkân eşitliği ilkesi",
+        "B": "Genellik ve eşitlik temel ilkesi",
+        "C": "Ferdin ve toplumun ihtiyaçları",
+        "D": "Eğitim hakkı temel ilkesi",
+        "E": "Her yerde eğitim temel ilkesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1739 sayılı Kanun'da 'İlköğretim görmek her Türk vatandaşının hakkıdır...' ifadesi doğrudan Eğitim Hakkı ilkesini tanımlar. Genellik ve eşitlik ilkesi ise dil, ırk, cinsiyet, engellilik ve din ayrımı gözetilmeksizin eğitim kurumlarının herkese açık olmasını ve hiçbir kişiye veya sınıfa imtiyaz tanınmamasını vurgular.",
+      "ilgili_kavramlar": ["1739 METK", "Eğitim Hakkı", "Genellik ve Eşitlik"]
+    },
+    {
+      "id": "mev-1739-t1-s02",
+      "kazanim": "1739 sayılı Kanun'un on dört temel ilkesini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nda sayılan Türk millî eğitiminin on dört temel ilkesi arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Eğitim kampüsleri ve okul ile ailenin iş birliği",
+        "B": "Tüm eğitim kademelerinde tek tip okul uygulaması",
+        "C": "Atatürk inkılap ve ilkeleri ve Atatürk milliyetçiliği",
+        "D": "Ferdin ve toplumun ihtiyaçları ile süreklilik",
+        "E": "Her yerde eğitim ve karma eğitim esasları"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1739 sayılı Kanun'un 14 temel ilkesi arasında 'tek tip okul uygulaması' şeklinde bir ilke bulunmamaktadır; aksine Yöneltme ilkesi öğrencilerin ilgi ve yeteneklerine göre çeşitli program ve okullara yöneltilmesini öngörür. Diğer şıklardaki ilkelerin tamamı Kanun'da açıkça sayılan temel ilkeler arasındadır.",
+      "ilgili_kavramlar": ["14 Temel İlke", "Eğitim Kampüsleri", "Süreklilik", "Karma Eğitim"]
+    },
+    {
+      "id": "mev-1739-t1-s03",
+      "kazanim": "Öğretmen yetiştiren eğitim yüksekokullarının kuruluş merciini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'na göre öğretmenlik formasyonu veren ve öğretmen yetiştiren Millî Eğitim Bakanlığına bağlı eğitim yüksekokulları aşağıdakilerden hangisi ile kurulabilir?",
+      "siklar": {
+        "A": "Yükseköğretim Kurulunun teklifi ve Bakan onayıyla",
+        "B": "Millî Eğitim Bakanı tarafından çıkarılan yönetmelikle",
+        "C": "Türkiye Büyük Millet Meclisi genel kurul kararıyla",
+        "D": "Millî Eğitim Şûrasının alacağı tavsiye kararıyla",
+        "E": "Doğrudan Cumhurbaşkanı kararıyla kurulabilmektedir"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1739 sayılı Kanun'a göre öğretmenlik formasyonu veren ve öğretmen yetiştiren Millî Eğitim Bakanlığına bağlı eğitim yüksekokulları Cumhurbaşkanı kararı ile kurulabilir. B şıkkındaki yönetmelikle düzenleme ise okul öncesi erken kayıt, yer değiştirme veya uzman-usta öğretici seçimi gibi hususlarda kullanılır.",
+      "ilgili_kavramlar": ["Eğitim Yüksekokulu", "Cumhurbaşkanı Kararı", "Öğretmen Yetiştirme"]
+    },
+    {
+      "id": "mev-1739-t1-s04",
+      "kazanim": "Yurt dışında eğitim ve ihtisas hizmetlerinden sorumlu Bakanlığı bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'na göre askerî öğrenciler hariç olmak üzere, Türk vatandaşlarının yurt dışında eğitim, öğrenim ve ihtisas görmeleri ile ilgili Devlet hizmetlerinin düzenlenmesinden aşağıdakilerden hangisi sorumludur?",
+      "siklar": {
+        "A": "Millî Eğitim Bakanlığı tek başına sorumludur",
+        "B": "Dışişleri Bakanlığı tek başına sorumludur",
+        "C": "Yükseköğretim Kurulu Başkanlığı sorumludur",
+        "D": "İçişleri ve Dışişleri Bakanlığı sorumludur",
+        "E": "Çalışma ve Sosyal Güvenlik Bakanlığı sorumludur"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun açık hükmüne göre askerî öğrenciler hariç, Türk vatandaşlarının yurt dışında eğitim, öğrenim ve ihtisas görmeleri ile ilgili Devlet hizmetlerinin düzenlenmesinden Millî Eğitim Bakanlığı sorumludur. En güçlü çeldirici olan Yükseköğretim Kurulu ise yükseköğretim kurumlarına giriş şartlarını MEB ile iş birliği hâlinde tespit eden organdır.",
+      "ilgili_kavramlar": ["Yurt Dışı Eğitim", "Millî Eğitim Bakanlığı", "Askerî Öğrenciler"]
+    },
+    {
+      "id": "mev-1739-t1-s05",
+      "kazanim": "Planlılık ve bilimsellik ilkelerinin ayırt edici hükümlerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'ndaki 'Planlılık' ilkesine ilişkin olarak aşağıdakilerden hangileri doğrudur?\n\nI. Mesleklerin kademeleri ve her kademenin unvan, yetki ve sorumlulukları kanunla tespit edilir.\nII. Eğitim kurumlarının yer, personel, bina, tesis ve donatım ile kapasitelerine ilişkin standartlar önceden tespit edilir.\nIII. Ders programları ve eğitim metotları yalnızca yöresel geleneklere bağlı kalınarak sabit tutulur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Planlılık ilkesi uyarınca meslek kademelerinin unvan, yetki ve sorumlulukları kanunla belirlenir ve eğitim kurumlarının yer, personel, bina, donatım ve kapasite standartları önceden tespit edilir. III. öncül ise bilimsel ve teknolojik gelişmelere göre sürekli geliştirmeyi öngören Bilimsellik ilkesine tamamen aykırıdır.",
+      "ilgili_kavramlar": ["Planlılık", "Bilimsellik", "Standartların Tespiti"]
+    },
+    {
+      "id": "mev-1739-t1-s06",
+      "kazanim": "Atatürk milliyetçiliği, demokrasi eğitimi ve laiklik ilkelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun Atatürk milliyetçiliği, demokrasi eğitimi ve laiklik ilkeleriyle ilgili olarak aşağıdakilerden hangileri doğrudur?\n\nI. Türk dilinin çağdaş eğitim ve bilim dili hâlinde zenginleşmesi için Atatürk Kültür, Dil ve Tarih Yüksek Kurumu ile iş birliği yapılır.\nII. Eğitim kurumlarında günlük siyasi olaylara ve Atatürk milliyetçiliğine aykırı ideolojik tartışmalara hiçbir şekilde meydan verilmez.\nIII. Din kültürü ve ahlak bilgisi öğretimi yalnızca imam-hatip okullarında zorunlu olup diğer ortaöğretim kurumlarında seçmelidir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kanun'a göre Türk dilinin geliştirilmesi için Atatürk Kültür, Dil ve Tarih Yüksek Kurumu ile iş birliği yapılır ve eğitim kurumlarında günlük siyasi olay ve ideolojik telkinlere izin verilmez. III. öncül yanlıştır çünkü Laiklik ilkesi gereği din kültürü ve ahlak bilgisi öğretimi ilköğretim okulları ile lise ve dengi okullarda zorunlu dersler arasındadır.",
+      "ilgili_kavramlar": ["Atatürk Milliyetçiliği", "Demokrasi Eğitimi", "Laiklik", "Din Kültürü"]
+    },
+    {
+      "id": "mev-1739-t1-s07",
+      "kazanim": "Okul öncesi eğitim ve ilköğretimin kuruluş ve işleyiş hükümlerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'na göre örgün eğitim kademelerinden okul öncesi eğitim ve ilköğretimle ilgili aşağıdakilerden hangileri doğrudur?\n\nI. Okul öncesi eğitim kurumları; bağımsız anaokulu, ilköğretime bağlı anasınıfı ve uygulama sınıfı şeklinde kurulabilir.\nII. İlköğretim kurumlarının ilkokul ve ortaokul olarak bağımsız okullar hâlinde kurulması esastır.\nIII. İlköğretimin son ders yılının ikinci yarısında öğrencilere üst öğrenim ve meslekler hakkında rehberlik servislerince tanıtıcı çalışmalar yapılır.",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "Yalnız II"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1739 sayılı Kanun'a göre okul öncesi eğitim kurumları bağımsız anaokulu, anasınıfı ve uygulama sınıfı olarak açılabilir; ilkokul ve ortaokulların bağımsız kurulması esastır (imkân ve şartlara göre birlikte de kurulabilir). Ayrıca ilköğretimin son ders yılının ikinci yarısında rehberlik servisleri üst eğitim ve meslekler konusunda tanıtıcı çalışmalar yürütür.",
+      "ilgili_kavramlar": ["Okul Öncesi", "İlköğretim", "Uygulama Sınıfı", "Rehberlik"]
+    },
+    {
+      "id": "mev-1739-t1-s08",
+      "kazanim": "Ortaöğretim ve yükseköğretimin kapsam ve geçiş esaslarını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nda ortaöğretim ve yükseköğretim kademelerine ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Ortaöğretim, ilköğretime dayalı dört yıllık zorunlu örgün veya yaygın öğrenim veren kurumların tümünü kapsar.\nII. Yükseköğretim, ortaöğretime dayalı en az iki yıllık yükseköğrenim veren eğitim kurumlarının tümünü kapsar.\nIII. Hangi yükseköğretim kurumlarına hangi programları bitirenlerin nasıl gireceği yalnızca Millî Eğitim Bakanlığınca tek başına belirlenir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1739 sayılı Kanun'a göre ortaöğretim ilköğretime dayalı 4 yıllık zorunlu kurumları, yükseköğretim ise ortaöğretime dayalı en az 2 yıllık kurumları kapsar. III. öncül yanlıştır çünkü yükseköğretim kurumlarına giriş şartlarını ve program eşleştirmelerini Millî Eğitim Bakanlığı ile iş birliği yapılarak Yükseköğretim Kurulu belirler.",
+      "ilgili_kavramlar": ["Ortaöğretim", "Yükseköğretim", "En Az 2 Yıl", "YÖK"]
+    },
+    {
+      "id": "mev-1739-t1-s09",
+      "kazanim": "Eğitim kampüsleri ve okul-aile birliklerinin mali/yönetsel hükümlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nda düzenlenen eğitim kampüsleri ve okul-aile birlikleri hakkında aşağıdakilerden hangileri doğrudur?\n\nI. Öğrenci velileri hiçbir surette bağış yapmaya zorlanamaz.\nII. Eğitim kampüslerindeki ortak açık alan, kantin ve salon gibi yerlerin işletilmesi veya işlettirilmesi okul-aile birliği tarafından yapılır.\nIII. Okul-aile birliklerinin kuruluş ve işleyişine ilişkin yönetmelik, yalnızca İçişleri Bakanlığı tarafından tek başına hazırlanır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Kanun uyarınca öğrenci velileri hiçbir surette bağış yapmaya zorlanamaz ve ortak açık alan, kantin, salon gibi yerlerin işletilmesi okul-aile birliğince yürütülür. III. öncül yanlıştır çünkü okul-aile birliklerinin kuruluş, gelir ve denetim esaslarını düzenleyen yönetmelik İçişleri Bakanlığınca değil, Maliye Bakanlığı ve Millî Eğitim Bakanlığınca müştereken hazırlanır.",
+      "ilgili_kavramlar": ["Okul-Aile Birliği", "Eğitim Kampüsü", "Bağış Yasağı", "Müşterek Yönetmelik"]
+    },
+    {
+      "id": "mev-1739-t1-s10",
+      "kazanim": "Diğer bakanlık okulları ve askerî okullara ilişkin denetim ve müfredat yetkisini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'na göre devletin eğitim ve öğretim alanındaki gözetim, denetim ve program yetkisiyle ilgili olarak aşağıdakilerden hangileri doğrudur?\n\nI. Askerî maksatlarla açılacak okullar hariç, bu Kanun hükümlerine aykırı hiçbir eğitim faaliyetinde bulunulamaz.\nII. Askerî eğitim kurumlarının dereceleri ve müfredatı, Millî Savunma Bakanlığı ile Millî Eğitim Bakanlığınca birlikte tespit edilir.\nIII. Diğer bakanlıklara bağlı lise ve dengi okulların program ve yönetmelikleri yalnızca ilgili bakanlığın onayıyla yürürlüğe girer.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Askerî maksatlı okullar hariç 1739 sayılı Kanun'a aykırı hiçbir eğitim faaliyeti yapılamaz ve askerî eğitim kurumlarının dereceleri ile müfredatı MSB ve MEB tarafından birlikte tespit edilir. III. öncül yanlıştır çünkü diğer bakanlıklara bağlı lise ve dengi okulların program ve yönetmelikleri ilgili bakanlık ile Millî Eğitim Bakanlığınca birlikte yapılır ve Millî Eğitim Bakanlığınca onaylanır.",
+      "ilgili_kavramlar": ["Gözetim ve Denetim", "Askerî Okullar", "Diğer Bakanlık Okulları"]
+    },
+    {
+      "id": "mev-1739-t1-s11",
+      "kazanim": "Rehberlik öğretmenlerinin tatil dönemlerinde görevlendirilmesi ve asgari izin süresini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesinde görev yapan rehberlik öğretmeni, yaz tatili döneminde yürütülen tercih danışmanlığı ve alan-ders seçimi çalışmaları kapsamında ihtiyaç duyulması nedeniyle görevlendirilmiştir. Okul müdürü, öğretmenin izin planlamasını yaparken 1739 sayılı Kanun'daki asgari izin güvencesini dikkate almak istemektedir. Bu durumda rehberlik öğretmeninin izin süresi hakkında aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Yaz tatili izni tamamen kaldırılarak yalnızca yirmi gün yıllık izin verilir",
+        "B": "Görevlendirme yapılsa dahi iki aylık yaz tatili izni hiç kısaltılamaz",
+        "C": "Tatil döneminde görevlendirildiğinde en az iki hafta izin hakkı saklı kalır",
+        "D": "Hizmet yılına bakılmaksızın en fazla on beş gün idari izin kullandırılır",
+        "E": "İzinleri kısaltılabilir ancak bu durumda izin süresi bir aydan az olamaz"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1739 sayılı Kanun'a göre rehberlik öğretmenleri tercih danışmanlığı, alan ve ders seçimi ile öğrenci tanılama süreçlerinde ihtiyaç hâlinde izin ve tatil dönemlerinde görevlendirilebilir. Ancak bu durumda dahi rehberlik öğretmenlerinin izin süreleri bir aydan az olamaz.",
+      "ilgili_kavramlar": ["Rehberlik Öğretmeni", "Tercih Danışmanlığı", "En Az 1 Ay İzin"]
+    },
+    {
+      "id": "mev-1739-t1-s12",
+      "kazanim": "Olağanüstü hâllerde telafi eğitimi ve öğretmen izinlerinin kısaltılması kuralını uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede meydana gelen doğal afet nedeniyle okullarda eğitim ve öğretim faaliyetleri üç hafta süreyle kesintiye uğramış ve uygulanacak telafi programları ders yılı içerisinde tamamlanamamıştır. Millî Eğitim Bakanlığı, telafi eğitiminin yaz tatilinde yapılmasına karar vermiştir. 1739 sayılı Kanun'a göre bu durumda öğretmenlerin yaz tatili izinlerine ilişkin uygulama aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Bakanlıkça öğretmen izinleri kısaltılabilir fakat izinler bir aydan az olamaz",
+        "B": "Telafi eğitimi yapılsa bile öğretmenlerin iki aylık izni kısaltılamaz",
+        "C": "Öğretmen izinleri tamamen iptal edilerek yalnızca bayram tatili verilir",
+        "D": "Kısaltma kararı yalnızca ilçe millî eğitim müdürlüğünün takdiriyle alınır",
+        "E": "Telafi eğitimi nedeniyle öğretmen izinleri en fazla kırk beş iş gününe indirilir"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1739 sayılı Kanun'a göre ilçe, il veya ülke genelinde genel hayatı etkileyen salgın, afet ve elverişsiz hava koşulları gibi nedenlerle eğitimin iki haftadan fazla yapılamaması ve telafinin ders yılı içinde tamamlanamaması hâlinde yaz tatilinde telafi eğitimi için MEB tarafından öğretmen izinleri kısaltılabilir; ancak bu durumda izinler bir aydan az olamaz.",
+      "ilgili_kavramlar": ["2 Haftadan Fazla Kesinti", "Telafi Eğitimi", "İzin Kısaltma", "1 Ay Sınırı"]
+    },
+    {
+      "id": "mev-1739-t1-s13",
+      "kazanim": "Fırsat ve imkân eşitliği ilkesini okul yönetimindeki somut destek uygulamalarıyla ilişkilendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, maddi imkânlardan yoksun ancak akademik açıdan başarılı öğrencilerin burs, kredi ve parasız yatılılık imkânlarından yararlanması için yönlendirme yapmış; ayrıca özel eğitime ve korunmaya muhtaç öğrenciler için özel tedbirler alınmasını sağlamıştır. Okul müdürünün bu uygulamaları 1739 sayılı Kanun'un öncelikle hangi temel ilkesiyle doğrudan örtüşmektedir?",
+      "siklar": {
+        "A": "Her yerde eğitim temel ilkesi ile",
+        "B": "Genellik ve eşitlik temel ilkesi ile",
+        "C": "Ferdin ve toplumun ihtiyaçları ilkesi ile",
+        "D": "Fırsat ve imkân eşitliği temel ilkesi ile",
+        "E": "Eğitimde sürekli planlılık ilkesi ile"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1739 sayılı Kanun'da maddi imkânlardan yoksun başarılı öğrencilere parasız yatılılık, burs ve kredi verilmesi ile özel eğitime ve korunmaya muhtaç çocuklar için özel tedbirler alınması doğrudan Fırsat ve İmkân Eşitliği ilkesinin gereğidir. En güçlü çeldirici olan Genellik ve Eşitlik ise ayrımcılık yapılmadan eğitim kurumlarının herkese açık olmasını ve imtiyaz yasağını ifade eder.",
+      "ilgili_kavramlar": ["Fırsat ve İmkân Eşitliği", "Parasız Yatılılık", "Burs ve Kredi", "Özel Eğitim"]
+    },
+    {
+      "id": "mev-1739-t1-s14",
+      "kazanim": "Yöneltme ilkesinin ortaöğretimde devam etmesinin amacını senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaöğretim kurumunda görevli rehberlik servisi, dokuzuncu sınıf öğrencilerinin ilgi ve yeteneklerindeki değişimleri objektif ölçme ve değerlendirme araçlarıyla yeniden inceleyerek bazı öğrencilerin kendilerine daha uygun programlara geçişini desteklemiştir. 1739 sayılı Kanun'a göre yöneltme sürecinin ilköğretimde başlamasına rağmen ortaöğretimde de sürdürülmesinin temel amacı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğrencilerin büyük bölümünü yalnızca yükseköğretime yönlendirmek",
+        "B": "Yanılmaları önlemek ve gelişmelere göre yeniden yöneltmek",
+        "C": "İlköğretimdeki rehberlik hizmetlerinin yükünü azaltmak",
+        "D": "Okullardaki ders saati sayılarını eşit olarak dağıtmak",
+        "E": "Hazırlık sınıflarına olan öğrenci talebini sınırlandırmak"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1739 sayılı Kanun'un ortaöğretimde yöneltmeye ilişkin hükmüne göre yöneltme ilköğretimde başlar; yanılmaları önlemek ve muhtemel gelişmelere göre yeniden yöneltmeyi sağlamak için ortaöğretimde de devam eder. Bu süreçte rehberlik hizmetleri ile objektif ölçme ve değerlendirme metotlarından yararlanılır.",
+      "ilgili_kavramlar": ["Yöneltme İlkesi", "Yeniden Yöneltme", "Objektif Ölçme ve Değerlendirme"]
+    },
+    {
+      "id": "mev-1739-t1-s15",
+      "kazanim": "İkinci görev kapsamındaki okul yöneticilerinin izin sistemini ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Kadrosunda öğretmen olarak bulunan bir eğitimci, on iki yıllık hizmet süresine sahipken ikinci görev olarak bir ortaokula müdür olarak görevlendirilmiştir. Ayrıca aynı ilçede altı yıllık hizmet süresi bulunan bir öğretmen de ilçe millî eğitim müdürlüğünde görevlendirilmiştir. 1739 sayılı Kanun'a göre bu iki personelin yıllık izin hakları aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Her ikisi de yaz tatilinde aralıksız iki ay izinli sayılırlar",
+        "B": "Okul müdürü iki ay, ilçe görevlisi ise yirmi gün yıllık izin alır",
+        "C": "Okul müdürü otuz gün, ilçe görevlisi ise yirmi gün yıllık izin alır",
+        "D": "Her ikisi de hizmet yılına bakılmaksızın otuz gün yıllık izin alır",
+        "E": "Okul müdürü yirmi gün, ilçe görevlisi ise otuz gün yıllık izin alır"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1739 sayılı Kanun'a göre ikinci görev olarak okul/kurum yöneticiliği verilenler ile il ve ilçe millî eğitim müdürlüklerinde görevlendirilen öğretmenler yaz tatili izni yerine yıllık izin sistemiyle izin kullanırlar. Buna göre hizmeti 10 yıla kadar (6 yıl) olan ilçe görevlisi 20 gün, hizmeti 10 yıldan fazla (12 yıl) olan okul müdürü ise 30 gün yıllık izin kullanır.",
+      "ilgili_kavramlar": ["İkinci Görev", "Yıllık İzin Sistemi", "20 Gün", "30 Gün"]
+    }
+  ]
+}

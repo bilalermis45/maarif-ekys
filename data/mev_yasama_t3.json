@@ -1,0 +1,340 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-anayasa",
+  "modul_adi": "T.C. Anayasası",
+  "test_no": 27,
+  "test_adi": "Yasama — Seri 3 (TBMM İçtüzüğü, Başkanlık Divanı, Bütçe ve Milletlerarası Antlaşmalar)",
+  "sorular": [
+    {
+      "id": "mev-yasama-t3-s01",
+      "kazanim": "TBMM Başkanlık Divanının anayasal oluşumunu oluşturan görevlileri ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre aşağıdakilerden hangisi Türkiye Büyük Millet Meclisi Başkanlık Divanını oluşturan görevliler arasında **yer almaz**?",
+      "siklar": {
+        "A": "Siyasi parti grup başkanvekilleri",
+        "B": "Türkiye Büyük Millet Meclisi Başkanı",
+        "C": "Türkiye Büyük Millet Meclisi Başkanvekilleri",
+        "D": "Meclis Genel Kurulu kâtip üyeleri",
+        "E": "Meclis yönetimindeki idare amirleri"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 94. maddesine göre TBMM Başkanlık Divanı; Meclis Başkanı, Başkanvekilleri, kâtip üyeler ve idare amirlerinden oluşur. En güçlü çeldirici olan siyasi parti grup başkanvekilleri ise kendi parti gruplarının yönetiminde görev alır ve doğrudan Başkanlık Divanı üyesi sayılmaz.",
+      "ilgili_kavramlar": [
+        "Başkanlık Divanı",
+        "TBMM Başkanı",
+        "Kâtip Üye",
+        "İdare Amiri"
+      ]
+    },
+    {
+      "id": "mev-yasama-t3-s02",
+      "kazanim": "Merkezî yönetim bütçe kanun teklifinin TBMM'ye sunulma süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre Cumhurbaşkanı, merkezî yönetim bütçe kanun teklifini malî yılbaşından en az kaç gün önce Türkiye Büyük Millet Meclisine sunar?",
+      "siklar": {
+        "A": "Otuz beş gün önce",
+        "B": "Kırk beş gün önce",
+        "C": "Yetmiş beş gün önce",
+        "D": "Elli beş gün önce",
+        "E": "Altmış beş gün önce"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anayasa'nın 161. maddesine göre Cumhurbaşkanı bütçe kanun teklifini malî yılbaşından en az yetmiş beş gün önce TBMM'ye sunar. En güçlü çeldirici olan elli beş gün ise teklifin TBMM Bütçe Komisyonunda görüşülüp karara bağlanması için öngörülen üst süredir.",
+      "ilgili_kavramlar": [
+        "Bütçe Kanun Teklifi",
+        "Yetmiş Beş Gün",
+        "Bütçe Komisyonu",
+        "Malî Yılbaşı"
+      ]
+    },
+    {
+      "id": "mev-yasama-t3-s03",
+      "kazanim": "Merkezî yönetim kesin hesap kanun teklifinin TBMM'ye sunulma süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre merkezî yönetim kesin hesap kanunu teklifi, ilgili olduğu malî yılın sonundan başlayarak en geç ne kadar sürede Türkiye Büyük Millet Meclisine sunulur?",
+      "siklar": {
+        "A": "Üç ay sonra",
+        "B": "Dört ay sonra",
+        "C": "Beş ay sonra",
+        "D": "Yedi ay sonra",
+        "E": "Altı ay sonra"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'nın 161. maddesine göre merkezî yönetim kesin hesap kanunu teklifi, ilgili olduğu malî yılın sonundan başlayarak en geç altı ay sonra Cumhurbaşkanı tarafından TBMM'ye sunulur. En güçlü çeldirici olan üç ay süresi ise kesin hesap teklifinin sunulma süresi değil, ara seçim kararının alınması gibi farklı anayasal takvimlerle ilişkilidir.",
+      "ilgili_kavramlar": [
+        "Kesin Hesap Kanunu",
+        "Altı Ay",
+        "Malî Yıl Sonu",
+        "Cumhurbaşkanı"
+      ]
+    },
+    {
+      "id": "mev-yasama-t3-s04",
+      "kazanim": "TBMM İçtüzüğünün anayasal niteliğini ve yargısal denetim durumunu ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre Türkiye Büyük Millet Meclisi İçtüzüğünün hukuki niteliği ve anayasal yargı denetimiyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Cumhurbaşkanlığı kararnamesi niteliğindedir ve Danıştay denetimine tabidir",
+        "B": "Parlamento kararı niteliğindedir ve Anayasa Mahkemesi denetimine tabidir",
+        "C": "Olağan kanun niteliğindedir ve yayımlanmadan önce Cumhurbaşkanı onaylar",
+        "D": "Yönetmelik niteliğindedir ve yalnızca şekil yönünden iptal davası açılır",
+        "E": "Yüksek yargı kararı niteliğindedir ve bütün yargı yollarına karşı kapalıdır"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "TBMM İçtüzüğü bir parlamento kararı niteliğinde olup kural olarak yargı denetimi dışında kalan parlamento kararlarının üç istisnasından biridir ve Anayasa Mahkemesi tarafından denetlenir. En güçlü çeldirici olan olağan kanun niteliği ifadesi yanlıştır çünkü İçtüzük Cumhurbaşkanının onayına sunulmaz ve doğrudan Meclis tarafından kabul edilip yayımlanır.",
+      "ilgili_kavramlar": [
+        "TBMM İçtüzüğü",
+        "Parlamento Kararı",
+        "Anayasa Mahkemesi",
+        "Yargısal Denetim"
+      ]
+    },
+    {
+      "id": "mev-yasama-t3-s05",
+      "kazanim": "TBMM Başkanının statüsü, görev süresi ve tarafsızlık kurallarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'na göre Türkiye Büyük Millet Meclisi Başkanı ile ilgili;\nI. Üye olduğu siyasi partinin Meclis içi veya dışındaki faaliyetlerine katılamaz.\nII. Bir yasama döneminde ilk seçilenin görev süresi iki yıl, ikinci seçilenin görev süresi o yasama döneminin sonuna kadardır.\nIII. Siyasi parti grupları TBMM Başkanlığı için ortak veya ayrı ayrı aday gösterebilir.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'nın 94. maddesine göre TBMM Başkanı partisiyle ilişiğini sürdürse de parti faaliyetlerine katılamaz ve bir yasama döneminde Başkanlık Divanı için iki seçim yapılarak ilki iki yıl, ikincisi dönem sonuna kadar görev yapar. III. öncül yanlıştır çünkü siyasi parti grupları Meclis Başkanlığı için aday gösteremez.",
+      "ilgili_kavramlar": [
+        "TBMM Başkanı",
+        "Tarafsızlık İlkesi",
+        "Görev Süresi",
+        "Siyasi Parti Grupları"
+      ]
+    },
+    {
+      "id": "mev-yasama-t3-s06",
+      "kazanim": "Milletlerarası antlaşmaların onaylanması ve normlar hiyerarşisindeki konumunu değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 90. maddesine göre milletlerarası antlaşmalarla ilgili;\nI. Uygun bulma kanununu TBMM çıkarır; antlaşmayı onaylama ve yayımlama yetkisi Cumhurbaşkanına aittir.\nII. Usulüne göre yürürlüğe konulmuş milletlerarası antlaşmalar kanun hükmündedir ve bunlar hakkında Anayasa'ya aykırılık iddiasıyla Anayasa Mahkemesine başvurulamaz.\nIII. Usulüne göre yürürlüğe konulmuş temel hak ve özgürlüklere ilişkin milletlerarası antlaşmalarla kanunların aynı konuda farklı hükümler içermesi hâlinde kanun hükümleri esas alınır.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 90. maddesine göre TBMM'nin uygun bulma kanununa dayanarak antlaşmayı Cumhurbaşkanı onaylar ve yayımlar; usulüne göre yürürlüğe giren antlaşmalar kanun hükmünde olup bunlara karşı Anayasa Mahkemesine iptal davası açılamaz. III. öncül yanlıştır çünkü temel hak ve özgürlüklere ilişkin milletlerarası antlaşmalarla kanunların çatışması hâlinde kanun değil, milletlerarası antlaşma hükümleri esas alınır.",
+      "ilgili_kavramlar": [
+        "Milletlerarası Antlaşmalar",
+        "Uygun Bulma Kanunu",
+        "Anayasa m. 90",
+        "Normlar Hiyerarşisi"
+      ]
+    },
+    {
+      "id": "mev-yasama-t3-s07",
+      "kazanim": "Bütçe ve kesin hesap kanunlarına ilişkin anayasal ilkeleri analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın bütçe ve kesin hesap düzenlemelerine göre;\nI. Bütçe kanununa, bütçe ile ilgili hükümler dışında hiçbir hüküm konulamaz.\nII. Sayıştay, genel uygunluk bildirimini ilişkin olduğu kesin hesap kanun teklifinin verilmesinden başlayarak en geç yetmiş beş gün içinde Meclise sunar.\nIII. Kesin hesap kanunu teklifi, yeni yıl bütçe kanunu teklifinden ayrı bir oturumda görüşülür ve en az bir ay sonra karara bağlanır.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 161. maddesine göre bütçe kanununa bütçe dışı hüküm konulamaz ve Sayıştay genel uygunluk bildirimini kesin hesap kanun teklifinin verilmesinden itibaren en geç yetmiş beş gün içinde TBMM'ye sunar. III. öncül yanlıştır çünkü kesin hesap kanunu teklifi, yeni yıl bütçe kanunu teklifiyle birlikte görüşülür ve karara bağlanır.",
+      "ilgili_kavramlar": [
+        "Bütçe Kanunu",
+        "Genel Uygunluk Bildirimi",
+        "Sayıştay",
+        "Kesin Hesap Teklifi"
+      ]
+    },
+    {
+      "id": "mev-yasama-t3-s08",
+      "kazanim": "Başkanlık Divanında siyasi parti gruplarının temsil esaslarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'na göre Türkiye Büyük Millet Meclisi Başkanlık Divanının oluşumu ve görevlendirilmesiyle ilgili;\nI. Siyasi parti grupları, Meclisteki üye sayıları oranında Başkanlık Divanına katılır.\nII. Başkanlık Divanı seçimleri bir yasama döneminde iki kez yenilenir.\nIII. TBMM Başkanı, Genel Kurulda yapılan kanun oylamalarında oy kullanabilir.\nifadelerinden hangileri **yanlıştır**?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'nın 94. maddesine göre siyasi parti grupları üye sayıları oranında Başkanlık Divanına katılır ve bir yasama döneminde Başkanlık Divanı için iki seçim yapılır; bu nedenle I ve II. öncüller doğrudur. III. öncül ise yanlıştır çünkü TBMM Başkanı ve oturumu yöneten Başkanvekili, Meclis çalışmalarındaki tarafsızlık ilkesi gereği oy kullanamaz.",
+      "ilgili_kavramlar": [
+        "Başkanlık Divanı",
+        "Oransal Temsil",
+        "Oy Kullanma Yasağı",
+        "Yasama Dönemi"
+      ]
+    },
+    {
+      "id": "mev-yasama-t3-s09",
+      "kazanim": "TBMM'nin uygun bulma kanunundan istisna tutulan milletlerarası antlaşmaları ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 90. maddesine göre;\nI. Ekonomik, ticari veya teknik ilişkileri düzenleyen ve süresi bir yılı aşmayan antlaşmalar,\nII. Devlet maliyesi bakımından bir yüklenme getirmeyen ve kişi hâllerine dokunmayan antlaşmalar,\nIII. Türk kanunlarına değişiklik getiren her türlü milletlerarası antlaşma\ndurumlarından hangilerinde antlaşmanın TBMM tarafından bir kanunla uygun bulunması şartı aranmaz?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anayasa'nın 90. maddesine göre ekonomik, ticari veya teknik ilişkileri düzenleyip süresi bir yılı aşmayan, Devlet maliyesine yüklenme getirmeyen, kişi hâllerine ve Türklerin yabancı memleketlerdeki mülkiyet haklarına dokunmayan antlaşmalar yayımlanma ile yürürlüğe konulabilir. III. öncül yanlıştır çünkü Türk kanunlarına değişiklik getiren her türlü antlaşma için mutlaka TBMM'nin uygun bulma kanunu gerekir.",
+      "ilgili_kavramlar": [
+        "Uygun Bulma İstisnası",
+        "Bir Yıl Şartı",
+        "Kanun Değişikliği",
+        "Anayasa m. 90"
+      ]
+    },
+    {
+      "id": "mev-yasama-t3-s10",
+      "kazanim": "TBMM İçtüzüğü, siyasi parti grupları ve toplantı/karar yeter sayılarını birlikte değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Büyük Millet Meclisinin çalışma düzenine ilişkin;\nI. Meclis, kendi çalışmalarını İçtüzük hükümlerine göre yürütür ve İçtüzükteki parti grupları en az yirmi üyeden meydana gelir.\nII. TBMM Genel Kurulunun toplantı yeter sayısı üye tam sayısının üçte biri olan iki yüz milletvekilidir.\nIII. Genel Kurulda karar yeter sayısı hiçbir suretle üye tam sayısının dörtte birinin bir fazlası olan yüz elli birden az olamaz.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'nın 95 ve 96. maddelerine göre TBMM çalışmalarını kendi yaptığı İçtüzük uyarınca yürütür, siyasi parti grupları en az 20 milletvekilinden oluşur. Ayrıca olağan toplantı yeter sayısı 200 (1/3) ve karar yeter sayısının alt sınırı 151 (1/4 + 1) milletvekilidir; dolayısıyla üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "TBMM İçtüzüğü",
+        "Siyasi Parti Grubu",
+        "Toplantı Yeter Sayısı",
+        "Karar Yeter Sayısı"
+      ]
+    },
+    {
+      "id": "mev-yasama-t3-s11",
+      "kazanim": "TBMM Başkanlığı seçim turlarını ve yeter sayılarını uygulamalı olayda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yeni yasama döneminin başında yapılan TBMM Başkanlığı seçiminde üç aday yarışmıştır. Birinci ve ikinci oylamalarda en yüksek oyu alan aday 365 oyda kalmış, üçüncü oylamada ise adaylardan biri 305 oy almıştır. Bu seçim sonucuna göre izlenecek anayasal süreç aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Birinci turda 360 oy aşıldığından aday daha ilk turda TBMM Başkanı seçilmiştir",
+        "B": "Üçüncü turda 301 oy aşıldığından aday TBMM Başkanı seçilmiştir",
+        "C": "Üçüncü turda 400 oy sağlanamadığından dördüncü oylama turuna geçilmesi gerekir",
+        "D": "Üçüncü turda nitelikli çoğunluk oluşmadığından yeni adaylarla süreç başa döner",
+        "E": "İkinci turda üçte iki çoğunluk bulunamadığından seçim Cumhurbaşkanına bırakılır"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 94. maddesine göre TBMM Başkanlığı seçiminde birinci ve ikinci turlarda üye tam sayısının üçte ikisi olan 400, üçüncü turda ise salt çoğunluk olan 301 oy aranır; olayda üçüncü turda 305 oy alındığından aday başkan seçilmiştir. En güçlü çeldirici olan dördüncü tura geçilmesi ise yalnızca üçüncü turda 301 oy sağlanamadığı takdirde gündeme gelir.",
+      "ilgili_kavramlar": [
+        "TBMM Başkanlık Seçimi",
+        "Salt Çoğunluk",
+        "Üçte İki Çoğunluk",
+        "Dört Turlu Seçim"
+      ]
+    },
+    {
+      "id": "mev-yasama-t3-s12",
+      "kazanim": "Bütçe kanun teklifinin komisyon ve Genel Kurul takvimini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı tarafından hazırlanan merkezî yönetim bütçe kanun teklifi, malî yılbaşından seksen gün önce TBMM'ye sunulmuştur. Teklifin Bütçe Komisyonuna havale edilmesinin ardından süreç planlanmaktadır. Anayasa'ya göre bu aşamadan sonra aşağıdaki takvim adımlarından hangisi uygulanır?",
+      "siklar": {
+        "A": "Komisyon en çok altmış beş günde tamamlar ve metni Cumhurbaşkanı onayına gönderir",
+        "B": "Komisyon en çok kırk beş günde tamamlar ve metin doğrudan Resmî Gazete'de yayımlanır",
+        "C": "Komisyon en çok otuz beş günde tamamlar ve metni önce Sayıştay onayına sunar",
+        "D": "Komisyon en çok elli beş günde kabul eder ve metin Genel Kurulda karara bağlanır",
+        "E": "Komisyon en çok yetmiş beş günde kabul eder ve metni yeni yıla erteler"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'nın 161. maddesine göre TBMM'ye sunulan bütçe kanun teklifi Bütçe Komisyonunda elli beş gün içinde görüşülerek kabul edilir ve oluşan metin Genel Kurulda görüşülüp malî yılbaşına kadar karara bağlanır. En güçlü çeldirici olan yetmiş beş gün süresi, bütçe teklifinin komisyonda görüşülme süresi değil Cumhurbaşkanının teklifi TBMM'ye sunma süresidir.",
+      "ilgili_kavramlar": [
+        "Bütçe Komisyonu",
+        "Elli Beş Gün",
+        "Genel Kurul",
+        "Malî Yılbaşı"
+      ]
+    },
+    {
+      "id": "mev-yasama-t3-s13",
+      "kazanim": "Temel haklara ilişkin milletlerarası antlaşma ile kanun çatışmasını uygulamalı olayda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğünde görülen disiplin uyuşmazlığında, kamu görevlisinin sendikal haklarına ilişkin olarak usulüne göre yürürlüğe konulmuş bir milletlerarası antlaşma hükmü ile yürürlükteki bir kanun maddesinin birbiriyle çeliştiği anlaşılmıştır. Anayasa'nın 90. maddesi uyarınca uygulanması gereken hukuk kuralı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Temel haklara ilişkin milletlerarası antlaşma hükmü esas alınarak karar verilir",
+        "B": "Yürürlük tarihi daha yeni olan iç hukuk kanunu hükmü öncelikle uygulanır",
+        "C": "İdare kendi takdir yetkisine dayanarak daha genel olan hükmü tercih eder",
+        "D": "Anayasa Mahkemesi çelişkiyi giderinceye kadar bütün disiplin işlemleri durdurulur",
+        "E": "Danıştaydan istişari görüş alınmadan hiçbir hukuki norm doğrudan uygulanamaz"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 90. maddesinin son fıkrasına göre usulüne göre yürürlüğe konulmuş temel hak ve özgürlüklere ilişkin milletlerarası antlaşmalarla kanunların aynı konuda farklı hükümler içermesi nedeniyle çıkabilecek uyuşmazlıklarda milletlerarası antlaşma hükümleri esas alınır. En güçlü çeldirici olan sonraki tarihli kanunun uygulanması kuralı, yalnızca eşit düzeydeki iki iç hukuk kanunu çatıştığında geçerlidir.",
+      "ilgili_kavramlar": [
+        "Anayasa m. 90",
+        "Temel Hak Antlaşmaları",
+        "Norm Çatışması",
+        "Sendikal Haklar"
+      ]
+    },
+    {
+      "id": "mev-yasama-t3-s14",
+      "kazanim": "Kesin hesap kanunu ve Sayıştay genel uygunluk bildirimi süresini uygulamalı olayda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "2026 malî yılına ait merkezî yönetim kesin hesap kanunu teklifi, Cumhurbaşkanı tarafından 2027 yılı haziran ayı sonunda Türkiye Büyük Millet Meclisine sunulmuştur. Sayıştay denetim ekipleri ise bu teklife ilişkin genel uygunluk bildiriminin Meclise verileceği son tarihi planlamaktadır. Anayasa'ya göre Sayıştay genel uygunluk bildirimini hangi süre içinde TBMM'ye sunmalıdır?",
+      "siklar": {
+        "A": "Teklifin verildiği tarihten itibaren en geç otuz gün içinde",
+        "B": "Teklifin verildiği tarihten itibaren en geç kırk beş gün içinde",
+        "C": "Teklifin verildiği tarihten itibaren en geç elli beş gün içinde",
+        "D": "Teklifin verildiği tarihten başlayarak en geç altmış gün içinde",
+        "E": "Teklifin verilmesinden itibaren en geç yetmiş beş gün içinde"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'nın 161. maddesine göre Sayıştay, genel uygunluk bildirimini ilişkin olduğu kesin hesap kanun teklifinin TBMM'ye verilmesinden başlayarak en geç yetmiş beş gün içinde Meclise sunar. En güçlü çeldirici olan elli beş gün ise kesin hesap teklifi veya Sayıştay bildirimi için değil bütçe teklifinin Bütçe Komisyonunda görüşülmesi için tanınan süredir.",
+      "ilgili_kavramlar": [
+        "Kesin Hesap Kanunu",
+        "Genel Uygunluk Bildirimi",
+        "Sayıştay",
+        "Yetmiş Beş Gün"
+      ]
+    },
+    {
+      "id": "mev-yasama-t3-s15",
+      "kazanim": "TBMM İçtüzüğü değişikliğine karşı Anayasa Mahkemesinde iptal davası yolunu senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "TBMM Genel Kurulu, komisyonların çalışma sürelerini kısaltan bir İçtüzük değişikliğini kabul ederek Resmî Gazete'de yayımlamıştır. Ana muhalefet partisi grubu, bu değişikliğin milletvekillerinin yasama sürecine katılım hakkını ve Anayasa'yı ihlal ettiğini ileri sürmektedir. Bu işlemle ilgili anayasal yargı denetimi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Parlamento kararları denetlenemeyeceğinden hiçbir yargı yoluna başvurulamaz",
+        "B": "Yürütme yetkisine ilişkin olmadığından iptal davası Danıştayda açılır",
+        "C": "TBMM İçtüzüğü istisna olduğundan Anayasa Mahkemesinde iptal davası açılabilir",
+        "D": "Değişiklik metni önce Cumhurbaşkanına gönderilerek geri çevirme talep edilir",
+        "E": "Yalnızca milletvekillerinin üçte ikisi birlikte başvurduğunda şekil denetimi yapılır"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kural olarak parlamento kararları anayasal yargı denetimine tabi değildir; ancak TBMM İçtüzüğü, yasama dokunulmazlığının kaldırılması ve milletvekilliğinin düşürülmesi kararları bu kuralın üç istisnasıdır ve Anayasa Mahkemesi denetimine tabidir. En güçlü çeldirici olan yargı yolunun kapalı olduğu seçeneği, genel kuralı doğru hatırlamakla birlikte İçtüzüğe tanınan anayasal istisnayı gözden kaçırmaktadır.",
+      "ilgili_kavramlar": [
+        "TBMM İçtüzüğü",
+        "İptal Davası",
+        "Parlamento Kararı İstisnası",
+        "Anayasa Mahkemesi"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5018",
+  "modul_adi": "5018 Sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+  "test_no": 3,
+  "test_adi": "5018 Sayılı Kanun — Derinlik Testi 3 (Harcama Süreci, Görevliler, Bütçe İlkeleri ve İç Kontrol)",
+  "sorular": [
+    {
+      "id": "mev-5018-t3-s01",
+      "kazanim": "5018 sayılı Kanun'un kapsamına giren ve kapsam dışında kalan kamu kurumlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre aşağıdakilerden hangisi bu Kanun'un kapsamı içinde **yer almaz**?",
+      "siklar": {
+        "A": "Genel bütçe kapsamındaki kamu idareleri",
+        "B": "Kamu İktisadi Teşebbüsleri ve bağlı ortaklıkları",
+        "C": "Düzenleyici ve denetleyici kurumlar ile kurullar",
+        "D": "Sosyal Güvenlik Kurumu ve Türkiye İş Kurumu",
+        "E": "İl özel idareleri, belediyeler ve bağlı birlikler"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 2'nci maddesine göre Kanun; merkezî yönetim kapsamındaki kamu idareleri (genel bütçe, özel bütçe, düzenleyici ve denetleyici kurumlar), sosyal güvenlik kurumları ve mahallî idarelerden oluşan genel yönetim kapsamındaki kamu idarelerini kapsar. B şıkkındaki Kamu İktisadi Teşebbüsleri (KİT), Türkiye Cumhuriyet Merkez Bankası ve döner sermayeli işletmeler Kanun kapsamı dışındadır; en güçlü çeldirici olan C şıkkındaki düzenleyici ve denetleyici kurumlar ise III sayılı cetvelde yer alarak Kanun kapsamına girmektedir.",
+      "ilgili_kavramlar": [
+        "5018 sayılı Kanun",
+        "Genel Yönetim Kapsamı",
+        "KİT",
+        "Düzenleyici ve Denetleyici Kurumlar"
+      ]
+    },
+    {
+      "id": "mev-5018-t3-s02",
+      "kazanim": "Bakanların idarelerinin amaç, hedef ve stratejileri hakkında kamuoyunu bilgilendirme zamanını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre bakanlar, idarelerinin amaçlarını, hedeflerini, stratejilerini ve yıllık programlarını her mali yılın hangi zaman dilimi içinde kamuoyuna bilgilendirir?",
+      "siklar": {
+        "A": "Her mali yılın ilk üç ayı (Ocak-Mart) içinde",
+        "B": "Her mali yılın son ayı (Aralık) içerisinde",
+        "C": "Her mali yılın ilk altı ayı (Ocak-Haziran) içinde",
+        "D": "Her mali yılın ikinci ayı (Şubat) sonuna kadar",
+        "E": "Her mali yılın ilk ayı (Ocak) içinde"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 10'uncu maddesi uyarınca bakanlar, kamu kaynaklarının etkili, ekonomik ve verimli kullanılmasından Cumhurbaşkanına karşı sorumludur ve idarelerinin amaçlarını, hedeflerini, stratejilerini, varlıklarını, yükümlülüklerini ve yıllık performans programlarını her mali yılın ilk ayı (Ocak) içinde kamuoyuna bilgilendirirler. En güçlü çeldirici olan A şıkkındaki ilk üç ay ifadesi ise üçer aylık mali istatistik yayımlama dönemleriyle karıştırılmaktadır.",
+      "ilgili_kavramlar": [
+        "Bakanların Sorumluluğu",
+        "Malî Saydamlık",
+        "Ocak Ayı",
+        "Kamuoyunu Bilgilendirme"
+      ]
+    },
+    {
+      "id": "mev-5018-t3-s03",
+      "kazanim": "Harcama sürecinde gerçekleştirme görevlisinin tanım ve görevlerini diğer mali görevlilerden ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre harcama talimatı üzerine işin yaptırılması, mal veya hizmetin alınması, teslim almaya ilişkin işlemlerin yapılması ve ödeme için gerekli belgelerin hazırlanması görevi aşağıdakilerden hangisine aittir?",
+      "siklar": {
+        "A": "Gerçekleştirme görevlisine",
+        "B": "Muhasebe yetkilisi mutemedine",
+        "C": "İç denetim birimi başkanına",
+        "D": "Strateji geliştirme dairesi başkanına",
+        "E": "Bakanlık üst yöneticisi vekiline"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 33'üncü maddesine göre harcama talimatı üzerine işin yaptırılması, mal veya hizmetin alınması, teslim almaya ilişkin işlemlerin yapılması, belgelendirilmesi ve ödeme için gerekli belgelerin hazırlanması görevlerini yürütenler gerçekleştirme görevlileridir. En güçlü çeldirici olan B şıkkındaki muhasebe yetkilisi mutemedi ise harcama sürecindeki teslim alma ve belge hazırlamadan değil, tahsilat ve ödeme mutemetliği işlerinden sorumludur.",
+      "ilgili_kavramlar": [
+        "Gerçekleştirme Görevlisi",
+        "Harcama Talimatı",
+        "Giderin Gerçekleştirilmesi",
+        "Ödeme Belgeleri"
+      ]
+    },
+    {
+      "id": "mev-5018-t3-s04",
+      "kazanim": "Kamu Yatırım Programının Resmî Gazete'de yayımlanma süresini ve yetkili mercii bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre Kamu Yatırım Programı, Merkezî Yönetim Bütçe Kanununun yürürlüğe girmesinden sonra en geç kaç gün içinde Cumhurbaşkanı kararıyla Resmî Gazete'de yayımlanır?",
+      "siklar": {
+        "A": "Bütçe kanununun yürürlüğünden sonra en geç yedi gün içinde",
+        "B": "Bütçe kanununun yürürlüğünden sonra en geç on gün içinde",
+        "C": "Bütçe kanununun yürürlüğünden sonra en geç otuz gün içinde",
+        "D": "Bütçe kanununun yürürlüğünden sonra en geç on beş gün içinde",
+        "E": "Bütçe kanununun yürürlüğünden sonra en geç kırk beş gün içinde"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 19'uncu maddesine göre Kamu Yatırım Programı, merkezî yönetim bütçe kanununa uygun olarak bütçe kanununun yürürlüğe girmesini izleyen on beş gün içinde Cumhurbaşkanı kararıyla Resmî Gazete'de yayımlanır. En güçlü çeldirici olan C şıkkındaki otuz günlük süre ise malî yılın bitimini izleyen mahsup dönemi süresiyle karıştırılmaktadır.",
+      "ilgili_kavramlar": [
+        "Kamu Yatırım Programı",
+        "On Beş Gün",
+        "Cumhurbaşkanı Kararı",
+        "Resmî Gazete"
+      ]
+    },
+    {
+      "id": "mev-5018-t3-s05",
+      "kazanim": "5018 sayılı Kanun'da yer alan çok yıllı bütçeleme, gayri safi gösterim ve bütçe ilkelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nda düzenlenen bütçe ilkeleriyle ilgili olarak:\nI. Bütçeler, stratejik planlar dikkate alınarak izleyen iki yılın bütçe tahminleriyle birlikte görüşülür ve değerlendirilir.\nII. Bütçelerde belirli gelirlerin belirli giderlere tahsis edilmemesi ve tüm gelir ve giderlerin gayri safi olarak gösterilmesi esastır.\nIII. Kamu yararının gerektirdiği hâllerde bütçe kanunlarında bütçeyi ilgilendirmeyen personel ve teşkilat hükümlerine de yer verilebilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 13'üncü maddesine göre bütçeler stratejik planlar dikkate alınarak izleyen iki yılın bütçe tahminleriyle birlikte görüşülür; ayrıca belirli gelirlerin belirli giderlere tahsis edilmemesi (adem-i tahsis) ve tüm gelir-giderlerin gayri safi olarak gösterilmesi esastır. III. öncül yanlıştır; çünkü Kanun'da açıkça bütçelerde bütçeyi ilgilendirmeyen hususlara yer verilmeyeceği hükme bağlanmıştır.",
+      "ilgili_kavramlar": [
+        "Bütçe İlkeleri",
+        "Çok Yıllı Bütçeleme",
+        "Gayri Safi İlkesi",
+        "Adem-i Tahsis"
+      ]
+    },
+    {
+      "id": "mev-5018-t3-s06",
+      "kazanim": "Harcama talimatının zorunlu unsurlarını ve harcama yetkilisinin sorumluluk alanını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun harcama talimatı ve sorumluluğa ilişkin hükümlerine göre:\nI. Bütçelerden harcama yapılabilmesi, harcama yetkilisinin harcama talimatı vermesiyle mümkündür.\nII. Harcama talimatlarında hizmet gerekçesi, yapılacak işin konusu ve tutarı, süresi, kullanılabilir ödeneği, gerçekleştirme usulü ve gerçekleştirmeyle görevli olanlara ilişkin bilgiler yer alır.\nIII. Harcama yetkilileri yalnızca kullanılabilir ödenek tutarından sorumlu olup harcama talimatlarının mevzuata uygunluğundan sorumlu tutulamazlar.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 32'nci maddesi uyarınca bütçelerden harcama yapılabilmesi harcama yetkilisinin harcama talimatı vermesiyle mümkündür ve talimatta hizmet gerekçesi, işin konusu, tutarı, süresi, kullanılabilir ödeneği, gerçekleştirme usulü ile görevliler yer alır. III. öncül yanlıştır; çünkü harcama yetkilileri talimatların bütçe ilke ve esaslarına, kanun ve diğer mevzuata uygun olmasından ile ödeneklerin etkili, ekonomik ve verimli kullanılmasından doğrudan sorumludur.",
+      "ilgili_kavramlar": [
+        "Harcama Talimatı",
+        "Harcama Yetkilisi",
+        "Mevzuata Uygunluk",
+        "Ödenek Kullanımı"
+      ]
+    },
+    {
+      "id": "mev-5018-t3-s07",
+      "kazanim": "Muhasebe yetkilisinin statüsü ile ödeme aşamasındaki kontrol yükümlülük ve sınırlarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nda muhasebe hizmeti ve muhasebe yetkilisiyle ilgili olarak:\nI. Memuriyet kadro ve unvanlarının muhasebe yetkilisi niteliğine etkisi yoktur.\nII. Muhasebe yetkilileri ödeme aşamasında yetkililerin imzasını, ödemeye ilişkin belgelerin tam olmasını, maddi hata bulunup bulunmadığını ve hak sahibinin kimliğini kontrol etmekle yükümlüdür.\nIII. Muhasebe yetkilileri gerekli gördükleri hâllerde ilgili mevzuatında düzenlenmemiş ek belgeleri de harcama biriminden isteyebilirler.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 61'inci maddesine göre muhasebe hizmetlerini yürütenler muhasebe yetkilisidir, memuriyet kadro ve unvanlarının bu niteliğe etkisi yoktur ve muhasebe yetkilisi ödeme aşamasında imza, belge tamlığı, maddi hata ve hak sahibi kimliği olmak üzere dört unsuru kontrol eder. III. öncül yanlıştır; çünkü Kanun açıkça muhasebe yetkililerinin ilgili mevzuatında düzenlenmiş belgeler dışında belge arayamayacağını hükme bağlamıştır.",
+      "ilgili_kavramlar": [
+        "Muhasebe Yetkilisi",
+        "Ödeme Kontrolü",
+        "Maddi Hata",
+        "Belge Sınırı"
+      ]
+    },
+    {
+      "id": "mev-5018-t3-s08",
+      "kazanim": "Merkezî yönetim bütçesinin hazırlanma ve TBMM'ye sunulma takvimini öncüllü yapıda çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun merkezî yönetim bütçesinin hazırlanması ve sunulması takvimine göre:\nI. Kamu idareleri bütçe gelir ve gider tekliflerini gerekçeli olarak hazırlayıp yetkililerince imzalanmış olarak en geç Eylül ayı sonuna kadar Cumhurbaşkanlığına gönderir.\nII. Merkezî yönetim bütçe kanun teklifi malî yılbaşından en az yetmiş beş gün önce Cumhurbaşkanı tarafından Türkiye Büyük Millet Meclisine sunulur.\nIII. Bütçe Hazırlama Rehberi ile Yatırım Programı Hazırlama Rehberi en geç Ekim ayının on beşine kadar Resmî Gazete'de yayımlanır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 16, 17 ve 18'inci maddeleri uyarınca kamu idareleri bütçe tekliflerini en geç Eylül ayı sonuna kadar Cumhurbaşkanlığına gönderir; merkezî yönetim bütçe kanun teklifi de malî yılbaşından en az yetmiş beş gün önce Cumhurbaşkanı tarafından TBMM'ye sunulur. III. öncül yanlıştır; çünkü Bütçe Hazırlama Rehberi ile Yatırım Programı Hazırlama Rehberi Ekim ayının değil, en geç Eylül ayının on beşine kadar Resmî Gazete'de yayımlanır.",
+      "ilgili_kavramlar": [
+        "Bütçe Takvimi",
+        "Yetmiş Beş Gün",
+        "Bütçe Hazırlama Rehberi",
+        "Eylül Ayı Sonu"
+      ]
+    },
+    {
+      "id": "mev-5018-t3-s09",
+      "kazanim": "5018 sayılı Kanun'da tanımlanan kamu geliri ve kamu gideri kalemlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nda tanımlanan kamu geliri ve kamu gideri kavramlarıyla ilgili olarak:\nI. Borçlanma araçlarının iskontolu satışından doğan farklar ile ekonomik, malî ve sosyal transferler kamu gideri kapsamındadır.\nII. Borçlanma araçlarının primli satışı suretiyle elde edilen gelirler ile faiz, zam ve ceza gelirleri kamu geliri kapsamındadır.\nIII. Sosyal güvenlik primi kesintileri ve taşınır-taşınmazlardan elde edilen gelirler kamu geliri olarak kabul edilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 3'üncü maddesindeki tanımlara göre borçlanma araçlarının iskontolu satışından doğan farklar ile transferler kamu gideri; borçlanma araçlarının primli satış gelirleri, faiz-zam-ceza gelirleri, sosyal güvenlik primi kesintileri ve taşınır-taşınmaz gelirleri ise kamu geliri kapsamındadır. B şıkkını seçtiren en güçlü yanılgı, sosyal güvenlik primi kesintilerinin kamu geliri sayılmayacağını düşünmektir.",
+      "ilgili_kavramlar": [
+        "Kamu Gideri",
+        "Kamu Geliri",
+        "İskontolu Satış Farkı",
+        "Primli Satış Geliri"
+      ]
+    },
+    {
+      "id": "mev-5018-t3-s10",
+      "kazanim": "Özel gelirlerde ödenek sınırını ve idare içi destek hizmetleri harcama yetkisi esasını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nda özel gelirler ve idare içi malî işlemlerle ilgili olarak:\nI. Malî yıl içinde kullanılabilecek özel ödenek miktarı tahsil edilen özel gelir tutarını geçemez; tahsil edilen özel gelirlerin ödenek tutarını aşması hâlinde ödenek eklenemez.\nII. Alım, satım, yapım ve bakım-onarım işlerinden idarenin tamamını ilgilendirenler destek hizmetlerini yürüten birim, sadece harcama birimlerini ilgilendirenler ise harcama birimleri tarafından gerçekleştirilir.\nIII. Harcama biriminin talebi ve üst yöneticinin onayıyla destek hizmetleri birimince yapılan bir işlemde harcama yetkililiği görevi de destek hizmetleri birimine devredilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 39 ve 60'ıncı maddeleri uyarınca tahsil edilen özel gelirlerin ödenek tutarını aşması hâlinde ödenek eklenemez; ayrıca idarenin tamamını ilgilendiren alım-yapım işleri destek hizmetleri birimince, sadece harcama birimlerini ilgilendirenler ise harcama birimlerince yürütülür. III. öncül yanlıştır; çünkü harcama biriminin talebi ve üst yönetici onayıyla bu işler destek hizmetlerince yapılsa bile harcama yetkililiği görevi harcama biriminin uhdesinde kalır.",
+      "ilgili_kavramlar": [
+        "Özel Gelirler",
+        "Destek Hizmetleri Birimi",
+        "Harcama Yetkililiği",
+        "Ödenek Ekleme Yasağı"
+      ]
+    },
+    {
+      "id": "mev-5018-t3-s11",
+      "kazanim": "Destek hizmetlerince yürütülen harcama işlemlerinde yetki esası ile ön malî kontrol yasağını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğünde bir şube müdürlüğü, yalnızca kendi birimini ilgilendiren donatım alımının destek hizmetleri birimince yapılmasını talep etmiş ve üst yönetici de bu talebi onaylamıştır. Aynı müdürlükte, malî hizmetler biriminde ön malî kontrol görevini yürüten bir personel, bu alımın gerçekleştirme sürecinde görevlendirilmiştir. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre bu iki uygulamaya ilişkin doğru değerlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Harcama yetkililiği ilgili şubede kalır; ön malî kontrol görevlisi işlem sürecinde görev alamaz.",
+        "B": "Harcama yetkililiği destek birimine geçer; ön malî kontrol görevlisi komisyonda yer alabilir.",
+        "C": "Üst yönetici onay verse de destek birimi alım yapamaz; ön malî kontrol görevlisi ödeme yapabilir.",
+        "D": "Her iki işlem de mevzuata uygundur; yalnızca harcama talimatını muhasebe yetkilisi imzalar.",
+        "E": "Harcama yetkililiği üst yöneticiye geçer; ön malî kontrol görevlisi yalnızca ihalede görev alır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 60'ıncı maddesine göre yalnızca harcama birimlerini ilgilendiren alım ve onarım işleri, harcama yetkililiği görevi harcama biriminin uhdesinde kalmak şartıyla birimin talebi ve üst yöneticinin onayıyla destek hizmetleri birimince yapılabilir. Ayrıca aynı maddede malî hizmetler biriminde ön malî kontrol görevini yürütenlerin malî işlem sürecinde görev alamayacakları açıkça yasaklanmıştır; bu nedenle B şıkkı her iki kurala da aykırıdır.",
+      "ilgili_kavramlar": [
+        "Ön Malî Kontrol",
+        "Görevler Ayrılığı",
+        "Destek Hizmetleri",
+        "Harcama Yetkililiği"
+      ]
+    },
+    {
+      "id": "mev-5018-t3-s12",
+      "kazanim": "Muhasebe yetkilisinin ödeme aşamasındaki kontrol yetkisinin sınırlarını senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir kamu idaresinde mal alımına ilişkin ödeme emri belgesini inceleyen muhasebe yetkilisi; yetkililerin imzalarının tamam olduğunu, mevzuatında sayılan belgelerin eksiksiz bulunduğunu, maddi hata olmadığını ve hak sahibinin kimlik bilgilerinin doğru olduğunu belirlemiştir. Buna rağmen muhasebe yetkilisi, ilgili mevzuatta öngörülmemiş ek bir piyasa fiyat tutanağı talep ederek ödemeyi bekletmiştir. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre muhasebe yetkilisinin bu tutumu nasıl değerlendirilir?",
+      "siklar": {
+        "A": "Yerindedir; muhasebe yetkilisi kamu zararını önlemek için her türlü ek belgeyi isteyebilir.",
+        "B": "Mevzuata aykırıdır; muhasebe yetkilisi mevzuatta sayılanlar dışında belge arayamaz.",
+        "C": "Yerindedir; yalnızca üst yöneticinin yazılı izniyle mevzuat dışı belge talep etmesi mümkündür.",
+        "D": "Mevzuata aykırıdır; muhasebe yetkilisi ödeme aşamasında maddi hata kontrolü dahi yapamaz.",
+        "E": "Kısmen yerindedir; piyasa fiyat tutanağı yalnızca mal alımlarında isteğe bağlı istenebilir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 61'inci maddesi uyarınca muhasebe yetkilileri ödeme aşamasında yetkililerin imzasını, ödemeye ilişkin ilgili mevzuatında sayılan belgelerin tam olmasını, maddi hata bulunup bulunmadığını ve hak sahibinin kimliğini kontrol eder; ancak ilgili mevzuatında düzenlenmiş belgeler dışında belge arayamaz. En güçlü çeldirici olan A şıkkı muhasebe yetkilisine sınırsız ek belge isteme yetkisi tanıdığı için Kanun'a açıkça aykırıdır.",
+      "ilgili_kavramlar": [
+        "Muhasebe Yetkilisi",
+        "Ödeme Emri Belgesi",
+        "Belge Arama Yasağı",
+        "Dört Kontrol Unsuru"
+      ]
+    },
+    {
+      "id": "mev-5018-t3-s13",
+      "kazanim": "İç denetçinin raporlama hattı ve asli görev dışındaki görevlendirme yasağını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir bakanlıkta görev yapan iç denetçi, tamamladığı denetim raporunu doğrudan ilgili harcama biriminin genel müdürüne sunmuştur. Aynı dönemde bakanlık üst yöneticisi, personel yetersizliği gerekçesiyle bu iç denetçiyi geçici süreyle mal alım ihale komisyonunda üye olarak görevlendirmiştir. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre bu senaryodaki iki aykırılık aşağıdakilerin hangisinde doğru belirtilmiştir?",
+      "siklar": {
+        "A": "Rapor Sayıştay'a sunulmalıydı; iç denetçi yalnızca disiplin komisyonlarında görev alabilir.",
+        "B": "Rapor muhasebe yetkilisine sunulmalıydı; ihale komisyonunda görevlendirme için İDKK izni gerekir.",
+        "C": "Rapor doğrudan Bakana sunulmalıydı; iç denetçi yılda en fazla bir ay başka görev yapabilir.",
+        "D": "Rapor doğrudan üst yöneticiye sunulmalıydı; iç denetçiye asli görevi dışında görev verilemez.",
+        "E": "Rapor mali hizmetler birimine sunulmalıydı; iç denetçi yalnızca ön malî kontrolde çalışabilir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 64'üncü maddesine göre iç denetçiler raporlarını doğrudan üst yöneticiye sunarlar; ayrıca iç denetçi görevinde bağımsızdır ve iç denetçiye asli görevi dışında hiçbir görev verilemez ve yaptırılamaz. En güçlü çeldirici olan B şıkkı ise İDKK izniyle ihale komisyonunda görevlendirme yapılabileceğini öne sürdüğü için iç denetçinin kesin görev bağımsızlığı kuralına aykırıdır.",
+      "ilgili_kavramlar": [
+        "İç Denetçi",
+        "Doğrudan Üst Yöneticiye Raporlama",
+        "Görev Bağımsızlığı",
+        "Asli Görev Dışı Yasağı"
+      ]
+    },
+    {
+      "id": "mev-5018-t3-s14",
+      "kazanim": "Mahallî idarelerde üst yöneticiyi ve harcama-muhasebe yetkilisi görevler ayrılığını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe belediyesinde personel yetersizliği nedeniyle harcama yetkililiği görevi ile muhasebe yetkililiği görevinin aynı şube müdürü üzerinde birleştirilmesi önerilmiş; ayrıca belediyede iç kontrol sisteminin gözetilmesi ve kaynakların etkili, ekonomik ve verimli kullanılmasından üst yönetici sıfatıyla kimin sorumlu olduğu tartışılmıştır. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre belediyede üst yönetici kimdir ve bu iki görevin birleştirilmesi hakkında doğru hüküm nedir?",
+      "siklar": {
+        "A": "Üst yönetici ilçe kaymakamıdır; harcama ve muhasebe yetkisi meclis kararıyla birleşebilir.",
+        "B": "Üst yönetici belediye meclisidir; personel yetersizliğinde iki görev bir yıl birleştirilebilir.",
+        "C": "Üst yönetici belediye başkanıdır; başkanın yazılı onayıyla iki görev aynı kişide birleşebilir.",
+        "D": "Üst yönetici il valisidir; harcama ve muhasebe yetkililiği aynı kişide kesinlikle birleşemez.",
+        "E": "Üst yönetici belediye başkanıdır; harcama ve muhasebe yetkilisi görevi aynı kişide birleşemez."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 11 ve 60'ıncı maddelerine göre belediyelerde üst yönetici belediye başkanıdır (il özel idarelerinde vali); ayrıca görevler ayrılığı ilkesinin temel gereği olarak harcama yetkilisi ile muhasebe yetkilisi görevi hiçbir surette aynı kişide birleşemez. En güçlü çeldirici olan C şıkkı belediye başkanının yazılı onayıyla bu yasağın aşılabileceğini iddia ettiği için hatalıdır.",
+      "ilgili_kavramlar": [
+        "Üst Yönetici",
+        "Belediye Başkanı",
+        "Görevler Ayrılığı",
+        "Harcama ve Muhasebe Yetkilisi"
+      ]
+    },
+    {
+      "id": "mev-5018-t3-s15",
+      "kazanim": "İç Denetim Koordinasyon Kurulunun konsolide yıllık raporunu sunma ve kamuoyuna açıklama görevini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Kamu idarelerinin üst yöneticileri, kendi kurumlarına ait iç denetim raporlarını ve bunlar üzerine yapılan işlemleri süresi içinde İç Denetim Koordinasyon Kuruluna (İDKK) göndermiştir. İDKK bu raporları değerlendirerek sonuçlarını konsolide etmiş ve yıllık bir rapor hâline getirmiştir. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre İDKK hazırladığı bu konsolide yıllık raporu kime sunar ve raporun açıklanmasına ilişkin yükümlülüğü nedir?",
+      "siklar": {
+        "A": "Türkiye Büyük Millet Meclisine sunar ve gizli belge niteliğinde saklar.",
+        "B": "Sayıştay Başkanlığına sunar ve yalnızca ilgili bakanlıklara gönderir.",
+        "C": "Hazine ve Maliye Bakanına sunar ve kamuoyuna açıklar.",
+        "D": "Cumhurbaşkanlığı Strateji Başkanlığına sunar ve üç yıl sonra yayımlar.",
+        "E": "Danıştay Genel Kuruluna sunar ve Resmî Gazete'de ilan ettirir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 67'nci maddesi uyarınca idarelerin iç denetim raporlarını değerlendirerek sonuçlarını konsolide etmek suretiyle yıllık rapor hâline getiren İç Denetim Koordinasyon Kurulu, bu raporu Hazine ve Maliye Bakanına (Kanun'daki ifadeyle Maliye Bakanına) sunar ve kamuoyuna açıklar. En güçlü çeldirici olan B şıkkı raporu dış denetim organı olan Sayıştay Başkanlığına yönlendirdiği ve kamuoyuna açıklama yükümlülüğünü dışladığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "İç Denetim Koordinasyon Kurulu",
+        "Konsolide Yıllık Rapor",
+        "Hazine ve Maliye Bakanı",
+        "Kamuoyuna Açıklama"
+      ]
+    }
+  ]
+}

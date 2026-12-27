@@ -1,0 +1,180 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-anayasa",
+  "modul_adi": "1982 T.C. Anayasası ve Temel Yurttaşlık",
+  "test_no": 3,
+  "test_adi": "1982 Anayasası Temel İlkeler, Yasama ve Yürütme",
+  "sorular": [
+    {
+      "id": "mev-t3-s01",
+      "kazanim": "1982 Anayasası'nda değiştirilemeyecek hükümler kapsamını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 Türkiye Cumhuriyeti Anayasası'nın 4. maddesine göre aşağıdakilerden hangisi değiştirilemeyecek ve değiştirilmesi teklif dahi edilemeyecek ilk üç madde hükümleri arasında **yer almaz**?",
+      "siklar": {
+        "A": "Devletin şeklinin Cumhuriyet olarak belirlenmesi",
+        "B": "Devletin resmî dilinin Türkçe olarak kabul edilmesi",
+        "C": "Devletin başkentinin Ankara olarak belirlenmesi",
+        "D": "TBMM'nin toplantı ve karar yeter sayısı",
+        "E": "Millî marşın İstiklal Marşı olarak yer alması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1982 Anayasası'nın 4. maddesi uyarınca yalnızca 1. madde (Cumhuriyet), 2. madde (Cumhuriyetin nitelikleri) ve 3. madde (devletin bütünlüğü, dili, bayrağı, millî marşı, başkenti) değiştirilemez ve değiştirilmesi teklif edilemez. TBMM'nin toplantı ve karar yeter sayısı yasama bölümünde yer aldığından ilk üç maddenin koruma kapsamında değildir.",
+      "ilgili_kavramlar": ["1982 Anayasası", "Değiştirilemeyecek Hükümler", "İlk Üç Madde"]
+    },
+    {
+      "id": "mev-t3-s02",
+      "kazanim": "TBMM'nin bilgi edinme ve denetim yolları ile yazılı soru süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 Anayasası'na göre milletvekillerinin Cumhurbaşkanı yardımcıları ve bakanlara yönelttiği 'yazılı soru' en geç kaç gün içinde cevaplandırılmak zorundadır?",
+      "siklar": {
+        "A": "7 gün içinde",
+        "B": "10 gün içinde",
+        "C": "15 gün içinde",
+        "D": "30 gün içinde",
+        "E": "45 gün içinde"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1982 Anayasası'na göre yazılı soru, milletvekillerinin Cumhurbaşkanı yardımcıları ve bakanlara yazılı olarak en geç on beş (15) gün içinde cevaplanmak üzere yönelttikleri bilgi edinme ve denetim yoludur. 30 gün süresi Anayasa'daki yazılı soru için değil, 3071 sayılı Dilekçe Hakkı Kanunu'ndaki idari cevap süresi için geçerlidir.",
+      "ilgili_kavramlar": ["TBMM Denetim Yolları", "Yazılı Soru", "15 Gün"]
+    },
+    {
+      "id": "mev-t3-s03",
+      "kazanim": "TBMM siyasi parti grubu kurma asgari üye sayısını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 Anayasası'na göre Türkiye Büyük Millet Meclisinde siyasi parti grupları en az kaç milletvekilinden meydana gelir?",
+      "siklar": {
+        "A": "10 üyeden",
+        "B": "15 üyeden",
+        "C": "20 üyeden",
+        "D": "30 üyeden",
+        "E": "50 üyeden"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1982 Anayasası'na göre TBMM'de siyasi parti grupları en az 20 milletvekilinden oluşur. En güçlü çeldirici olan 15 sayısı kanunların Cumhurbaşkanınca yayımlanma süresini ve yazılı soru cevap süresini, 30 sayısı ise dilekçe cevap süresini hatırlattığı için karıştırılabilmektedir.",
+      "ilgili_kavramlar": ["Siyasi Parti Grubu", "TBMM", "20 Üye"]
+    },
+    {
+      "id": "mev-t3-s04",
+      "kazanim": "TBMM'nin çalışma düzeni, tatil süresi, toplantı ve karar yeter sayılarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 Anayasası'na göre Türkiye Büyük Millet Meclisinin toplanma ve karar alma usullerine ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. TBMM her yıl Ekim ayının ilk günü kendiliğinden toplanır ve bir yasama yılında en çok 3 ay tatil yapabilir.\nII. TBMM yapacağı seçimler dâhil bütün işlerinde üye tamsayısının en az üçte biri ile toplanır.\nIII. Karar yeter sayısı hiçbir şekilde üye tamsayısının dörtte birinin bir fazlasından az olamaz.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1982 Anayasası'na göre TBMM her yıl 1 Ekim'de kendiliğinden toplanıp bir yasama yılında en çok 3 ay tatil yapabilir, üye tamsayısının en az 1/3'ü (200) ile toplanır ve karar yeter sayısı hiçbir hâlde üye tamsayısının 1/4'ünün bir fazlasından (151) az olamaz. Üç öncülün tamamı Anayasa metniyle birebir uyumludur.",
+      "ilgili_kavramlar": ["TBMM Toplantı Yeter Sayısı", "Karar Yeter Sayısı", "1 Ekim"]
+    },
+    {
+      "id": "mev-t3-s05",
+      "kazanim": "TBMM'nin bilgi edinme ve denetim yolları arasındaki kavram farklarını çözümleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "1982 Anayasası'nda düzenlenen TBMM bilgi edinme ve denetim yollarına ilişkin aşağıdaki tanımlardan hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Meclis Araştırması, belli bir konuda bilgi edinilmek için yapılan incelemedir.",
+        "B": "Genel Görüşme, toplumu ve devlet faaliyetlerini ilgilendiren konunun Genel Kurulda görüşülmesidir.",
+        "C": "Meclis Soruşturması, Cumhurbaşkanı yardımcıları ve bakanlar hakkında yapılan soruşturmadır.",
+        "D": "Yazılı Soru, milletvekillerinin en geç 15 gün içinde yanıtlanmak üzere soru sormasıdır.",
+        "E": "Gensoru, mevcut 1982 Anayasası'nda TBMM'nin aktif denetim yolları arasında sayılır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "2017 Anayasa değişikliği sonrası yürürlükteki 1982 Anayasası'nda TBMM'nin bilgi edinme ve denetim yolları yalnızca Meclis Araştırması, Genel Görüşme, Meclis Soruşturması ve Yazılı Soru olarak düzenlenmiştir. Gensoru ve sözlü soru mevcut anayasal sistemde yürürlükten kaldırıldığı için çeldiricidir.",
+      "ilgili_kavramlar": ["Meclis Araştırması", "Genel Görüşme", "Meclis Soruşturması", "Yazılı Soru"]
+    },
+    {
+      "id": "mev-t3-s06",
+      "kazanim": "Cumhurbaşkanı seçilme yeterliliği, görev süresi ve aday gösterme şartlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 Anayasası'na göre Cumhurbaşkanı seçilme şartları ve aday gösterme usulüne ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Kırk yaşını doldurmuş, yükseköğrenim yapmış ve milletvekili seçilme yeterliliğine sahip Türk vatandaşları arasından seçilir.\nII. Görev süresi 5 yıldır ve bir kimse en fazla iki defa Cumhurbaşkanı seçilebilir.\nIII. Siyasi parti grupları ile son genel seçimde geçerli oyların tek başına veya birlikte en az %5'ini alan partiler aday gösterebilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1982 Anayasası'nda Cumhurbaşkanının 40 yaşını doldurmuş, yükseköğrenimli ve milletvekili seçilme yeterliliğine sahip olması, 5 yıllığına en fazla iki kez seçilebilmesi ve parti grupları ile en az %5 oy alan partilerce (veya en az yüz bin seçmenle) aday gösterilebilmesi açıkça hükme bağlanmıştır. Özellikle %5 oy barajı sıklıkla %7 seçim barajıyla karıştırılan kritik bir noktadır.",
+      "ilgili_kavramlar": ["Cumhurbaşkanı Adaylık", "40 Yaş", "5 Yıl", "%5 Oy Barajı"]
+    },
+    {
+      "id": "mev-t3-s07",
+      "kazanim": "TBMM'nin temel görev ve yetkilerini yürütme yetkilerinden ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "1982 Anayasası'na göre aşağıdakilerden hangisi Türkiye Büyük Millet Meclisinin görev ve yetkileri arasında **yer almaz**?",
+      "siklar": {
+        "A": "Kanun koymak, mevcut kanunları değiştirmek ve kaldırmak",
+        "B": "Bütçe ve kesin hesap kanun tekliflerini görüşüp kabul etmek",
+        "C": "Para basılmasına ve savaş ilanına karar verme yetkisi",
+        "D": "Kabul edilen kanunları 15 gün içinde yayımlamak",
+        "E": "Milletlerarası antlaşmaların onaylanmasını uygun bulmak"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1982 Anayasası'na göre TBMM tarafından kabul edilen kanunları 15 gün içinde yayımlamak TBMM'nin değil Cumhurbaşkanının görev ve yetkisidir. Kanun koyma, bütçe ve kesin hesap kanunlarını kabul etme, para basılmasına ve savaş ilanına karar verme ile antlaşmaların onaylanmasını uygun bulma ise TBMM'nin yetkilerindendir.",
+      "ilgili_kavramlar": ["TBMM Görevleri", "Cumhurbaşkanı Yetkileri", "15 Gün Yayımlama"]
+    },
+    {
+      "id": "mev-t3-s08",
+      "kazanim": "Egemenlik ve Anayasanın bağlayıcılığı ilkelerini okul yöneticisi/vatandaşlık senaryosunda yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede vatandaşlık ve demokrasi seminerinde bir öğrenci, 'Yerel bir kurul, yasada ve Anayasa'da hiç yer almayan özel bir yaptırım yetkisini kamu yararı gerekçesiyle kendi başına kullanabilir mi?' sorusunu yöneltmiştir. Okul müdürünün 1982 Anayasası'nın 'Egemenlik' maddesine dayanarak vereceği en doğru yanıt aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Hiçbir kimse veya organ kaynağını Anayasa'dan almayan bir devlet yetkisi kullanamaz.",
+        "B": "Yerel idareler kamu yararı gördüğü her alanda yasal dayanak aramadan yaptırım uygulayabilir.",
+        "C": "Egemenliğin kullanılması olağan dönemlerde belirli meslek zümrelerine devredilebilir.",
+        "D": "Devlet yetkisinin kaynağı yalnızca ilgili kurumun kendi iç yönergesi ile belirlenebilir.",
+        "E": "Anayasal yetki sınırı sadece yasama organı için geçerlidir, idari kurumları bağlamaz."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1982 Anayasası'nın Egemenlik ilkesine göre egemenlik kayıtsız şartsız Milletindir, hiçbir kişiye, zümreye veya sınıfa bırakılamaz ve hiçbir kimse veya organ kaynağını Anayasa'dan almayan bir devlet yetkisi kullanamaz. Bu hüküm tüm yasama, yürütme, yargı ve idari makamları bağlayıcıdır.",
+      "ilgili_kavramlar": ["Egemenlik", "Anayasal Yetki", "Hukuk Devleti"]
+    },
+    {
+      "id": "mev-t3-s09",
+      "kazanim": "Devletin temel amaç ve görevlerini eğitim ve sosyal hukuk devleti senaryosunda analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Dezavantajlı bir bölgede görev yapan okul müdürü, öğrencilerin eğitim hakkını kısıtlayan ekonomik ve sosyal engellerin giderilmesi için burs, taşımalı eğitim ve destekleme imkânlarını koordine ederken bu çalışmanın anayasal bir devlet görevi olduğunu vurgulamaktadır. Müdürün dayandığı anayasal ilke aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yalnızca bireysel rekabeti öne çıkaran sınırlı idare anlayışı",
+        "B": "Sosyal hukuk devleti ve temel hak önündeki engelleri kaldırma görevi",
+        "C": "Sadece özel sektör girişimine bırakılmış isteğe bağlı hizmet anlayışı",
+        "D": "Yasama organının yürütmeye devrettiği geçici idari tasarruf yetkisi",
+        "E": "Yalnızca olağanüstü hâl dönemlerinde uygulanan geçici tedbir ilkesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1982 Anayasası'nın 'Devletin temel amaç ve görevleri' maddesine göre devlet; kişinin temel hak ve hürriyetlerini sosyal hukuk devleti ve adalet ilkeleriyle bağdaşmayacak surette sınırlayan siyasal, ekonomik ve sosyal engelleri kaldırmaya ve insanın maddi-manevi varlığının gelişimi için gerekli şartları hazırlamaya çalışır. Bu görev olağanüstü hâlle sınırlı olmayıp kalıcı anayasal ödevdir.",
+      "ilgili_kavramlar": ["Sosyal Hukuk Devleti", "Devletin Temel Amaç ve Görevleri"]
+    },
+    {
+      "id": "mev-t3-s10",
+      "kazanim": "Milletvekilliğinin devamsızlık sebebiyle düşmesi ve kanun yayımlama sürecini vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir hukuk dersi uygulamasında öğrenciler, 'TBMM Genel Kurulu tarafından kabul edilen bir kanun Cumhurbaşkanına gönderildiğinde en geç kaç gün içinde yayımlanır ve bir milletvekilinin özürsüz veya izinsiz olarak bir ay içinde kaç birleşim günü çalışmalara katılmaması devamsızlık sınırı oluşturur?' vakasını incelemektedir. Doğru süre eşleştirmesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "15 gün yayımlama — 5 birleşim günü devamsızlık",
+        "B": "10 gün yayımlama — 3 birleşim günü devamsızlık",
+        "C": "30 gün yayımlama — 10 birleşim günü devamsızlık",
+        "D": "7 gün yayımlama — 5 birleşim günü devamsızlık",
+        "E": "20 gün yayımlama — 7 birleşim günü devamsızlık"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1982 Anayasası'na göre Cumhurbaşkanı TBMM'ce kabul edilen kanunları 15 gün içinde yayımlar; milletvekilliğinin devamsızlık nedeniyle düşmesine esas sınır ise özürsüz veya izinsiz olarak bir ay içinde toplam 5 birleşim günü Meclis çalışmalarına katılmama hâlidir. 10 gün süresi 657 DMK'daki kesintisiz görev terkine ait olup Anayasa devamsızlık sınırı ile karıştırılmamalıdır.",
+      "ilgili_kavramlar": ["Kanun Yayımlama Süresi", "Devamsızlık", "5 Birleşim Günü", "15 Gün"]
+    }
+  ]
+}

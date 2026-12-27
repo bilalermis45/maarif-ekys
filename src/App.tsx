@@ -1,0 +1,665 @@
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import {
+  AlertTriangle,
+  BookOpen,
+  BookOpenCheck,
+  Brain,
+  CheckCircle2,
+  Database,
+  Download,
+  GraduationCap,
+  KeyRound,
+  Layers,
+  LayoutDashboard,
+  Loader2,
+  RefreshCw,
+  RotateCcw,
+  Upload,
+  X,
+} from 'lucide-react';
+import {
+  fetchAiHealth,
+  saveGeminiConfig,
+  triggerPdfReindex,
+} from './api/aiClient';
+import { AiAnalyticsView } from './components/AiAnalyticsView';
+import { DashboardView } from './components/DashboardView';
+import { ErrorNotebookView } from './components/ErrorNotebookView';
+import { FlashcardsView } from './components/FlashcardsView';
+import { LessonsView } from './components/LessonsView';
+import {
+  type AiFactoryPrefill,
+  type EngineSubTab,
+  TestEngineView,
+} from './components/TestEngineView';
+import { portalData } from './data/dataLoader';
+import { useStudyStore } from './state/useStudyStore';
+import type {
+  ActiveQuizConfig,
+  AiHealthStatus,
+  EnrichedQuestion,
+  QuizMode,
+  SubjectId,
+} from './types';
+
+type TabId = 'dashboard' | 'lessons' | 'tests' | 'errors' | 'flashcards' | 'ai-analysis';
+
+export default function App() {
+  const {
+    state,
+    recordAnswer,
+    toggleUnsure,
+    recordSession,
+    setFlashcardStatus,
+    toggleLessonCompleted,
+    saveAiReport,
+    addCustomAiTest,
+    removeFromErrorPool,
+    resetProgress,
+    exportProgress,
+    importProgress,
+  } = useStudyStore();
+
+  const [activeTab, setActiveTab] = useState<TabId>('dashboard');
+  const [testSubTab, setTestSubTab] = useState<EngineSubTab>('bank');
+  const [selectedSubjectForTests, setSelectedSubjectForTests] = useState<SubjectId | 'all'>('all');
+  const [selectedModulForTests, setSelectedModulForTests] = useState<string>('all');
+  const [aiPrefill, setAiPrefill] = useState<AiFactoryPrefill | null>(null);
+  const [externalQuiz, setExternalQuiz] = useState<ActiveQuizConfig | null>(null);
+
+  // Live AI & PDF Memory modal state
+  const [aiHealth, setAiHealth] = useState<AiHealthStatus | null>(null);
+  const [showDataModal, setShowDataModal] = useState<boolean>(false);
+  const [apiKeyInput, setApiKeyInput] = useState<string>('');
+  const [modelInput, setModelInput] = useState<string>('gemini-3.5-flash-lite');
+  const [savingKey, setSavingKey] = useState<boolean>(false);
+  const [reindexing, setReindexing] = useState<boolean>(false);
+  const [modalFeedback, setModalFeedback] = useState<{
+    type: 'ok' | 'err';
+    text: string;
+  } | null>(null);
+  const fileInputRef = useRef<HTMLInputElement>(null);
+
+  const refreshHealth = useCallback(async () => {
+    try {
+      const h = await fetchAiHealth();
+      setAiHealth(h);
+      if (h.model) setModelInput(h.model);
+    } catch {
+      setAiHealth(null);
+    }
+  }, []);
+
+  useEffect(() => {
+    refreshHealth();
+  }, [refreshHealth]);
+
+  // Merge static bank + user's AI-generated custom tests
+  const allTests = useMemo(
+    () => [...state.customAiTests, ...portalData.tests],
+    [state.customAiTests]
+  );
+
+  const allQuestions = useMemo(() => {
+    const map = new Map<string, EnrichedQuestion>();
+    for (const q of portalData.allQuestions) map.set(q.id, q);
+    for (const t of state.customAiTests) {
+      for (const q of t.sorular) map.set(q.id, q);
+    }
+    return Array.from(map.values());
+  }, [state.customAiTests]);
+
+  const questionById = useMemo(
+    () => Object.fromEntries(allQuestions.map((q) => [q.id, q])),
+    [allQuestions]
+  );
+
+  const poolCount = Object.keys(state.errorPool).length;
+
+  const handleStartSubjectTest = (subjectId: SubjectId | 'all', modulId?: string) => {
+    setSelectedSubjectForTests(subjectId);
+    setSelectedModulForTests(modulId || 'all');
+    setTestSubTab('bank');
+    setActiveTab('tests');
+  };
+
+  const handleStartWeakDrill = (questions: EnrichedQuestion[], title: string) => {
+    setExternalQuiz({
+      title,
+      subtitle: `${questions.length} soru • Zayıf kazanım odaklı çalışma`,
+      dersId: questions[0]?.ders_id ?? 'all',
+      modulId: questions[0]?.modul_id ?? 'all',
+      mode: 'study',
+      isReinforcement: true,
+      questions,
+    });
+    setActiveTab('tests');
+  };
+
+  const handleStartReinforcementQuiz = (
+    questions: EnrichedQuestion[],
+    mode: QuizMode,
+    filterLabel: string
+  ) => {
+    setExternalQuiz({
+      title: 'Pekiştirme Testi',
+      subtitle: `${filterLabel} • ${questions.length} havuz sorusu (Üst üste 2 doğru = temizlenir)`,
+      dersId: 'all',
+      modulId: 'all',
+      mode,
+      isReinforcement: true,
+      questions,
+    });
+    setActiveTab('tests');
+  };
+
+  const handleLaunchAiQuizForTopic = (
+    subjectId: SubjectId,
+    unitId: string,
+    unitTitle: string,
+    topicFocus: string
+  ) => {
+    setAiPrefill({ subjectId, unitId, unitTitle, topicFocus });
+    setActiveTab('tests');
+  };
+
+  const handleSaveApiKey = async () => {
+    setModalFeedback(null);
+    setSavingKey(true);
+    try {
+      const res = await saveGeminiConfig(apiKeyInput, modelInput);
+      setModalFeedback({ type: 'ok', text: res.message });
+      setApiKeyInput('');
+      await refreshHealth();
+    } catch (err) {
+      setModalFeedback({
+        type: 'err',
+        text: err instanceof Error ? err.message : 'Anahtar kaydedilemedi.',
+      });
+    } finally {
+      setSavingKey(false);
+    }
+  };
+
+  const handleReindexPdfs = async () => {
+    setModalFeedback(null);
+    setReindexing(true);
+    try {
+      await triggerPdfReindex();
+      await refreshHealth();
+      setModalFeedback({
+        type: 'ok',
+        text: '`pdf kaynaklar/` ve `kaynaklar/` klasöründeki tüm PDF belgeleri yeniden indekslenip bilgi hafızasına kaydedildi.',
+      });
+    } catch (err) {
+      setModalFeedback({
+        type: 'err',
+        text: err instanceof Error ? err.message : 'PDF indeksleme başarısız.',
+      });
+    } finally {
+      setReindexing(false);
+    }
+  };
+
+  const handleDownloadBackup = () => {
+    const blob = new Blob([exportProgress()], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `meb-ekys-ai-yedek-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+  };
+
+  const handleImportFile = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      const ok = importProgress(String(reader.result ?? ''));
+      setModalFeedback({
+        type: ok ? 'ok' : 'err',
+        text: ok
+          ? 'Çalışma yedeği başarıyla geri yüklendi.'
+          : 'Geçersiz yedek dosyası. Lütfen doğru JSON dosyasını seçin.',
+      });
+    };
+    reader.readAsText(file);
+    e.target.value = '';
+  };
+
+  const navItems: {
+    id: TabId;
+    label: string;
+    mobileLabel: string;
+    icon: React.ReactNode;
+    badge?: number;
+  }[] = [
+    {
+      id: 'dashboard',
+      label: 'Panel',
+      mobileLabel: 'Panel',
+      icon: <LayoutDashboard className="h-4 w-4" />,
+    },
+    {
+      id: 'lessons',
+      label: 'Konu Anlatımı',
+      mobileLabel: 'Konular',
+      icon: <BookOpen className="h-4 w-4" />,
+    },
+    {
+      id: 'tests',
+      label: 'Test & Deneme',
+      mobileLabel: 'Test',
+      icon: <BookOpenCheck className="h-4 w-4" />,
+    },
+    {
+      id: 'errors',
+      label: 'Hata Defteri',
+      mobileLabel: 'Hata',
+      icon: <AlertTriangle className="h-4 w-4" />,
+      badge: poolCount > 0 ? poolCount : undefined,
+    },
+    {
+      id: 'flashcards',
+      label: 'Kartlar',
+      mobileLabel: 'Kartlar',
+      icon: <Layers className="h-4 w-4" />,
+    },
+    {
+      id: 'ai-analysis',
+      label: 'AI Analiz',
+      mobileLabel: 'AI',
+      icon: <Brain className="h-4 w-4" />,
+    },
+  ];
+
+  return (
+    <div className="min-h-screen bg-white text-slate-900 flex flex-col">
+      <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur-xs">
+        <div className="h-1 w-full bg-gradient-to-r from-[#1E3A5F] via-[#C9A227] to-[#1E3A5F]" />
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-2.5 sm:px-6">
+          <button
+            onClick={() => setActiveTab('dashboard')}
+            className="flex items-center gap-2.5 text-left shrink-0 cursor-pointer"
+          >
+            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#1E3A5F] text-[#F3DE9A] shadow-2xs">
+              <GraduationCap className="h-5 w-5" />
+            </div>
+            <div>
+              <div className="font-academic text-base font-bold leading-tight text-[#1E3A5F] whitespace-nowrap">
+                MEB EKYS • AI Portal
+              </div>
+              <div className="text-[10px] font-medium text-slate-500 whitespace-nowrap">
+                Tüm Dersler + Canlı Gemini Koç
+              </div>
+            </div>
+          </button>
+
+          <nav className="hidden lg:flex items-center gap-1 rounded-xl border border-slate-200 bg-slate-50/80 p-1 shrink-0">
+            {navItems.map((item) => {
+              const isActive = activeTab === item.id;
+              return (
+                <button
+                  key={item.id}
+                  onClick={() => setActiveTab(item.id)}
+                  className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-1.5 text-xs font-semibold transition cursor-pointer ${
+                    isActive
+                      ? 'bg-[#1E3A5F] text-white shadow-2xs'
+                      : 'text-slate-600 hover:bg-white hover:text-[#1E3A5F]'
+                  }`}
+                >
+                  {item.icon}
+                  <span>{item.label}</span>
+                  {item.badge !== undefined && (
+                    <span
+                      className={`rounded-full px-1.5 py-0.2 text-[10px] font-bold ${
+                        isActive
+                          ? 'bg-[#C9A227] text-slate-950'
+                          : 'bg-amber-100 text-amber-800'
+                      }`}
+                    >
+                      {item.badge}
+                    </span>
+                  )}
+                </button>
+              );
+            })}
+          </nav>
+
+          <button
+            onClick={() => {
+              setModalFeedback(null);
+              refreshHealth();
+              setShowDataModal(true);
+            }}
+            className="inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 rounded-lg border border-slate-200 px-3 py-2 text-xs font-semibold text-slate-700 hover:border-[#1E3A5F]/40 hover:text-[#1E3A5F] cursor-pointer"
+          >
+            <span
+              className={`h-2 w-2 rounded-full ${
+                aiHealth?.aiConfigured ? 'bg-emerald-500' : 'bg-amber-500'
+              }`}
+            />
+            <Database className="h-3.5 w-3.5 text-[#C9A227]" />
+            <span>{aiHealth?.aiConfigured ? 'AI Canlı' : 'AI & Hafıza'}</span>
+          </button>
+        </div>
+      </header>
+
+      <main className="mx-auto w-full max-w-7xl flex-1 px-3.5 py-5 pb-24 sm:px-6 sm:py-7 lg:pb-8">
+        {activeTab === 'dashboard' && (
+          <DashboardView
+            state={state}
+            allTests={allTests}
+            allQuestions={allQuestions}
+            onStartSubjectTest={handleStartSubjectTest}
+            onStartWeakDrill={handleStartWeakDrill}
+            onGoToLessons={() => setActiveTab('lessons')}
+            onGoToErrorPool={() => setActiveTab('errors')}
+            onGoToFlashcards={() => setActiveTab('flashcards')}
+            onGoToAiAnalysis={() => setActiveTab('ai-analysis')}
+            onGoToMockExam={() => {
+              setTestSubTab('mock-exam');
+              setActiveTab('tests');
+            }}
+          />
+        )}
+
+        {activeTab === 'lessons' && (
+          <LessonsView
+            state={state}
+            aiHealth={aiHealth}
+            onToggleCompleted={toggleLessonCompleted}
+            onOpenAiConfig={() => setShowDataModal(true)}
+            onLaunchAiQuizForTopic={handleLaunchAiQuizForTopic}
+          />
+        )}
+
+        {activeTab === 'tests' && (
+          <TestEngineView
+            state={state}
+            aiHealth={aiHealth}
+            allTests={allTests}
+            allQuestions={allQuestions}
+            initialSubTab={testSubTab}
+            initialSubjectFilter={selectedSubjectForTests}
+            initialModulFilter={selectedModulForTests}
+            aiPrefill={aiPrefill}
+            onClearAiPrefill={() => setAiPrefill(null)}
+            externalQuiz={externalQuiz}
+            onClearExternalQuiz={() => setExternalQuiz(null)}
+            onRecordAnswer={recordAnswer}
+            onToggleUnsure={toggleUnsure}
+            onRecordSession={recordSession}
+            onSaveCustomAiTest={addCustomAiTest}
+            onGoToErrorPool={() => setActiveTab('errors')}
+            onOpenAiConfig={() => setShowDataModal(true)}
+          />
+        )}
+
+        {activeTab === 'errors' && (
+          <ErrorNotebookView
+            state={state}
+            questionById={questionById}
+            onStartReinforcementQuiz={handleStartReinforcementQuiz}
+            onRemoveFromPool={removeFromErrorPool}
+          />
+        )}
+
+        {activeTab === 'flashcards' && (
+          <FlashcardsView state={state} onSetStatus={setFlashcardStatus} />
+        )}
+
+        {activeTab === 'ai-analysis' && (
+          <AiAnalyticsView
+            state={state}
+            aiHealth={aiHealth}
+            allQuestions={allQuestions}
+            onSaveReport={saveAiReport}
+            onOpenAiConfig={() => setShowDataModal(true)}
+            onGenerateRemedialTest={handleLaunchAiQuizForTopic}
+          />
+        )}
+      </main>
+
+      <footer className="hidden lg:block border-t border-slate-100 bg-slate-50/40 py-4 text-center text-xs text-slate-500">
+        <div className="mx-auto max-w-7xl px-4 flex flex-col sm:flex-row items-center justify-between gap-2">
+          <span>
+            MEB EKYS Yapay Zekâ Destekli Tam Kapsamlı Hazırlık Platformu (5 Ana Ders)
+          </span>
+          <span>
+            Yüklü: <strong>{allTests.length}</strong> test,{' '}
+            <strong>{allQuestions.length}</strong> soru,{' '}
+            <strong>{portalData.lessons.length}</strong> etkileşimli konu,{' '}
+            <strong>{portalData.flashcards.length}</strong> kavram kartı
+          </span>
+        </div>
+      </footer>
+
+      {/* Native-Style Fixed Bottom Tab Bar for Mobile & Tablet */}
+      <nav
+        aria-label="Mobil Gezinme"
+        className="lg:hidden fixed bottom-0 inset-x-0 z-40 border-t border-slate-200 bg-white/96 backdrop-blur-md pb-safe shadow-[0_-4px_18px_rgba(15,23,42,0.06)]"
+      >
+        <div className="grid grid-cols-6 gap-0.5 px-1.5 pt-1.5">
+          {navItems.map((item) => {
+            const isActive = activeTab === item.id;
+            return (
+              <button
+                key={item.id}
+                onClick={() => {
+                  setActiveTab(item.id);
+                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                }}
+                className={`relative flex flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 min-h-[48px] text-[10px] font-semibold transition cursor-pointer ${
+                  isActive
+                    ? 'bg-[#EEF2F7] text-[#1E3A5F] font-bold'
+                    : 'text-slate-500 active:bg-slate-100'
+                }`}
+              >
+                {item.icon}
+                <span className="truncate max-w-full px-0.5">{item.mobileLabel}</span>
+                {item.badge !== undefined && (
+                  <span className="absolute top-0.5 right-1.5 min-w-[16px] rounded-full bg-[#C9A227] px-1 text-center text-[9px] font-bold text-slate-950 leading-4">
+                    {item.badge > 99 ? '99+' : item.badge}
+                  </span>
+                )}
+              </button>
+            );
+          })}
+        </div>
+      </nav>
+
+      {/* AI Configuration, PDF Knowledge Base & Backup Modal */}
+      {showDataModal && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/45 p-4 backdrop-blur-2xs">
+          <div className="w-full max-w-xl max-h-[90vh] overflow-y-auto rounded-2xl border border-slate-200 bg-white p-6 shadow-xl space-y-5">
+            <div className="flex items-center justify-between border-b border-slate-100 pb-3">
+              <div>
+                <h2 className="font-academic text-lg font-bold text-[#1E3A5F]">
+                  Canlı Gemini AI, PDF Hafızası ve Yedekleme
+                </h2>
+                <p className="text-xs text-slate-500">
+                  API anahtarınız yalnızca bu bilgisayardaki yerel <code>.env</code>{' '}
+                  dosyasında saklanır.
+                </p>
+              </div>
+              <button
+                onClick={() => setShowDataModal(false)}
+                className="rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 hover:text-slate-700 cursor-pointer"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            </div>
+
+            {modalFeedback && (
+              <div
+                className={`rounded-lg border px-3.5 py-2.5 text-xs font-semibold ${
+                  modalFeedback.type === 'ok'
+                    ? 'border-emerald-200 bg-emerald-50 text-emerald-800'
+                    : 'border-rose-200 bg-rose-50 text-rose-800'
+                }`}
+              >
+                {modalFeedback.text}
+              </div>
+            )}
+
+            {/* Gemini API Key Config */}
+            <div className="rounded-xl border border-[#E8D595] bg-[#FBF6E6]/45 p-4 space-y-3">
+              <div className="flex items-center justify-between">
+                <div className="flex items-center gap-2 text-xs font-bold text-[#1E3A5F]">
+                  <KeyRound className="h-4 w-4 text-[#C9A227]" />
+                  Google Gemini API Bağlantısı
+                </div>
+                {aiHealth?.aiConfigured ? (
+                  <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2.5 py-0.5 text-[11px] font-bold text-emerald-800">
+                    <CheckCircle2 className="h-3.5 w-3.5" /> Bağlı ({aiHealth.maskedKey})
+                  </span>
+                ) : (
+                  <span className="rounded-full bg-amber-100 px-2.5 py-0.5 text-[11px] font-bold text-amber-800">
+                    Anahtar Girilmedi
+                  </span>
+                )}
+              </div>
+
+              <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
+                <input
+                  type="password"
+                  value={apiKeyInput}
+                  onChange={(e) => setApiKeyInput(e.target.value)}
+                  placeholder="AIza... Gemini API Anahtarı"
+                  className="sm:col-span-2 rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs text-slate-900 focus:border-[#1E3A5F] focus:outline-none"
+                />
+                <select
+                  value={modelInput}
+                  onChange={(e) => setModelInput(e.target.value)}
+                  className="rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs font-medium text-slate-800"
+                >
+                  <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (Önerilen)</option>
+                  <option value="gemini-3.5-flash">gemini-3.5-flash</option>
+                  <option value="gemini-2.5-flash">gemini-2.5-flash</option>
+                </select>
+              </div>
+
+              <div className="flex items-center justify-between gap-2">
+                <a
+                  href="https://aistudio.google.com/apikey"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="text-[11px] font-semibold text-[#1E3A5F] underline"
+                >
+                  Ücretsiz Gemini API Anahtarı Al (Google AI Studio)
+                </a>
+                <button
+                  onClick={handleSaveApiKey}
+                  disabled={savingKey || !apiKeyInput.trim()}
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-[#1E3A5F] px-4 py-2 text-xs font-bold text-white hover:bg-[#162C49] disabled:opacity-45 cursor-pointer"
+                >
+                  {savingKey && <Loader2 className="h-3.5 w-3.5 animate-spin" />}
+                  Doğrula ve Kaydet
+                </button>
+              </div>
+            </div>
+
+            {/* PDF Knowledge Base Memory */}
+            <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 space-y-3 text-xs">
+              <div className="flex items-center justify-between gap-2">
+                <div className="font-bold text-[#1E3A5F]">
+                  Kayıtlı PDF Bilgi Hafızası (<code className="text-[11px] bg-slate-200/70 px-1 rounded">knowledge_base/</code>)
+                </div>
+                <button
+                  onClick={handleReindexPdfs}
+                  disabled={reindexing}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-[11px] font-bold text-[#1E3A5F] hover:bg-[#EEF2F7] disabled:opacity-50 cursor-pointer"
+                >
+                  <RefreshCw className={`h-3.5 w-3.5 ${reindexing ? 'animate-spin' : ''}`} />
+                  Yeni PDF&apos;leri Tara ve İndeksle
+                </button>
+              </div>
+
+              {aiHealth?.knowledgeBase ? (
+                <div className="space-y-1.5">
+                  {aiHealth.knowledgeBase.sources.map((s) => (
+                    <div
+                      key={`${s.folder}/${s.fileName}`}
+                      className="flex items-center justify-between rounded-lg bg-white border border-slate-200 px-3 py-2"
+                    >
+                      <span className="font-semibold text-slate-800 truncate pr-2">
+                        [{s.folder}] {s.fileName}
+                      </span>
+                      <span className="shrink-0 text-slate-500">
+                        {s.chars < 300 ? (
+                          <span className="rounded bg-amber-100 px-1.5 py-0.5 text-[10px] font-bold text-amber-800">
+                            Görsel PDF — OCR gerekli ({s.pages} s.)
+                          </span>
+                        ) : (
+                          `${s.pages} sayfa • ${Math.round(s.chars / 1000)}K karakter`
+                        )}
+                      </span>
+                    </div>
+                  ))}
+                  <div className="text-[11px] text-slate-500 pt-1">
+                    Toplam <strong>{aiHealth.knowledgeBase.unitCount}</strong> ünite,{' '}
+                    <strong>{aiHealth.knowledgeBase.totalChunks}</strong> kaynak parçası AI
+                    hafızasında hazır.
+                  </div>
+                </div>
+              ) : (
+                <p className="text-slate-500">
+                  Yerel API sunucusu bağlı değilse PDF hafıza bilgisi görünmez.{' '}
+                  <code>npm.cmd run dev</code> ile başlatın.
+                </p>
+              )}
+            </div>
+
+            {/* LocalStorage Backup / Reset */}
+            <div className="flex flex-wrap gap-2.5 pt-2 border-t border-slate-100">
+              <button
+                onClick={handleDownloadBackup}
+                className="inline-flex items-center gap-1.5 rounded-lg bg-[#1E3A5F] px-4 py-2 text-xs font-semibold text-white hover:bg-[#162C49] cursor-pointer"
+              >
+                <Download className="h-3.5 w-3.5" />
+                Yedeği İndir (.json)
+              </button>
+
+              <button
+                onClick={() => fileInputRef.current?.click()}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer"
+              >
+                <Upload className="h-3.5 w-3.5" />
+                Yedek Yükle
+              </button>
+              <input
+                ref={fileInputRef}
+                type="file"
+                accept="application/json"
+                onChange={handleImportFile}
+                className="hidden"
+              />
+
+              <button
+                onClick={() => {
+                  if (
+                    window.confirm(
+                      'Tüm çözüm istatistikleri, hata havuzu, AI raporları ve kart durumları sıfırlanacak. Onaylıyor musunuz?'
+                    )
+                  ) {
+                    resetProgress();
+                    setModalFeedback({
+                      type: 'ok',
+                      text: 'Tüm çalışma ilerlemesi sıfırlandı.',
+                    });
+                  }
+                }}
+                className="ml-auto inline-flex items-center gap-1.5 rounded-lg border border-rose-200 px-3.5 py-2 text-xs font-semibold text-rose-700 hover:bg-rose-50 cursor-pointer"
+              >
+                <RotateCcw className="h-3.5 w-3.5" />
+                Sıfırla
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}

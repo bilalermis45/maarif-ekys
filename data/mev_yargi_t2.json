@@ -1,0 +1,340 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-anayasa",
+  "modul_adi": "T.C. Anayasası",
+  "test_no": 26,
+  "test_adi": "Yargı — Seri 2 (HSK, Uyuşmazlık, İptal/İtiraz Yolu, Bireysel Başvuru ve Yargı İlkeleri)",
+  "sorular": [
+    {
+      "id": "mev-yargi-t2-s01",
+      "kazanim": "2017 Anayasa değişikliği sonrası HSK'nin üye sayısını ve daire yapısını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "2017 Anayasa değişikliği sonrasında Hâkimler ve Savcılar Kurulunun (HSK) toplam üye sayısı ve daire sayısı aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "On bir üye ve üç daireden oluşur",
+        "B": "On beş üye ve iki daireden oluşur",
+        "C": "On yedi üye ve üç daireden oluşur",
+        "D": "On üç üye ve iki daireden oluşur",
+        "E": "Dokuz üye ve iki daireden oluşur"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'nın 159. maddesine göre 2017 değişikliği sonrasında HSK toplam 13 üyeden oluşur ve iki daire hâlinde çalışır; Kurulun Başkanı Adalet Bakanıdır. En güçlü çeldirici olan on beş üye seçeneği, Anayasa Mahkemesinin üye sayısıyla karıştırılmasına dayanmaktadır.",
+      "ilgili_kavramlar": [
+        "HSK",
+        "13 Üye",
+        "İki Daire",
+        "Anayasa m. 159"
+      ]
+    },
+    {
+      "id": "mev-yargi-t2-s02",
+      "kazanim": "Hâkimlik ve savcılık teminatının kapsamını ve sınırlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre hâkimlik ve savcılık teminatı ve özlük düzeniyle ilgili olarak aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "İdari görevleri bakımından doğrudan Cumhurbaşkanlığına bağlı olmaları",
+        "B": "Kendileri istemedikçe altmış beş yaşından önce emekliye ayrılamamaları",
+        "C": "Anayasa'da belirtilen hâller dışında kesinlikle azlolunamamaları",
+        "D": "Bir mahkemenin kaldırılması hâlinde dahi aylık haklarını korumaları",
+        "E": "Görevleriyle bağlantılı özlük haklarından yoksun bırakılamamaları"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 140. maddesine göre hâkimler ve savcılar idari görevleri yönünden Adalet Bakanlığına bağlıdırlar; doğrudan Cumhurbaşkanlığına bağlı olmaları yargı bağımsızlığına aykırıdır. Azlolunamama, 65 yaşından önce isteği dışında emekliye ayrılmama ve aylık/özlük haklarının korunması ise teminatın temel unsurlarıdır.",
+      "ilgili_kavramlar": [
+        "Hâkimlik Teminatı",
+        "Adalet Bakanlığı",
+        "Anayasa m. 139",
+        "Anayasa m. 140"
+      ]
+    },
+    {
+      "id": "mev-yargi-t2-s03",
+      "kazanim": "Kanuni (tabii) hâkim güvencesi ilkesini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'nın 37. maddesinde yer alan 'Hiç kimse kanunen tabi olduğu mahkemeden başka bir merci önüne çıkarılamaz.' hükmü aşağıdaki ilkelerden hangisini doğrudan ifade eder?",
+      "siklar": {
+        "A": "Yargı kararlarının gerekçeli yazılması ilkesi",
+        "B": "Duruşmaların herkese açık yapılması ilkesi",
+        "C": "Kanuni (tabii) hâkim güvencesi ilkesi",
+        "D": "Çift dereceli yargılama sistemi ilkesi",
+        "E": "Savunma hakkının kutsal sayılması ilkesi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anayasa'nın 37. maddesinde düzenlenen bu ilke 'kanuni (tabii) hâkim güvencesi'dir ve bir uyuşmazlığa bakacak mahkemenin olaydan önce kanunla belirlenmiş olmasını zorunlu kılar. En güçlü çeldirici olan gerekçeli karar veya aleniyet ilkeleri yargılama usulüne ilişkin farklı anayasal güvencelerdir.",
+      "ilgili_kavramlar": [
+        "Kanuni Hâkim Güvencesi",
+        "Tabii Hâkim",
+        "Anayasa m. 37",
+        "Adil Yargılanma"
+      ]
+    },
+    {
+      "id": "mev-yargi-t2-s04",
+      "kazanim": "Uyuşmazlık Mahkemesi başkanının seçilme usulünü bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'nın 158. maddesine göre adli ve idari yargı mercileri arasındaki görev ve hüküm uyuşmazlıklarını kesin olarak çözümleyen Uyuşmazlık Mahkemesinin başkanı aşağıdaki organlardan hangisi tarafından görevlendirilir?",
+      "siklar": {
+        "A": "Hâkimler ve Savcılar Kurulunca dışarıdan atanarak görevlendirilir",
+        "B": "Anayasa Mahkemesince kendi üyeleri arasından görevlendirilir",
+        "C": "TBMM Genel Kurulunca gizli oylama yoluyla seçilerek görevlendirilir",
+        "D": "Cumhurbaşkanı tarafından Danıştay üyeleri arasından görevlendirilir",
+        "E": "Yargıtay Büyük Genel Kurulunca üyeleri arasından görevlendirilir"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 158. maddesi uyarınca Uyuşmazlık Mahkemesinin başkanlığını, Anayasa Mahkemesince kendi üyeleri arasından görevlendirilen üye yapar. En güçlü çeldirici olan Cumhurbaşkanı veya Yargıtay seçenekleri bu özel anayasal görevlendirme hükmünü yansıtmaz.",
+      "ilgili_kavramlar": [
+        "Uyuşmazlık Mahkemesi",
+        "Anayasa Mahkemesi",
+        "Anayasa m. 158",
+        "Görev Uyuşmazlığı"
+      ]
+    },
+    {
+      "id": "mev-yargi-t2-s05",
+      "kazanim": "İtiraz yolu (somut norm denetimi) kurallarını ve sürelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 152. maddesinde düzenlenen itiraz yolu (somut norm denetimi) ile ilgili;\nI. Görülmekte olan bir davaya bakan mahkeme, uygulanacak kanun hükmünü Anayasa'ya aykırı görürse AYM'ye başvurur.\nII. Anayasa Mahkemesi işin kendisine gelişinden başlamak üzere beş ay içinde kararını verir ve açıklar.\nIII. AYM'nin işin esasına girerek verdiği ret kararının Resmî Gazete'de yayımlanmasından sonra on yıl geçmedikçe aynı hüküm için tekrar başvurulamaz.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'nın 152. maddesine göre davaya bakan mahkeme uygulanacak kanun veya CBK hükmünü Anayasa'ya aykırı görürse dosyayı AYM'ye gönderir; AYM beş ay içinde kararını verir. Esastan ret kararının Resmî Gazete'de yayımlanmasından itibaren on yıl geçmedikçe aynı kanun hükmünün Anayasa'ya aykırılığı iddiasıyla tekrar itiraz başvurusu yapılamaz.",
+      "ilgili_kavramlar": [
+        "İtiraz Yolu",
+        "Somut Norm Denetimi",
+        "5 Ay Süresi",
+        "10 Yıl Yasağı"
+      ]
+    },
+    {
+      "id": "mev-yargi-t2-s06",
+      "kazanim": "Anayasa Mahkemesine bireysel başvuru şartlarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Anayasa Mahkemesine yapılan bireysel başvuruyla ilgili;\nI. Başvuruda bulunabilmek için olağan kanun yollarının tüketilmiş olması şarttır.\nII. Yalnızca Avrupa İnsan Hakları Sözleşmesi kapsamındaki anayasal temel hak ve özgürlüklerin kamu gücüyle ihlali ileri sürülebilir.\nIII. Yasama işlemleri ile düzenleyici idari işlemlere karşı doğrudan bireysel başvuru yapılabilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anayasa'nın 148. maddesi gereği bireysel başvuru için olağan kanun yollarının tüketilmiş olması ve ihlal edilen hakkın hem Anayasa'da hem de AİHS kapsamında yer alması gerekir. III. öncül yanlıştır çünkü 6216 sayılı Kanun uyarınca yasama işlemleri ile düzenleyici idari işlemlere karşı doğrudan bireysel başvuru yapılamaz.",
+      "ilgili_kavramlar": [
+        "Bireysel Başvuru",
+        "Olağan Kanun Yolları",
+        "AİHS",
+        "Anayasa m. 148"
+      ]
+    },
+    {
+      "id": "mev-yargi-t2-s07",
+      "kazanim": "Anayasa Mahkemesinde şekil bakımından iptal davasının kurallarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Kanunların şekil bakımından Anayasa'ya aykırılığı iddiasıyla açılan iptal davası hakkında;\nI. Yalnızca son oylamanın öngörülen çoğunlukla yapılıp yapılmadığı açısından denetim yapılır.\nII. Dava açma süresi kanunun yayımlandığı tarihten itibaren on gündür.\nIII. TBMM'de en fazla üyeye sahip iki siyasi parti grubu şekil bakımından iptal davası açabilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 148. ve 150. maddelerine göre kanunlarda şekil denetimi yalnızca son oylamanın öngörülen çoğunlukla yapılıp yapılmadığıyla sınırlıdır ve dava süresi yayımdan itibaren 10 gündür. III. öncül yanlıştır çünkü şekil bozukluğuna dayalı iptal davasını yalnızca Cumhurbaşkanı veya TBMM üye tam sayısının beşte biri (120 milletvekili) açabilir; siyasi parti grupları şekil denetimi davası açamaz.",
+      "ilgili_kavramlar": [
+        "Şekil Denetimi",
+        "10 Günlük Süre",
+        "Son Oylama",
+        "Anayasa m. 148"
+      ]
+    },
+    {
+      "id": "mev-yargi-t2-s08",
+      "kazanim": "HSK üyelerinin seçim kotasını ve Kurul kararlarının yargı denetimini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Hâkimler ve Savcılar Kurulu (HSK) hakkında;\nI. Kurulun dört üyesi Cumhurbaşkanı, yedi üyesi TBMM tarafından seçilir.\nII. Adalet Bakanı Kurulun başkanı, Adalet Bakan Yardımcısı ise tabii üyesidir.\nIII. HSK'nin bütün idari ve disiplin kararlarına karşı istisnasız yargı yolu açıktır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'nın 159. maddesi uyarınca HSK'nin 4 üyesi Cumhurbaşkanınca, 7 üyesi TBMM'ce seçilir; Adalet Bakanı başkan, Adalet Bakan Yardımcısı tabii üyedir. III. öncül yanlıştır çünkü HSK'nin yalnızca meslekten çıkarma cezasına ilişkin kararlarına karşı yargı yolu açıktır; diğer kararlarına karşı yargı mercilerine başvurulamaz.",
+      "ilgili_kavramlar": [
+        "HSK Seçim Kotası",
+        "Meslekten Çıkarma",
+        "Yargı Yolu Sınırı",
+        "Anayasa m. 159"
+      ]
+    },
+    {
+      "id": "mev-yargi-t2-s09",
+      "kazanim": "Anayasa Mahkemesi Bölümleri ile Genel Kurulunun görev ayrımını bilme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Anayasa Mahkemesinin çalışma ve yargılama usulüyle ilgili;\nI. Anayasa Mahkemesi iki bölüm ve Genel Kurul hâlinde çalışır.\nII. Bireysel başvurular bölümler tarafından karara bağlanır.\nIII. Siyasi partilere ilişkin davalar ve iptal davaları bölümlerde değil Genel Kurulca karara bağlanır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 149. maddesine göre Anayasa Mahkemesi iki bölüm ve Genel Kurul hâlinde çalışır. Bölümler bireysel başvuruları karara bağlarken; siyasi partilere ilişkin davalar, iptal ve itiraz davaları ile Yüce Divan yargılamaları Genel Kurulca karara bağlanır.",
+      "ilgili_kavramlar": [
+        "AYM Genel Kurulu",
+        "AYM Bölümleri",
+        "Anayasa m. 149",
+        "Bireysel Başvuru"
+      ]
+    },
+    {
+      "id": "mev-yargi-t2-s10",
+      "kazanim": "Anayasal yargılama ilkelerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'na göre mahkemelerde yargılama ilkeleriyle ilgili;\nI. Duruşmalar kural olarak herkese açıktır; ancak genel ahlak veya kamu güvenliğinin kesin kıldığı hâllerde kapalı yapılabilir.\nII. Bütün mahkemelerin her türlü kararları gerekçeli olarak yazılır.\nIII. Hâkimler görevlerinde bağımsızdır; Anayasa'ya, kanuna ve hukuka uygun olarak vicdani kanaatlerine göre hüküm verirler.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'nın 138. ve 141. maddeleri uyarınca duruşmaların aleniyeti (istisnai kapalılık saklı kalmak üzere), bütün mahkeme kararlarının gerekçeli yazılması ve hâkimlerin Anayasa, kanun ve hukuka uygun vicdani kanaatleriyle hüküm vermesi temel anayasal yargı ilkeleridir.",
+      "ilgili_kavramlar": [
+        "Duruşmaların Aleniyeti",
+        "Gerekçeli Karar",
+        "Anayasa m. 138",
+        "Anayasa m. 141"
+      ]
+    },
+    {
+      "id": "mev-yargi-t2-s11",
+      "kazanim": "Adli ve idari yargı arasındaki görev uyuşmazlığını senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul yöneticisinin kamu görevlisi sıfatıyla açtığı tazminat davasında idare mahkemesi 'uyuşmazlığın adli yargının görevine girdiği' gerekçesiyle görevsizlik kararı vermiştir. Bunun üzerine aynı uyuşmazlık asliye hukuk mahkemesine götürülmüş, ancak bu mahkeme de 'davanın idari yargıda görülmesi gerektiği' gerekçesiyle görevsizlik kararı vermiştir. İki farklı yargı kolu arasında doğan bu görev uyuşmazlığını kesin olarak çözümleyecek yüksek mahkeme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İdari uyuşmazlıkların son inceleme mercii olan Danıştay",
+        "B": "Görev ve hüküm uyuşmazlığı mercii Uyuşmazlık Mahkemesi",
+        "C": "Adli yargı kararlarının son mercii olan Yargıtay",
+        "D": "Anayasaya uygunluk denetimi yapan Anayasa Mahkemesi",
+        "E": "Hâkimlerin özlük işlemlerini yürüten Kurul olarak HSK"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 158. maddesine göre adli ve idari yargı mercileri arasındaki görev ve hüküm uyuşmazlıklarını kesin olarak çözümlemekle görevli yüksek mahkeme Uyuşmazlık Mahkemesidir. En güçlü çeldirici olan Danıştay veya Yargıtay kendi yargı kolları içindeki uyuşmazlıkların üst mercii olup iki yargı kolu arasındaki ihtilafı çözemez.",
+      "ilgili_kavramlar": [
+        "Uyuşmazlık Mahkemesi",
+        "Görev Uyuşmazlığı",
+        "Adli Yargı",
+        "İdari Yargı"
+      ]
+    },
+    {
+      "id": "mev-yargi-t2-s12",
+      "kazanim": "Bireysel başvuruda olağan kanun yollarının tüketilmesi şartını uygulamalı olayda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "İlköğretim okulunda görev yapan bir öğretmen, hakkında verilen bir disiplin cezasına karşı idare mahkemesinde iptal davası açmış ve davası reddedilmiştir. Öğretmen, istinaf veya temyiz yollarına hiç başvurmadan doğrudan Anayasa Mahkemesine bireysel başvuru dilekçesi sunmuştur. Anayasa'nın 148. maddesi uyarınca bu başvurunun hukuki akıbeti aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Anayasa Mahkemesi disiplin cezasını hemen iptal ederek sonlandırır",
+        "B": "Başvuru görev yönünden doğrudan Uyuşmazlık Mahkemesine gönderilir",
+        "C": "Başvuru doğrudan Yüce Divan sıfatıyla esas incelemeye alınır",
+        "D": "Olağan yollar tüketilmediğinden kabul edilemezlik verilir",
+        "E": "Başvuru Cumhurbaşkanlığına iletilerek idari soruşturma başlatılır"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Bireysel başvuru ikincil nitelikte bir hak arama yoludur; Anayasa'nın 148. maddesi uyarınca başvuruda bulunulabilmesi için olağan kanun yollarının tamamının tüketilmiş olması zorunludur. İstinaf/temyiz yolları tüketilmeden yapılan bu başvuru hakkında kabul edilemezlik kararı verilir.",
+      "ilgili_kavramlar": [
+        "Bireysel Başvuru",
+        "Kabul Edilemezlik",
+        "İkincillik İlkesi",
+        "Olağan Kanun Yolları"
+      ]
+    },
+    {
+      "id": "mev-yargi-t2-s13",
+      "kazanim": "İtiraz yoluyla (somut norm denetimi) AYM'ye başvuru ve karar süresini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir asliye hukuk mahkemesinde görülen davada hâkim, uyuşmazlığa uygulayacağı bir kanun maddesinin Anayasa'ya aykırı olduğu kanaatine varmış ve dava dosyasını durdurarak ilgili hükmü Anayasa Mahkemesine göndermiştir. Aradan beş ay geçtiği hâlde Anayasa Mahkemesi henüz kararını açıklamamıştır. Anayasa'nın 152. maddesine göre davaya bakan mahkemenin izleyeceği yol aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Davayı yürürlükteki kanun hükümlerine göre sonuçlandırmalıdır",
+        "B": "İlgili kanun maddesini kendisi iptal ederek karar vermelidir",
+        "C": "Beş ay daha bekleyerek yeni bir ihtar yazısı göndermelidir",
+        "D": "Dosyayı karar verilmek üzere doğrudan TBMM'ye devretmelidir",
+        "E": "Yürütme organından konuyla ilgili yeni bir kararname istemelidir"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 152. maddesine göre AYM beş ay içinde kararını vermezse, davaya bakan mahkeme davayı yürürlükteki kanun hükümlerine göre sonuçlandırır (ancak esas hakkındaki karar kesinleşinceye kadar AYM kararı gelirse mahkeme buna uymak zorundadır). En güçlü çeldirici olan C şıkkındaki ek beş ay bekleme süresi Anayasa'da öngörülmemiştir.",
+      "ilgili_kavramlar": [
+        "Somut Norm Denetimi",
+        "5 Ay Kuralı",
+        "Anayasa m. 152",
+        "Yürürlükteki Kanun"
+      ]
+    },
+    {
+      "id": "mev-yargi-t2-s14",
+      "kazanim": "HSK kararlarına karşı yargı yoluna başvurulabilen istisnai kararı senaryoda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Hâkimler ve Savcılar Kurulu (HSK), iki ayrı yargı mensubu hakkında karar almıştır: Birinci kararda Hâkim A hakkında başka bir ile nakil (yer değiştirme) işlemi tesis edilmiş; ikinci kararda ise Savcı B hakkında meslekten çıkarma cezası verilmiştir. Anayasa'nın 159. maddesine göre bu kişilerin Kurul kararlarına karşı yargı yoluna başvurabilme durumları aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Hâkim A da Savcı B de yargı mercilerine başvurabilir",
+        "B": "Hâkim A başvurabilir, ancak Savcı B yargı yoluna başvuramaz",
+        "C": "Hâkim A başvuramaz, ancak Savcı B yargı yoluna başvurabilir",
+        "D": "Her ikisi de ancak Cumhurbaşkanlığına itiraz başvurusunda bulunabilir",
+        "E": "Hâkim A da Savcı B de yargı mercilerine başvuramaz"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anayasa'nın 159. maddesinin onuncu fıkrasına göre HSK'nin meslekten çıkarma cezasına ilişkin olanlar dışındaki kararlarına karşı yargı mercilerine başvurulamaz. Dolayısıyla yer değiştirme (nakil) işlemine muhatap olan Hâkim A yargı yoluna başvuramazken, meslekten çıkarma cezası alan Savcı B yargı yoluna başvurabilir.",
+      "ilgili_kavramlar": [
+        "HSK Kararları",
+        "Meslekten Çıkarma",
+        "Yargı Yolu",
+        "Anayasa m. 159"
+      ]
+    },
+    {
+      "id": "mev-yargi-t2-s15",
+      "kazanim": "Anayasa değişikliklerine karşı iptal davası açma şartlarını uygulamalı olayda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "TBMM'de kabul edilerek yürürlüğe giren bir Anayasa değişikliği Resmî Gazete'de yayımlandıktan yirmi gün sonra, Mecliste en fazla üyeye sahip ikinci siyasi parti grubu bu değişikliğin hem şekil hem de esas bakımından iptali için Anayasa Mahkemesine başvurmak istemektedir. 1982 T.C. Anayasası hükümlerine göre bu başvuruda aşağıdakilerden hangisi hukuka aykırılık oluşturur?",
+      "siklar": {
+        "A": "Başvurunun doğrudan Anayasa Mahkemesi Genel Kurulunda görüşülmesinin istenmesi",
+        "B": "Anayasa değişikliğine karşı şekil yönünden iptal talebinde bulunulması",
+        "C": "Başvurunun Resmî Gazete'deki yayımdan sonraki dönem içinde yapılması",
+        "D": "İncelemenin son oylama çoğunluğu üzerinden yürütülmesinin istenmesi",
+        "E": "Esas denetimi istenmesi, yirmi gün geçmesi ve parti grubunun başvurması"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'nın 148. maddesi uyarınca Anayasa değişiklikleri yalnızca şekil bakımından incelenebilir (esas denetimi yapılamaz), dava süresi yayımdan itibaren on gündür (yirmi gün değil) ve şekil davasını yalnızca Cumhurbaşkanı veya en az 120 milletvekili açabilir (parti grubu açamaz). Dolayısıyla bu üç unsurun tamamı hukuka aykırılık oluşturmaktadır.",
+      "ilgili_kavramlar": [
+        "Anayasa Değişikliği Denetimi",
+        "10 Günlük Süre",
+        "Esas Denetimi Yasağı",
+        "Şekil Denetimi"
+      ]
+    }
+  ]
+}

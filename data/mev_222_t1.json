@@ -1,0 +1,265 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-222",
+  "modul_adi": "222 Sayılı İlköğretim ve Eğitim Kanunu",
+  "test_no": 32,
+  "test_adi": "222 İlköğretim — Derinlik Testi 1 (Kurumlar, Devam, Cezalar ve Arsa/Gelir)",
+  "sorular": [
+    {
+      "id": "mev-222-t1-s01",
+      "kazanim": "222 sayılı Kanun'da yer alan aile başkanı kavramını tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre veli veya vasi durumunda bulunmadığı hâlde ilköğretime devama mecbur olan çocukları sürekli olarak yanında bulunduran, barındıran yahut çalıştıran kişi aşağıdakilerden hangisiyle adlandırılır?",
+      "siklar": {
+        "A": "Hane sorumlusu olarak tanımlanan kişi",
+        "B": "Yasal temsilci olarak tanımlanan kişi",
+        "C": "Aile başkanı olarak tanımlanan kişi",
+        "D": "Bakım yükümlüsü olarak tanımlanan kişi",
+        "E": "Vesayet makamı olarak tanımlanan kişi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı Kanun'da veli veya vasi durumunda bulunmadığı hâlde mecburi ilköğretim çağındaki çocukları sürekli olarak yanında bulunduran, barındıran veya çalıştıran kişi 'aile başkanı' olarak tanımlanır. Yasal temsilci ve vesayet makamı genel hukuk kavramları olup Kanun'un özel terminolojisindeki aile başkanı karşılığını vermez.",
+      "ilgili_kavramlar": ["222 Sayılı Kanun", "Aile Başkanı", "Veli", "Vasi"]
+    },
+    {
+      "id": "mev-222-t1-s02",
+      "kazanim": "Nüfusun az veya dağınık olduğu yerlerde kurulacak okul türlerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre nüfusun az veya dağınık olduğu ve köylerin gruplaştırılmasının mümkün olmadığı yerlerde açılacak okullar aşağıdakilerin hangisinde birlikte verilmiştir?",
+      "siklar": {
+        "A": "Yatılı ilköğretim bölge okulları ile gezici okullar",
+        "B": "İlköğretim bölge okulları ile tamamlayıcı kurslar",
+        "C": "Gündüzlü ilköğretim okulları ile uygulama sınıfları",
+        "D": "Pansiyonlu bölge okulları ile bağımsız ortaokullar",
+        "E": "Okul öncesi eğitim kurumları ile gezici sınıflar"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı Kanun'a göre köylerin gruplaştırılmasının mümkün olduğu merkezi köylerde ilköğretim bölge okulları açılırken, gruplaştırmanın mümkün olmadığı yerlerde yatılı ilköğretim bölge okulları veya gezici okullar açılır. B şıkkındaki ilköğretim bölge okulları gruplaştırmanın mümkün olduğu yerlere özgü olduğundan en güçlü çeldiricidir.",
+      "ilgili_kavramlar": ["Yatılı İlköğretim Bölge Okulu", "Gezici Okul", "Gruplaştırma"]
+    },
+    {
+      "id": "mev-222-t1-s03",
+      "kazanim": "Köy, şehir ve kasaba okulları için arazi satın alma ve kamulaştırma yetkisini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre okul için lüzumlu toprakların satın alınması veya kamulaştırılması yetkisi, köy okulları ile şehir ve kasaba okulları açısından sırasıyla aşağıdakilerden hangisine aittir?",
+      "siklar": {
+        "A": "İl özel idaresine ve belediye meclislerine",
+        "B": "Köy ihtiyar heyetine ve Millî Eğitim Bakanlığına",
+        "C": "Bölge müfettişlerine ve il daimi komisyonlarına",
+        "D": "Valiliklere ve ilçe millî eğitim müdürlüklerine",
+        "E": "Köy tüzel kişiliğine ve il özel idaresine"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı Kanun'a göre okul için gerekli toprakların satın alınması veya kamulaştırılması köy okullarında köy tüzel kişiliğine, şehir ve kasaba okullarında ise il özel idaresine aittir. B şıkkındaki köy ihtiyar heyeti ise satın alma değil, tahsisli toprakların imece suretiyle işletilmesi veya kiraya verilmesi kararını alan organdır.",
+      "ilgili_kavramlar": ["Kamulaştırma", "Köy Tüzel Kişiliği", "İl Özel İdaresi"]
+    },
+    {
+      "id": "mev-222-t1-s04",
+      "kazanim": "222 sayılı Kanun'daki idari para cezalarını vermeye yetkili makamı bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nda yazılı olan idari para cezalarını vermeye yetkili makam aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Görevli ilköğretim okulu müdürü",
+        "B": "İlçe millî eğitim şube müdürü",
+        "C": "Bölge ilköğretim müfettiş kurulu",
+        "D": "Görevli mahalli mülki amir makamı",
+        "E": "Bulunduğu yerin sulh ceza hâkimliği"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun açık hükmüne göre bu Kanun'da yazılı olan tüm idari para cezaları mahalli mülki amir tarafından verilir. Okul idaresi yalnızca devamsızlık durumlarını köyde muhtarlığa, diğer yerlerde mülki amirliğe bildirmekle yükümlü olup ceza kesme yetkisine sahip değildir.",
+      "ilgili_kavramlar": ["İdari Para Cezası", "Mahalli Mülki Amir", "222 Sayılı Kanun"]
+    },
+    {
+      "id": "mev-222-t1-s05",
+      "kazanim": "İlköğretim kurumlarında öğretmen ve yöneticilerin yaz tatili izin esaslarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nda öğretmen ve okul yöneticilerinin yaz tatili izinleriyle ilgili olarak aşağıdakilerden hangileri doğrudur?\n\nI. Eğitim kurumlarında görevli öğretmenler yaz tatilinde aralıksız iki ay izinlidirler.\nII. Tek öğretmenli okullarda görevli öğretmenin yaz tatili, bölge ilköğretim müfettişi ve ilçe eğitim müdürü tarafından okulun korunması gözetilerek ayarlanır.\nIII. Okul müdürü ile müdür yardımcıları yaz tatili izinlerini okulun aynı tarihlerde kapalı kalması amacıyla birlikte kullanmak zorundadırlar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı Kanun'a göre öğretmenler yaz tatilinde aralıksız 2 ay izinlidir ve tek öğretmenli okullarda öğretmenin izni bölge ilköğretim müfettişi ile ilçe eğitim müdürünce okulun korunması gözetilerek ayarlanır. III. öncül yanlıştır çünkü okul müdürü ve müdür yardımcıları izinlerini birlikte değil, okul işlerini düzenlemek şartıyla sıra ile kullanırlar.",
+      "ilgili_kavramlar": ["Yaz Tatili İzni", "Tek Öğretmenli Okul", "Sıra ile İzin"]
+    },
+    {
+      "id": "mev-222-t1-s06",
+      "kazanim": "Öğrenci sayısı sınırı, öğretim yılı tanımı ve özür bildirimi sürelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'ndaki eğitim-öğretim ve devam hükümlerine göre aşağıdakilerden hangileri doğrudur?\n\nI. Birleştirilmiş sınıflar da dâhil olmak üzere bir öğretmene düşen öğrenci sayısı kırkı geçemez.\nII. Öğretim yılı, derslerin başlamasından bir hafta önceki tarihten son sınıf sınavlarının bittiği güne kadar olan süredir.\nIII. Özrü yüzünden okula gidemeyen öğrencinin velisi, durumu en geç yedi gün içinde okul idaresine bildirmelidir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kanun'a göre birleştirilmiş sınıflar dâhil bir öğretmene en fazla 40 öğrenci düşer ve öğretim yılı derslerin başlamasından 1 hafta önceki tarihten son sınıf sınavlarının bittiği güne kadar sürer. III. öncül yanlıştır çünkü veli, özrü nedeniyle okula gidemeyen çocuğunun durumunu en geç yedi gün değil, en geç üç gün içinde okul idaresine bildirmekle yükümlüdür.",
+      "ilgili_kavramlar": ["40 Öğrenci Sınırı", "Öğretim Yılı", "3 Gün Bildirim"]
+    },
+    {
+      "id": "mev-222-t1-s07",
+      "kazanim": "Muhtarların künye çizelgeleri ve kayıtsız çocuklara ilişkin görevlerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre mecburi öğrenim çağındaki çocukların okula kaydedilmesiyle ilgili olarak aşağıdakilerden hangileri doğrudur?\n\nI. Muhtarlar her yıl derslere başlamadan en az on beş gün önce üç nüsha künye çizelgesi hazırlarlar.\nII. Nüfus hüviyet cüzdanı bulunmayan çocukların yaşları ihtiyar kurullarınca tayin ve tespit edilerek çizelgeye yazılır.\nIII. Belirli sürede okula yazdırılmayan çağ çocukları hakkında okul müdürü herhangi bir kayıt işlemi yapamaz.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "Yalnız I",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Muhtarlar her yıl derslere başlamadan en az 15 gün önce okul müdürüyle iş birliği içinde 3 nüsha künye çizelgesi hazırlar; nüfus cüzdanı olmayan çocukların yaşları ihtiyar kurullarınca tespit edilir. III. öncül yanlıştır çünkü belirli zamanda yazdırılmayan çocukları okul müdürleri kendiliklerinden okula kaydeder ve devam ettirilmesini veli, vasi veya aile başkanına bildirirler.",
+      "ilgili_kavramlar": ["Künye Çizelgesi", "15 Gün", "İhtiyar Kurulu", "Re'sen Kayıt"]
+    },
+    {
+      "id": "mev-222-t1-s08",
+      "kazanim": "222 sayılı Kanun'da öngörülen idari para cezası tutarlarını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nda düzenlenen idari para cezalarına ilişkin olarak aşağıdakilerden hangileri doğrudur?\n\nI. Okul idareleri ve mülki amirliklerce sorulan sorulara gerçeğe uymayan beyanda bulunanlara yüz TL idari para cezası verilir.\nII. İznine rağmen özel kurs ve dershanelere öğrenci kabul edenlere dört yüz TL'den bin TL'ye kadar idari para cezası uygulanır.\nIII. Yapılan tebliğe rağmen çocuğunu okula göndermeyen veliye, okula gelmediği her gün için elli TL idari para cezası verilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı Kanun'da gerçeğe uymayan beyanda bulunanlara veya sorulardan kaçınanlara 100 TL, izinsiz özel kurs ve dershanelere öğrenci kabul edenlere 400 TL'den 1.000 TL'ye kadar idari para cezası öngörülür. III. öncül yanlıştır çünkü tebliğe rağmen çocuğunu okula göndermeyen veliye her gün için elli TL değil, on beş TL idari para cezası verilir.",
+      "ilgili_kavramlar": ["15 TL", "100 TL", "500 TL", "400-1000 TL Ceza"]
+    },
+    {
+      "id": "mev-222-t1-s09",
+      "kazanim": "Okul arazisi, uygulama bahçesi ve öğretmen bahçesi yüzölçümü sınırlarını bilme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nda okul toprakları ve bahçeleri için belirlenen yüzölçümü sınırlarıyla ilgili aşağıdakilerden hangileri doğrudur?\n\nI. Her köy okulunun bitişiğinde veya yakınında iki dekardan az, on dekardan çok olmamak üzere uygulama bahçesi bulunur.\nII. Okula gelir sağlamak maksadıyla seçilen toprakların büyüklüğü elli dekardan fazla olamaz.\nIII. Öğretmen bahçesi olarak ayrılacak arazinin yüzölçümü iki yüz ile dört yüz metrekare arasında olmalıdır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kanun'a göre köy okullarındaki uygulama bahçesi 2 ile 10 dekar arasında, okula gelir sağlamak için seçilen topraklar ise en fazla 50 dekar olabilir. III. öncül yanlıştır çünkü öğretmen bahçesi olarak ayrılacak arazinin yüzölçümü 200-400 metrekare değil, 500 ila 1.000 metrekare arasındadır.",
+      "ilgili_kavramlar": ["Uygulama Bahçesi", "50 Dekar", "Öğretmen Bahçesi", "500-1000 m²"]
+    },
+    {
+      "id": "mev-222-t1-s10",
+      "kazanim": "İlköğretim gelir kaynakları ve bütçe ödenek oranlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nda ilköğretim gelir kaynakları ve ödenek dağılımına ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. İl özel idare bütçelerine yıllık gelirlerinin en az yüzde yirmisi oranında ödenek konulur.\nII. Köy bütçelerine her yıl genel gelirlerinin en az yüzde onu oranında ödenek ayrılır.\nIII. Küçük onarım ve öğrenci giderlerine ayrılan ödeneklerin en az yüzde ellisi personel giderlerine ayrılmak zorundadır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı Kanun'a göre özel idare gelirlerinin en az %20'si ve köy bütçesi genel gelirlerinin en az %10'u ilköğretim gelir kaynakları arasındadır. III. öncül yanlıştır çünkü küçük onarım, okul giderleri ve yoksul öğrenci yardımları için ayrılan ödeneklerin en fazla %30'u personel giderlerine ayrılabilir.",
+      "ilgili_kavramlar": ["%20 Özel İdare", "%10 Köy Geliri", "%30 Personel Sınırı"]
+    },
+    {
+      "id": "mev-222-t1-s11",
+      "kazanim": "Eğlence yerlerinin okul binalarına uzaklık şartını ve istisnasını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Turizmin yoğun olarak yaşandığı bir sahil ilçesindeki ilkokul binasına kapıdan kapıya 75 metre mesafede bulunan bir işletmeci, elektronik oyun merkezi açmak için başvuru yapmıştır. Okul müdürü, 222 sayılı Kanun hükümlerini inceleyerek görüş oluşturmak istemektedir. Bu başvuru hakkında Kanun'un öngördüğü temel kural ve istisna aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Okul binalarına mesafe sınırı yalnızca meyhane ve barlar için geçerli sayılır",
+        "B": "En az yüz elli metre uzaklık şartı aranır ve hiçbir dönem istisna tanınmaz",
+        "C": "Uzaklık sınırı yalnızca büyükşehir merkezlerindeki okullarda elli metre uygulanır",
+        "D": "Mesafe şartı yalnızca ilçe millî eğitim müdürlüğünün tek başına kararıyla belirlenir",
+        "E": "En az yüz metre uzaklık şartı vardır ancak tatil dönemlerinde bu şart aranmaz"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı Kanun'a göre meyhane, kahvehane, kıraathane, bar ve elektronik oyun merkezleri gibi yerlerin okul binalarından kapıdan kapıya en az 100 metre uzaklıkta bulunması zorunludur; ancak turizmin yoğun olduğu yörelerdeki okulların tatil olduğu dönemlerde bu 100 metre şartı aranmaz. B şıkkı hem mesafeyi hem de istisnasızlık ifadesini hatalı verdiği için güçlü bir çeldiricidir.",
+      "ilgili_kavramlar": ["100 Metre Kuralı", "Turizm Bölgesi İstisnası", "Elektronik Oyun Merkezi"]
+    },
+    {
+      "id": "mev-222-t1-s12",
+      "kazanim": "Mecburi çağ sonunda okulunu bitiremeyen öğrenciye yapılacak işlemi uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda öğrenim gören öğrenci, mecburi öğrenim çağını tamamladığı öğretim yılı sonuna kadar okulunu bitirememiştir. Okul müdürü, öğrencinin okuldan ilişiğini doğrudan kesmek yerine 222 sayılı Kanun'daki uzatma ve kayıt silme hükmüne göre hareket etmek istemektedir. Bu öğrenci hakkında izlenecek yasal yol aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "En çok iki öğretim yılı daha devam izni verilir, bitiremezse tasdiknameyle kaydı silinir",
+        "B": "En çok bir öğretim yılı daha devam izni verilir, bitiremezse doğrudan mezun sayılır",
+        "C": "En çok üç öğretim yılı daha devam izni verilir, bitiremezse açık ortaokula nakli yapılarak geçirilir",
+        "D": "Hiçbir ek süre tanınmadan öğretim yılı sonunda tasdikname düzenlenerek kaydı silinir",
+        "E": "Öğrencinin yaşına bakılmaksızın mezun oluncaya kadar örgün eğitime devam ettirilir"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı Kanun'a göre mecburi öğrenim çağını bitirdiği öğretim yılı sonuna kadar ilköğretim okulunu bitiremeyen çocukların en çok iki öğretim yılı daha okula devamlarına izin verilir. Bu iki yıllık uzatma sonunda da okulu bitiremeyen çocuklara tasdikname verilerek kayıtları silinir.",
+      "ilgili_kavramlar": ["2 Yıl Uzatma", "Tasdikname", "Kayıt Silme", "Mecburi Çağ Sonu"]
+    },
+    {
+      "id": "mev-222-t1-s13",
+      "kazanim": "Çocuğunu okula göndermeyen veliye yönelik tebliğ ve kademeli ceza sürecini çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir köy ilkokulunda öğrenim gören öğrencisini özürsüz olarak okula göndermeyen velinin durumu okul idaresince köy muhtarlığına bildirilmiştir. Muhtarlık durumu en geç üç gün içinde veliye tebliğ etmiş ve günlük on beş TL idari para cezası uygulanmıştır. Buna rağmen veli çocuğunu okula göndermemeye devam etmiştir. 222 sayılı Kanun'a göre bu aşamadan sonra uygulanacak idari para cezası aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Okula gelmediği her gün için yüz TL idari para cezası uygulanır",
+        "B": "Sadece tek seferlik yüz TL gerçeğe aykırı beyan cezası kesilir",
+        "C": "Göndermemekte ısrar eden veliye beş yüz TL idari para cezası verilir",
+        "D": "Dört yüz TL'den bin TL'ye kadar kademeli para cezası uygulanır",
+        "E": "Herhangi bir ek para cezası kesilmeden yalnızca yazılı uyarı yapılır"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı Kanun uyarınca yapılan tebliğe rağmen çocuğunu okula göndermeyen veliye önce devamsız her gün için 15 TL idari para cezası verilir; buna rağmen çocuğunu okula göndermemeye veya göndermeme sebeplerini okul idaresine bildirmemeye devam eden veliye ise 500 TL idari para cezası uygulanır. D şıkkındaki 400-1000 TL cezası özel kurs ve dershanelere izinsiz öğrenci kabulü fiiline aittir.",
+      "ilgili_kavramlar": ["Tebliğ", "3 Gün", "15 TL", "500 TL İdari Para Cezası"]
+    },
+    {
+      "id": "mev-222-t1-s14",
+      "kazanim": "İlköğretim gayrimenkullerinin tescil, vergi muafiyeti ve uygulama bahçesi gelir esaslarını uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir köyde okul binası ve uygulama bahçesi için yeni bir arazi tahsis edilmiş, bu arazide yürütülen tarım dersi uygulaması sonucunda ürün elde edilmiştir. Köy muhtarı ve okul müdürü, tapu tescil işlemleri sırasında vergi alınıp alınmayacağını ve elde edilen ürün gelirinin nereye kaydedileceğini değerlendirmektedir. 222 sayılı Kanun'a göre bu süreçteki doğru uygulama aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Tapu işlemleri vergiye tabidir ve elde edilen gelir doğrudan ilçe hazinesine aktarılır",
+        "B": "Tapu tescili köy derneği adına yapılır ve gelirler yalnızca öğretmenlere dağıtılır",
+        "C": "Arazi özel idare adına tescil edilir ve işlemlerden yarım oranlı harç tahsil edilir",
+        "D": "İşlemler vergiden muaftır ve bahçe geliri köy bütçesine okul ihtiyacı için kaydedilir",
+        "E": "Arazi Milli Eğitim Bakanlığına tescil edilir ve gelirler merkezi bütçeye gönderilir"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı Kanun'a göre ilköğretim hizmetlerine tahsis, temlik ve tescil edilen bütün gayrimenkullerin ferağ ve intikal işlemleri ile ilgili belgeler vergiden muaftır. Ayrıca köy okullarının uygulama bahçelerinden elde edilen gelir veya ürünler, okul ihtiyaçlarına ve öğrenci beslenmesine sarf edilmek üzere köy bütçelerine gelir kaydedilir.",
+      "ilgili_kavramlar": ["Vergi Muafiyeti", "Uygulama Bahçesi Geliri", "Köy Bütçesi", "Tapu Tescili"]
+    },
+    {
+      "id": "mev-222-t1-s15",
+      "kazanim": "İlköğretim çağındaki çocukların çalıştırılma yasağı ve istisnasını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede iki ayrı işveren, 12 yaşındaki iki çocuğu çalıştırmak istemektedir. Birinci çocuk mecburi ilköğretim kurumuna devam etmemekte, ikinci çocuk ise bir ortaokula düzenli olarak devam ettiğini belgelemektedir. 222 sayılı İlköğretim ve Eğitim Kanunu'na göre bu iki çocuğun çalıştırılmasıyla ilgili hukuki durum aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Her iki çocuk da velinin yazılı izni olursa ders saatlerinde dahi çalıştırılabilir",
+        "B": "Devam etmeyen çocuk çalıştırılamaz, devam eden ise ders dışında ücretli çalışabilir",
+        "C": "Her iki çocuk da on dört yaşını doldurmadıkça hiçbir koşulda ücretli çalıştırılamaz",
+        "D": "Devam etmeyen çocuk ücretsiz çalıştırılabilir, devam eden ise hiçbir işte çalışamaz",
+        "E": "Yalnızca hafta sonlarında olmak şartıyla devam etmeyen çocuk da işe alınabilir"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı Kanun'un çalıştırma yasağına göre mecburi ilköğrenim çağında olup da ilköğretim kurumlarına devam etmeyenler ücretli veya ücretsiz olarak hiçbir işte çalıştırılamazlar. Buna karşılık ilköğretim kurumlarına devam ettiklerini belgeleyen öğrenciler, ders zamanları dışında ücretli bir işte çalıştırılabilirler.",
+      "ilgili_kavramlar": ["Çalıştırma Yasağı", "Ders Zamanları Dışı", "Devam Belgesi"]
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-3071",
+  "modul_adi": "3071 Sayılı Dilekçe Hakkı Kanunu",
+  "test_no": 11,
+  "test_adi": "3071 Anayasa m.74 Güvencesi, Yabancı Uyruklu Velilerin Başvuruları ve Karşılıklılık İlkesi Vaka Uygulamaları",
+  "sorular": [
+    {
+      "id": "mev-3071-t11-s01",
+      "kazanim": "1982 Anayasası'nda dilekçe hakkının düzenlendiği maddeyi ve anayasal kapsamını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 Anayasası'nın 74. maddesi uyarınca, vatandaşların kendileriyle ilgili dilekçe başvurularının sonucu dilekçe sahiplerine nasıl bildirilir?",
+      "siklar": {
+        "A": "Yalnızca kurumun resmî internet sayfasında toplu ilan yoluyla duyurulur.",
+        "B": "Sadece sözlü olarak ve telefon aracılığıyla başvuru sahibine iletilir.",
+        "C": "Mutlaka noter kanalıyla ve altmış iş günü dolduktan sonra tebliğ edilir.",
+        "D": "Yalnızca Türkiye Büyük Millet Meclisi Resmî Gazete ekinde yayımlanır.",
+        "E": "Gecikmeksizin dilekçe sahiplerine yazılı olarak bildirilir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1982 Anayasası'nın 74. maddesinin ikinci fıkrasına göre vatandaşların ve karşılıklılık esasıyla Türkiye'de ikamet eden yabancıların kendileriyle ilgili başvurmalarının sonucu, gecikmeksizin dilekçe sahiplerine yazılı olarak bildirilir. Bu anayasal güvence 3071 sayılı Kanun'un 7. maddesinde en geç 30 gün içinde gerekçeli cevap olarak somutlaştırılmıştır. En güçlü çeldirici olan C şıkkındaki noter kanalı şartı Anayasa'da yer almaz.",
+      "ilgili_kavramlar": [
+        "Anayasa Madde 74",
+        "Yazılı Bildirim Güvencesi",
+        "Dilekçe Hakkı"
+      ]
+    },
+    {
+      "id": "mev-3071-t11-s02",
+      "kazanim": "Yabancıların dilekçe hakkından yararlanmasında karşılıklılık esasının anlamını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 Anayasası'nın 74. maddesi ile 3071 sayılı Kanun'un 3. maddesinde yer alan ve yabancıların dilekçe hakkından yararlanmasında gözetilen 'karşılıklılık (mütekabiliyet) esası' aşağıdakilerden hangisini ifade eder?",
+      "siklar": {
+        "A": "Yabancının dilekçesiyle birlikte mutlaka maddi teminat yatırmasını",
+        "B": "Yabancının ülkesinin de Türk vatandaşlarına aynı hakkı tanımasını",
+        "C": "Yabancının dilekçesini en az iki Türk vatandaşıyla birlikte imzalamasını",
+        "D": "Yabancının Türkiye'de en az on yıl kesintisiz vergi mükellefi olmasını",
+        "E": "Yabancının başvurusunun önce Dışişleri Bakanlığınca vizeye bağlanmasını"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa m.74 ve 3071 sayılı Kanun'un 3. maddesinde öngörülen karşılıklılık (mütekabiliyet) esası, Türkiye'de ikamet eden bir yabancının dilekçe hakkından yararlanabilmesi için vatandaşı olduğu devletin de kendi ülkesinde ikamet eden Türk vatandaşlarına aynı hakkı tanımasını ifade eder. En güçlü çeldirici olan E şıkkındaki Dışişleri Bakanlığı vizesi Kanun'da aranan bir başvuru koşulu değildir.",
+      "ilgili_kavramlar": [
+        "3071 Madde 3",
+        "Anayasa Madde 74",
+        "Karşılıklılık Esası"
+      ]
+    },
+    {
+      "id": "mev-3071-t11-s03",
+      "kazanim": "Anayasa m.74 kapsamında yer alan hakları ve Kamu Denetçiliği Kurumunu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 Anayasası'nın 74. maddesinde dilekçe hakkı ile birlikte güvence altına alınan ve TBMM Başkanlığına bağlı olarak kurulan Kamu Denetçiliği Kurumunun temel görevi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Adli yargı mahkemelerinin kesinleşmiş ceza kararlarını bozmak",
+        "B": "Belediye ve il genel meclisi seçimlerinin yargısal denetimini yapmak",
+        "C": "İdarenin işleyişiyle ilgili şikâyetleri incelemek",
+        "D": "Kamu görevlileri hakkında doğrudan hapis cezası kararı vermek",
+        "E": "Bakanlıkların yıllık bütçe kanun tekliflerini hazırlayıp onaylamak"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1982 Anayasası'nın 74. maddesine göre herkes, bilgi edinme ve kamu denetçisine başvurma hakkına sahiptir; Türkiye Büyük Millet Meclisi Başkanlığına bağlı olarak kurulan Kamu Denetçiliği Kurumu idarenin işleyişiyle ilgili şikâyetleri inceler. Kamu Başdenetçisi ise TBMM tarafından gizli oyla dört yıl için seçilir. En güçlü çeldirici olan A şıkkı yargı yetkisine girdiği için Kamu Denetçiliği Kurumunun görev alanında değildir.",
+      "ilgili_kavramlar": [
+        "Anayasa Madde 74",
+        "Kamu Denetçiliği Kurumu",
+        "İdarenin İşleyişi"
+      ]
+    },
+    {
+      "id": "mev-3071-t11-s04",
+      "kazanim": "Türkiye'de ikamet eden yabancının dilekçe hakkını kullanma koşullarını öncüllerle çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 3. maddesine göre, bir yabancının Türkiye'de dilekçe hakkından yararlanabilmesi için aşağıdakilerden hangileri birlikte aranır?\n\nI. Türkiye'de ikamet ediyor olması\nII. Karşılıklılık esasının gözetilmesi\nIII. Dilekçesinin Türkçe yazılması",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "3071 sayılı Kanun'un 3. maddesinin ikinci fıkrasına göre Türkiye'de ikamet eden yabancılar (I), karşılıklılık esası gözetilmek (II) ve dilekçelerinin Türkçe yazılması (III) kaydıyla dilekçe hakkından yararlanabilirler. Ayrıca 4. maddedeki ad-soyad, imza ve adres şartlarının da bulunması gerekir. En güçlü çeldirici olan B şıkkı, Kanun'un açıkça aradığı Türkçe yazma şartını dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "3071 Madde 3",
+        "Türkiye'de İkamet",
+        "Türkçe Yazma Şartı"
+      ]
+    },
+    {
+      "id": "mev-3071-t11-s05",
+      "kazanim": "Anayasa m.74'te yer alan hakların öznelerini (vatandaş, yabancı, herkes) karşılaştırmalı çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 Anayasası'nın 74. maddesi dikkate alındığında, maddede yer alan hakların özneleri ve kurumsal yapısıyla ilgili aşağıdakilerden hangileri doğrudur?\n\nI. Bilgi edinme ve kamu denetçisine başvurma hakkı 'herkes' için tanınmıştır.\nII. Dilekçe hakkı, vatandaşlar ve karşılıklılık esasıyla Türkiye'de ikamet eden yabancılara tanınmıştır.\nIII. Kamu Başdenetçisi, Türkiye Büyük Millet Meclisi tarafından gizli oyla dört yıl için seçilir.",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "Yalnız I",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1982 Anayasası'nın 74. maddesi dilekçe hakkını vatandaşlar ve karşılıklılık esası gözetilmek kaydıyla Türkiye'de ikamet eden yabancılara tanırken (II), bilgi edinme ve kamu denetçisine başvurma hakkını 'herkes' ibaresiyle güvence altına almıştır (I). Aynı maddeye göre Kamu Başdenetçisi TBMM tarafından gizli oyla dört yıl için seçilir (III). En güçlü çeldirici olan C şıkkı Kamu Başdenetçisinin seçim usulünü dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "Anayasa Madde 74",
+        "Kamu Başdenetçisi",
+        "Hak Özneleri"
+      ]
+    },
+    {
+      "id": "mev-3071-t11-s06",
+      "kazanim": "Yabancıların dilekçe hakkına ilişkin yanlış hükümleri ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre yabancıların dilekçe hakkıyla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Türkiye'de ikamet eden yabancılar kendileriyle veya kamu ile ilgili konularda başvurabilir.",
+        "B": "Yabancıların dilekçelerinin 3071 sayılı Kanun uyarınca Türkçe yazılması zorunludur.",
+        "C": "Yabancıların dilekçelerinde de adı-soyadı, imza ve iş veya ikametgâh adresi bulunmalıdır.",
+        "D": "Yabancıların yetkili makamlara yaptıkları usulüne uygun başvurular 30 gün içinde cevaplanır.",
+        "E": "Türkiye'de ikamet etmeyen turistler de karşılıklılık aranmadan 3071 hakkından yararlanır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "3071 sayılı Kanun'un 1., 2. ve 3. maddeleri ile Anayasa'nın 74. maddesi uyarınca yabancılar ancak 'Türkiye'de ikamet etmek', 'karşılıklılık esası gözetilmek' ve 'dilekçelerini Türkçe yazmak' şartlarıyla dilekçe hakkından yararlanabilirler. Dolayısıyla Türkiye'de ikamet etmeyen turistlerin karşılıklılık aranmadan 3071 kapsamında dilekçe hakkından yararlanacağını söyleyen E şıkkı yanlıştır. En güçlü çeldirici olan A şıkkı 1. ve 3. maddeye tamamen uygundur.",
+      "ilgili_kavramlar": [
+        "3071 Madde 1",
+        "3071 Madde 3",
+        "İkamet Şartı"
+      ]
+    },
+    {
+      "id": "mev-3071-t11-s07",
+      "kazanim": "Yabancı uyruklu velilerin dilekçelerinde şekil ve dil şartlarını öncüllerle çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de yasal olarak ikamet eden ve ülkesiyle Türkiye arasında karşılıklılık esası bulunan yabancı uyruklu bir velinin okul müdürlüğüne verdiği aşağıdaki dilekçelerden hangileri 3071 sayılı Kanun kapsamında **incelenemez**?\n\nI. İngilizce olarak yazılmış, adı-soyadı, imzası ve ikametgâh adresi bulunan dilekçe\nII. Türkçe olarak yazılmış, adı-soyadı ve imzası bulunan ancak hiçbir adres içermeyen dilekçe\nIII. Türkçe olarak yazılmış, adı-soyadı, imzası ve Türkiye'deki ikametgâh adresi bulunan dilekçe",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "3071 sayılı Kanun'un 3. maddesi yabancıların dilekçelerinin Türkçe yazılmasını şart koştuğundan İngilizce yazılan I numaralı dilekçe Kanun kapsamında incelenemez. 4. ve 6/c maddeleri gereğince adres içermeyen II numaralı dilekçe de incelenemez. Buna karşılık Türkiye'de ikamet, karşılıklılık, Türkçe yazım ve 4. madde şekil şartlarının tümünü taşıyan III numaralı dilekçe incelenir ve 30 gün içinde cevaplanır. Bu nedenle E şıkkı yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Madde 3",
+        "3071 Madde 4",
+        "Yabancı Veli Dilekçesi"
+      ]
+    },
+    {
+      "id": "mev-3071-t11-s08",
+      "kazanim": "Yabancı dilde yazılan veli dilekçesini okul müdürü senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Türkiye'de ikamet izniyle yaşayan ve ülkesiyle Türkiye arasında karşılıklılık esası bulunan yabancı uyruklu bir veli, çocuğunun sınıf değişikliği talebini kendi ana dilinde yazıp imzalayarak ikametgâh adresiyle birlikte ilkokul müdürlüğüne vermiştir. 3071 sayılı Kanun'un 3. maddesi dikkate alındığında okul müdürlüğünün değerlendirmesi aşağıdakilerden hangisi olmalıdır?",
+      "siklar": {
+        "A": "Dilekçe Türkçe yazılmadığı için 3071 sayılı Kanun'daki başvuru şartını karşılamaz.",
+        "B": "Karşılıklılık ve ikamet şartı sağlandığından dil farkına bakılmadan 30 günde cevaplanır.",
+        "C": "Okul müdürlüğü dilekçeyi yeminli tercümana çevirtip masrafını okul bütçesinden öder.",
+        "D": "Yabancı dilde yazılan dilekçe 5. madde uyarınca doğrudan TBMM Dilekçe Komisyonuna gönderilir.",
+        "E": "Yabancı uyruklu veliler sınıf değişikliği gibi konularda hiçbir hâlde dilekçe veremezler."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "3071 sayılı Kanun'un 3. maddesinin ikinci fıkrası, Türkiye'de ikamet eden yabancıların dilekçe hakkından yararlanabilmesini hem karşılıklılık esasının gözetilmesine hem de dilekçelerinin Türkçe yazılması şartına bağlamıştır. Somut olayda ikamet ve karşılıklılık mevcut olsa bile dilekçe Türkçe yazılmadığından 3071 sayılı Kanun'un öngördüğü şart sağlanmamıştır. En güçlü çeldirici olan B şıkkı Türkçe yazma koşulunu göz ardı ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Madde 3",
+        "Türkçe Dilekçe Şartı",
+        "Yabancı Veli Başvurusu"
+      ]
+    },
+    {
+      "id": "mev-3071-t11-s09",
+      "kazanim": "Türkiye'de ikamet etmeyen yabancının dilekçe başvurusunu senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Kısa süreli turistik ziyaret amacıyla Türkiye'de bulunan ve Türkiye'de ikamet etmeyen yabancı uyruklu bir kişi, gezdiği bir tarihî lise binasının çevre düzenlemesiyle ilgili Türkçe olarak yazdığı imzalı ve yurt dışı adresli bir dilekçeyi il millî eğitim müdürlüğüne vermiştir. 3071 sayılı Kanun'un 1. ve 3. maddelerine göre bu kişinin dilekçe hakkı açısından durumu nedir?",
+      "siklar": {
+        "A": "Dilekçe Türkçe yazıldığı ve imzalandığı için 3071 sayılı Kanun kapsamında incelenmesi zorunludur.",
+        "B": "Yurt dışı adresi 4. maddedeki ikametgâh şartını karşıladığından 30 gün içinde cevap verilmelidir.",
+        "C": "Turistik ziyaretçilerin dilekçeleri yalnızca TBMM Dilekçe Komisyonu tarafından 60 günde incelenir.",
+        "D": "Türkiye'de ikamet etme şartını taşımadığı için 3071 sayılı Kanun kapsamında yararlanamaz.",
+        "E": "Konu kamu yararıyla ilgili olduğundan yabancı uyruklular için ikamet şartı aranmaz."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1982 Anayasası'nın 74. maddesi ile 3071 sayılı Kanun'un 1., 2. ve 3. maddeleri, yabancıların dilekçe hakkından yararlanabilmesi için açıkça 'Türkiye'de ikamet eden yabancılar' koşulunu aramaktadır. Kısa süreli turistik ziyarette bulunan ve Türkiye'de ikamet etmeyen bir yabancı, dilekçesini Türkçe yazsa bile 3071 sayılı Kanun kapsamındaki dilekçe hakkından yararlanamaz. En güçlü çeldirici olan A şıkkı ikamet koşulunu atladığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Madde 1",
+        "3071 Madde 3",
+        "Türkiye'de İkamet Şartı"
+      ]
+    },
+    {
+      "id": "mev-3071-t11-s10",
+      "kazanim": "Karşılıklılık ilkesinin bulunmadığı ülke vatandaşının başvurusunu senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Türkiye'de çalışma ve ikamet izniyle yaşayan yabancı uyruklu bir veli, tüm şekil şartlarını taşıyan Türkçe bir dilekçeyle ilçe millî eğitim müdürlüğüne başvurarak çocuğunun okulundaki yabancı dil seçmeli dersine ilişkin talepte bulunmuştur. Yapılan incelemede, velinin vatandaşı olduğu ülkenin kendi topraklarında yaşayan Türk vatandaşlarına dilekçe hakkı tanımadığı tespit edilmiştir. 3071 sayılı Kanun'un 3. maddesine göre bu durumun hukuki sonucu nedir?",
+      "siklar": {
+        "A": "İkamet izni ve Türkçe dilekçe şartı tam olduğu için idare 30 gün içinde mutlaka olumlu karar verir.",
+        "B": "Karşılıklılık esası gerçekleşmediğinden veli 3071 sayılı Kanun kapsamında bu haktan yararlanamaz.",
+        "C": "Karşılıklılık esası yalnızca TBMM'ye verilen dilekçelerde arandığından ilçe müdürlüğü inceler.",
+        "D": "Velinin dilekçesi 5. madde uyarınca kendi ülkesinin büyükelçiliğine sevk edilerek sonuçlandırılır.",
+        "E": "Eğitim konularında karşılıklılık ilkesi uygulanmadığından başvuru 60 gün içinde sonuçlandırılır."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa m.74 ve 3071 sayılı Kanun'un 3. maddesi, Türkiye'de ikamet eden yabancıların dilekçe hakkından yararlanmasını 'karşılıklılık esası gözetilmek' şartına bağlamıştır. Velinin vatandaşı olduğu ülke Türk vatandaşlarına dilekçe hakkı tanımıyorsa karşılıklılık esası gerçekleşmemiş demektir ve bu durumda 3071 sayılı Kanun kapsamında dilekçe hakkından yararlanılamaz. En güçlü çeldirici olan C şıkkı karşılıklılık şartını yalnızca TBMM ile sınırlandırdığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Madde 3",
+        "Karşılıklılık İlkesi",
+        "Anayasa Madde 74"
+      ]
+    }
+  ]
+}

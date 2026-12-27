@@ -1,0 +1,340 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-657",
+  "modul_adi": "657 Sayılı Devlet Memurları Kanunu",
+  "test_no": 49,
+  "test_adi": "657 DMK — Derinlik Testi 3 (Mazeret/Aylıksız İzin, Vekâlet, Disiplin ve Ödül)",
+  "sorular": [
+    {
+      "id": "mev-657-t3-s01",
+      "kazanim": "657 sayılı Kanun'da çoğul gebelik hâlinde doğum öncesi analık iznine eklenen süreyi ve toplam analık iznini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre çoğul gebelik durumunda kadın memurun doğum öncesi ve doğum sonrası analık izin süreleri toplam kaç hafta olarak uygulanır?",
+      "siklar": {
+        "A": "Doğum öncesi dokuz hafta ve doğum sonrası dokuz hafta olmak üzere toplam on sekiz hafta",
+        "B": "Doğum öncesi sekiz hafta ve doğum sonrası sekiz hafta olmak üzere toplam on altı hafta",
+        "C": "Doğum öncesi on hafta ve doğum sonrası sekiz hafta olmak üzere toplam on sekiz hafta",
+        "D": "Doğum öncesi on hafta ve doğum sonrası on hafta olmak üzere toplam yirmi hafta süre",
+        "E": "Doğum öncesi sekiz hafta ve doğum sonrası on hafta olmak üzere toplam on sekiz hafta"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı Kanun'un mazeret izni hükmüne göre kadın memura doğumdan önce sekiz, doğumdan sonra sekiz hafta olmak üzere toplam on altı hafta analık izni verilir. Çoğul gebelik durumunda ise yalnızca doğum öncesi sekiz haftalık süreye iki hafta eklenerek doğum öncesi on, doğum sonrası sekiz hafta olmak üzere toplam on sekiz hafta izin kullandırılır. İlave iki haftanın doğum sonrasına veya her iki döneme birden eklendiğini öne süren ifadeler kanun metniyle örtüşmez.",
+      "ilgili_kavramlar": [
+        "657 DMK",
+        "Analık İzni",
+        "Çoğul Gebelik",
+        "Mazeret İzni"
+      ]
+    },
+    {
+      "id": "mev-657-t3-s02",
+      "kazanim": "Kurum içinden vekâleten atanan memurlara ödenen vekâlet aylığı oranını açıktan vekâletle ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre bir göreve kurum içinden vekâleten atanan ve asilde aranan şartları taşıyan memurlara vekâlet edilen görevin kadro derecesinin birinci kademesinin kaçta kaçı oranında vekâlet aylığı verilir?",
+      "siklar": {
+        "A": "Birinci kademe aylığının üçte biri oranında ödeme yapılır",
+        "B": "Birinci kademe aylığının üçte ikisi oranında ödeme yapılır",
+        "C": "Birinci kademe aylığının yarısı oranında ödeme yapılır",
+        "D": "Birinci kademe aylığının dörtte biri oranında ödeme yapılır",
+        "E": "Birinci kademe aylığının dörtte üçü oranında ödeme yapılır"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "657 sayılı Kanun uyarınca bir göreve vekâleten atanan memurlara, asilde aranan şartları taşımaları kaydıyla vekâlet edilen görevin kadro derecesinin birinci kademesinin üçte biri oranında vekâlet aylığı ödenir. Üçte iki oranı ise memur olmayıp açıktan vekil olarak atananlara uygulanan orandır.",
+      "ilgili_kavramlar": [
+        "Vekâlet Aylığı",
+        "Birinci Kademe",
+        "Asilde Aranan Şartlar",
+        "Açıktan Vekil"
+      ]
+    },
+    {
+      "id": "mev-657-t3-s03",
+      "kazanim": "Engelli veya süreğen hastalığı olan çocuğun hastalanması hâlinde verilen mazeret izninin süresini ve şartlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre en az yüzde 70 oranında engelli ya da süreğen hastalığı olan çocuğunun hastalanması hâlinde memura, hastalık raporuna dayalı olarak bir yıl içinde en çok kaç güne kadar mazeret izni verilir?",
+      "siklar": {
+        "A": "Ana ve babanın her ikisine ayrı ayrı beşer güne kadar",
+        "B": "Ana ve babanın birlikte kullanabileceği on beş güne kadar",
+        "C": "Ana veya babadan sadece birine yirmi güne kadar mazeret",
+        "D": "Ana veya babadan sadece birine on güne kadar mazeret",
+        "E": "Ana ve babanın her ikisine ayrı ayrı on güne kadar"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "657 sayılı Kanun'a göre en az yüzde 70 oranında engelli veya süreğen hastalığı olan çocuğun hastalanması hâlinde, hastalık raporuna dayalı olarak ve ana veya babadan sadece biri tarafından kullanılması kaydıyla bir yıl içinde toptan veya bölümler hâlinde on güne kadar mazeret izni verilir. İznin ana ve babanın ikisine birden veya on beş gün olarak tanındığını belirten ifadeler mevzuata aykırıdır.",
+      "ilgili_kavramlar": [
+        "Mazeret İzni",
+        "Engelli Çocuk",
+        "Süreğen Hastalık",
+        "Yüzde 70 Oranı"
+      ]
+    },
+    {
+      "id": "mev-657-t3-s04",
+      "kazanim": "Disiplin cezalarından uyarma, kınama ve aylıktan kesme cezalarının yasal tanımlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nda 'memura, görevinde ve davranışlarında daha dikkatli olması gerektiğinin yazı ile bildirilmesi' biçiminde tanımlanan disiplin cezası aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kınama cezası uygulaması",
+        "B": "Aylıktan kesme cezası",
+        "C": "Görevden uzaklaştırma işlemi",
+        "D": "Uyarma cezası uygulaması",
+        "E": "Kademe ilerlemesini durdurma"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "657 sayılı Kanun'da uyarma cezası, memura görevinde ve davranışlarında daha dikkatli olması gerektiğinin yazı ile bildirilmesi şeklinde tanımlanmıştır. Kınama cezası ise görevinde ve davranışlarında kusurlu olduğunun yazı ile bildirilmesi olup iki tanım arasındaki 'daha dikkatli' ve 'kusurlu' ayrımı sınavlarda belirleyicidir.",
+      "ilgili_kavramlar": [
+        "Uyarma Cezası",
+        "Kınama Cezası",
+        "Disiplin Cezaları",
+        "Yazılı Bildirim"
+      ]
+    },
+    {
+      "id": "mev-657-t3-s05",
+      "kazanim": "Doğum sonrası süt izni, evlat edinme izni ve annenin ölümü hâlinde babaya verilen iznin esaslarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nda düzenlenen aileye bağlı mazeret izinleriyle ilgili olarak:\nI. Kadın memura doğum sonrası analık izni bitiminden itibaren ilk altı ayda günde üç saat, ikinci altı ayda günde bir buçuk saat süt izni verilir.\nII. Süt izninin hangi saatler arasında ve günde kaç kez kullanılacağı hususunda kurum amirinin takdiri esas alınır.\nIII. Üç yaşını doldurmamış bir çocuğu eşiyle birlikte veya münferit olarak evlat edinen memura çocuğun tesliminden itibaren sekiz hafta izin verilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı Kanun uyarınca süt izni ilk altı ayda günde üç saat, ikinci altı ayda günde bir buçuk saat olarak verilir ve üç yaşını doldurmamış çocuğu evlat edinen memura çocuğun teslim tarihinden itibaren sekiz hafta izin tanınır. II. öncül yanlıştır; çünkü süt izninin hangi saatler arasında ve günde kaç kez kullanılacağı hususunda kurum amirinin değil kadın memurun tercihi esastır.",
+      "ilgili_kavramlar": [
+        "Süt İzni",
+        "Evlat Edinme İzni",
+        "Mazeret İzni",
+        "Memurun Tercihi"
+      ]
+    },
+    {
+      "id": "mev-657-t3-s06",
+      "kazanim": "Kademe ilerlemesinin durdurulması cezasını gerektiren fiil ve hâlleri diğer cezalardan ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre aşağıda belirtilen fiillerden hangileri 'kademe ilerlemesinin durdurulması' disiplin cezasını gerektirir?\nI. Özürsüz ve kesintisiz olarak üç ila dokuz gün göreve gelmemek\nII. Gerçeğe aykırı rapor ve belge düzenlemek\nIII. Hizmet içinde Devlet memurunun itibar ve güven duygusunu sarsacak davranışlarda bulunmak",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Özürsüz ve kesintisiz 3-9 gün göreve gelmemek ile gerçeğe aykırı rapor ve belge düzenlemek 657 sayılı Kanun'da kademe ilerlemesinin durdurulması cezasını gerektiren fiiller arasında sayılır. III. öncülde yer alan hizmet içinde itibar ve güven duygusunu sarsacak davranışlarda bulunmak ise aylıktan kesme cezasını gerektiren bir fiildir.",
+      "ilgili_kavramlar": [
+        "Kademe İlerlemesinin Durdurulması",
+        "Aylıktan Kesme",
+        "Gerçeğe Aykırı Belge",
+        "İzinsiz Devamsızlık"
+      ]
+    },
+    {
+      "id": "mev-657-t3-s07",
+      "kazanim": "Aylıktan kesme cezasını gerektiren fiilleri uyarma ve kınama fiilleriyle karşılaştırarak ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre aşağıdaki fiil ve hâllerden hangileri 'aylıktan kesme' disiplin cezası kapsamında değerlendirilir?\nI. Kasıtlı olarak verilen emir ve görevleri tam ve zamanında yapmamak\nII. Özürsüz olarak bir veya iki gün göreve gelmemek\nIII. Görev sırasında amirine sözle saygısızlık etmek",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı Kanun'da kasıtlı olarak verilen emir ve görevleri tam ve zamanında yapmamak, özürsüz olarak bir veya iki gün göreve gelmemek ve görev sırasında amirine sözle saygısızlık etmek fiillerinin üçü de doğrudan aylıktan kesme cezasını gerektirir. Benzer biçimde görev sırasında amirine hal ve hareketiyle saygısız davranmak ise kınama cezası kapsamında yer alır.",
+      "ilgili_kavramlar": [
+        "Aylıktan Kesme",
+        "Sözle Saygısızlık",
+        "Kasıtlı İhmal",
+        "Disiplin Fiilleri"
+      ]
+    },
+    {
+      "id": "mev-657-t3-s08",
+      "kazanim": "Disiplin kurullarının karar sürelerini ve ceza tayinindeki yetki sınırlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'ndaki disiplin kurulları ve karar sürelerine ilişkin olarak:\nI. Disiplin kurulu ve yüksek disiplin kurulunun ayrı bir ceza tayinine yetkisi yoktur; teklif edilen cezayı kabul veya reddeder.\nII. Kademe ilerlemesinin durdurulması cezasına ilişkin soruşturma dosyası, kararını bildirmek üzere yetkili disiplin kuruluna on beş gün içinde tevdi edilir.\nIII. Disiplin kurulu, kendisine intikal eden dosyayı aldığı tarihten itibaren kırk beş gün içinde kararını bildirir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "657 sayılı Kanun'a göre disiplin ve yüksek disiplin kurulları teklif edilen cezayı kabul veya reddeder, ayrı bir ceza tayin edemez ve kademe ilerlemesinin durdurulması dosyası disiplin kuruluna on beş gün içinde gönderilir. III. öncül yanlıştır; çünkü disiplin kurulu dosyayı aldığı tarihten itibaren kırk beş değil otuz gün içinde kararını bildirmek zorundadır.",
+      "ilgili_kavramlar": [
+        "Disiplin Kurulu",
+        "Yüksek Disiplin Kurulu",
+        "Karar Süresi",
+        "Kabul veya Ret"
+      ]
+    },
+    {
+      "id": "mev-657-t3-s09",
+      "kazanim": "Hastalık izni ile refakat izninin sürelerini ve uzatma koşullarını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nda düzenlenen hastalık ve refakat izinleriyle ilgili:\nI. Kanser, verem ve akıl hastalığı gibi uzun süreli tedavi gerektiren hastalık hâllerinde on sekiz aya kadar izin verilir ve gerekirse bu süre bir kat uzatılır.\nII. Diğer hastalık hâllerinde on iki aya kadar izin verilir ve görev kazasına uğrayan memur iyileşinceye kadar izinli sayılır.\nIII. Sağlık kurulu raporuyla belgelenen refakat izni, aylık ve özlük hakları korunarak üç aya kadar verilir ve gerektiğinde bu süre bir katına kadar uzatılır.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı Kanun'a göre kanser, verem ve akıl hastalığı gibi hastalıklarda on sekiz aya, diğer hastalıklarda on iki aya kadar izin verilir ve süre sonunda iyileşmediği resmî sağlık kurulu raporuyla tespit edilenlerin izni bir kat uzatılır. Görevi sırasında kazaya veya saldırıya uğrayan memur iyileşinceye kadar izinli sayılır; refakat izni ise üç aya kadar verilir ve gerektiğinde bir katına kadar uzatılabilir.",
+      "ilgili_kavramlar": [
+        "Hastalık İzni",
+        "Refakat İzni",
+        "Görev Kazası",
+        "Sağlık Kurulu Raporu"
+      ]
+    },
+    {
+      "id": "mev-657-t3-s10",
+      "kazanim": "Görevden uzaklaştırmaya yetkili makamları, aylık ödeme oranını ve yasal süre sınırlarını bilme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nda düzenlenen görevden uzaklaştırma tedbirine ilişkin olarak:\nI. İlçelerde kaymakamlar, ilçe idare şube başkanları hakkında valinin muvafakati şartıyla görevden uzaklaştırma kararı alabilir.\nII. Görevden uzaklaştırılan memurlara bu süre içinde aylıklarının üçte ikisi ödenir.\nIII. Disiplin kovuşturması nedeniyle uygulanan görevden uzaklaştırma en çok altı ay devam edebilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Kaymakamların ilçe idare şube başkanları hakkında görevden uzaklaştırma kararı alabilmesi valinin muvafakatine bağlıdır ve görevden uzaklaştırılan memura bu süre zarfında aylığının üçte ikisi ödenir. III. öncül yanlıştır; çünkü bir disiplin kovuşturması icabından olan görevden uzaklaştırma en çok altı ay değil üç ay devam edebilir.",
+      "ilgili_kavramlar": [
+        "Görevden Uzaklaştırma",
+        "Vali Muvafakati",
+        "Üçte İki Aylık",
+        "Üç Ay Sınırı"
+      ]
+    },
+    {
+      "id": "mev-657-t3-s11",
+      "kazanim": "Doğum öncesi raporla çalışan kadın memurun doğum sonrası analık izni süresini uygulamalı olarak hesaplama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulda görev yapan sınıf öğretmeni Zeynep Hanım, tekil gebeliğinde beklenen doğum tarihinden sekiz hafta öncesine kadar sağlık durumunun çalışmaya uygun olduğunu tabip raporuyla belgelemiş ve isteği üzerine doğuma üç hafta kalıncaya kadar fiilen görev yapmıştır. 657 sayılı Devlet Memurları Kanunu'na göre Zeynep Hanım'ın doğum sonrası kullanacağı analık izni süresi kaç haftadır?",
+      "siklar": {
+        "A": "Fiilen çalıştığı beş hafta eklenerek toplam on üç hafta",
+        "B": "Doğum öncesi kalan üç hafta eklenerek toplam on bir hafta",
+        "C": "Raporlu çalıştığı süre eklenmeksizin sadece sekiz hafta",
+        "D": "Doğum öncesi sürenin yarısı eklenerek toplam on iki hafta",
+        "E": "Çalıştığı sürelerin iki katı eklenerek toplam on beş hafta"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "657 sayılı Kanun'a göre beklenen doğum tarihinden sekiz hafta öncesine kadar çalışabileceğini tabip raporuyla belgeleyen kadın memur, isteği hâlinde doğumdan önceki üç haftaya kadar kurumunda çalışabilir. Bu durumda rapora dayanarak fiilen çalıştığı beş haftalık süre, sekiz haftalık doğum sonrası analık iznine eklenir ve toplam doğum sonrası izin on üç hafta olur.",
+      "ilgili_kavramlar": [
+        "Analık İzni",
+        "Tabip Raporu",
+        "Doğum Öncesi Çalışma",
+        "İzin Aktarımı"
+      ]
+    },
+    {
+      "id": "mev-657-t3-s12",
+      "kazanim": "Beş hizmet yılını dolduran memurun aylıksız izin hakkını ve dönüş süresine uymamanın sonucunu uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yıllık izne esas altı hizmet yılını tamamlamış bir lise müdür yardımcısı, isteği üzerine beş hizmet yılı şartına dayalı aylıksız izin kullanmak istemektedir. Ancak izninin bitimini izleyen on iki gün içinde herhangi bir mazereti olmaksızın görevine başlamamıştır. 657 sayılı Devlet Memurları Kanunu'na göre bu görevlinin aylıksız izin kullanım sınırı ve dönüş süresine uymamasının hukuki sonucu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "En fazla üç defada toplam iki yıl izin; özürsüz devamsızlıktan aylıktan kesme",
+        "B": "Memuriyeti boyunca bir defada altı ay izin; savunması alınarak uyarma cezası",
+        "C": "En fazla iki defada toplam bir yıl izin; göreve dönmediği için çekilmiş sayılma",
+        "D": "Yılda bir defada toplam altı ay izin; kademe ilerlemesinin durdurulması cezası",
+        "E": "En fazla iki defada toplam iki yıl izin; disiplin kurulunca memurluktan çıkarma"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı Kanun'a göre beş hizmet yılını tamamlayan memura isteği hâlinde memuriyeti boyunca ve en fazla iki defada kullanılmak üzere toplam bir yıla kadar aylıksız izin verilebilir. Aylıksız izin süresinin bitiminde veya mazeret sebebinin kalkmasını izleyen on gün içinde görevine dönmeyenler disiplin cezasıyla değil, doğrudan memuriyetten çekilmiş sayılarak görevden ayrılmış kabul edilir.",
+      "ilgili_kavramlar": [
+        "Aylıksız İzin",
+        "Beş Hizmet Yılı",
+        "On Gün Kuralı",
+        "Çekilmiş Sayılma"
+      ]
+    },
+    {
+      "id": "mev-657-t3-s13",
+      "kazanim": "Devlete ait resmî eşyanın özel işlerde kullanılması, özel menfaat için kullanılması ve çıkar sağlama arasındaki disiplin farkını uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda yapılan incelemede üç farklı personelin ayrı fiilleri tespit edilmiştir:\n- Birinci personel, kuruma ait resmî yazıcıyı özel evrakını bastırmak amacıyla kullanmıştır.\n- İkinci personel, kuruma ait resmî aracı kendisine özel menfaat sağlamak için kullanmıştır.\n- Üçüncü personel ise göreviyle ilgili bir işten doğrudan çıkar sağlamıştır.\n657 sayılı Devlet Memurları Kanunu'na göre bu üç personele sırasıyla uygulanması gereken disiplin cezaları aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Uyarma - Kınama - Aylıktan kesme cezası uygulanması",
+        "B": "Kınama - Aylıktan kesme - Kademe ilerlemesini durdurma",
+        "C": "Kınama - Kınama - Kademe ilerlemesinin durdurulması",
+        "D": "Aylıktan kesme - Kınama - Memurluktan çıkarma cezası",
+        "E": "Uyarma - Aylıktan kesme - Kademe ilerlemesini durdurma"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "657 sayılı Kanun'a göre Devlete ait resmî araç, gereç ve eşyayı özel işlerde kullanmak kınama; özel menfaat sağlamak için kullanmak aylıktan kesme; göreviyle ilgili olarak her ne şekilde olursa olsun çıkar sağlamak ise kademe ilerlemesinin durdurulması cezasını gerektirir. Benzer gibi görünen bu üç fiil kanunda kusurun ve menfaatin ağırlığına göre farklı basamaklarda cezalandırılmıştır.",
+      "ilgili_kavramlar": [
+        "Resmî Eşya Kullanımı",
+        "Özel Menfaat",
+        "Çıkar Sağlama",
+        "Disiplin Ayrımı"
+      ]
+    },
+    {
+      "id": "mev-657-t3-s14",
+      "kazanim": "Ödül veya başarı belgesi olan memurlara bir derece hafif ceza verilmesi ile tekerrür hâlinde bir derece ağır ceza verilmesini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe millî eğitim müdürlüğünde görev yapan iki memur hakkında disiplin soruşturması tamamlanmıştır. Memur A'nın geçmiş hizmetleri olumlu olup başarı belgesi vardır ve ilk kez kınama cezasını gerektiren bir fiil işlemiştir. Memur B ise dört yıl önce kınama cezası aldığı hâlde özlük dosyasından silinme süresi dolmadan aynı fiili tekrarlamıştır. 657 sayılı Devlet Memurları Kanunu'na göre bu iki memur hakkında uygulanabilecek cezalarla ilgili aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Memur A'ya kademe indirme, Memur B'ye ise kademe durdurma cezası verilir",
+        "B": "Memur A'ya aylıktan kesme, Memur B'ye ise yalnızca uyarma cezası verilir",
+        "C": "Her iki memura da doğrudan kınama cezası uygulanması zorunlu tutulmuştur",
+        "D": "Memur A'ya uyarma uygulanabilir, Memur B'ye ise aylıktan kesme verilir",
+        "E": "Memur A'ya ceza verilemez, Memur B'ye ise memurluktan çıkarma cezası verilir"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "657 sayılı Kanun'a göre geçmiş hizmetleri sırasındaki çalışmaları olumlu olan ve ödül veya başarı belgesi alan memurlar için verilecek cezalarda bir derece hafif olanı uygulanabilir; bu nedenle Memur A'ya kınama yerine uyarma verilebilir. Disiplin cezasına sebep olmuş bir fiilin özlük dosyasından silinme süresi içinde (kınama için 5 yıl) tekerrüründe ise bir derece ağır ceza uygulanacağından Memur B'ye aylıktan kesme cezası verilir.",
+      "ilgili_kavramlar": [
+        "Başarı Belgesi",
+        "Alt Ceza",
+        "Tekerrür",
+        "Özlük Dosyasından Silinme"
+      ]
+    },
+    {
+      "id": "mev-657-t3-s15",
+      "kazanim": "Disiplin cezalarına itiraz süresini, itiraz mercilerini ve inceleme süresini senaryo içinde çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesinde görevli memura disiplin amiri tarafından aylıktan kesme cezası verilmiş ve karar kendisine tebliğ edilmiştir. Aynı okulda başka bir memura ise kademe ilerlemesinin durdurulması cezası uygulanmıştır. 657 sayılı Devlet Memurları Kanunu'na göre bu iki memurun itiraz süresi, başvuracakları merciler ve bu mercilerin karar süresi aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "On beş gün - Yalnızca Valilik ve İdare Mahkemesi - Otuz gün süreyle",
+        "B": "Otuz gün - Disiplin Kurulu ve İdare Mahkemesi - On beş gün süreyle",
+        "C": "On gün - Bakanlık ve Yüksek Disiplin Kurulu - Kırk beş gün süreyle",
+        "D": "Yedi gün - Yalnızca Yüksek Disiplin Kurulu - On beş gün süreyle",
+        "E": "Yedi gün - Disiplin Kurulu ve Yüksek Disiplin Kurulu - Otuz gün"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı Kanun'a göre disiplin amirleri tarafından verilen uyarma, kınama ve aylıktan kesme cezalarına karşı disiplin kuruluna, kademe ilerlemesinin durdurulması cezasına karşı ise yüksek disiplin kuruluna itiraz edilebilir. İtiraz süresi kararın tebliğinden itibaren yedi gün olup itiraz mercileri evrakın kendilerine intikalinden itibaren otuz gün içinde kararlarını vermek zorundadır.",
+      "ilgili_kavramlar": [
+        "Disiplin Cezasına İtiraz",
+        "Yedi Gün Süre",
+        "Otuz Gün Karar",
+        "Disiplin Kurulu"
+      ]
+    }
+  ]
+}

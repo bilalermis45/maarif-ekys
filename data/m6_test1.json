@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-6",
+  "modul_adi": "Ölçme ve Değerlendirme",
+  "test_no": 1,
+  "test_adi": "TYMM Ölçme-Değerlendirme Temel Yaklaşımı",
+  "sorular": [
+    {
+      "id": "m6-t1-s01",
+      "kazanim": "TYMM ölçme ve değerlendirme yaklaşımının temel önceliğini ve biçimlendirici niteliğini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli öğretim programlarında öğrenmeleri iyileştirmek amacıyla sürekli ve geliştirici (biçimlendirici) ölçme ve değerlendirme kullanılmıştır. Bu anlayışa göre öğretim tasarım ve uygulamasında birinci öncelik olarak teşvik edilen temel husus aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğrenme sürecinde derinleşme",
+        "B": "Sadece sonuç odaklı notlandırma yapılması",
+        "C": "Sınav sayısının dönem başında sabitlenmesi",
+        "D": "Öğrencilerin yalnızca başarı sırasına göre ayrılması",
+        "E": "Konu kapsamının kısa sürede hızla bitirilmesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'in 1.4.7 Öğrenme Kanıtları bölümünde TYMM öğretim programlarında sürekli ve geliştirici (biçimlendirici) ölçme ve değerlendirme kullanıldığı, öğretim tasarım ve uygulamasında birinci önceliğin öğrenme sürecinde derinleşme olmasının teşvik edildiği açıkça belirtilir. Sadece sonuç odaklı notlandırma veya konuları hızla bitirme yaklaşımları, süreç içinde gelişimi izleyen derinleşme anlayışıyla bağdaşmadığı için yanlıştır.",
+      "ilgili_kavramlar": ["Geliştirici Değerlendirme", "Biçimlendirici Değerlendirme", "Öğrenme Sürecinde Derinleşme"]
+    },
+    {
+      "id": "m6-t1-s02",
+      "kazanim": "TYMM ölçme ve değerlendirme sürecinin çok boyutlu temel yapısını kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre her türlü ölçme ve değerlendirme sürecinin temel dayanakları arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Problem çözmeye dayalı olma",
+        "B": "Durum, süreç ve sonuç temelli olma",
+        "C": "Çok boyutlu bir yapı taşıma",
+        "D": "Somut ve gözlemlenebilir öğrenme kanıtlarına dayanma",
+        "E": "Salt ezbere dayalı tek boyutlu sonuç ölçümü"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de her türlü ölçme ve değerlendirme sürecinde problem çözmeye dayalı; durum, süreç ve sonuç temelli; çok boyutlu ölçme ve değerlendirme ile somut ve gözlemlenebilir öğrenme kanıtlarına dayalı bir anlayış benimsendiği ifade edilir. Tek boyutlu ve salt ezbere dayalı sonuç ölçümü, beceri odaklı ve çok boyutlu değerlendirme ilkelerine aykırı olduğundan yer almaz.",
+      "ilgili_kavramlar": ["Çok Boyutlu Ölçme", "Durum Temelli Değerlendirme", "Süreç Değerlendirme", "Öğrenme Kanıtları"]
+    },
+    {
+      "id": "m6-t1-s03",
+      "kazanim": "Ölçme ve değerlendirme faaliyetlerinin sağladığı bilgi alanlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre ölçme ve değerlendirme faaliyetleri, öğrencilerin bilgi ve beceri düzeylerini ölçmenin yanı sıra aşağıdakilerden hangisine ilişkin doğrudan bilgi sağlar?",
+      "siklar": {
+        "A": "Okul bütçesinin dönemlik dağılım oranlarına",
+        "B": "Sınıf mevcutlarının ilçe ortalamalarına göre konumuna",
+        "C": "Öğretmenlerin hizmet içi eğitim saatlerinin toplamına",
+        "D": "Öğrenme eksiklikleri ve eğilimlere",
+        "E": "Ders kitaplarının basım ve dağıtım takvimlerine"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de ölçme ve değerlendirme faaliyetlerinin öğrencilerin bilgi ve beceri düzeylerinin ölçülmesinin yanı sıra öğrenme eksiklikleri ve eğilimlere ilişkin bilgi sağladığı vurgulanır. Okul bütçesi, sınıf mevcutları veya ders kitabı dağıtımı gibi idari veriler öğrenme kanıtları kapsamındaki ölçme-değerlendirme çıktıları arasında yer almaz.",
+      "ilgili_kavramlar": ["Ölçme ve Değerlendirme", "Öğrenme Eksiklikleri", "Eğilimler", "Bilgi ve Beceri Düzeyi"]
+    },
+    {
+      "id": "m6-t1-s04",
+      "kazanim": "TYMM'de ölçme-değerlendirme ile öğretim süreci arasındaki ilişkiyi analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre ölçme ve değerlendirme süreçleriyle ilgili olarak;\nI. Hem öğretimin bir parçası hem de öğretimi tamamlayan bir süreçtir.\nII. Öğretim sürecini en üst düzeyde destekleyecek, geri bildirim sağlayan yapıcı ve beceri odaklı biçimde yürütülmelidir.\nIII. Yalnızca öğretim döneminin sonunda not vermek amacıyla uygulanmalıdır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de ölçme ve değerlendirmenin hem öğretimin bir parçası hem de öğretimi tamamlayan bir süreç olduğu; öğretim sürecini en üst düzeyde destekleyecek, geri bildirim sağlayan yapıcı ve beceri odaklı şekilde planlanarak yürütülmesi gerektiği belirtilir. III. öncül yalnızca dönem sonu not vermeyi öne çıkardığı için sürekli ve geliştirici değerlendirme anlayışıyla çelişir.",
+      "ilgili_kavramlar": ["Öğretimsel Değerlendirme", "Beceri Odaklı Ölçme", "Süreç Değerlendirme"]
+    },
+    {
+      "id": "m6-t1-s05",
+      "kazanim": "Somut ve gözlemlenebilir öğrenme kanıtlarının amacını ve sonuç odaklı yaklaşımdan farkını ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde somut ve gözlemlenebilir öğrenme kanıtlarına dayalı süreç ve durum temelli yaklaşımlara yer verilmesinin temel amacı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğretmenlerin kendi belirleyecekleri ölçme uygulamalarını sınırlamak ve standartlaştırmak",
+        "B": "Ölçme ve değerlendirme süreçlerini daha nesnel ve açık hâle getirmek",
+        "C": "Süreç içindeki izleme etkinliklerini azaltarak yalnızca yıl sonu sınavlarına ağırlık vermek",
+        "D": "Öğrencilerin bireysel öğrenme hızlarını göz ardı ederek tek tip bir değerlendirme uygulamak",
+        "E": "Değerlendirme ölçütlerini gizli tutarak öğrenci performansını sürpriz biçimde ölçmek"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de somut ve gözlemlenebilir öğrenme kanıtlarıyla ölçme ve değerlendirme süreçlerinin daha nesnel ve açık hâle getirilmesinin amaçlandığı açıkça ifade edilir. Öğretmenlerin kendi belirleyecekleri uygulamaları sınırlamak ise doğru değildir; aksine Ortak Metin öğretmenlerin kendi belirleyecekleri ölçme-değerlendirme uygulamalarını kullanmalarını teşvik eder.",
+      "ilgili_kavramlar": ["Somut Öğrenme Kanıtları", "Nesnel ve Açık Değerlendirme", "Durum ve Süreç Temelli Ölçme"]
+    },
+    {
+      "id": "m6-t1-s06",
+      "kazanim": "Geliştirici (biçimlendirici) değerlendirme ile beceri odaklı sonuç değerlendirme arasındaki bütünlüğü çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nin ölçme ve değerlendirme ilkeleri dikkate alındığında;\nI. Sadece sonuca odaklanan bir yaklaşımdan ziyade öğrencilerin süreç içindeki öğrenme düzeylerini takip etmek için geliştirici değerlendirme kullanılır.\nII. Programlar, beceri odaklı bir yaklaşımla öğrencilerin sürekli izlenmesini sağlarken beceri odaklı sonuç değerlendirme uygulamalarını da bünyesinde barındırır.\nIII. Programlarda verilen ölçme ve değerlendirme uygulama örnekleri dışına çıkılmasına kesinlikle izin verilmez.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin, sadece sonuca odaklanmak yerine geliştirici (biçimlendirici) uygulamaları öne çıkarır ve bunun yanında beceri odaklı sonuç değerlendirme uygulamalarını da bünyesinde barındırdığını vurgular. III. öncül yanlıştır; çünkü öğretim programlarında uygulama örnekleri sunulmakla birlikte öğretmenlerin kendi belirleyecekleri uygulamaları kullanmaları da teşvik edilmektedir.",
+      "ilgili_kavramlar": ["Geliştirici Değerlendirme", "Beceri Odaklı Sonuç Değerlendirme", "Esnek Uygulama"]
+    },
+    {
+      "id": "m6-t1-s07",
+      "kazanim": "Ölçme ve değerlendirme süreçlerine dayalı kararlarda gözetilmesi gereken kritik hususları belirleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'e göre ölçme ve değerlendirme süreçlerine dayalı kararlarda dikkate alınması gereken kritik hususlar arasında aşağıdakilerden hangisi **bulunmaz**?",
+      "siklar": {
+        "A": "Öğrencinin bireysel olarak öğrenmesini ve süreç içi ilerlemesini yakından izleme",
+        "B": "Öğrencinin grup hâlinde öğrenmesini ve ilerlemesini izleme",
+        "C": "Öğretim sürecinin gelişimini ve etkinliğini destekleme",
+        "D": "Eğitim paydaşlarına anlaşılır geri bildirim sunma",
+        "E": "Öğrencileri rekabetçi sıralamayla kalıcı etiketlerle ayırma"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de ölçme ve değerlendirme süreçlerine dayalı kararlarda öğrencinin bireysel veya grup hâlinde öğrenmesini ve ilerlemesini izleme, öğretim gelişimini destekleme ve paydaşlara verilen geri bildirimin kritik hususlar olduğu belirtilir. Öğrencileri rekabetçi sıralamaya göre kalıcı etiketlerle sınıflandırma, geliştirici ve öğrenciyi destekleyici yaklaşımla bağdaşmaz.",
+      "ilgili_kavramlar": ["Ölçmeye Dayalı Kararlar", "İlerlemeyi İzleme", "Öğretim Gelişimi", "Paydaşlara Geri Bildirim"]
+    },
+    {
+      "id": "m6-t1-s08",
+      "kazanim": "Okul yöneticisi gözüyle süreç temelli ve derinleşme odaklı değerlendirme kültürünü yapılandırma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, dönem başı öğretmenler kurulunda bazı zümrelerin yalnızca ünite sonlarında çoktan seçmeli yazılı yoklama yaptığını ve öğretim süreci boyunca öğrencilerin beceri gelişimini izlemediğini tespit etmiştir. Müdürün Türkiye Yüzyılı Maarif Modeli ölçme-değerlendirme ilkelerine uygun olarak zümrelere yöneltmesi gereken en uygun yönlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ünite sonu yazılı yoklamaları tamamen kaldırıp yalnızca yıl sonunda tek bir genel sınav uygulanmasını sağlamak",
+        "B": "Öğrenmeleri iyileştirmek ve derinleşmeyi teşvik etmek için süreç içinde sürekli, geliştirici ve beceri odaklı uygulamalar planlamak",
+        "C": "Programda verilen örnek değerlendirme araçlarının dışına çıkılmadan her sınıfta birebir aynı uygulamanın yapılmasını zorunlu kılmak",
+        "D": "Öğrencilerin bilgi eksikliklerini yalnızca dönem sonu karne döneminde tespit edip sonraki eğitim yılına aktarmak",
+        "E": "Öğretim sürecini hızlandırarak ölçme ve değerlendirme faaliyetlerini ders saatleri dışındaki ev çalışmalarına bırakmak"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "TYMM Ortak Metni'ne göre ölçme ve değerlendirme, öğretimin her adımında öğrencinin gelişimini izleyen sürekli, geliştirici (biçimlendirici) ve beceri odaklı bir süreç olarak planlanmalı ve öğrenme sürecinde derinleşmeyi teşvik etmelidir. Program örneklerinin dışına çıkılmaması veya sürecin ev çalışmalarına bırakılması ise öğretmen esnekliği ve sınıf içi süreç değerlendirme ilkeleriyle çelişir.",
+      "ilgili_kavramlar": ["Geliştirici Değerlendirme", "Derinleşme", "Okul Yönetimi", "Süreç İzleme"]
+    },
+    {
+      "id": "m6-t1-s09",
+      "kazanim": "Öğretmenin süreç içi izleme sonuçlarını öğretim tasarımını güncellemede kullanmasını değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Fen bilimleri öğretmeni Selin Hanım, bir becerinin süreç bileşenlerinde öğrencilerin bir bölümünün veri analizinde zorlandığını ders içi gözlemleriyle fark etmiştir. TYMM ölçme ve değerlendirme anlayışına göre Selin Hanım'ın bu aşamada izlemesi gereken en uygun yol aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ünite sonu sınavını bekleyip zorlanan öğrencileri başarısız notla belirlemek ve bir sonraki üniteye geçmek",
+        "B": "Sadece başarılı öğrencilerin performansını ölçerek sınıfın genel ortalama başarısını yüksek göstermeye çalışmak",
+        "C": "Ölçme planını değiştirmeden mevcut etkinlikleri aynen sürdürmek ve sorumluluğu tamamen velilere bırakmak",
+        "D": "Öğrencilere yapıcı geri bildirim sunmak ve öğretim tasarımını esnek biçimde düzenleyerek öğrenciyi desteklemek",
+        "E": "Süreç bileşenlerini ölçmekten vazgeçip yalnızca kavram tanımlarını ezberleten kısa testlere yönelmek"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de öğrencinin bir becerinin süreç bileşenlerindeki gelişiminin sistematik olarak izlenmesinin, öğretmenin etkili geri bildirim vermesini ve öğretim faaliyetlerini düzenleyerek öğrenciyi desteklemesini kolaylaştıracağı; öğretim tasarımında esnek bir yaklaşım benimsenmesi gerektiği vurgulanır. Ünite sonunu beklemek veya planı aynen sürdürmek geliştirici değerlendirme mantığına aykırıdır.",
+      "ilgili_kavramlar": ["Süreç Bileşenleri", "Etkili Geri Bildirim", "Öğretim Tasarımını Düzenleme", "Esnek Yaklaşım"]
+    },
+    {
+      "id": "m6-t1-s10",
+      "kazanim": "Bireysel farklılıkları gözeten adil ve destekleyici ölçme yaklaşımını okul ortamında uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede görev yapan tarih öğretmeni, sınıfında farklı yeteneklere, ilgi alanlarına ve özel gereksinimlere sahip öğrencilerin bulunduğunu gözlemlemektedir. Öğretmen, tüm öğrencilere yalnızca uzun yazılı kompozisyon ödevi verdiğinde bazı öğrencilerin bildiklerini yeterince yansıtamadığını fark eder. TYMM Ortak Metni'ne göre öğretmenin ölçme ve değerlendirme sürecini adil ve etkili kılmak için yapması gereken düzenleme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ölçme yöntemlerini yetenek, ihtiyaç ve özel gereksinimlere göre çeşitlendirip çok yönlü değerlendirmek",
+        "B": "Özel gereksinimli öğrencileri tüm ölçme ve değerlendirme etkinliklerinden muaf tutarak yalnızca gözlemle geçirmek",
+        "C": "Tüm öğrencilerde adaleti sağlamak adına istisnasız tek bir yazılı ölçme aracını aynı süreyle uygulamayı sürdürmek",
+        "D": "Değerlendirme kriterlerini öğrencilere açıklamadan yalnızca ortaya çıkan son ürüne göre puanlama yapmak",
+        "E": "Farklı ilgi alanlarına sahip öğrencileri birbirleriyle yarıştıracak sıralı puan tabloları ilan etmek"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de her öğrencinin farklı kişisel yeteneklere, ilgi alanlarına ve öğrenme ihtiyaçlarına sahip olduğu; ölçme ve değerlendirme yöntemlerinin yetenek, ihtiyaç ve özel gereksinimlere göre çeşitlendirilmesinin öğretim programlarının adil, etkili ve her öğrenciyi destekleyici biçimde işlenmesine katkı sağladığı belirtilir. Tek bir ölçme aracında ısrar etmek adalet değil, farklı öğrenme profillerini göz ardı etmek anlamına gelir.",
+      "ilgili_kavramlar": ["Yöntem Çeşitliliği", "Adil Değerlendirme", "Çok Yönlü Değerlendirme", "Özel Gereksinimler"]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-yonetim-denetim",
+  "modul_adi": "Eğitim Yönetimi ve Denetimi",
+  "test_no": 8,
+  "test_adi": "Konu Testi 15 (Seri 2) — Örgütsel Davranış, Güç Kaynakları, Karar Verme ve Denetim Modelleri",
+  "sorular": [
+    {
+      "id": "eb-t8-s01",
+      "kazanim": "French ve Raven'ın örgütsel güç kaynaklarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "French ve Raven'ın sınıflandırmasına göre; bir okul müdürünün öğretmenleri etkileme gücünü yalnızca yasal makamından veya ödül-ceza yetkisinden değil, mesleki alan bilgisi, mevzuat hâkimiyeti ve problem çözme becerisi sayesinde astlarının kendisine duyduğu güvenden alması aşağıdaki güç kaynaklarından hangisiyle açıklanır?",
+      "siklar": {
+        "A": "Resmî makama dayanan yasal güç",
+        "B": "Bilgiye dayanan uzmanlık gücü",
+        "C": "Teşvik sunan ödüllendirme gücü",
+        "D": "Yaptırım içeren zorlayıcı güç",
+        "E": "Özdeşime dayanan karizmatik güç"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Uzmanlık gücü, yöneticinin sahip olduğu mesleki bilgi, mevzuat hâkimiyeti ve teknik deneyime dayanarak astlarını etkilemesidir. En güçlü çeldirici olan karizmatik güç bilgi birikiminden çok kişisel çekiciliğe ve özdeşim kurmaya, yasal güç ise resmî makama dayanır.",
+      "ilgili_kavramlar": ["Örgütsel Güç Kaynakları", "Uzmanlık Gücü", "French ve Raven"]
+    },
+    {
+      "id": "eb-t8-s02",
+      "kazanim": "Örgütsel vatandaşlık davranışının temel boyutlarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Örgütsel davranış literatüründe; bir öğretmenin görev tanımında açıkça yer almadığı hâlde yeni atanan meslektaşına gönüllü olarak materyal hazırlamada ve sınıf yönetimi süreçlerinde destek olması, örgütsel vatandaşlık davranışının hangi boyutuna örnek oluşturur?",
+      "siklar": {
+        "A": "Kurumsal özeni gösteren vicdanlılık",
+        "B": "Olumlu tutumu koruyan centilmenlik",
+        "C": "Gönüllü yardım sunan özgecilik",
+        "D": "Önceden bilgi veren nezaket boyutu",
+        "E": "Kararlara katılmayı içeren sivil erdem"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Özgecilik (diğerkâmlık), iş yerindeki diğer çalışanlara görev tanımı dışında gönüllü yardım etmeyi ifade eder. En güçlü çeldirici olan nezaket ise başkalarının işini etkileyebilecek durumlarda önceden bilgilendirme yapma ve sorun çıkmadan önlem alma davranışıdır.",
+      "ilgili_kavramlar": ["Örgütsel Vatandaşlık", "Özgecilik", "Örgütsel Davranış"]
+    },
+    {
+      "id": "eb-t8-s03",
+      "kazanim": "Vroom'un Beklenti Kuramındaki temel değişkenleri bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Vroom'un Beklenti Kuramına göre, bir çalışanın yüksek performans göstermesi durumunda elde edeceği ödülün kendisi için taşıdığı değer ve çekicilik aşağıdakilerden hangisiyle adlandırılır?",
+      "siklar": {
+        "A": "Ödülün çekicilik değeri (valens)",
+        "B": "Çabanın performansa etkisi (beklenti)",
+        "C": "Performansın ödüle bağı (araçsallık)",
+        "D": "Kıyaslamaya dayalı eşitlik algısı",
+        "E": "İçsel tatmin sağlayan güdüleyici"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Vroom'un Beklenti Kuramında valens, ödülün birey için taşıdığı anlam, değer ve çekiciliğin büyüklüğüdür. En güçlü çeldirici olan araçsallık ise performansın belirli bir ödülü getireceğine yönelik bireysel inancı ifade ettiğinden valensten ayrılır.",
+      "ilgili_kavramlar": ["Vroom Beklenti Kuramı", "Valens", "Motivasyon"]
+    },
+    {
+      "id": "eb-t8-s04",
+      "kazanim": "Klinik denetim modelinin temel aşamalarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Öğretmenin sınıf içi öğretim uygulamalarını geliştirmeyi amaçlayan klinik denetim modelinde, denetmen ile öğretmenin gözlem öncesinde bir araya gelerek dersin hedeflerini, yöntemlerini ve gözlemde hangi veri toplama araçlarının kullanılacağını birlikte kararlaştırdıkları aşama aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Veri kaydına dayalı gözlem aşaması",
+        "B": "Bulguları inceleyen çözümleme aşaması",
+        "C": "Geri bildirimli gözlem sonrası görüşme",
+        "D": "Süreci gözden geçiren değerlendirme",
+        "E": "Planlama amaçlı gözlem öncesi görüşme"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Klinik denetimin ilk aşaması olan gözlem öncesi görüşmede öğretmen ve denetmen dersin amaçlarını, işlenişini ve gözlemde kullanılacak veri toplama araçlarını birlikte planlar. Çözümleme aşaması ise sınıf gözlemi tamamlandıktan sonra toplanan verilerin değerlendirildiği basamaktır.",
+      "ilgili_kavramlar": ["Klinik Denetim", "Gözlem Öncesi Görüşme", "Öğretim Denetimi"]
+    },
+    {
+      "id": "eb-t8-s05",
+      "kazanim": "Karar verme sürecinin aşamalarını ve rasyonellik sınırlarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitim yönetiminde karar verme sürecine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Herbert Simon'a göre yöneticiler bilgi, zaman ve bilişsel kapasite sınırları nedeniyle her zaman en mükemmel çözümü değil, yeterli ve doyurucu olan çözümü seçme eğilimindedir.\nII. Karar verme süreci, sorunun tanımlanmasıyla başlar; seçeneklerin belirlenmesi, değerlendirilmesi, en uygun seçeneğin tercih edilmesi ve uygulamanın izlenmesiyle devam eder.\nIII. Okul yönetiminde alınan tüm kararlar yapılandırılmış nitelikte olup her zaman önceden belirlenmiş standart kurallarla çözülür.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Herbert Simon'ın sınırlı rasyonellik yaklaşımına göre yöneticiler 'doyurucu' kararlar alır ve karar verme süreci sistematik aşamalardan oluşur. III. öncül yanlıştır çünkü okullarda rutin ve yapılandırılmış kararların yanında belirsizlik içeren, yapılandırılmamış kararlar da sıkça alınır.",
+      "ilgili_kavramlar": ["Karar Verme", "Sınırlı Rasyonellik", "Herbert Simon"]
+    },
+    {
+      "id": "eb-t8-s06",
+      "kazanim": "Örgütsel çatışma türlerini ve işlevsel etkilerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Örgütsel çatışma yönetimiyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Belli bir düzeydeki yapıcı çatışma, yenilikçiliği ve örgütsel yaratıcılığı destekleyebilir.\nII. Problem çözme (iş birliği) stratejisi, tarafların ortak çıkarlarını gözeterek kazan-kazan sonucu üretmeyi hedefler.\nIII. Çatışma yönetiminin temel amacı, kurumdaki tüm görüş ayrılıklarını bastırıp tamamen ortadan kaldırmaktır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Modern yönetim anlayışında belli düzeydeki yapıcı çatışma örgütsel yeniliği besler ve problem çözme stratejisi taraflar için kazan-kazan sonucu üretmeyi amaçlar. III. öncül yanlıştır çünkü çatışma yönetimi tüm görüş ayrılıklarını bastırmayı değil, çatışmayı işlevsel düzeyde tutarak yönetmeyi hedefler.",
+      "ilgili_kavramlar": ["Çatışma Yönetimi", "Çatışma Stratejileri", "Örgütsel Davranış"]
+    },
+    {
+      "id": "eb-t8-s07",
+      "kazanim": "Klasik, sanatsal ve gelişimsel denetim modellerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Çağdaş eğitim denetimi modelleriyle ilgili olarak;\n\nI. Sanatsal denetim modelinde denetmen, nicel kontrol listelerinden çok nitel gözlem ve duyarlı yorumlama becerilerini kullanarak sınıf içi dinamikleri anlamaya çalışır.\nII. Farklılaştırılmış denetim modelinde öğretmenlere tek tip denetim yerine kendi ihtiyaç ve tercihlerine göre denetim hizmetlerinin türleri arasından seçme özgürlüğü sunulur.\nIII. Bilimsel yönetim anlayışına dayalı klasik denetim modeli, öğretmeni sürece ortak eden ve iş birliğini merkeze alan en çağdaş yaklaşımdır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Sanatsal denetim nitel gözlem ve duyarlı yorumlamaya dayanır; farklılaştırılmış denetim ise öğretmenlere denetim hizmetlerinin türleri konusunda seçme özgürlüğü sunar (gelişimsel denetim ise öğretmenin bilişsel ve mesleki gelişim düzeyine uygun denetim davranışını esas alır). III. öncül yanlıştır çünkü klasik denetim iş birliğinden çok standartlara uyumu ve hata aramayı öne çıkarır.",
+      "ilgili_kavramlar": ["Sanatsal Denetim", "Farklılaştırılmış Denetim", "Denetim Modelleri"]
+    },
+    {
+      "id": "eb-t8-s08",
+      "kazanim": "Örgüt kültürü ile örgüt iklimi arasındaki farkları çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Örgüt kültürü ve örgüt iklimi kavramlarına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Örgüt kültürü köklü değerler, inançlar ve temel varsayımları içerdiğinden değişimi örgüt iklimine göre daha yavaştır.\nII. Örgüt iklimi, çalışanların kurum içi atmosfere ilişkin anlık algılarını yansıttığından liderlik tutumlarından hızlı biçimde etkilenebilir.\nIII. Örgüt iklimi yalnızca fiziksel bina koşullarıyla sınırlı olup çalışanlar arası ilişkilerle doğrudan bağlantılı olmaz.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Örgüt kültürü derin ve kalıcı değerlere dayandığı için yavaş değişir; örgüt iklimi ise daha yüzeysel ve algısal olduğu için yöneticinin tutum ve iletişim tarzından hızla etkilenir. III. öncül yanlıştır çünkü örgüt iklimi büyük ölçüde sosyal ve psikolojik ilişkilerle şekillenir.",
+      "ilgili_kavramlar": ["Örgüt Kültürü", "Örgüt İklimi", "Okul Yönetimi"]
+    },
+    {
+      "id": "eb-t8-s09",
+      "kazanim": "Herzberg'in Çift Faktör Kuramındaki hijyen ve güdüleyici etmenleri ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Herzberg'in Çift Faktör (Hijyen-Güdüleyici) Kuramına göre aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Başarı duygusu, takdir edilme ve sorumluluk alanının genişletilmesi çalışanlarda doğrudan iş doyumu yaratan güdüleyici etmenlerdir.\nII. Fiziksel çalışma koşulları, ücret düzeyi ve okul politikaları hijyen (koruyucu) etmenler olup eksiklikleri doyumsuzluğa yol açar.\nIII. Hijyen etmenlerinin yüksek düzeyde karşılanması, tek başına çalışanlarda yüksek motivasyon ve kalıcı iş doyumu yaratmaya yeterlidir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Herzberg'e göre başarı, tanınma, sorumluluk ve yükselme doğrudan güdüleyici etmenler; ücret, çalışma koşulları ve kurum politikaları ise hijyen (koruyucu) etmenlerdir. III. öncül yanlıştır çünkü hijyen etmenlerinin varlığı yalnızca doyumsuzluğu önler, tek başına yüksek motivasyon ve iş doyumu sağlamaz.",
+      "ilgili_kavramlar": ["Herzberg Çift Faktör", "Hijyen Etmenleri", "Güdüleyici Etmenler"]
+    },
+    {
+      "id": "eb-t8-s10",
+      "kazanim": "Örgütsel adalet boyutlarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Örgütsel adalet algısına ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Dağıtım adaleti, ders programı, nöbet ve ödül gibi kaynakların sonuçları itibarıyla adil paylaşılıp paylaşılmadığına dair algıdır.\nII. Süreç (işlem) adaleti, kararların alınma yöntemlerinin tutarlı, tarafsız ve şeffaf olup olmamasına odaklanır.\nIII. Etkileşim adaleti, yöneticilerin kararları açıklarken çalışanlara saygılı, dürüst ve empatik davranmalarıyla ilgilidir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Örgütsel adaletin üç temel boyutu dağıtım (sonuçların adilliği), süreç (karar alma yollarının adilliği) ve etkileşim (kişilerarası iletişim ve saygı) adaletidir. Yalnızca I ve II'yi içeren B seçeneği, yöneticilerin saygılı ve şeffaf iletişimini ifade eden etkileşim adaletini dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": ["Örgütsel Adalet", "Dağıtım Adaleti", "Süreç Adaleti"]
+    },
+    {
+      "id": "eb-t8-s11",
+      "kazanim": "Okul müdürünün çatışma yönetiminde uygun stratejiyi belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda zümre öğretmenlerinden ikisi, laboratuvar kullanım saatleri nedeniyle diğer öğretmenlerin önünde yüksek sesle tartışmaya başlar. Her iki öğretmenin de o anda oldukça gergin olduğunu ve çözüm üretecek sakinlikte olmadığını fark eden okul müdürü, tarafları ayrı odalara davet ederek ortamı yatıştırır ve konuyu ertesi gün düzenlenecek toplantıda ortak bir takvimle ele alacaklarını bildirir.\n\nOkul müdürünün bu ilk müdahalede kullandığı çatışma yönetimi stratejisi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Üstünlük kurmayı öne çıkaran rekabet",
+        "B": "Tek taraflı yaptırım uygulayan zorlama",
+        "C": "Çözümü geçici erteleyen kaçınma",
+        "D": "Beklentilerden vazgeçen ödün verme",
+        "E": "Kök nedenleri çözen bütünleşme"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Tarafların aşırı gergin olduğu anlarda ortamı soğutmak ve sağlıklı iletişim zemini hazırlamak için sorunu geçici olarak ertelemek kaçınma stratejisinin uygun bir kullanımıdır. Bütünleşme (problem çözme) ise taraflar sakinleştikten sonra ortak toplantıda uygulanacak olan sonraki aşamadır.",
+      "ilgili_kavramlar": ["Çatışma Yönetimi", "Kaçınma Stratejisi", "Okul Müdürü"]
+    },
+    {
+      "id": "eb-t8-s12",
+      "kazanim": "Okulda örgütsel bağlılık türlerini senaryo üzerinden ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede görev yapan deneyimli bir kimya öğretmeni, okulun eğitim felsefesini benimsememesine ve mesai arkadaşlarıyla güçlü bir bağ hissetmemesine rağmen; başka bir okula geçtiğinde elde ettiği servis kolaylığını, kurulu laboratuvar düzenini ve kıdeme bağlı ek avantajlarını kaybedeceğini düşündüğü için tayin istememektedir.\n\nAllen ve Meyer'in örgütsel bağlılık sınıflandırmasına göre, bu öğretmenin okulda kalma gerekçesi aşağıdakilerden hangisiyle açıklanır?",
+      "siklar": {
+        "A": "Özdeşleşmeye dayanan duygusal bağlılık",
+        "B": "Ayrılma maliyetine dayalı devam bağlılığı",
+        "C": "Sadakat duygusuna dayalı normatif bağlılık",
+        "D": "Statü arayışına dayalı yönetsel bağlılık",
+        "E": "Gönüllü fedakârlık ve vatandaşlık bilinci"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Devam bağlılığı, çalışanın kurumdan ayrılması durumunda katlanacağı maddi, sosyal veya konumsal kayıpları göze alamadığı için örgütte kalmaya devam etmesidir. En güçlü çeldirici olan normatif bağlılık ise ahlaki bir görev ve sadakat duygusuna dayandığı için bu senaryodaki çıkar kaybı hesabından ayrılır.",
+      "ilgili_kavramlar": ["Örgütsel Bağlılık", "Devam Bağlılığı", "Allen ve Meyer"]
+    },
+    {
+      "id": "eb-t8-s13",
+      "kazanim": "Klinik denetimde gözlem sonrası görüşme ilkelerini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yeni atanan bir matematik öğretmeninin dersini klinik denetim modeli kapsamında gözlemleyen okul müdürü, gözlem sonrası görüşmede öğretmene hangi yaklaşımı sergilerse modelin temel felsefesine en uygun davranmış olur?",
+      "siklar": {
+        "A": "Gözlem kayıtlarını paylaşıp öz değerlendirmeye rehberlik etmesi",
+        "B": "Yalnızca eksikleri tek tek sıralayıp doğrudan uyarılarda bulunması",
+        "C": "Deneyimli öğretmenlerin başarılarını örnek gösterip kıyas yapması",
+        "D": "Somut veri sunmadan genel ve yüzeysel övgülerle görüşmeyi bitirmesi",
+        "E": "Sonucu doğrudan puana dönüştürüp tek tip anlatım şablonu dayatması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Klinik denetimde gözlem sonrası görüşme, nesnel gözlem verilerine dayalı, iş birliğini ve öğretmenin öz değerlendirmesini destekleyen yapıcı bir rehberlik sürecidir. Doğrudan eksik sıralamak veya kıyaslama yapmak modelin geliştirici ve güven temelli doğasına aykırıdır.",
+      "ilgili_kavramlar": ["Klinik Denetim", "Gözlem Sonrası Görüşme", "Öğretim Liderliği"]
+    },
+    {
+      "id": "eb-t8-s14",
+      "kazanim": "Karar verme sürecinde grup düşüncesi riskini önleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulda düzenlenen kurul toplantısında, okul müdürü açılış konuşmasında kendi tercih ettiği proje modelini güçlü ifadelerle savunmuştur. Toplantı boyunca diğer öğretmenler uyumun bozulmaması için alternatif görüş belirtmemiş ve öneri oy birliğiyle kabul edilmiştir. Ancak uygulama aşamasında ciddi aksaklıklar ortaya çıkmıştır.\n\nBu okulda yaşanan olumsuz karar alma olgusu ve müdürün bir sonraki toplantıda alması gereken önlem aşağıdakilerden hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Sınırlı rasyonellik — Oylamayı gizli yerine açık biçimde yapmak",
+        "B": "Örgütsel sessizlik — Karar yetkisini müdür yardımcılarına devretmek",
+        "C": "Rol çatışması — Öğretmenlerden yazılı yönergeyle hareket istemek",
+        "D": "Grup düşüncesi — Görüşünü sona bırakıp eleştirel rol görevlendirmek",
+        "E": "Bilişsel çelişki — Farklı düşünen üyeleri kurul dışına çıkarmak"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Grup düşüncesi, uyum ve onay baskısı nedeniyle üyelerin eleştirel düşünceyi bırakarak yöneticinin veya çoğunluğun fikrine sorgusuzca katılmasıdır; bunu önlemek için yönetici kendi görüşünü sona bırakmalı ve şeytanın avukatı gibi yapıcı eleştiri rolü atamalıdır. En güçlü çeldirici olan örgütsel sessizlik korku ve güvensizlikten konuşmamayı ifade etse de önerilen önlem (toplantıyı iptal edip yetki devri) sorunu çözmez.",
+      "ilgili_kavramlar": ["Grup Düşüncesi", "Karar Verme", "Şeytanın Avukatı"]
+    },
+    {
+      "id": "eb-t8-s15",
+      "kazanim": "Okul müdürünün örgütsel güç kaynaklarını dengeli kullanma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, yeni uygulanmaya başlanan proje tabanlı öğrenme yaklaşımına öğretmenlerin direnç gösterdiğini fark eder. Bu direnci kırmak için yalnızca yönetmelik maddelerini hatırlatmak veya disiplin uyarısında bulunmak yerine, geçmişte başarılı olmuş bir proje örneğini öğretmenlerle paylaşır, uygulama aşamalarında sınıflara girerek teknik destek verir ve gönüllü öğretmenleri takdir eder.\n\nOkul müdürünün bu tutumuyla hangi güç kaynaklarını öncelikli olarak kullandığı söylenebilir?",
+      "siklar": {
+        "A": "Zorlayıcı ve bürokratik güç kaynaklarını",
+        "B": "Yasal ve zorlayıcı güç kaynaklarını",
+        "C": "Hiyerarşik ve resmî güç kaynaklarını",
+        "D": "Uzmanlık ve ödüllendirme güçlerini",
+        "E": "Geleneksel ve yapısal güç kaynaklarını"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Okul müdürünün teknik destek vermesi ve başarılı örnek paylaşması uzmanlık gücüne, gönüllü öğretmenleri takdir etmesi ise ödüllendirme gücüne dayanır. En güçlü çeldirici olan yasal ve zorlayıcı güç kaynakları ise yönetmelik baskısı ve disiplin yaptırımı içerdiğinden müdürün kaçındığı yaklaşımdır.",
+      "ilgili_kavramlar": ["Uzmanlık Gücü", "Ödüllendirme Gücü", "Değişim Yönetimi"]
+    }
+  ]
+}

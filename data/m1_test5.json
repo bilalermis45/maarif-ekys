@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-1",
+  "modul_adi": "Temel Yaklaşım ve Öğrenci Profili",
+  "test_no": 5,
+  "test_adi": "Bütüncül Eğitim Yaklaşımı, Program Tasarımı ve Uygulama Yapıları",
+  "sorular": [
+    {
+      "id": "m1-t5-s01",
+      "kazanim": "Bütüncül eğitim yaklaşımı, TYMM ve Program Tasarımı arasındaki kuramsal hiyerarşiyi bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'in 1.4 bölümündeki 'Bütüncül Eğitim Yaklaşımından Türkiye Yüzyılı Maarif Modeli Program Tasarımına' şemasına göre Türkiye Yüzyılı Maarif Modeli'nin kuramsal temelini oluşturan yaklaşım aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Davranışçı eğitim yaklaşımı",
+        "B": "Bütüncül eğitim yaklaşımı",
+        "C": "Konu merkezli ezber yaklaşımı",
+        "D": "Yalnızca bireysel öğretim yaklaşımı",
+        "E": "Standart test odaklı yaklaşım"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 11. sayfasında 'Bütüncül eğitim yaklaşımı, Türkiye Yüzyılı Maarif Modeli'nin kuramsal temelini oluşturmaktadır' ifadesi yer alır; model tüm bileşenleri sistematik yapıda birleştirir ve program tasarımlarının temelini oluşturur. Diğer seçenekler modelin reddettiği tek boyutlu veya geleneksel yaklaşımlardır.",
+      "ilgili_kavramlar": ["Bütüncül Eğitim Yaklaşımı", "Türkiye Yüzyılı Maarif Modeli", "Program Tasarımı"]
+    },
+    {
+      "id": "m1-t5-s02",
+      "kazanim": "TYMM'de çok yönlü gelişimi sağlamak için birlikte hareket eden beş unsuru tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'in 11. sayfasına göre bireyin zihinsel, sosyal, duygusal, fiziksel ve ahlaki açıdan çok yönlü gelişimi için birlikte hareket etmesi gereken beş unsur arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Öğretim programları",
+        "B": "Projeler ve programlar",
+        "C": "Sosyal etkinlikler",
+        "D": "Merkezi eleme sınavları",
+        "E": "Dijital ekosistem ve öğretmen gelişimi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de bireyin çok yönlü gelişiminin; öğretim programları, projeler ve programlar, sosyal etkinlikler, dijital ekosistem ve öğretmen gelişimi olmak üzere beş unsurun birlikte hareket etmesini gerektirdiği sıralanmıştır. Merkezi eleme sınavları bu bütüncül gelişim unsurları arasında yer almaz.",
+      "ilgili_kavramlar": ["Çok Yönlü Gelişim", "Dijital Ekosistem", "Öğretmen Gelişimi"]
+    },
+    {
+      "id": "m1-t5-s03",
+      "kazanim": "Süreç detaylı ve esnek tasarıma dayalı öğretim programı yapılarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'in 1.4.14 bölümüne göre tutarlılığın ve uygulama birliğinin kritik olduğu derslerde tüm sürece ayrıntılı rehberlik etmek üzere kullanılan öğretim programı yapısı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Süreç detaylı öğretim programı yapısı",
+        "B": "Esnek tasarıma dayalı öğretim programı yapısı",
+        "C": "Sadece program dışı etkinlik yapısı",
+        "D": "Yalnızca seçmeli ders modül yapısı",
+        "E": "Kapsamlı gelişimsel rehberlik yapısı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'in 55. sayfasında tutarlılığın ve uygulama birliğinin kritik olduğu dersler için öğrenme çıktıları, içerik, öğrenme-öğretme süreçleri ve ölçme-değerlendirme yöntemlerinin tamamına rehberlik eden 'süreç detaylı öğretim programı yapısı'nın kullanıldığı belirtilir. Esnek tasarıma dayalı yapı ise öğretmenlere yaşantı ve ölçme kurgusunda hareket alanı tanıyan yapıdır.",
+      "ilgili_kavramlar": ["Süreç Detaylı Öğretim Programı", "Esnek Tasarıma Dayalı Program", "Uygulama Birliği"]
+    },
+    {
+      "id": "m1-t5-s04",
+      "kazanim": "TYMM'nin örgü temelli, ilişkisel ve döngüsel yapısını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ortak Metin'in 14. sayfasında açıklanan Türkiye Yüzyılı Maarif Modeli'nin 'örgü temelli, ilişkisel ve döngüsel yapısı'na ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Bazı kavramlar aynı ya da benzer isimlerle farklı başlıklar altında farklı işlevlerle yer alabilir.\nII. Zihinsel faaliyetin ürünü olan 'eleştirel düşünme becerisi', becerilerin tetikleyicisi olan zihinsel örüntü olarak ele alındığında 'eleştirel bakma eğilimi' işlevi görür.\nIII. Öğrenme çıktıları; kavramsal beceriler, alan becerileri ve içerik çerçevesinin bütünleşmesiyle oluşturulur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'in 14. sayfasında örgü temelli döngüsel yapıda bazı kavramların farklı başlıklar altında farklı işlevlerle yer aldığı (eleştirel düşünme becerisi — eleştirel bakma eğilimi; sorumluluk eğilimi — sorumluluk değeri) ve kavramsal beceriler ile alan becerilerinin içerik çerçevesiyle bütünleşerek öğrenme çıktılarını oluşturduğu açıkça ifade edilir. Üç öncül de modelin çekirdek mimarisini yansıtır.",
+      "ilgili_kavramlar": ["Örgü Yapı", "İlişkisel ve Döngüsel Yapı", "Eleştirel Bakma Eğilimi", "Öğrenme Çıktıları"]
+    },
+    {
+      "id": "m1-t5-s05",
+      "kazanim": "Esnek tasarıma dayalı öğretim programı yapısındaki zorunlu sınırları ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'de yer alan 'esnek tasarıma dayalı öğretim programı yapısı' ile ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Öğrenme çıktıları, içerik çerçevesi ve ilişkili programlar arası bileşenleri belirler.",
+        "B": "Öğretmenlere kendi öğrenme-öğretme yaşantılarını tasarlama konusunda hareket alanı tanır.",
+        "C": "Öğretmenlere ölçme ve değerlendirme uygulamalarını planlama esnekliği sunar.",
+        "D": "Öğrenme-öğretme süreci tasarlanırken eğilimleri dikkate alma zorunluluğunu kaldırır.",
+        "E": "Bilgi, beceri, eğilim ve değerlerin örüntülü yapısını korumak kaydıyla kurgulanır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'in 55. sayfasında esnek tasarıma dayalı öğretim programı yapısında öğretmenlere önemli bir hareket alanı tanınsa da 'Bu durumda öğrenme-öğretme uygulamaları süreci tasarlanırken eğilimler ve programlar arası bileşenleri dikkate almak zorunludur' hükmü açıkça yer alır. Bu nedenle eğilimlerin isteğe bırakıldığı iddiası yanlıştır.",
+      "ilgili_kavramlar": ["Esnek Tasarıma Dayalı Program", "Eğilimler", "Programlar Arası Bileşenler"]
+    },
+    {
+      "id": "m1-t5-s06",
+      "kazanim": "Mesleki ve teknik eğitimdeki çerçeve öğretim programları ile ders bilgi formlarının işlevini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ortak Metin'in 1.4.14 bölümüne göre mesleki ve teknik eğitim kapsamındaki program yapısına ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Çerçeve öğretim programları ulusal meslek standartlarına uygun olarak sektörle iş birliği içinde geliştirilir.\nII. Mesleklerin alan/dal temel becerileri; eğilimler, değerler, kavramsal beceriler, okuryazarlık ve SDB ile ilişkilendirilir.\nIII. Alan/dal yeterliklerinin öğrenme-öğretme süreçleriyle bütünleştirilmesi 'ders bilgi formlarında' detaylandırılır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'in 55. sayfasında mesleki ve teknik eğitimde ulusal meslek standartları esas alınarak sektörle iş birliği içinde geliştirilen çerçeve öğretim programlarının TYMM beceri örgüsüyle oluşturulduğu ve bu yeterliklerin öğrenme-öğretme süreçleriyle bütünleştirilmesinin 'ders bilgi formlarında' detaylandırılarak açıklandığı belirtilir. Özellikle 'ders bilgi formları' detayı ayırt edicidir.",
+      "ilgili_kavramlar": ["Çerçeve Öğretim Programları", "Ders Bilgi Formları", "Mesleki ve Teknik Eğitim"]
+    },
+    {
+      "id": "m1-t5-s07",
+      "kazanim": "Bütüncül eğitim yaklaşımının merkeze aldığı fıtri özellikler ve hak-gelişim temelli öğrenme ilkesini çözümleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'in 1.4 bölümünde yer alan Türkiye Yüzyılı Maarif Modeli ilkelerine göre aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "İnsanın fıtri özelliklerini koruma, karakterini olgunlaştırma ve şahsiyet bütünlüğünü merkeze alır.",
+        "B": "İlgi ve kabiliyetler ölçüsünde esnek ve özgür öğrenme ortamlarıyla hak ve gelişim temelli süreç kurar.",
+        "C": "Bilim ve teknolojinin yalnızca tüketicisi değil, üreticisi ve yöneticisi olan fertler yetiştirmeyi hedefler.",
+        "D": "Programlar arası bileşenler yalnızca belirli bir derste verilip diğer derslerden soyutlanır.",
+        "E": "Yarıştırıcı ve ayrıştırıcı anlayışlardan uzak, bireysel farklılıkları gözeten bir yaklaşım benimser."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'in 13. sayfasında SDB, Erdem-Değer-Eylem Çerçevesi ve sistem okuryazarlığından oluşan programlar arası bileşenlerin tüm derslerin önemli bir parçası olduğu açıkça vurgulanır; tek bir derse indirgenip soyutlanması modelin bütüncül doğasına aykırıdır. C seçeneğindeki bilim ve teknolojinin üreticisi ve yöneticisi olma hedefi ise metnin temel ilkelerindendir.",
+      "ilgili_kavramlar": ["Hak ve Gelişim Temelli Süreç", "Fıtri Özellikler", "Programlar Arası Bileşenler"]
+    },
+    {
+      "id": "m1-t5-s08",
+      "kazanim": "Okul yöneticisinin bilim-teknoloji üreticisi ve yöneticisi olma vizyonunu okul planlamasına yansıtması",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, okulda öğrencilerin dijital araçları yalnızca hazır içerik tüketimi ve pasif izleme amacıyla kullandığını fark etmiştir. Bunun üzerine öğretmenlerle iş birliği yaparak öğrencilerin dijital ekosistem içinde kendi projelerini geliştirebilecekleri, teknolojiyi etik ve çözüm odaklı yönetebilecekleri atölye ve sosyal etkinlikleri öğretim programlarıyla eş güdümlü hâle getirmiştir. Müdürün bu adımı Ortak Metin'deki hangi hedefi doğrudan destekler?",
+      "siklar": {
+        "A": "Bilim ve teknolojinin yalnızca tüketicisi değil üreticisi ve yöneticisi olma",
+        "B": "Dijital teknolojilerin ölçme ve değerlendirme süreçlerinden çıkarılması",
+        "C": "Öğrenme süreçlerinin yalnızca geleneksel fiziksel sınıflarla sınırlandırılması",
+        "D": "Program dışı etkinliklerin akademik çalışmalardan tamamen koparılması",
+        "E": "Öğrencilerin bireysel yeteneklerini görmezden gelen tek tip dijital uygulama"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'in 12 ve 13. sayfalarında TYMM'nin bilim ve teknolojinin yalnızca tüketicisi değil, aynı zamanda üreticisi ve yöneticisi olan, dijital yetkinliğe ve hayat boyu öğrenme kültürüne sahip fertler yetiştirmeyi hedeflediği belirtilir. B seçeneği yanlıştır çünkü model ölçme-değerlendirmede de dijital teknolojilerin kullanımını teşvik eder.",
+      "ilgili_kavramlar": ["Bilim ve Teknoloji Üreticisi", "Dijital Ekosistem", "Bütüncül Eğitim"]
+    },
+    {
+      "id": "m1-t5-s09",
+      "kazanim": "Zümre kararında esnek tasarıma dayalı öğretim programının doğru uygulanmasını değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Esnek tasarıma dayalı bir öğretim programını uygulayan ders zümresinde bir öğretmen, 'Bu program esnek tasarımlı olduğuna göre kendi öğrenme yaşantılarımızı tasarlarken eğilimleri ve programlar arası bileşenleri sürece katmamıza gerek yok' görüşünü dile getirmiştir. Zümre başkanının Ortak Metin'e dayanarak vermesi gereken en doğru yanıt aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Esnek tasarımda öğrenme çıktılarının belirlenmesi tamamen zümrenin inisiyatifine bırakılmıştır.",
+        "B": "Esnek tasarımda da eğilimler ve programlar arası bileşenleri dikkate almak zorunludur.",
+        "C": "Esnek tasarımlı programlarda içerik çerçevesi yer almaz, yalnızca ders kitabı izlenir.",
+        "D": "Eğilimler ve değerler sadece mesleki teknik eğitimdeki ders bilgi formlarında zorunludur.",
+        "E": "Esnek tasarımda yalnızca yazılı sınav yapılır, süreç temelli ölçme uygulamaları kullanılmaz."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 55. sayfasında esnek tasarıma dayalı öğretim programı yapısının öğrenme çıktıları, içerik çerçevesi ve programlar arası bileşenleri belirlediği; öğretmenlere öğrenme yaşantıları ve ölçme-değerlendirmeyi planlamada hareket alanı tanıdığı, ancak süreç tasarlanırken eğilimler ve programlar arası bileşenleri dikkate almanın zorunlu olduğu açıkça yazılıdır. A ve C seçenekleri programın belirlenmiş çekirdek unsurlarını inkâr ettiği için yanlıştır.",
+      "ilgili_kavramlar": ["Esnek Tasarıma Dayalı Program", "Programlar Arası Bileşenler", "Eğilimler"]
+    },
+    {
+      "id": "m1-t5-s10",
+      "kazanim": "Mesleki ve teknik lise yönetiminde çerçeve öğretim programı ile ders bilgi formlarını bütüncül kullanma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Mesleki ve Teknik Anadolu Lisesi müdürü, yeni eğitim yılı hazırlıklarında atölye ve meslek dersi öğretmenlerine, mesleki yeterliklerin yalnızca teknik beceri olarak verilmemesini; sektörle uyumlu çerçeve öğretim programındaki alan/dal becerilerinin değerler, eğilimler, okuryazarlık ve SDB ile nasıl bütünleştirildiğinin ilgili belgelerden takip edilerek derslere yansıtılmasını istemiştir. Müdürün işaret ettiği uygulama belgesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yalnızca okul disiplin kurulu tutanakları",
+        "B": "Sadece norm referanslı merkezi sınav kılavuzu",
+        "C": "Ders bilgi formları",
+        "D": "Sadece mezun izleme anket formları",
+        "E": "Yalnızca sosyal sorumluluk kulüp tüzükleri"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'in 55. sayfasında mesleki ve teknik eğitimdeki çerçeve öğretim programlarında alan/dal temel becerilerinin eğilimler, değerler, kavramsal beceriler, okuryazarlık ve SDB ile ilişkilendirildiği; bu yeterliklerin öğrenme-öğretme süreçleriyle bütünleştirilmesinin ise 'ders bilgi formlarında' detaylandırılarak açıklandığı belirtilir. Diğer seçenekler mesleki öğretim programı kurgusunun bütünleştirme belgesi değildir.",
+      "ilgili_kavramlar": ["Ders Bilgi Formları", "Çerçeve Öğretim Programları", "Mesleki ve Teknik Eğitim"]
+    }
+  ]
+}

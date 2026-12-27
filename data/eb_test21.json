@@ -1,0 +1,265 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-yonetim-denetim",
+  "modul_adi": "Eğitim Yönetimi ve Denetimi",
+  "test_no": 21,
+  "test_adi": "Eğitim Yönetimi — Seri 5 (Karar Süreçleri, İletişim Ağları ve Güç Türleri)",
+  "sorular": [
+    {
+      "id": "eb-t21-s01",
+      "kazanim": "Örgütlerde iletişim sürecinin temel unsurlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Örgütsel iletişim sürecinde kaynağın gönderdiği mesajın alıcı tarafından anlaşılıp anlaşılmadığını gösteren ve iletişimi tek yönlü aktarımdan iki yönlü etkileşime dönüştüren temel unsur aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kanal seçimi",
+        "B": "Geri bildirim",
+        "C": "Semantik engel",
+        "D": "Sözsüz mesaj",
+        "E": "Hiyerarşik yapı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Geri bildirim, alıcının mesajı nasıl algıladığını ve anladığını kaynağa ileterek iletişim sürecini tamamlayan ve iki yönlü etkileşimi sağlayan temel unsurdur. En güçlü çeldirici olan kanal seçimi ise mesajın taşındığı aracı ifade eder; mesajın anlaşılıp anlaşılmadığını doğrulamaz.",
+      "ilgili_kavramlar": ["İletişim Süreci", "Geri Bildirim", "İki Yönlü İletişim"]
+    },
+    {
+      "id": "eb-t21-s02",
+      "kazanim": "Gregg'in yönetim süreçleri sınıflandırmasını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Gregg tarafından ortaya konulan yedi aşamalı yönetim süreçleri sınıflandırmasında aşağıdaki işlevlerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Karar verme süreci",
+        "B": "Planlama ve hazırlık",
+        "C": "İletişim ve aktarım",
+        "D": "Koordinasyon sağlama",
+        "E": "Bütçeleme ve finans"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Gregg yönetim süreçlerini karar, planlama, örgütleme, iletişim, koordinasyon, etki ve değerlendirme olmak üzere yedi başlık altında sınıflandırmıştır. Bütçeleme işlevi ise Luther Gulick'in POSDCoRB sınıflandırmasında yer alan bir yönetim sürecidir.",
+      "ilgili_kavramlar": ["Gregg", "Yönetim Süreçleri", "POSDCoRB"]
+    },
+    {
+      "id": "eb-t21-s03",
+      "kazanim": "Örgütlerde iletişim engellerinden anlam (semantik) engelini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir yöneticinin kullandığı mesleki kavramların, teknik terimlerin ya da sembollerin astlar tarafından farklı anlamlarda yorumlanması sonucu ortaya çıkan iletişim engeli aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Fiziksel uzaklık engeli",
+        "B": "Korunma kaynaklı engel",
+        "C": "Anlam (semantik) engeli",
+        "D": "Sınırlama ve bilgi gizleme",
+        "E": "Bireysel önyargı engeli"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anlam (semantik) engeli, iletişim sürecinde kullanılan kavram, kelime veya sembollerin gönderici ve alıcıda aynı karşılığı bulmaması nedeniyle doğar. En güçlü çeldirici olan bireysel önyargı engeli ise kavramların anlamından çok alıcının duygusal ve psikolojik tutumlarından kaynaklanır.",
+      "ilgili_kavramlar": ["İletişim Engelleri", "Semantik Engel", "Örgütsel İletişim"]
+    },
+    {
+      "id": "eb-t21-s04",
+      "kazanim": "Dikey ve yatay örgütleme modellerinin temel farkını kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Merkez yöneticilerden diğer birimlere uzanan tek bir emir zincirine dayanan ve merkeziyetçi yönetim anlayışını temsil eden örgütleme modeli aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Dikey örgüt modeli",
+        "B": "Yatay örgüt modeli",
+        "C": "Çapraz koordinasyon ağı",
+        "D": "Gevşek bağlı okul yapısı",
+        "E": "Katılımcı yönetim modeli"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Dikey örgüt modeli, merkezden diğer birimlere inen tek bir emir-komuta zinciriyle çalışır ve merkeziyetçi yönetim anlayışını yansıtır. En güçlü çeldirici olan yatay örgüt modeli ise yerel yönetim anlayışını temsil eder ve taşra birimlerine karar vermede daha geniş özgürlük tanır.",
+      "ilgili_kavramlar": ["Dikey Örgüt Modeli", "Yatay Örgüt Modeli", "Emir Zinciri"]
+    },
+    {
+      "id": "eb-t21-s05",
+      "kazanim": "Örgütsel eşgüdümleme (koordinasyon) türlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Örgütlerde iş bölümü sonucu oluşan faaliyetleri birleştirmek amacıyla uygulanan koordinasyon türleriyle ilgili;\n\nI. Dikey eşgüdümleme, hiyerarşik yapı içinde alttan üste ve üstten alta doğru işler.\nII. Yatay eşgüdümleme, aynı düzeydeki birimler ve bölümler arasındaki iş birliğini sağlar.\nIII. Çapraz eşgüdümleme, yalnızca katı bürokratik dikey örgütlerde görülen tek yönlü emir akışıdır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Dikey eşgüdümleme ast-üst hattı boyunca, yatay eşgüdümleme ise eş düzey birimler ve bölümler arasında iş birliği kurar. Üçüncü öncül yanlıştır; çünkü çapraz eşgüdümleme katı dikey örgütlerde değil, proje tipi ve matris örgüt yapılarında farklı birim ve düzeylerin etkileşimiyle işletilir.",
+      "ilgili_kavramlar": ["Koordinasyon", "Dikey Eşgüdümleme", "Çapraz Eşgüdümleme"]
+    },
+    {
+      "id": "eb-t21-s06",
+      "kazanim": "Otokratik liderlik ile güç kaynakları arasındaki ilişkiyi değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Otokratik liderlik tarzı ve yöneticinin kullandığı güç kaynakları bağlamında;\n\nI. Karar alma süreçlerinde danışmacı olmayan ve merkezi otoriteyi öne çıkaran bir tutum sergilenir.\nII. Çalışanları harekete geçirmek için ağırlıklı olarak yasal güç ve zorlayıcı güç kullanılır.\nIII. Lider, astların uzmanlık görüşlerine kararların şekillenmesinde belirleyici rol verir.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Otokratik liderler merkezi otoriteye yaslanır, kararlarda astlara danışmaz ve yöneltme aracı olarak çoğunlukla yasal güç ile zorlayıcı güce başvurur. Astların uzmanlık görüşlerine belirleyici rol vermek otokratik değil, demokratik ve katılımcı liderlik yaklaşımının temel özelliğidir.",
+      "ilgili_kavramlar": ["Otokratik Liderlik", "Yasal Güç", "Zorlayıcı Güç"]
+    },
+    {
+      "id": "eb-t21-s07",
+      "kazanim": "Planlamanın temel ilkelerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Yönetimde rasyonel bir hazırlık ve zihinsel süreç olarak tanımlanan planlamaya ilişkin;\n\nI. Uygulamadan önce düşünmeyi öngörerek geleceğe dönük belirsizliği azaltır.\nII. Ekonomik kaynak kullanımına yol açar ve kontrol işlevini kolaylaştırır.\nIII. Yalnızca geçmiş yıllardaki sonuçları raporlayarak değişime kapalı sabit hedefler belirler.\n\nyargılarından hangileri **yanlıştır**?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Planlama uygulamadan önce düşünmeyi sağlayarak belirsizliği azaltır, ekonomik işletmeye katkı sunar ve kontrolü kolaylaştırır. Üçüncü öncül yanlıştır; çünkü planlamanın temel ilkeleri arasında geliştirilebilirlik yer alır ve planlar değişime kapalı değil esnek biçimde güncellenebilir olmalıdır.",
+      "ilgili_kavramlar": ["Planlama İlkeleri", "Geliştirilebilirlik", "Yönetim Süreçleri"]
+    },
+    {
+      "id": "eb-t21-s08",
+      "kazanim": "İletişim ağlarının merkezileşme ve hız özelliklerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Örgütlerde biçimsel iletişim ağları ve bilgi akışı özellikleriyle ilgili;\n\nI. Merkeziyetçi iletişim ağlarında (örneğin yıldız/tekerlek) bilgi tek bir yöneticide toplanarak hızlı dağıtılır.\nII. Tam kanallı iletişim ağı, üyelerin birbirleriyle doğrudan iletişim kurabildiği yüksek katılımlı bir yapıdır.\nIII. Zincir modelinde tüm üyeler hiyerarşik sırayı atlayarak en üst yöneticiyle doğrudan görüşür.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Yıldız (tekerlek) gibi merkeziyetçi ağlarda bilgi tek merkezde toplanır ve basit işlerde hızlı karar alınır; tam kanallı ağda ise her üye diğerleriyle doğrudan etkileşim kurar. Üçüncü öncül yanlıştır; çünkü zincir modelinde bilgi hiyerarşik sırayı izleyerek kademe kademe ilerler, basamaklar atlanmaz.",
+      "ilgili_kavramlar": ["İletişim Ağları", "Merkeziyetçi Ağ", "Tam Kanallı Ağ"]
+    },
+    {
+      "id": "eb-t21-s09",
+      "kazanim": "Fayol ve Gulick'in yönetim süreçleri yaklaşımlarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Klasik yönetim kuramcılarının yönetim süreçleri sınıflandırmalarına ilişkin;\n\nI. Henri Fayol yönetim süreçlerini planlama, örgütleme, emir verme, eşgüdümleme ve kontrol etme olarak sıralamıştır.\nII. Luther Gulick'in POSDCoRB sınıflandırmasında kadrolama, raporlama ve bütçeleme işlevleri de yer alır.\nIII. Yönetim süreçleri arasında mutlak bir önem sırası vardır; planlama dışındaki süreçler ikincil niteliktedir.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Fayol yönetim işlevlerini beş, Gulick ise kadrolama, raporlama ve bütçelemeyi de ekleyerek POSDCoRB kısaltmasıyla yedi başlıkta toplamıştır. Üçüncü öncül yanlıştır; çünkü hiçbir yönetim süreci diğerinden daha önemli değildir ve her biri örgütsel amaçlara ulaşmaya ayrı ayrı katkı sağlar.",
+      "ilgili_kavramlar": ["Henri Fayol", "Luther Gulick", "POSDCoRB"]
+    },
+    {
+      "id": "eb-t21-s10",
+      "kazanim": "Liderlik ve yöneticilik kavramları ile güç türlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Örgütlerde yöneticinin güç kaynakları ve etkileme süreçleriyle ilgili;\n\nI. Uzmanlık gücü, kişinin sahip olduğu mesleki bilgi, beceri ve deneyimden kaynaklanır.\nII. Yasal güç, örgütsel konumun ve makamın sağladığı resmî yetkiye dayanır.\nIII. Karizmatik güç, yalnızca yönetmeliklerde tanımlanmış ceza verme yetkisinin kullanılmasıyla oluşur.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Uzmanlık gücü bilgi ve yetkinliğe, yasal güç ise resmî makama bağlı yetkiye dayanır. Üçüncü öncül yanlıştır; çünkü karizmatik güç kişisel etkileme ve hayranlık uyandırma özelliklerinden doğar, ceza verme yetkisi ise zorlayıcı gücün kapsamına girer.",
+      "ilgili_kavramlar": ["Uzmanlık Gücü", "Yasal Güç", "Karizmatik Güç"]
+    },
+    {
+      "id": "eb-t21-s11",
+      "kazanim": "Okul müdürünün iletişim engellerini teşhis edip çözme senaryosu",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, yeni uygulanacak ölçme planıyla ilgili önemli bir bilgiyi yalnızca idari toplantıya katılan bir müdür yardımcısıyla paylaşmış, diğer branş zümrelerine iletilmesini geciktirmiştir. Öğretmenler eksik ve kulaktan dolma bilgilerle hareket ettiği için uygulamada aksaklıklar yaşanmıştır. Bu durumda okulda öncelikle hangi iletişim engeli ortaya çıkmıştır?",
+      "siklar": {
+        "A": "Sınırlama ve bilgi gizleme engeli",
+        "B": "Fiziksel mesafe ve gürültü engeli",
+        "C": "Anlam ve kavram karmaşası engeli",
+        "D": "Sözsüz beden dili uyumsuzluğu",
+        "E": "Önceden verilmiş sözle korunma"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Gerekli bilginin ilgili birimlere zamanında ve eksiksiz aktarılmayarak dar bir çevrede tutulması sınırlama (bilgi gizleme) kaynaklı iletişim engelidir. En güçlü çeldirici olan korunma engeli ise kişinin daha önce verdiği bir söze veya taahhüde bağlı kalarak yeni bilgiyi aktarmaktan kaçınması durumunu ifade eder.",
+      "ilgili_kavramlar": ["Sınırlama", "İletişim Engelleri", "Okul Yönetimi"]
+    },
+    {
+      "id": "eb-t21-s12",
+      "kazanim": "Denetleme sürecinin dört aşamasını okul senaryosuna uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü, yıl sonunda okulun akademik başarı hedeflerine ne düzeyde ulaşıldığını değerlendirmektedir. Önce sene başında belirlediği '%80 kazanım düzeyi' standardını, yıl sonu sınav sonuçlarıyla yan yana getirmiş ve aradaki farkın nedenlerini analiz etmiştir. Müdürün bu eylemi denetleme sürecinin hangi aşamasına doğrudan karşılık gelmektedir?",
+      "siklar": {
+        "A": "Standart ve ölçüt belirleme aşaması",
+        "B": "Sayısal veri toplama ve ölçme aşaması",
+        "C": "Eksiklikleri giderme ve düzeltme aşaması",
+        "D": "Ölçüt ile ölçme sonucunu karşılaştırma",
+        "E": "Yeniden kadrolama ve görevlendirme aşaması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Denetleme süreci sırasıyla ölçüt koyma, ölçme, karşılaştırma ve düzeltme aşamalarından oluşur; önceden konulan standart ile ölçme sonucunun yan yana getirilip aradaki farkın incelenmesi karşılaştırma aşamasıdır. En güçlü çeldirici olan düzeltme aşaması ise tespit edilen sapmanın giderilmesi için alınan somut önlemleri kapsar.",
+      "ilgili_kavramlar": ["Denetleme Süreci", "Karşılaştırma", "Ölçüt Koyma"]
+    },
+    {
+      "id": "eb-t21-s13",
+      "kazanim": "Yönetim gücü türlerini gerçek okul yönetim davranışında ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Göreve yeni başlayan bir okul müdür yardımcısı, okuldaki kıdemli bir öğretmenin bilişim teknolojileri ve dijital içerik tasarımındaki derin bilgisinden yararlanmak istemektedir. Diğer öğretmenlerin de toplantılarda bu öğretmenin önerilerine büyük güven duyduğu ve onu gönüllü olarak örnek aldığı gözlemlenmiştir. Bu öğretmenin okul içindeki etkisi öncelikle hangi güç kaynağına dayanmaktadır?",
+      "siklar": {
+        "A": "Makamdan doğan yasal güç",
+        "B": "Bilgiye dayalı uzmanlık gücü",
+        "C": "Yaptırım içeren zorlayıcı güç",
+        "D": "Maddi imkân sunan ödül gücü",
+        "E": "Merkeziyetçi bürokratik yetke"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Öğretmenin resmî bir yönetim makamı olmamasına rağmen mesleki bilgi, beceri ve deneyimi nedeniyle meslektaşlarınca güvenilmesi ve dinlenmesi uzmanlık gücüne dayanır. En güçlü çeldirici olan yasal güç ise kişinin teknik yetkinliğinden değil, atandığı resmî görev ve hiyerarşik konumdan kaynaklanır.",
+      "ilgili_kavramlar": ["Uzmanlık Gücü", "Güç Türleri", "Okul İçi Etkileme"]
+    },
+    {
+      "id": "eb-t21-s14",
+      "kazanim": "Katılımcı karar verme ve iletişim ağı tercihini senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulda okul bahçesinin yeniden düzenlenmesi ve oyun alanlarının planlanması gibi yaratıcı fikirler gerektiren karmaşık bir konuda okul müdürü, öğretmenler, rehberlik servisi ve veli temsilcilerinin birbirleriyle doğrudan ve eşit biçimde görüş alışverişinde bulunacağı bir çalışma ortamı kurmuştur. Müdürün bu süreçte tercih ettiği iletişim ağı yapısı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Tek merkezli yıldız (tekerlek) ağı",
+        "B": "Katı kademeli zincir iletişim ağı",
+        "C": "Tek yönlü dikey emir-komuta hattı",
+        "D": "Yalnızca yazılı genelge duyuru ağı",
+        "E": "Çok yönlü tam kanallı iletişim ağı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Karmaşık ve yaratıcı çözüm gerektiren problemlerde tüm üyelerin birbiriyle doğrudan iletişim kurup eşit katılım sağladığı yapı tam kanallı iletişim ağıdır. En güçlü çeldirici olan yıldız (tekerlek) ağı ise tüm bilginin tek bir merkezden geçtiği, basit ve rutin işlerde hızlı sonuç veren merkeziyetçi bir yapıdır.",
+      "ilgili_kavramlar": ["Tam Kanallı Ağ", "Katılımcı Karar Verme", "İletişim Ağları"]
+    },
+    {
+      "id": "eb-t21-s15",
+      "kazanim": "Eğitim planlamasının temel özelliklerini okul yönetimi uygulamasında değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir mesleki ve teknik Anadolu lisesi müdürü, beş yıllık gelişim planını hazırlarken yalnızca okulun fiziksel kapasitesini ve öğrenci sayılarını değil, aynı zamanda öğretmenlerin mesleki niteliğini, mezun istihdamını ve bölgesel kalkınma hedeflerini de planına dâhil etmiştir. Müdürün bu tutumu eğitim planlamasının hangi temel özelliğini en güçlü biçimde yansıtır?",
+      "siklar": {
+        "A": "Yalnızca kısa vadeli bütçe denetimi yapma",
+        "B": "Okul yönetimini planlamadan bağımsız tutma",
+        "C": "Nicel ve nitel boyutları bütüncül ele alma",
+        "D": "Sadece merkezden gelen talimatları kopyalama",
+        "E": "Toplumsal ve ekonomik çevreden soyutlanma"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Eğitim planlaması öğrenci sayıları ve fiziksel imkânlar gibi nicel verilerle öğretmen niteliği ve mezun istihdamı gibi nitel boyutları bütüncül bir yaklaşımla ve toplumsal-ekonomik kalkınma planlarıyla bütünleştirerek ele almalıdır. En güçlü çeldirici olan kısa vadeli bütçe denetimi yaklaşımı ise stratejik ve bütüncül eğitim planlaması anlayışıyla örtüşmez.",
+      "ilgili_kavramlar": ["Eğitim Planlaması", "Bütüncül Yaklaşım", "Nicel ve Nitel Boyut"]
+    }
+  ]
+}

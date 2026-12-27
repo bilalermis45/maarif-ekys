@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-3",
+  "modul_adi": "Beceriler Çerçevesi (Kavramsal Beceriler, Eğilimler, SDB, Okuryazarlık)",
+  "test_no": 8,
+  "test_adi": "Sosyal-Duygusal Öğrenme Becerileri II (SDB2 Sosyal Yaşam ve SDB3 Ortak/Birleşik Beceriler)",
+  "sorular": [
+    {
+      "id": "m3-t8-s01",
+      "kazanim": "TYMM'ye özgü Ortak/Birleşik Beceriler (SDB3) kümesini ve kesişimsel konumunu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde alan yazınındaki diğer sınıflandırmalardan farklı olarak 'benlik becerileri ile sosyal yaşam becerilerinin kesişim noktasında yer alan özgün ortak/birleşik beceriler (SDB3)' arasında tanımlanan üç beceri aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Uyum, esneklik ve sorumlu karar verme",
+        "B": "İletişim, iş birliği ve sosyal farkındalık",
+        "C": "Kendini tanıma, kendini düzenleme ve kendine uyarlama",
+        "D": "Empati, girişkenlik ve toplumsal sorumluluk",
+        "E": "Karar verme, problem çözme ve eleştirel düşünme"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de TYMM'nin özgün kavramsallaştırması olarak tanımlanan SDB3 Ortak/Birleşik Beceriler; uyum (SDB3.1), esneklik (SDB3.2) ve sorumlu karar verme (SDB3.3) becerilerinden oluşur ve benlik becerileriyle sosyal yaşam becerilerinin kesişim noktasında yer alır. İletişim, iş birliği ve sosyal farkındalık ise SDB2 Sosyal Yaşam Becerileridir.",
+      "ilgili_kavramlar": ["Ortak/Birleşik Beceriler (SDB3)", "Uyum", "Esneklik", "Sorumlu Karar Verme"]
+    },
+    {
+      "id": "m3-t8-s02",
+      "kazanim": "SDB2.3 Sosyal Farkındalık Becerisinin resmi tanımını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ek-11 tablosunda 'farklı geçmiş, kültür ve şartlardan gelen kişiler de dâhil olmak üzere başkalarının bakış açılarını anlama ve onlarla hemhâl olma' biçiminde tanımlanan sosyal yaşam becerisi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İletişim becerisi",
+        "B": "İş birliği becerisi",
+        "C": "Sosyal farkındalık becerisi",
+        "D": "Hem benlik hem çevreyle uyum becerisi",
+        "E": "Özenli ve yapıcı sorumlu karar verme becerisi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ek-11 tablosunda SDB2.3 Sosyal Farkındalık Becerisi; farklı geçmiş, kültür ve şartlardan gelen kişiler de dâhil olmak üzere başkalarının bakış açılarını anlama ve onlarla hemhâl olmayı ifade eder. SDB2.1 İletişim duygu-düşünce-bilgilerin sözlü veya sözsüz iletilmesini, SDB2.2 İş Birliği ise ortak hedefe ulaşmak için birlikte çalışabilmeyi tanımlar.",
+      "ilgili_kavramlar": ["Sosyal Farkındalık (SDB2.3)", "Sosyal Yaşam Becerileri (SDB2)", "Hemhâl Olma"]
+    },
+    {
+      "id": "m3-t8-s03",
+      "kazanim": "SDB3.3 Sorumlu Karar Verme Becerisinin ahlaki sorumluluk odaklı tanımını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ek-11 tablosunda 'çeşitli durumlarda ahlaki sorumluluk çerçevesinde kişisel davranış ve sosyal etkileşimler hakkında özenli ve yapıcı seçimler yapılabilmesi' olarak tanımlanan beceri aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Uyum becerisi",
+        "B": "Esneklik becerisi",
+        "C": "Sorumlu karar verme becerisi",
+        "D": "Üst düzey kavramsal karar verme becerisi",
+        "E": "Sosyal etkileşimleri eyleme dönüştürme becerisi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ek-11 tablosunda SDB3.3 Sorumlu Karar Verme Becerisi, çeşitli durumlarda ahlaki sorumluluk çerçevesinde kişisel davranış ve sosyal etkileşimler hakkında özenli ve yapıcı seçimler yapılabilmesi olarak tanımlanır. KB3.1 Karar Verme Becerisi ise ahlaki sorumluluk odaklı bir SDB değil, amaç belirleme, bilgi toplama, alternatif üretme ve mantıksal denetleme temelli bir üst düzey düşünme becerisidir.",
+      "ilgili_kavramlar": ["Sorumlu Karar Verme (SDB3.3)", "Karar Verme (KB3.1)", "Ahlaki Sorumluluk"]
+    },
+    {
+      "id": "m3-t8-s04",
+      "kazanim": "SDB3.1 Uyum ile SDB3.2 Esneklik arasındaki ince farkı ve SDB3'ün kesişimsel yapısını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki SDB3 Ortak/Birleşik Becerilere ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Ortak/birleşik beceriler, benlik becerileri ile sosyal yaşam becerilerinin kesişim noktasında yer alarak bireyi hem kişisel hem toplumsal yönden besler.\nII. Uyum becerisi (SDB3.1) hem benlik hem de çevreyle dengeli bir ilişki kurulup bu ilişkinin sürdürülebilmesini; esneklik becerisi (SDB3.2) ise yeni bir duruma uyum sağlayabilmeyi ve mevcut çözümleri güncelleyerek farklı çözümler üretebilmeyi ifade eder.\nIII. Esneklik becerisi yalnızca önceden belirlenen tek bir çözüm yoluna katı biçimde bağlı kalmayı gerektirir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de SDB3 becerilerinin benlik ve sosyal yaşam becerilerinin kesişim noktasında yer aldığı, Uyumun benlik ve çevreyle dengeli ilişki kurup sürdürmeyi, Esnekliğin ise mevcut çözümleri güncelleyerek farklı çözümler üretebilmeyi ifade ettiği belirtilir. III. öncül yanlıştır çünkü SDB3.2.SB1.G7 göstergesi katı düşünmekten kaçınmayı ve farklı açılardan alternatif çözümler üretmeyi vurgular.",
+      "ilgili_kavramlar": ["Uyum (SDB3.1)", "Esneklik (SDB3.2)", "Ortak/Birleşik Beceriler (SDB3)"]
+    },
+    {
+      "id": "m3-t8-s05",
+      "kazanim": "Ek-11'deki SDB2.1 İletişim Becerisi ile SDB2.2 İş Birliği Becerisinin süreç bileşenlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ek-11 tablosunda yer alan SDB2.1 İletişim Becerisinin beş süreç bileşeni arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Başkalarını etkin şekilde dinlemek",
+        "B": "Duygu ve düşünceleri ifade etmek",
+        "C": "Sözlü ya da sözsüz olarak etkileşim sağlamak",
+        "D": "Farklı düşünceler üzerinde uzlaşarak ortaklık kurmak",
+        "E": "İletişimin önündeki engelleri fark ederek ortadan kaldırmak"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ek-11 tablosunda SDB2.1 İletişim Becerisinin beş süreç bileşeni; başkalarını etkin şekilde dinlemek (SB1), duygu ve düşünceleri ifade etmek (SB2), sözlü ya da sözsüz etkileşim sağlamak (SB3), grup iletişimine katılmak (SB4) ve iletişimin önündeki engelleri ortadan kaldırmak (SB5) biçimindedir. Farklı düşünceler üzerinde uzlaşma sağlayıp ortaklıklar kurmak ise SDB2.1 değil, SDB2.2 İş Birliği Becerisinin üçüncü süreç bileşenidir.",
+      "ilgili_kavramlar": ["İletişim (SDB2.1)", "İş Birliği (SDB2.2)", "Ek-11 Süreç Bileşenleri"]
+    },
+    {
+      "id": "m3-t8-s06",
+      "kazanim": "Ek-11'deki SDB2.2 İş Birliği ve SDB2.3 Sosyal Farkındalık süreç bileşenleri ile göstergelerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ek-11 Sosyal-Duygusal Öğrenme Becerileri Tablosuna göre SDB2 Sosyal Yaşam Becerilerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. 'Sosyal etkileşimlerle elde edilen çıktıları eyleme dönüştürmek' SDB2.2 İş Birliği Becerisinin süreç bileşenlerinden biridir.\nII. 'Sosyal ipuçlarını dikkate almak' ve 'Toplumsal normlar hakkında bir anlayış geliştirmek' SDB2.3 Sosyal Farkındalık Becerisinin süreç bileşenlerindendir.\nIII. 'Başkalarıyla aynı fikirde olmadığını yapıcı olarak ifade eder' göstergesi SDB2.3 Sosyal Farkındalık Becerisi kapsamında yer alır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ek-11 tablosunda SDB2.2.SB5 'Sosyal etkileşimlerle elde edilen çıktıları eyleme dönüştürmek', SDB2.3.SB1 'Sosyal ipuçlarını dikkate almak', SDB2.3.SB4 'Toplumsal normlar hakkında bir anlayış geliştirmek' ve SDB2.3.SB2.G4 'Başkalarıyla aynı fikirde olmadığını yapıcı olarak ifade eder' olarak yer almaktadır. Üç öncülün tamamı Ek-11 tablosuyla birebir örtüşür.",
+      "ilgili_kavramlar": ["İş Birliği (SDB2.2)", "Sosyal Farkındalık (SDB2.3)", "Sosyal İpuçları", "Toplumsal Normlar"]
+    },
+    {
+      "id": "m3-t8-s07",
+      "kazanim": "Ek-11'deki SDB3.3 Sorumlu Karar Verme Becerisinin beş süreç bileşenini SDB3.1 ve SDB3.2'den ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ek-11 tablosunda SDB3.3 Sorumlu Karar Verme Becerisi için tanımlanan beş süreç bileşeni arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Problemleri tanımlayıp çözmek",
+        "B": "Eylemlerinin sonuçlarını öngörmek",
+        "C": "Gerekçeli yargıda bulunmak",
+        "D": "Alınan kararların ahlaki olarak uygunluğunu değerlendirmek",
+        "E": "Belirsiz durumlarda duygusal tepkilerini ayarlamak"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ek-11 tablosunda SDB3.3 Sorumlu Karar Verme Becerisinin beş süreç bileşeni; problemleri tanımlayıp çözmek (SB1), eylemlerinin sonuçlarını öngörmek (SB2), gerekçeli yargıda bulunmak (SB3), alınan kararların ahlaki olarak uygunluğunu değerlendirmek (SB4) ve derinlemesine düşünmek (SB5) olarak verilmiştir. Yeni, değişen ve belirsiz bir çevreyle başarılı etkileşim için duygusal tepkileri ayarlamak ise SDB3.1 Uyum Becerisinin beşinci süreç bileşenidir.",
+      "ilgili_kavramlar": ["Sorumlu Karar Verme (SDB3.3)", "Uyum (SDB3.1)", "Derinlemesine Düşünme"]
+    },
+    {
+      "id": "m3-t8-s08",
+      "kazanim": "Okul içi kulüp senaryosunda SDB2.2 İş Birliği Becerisinin süreç bileşenlerini belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulda çevre kulübü öğrencileri etkinlik takvimi konusunda görüş ayrılığı yaşamıştır. Danışman öğretmen rehberliğinde öğrenciler önce düşünceler arasındaki farklılıkları ve ortaklıkları belirlemiş, alternatif fikirler üretmiş, gerektiğinde kendi görüşlerini uyarlayarak uzlaşma sağlamış ve sosyal etkileşimlerden elde ettikleri çıktılar için bir eylem planı hazırlayıp uygulamıştır. Bu süreçte doğrudan işe koşulan sosyal yaşam becerisi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İş birliği becerisi",
+        "B": "Sosyal farkındalık becerisi",
+        "C": "Sözlü ve sözsüz iletişim becerisi",
+        "D": "Kendini düzenleme ve yönetme becerisi",
+        "E": "Toplumsal normları anlama ve uyum becerisi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Düşünceler arasındaki farklılık ve ortaklıkları belirleme, alternatif fikirler ortaya koyma, kendi görüşlerini uyarlayarak uzlaşma sağlama (SDB2.2.SB3) ve sosyal etkileşimlerle elde edilen çıktıları eyleme dönüştürme (SDB2.2.SB5) doğrudan SDB2.2 İş Birliği Becerisinin süreç bileşenleridir. İletişim becerisi (SDB2.1) etkin dinleme, ifade etme ve iletişim engellerini giderme süreçlerine odaklanır.",
+      "ilgili_kavramlar": ["İş Birliği (SDB2.2)", "Uzlaşma", "Sosyal Etkileşim Çıktıları"]
+    },
+    {
+      "id": "m3-t8-s09",
+      "kazanim": "Öğrenci geçiş senaryosunda SDB3.1 Uyum Becerisi ile SDB3.2 Esneklik Becerisini ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Farklı bir ilden nakil olarak yeni okuluna başlayan bir öğrenci, karşılaştığı belirsiz ve yeni ortamı olumlu karşılamış; bu değişimi gelişmek için bir fırsat olarak görmüş, yeni duruma ilişkin beklenti ve düşünce biçimini gözden geçirip ayarlamış, ayrıca olumsuz duygularını kontrol edip olumlu duygulardan yararlanarak çevresiyle dengeli bir ilişki kurmuştur. Bu öğrencinin sergilediği ortak/birleşik beceri aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sorumlu karar verme becerisi",
+        "B": "Uyum becerisi",
+        "C": "Sosyal farkındalık becerisi",
+        "D": "Grup iletişimine katılma becerisi",
+        "E": "Kendini değerlendirme ve yansıtma becerisi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Senaryodaki tüm davranışlar Ek-11 tablosundaki SDB3.1 Uyum Becerisinin beş süreç bileşenine karşılık gelir: yeni ve belirsiz durumları olumlu karşılama (SB1), değişimi fırsat görüp istekli olma (SB2), düşünce biçimini ve beklentilerini ayarlama (SB3), davranışını ayarlama (SB4) ve duygusal tepkilerini ayarlayarak dengeli ilişki kurma (SB5). Sorumlu karar verme ise ahlaki sorumluluk çerçevesinde problem çözme ve gerekçeli seçim yapma sürecidir.",
+      "ilgili_kavramlar": ["Uyum (SDB3.1)", "Duygusal Tepkileri Ayarlama", "Ortak/Birleşik Beceriler"]
+    },
+    {
+      "id": "m3-t8-s10",
+      "kazanim": "Okul meclisi karar senaryosunda SDB3.3 Sorumlu Karar Verme Becerisinin ahlaki değerlendirme bileşenini tanıma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede öğrenci meclisi, okul spor sahasının ders dışı kullanım kurallarını belirlerken kendi hakları ile diğer öğrencilerin hakları arasında denge gözetmiş; alınacak kararın bireysel ve toplumsal etki alanlarını sorgulamış, kararın sonuçlarını toplumsal normlar ve geçmiş ahlaki değerlendirmelerle ilişkilendirerek ahlaki sorumluluğunu üstlenmiştir. Bu süreçte SDB3.3 Sorumlu Karar Verme Becerisinin hangi süreç bileşeni ön plana çıkmıştır?",
+      "siklar": {
+        "A": "Problemleri önem düzeyine göre sınıflandırıp çözmek",
+        "B": "Eylemlerinin doğrudan ve dolaylı sonuçlarını öngörmek",
+        "C": "Alınan kararların ahlaki olarak uygunluğunu değerlendirmek",
+        "D": "Alternatif düşünce sistemlerini inceleyerek derinlemesine düşünmek",
+        "E": "Yeni ve değişen durumlarda davranışların derecesini ayarlamak"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ek-11 tablosunda SDB3.3.SB4 'Alınan kararların ahlaki olarak uygunluğunu değerlendirmek' süreç bileşeninin göstergeleri; kendi hakları ile başkalarının hakları arasında denge gözetme (G1), sonuçları geçmiş ahlaki değerlendirmeler ve toplumsal normlarla ilişkilendirme (G2), bireysel ve toplumsal etki alanlarını sorgulama (G3), ahlaki sorumluluk üstlenme (G4) ve kararlarını ahlaki açıdan denetleme (G5) şeklindedir. Derinlemesine düşünmek (SB5) ise alternatif düşünce sistemlerini ve varsayımları açık fikirlilikle incelemeye odaklanır.",
+      "ilgili_kavramlar": ["Sorumlu Karar Verme (SDB3.3)", "Ahlaki Uygunluk Değerlendirme", "Ek-11 Göstergeleri"]
+    }
+  ]
+}

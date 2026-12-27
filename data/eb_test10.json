@@ -1,0 +1,265 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-yonetim-denetim",
+  "modul_adi": "Eğitim Yönetimi ve Denetimi",
+  "test_no": 10,
+  "test_adi": "Eğitim Yönetimi ve Denetimi — Seri 3 (Örgüt Kuramları, İklim ve Denetim)",
+  "sorular": [
+    {
+      "id": "eb-t10-s01",
+      "kazanim": "Modern sonrası yönetim kuramlarından Örgütsel Ekoloji Kuramını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Biyolojideki doğal seçilim anlayışını örgütlere uyarlayarak çevre koşullarına uyum sağlayabilen örgütlerin yaşamını sürdüreceğini, uyum sağlayamayanların ise zamanla eleneceğini savunan modern sonrası kuram aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Örgütsel Ekoloji Kuramı",
+        "B": "Kaynak Bağımlılığı Kuramı",
+        "C": "Klasik Bürokrasi Kuramı",
+        "D": "Bilimsel Yönetim Kuramı",
+        "E": "Yönetim Süreçleri Kuramı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Örgütsel Ekoloji Kuramı, çevresel kaynakların sınırlılığı ve değişimi karşısında doğal seçilim mantığıyla uyum gösteren örgütlerin ayakta kalacağını öne sürer. En güçlü çeldirici olan Kaynak Bağımlılığı Kuramı ise çevrenin pasif seçiliminden ziyade örgütün kritik kaynakları aktif stratejilerle güvenceye almasına odaklanır.",
+      "ilgili_kavramlar": ["Örgütsel Ekoloji", "Modern Sonrası Kuramlar", "Doğal Seçilim"]
+    },
+    {
+      "id": "eb-t10-s02",
+      "kazanim": "Kaynak Bağımlılığı Kuramının temel varsayımını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Hiçbir örgütün kendi kendine tamamen yeterli olamayacağını, bu nedenle hayatta kalabilmek için dış çevredeki kritik kaynaklara olan bağımlılığı yönetmek ve belirsizliği azaltmak zorunda olduğunu vurgulayan yaklaşım aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Vekâlet (Ajans) Kuramı",
+        "B": "Kaynak Bağımlılığı Kuramı",
+        "C": "Yönetimsel Süreçler Modeli",
+        "D": "Bilimsel İş Yönetimi Kuramı",
+        "E": "Klasik X Kuramı Yaklaşımı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Kaynak Bağımlılığı Kuramı, örgütlerin varlıklarını sürdürmek için dış çevrenin elindeki finansal, fiziksel ve beşerî kaynaklara bağımlı olduğunu ve bu bağımlılığı stratejik hamlelerle azaltmaya çalıştığını savunur. En güçlü çeldirici olan Vekâlet Kuramı ise örgüt içindeki sahip (asil) ile yönetici (vekil) arasındaki çıkar uyuşmazlığı ve bilgi asimetrisini inceler.",
+      "ilgili_kavramlar": ["Kaynak Bağımlılığı", "Çevresel Belirsizlik", "Örgüt Kuramları"]
+    },
+    {
+      "id": "eb-t10-s03",
+      "kazanim": "Vekâlet (Ajans) Kuramının odaklandığı ilişkiyi ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Örgüt kuramları kapsamında; bir işi devreden 'asil' ile o işi yürütmek üzere yetkilendirilen 'vekil' arasındaki bilgi asimetrisini, denetim maliyetlerini ve olası çıkar çatışmalarını inceleyen kuram aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Örgütsel Ekoloji Kuramı",
+        "B": "Kaos ve Karmaşıklık Kuramı",
+        "C": "Vekâlet (Ajans) Kuramı",
+        "D": "Klasik Hiyerarşi Kuramı",
+        "E": "İnsan İlişkileri Kuramı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Vekâlet (Ajans) Kuramı, asil ve vekil tarafların amaçları birebir örtüşmediğinde ortaya çıkabilecek çıkar çatışmasını sözleşme, teşvik ve izleme mekanizmalarıyla yönetmeyi inceler. En güçlü çeldirici olan Kaos Kuramı ise doğrusal olmayan sistemlerdeki öngörülemez değişim ve küçük değişikliklerin büyük etkilerine odaklanır.",
+      "ilgili_kavramlar": ["Vekâlet Kuramı", "Bilgi Asimetrisi", "Asil-Vekil İlişkisi"]
+    },
+    {
+      "id": "eb-t10-s04",
+      "kazanim": "Halpin ve Croft'un okul iklimi tiplerinden açık iklimi tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Okul iklimi sınıflamasında; yöneticinin destekleyici ve örnek davranışlar sergilediği, öğretmenlerin iş birliği içinde yüksek morale sahip olduğu ve mesleki etkileşimin güvene dayandığı iklim türü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kapalı ve katı okul iklimi",
+        "B": "Aşırı güdümlü okul iklimi",
+        "C": "Mesafeli babacan okul iklimi",
+        "D": "Açık ve katılımcı okul iklimi",
+        "E": "Düşük bağlılıklı kopuk okul iklimi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Açık iklimde müdür destekleyici, adil ve şeffaftır; öğretmenler birbirleriyle uyumlu, yüksek doyumlu ve öğrencilere karşı sorumluluk sahibidir. En güçlü çeldirici olan babacan iklimde ise müdür öğretmenleri koruyucu ama aşırı kontrolcü bir tutum sergileyerek gerçek katılımı ve özerkliği sınırlar.",
+      "ilgili_kavramlar": ["Okul İklimi", "Açık İklim", "Halpin ve Croft"]
+    },
+    {
+      "id": "eb-t10-s05",
+      "kazanim": "Modern sonrası yönetim kuramları ile klasik kuramları ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Aşağıda verilen yaklaşımlardan hangileri modern sonrası (çağdaş) yönetim kuramları arasında yer alır?\nI. Eleştirel Yönetim Çalışmaları\nII. Örgütsel Ekoloji Kuramı\nIII. Bürokrasi Kuramı",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Eleştirel Yönetim Çalışmaları ve Örgütsel Ekoloji Kuramı, modern yaklaşımların göz ardı ettiği konulara yönelen modern sonrası kuramlardır. III. öncüldeki Max Weber'e ait Bürokrasi Kuramı ise katı kuralcılık ve hiyerarşiyi merkeze alan Klasik Yönetim Kuramları içinde yer alır.",
+      "ilgili_kavramlar": ["Modern Sonrası Kuramlar", "Bürokrasi Kuramı", "Eleştirel Yönetim"]
+    },
+    {
+      "id": "eb-t10-s06",
+      "kazanim": "Klasik, Davranışçı ve Etkileşimci yaklaşımların çatışma anlayışını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Örgütsel çatışma yaklaşımları ile okul müdürünün çatışmaya bakışı arasındaki,\nI. Klasik yaklaşım — Çatışmayı tamamen zararlı ve derhâl ortadan kaldırılması gereken bir durum olarak görme,\nII. Davranışçı yaklaşım — Çatışmayı örgüt yaşamının doğal ve kaçınılmaz bir parçası kabul etme,\nIII. Etkileşimci yaklaşım — Yenilik ve canlılık için belirli düzeyde yapıcı çatışmayı teşvik etme\neşleştirmelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Klasik yaklaşım çatışmayı kötü ve bastırılması gereken bir olgu sayarken davranışçı yaklaşım çatışmayı doğal görür; etkileşimci yaklaşım ise durağanlığı kırmak için uygun düzeyde yapıcı çatışmayı destekler. En güçlü çeldirici olan I ve II seçeneği, etkileşimci yaklaşımın temel ayırt edici özelliğini dışarıda bırakır.",
+      "ilgili_kavramlar": ["Çatışma Yaklaşımları", "Etkileşimci Yaklaşım", "Okul Yönetimi"]
+    },
+    {
+      "id": "eb-t10-s07",
+      "kazanim": "Okul kültürü ve okul iklimi kavramlarının işlevlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul kültürü ve okul iklimi ile ilgili olarak,\nI. Örgüt kültürünün paylaşılan normlar, değerler, inançlar ve törenlerden beslenmesi,\nII. Örgüt ikliminin çalışanların okul ortamına ilişkin güncel algılarını yansıtması,\nIII. Okul ikliminin kültürden daha uzun sürede oluştuğu için kısa vadede değiştirilmesinin mümkün olmaması\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Örgüt kültürü uzun vadede yerleşen ortak değer ve normları, iklim ise okulda hâkim olan atmosferin çalışanlarca nasıl algılandığını ifade eder (I ve II doğrudur). III. öncül yanlıştır; çünkü iklim kültüre göre daha yüzeysel ve anlık algılara dayandığından görece daha kısa sürede değişebilir.",
+      "ilgili_kavramlar": ["Okul Kültürü", "Okul İklimi", "Örgütsel Algı"]
+    },
+    {
+      "id": "eb-t10-s08",
+      "kazanim": "Planlama sürecinin temel ilkelerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul yönetiminde hazırlanan stratejik ve yıllık planların etkili olabilmesi için,\nI. Planlamada kullanılan verilerin doğru, güncel ve nesnel kaynaklara dayanması,\nII. Beklenmedik değişimlere uyum sağlayabilecek ölçüde esnek bir yapıda kurgulanması,\nIII. Uygulama sürecinde hiçbir koşulda güncellenmeyecek biçimde katı hazırlanması\nilkelerinden hangileri **yanlıştır**?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Etkili bir okul planı doğru ve bilimsel veriye dayanmalı, ayrıca değişen çevre ve öğrenci ihtiyaçlarına göre esnek olabilmelidir; bu yüzden I ve II doğrudur. III. öncül yanlıştır; çünkü aşırı katı ve güncellenmeyen planlar kriz veya değişiklik anlarında işlevini yitirir.",
+      "ilgili_kavramlar": ["Planlama İlkeleri", "Esneklik", "Veri Temelli Yönetim"]
+    },
+    {
+      "id": "eb-t10-s09",
+      "kazanim": "Okul yönetiminde çağdaş liderlik modellerini özellikleriyle eşleştirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul yönetiminde kullanılan yeni liderlik modelleriyle ilgili olarak,\nI. Dönüşümcü liderlik, çalışanlara ilham vererek onları ortak vizyon etrafında yeniliğe ve gelişime yönlendirir.\nII. Etkileşimci (transaksiyonel) liderlik, görevlerin yerine getirilmesi karşılığında ödül ve yaptırım dengesini esas alır.\nIII. Teknoloji liderliği, yalnızca okulun fotokopi ve donanım arızalarını bizzat tamir etme becerisine dayanır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Dönüşümcü liderlik vizyon, ilham ve değişim odaklıyken etkileşimci liderlik rol netliği ve performans-ödül alışverişine dayanır. III. öncül yanlıştır; çünkü teknoloji liderliği teknik tamir ustalığı değil, dijital dönüşümü planlama, öğretmenlerin teknoloji entegrasyonunu destekleme ve eşit erişim sağlama yeterliğidir.",
+      "ilgili_kavramlar": ["Dönüşümcü Liderlik", "Etkileşimci Liderlik", "Teknoloji Liderliği"]
+    },
+    {
+      "id": "eb-t10-s10",
+      "kazanim": "Denetim ve işgören geliştirme tekniklerinin amaçlarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okullarda yürütülen çağdaş denetim ve işgören geliştirme uygulamalarıyla ilgili olarak,\nI. Akran grubu yardımlaşma tekniği, öğretmenlerin birbirini destekleyerek mesleki deneyimlerini paylaşmasını sağlar.\nII. Güçlülük bombardımanı tekniği, öğretmenin olumlu ve güçlü yönlerine odaklanarak öz güvenini artırmayı hedefler.\nIII. Eylem araştırması yaklaşımı, okulda yaşanan somut sorunları veriyle teşhis edip iyileştirmeyi amaçlar.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Çağdaş denetimde akran yardımlaşması meslektaş öğrenmesini, güçlülük bombardımanı olumlu geri bildirimle motivasyonu, eylem araştırması ise okul temelli sorun çözmeyi destekler. En güçlü çeldirici olan I ve II seçeneği, çağdaş geliştirme sürecinin bilimsel boyutunu temsil eden eylem araştırmasını dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": ["İşgören Geliştirme", "Akran Yardımlaşması", "Eylem Araştırması"]
+    },
+    {
+      "id": "eb-t10-s11",
+      "kazanim": "Kurumsal baskılar karşısında örgütlerin izlediği stratejileri senaryoda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okul politikalarına yönelik çevreden gelen eleştirileri tamamen göz ardı eden, bu eleştirileri açıkça reddeden ve ileri sürülen taleplerin rasyonel olmadığını savunan bir okul müdürünün, kurumsal baskılar karşısında örgütlerin izleyebileceği stratejilerden hangisini kullandığı söylenebilir?",
+      "siklar": {
+        "A": "Açıkça karşı koyma stratejisi",
+        "B": "Kısmi tavizle uzlaşma stratejisi",
+        "C": "Baskıyı benimseyip uyma stratejisi",
+        "D": "Sorunu gizleyip kaçınma stratejisi",
+        "E": "Kuralları değiştirme manipülasyonu"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Kurumsal baskılara yönelik stratejilerde baskıyı reddetme, görmezden gelme ve meşruiyetini sorgulama 'karşı koyma' stratejisini gösterir. En güçlü çeldirici olan kaçınma stratejisi ise doğrudan çatışmaya girmeden yapısal görünüm oluşturma veya baskının etkisinden sessizce uzaklaşma davranışını ifade eder.",
+      "ilgili_kavramlar": ["Kurumsal Baskılar", "Karşı Koyma", "Örgüt Stratejileri"]
+    },
+    {
+      "id": "eb-t10-s12",
+      "kazanim": "Okul müdürünün çatışma yönetiminde etkileşimci yaklaşımı uygulamasını değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, zümre toplantılarında öğretmenlerin sürekli aynı fikirde olmasının yenilikçi öğretim fikirlerinin üretimini durdurduğunu fark etmiştir. Bunun üzerine müdür, saygı sınırları içinde farklı görüşlerin dile getirilmesini ve yapıcı tartışmaların yaşanmasını özellikle teşvik etmektedir. Okul müdürünün bu tutumu aşağıdaki çatışma yaklaşımlarından hangisine uygundur?",
+      "siklar": {
+        "A": "Bürokratik yasaklama yaklaşımına",
+        "B": "Etkileşimci çatışma yaklaşımına",
+        "C": "Klasik bastırma yaklaşımına",
+        "D": "Geleneksel kaçınma yaklaşımına",
+        "E": "Otokratik engelleme yaklaşımına"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Etkileşimci yaklaşım, tamamen çatışmasız bir örgütün durağan ve yeniliğe kapalı olacağını savunarak belirli düzeyde yapıcı ve görev odaklı çatışmanın teşvik edilmesini önerir. En güçlü çeldirici olan klasik yaklaşım ise çatışmayı her koşulda zararlı ve hemen ortadan kaldırılması gereken bir aksaklık olarak görür.",
+      "ilgili_kavramlar": ["Etkileşimci Yaklaşım", "Yapıcı Çatışma", "Yenilikçilik"]
+    },
+    {
+      "id": "eb-t10-s13",
+      "kazanim": "Şube öğretmenler kurulunun toplanma zamanlarını ve işleyişini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, yıl içi kurul takvimini hazırlarken Şube Öğretmenler Kurulu'nun (ŞÖK) olağan toplantı zamanlarını planlamaktadır. Mevzuata göre müdürün olağan ŞÖK toplantılarını aşağıdaki zaman aralıklarından hangisinde yapması gerekir?",
+      "siklar": {
+        "A": "Her ayın ilk haftası ve her iki dönem ortasında",
+        "B": "Yalnızca birinci dönemin başı ve yıl sonunda",
+        "C": "1. dönem 2. ay, 2. dönem 1-2. hafta ve yıl sonu",
+        "D": "Her iki dönemin yalnızca son haftalarında",
+        "E": "Eğitim yılı başında tek bir genel oturumda"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Şube Öğretmenler Kurulu, okul yönetimince yapılacak planlamaya göre birinci dönemin ikinci ayında, ikinci dönemin birinci veya ikinci haftasında ve yıl sonunda toplanır; gerektiğinde rehber öğretmenin önerisiyle de olağanüstü toplanabilir. En güçlü çeldirici olan B seçeneği ise ikinci dönem başındaki kritik değerlendirme toplantısını dışarıda bırakır.",
+      "ilgili_kavramlar": ["Şube Öğretmenler Kurulu", "Kurul İşleyişi", "Okul Yönetimi"]
+    },
+    {
+      "id": "eb-t10-s14",
+      "kazanim": "Etkili okul liderliği standartlarından okul geliştirme ve veri temelli yönetimi uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Göreve yeni başlayan bir okul müdürü, öğrencilerin akademik başarısını ve refahını artırmak için izleme verilerini paydaşlarla paylaşarak sürekli sorgulama ve iyileştirme döngüleri oluşturmaktadır. Okul müdürünün bu uygulaması etkili eğitim liderliği standartları kapsamında öncelikle aşağıdakilerden hangisiyle ilişkilidir?",
+      "siklar": {
+        "A": "Yalnızca arşiv ve evrak kontrolü yapma",
+        "B": "Sınav sonuçlarını öğretmenlerden gizleme",
+        "C": "Kararları sezgisel gözlemlerle alma",
+        "D": "Veriye dayalı sürekli okul geliştirme",
+        "E": "Klasik emir-komuta zincirini sıkılaştırma"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Etkili eğitim lideri, belirlenen vizyona ulaşmak ve her öğrencinin başarısını artırmak için veri temelli sorgulama, sürekli öğrenme ve okul geliştirme yöntemlerini kullanır. En güçlü çeldirici olan C seçeneğindeki sezgisel karar alma ise kanıta dayalı çağdaş okul geliştirme anlayışıyla bağdaşmaz.",
+      "ilgili_kavramlar": ["Okul Geliştirme", "Veri Temelli Yönetim", "Eğitim Liderliği"]
+    },
+    {
+      "id": "eb-t10-s15",
+      "kazanim": "Okul içi iletişim ve iş birliğini geliştirmede uygun geliştirme etkinliğini seçme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okulda öğretmenler arasında ortaya çıkan görev paylaşımı anlaşmazlıklarını gidermek isteyen bir okul müdürü, öğretmenleri küçük takımlara ayırarak sorunların birlikte analiz edilmesini ve çözüm önerilerinin grup içinde üretilmesini sağlamıştır. Müdürün yürüttüğü bu çalışma öncelikle hangi çağdaş yönetim ve geliştirme ilkesini yansıtmaktadır?",
+      "siklar": {
+        "A": "Görevleri tek merkezden katı biçimde dağıtma",
+        "B": "Denetimi yalnızca yıllık sicil puanına bağlama",
+        "C": "Çatışan öğretmenleri okuldan uzaklaştırma",
+        "D": "Öğretmen özerkliğini tamamen sınırlandırma",
+        "E": "Takım çalışmasıyla iş birlikçi sorun çözme"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Sorunların ekip içinde birlikte teşhis edilip çözüm üretilmesi, katılımcı yönetim ve iş birlikçi sorun çözme anlayışının temel göstergesidir. En güçlü çeldirici olan A seçeneği ise öğretmenlerin karar sürecine katılımını engelleyerek okul iklimini olumsuz etkiler.",
+      "ilgili_kavramlar": ["Takım Çalışması", "İş Birlikçi Çözüm", "Katılımcı Yönetim"]
+    }
+  ]
+}

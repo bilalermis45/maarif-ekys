@@ -1,0 +1,265 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-tarih",
+  "modul_adi": "Tarih (Kültür ve Medeniyet)",
+  "test_no": 6,
+  "test_adi": "Konu Testi 15 (Seri 2) — Türk-İslam ve Osmanlı Kültür-Medeniyeti, Islahatlar",
+  "sorular": [
+    {
+      "id": "gk-t6-s01",
+      "kazanim": "Osmanlı esnaf ve lonca teşkilatı kavramlarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Osmanlı Devleti'nde lonca teşkilatına bağlı bir ustanın dükkân açabilme ve belirli bir zanaatı icra edebilme yetkisine ne ad verilir?",
+      "siklar": {
+        "A": "Gedik",
+        "B": "Narh",
+        "C": "İcazetname",
+        "D": "Kethüdalık",
+        "E": "Yed-i Vahit"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Osmanlı esnaf ve lonca teşkilatında dükkân açma, zanaat icra etme ve işyerini devretme hakkını ifade eden ruhsat belgesine Gedik adı verilir. Narh devletin fiyat tavanı belirleme uygulaması, Yed-i Vahit ise devletin belirli ürünlerdeki ticaret tekeli uygulaması olduğu için doğru cevap değildir.",
+      "ilgili_kavramlar": ["Gedik", "Lonca Teşkilatı", "Osmanlı Ekonomisi"]
+    },
+    {
+      "id": "gk-t6-s02",
+      "kazanim": "Türk-İslam devletlerinde hâkimiyet alametlerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türk-İslam devletlerinde Abbasi halifesinin hükümdarlığı onaylamak amacıyla yeni tahta çıkan sultana gönderdiği resmî elbise ve giysiye ne ad verilir?",
+      "siklar": {
+        "A": "Çetr",
+        "B": "Hilat",
+        "C": "Menşur",
+        "D": "Nevbet",
+        "E": "Tiraz"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Türk-İslam devletlerinde halifenin hükümdara hâkimiyetini onayladığını göstermek için gönderdiği özel süslü elbiseye Hilat denir. Menşur halifenin gönderdiği yazılı onay belgesi, Çetr ise hükümdarın başı üzerinde tutulan saltanat şemsiyesidir.",
+      "ilgili_kavramlar": ["Hilat", "Hâkimiyet Alametleri", "Türk-İslam Kültürü"]
+    },
+    {
+      "id": "gk-t6-s03",
+      "kazanim": "Osmanlı tapu, nüfus ve vergi kayıt sistemini kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Osmanlı Devleti'nde fethedilen toprakların sınırlarını, nüfusunu ve gelir kaynaklarını tespit etmek amacıyla tutulan defter aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Mühimme Defteri",
+        "B": "Tereke Defteri",
+        "C": "Tahrir Defteri",
+        "D": "Ruznamçe Defteri",
+        "E": "Ahkâm Defteri"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Tahrir Defterleri, fethedilen yerlerin arazi durumunu, vergi mükelleflerini ve gelir kaynaklarını kaydetmek için nişancı denetiminde tutulan resmî kayıtlardır. Mühimme Defterleri ise Divan-ı Hümayun'da alınan önemli siyasi ve idari kararların kaydedildiği defterlerdir.",
+      "ilgili_kavramlar": ["Tahrir Defteri", "Nişancı", "Osmanlı Maliyesi"]
+    },
+    {
+      "id": "gk-t6-s04",
+      "kazanim": "Lale Devri kültürel ve teknik yeniliklerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Osmanlı Devleti'nde Lale Devri'nde (1727) ilk özel Türk matbaasını kuran ve bu matbaada Vankulu Lügati'nin basılmasına öncülük eden isim aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yirmisekiz Çelebi Mehmet",
+        "B": "Kâtip Çelebi",
+        "C": "Hezarfen Ahmet Çelebi",
+        "D": "İbrahim Müteferrika",
+        "E": "Baron de Tott"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "İbrahim Müteferrika, Sait Efendi ile birlikte 1727 yılında ilk özel Türk matbaasını kurarak Osmanlı'da kültürel yenileşmenin önünü açmıştır. Yirmisekiz Çelebi Mehmet ise Paris'e gönderilen ilk geçici elçi olarak Sefaretname adlı eseri kaleme almıştır.",
+      "ilgili_kavramlar": ["İbrahim Müteferrika", "Lale Devri", "İlk Türk Matbaası"]
+    },
+    {
+      "id": "gk-t6-s05",
+      "kazanim": "Büyük Selçuklu Devleti alt divanlarının görevlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Büyük Selçuklu Devleti'nde Divan-ı Saltanat'a bağlı alt divanlar ile görevlerine ilişkin aşağıdaki eşleştirmelerden hangileri doğrudur?\n\nI. Divan-ı İstifa: Devletin mali işlerini ve vergi toplamayı yürütür.\nII. Divan-ı İşraf: Devletin mali ve idari işleyişini teftiş eder.\nIII. Divan-ı Tuğra: Ordunun lojistik ihtiyaçlarını ve asker alımını sağlar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Divan-ı İstifa devletin mali işlerinden (başkanı Müstevfi), Divan-ı İşraf ise idari ve mali denetimden (başkanı Müşrif) sorumludur. III. öncül yanlıştır; çünkü Divan-ı Tuğra yazışma ve iç-dış belgelerin hazırlanmasından sorumlu olup askerî işlerden Divan-ı Arz sorumludur.",
+      "ilgili_kavramlar": ["Divan-ı İstifa", "Divan-ı İşraf", "Divan-ı Tuğra"]
+    },
+    {
+      "id": "gk-t6-s06",
+      "kazanim": "Osmanlı toprak çeşitlerinin tahsis amaçlarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Osmanlı Devleti'nde mirî arazi içerisinde yer alan aşağıdaki toprak türlerinden hangileri doğrudan hanedan kadınlarına veya kale muhafızlarına tahsis edilen araziler arasında yer alır?\n\nI. Paşmaklık\nII. Ocaklık\nIII. Vakıf",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Paşmaklık geliri padişahın eşleri ve kızlarına ayrılan, Ocaklık ise kale muhafızları ve tersane giderlerine tahsis edilen mirî arazi türleridir. Vakıf arazisi ise geliri doğrudan hayır kurumlarına ve toplumsal hizmetlere bırakılan ayrı bir arazi kategorisi olduğu için mirî arazi kapsamında sayılmaz.",
+      "ilgili_kavramlar": ["Paşmaklık", "Ocaklık", "Mirî Arazi"]
+    },
+    {
+      "id": "gk-t6-s07",
+      "kazanim": "18. yüzyıl Osmanlı ıslahatlarının özelliklerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Osmanlı Devleti'nde 18. yüzyılda yapılan ıslahat hareketleriyle ilgili olarak aşağıdaki yargılardan hangilerine ulaşılabilir?\n\nI. III. Selim döneminde Batı tarzı ilk köklü ordu olarak Nizam-ı Cedit kurulmuştur.\nII. I. Mahmut döneminde Batı'dan getirilen Comte de Bonneval'in katkısıyla Hendesehane açılmıştır.\nIII. Bu yüzyıldaki ıslahatlar yalnızca askerî alanla sınırlı kalmayıp halkın yönetime katılmasını sağlamıştır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "III. Selim Nizam-ı Cedit ordusunu ve bu ordunun giderlerini karşılamak için İrad-ı Cedit hazinesini kurmuş, I. Mahmut ise Humbaracı Ahmet Paşa (Comte de Bonneval) öncülüğünde Hendesehane'yi açmıştır. III. öncül yanlıştır; çünkü halkın yönetime katılması 18. yüzyılda değil, 1876 yılında I. Meşrutiyet ile gerçekleşmiştir.",
+      "ilgili_kavramlar": ["Nizam-ı Cedit", "Hendesehane", "18. Yüzyıl Islahatları"]
+    },
+    {
+      "id": "gk-t6-s08",
+      "kazanim": "II. Mahmut dönemi yönetim ve eğitim ıslahatlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "II. Mahmut döneminde merkezî otoriteyi güçlendirmek ve devlet teşkilatını modernleştirmek amacıyla gerçekleştirilen düzenlemeler arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Müsadere usulünün fiilen sınırlandırılarak özel mülkiyetin korunmaya başlanması",
+        "B": "İlk resmî gazete olan Takvim-i Vekayi'nin yayımlanmaya başlanması",
+        "C": "Meclis-i Mebusan'ın açılarak anayasal düzene geçilmesi süreci",
+        "D": "Divan-ı Hümayun yerine Batı tarzı bakanlıklar (nazırlıklar) kurulması",
+        "E": "İlköğretimin İstanbul'da kız ve erkek çocukları için zorunlu hâle getirilmesi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Meclis-i Mebusan'ın açılması ve anayasal düzene geçiş II. Mahmut döneminde değil, 1876 yılında II. Abdülhamit döneminde Kanun-i Esasi'nin ilanıyla gerçekleşmiştir. Müsadere usulünün fiilen sınırlandırılması (1839 Tanzimat Fermanı ile hukuken kesin olarak kaldırılmıştır), Takvim-i Vekayi, nazırlıkların kurulması ve ilköğretimin İstanbul'da zorunlu olması ise II. Mahmut döneminin temel ıslahatlarıdır.",
+      "ilgili_kavramlar": ["II. Mahmut", "Takvim-i Vekayi", "Müsadere"]
+    },
+    {
+      "id": "gk-t6-s09",
+      "kazanim": "Tanzimat Fermanı ve Islahat Fermanı'nın temel farklarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1839 Tanzimat Fermanı ve 1856 Islahat Fermanı ile ilgili aşağıdaki yargılardan hangileri doğrudur?\n\nI. Tanzimat Fermanı Müslüman ve gayrimüslim tüm Osmanlı tebaasına can, mal ve namus güvenliği tanımıştır.\nII. Islahat Fermanı ağırlıklı olarak gayrimüslimlere yönelik yeni haklar ve ayrıcalıklar getirmiştir.\nIII. Her iki ferman da doğrudan Osmanlı halkının büyük çaplı ayaklanmaları sonucunda ilan edilmiştir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Tanzimat Fermanı tüm tebaayı kapsayan hukuk eşitliği ve güvenlik ilkelerini getirirken, Islahat Fermanı özellikle gayrimüslimlerin haklarını genişletmeye odaklanmıştır. III. öncül yanlıştır; çünkü bu fermanlar halk ayaklanmalarıyla değil, devletin iç bütünlüğünü koruma ve dış politikada Avrupalı devletlerin desteğini alma amacıyla padişah iradesiyle ilan edilmiştir.",
+      "ilgili_kavramlar": ["Tanzimat Fermanı", "Islahat Fermanı", "Osmanlı Demokratikleşme"]
+    },
+    {
+      "id": "gk-t6-s10",
+      "kazanim": "I. Meşrutiyet ve Kanun-i Esasi'nin anayasal özelliklerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1876 yılında ilan edilen Kanun-i Esasi ile kurulan I. Meşrutiyet düzeninde aşağıdaki yetkilerden hangileri doğrudan padişaha aittir?\n\nI. Mebusan Meclisi'ni feshetme yetkisi\nII. Ayan Meclisi üyelerini ömür boyu atama yetkisi\nIII. Hükûmetin doğrudan Meclis'e karşı sorumlu olması",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1876 Kanun-i Esasi'sine göre padişah Mebusan Meclisi'ni feshetme ve Ayan Meclisi üyelerini atama yetkisine sahiptir. III. öncül yanlıştır; çünkü I. Meşrutiyet'te hükûmet Meclis'e değil doğrudan padişaha karşı sorumlu olup hükûmetin Meclis'e karşı sorumluluğu 1909 değişiklikleriyle (II. Meşrutiyet'te) getirilmiştir.",
+      "ilgili_kavramlar": ["Kanun-i Esasi", "I. Meşrutiyet", "Mebusan Meclisi"]
+    },
+    {
+      "id": "gk-t6-s11",
+      "kazanim": "Osmanlı taşra adalet ve belediye görevlilerini senaryoda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir tarih öğretmeni, öğrencilerine Osmanlı taşra yönetiminde adalet ve çarşı-pazar düzenini anlatırken bir kaza merkezindeki üç farklı görevliyi örnek vermiştir: 'Birinci görevli davalara bakıp kararları Şer'iyye Sicilleri'ne kaydeder. İkinci görevli çarşı-pazarda fiyat ve ölçü denetimi yapar. Üçüncü görevli ise kazanın güvenliğini sağlar.'\n\nBuna göre bu görevliler aşağıdakilerin hangisinde doğru sırayla verilmiştir?",
+      "siklar": {
+        "A": "Kadı – Muhtesip – Subaşı",
+        "B": "Muhtesip – Kadı – Subaşı",
+        "C": "Kadı – Subaşı – Beylerbeyi",
+        "D": "Kazasker – Muhtesip – Alaybeyi",
+        "E": "Defterdar – Kadı – Sancakbeyi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Osmanlı'da kazalarda yargı ve mülki işlerden sorumlu olan ve kararları Şer'iyye Sicilleri'ne kaydeden kişi Kadı, çarşı-pazar ve narh denetimi yapan görevli Muhtesip, asayiş ve güvenlikten sorumlu görevli ise Subaşı'dır. B seçeneği Kadı ile Muhtesip'in görevlerini karıştırdığı için yanlıştır.",
+      "ilgili_kavramlar": ["Kadı", "Muhtesip", "Subaşı"]
+    },
+    {
+      "id": "gk-t6-s12",
+      "kazanim": "Osmanlı ulaşım, haberleşme ve güvenlik teşkilatlarını senaryoda ilişkilendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, tarih sergisinde Osmanlı Devleti'nde ticaret yollarının işleyişini anlatan bir pano hazırlamaktadır. Panoda 'Belirli aralıklarla kurulan ve haberleşme ile konaklama hizmetinin sağlandığı istasyonlar' ile 'Dağ geçitleri ve kritik güzergâhlarda güvenliği sağlayan görevliler' tanıtılmaktadır.\n\nBu panoda tanıtılan teşkilatlar aşağıdakilerin hangisinde sırasıyla doğru verilmiştir?",
+      "siklar": {
+        "A": "Lonca – Gedik",
+        "B": "Menzil – Derbent",
+        "C": "Mekâri – İltizam",
+        "D": "Derbent – Menzil",
+        "E": "Tahrir – Vakıf"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Osmanlı'da yollar üzerinde haberleşme, ulakların at değiştirmesi ve dinlenme ihtiyacını karşılayan istasyon ağı Menzil Teşkilatı; geçit ve boğazlarda yol güvenliğini sağlayan teşkilat ise Derbent Teşkilatı'dır. D seçeneği kavramların sırasını ters verdiği için yanlıştır.",
+      "ilgili_kavramlar": ["Menzil Teşkilatı", "Derbent Teşkilatı", "Osmanlı Ulaşımı"]
+    },
+    {
+      "id": "gk-t6-s13",
+      "kazanim": "Osmanlı'nın 19. yüzyıl eğitim kademelerini ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "MEB EKYS seminerinde bir uzman, Osmanlı'nın XIX. yüzyıldaki modern eğitim kademelerini tanıtırken şu bilgiyi paylaşmıştır: 'Bugünkü ortaokul düzeyindeki rüştiyelerde ders verecek nitelikli öğretmenleri yetiştirmek amacıyla 1848 yılında İstanbul'da açılan bu kurum, Türkiye'de modern öğretmen yetiştirme geleneğinin başlangıcı kabul edilir.'\n\nUzmanın sözünü ettiği eğitim kurumu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sultani Mektebi",
+        "B": "İdadi Mektebi",
+        "C": "Darülmuallimin",
+        "D": "Darülfünun",
+        "E": "Mekteb-i Mülkiye"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1848 yılında İstanbul'da rüştiyelere öğretmen yetiştirmek amacıyla açılan Darülmuallimin, Osmanlı'da ve Türkiye'de modern öğretmen yetiştirme tarihinin başlangıç noktasıdır. Darülfünun üniversite düzeyinde yükseköğretim kurumu, İdadi ise lise düzeyinde ortaöğretim kurumudur.",
+      "ilgili_kavramlar": ["Darülmuallimin", "Rüştiye", "Osmanlı Eğitim Tarihi"]
+    },
+    {
+      "id": "gk-t6-s14",
+      "kazanim": "Sened-i İttifak'ın Türk anayasa tarihindeki yerini analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir sosyal bilgiler öğretmeni, derste 1808 yılında imzalanan Sened-i İttifak'ı İngiltere'deki Magna Carta'ya benzetmiştir. Öğrencilerden biri 'Hocam, neden bu belge anayasal bir ferman sayılmaz da yine de çok önemli görülür?' diye sormuştur.\n\nÖğretmenin bu soruya vereceği en doğru açıklama aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Halkın oylarıyla hazırlanıp meclis tarafından yürürlüğe konulduğu için",
+        "B": "Tüm vatandaşlara din ve mezhep eşitliği sağlayan ilk yazılı belge olduğu için",
+        "C": "Avrupalı devletlerin baskısıyla uluslararası bir antlaşma niteliği taşıdığı için",
+        "D": "Padişahın mutlak yetkilerinin ilk kez yazılı bir belgeyle sınırlandırılması nedeniyle",
+        "E": "Çok partili siyasi hayata geçişin ve meclis seçimlerinin hukuki temelini oluşturduğu için"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Sened-i İttifak, II. Mahmut ile ayanlar arasında imzalanmış olup padişahın mutlak otoritesinin ilk kez bir belgeyle sınırlandırılması bakımından Türk anayasa tarihinde dönüm noktasıdır. Halkın oylarıyla yapılmadığı veya tüm vatandaşlara eşitlik getirmediği için A ve B seçenekleri yanlıştır.",
+      "ilgili_kavramlar": ["Sened-i İttifak", "II. Mahmut", "Ayanlar"]
+    },
+    {
+      "id": "gk-t6-s15",
+      "kazanim": "Osmanlı'da hukuk ve maliye alanındaki 19. yüzyıl gelişmelerini değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul yöneticisi, kültür-medeniyet çalışma grubunda 19. yüzyıl Osmanlı hukuk tarihini özetlerken şu bilgiyi aktarmıştır: 'Batı hukukunu doğrudan almak yerine İslam hukukunun Hanefi fıkhı esas alınarak sistemli bir medeni kanun hazırlanmış ve başına Ahmet Cevdet Paşa getirilmiştir.'\n\nSözü edilen bu medeni kanun çalışması aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kanun-i Esasi",
+        "B": "Arazi Kanunnamesi",
+        "C": "Muharrem Kararnamesi Metni",
+        "D": "Vilayet Nizamnamesi",
+        "E": "Mecelle-i Ahkâm-ı Adliye"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ahmet Cevdet Paşa başkanlığındaki komisyon tarafından hazırlanan Mecelle-i Ahkâm-ı Adliye (Mecelle), Osmanlı Devleti'nin İslam hukukuna dayanan ilk medeni kanun çalışmasıdır. Muharrem Kararnamesi ise 1881'de dış borçların ödenememesi üzerine Düyûn-ı Umûmiye'nin kurulmasına yol açan mali belgedir.",
+      "ilgili_kavramlar": ["Mecelle", "Ahmet Cevdet Paşa", "Osmanlı Hukuk Tarihi"]
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4688",
+  "modul_adi": "4688 Sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+  "test_no": 11,
+  "test_adi": "4688 Sayılı Kanun — Test 11 (Toplu Sözleşme Görüşmeleri, Uyuşmazlık ve Kamu Görevlileri Hakem Kurulu)",
+  "sorular": [
+    {
+      "id": "mev-4688-t11-s01",
+      "kazanim": "Toplu sözleşme görüşmelerinin başlama ve bitiş tarihlerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 31'inci maddesine göre toplu sözleşme görüşmelerine ne zaman başlanır ve Hakem Kurulu kararı dâhil süreç en geç ne zaman tamamlanır?",
+      "siklar": {
+        "A": "Ağustosun ilk iş günü başlar; ağustosun son iş günü biter",
+        "B": "Temmuzun ilk iş günü başlar; ağustosun son iş günü biter",
+        "C": "Ağustosun ilk iş günü başlar; eylülün on beşinde biter",
+        "D": "Mayısın on beşinde başlar; temmuzun ilk haftasında biter",
+        "E": "Ağustosun ilk pazartesi başlar; eylülün son iş günü biter"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'un 31'inci maddesine göre toplu sözleşme görüşmelerine son rakamı tek olan yıllarda ağustos ayının ilk iş günü başlanır ve Kamu Görevlileri Hakem Kurulu kararının alınması da dâhil olmak üzere süreç en geç ağustos ayının son iş günü tamamlanır. Eylül ayına sarkma veya temmuzda başlama kanunda öngörülmemiştir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Ağustos İlk İş Günü",
+        "Ağustos Son İş Günü",
+        "Toplu Sözleşme Süreci"
+      ]
+    },
+    {
+      "id": "mev-4688-t11-s02",
+      "kazanim": "Kamu Görevlileri Hakem Kurulunun toplam üye sayısını ve toplanma yeter sayısını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 34'üncü maddesine göre Kamu Görevlileri Hakem Kurulu toplam kaç üyeden oluşur ve Başkan dâhil en az kaç üyenin katılımıyla toplanır?",
+      "siklar": {
+        "A": "On beş üyeden oluşur; en az on bir üye ile toplanır",
+        "B": "Dokuz üyeden oluşur; en az yedi üye ile toplanır",
+        "C": "On bir üyeden oluşur; en az altı üye ile toplanır",
+        "D": "On üç üyeden oluşur; en az dokuz üye ile toplanır",
+        "E": "On bir üyeden oluşur; en az sekiz üye ile toplanır"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'un 34'üncü maddesine göre Kamu Görevlileri Hakem Kurulu toplam 11 üyeden oluşur ve Başkanın çağrısı üzerine Başkan dâhil en az 8 üyenin katılımı ile toplanır. En güçlü çeldirici olan 15 üye sayısı Kamu Görevlileri Hakem Kurulunun değil, Kamu Görevlileri Sendikaları Heyetinin üye sayısıdır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Kamu Görevlileri Hakem Kurulu",
+        "On Bir Üye",
+        "Sekiz Üye Yeter Sayısı"
+      ]
+    },
+    {
+      "id": "mev-4688-t11-s03",
+      "kazanim": "Kamu Görevlileri Hakem Kurulunun karar verme ve taraflara yazılı bildirim sürelerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 34'üncü maddesine göre Kamu Görevlileri Hakem Kurulu başvuru tarihinden itibaren en geç kaç gün içinde karar verir ve kararını taraflara kaç gün içinde yazılı olarak bildirir?",
+      "siklar": {
+        "A": "Yedi gün içinde karar verir; beş gün içinde yazılı bildirir",
+        "B": "On gün içinde karar verir; üç gün içinde yazılı bildirir",
+        "C": "Üç gün içinde karar verir; iki gün içinde yazılı bildirir",
+        "D": "Beş gün içinde karar verir; üç gün içinde yazılı bildirir",
+        "E": "Beş iş günü içinde karar verir; yedi gün içinde yazılı bildirir"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'un 34'üncü maddesi uyarınca Kamu Görevlileri Hakem Kurulu, tarafların başvuru tarihinden itibaren beş gün içinde kararını verir; alınan kesin kararlar taraflara üç gün içerisinde yazılı olarak bildirilir ve Resmî Gazete'de yayımlanır. Üç iş günü süresi ise Hakem Kurulunun karar süresi değil, uyuşmazlık sonrası kurula başvuru süresidir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Beş Gün Karar Süresi",
+        "Üç Gün Bildirim",
+        "Kesin Karar"
+      ]
+    },
+    {
+      "id": "mev-4688-t11-s04",
+      "kazanim": "Kamu Görevlileri Hakem Kurulunun karar alma ve oylama esaslarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 34'üncü maddesine göre Kamu Görevlileri Hakem Kurulunun karar alma usulüne ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Kurul toplantıya katılanların çoğunluğu ile karar alır ve üyeler çekimser oy kullanamazlar.\nII. Oyların eşitliği hâlinde Başkanın bulunduğu taraf çoğunluğu sağlamış sayılır.\nIII. Kurul kararlarına karşı on beş gün içinde Danıştayda iptal davası açılabilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'un 34'üncü maddesine göre Kamu Görevlileri Hakem Kurulu toplantıya katılanların çoğunluğuyla karar alır, üyeler çekimser oy kullanamaz ve oyların eşitliği hâlinde Başkanın bulunduğu taraf çoğunluğu sağlamış sayılır. Üçüncü öncül yanlıştır; çünkü kanuna ve Anayasa m.53'e göre Kurul kararları kesindir ve toplu sözleşme hükmündedir, yargı yoluna başvurulamaz.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Çekimser Oy Yasağı",
+        "Başkanın Oyu",
+        "Kararların Kesinliği"
+      ]
+    },
+    {
+      "id": "mev-4688-t11-s05",
+      "kazanim": "Toplu sözleşme tekliflerinin sunulması ve teknik heyet katılımını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 31'inci maddesine göre toplu sözleşme görüşmelerinin hazırlık ve yürütülme sürecine ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Toplu sözleşme teklifleri görüşmelerin başlama tarihinden en az bir hafta önce ilgili bakanlığa verilir.\nII. Kamu Görevlileri Sendikaları Heyeti toplam sayısı on beşi geçmemek üzere belirleyeceği temsilcileri teknik heyet olarak görüşmelere katabilir.\nIII. Görüşme gündemi, sunulan talepler esas alınarak iki heyetin başkanları tarafından belirlenir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'un 31'inci maddesine göre toplu sözleşme teklifleri görüşmelerden en az bir hafta önce sunulur; Kamu İşveren Heyeti Başkanı ile Kamu Görevlileri Sendikaları Heyeti Başkanı gündemi belirler ve sendikalar heyeti toplam sayısı 15'i geçmemek üzere teknik heyet belirleyebilir. Üç öncülün tümü kanuna tam uygundur.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Toplu Sözleşme Teklifi",
+        "Teknik Heyet",
+        "Görüşme Gündemi"
+      ]
+    },
+    {
+      "id": "mev-4688-t11-s06",
+      "kazanim": "Kamu Görevlileri Hakem Kurulunun üyelerinin seçim ve dağılım esaslarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 34'üncü maddesine göre Kamu Görevlileri Hakem Kurulu üyelerinin oluşumuna ilişkin aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Hakem Kurulu Başkanını TBMM Genel Kurulu üye tamsayısının salt çoğunluğuyla seçer",
+        "B": "Cumhurbaşkanınca belirlenen bakanlıklar ile kamu kurum ve kuruluşlarından dört üye katılır",
+        "C": "En fazla üyeli konfederasyon iki, ikinci ve üçüncü sıradaki konfederasyonlar birer üye belirler",
+        "D": "İlgili bilim dallarından en az doçent unvanlı bir öğretim üyesini Cumhurbaşkanı doğrudan seçer",
+        "E": "Konfederasyonların önerdiği toplam yedi öğretim üyesi arasından birini Cumhurbaşkanı seçer"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'un 34'üncü maddesine göre Kamu Görevlileri Hakem Kurulu Başkanı TBMM tarafından değil; Yargıtay, Danıştay ve Sayıştay Başkan, Başkanvekili, Başkan Yardımcısı veya Daire Başkanları arasından Cumhurbaşkanınca seçilir. Diğer dört seçenekteki 4 bakanlık üyesi, 4 konfederasyon üyesi (2+1+1) ve 2 akademisyen üye (1 doğrudan + 1 önerilen 7 kişiden) dağılımı toplam 11 üyeyi oluşturur.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Hakem Kurulu Başkanı",
+        "Cumhurbaşkanı Seçimi",
+        "Akademisyen Üyeler"
+      ]
+    },
+    {
+      "id": "mev-4688-t11-s07",
+      "kazanim": "Uyuşmazlık durumunda toplantı tutanağı, tespit tutanağı ve başvuru süresini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 33'üncü maddesine göre toplu sözleşme görüşmelerinde uzlaşma sağlanamaması hâlinde izlenecek usullere ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Sözleşme imzalanamazsa üzerinde uzlaşılan ve uzlaşılamayan konuları içeren toplantı tutanağı imzalanır.\nII. Toplantı tutanağı da imzalanamazsa ilgili bakanlıkça görüşmelerin uzlaşmazlıkla sonuçlandığına dair tespit tutanağı tutulur.\nIII. Tutanak tarihinden itibaren üç iş günü içinde yetkili taraflar Kamu Görevlileri Hakem Kuruluna başvurabilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'un 33'üncü maddesine göre toplu sözleşme imzalanamazsa toplantı tutanağı imzalanır; toplantı tutanağı da imzalanamazsa uzlaşmazlık tespit tutanağı tutulur ve her iki durumda da tutanak tarihinden itibaren üç iş günü içinde ilgili bölümleri imzalamaya yetkili taraflarca Kamu Görevlileri Hakem Kuruluna başvurulabilir. Üç öncülün tümü doğrudur.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Toplantı Tutanağı",
+        "Tespit Tutanağı",
+        "Üç İş Günü Başvuru"
+      ]
+    },
+    {
+      "id": "mev-4688-t11-s08",
+      "kazanim": "Hakem Kurulu oylamasında eşitlik ve çekimser oy durumunu vaka üzerinde çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Toplu sözleşme uyuşmazlığını görüşmek üzere 10 üyenin katılımıyla toplanan Kamu Görevlileri Hakem Kurulunda yapılan oylamada, bir üye çekimser kalmak istediğini beyan etmiştir. Oylama sonucunda 5 üye zam teklifinin kabulü, 5 üye ise reddi yönünde oy kullanmıştır. 4688 sayılı Kanun'un 34'üncü maddesine göre bu iki durum hakkında uygulanacak kurallar nelerdir?",
+      "siklar": {
+        "A": "Üye çekimser kalabilir; eşitlik hâlinde oylama ertesi gün tekrarlanır",
+        "B": "Üye çekimser kalabilir; eşitlik hâlinde teklif doğrudan reddedilir",
+        "C": "Çekimser oy kullanılamaz; eşitlikte Başkanın tarafı çoğunluk sayılır",
+        "D": "Çekimser oy kullanılamaz; eşitlikte karar için 11'inci üye beklenir",
+        "E": "Üye çekimser kalabilir; eşitlik hâlinde sendika tarafının oyu üstün sayılır"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'un 34'üncü maddesi gereğince Kamu Görevlileri Hakem Kurulu üyeleri çekimser oy kullanamazlar ve oyların eşitliği hâlinde Başkanın bulunduğu taraf çoğunluğu sağlamış sayılır. Ayrıca karara katılmayan üyeler karşı oy şerhini ve gerekçesini tutanağa yazdırırlar. Eşitlikte oylamanın tekrarı veya teklifin otomatik reddi söz konusu değildir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Hakem Kurulu Oylaması",
+        "Eşitlik Kuralı",
+        "Karşı Oy Şerhi"
+      ]
+    },
+    {
+      "id": "mev-4688-t11-s09",
+      "kazanim": "Mahalli idarelerde sosyal denge tazminatı sözleşmesinin süresini ve seçim sonrası durumunu vaka üzerinde çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir büyükşehir belediyesi, toplu sözleşme sürecinin tamamlanmasını izleyen ikinci ayda yetkili sendika ile sosyal denge tazminatı sözleşmesi imzalamıştır. Sözleşmenin yürürlükte olduğu ikinci yılın Mart ayında mahalli idareler genel seçimi yapılmış ve yeni belediye başkanı göreve başlamıştır. 4688 sayılı Kanun'un 32'nci maddesine göre bu sözleşmenin süresi ve seçim sonrası hukuki durumu hakkında ne doğrudur?",
+      "siklar": {
+        "A": "İki mali yıl dolana kadar yeni başkan döneminde aynen devam eder",
+        "B": "Süre mahalli seçimi geçemez; seçimden sonra üç ay içinde yenilenebilir",
+        "C": "Önceki sözleşmeden doğan ödemeler kazanılmış hak olduğundan kesintisiz sürer",
+        "D": "Yeni belediye başkanı ancak bir sonraki toplu sözleşme yılında sözleşme yapabilir",
+        "E": "Belediye meclisi kararı olmadan yeni başkan tek başına sözleşmeyi uzatabilir"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'un 32'nci maddesine göre mahalli idarelerde yapılan sosyal denge tazminatı sözleşmesi toplu sözleşme dönemi ile sınırlı uygulanır ve sözleşme süresi hiçbir şekilde izleyen mahalli idareler genel seçimi tarihini geçemez. Ancak mahalli idareler genel seçim tarihini izleyen üç ay içerisinde de toplu sözleşme dönemiyle sınırlı olmak üzere yeni sözleşme yapılabilir; yapılan ödemeler kazanılmış hak sayılmaz.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Sosyal Denge Tazminatı",
+        "Mahalli İdareler Seçimi",
+        "Kazanılmış Hak Olmama"
+      ]
+    },
+    {
+      "id": "mev-4688-t11-s10",
+      "kazanim": "Kamu Görevlileri Hakem Kurulu üyelerinin bildirim zamanını ve yedek üye kuralını vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Tek rakamlı bir yılın Temmuz ayında, toplu sözleşme görüşmelerine hazırlanan konfederasyonlar Kamu Görevlileri Hakem Kurulunda görev alacak kendi üyeleri ile önerecekleri öğretim üyelerini belirleyecektir. Ayrıca görüşmeler sırasında asıl üyelerden biri sağlık sorunu nedeniyle toplantıya katılamamıştır. 4688 sayılı Kanun'un 34'üncü maddesine göre bildirim zamanı ve asıl üyenin yokluğunda izlenecek yol nedir?",
+      "siklar": {
+        "A": "Görüşmelerden bir hafta önce bildirilir; eksik üye yerine yeni seçim yapılır",
+        "B": "Görüşmeler başladıktan sonra üç gün içinde bildirilir; kurul eksik toplanır",
+        "C": "Görüşmelerden otuz gün önce bildirilir; Başkan yerine geçici üye atar",
+        "D": "İki hafta önce bildirilir; aynı usulle belirlenen yedek üye katılır",
+        "E": "Uyuşmazlık çıktığında üç iş günü içinde bildirilir; yedek üye atanmaz"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'un 34'üncü maddesine göre konfederasyonlarca belirlenen üyeler ile önerilen öğretim üyeleri, toplu sözleşme görüşmelerinin başlamasından iki hafta önce bildirilir. Hakem Kurulu Başkan ve üyeleri görüşmeler başlamadan önce belirlenir ve her bir üye için aynı usul ve esaslar çerçevesinde birer yedek üye görevlendirilir. Bir hafta süresi ise tekliflerin sunulma süresidir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "İki Hafta Önce Bildirim",
+        "Yedek Üye",
+        "Hakem Kurulu Oluşumu"
+      ]
+    }
+  ]
+}

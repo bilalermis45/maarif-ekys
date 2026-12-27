@@ -1,0 +1,325 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5442",
+  "modul_adi": "5442 Sayılı İl İdaresi Kanunu",
+  "test_no": 46,
+  "test_adi": "5442 İl İdaresi — Derinlik Testi 2 (İlçe Yönetimi, Kolluk Yardımı, Sınır Değişikliği ve Adlar)",
+  "sorular": [
+    {
+      "id": "mev-5442-t2-s01",
+      "kazanim": "Mühim mevki ve tabii arazi adlarının değiştirilme merciini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre, mühim mevki ve tabii arazi adlarının değiştirilmesi aşağıdaki işlemlerden hangisiyle gerçekleştirilir?",
+      "siklar": {
+        "A": "İçişleri Bakanlığının tek taraflı tasvibi ile",
+        "B": "İlgili il genel meclisinin kesin kararı ile",
+        "C": "Doğrudan Cumhurbaşkanı onayı ile yapılır",
+        "D": "TBMM tarafından çıkarılan özel kanun ile",
+        "E": "İl idare kurulunun oy çokluğu kararı ile"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'na göre bucak kurulması, kaldırılması, merkezinin belirtilmesi, il-ilçe-bucak sınırlarının ve bucak adlarının değiştirilmesi, bir köy/kasaba/bucağın başka bir il veya ilçeye bağlanması ile mühim mevki ve tabii arazi adlarının değiştirilmesi Cumhurbaşkanı onayı ile yapılır. İçişleri Bakanlığının tasvibi yalnızca köy adlarının değiştirilmesi, köylerin birleştirilmesi ve ayrılması gibi işlemlerde geçerlidir. D şıkkındaki kanun yolu ise il ve ilçe kurulması, kaldırılması, adlarının değiştirilmesi ve ilçenin başka bir ile bağlanması için aranır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Ad Değişikliği",
+        "Cumhurbaşkanı Onayı"
+      ]
+    },
+    {
+      "id": "mev-5442-t2-s02",
+      "kazanim": "Kaymakamın birinci derecede sicil amiri olduğu kamu görevlilerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 34. maddesine göre kaymakam, aşağıdakilerden hangisinin birinci derecede sicil amiridir?",
+      "siklar": {
+        "A": "İlçe idare şube başkanları ile kolluk amirlerinin",
+        "B": "İlçede görev yapan bütün ikinci derece memurların",
+        "C": "İlçe çevresindeki tüm köy ve mahalle muhtarlarının",
+        "D": "İlçe adliyesinde görevli hâkim ve savcıların",
+        "E": "İlçe belediye encümeni üyeleri ile başkanının"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 34. maddesine göre kaymakamlar, ilçe idare şube başkanları ile genel ve özel kolluk amirlerinin birinci derecede, ilçedeki diğer memurların ise ikinci derecede sicil amirleridir. Bu nedenle B şıkkındaki diğer memurlar ikinci derecede sicil amirliği kapsamındadır. Adli teşkilat mensupları ise 4. maddenin son fıkrası gereği mülki amirlerin emir ve denetimi dışında tutulmuştur.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Kaymakam",
+        "Sicil Amiri"
+      ]
+    },
+    {
+      "id": "mev-5442-t2-s03",
+      "kazanim": "Kaymakamın sınır ve kıyı emniyetine ilişkin görevini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 32. maddesine göre, ilçe sınırları içinde memleketin sınır ve kıyı emniyetiyle ilgili bütün işleri yürürlükteki hükümlere göre sağlama ve yürütme görevi kime aittir?",
+      "siklar": {
+        "A": "İlçe belediye encümenine ve zabıta müdürüne",
+        "B": "İlçe idare kurulunun görevli memur üyelerine",
+        "C": "İlçede bulunan en kıdemli askerlik şube başkanına",
+        "D": "Bölge gümrük ve dış ticaret müdürlüğüne",
+        "E": "İlçenin mülki idare amiri olan kaymakama"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 32/c maddesine göre kaymakam, memleketin sınır ve kıyı emniyetiyle ilgili bütün işleri yürürlükte bulunan hükümlere göre sağlar ve yürütür. Bu yetki, kaymakamın ilçe sınırları içindeki genel ve özel kolluk kuvvet ve teşkilatının amiri olmasının doğrudan sonucudur. En güçlü çeldirici olan D şıkkındaki gümrük birimleri, sınır emniyetiyle ilgili bilgi akışını mülki idare amirine iletmekle yükümlü olan kuruluşlardır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Sınır ve Kıyı Emniyeti",
+        "Kaymakamın Kolluk Yetkisi"
+      ]
+    },
+    {
+      "id": "mev-5442-t2-s04",
+      "kazanim": "Kaymakamın heyet toplantısı çağrısına uymamanın sonucunu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 40. maddesine göre, kaymakamın çeşitli işler ve kanunların uygulanması üzerinde görüşmek üzere yaptığı heyet toplantısı çağrısına gelmemek aşağıdakilerden hangisi sayılır?",
+      "siklar": {
+        "A": "Doğrudan memuriyetten çekilmiş sayılma hâli",
+        "B": "Mevzuat bakımından vazifeden kaçınma durumu",
+        "C": "İl idare kurulunda yargılanmayı gerektiren suç",
+        "D": "Yıllık izin hakkından resen düşülecek devamsızlık",
+        "E": "Kıdem tazminatının kesilmesine neden olan fiil"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 40. maddesine göre kaymakam, lüzum gördüğü zamanlarda ilçe idare şube başkanlarıyla diğer memurları, belediye ve ticaret ve ziraat odaları başkanlarını heyet hâlinde toplar; bu toplantılar için yapılan çağrıya gelmemek vazifeden kaçınma sayılır ve toplantıda alınan kararlar valiye bildirilir. A şıkkındaki memuriyetten çekilmiş sayılma ise 657 sayılı Kanun kapsamındaki farklı bir statü işlemidir.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Heyet Toplantısı",
+        "Vazifeden Kaçınma"
+      ]
+    },
+    {
+      "id": "mev-5442-t2-s05",
+      "kazanim": "İl, ilçe, bucak ve köylerin bağlılık ve sınır değişikliklerindeki yetkili mercileri çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre aşağıda verilen mülki idare işlemlerinden hangileri Cumhurbaşkanı onayı ile gerçekleştirilir?\n\nI. Bir köyün veya kasabanın başka bir ilçeye bağlanması\nII. Bir ilçenin başka bir ile bağlanması\nIII. İl, ilçe ve bucak sınırlarının değiştirilmesi",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı Kanun'a göre bir köyün, kasabanın veya bucağın başka bir il veya ilçeye bağlanması (I) ile il, ilçe ve bucak sınırlarının değiştirilmesi (III) Cumhurbaşkanı onayı ile yapılır. Buna karşılık bir ilçenin başka bir ile bağlanması (II), il ve ilçe kurulması, kaldırılması veya adlarının değiştirilmesi gibi kanun gerektiren işlemler arasındadır. Dolayısıyla en güçlü çeldirici olan E şıkkı II numaralı öncülü de içerdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Sınır Değişikliği",
+        "Bağlılık İşlemleri"
+      ]
+    },
+    {
+      "id": "mev-5442-t2-s06",
+      "kazanim": "İlçe idare şube başkanları ve ikinci derece memurların tayin usulünü çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 30. maddesinde düzenlenen ilçe memurlarının tayin, nakil ve tahvil usulleriyle ilgili olarak aşağıdakilerden hangileri doğrudur?\n\nI. İstisna dışında kalan ilçe idare şube başkanları, il idare şube başkanlarının inhası üzerine valilerce tayin edilir.\nII. İstisna dışında kalan ilçenin ikinci derecedeki memurları, ilçe idare şube başkanlarının inhası üzerine kaymakamlarca tayin edilip valilerce tasdik olunur.\nIII. İlçe idare şube başkanlarının tamamı herhangi bir öneri olmaksızın doğrudan belediye meclisi kararıyla görevden alınır.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı Kanun'un 30. maddesine göre 8. maddenin (A) fıkrası haricindeki ilçe idare şube başkanları il idare şube başkanlarının inhası üzerine valilerce tayin, nakil ve tahvil edilir (I). İlçenin 8. maddenin (B) fıkrası dışındaki memurları ise ilçe idare şube başkanlarının inhası üzerine kaymakamlarca tayin edilir ve memuriyetleri valilerce tasdik olunur (II). Belediye meclisinin ilçe idare şube başkanları üzerinde böyle bir görevden alma yetkisi bulunmadığından III yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "İlçe Memurlarının Tayini",
+        "İnha ve Tasdik"
+      ]
+    },
+    {
+      "id": "mev-5442-t2-s07",
+      "kazanim": "Kaymakamın olağanüstü hâl yazışması, teşkilatı olmayan işler ve uzman görevlendirme yetkilerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 31. maddesine göre kaymakamın yazışma ve iş gördürebilme yetkilerine ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Olağanüstü hâllerde kaymakam, İçişleri Bakanlığı ve diğer bakanlıklarla doğrudan yazışma yapabilir; ancak bu yazışmalardan valiye bilgi verir.\nII. Kaymakam, ilçede teşkilatı ve görevli memuru bulunmayan işlerin yürütülmesini konuyla yakın ilgisi bulunan bir daire başkanlığından isteyebilir ve bu işin yapılması mecburidir.\nIII. İlçedeki uzman veya fen kollarına dâhil memurlardan mahallî hizmet görülmesini isterken kaymakamın valilikten emir almasına gerek yoktur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "31/b maddesine göre kaymakam olağanüstü hâllerde İçişleri Bakanlığı ve diğer bakanlıklarla muhabere edebilir ve valiye bilgi verir (I). 31/g maddesine göre ilçede teşkilatı ve görevli memuru bulunmayan işlerin yürütülmesini yakın ilgisi bulunan idare veya daire başkanlığından isteyebilir ve verilen işlerin yapılması mecburidir (II). 31/h maddesinde ise uzman veya fen kollarındaki memurların asli görevlerine halel getirmemek şartıyla görevlendirilmesi valiliğe teklif suretiyle istenir ve valilikten alınacak emir üzerine yapılır; bu nedenle III yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Olağanüstü Hâl Muhaberesi",
+        "Uzman Memur Görevlendirme"
+      ]
+    },
+    {
+      "id": "mev-5442-t2-s08",
+      "kazanim": "Kaymakamın kolluk mensuplarının yerini değiştirme ve işletmelerden bilgi isteme yetkilerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 32. maddesine göre kaymakamın kolluk ve denetim yetkileri kapsamında aşağıdakilerden hangileri yer alır?\n\nI. Valinin tasvibiyle ilçe genel ve özel kolluk kuvvetleri mensuplarının geçici veya sürekli olarak yerlerini değiştirme\nII. İlçe sınırları içinde asayiş ve iş hayatının düzenlenmesi bakımından mali, ticari ve sınai müesseselerde çalışanların kimlik ve nitelikleri hakkında bilgi isteme\nIII. İlçedeki olağanüstü olaylarda kolluk kuvvetleriyle önleme mümkün olmazsa valiye bilgi vererek yardım isteme ve en yakın askeri komutanlara haber verme",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı Kanun'un 32. maddesinin (e), (g) ve (f) bentleri uyarınca kaymakam; valinin tasvibiyle ilçe kolluk mensuplarının yerini geçici veya sürekli değiştirebilir (I), kamu ve özel gerçek/tüzel kişilere ait müesseselerden çalışanların kimlik ve niteliklerine dair bilgi isteyebilir (II) ve kolluk kuvvetleriyle önlenemeyen olağanüstü olaylarda valiye bilgi vererek yardım isteyip en yakın kara, deniz ve hava komutanlarına haber verebilir (III). Dolayısıyla üç öncülün tümü doğrudur.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Kolluk Yardımı",
+        "Asayiş ve Denetim"
+      ]
+    },
+    {
+      "id": "mev-5442-t2-s09",
+      "kazanim": "İdare kurullarının toplantı yeter sayısı ve karar nisabı kurallarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 59 ve 61. maddelerine göre il ve ilçe idare kurullarının çalışma usulüyle ilgili olarak aşağıdakilerden hangileri doğrudur?\n\nI. Kurula dâhil olmayan idare şube başkanları, kendi idarelerine ait idari ve istişari işlerin görüşülmesine üye sıfatıyla çağrılarak izahat verir ve oya katılır.\nII. İdare kurullarındaki oylamalarda oyların eşitliği hâlinde başkanın bulunduğu taraf çokluk sayılır.\nIII. Teşkilat noksanlığı veya atama yapılmaması nedeniyle eksik bulunan bir veya iki üyelik, mürettep üye hesabında mutlaka dolu gibi sayılır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "59. maddeye göre kurula dâhil olmayan idare şube başkanları kendi idarelerine ait idari ve istişari işlerde üye sıfatıyla çağrılır, açıklama yapar ve oya katılır (I). 61. maddeye göre oyların eşitliği hâlinde başkanın bulunduğu taraf çoğunluk sayılır (II). Ancak yine 61. madde uyarınca teşkilat noksanı veya tayin edilmemek ve vekili bulunmamak üzere bir veya iki üye eksikse bunlar mürettep üye ve heyet nisabında hesaba katılmaz; bu nedenle III yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "İdare Kurulu Nisabı",
+        "Eşitlik Hâlinde Oylama"
+      ]
+    },
+    {
+      "id": "mev-5442-t2-s10",
+      "kazanim": "Sivil hava meydanları, limanlar ve sınır kapılarında görevlendirilen mülki idare amirinin yetkilerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun Ek Madde 1 hükmüne göre, sivil hava meydanları, limanlar ve sınır kapılarında vali tarafından görevlendirilen mülki idare amiriyle ilgili olarak aşağıdakilerden hangileri doğrudur?\n\nI. Genel güvenlik ve kamu düzeni bakımından gerekli gördüğü hâllerde giren-çıkan yolcular ile görevli personelin üstlerini, araçlarını ve eşyalarını aratabilir.\nII. Kuruluşların birbirine araç, gereç ve personel yardımı yapmasını isteyebilir ve personel hakkında uyarma ile kınama cezası verebilir.\nIII. Bu yerlerde hizmet veren kuruluşlar teknik, istatistiki ve mali konularda dahi kendi üst kuruluşlarıyla doğrudan yazışma yapamaz.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ek Madde 1 uyarınca görevlendirilen mülki idare amiri, genel güvenlik ve kamu düzeni gerektirdiğinde yolcuların ve görevli personelin üstlerini, araçlarını ve eşyalarını aratabilir (I). Ayrıca kuruluşların birbirine araç, gereç ve personel yardımı yapmasını isteyebilir; personele uyarma ve kınama cezası verebilir (II). Ancak kuruluşlar teknik konularda, istatistiki bilgileri içeren konularda ve mali konularda kendi kuruluşlarıyla doğrudan yazışma yapabildiği için III yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Ek Madde 1",
+        "Sınır Kapıları ve Hava Meydanları"
+      ]
+    },
+    {
+      "id": "mev-5442-t2-s11",
+      "kazanim": "İlçe idare şube başkanının kaymakamın re'sen verdiği emre itiraz prosedürünü senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede görev yapan ilçe millî eğitim müdürü, kaymakam tarafından re'sen verilen bir emrin mevzuata uygun olmadığı kanaatine varmıştır. 5442 sayılı İl İdaresi Kanunu'nun 38. maddesi uyarınca izlenmesi gereken yasal prosedür aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Emri derhâl uygulamaktan kaçınıp durumu hiçbir yere yazmadan doğrudan Millî Eğitim Bakanlığına bildirmelidir.",
+        "B": "Durumu yazılı olarak kaymakama bildirir; kaymakam ısrar ederse yazılı emir verir ve valiye bildirir.",
+        "C": "Önce ilçe idare kurulundan kazai bir iptal kararı alana kadar emrin gereğini askıya almalıdır.",
+        "D": "Sözlü uyarıda bulunup kaymakamın yeni bir talimat göndermesini beklemeden işlemi iptal etmelidir.",
+        "E": "Emrin sorumluluğunu kendi üzerine alarak hiçbir mercie yazmadan işlemi doğrudan sonuçlandırmalıdır."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı Kanun'un 38. maddesine göre ilçe idare şube başkanları, kaymakamın re'sen verdiği emri mevzuata uygun görmezlerse keyfiyeti kaymakama yazarlar. Kaymakam işin mevzuata uygunluğunda ısrar ederse yazılı olarak emir verir ve aynı zamanda durumu valiye bildirir; cevap gelinceye kadar emir kaymakamın sorumluluğu altında uygulanır. En güçlü çeldirici olan A şıkkı, hiyerarşik yazışma usulüne ve valiye bildirme kuralına aykırıdır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 38",
+        "Emirde Israr Usulü"
+      ]
+    },
+    {
+      "id": "mev-5442-t2-s12",
+      "kazanim": "İlçede ani ve olağanüstü olay çıkması hâlinde kaymakamın yardım isteme usulünü senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir sahil ilçesinde aniden patlak veren geniş çaplı bir olayın mevcut ilçe kolluk kuvvetleriyle önlenemeyeceği anlaşılmıştır. Bu durumda 5442 sayılı İl İdaresi Kanunu'na göre kaymakamın atması gereken ilk ve doğru adım aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Belediye meclisini olağanüstü toplayıp zabıta birliklerine silahlı müdahale yetkisi vermek",
+        "B": "Doğrudan ilçe jandarma komutanını görevden alıp yerine başka bir ilçeden komutan atamak",
+        "C": "İlçe idare kurulunu toplayarak sivil halkın gönüllü gruplarını kolluk görevlisi olarak görevlendirmek",
+        "D": "Hemen valiye bilgi vererek yardım istemek ve en yakın kara, deniz, hava komutanlarına haber vermek",
+        "E": "Yalnızca Cumhuriyet savcısının yazılı iznini bekleyip vali ile hiçbir temasa geçmeden hareket etmek"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı Kanun'un 32/f maddesine göre kaymakam, ilçe çevresinde çıkabilecek olayların emrindeki kolluk kuvvetleriyle önlenemeyeceği kanısına varır veya olağanüstü ve ani olaylar karşısında kalırsa hemen valiye bilgi vererek yardım ister ve en yakın askeri (kara, deniz ve hava) komutanlara da haber verir. Yardıma gelen askeri kuvvet 11/D maddesi uyarınca kendisine verilecek görevi yerine getirir. E şıkkı idari kolluk ve mülki amirlik sorumluluğunu adli izne bağladığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 32/f",
+        "Askeri Birliklerden Yardım"
+      ]
+    },
+    {
+      "id": "mev-5442-t2-s13",
+      "kazanim": "Hava meydanı veya sınır kapısında ivedi arama emri ve teyit kuralını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Uluslararası bir hava meydanında görevlendirilen mülki idare amiri, genel güvenlik bakımından ciddi ve ivedi bir tehdit üzerine bir uçakta ve terminaldeki şüpheli eşyalarda arama yaptıracaktır. 5442 sayılı İl İdaresi Kanunu'nun Ek Madde 1 hükmüne göre bu arama emrinin şekliyle ilgili hangisi doğrudur?",
+      "siklar": {
+        "A": "İvedi durumlarda sözlü verilen emir derhâl uygulanır ve en kısa zamanda yazılı olarak teyit edilir.",
+        "B": "İvedilik ne olursa olsun yazılı emir düzenlenmeden hiçbir hâlde arama işlemine başlanamaz.",
+        "C": "Arama emrinde aramanın kimler tarafından yapılacağı kaydına yer verilmesine kesinlikle gerek yoktur.",
+        "D": "Sözlü verilen arama emrinin sonradan yazılı olarak teyit edilmesi yalnızca gümrük personeli için geçerlidir.",
+        "E": "Bu yerlerdeki güvenlik aramalarında görevli mülki amir hiçbir hâlde kamu personeli üstünü aratamaz."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ek Madde 1'e göre aramanın kimler tarafından yapılacağı kaydını da taşıyan arama emri kural olarak yazılı verilir; ancak ivedi durumlarda sözlü olarak verilen emir derhâl yerine getirilir ve en kısa zamanda yazılı olarak teyit edilir. Dolayısıyla B ve C şıkları madde metnine doğrudan aykırıdır. Ayrıca madde, buralarda görevli kamu ve özel kuruluş personelinin üstlerinin, araçlarının ve eşyalarının da aranabilmesine imkân tanıdığı için E şıkkı da yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Arama Emri",
+        "Sözlü Emrin Yazılı Teyidi"
+      ]
+    },
+    {
+      "id": "mev-5442-t2-s14",
+      "kazanim": "Kaymakamın askerlik şikâyetleri ve cezaevi gözetimine ilişkin görevlerini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede vatandaşlar askerlik işlemleriyle ilgili bir şikâyeti kaymakamlığa iletmiş; aynı hafta kaymakam ilçedeki cezaevinin sağlık koşullarını denetlemek istemiştir. 5442 sayılı İl İdaresi Kanunu'na göre kaymakamın bu iki konudaki yetkisi aşağıdakilerden hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Askerlik şikâyetlerini doğrudan reddeder; cezaevinin sağlık şartlarını ise tek başına yönetir.",
+        "B": "Askerlik şubesine disiplin cezası verir; cezaevi muhafazasından tamamen muaf tutulmuştur.",
+        "C": "Askerlik şubesine yazıp yetersiz cevapta valiye bildirir; cezaevinde savcıyla sağlık gözetimi yapar.",
+        "D": "Askerlik konusunu ilçe belediyesine devreder; cezaevini yılda yalnızca bir kez savcısız teftiş eder.",
+        "E": "Şikâyeti doğrudan Millî Savunma Bakanlığına iletir; cezaevi binasını geçici olarak kapatabilir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı Kanun'un 31/l maddesine göre kaymakam, halkın askerlik işlemleri hakkındaki müracaat ve şikâyetlerini kabul edip askerlik şubelerine yazar; cevabı yetersiz görürse keyfiyeti valiye bildirir. 33. maddeye göre ise kaymakam, ceza ve tevkifevlerinin muhafazasını ve Cumhuriyet savcısı ile birlikte hükümlü ve tutukluların sağlık şartlarını gözetim ve denetimi altında bulundurur. E şıkkı, valinin Millî Savunma Bakanlığına başvurma yetkisini kaymakama atfettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Askerlik Şikâyetleri",
+        "Cezaevi Sağlık Gözetimi"
+      ]
+    },
+    {
+      "id": "mev-5442-t2-s15",
+      "kazanim": "İl idare şube başkanlarının istizan ve valinin emrinde ısrar usulünü senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde görevli il millî eğitim müdürü, bir mevzuat hükmünün uygulanmasında tereddüde düşmüş ve ayrıca valinin re'sen verdiği bir talimatın mevzuata aykırı olduğunu düşünmektedir. 5442 sayılı İl İdaresi Kanunu'nun 22 ve 23. maddelerine göre izlenecek yol aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Tereddüt ettiği konuyu doğrudan bakanlığa sormalı; valinin talimatını ise derhâl uygulamaktan vazgeçmelidir.",
+        "B": "Her iki konuda da il idare kurulunun toplanmasını beklemeli; kurul kararı çıkmadan hiçbir işlem yapmamalıdır.",
+        "C": "Tereddüt ettiği konuyu valiye sormadan çözmeli; valinin talimatını ise bölge idare mahkemesine taşımalıdır.",
+        "D": "Valinin emrine sözlü itiraz edip emri uygulamadan beklemeli; tereddütünü ise kaymakamlar toplantısına taşımalıdır.",
+        "E": "Tereddütünü validen sormalı; aykırı gördüğü emri valiye yazmalı, ısrar hâlinde yazılı emirle uygulamalıdır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı Kanun'un 22. maddesine göre il idare şube başkanları ve kaymakamlar, istizana muhtaç gördükleri hususları validen sorarlar; vali de bir sonuca varamazsa keyfiyeti merciinden sorar. 23. maddeye göre ise valinin re'sen verdiği emri mevzuata aykırı bulanlar durumu valiye yazarlar; vali ısrar ederse yazılı emir verir ve ilgili mercie de yazar; cevap gelinceye kadar emir valinin sorumluluğu altında uygulanır. A şıkkı doğrudan bakanlığa yazma yasağı ve hiyerarşi bakımından yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "İstizan",
+        "Valinin Emirde Israrı"
+      ]
+    }
+  ]
+}

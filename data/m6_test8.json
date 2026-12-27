@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-6",
+  "modul_adi": "Ölçme ve Değerlendirme",
+  "test_no": 8,
+  "test_adi": "Ölçme ve Değerlendirmede Dijital Teknolojiler ve Yöntem Çeşitliliği",
+  "sorular": [
+    {
+      "id": "m6-t8-s01",
+      "kazanim": "Performansa dayalı ölçme ve değerlendirmede kullanılabilecek dijital teknolojileri bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre özellikle performansa dayalı ölçme ve değerlendirme faaliyetlerinde kullanılabilecek dijital teknolojiler arasında aşağıdakilerden hangileri doğrudan örneklendirilmiştir?",
+      "siklar": {
+        "A": "Simülasyon, senaryo oluşturma ve eğitsel oyun",
+        "B": "Yalnızca basılı optik okuma formları, geleneksel kâğıt testler ve sözlü yoklama çizelgeleri",
+        "C": "Sadece fotokopi çalışma yaprakları, kâğıt anketler ve sabit duvar afişleri",
+        "D": "Okul içi anons sistemleri, basılı yoklama defterleri ve sınıf içi yazılı sınav kâğıtları",
+        "E": "Yalnızca çevrimdışı arşiv tarayıcıları, kâğıt klasörler ve standart karne basım araçları"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'in 1.4.7 bölümünde özellikle performansa dayalı ölçme ve değerlendirme faaliyetlerinde dijital teknolojilerin (simülasyon, senaryo oluşturma, eğitsel oyun vb.) kullanılabileceği doğrudan ifade edilmiştir. Basılı optik formlar veya kâğıt çalışma yaprakları bu dijital teknoloji örnekleri arasında yer almaz.",
+      "ilgili_kavramlar": ["Dijital Teknolojiler", "Simülasyon", "Senaryo Oluşturma", "Eğitsel Oyun"]
+    },
+    {
+      "id": "m6-t8-s02",
+      "kazanim": "Dijital teknolojilerin ölçme ve değerlendirmede öğrencilere sağladığı kolaylıkları tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre günümüzde değişen koşullar dikkate alındığında bir gereklilik olarak görülen dijital teknolojiler, öğrenciler açısından özellikle hangi iki alanı kolaylaştırmaktadır?",
+      "siklar": {
+        "A": "Sınav sürelerinin kısaltılmasını ve tüm derslerde yazılı sınavların tamamen kaldırılmasını",
+        "B": "Kendilerini ifade etmelerini ve bilgiye hızlı ulaşmalarını",
+        "C": "Öğretmen rehberliği olmadan kendi sınıf geçme kararlarını resmî olarak onaylamalarını",
+        "D": "Sadece çoktan seçmeli testlerde tahmin yürütme hızlarını ve şans başarısını artırmalarını",
+        "E": "Sınıf içi grup çalışmalarından ve yüz yüze tartışmalardan tamamen uzaklaşmalarını"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de günümüzde değişen koşullar dikkate alındığında dijital teknolojilerin ölçme ve değerlendirme amacıyla kullanılmasının bir gereklilik olduğu; dijital teknolojilerin öğrencilerin kendilerini ifade etmelerini ve bilgiye hızlı ulaşmalarını kolaylaştırdığı açıkça belirtilir. Dijitalleşme yüz yüze tartışmaları veya öğretmen rehberliğini ortadan kaldırmaz.",
+      "ilgili_kavramlar": ["Dijital Teknolojiler", "Kendini İfade Etme", "Bilgiye Hızlı Ulaşma"]
+    },
+    {
+      "id": "m6-t8-s03",
+      "kazanim": "Ölçme ve değerlendirme yöntemlerinin çeşitlendirilmesinde gözetilen öğrenci özelliklerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre ölçme ve değerlendirme yöntemlerinin çeşitlendirilmesi ve öğrencilerin çok yönlü değerlendirilmesi sürecinde aşağıdakilerden hangisinin göz önünde bulundurulması gerekir?",
+      "siklar": {
+        "A": "Yalnızca okulun bulunduğu ilçenin coğrafi büyüklüğü ve öğrenci servis güzergâhlarının uzunluğu",
+        "B": "Sadece öğretmenlerin önceki yıllarda hazırlayıp sakladıkları standart soru bankalarının içeriği",
+        "C": "Sınıf içi oturma düzenindeki sıra sayısı ile derslikteki teknolojik cihazların marka dağılımı",
+        "D": "Öğrencilerin yetenek farklılıkları, özel gereksinimleri ve öğrenme profilleri",
+        "E": "Yalnızca önceki eğitim yılında mezun olan öğrencilerin yükseköğretim yerleştirme puanları"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de öğrencilerin yetenek farklılıkları, özel gereksinimleri ve öğrenme profilleri göz önünde bulundurularak ölçme ve değerlendirme yöntemlerinin çeşitlendirilmesi ve öğrencilerin çok yönlü değerlendirilmesi gerektiği açıkça ifade edilir. Önceki yılların standart soru bankalarına bağlı kalmak çok yönlü değerlendirme ilkesine aykırıdır.",
+      "ilgili_kavramlar": ["Yöntem Çeşitliliği", "Yetenek Farklılıkları", "Özel Gereksinimler", "Öğrenme Profilleri"]
+    },
+    {
+      "id": "m6-t8-s04",
+      "kazanim": "Eğitim teknolojileri ve çevrim içi platformların öğretim bireyselleştirmesindeki işlevini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre ölçme ve değerlendirmede dijitalleşme ile ilgili olarak;\nI. Öğrenci gelişiminin takibi ve öğrencilerin ihtiyacına göre öğretim tasarımının bireyselleştirilmesi mümkün olduğunca eğitim teknolojileri ve çevrim içi öğrenme platformları ile desteklenmelidir.\nII. Dijitalleşmeyle birlikte öğrenme yanında ölçme ve değerlendirme de bireyselleştirilmiş oyun ve senaryo tabanlı uygulamalarla zenginleştirilebilir.\nIII. Dijital ölçme araçları yalnızca bilgi teknolojileri dersinde kullanılmalı, diğer derslerde geleneksel yöntemlerin dışına çıkılmamalıdır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de öğrenci gelişiminin takibi ve öğretim tasarımının bireyselleştirilmesinin mümkün olduğunca eğitim teknolojileri ve çevrim içi öğrenme platformlarıyla desteklenmesi, ölçme ve değerlendirmenin de bireyselleştirilmiş oyun ve senaryo tabanlı uygulamalarla zenginleştirilebileceği belirtilir. III. öncül yanlıştır; çünkü dijital teknolojilerin ölçme-değerlendirmede kullanımı tek bir dersle sınırlı olmayan genel bir gereklilik olarak tanımlanmıştır.",
+      "ilgili_kavramlar": ["Çevrim İçi Öğrenme Platformları", "Eğitim Teknolojileri", "Bireyselleştirilmiş Oyun ve Senaryo"]
+    },
+    {
+      "id": "m6-t8-s05",
+      "kazanim": "Öğrenme İçin Evrensel Tasarım ilkelerinin ölçme çeşitliliğindeki yansımalarını ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "TYMM Ortak Metni'nde yer alan 'Öğrenme İçin Evrensel Tasarım İlkeleri - Bireyselleştirme Ögeleri' arasında ölçme ve değerlendirme çeşitliliğini destekleyen uygulamalardan biri **değildir**?",
+      "siklar": {
+        "A": "Öğrencilere proje, sunum veya sözlü sınav gibi farklı görev tamamlama seçenekleri sunmak",
+        "B": "Uzatılmış zaman ve alternatif ölçme-değerlendirme biçimleri gibi uygun yöntemler kullanmak",
+        "C": "Geri bildirim ve değerlendirmelerde sözlü, yazılı ve görsel gibi çoklu ortamlar kullanmak",
+        "D": "Yaratıcı projeler ve uygulamalı görevlerle değerlendirmelerde çeşitliliği sağlamak",
+        "E": "Tüm öğrenciler için ek süre tanımadan yalnızca tek biçimli yazılı yoklama uygulamak"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'deki Öğrenme İçin Evrensel Tasarım bireyselleştirme ögeleri; farklı görev tamamlama seçenekleri (proje, sunum, sözlü sınav), uygun değerlendirme yöntemleri (uzatılmış zaman, alternatif biçimler), çoklu ortamlarda geri bildirim (sözlü, yazılı, görsel) ve değerlendirmelerde çeşitlilik (yaratıcı projeler, uygulamalı görevler) ilkelerini içerir. Ek süre tanımadan tek biçimli yazılı yoklama bu ilkelerin tam zıddıdır.",
+      "ilgili_kavramlar": ["Öğrenme İçin Evrensel Tasarım", "Uzatılmış Zaman", "Alternatif Ölçme", "Çoklu Ortam"]
+    },
+    {
+      "id": "m6-t8-s06",
+      "kazanim": "Yöntem çeşitliliğinin öğretim programlarının adil ve etkili işlenmesine katkısını kavrama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre ölçme ve değerlendirme yöntemlerinin çeşitlendirilmesiyle ilgili olarak;\nI. Her öğrenci farklı kişisel yeteneklere, ilgi alanlarına ve öğrenme ihtiyaçlarına sahiptir.\nII. Yöntemlerin yetenek, ihtiyaç ve özel gereksinimlere göre çeşitlendirilmesi öğretim programlarının adil, etkili ve her öğrenciyi destekleyici işlenmesine katkı sağlar.\nIII. Geliştirici değerlendirmede çeşitli ölçme uygulamalarının farklı öğrencilerin ilgi ve ihtiyaçlarına uyumlu olması amaçlanır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de her öğrencinin farklı kişisel yetenek, ilgi alanı ve öğrenme ihtiyacına sahip olduğu; ölçme yöntemlerinin yetenek, ihtiyaç ve özel gereksinimlere göre çeşitlendirilmesinin adil, etkili ve her öğrenciyi destekleyici işleyişe katkı sağladığı ve geliştirici değerlendirmede uygulamaların farklı öğrencilerin ilgi ve ihtiyaçlarına uyumlu olmasının amaçlandığı belirtilir. Üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["Yöntem Çeşitliliği", "Adil ve Etkili Değerlendirme", "İlgi ve İhtiyaçlara Uyum"]
+    },
+    {
+      "id": "m6-t8-s07",
+      "kazanim": "Öğretmenin program örnekleri dışında kendi ölçme uygulamalarını tasarlama esnekliğini ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'de öğretim programları kapsamında sunulan ölçme ve değerlendirme uygulama örnekleriyle öğretmenlerin kendi belirleyecekleri uygulamalar arasındaki ilişki nasıl tanımlanmıştır?",
+      "siklar": {
+        "A": "Program örnekleri kesin emir niteliğindedir ve öğretmenlerin alternatif dijital veya sınıf içi araç kullanması yasaklanmıştır.",
+        "B": "Program örnekleri sunulmakla birlikte öğretmenlerin kendi belirleyecekleri uygulamaları kullanmaları da teşvik edilmektedir.",
+        "C": "Öğretmenler yalnızca programda yer almayan tamamen farklı araçları kullanmakla yükümlüdür, örnekleri kullanamazlar.",
+        "D": "Kendi ölçme uygulamasını tasarlama hakkı yalnızca özel gereksinimli öğrencilerin bulunduğu sınıflarla sınırlandırılmıştır.",
+        "E": "Öğretmenlerin kendi belirleyecekleri uygulamalar yalnızca okul müdürünün her ders için vereceği yazılı izinle uygulanabilir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de öğretim programları kapsamında ölçme ve değerlendirme uygulama örnekleri sunulmakla birlikte öğretmenlerin kendi belirleyecekleri uygulamaları kullanmalarının da teşvik edildiği; öğretim tasarımı ve ölçme yöntemlerinin gerektiğinde tekrar gözden geçirilerek esnek bir yaklaşım benimsenmesi gerektiği vurgulanır. Örnekleri katı bir zorunluluk görmek bu esnek yaklaşıma terstir.",
+      "ilgili_kavramlar": ["Öğretmen Esnekliği", "Ölçme Uygulama Örnekleri", "Esnek Yaklaşım"]
+    },
+    {
+      "id": "m6-t8-s08",
+      "kazanim": "Dijital simülasyon ve senaryo tabanlı performans ölçmesini sınıf ortamında değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Kimya öğretmeni Burak Bey, laboratuvarda uygulanması riskli olan tepkime hızı deneylerini ölçmek için etkileşimli bir dijital simülasyon ortamı kullanmış; öğrencilere farklı sıcaklık ve derişim değişkenlerini test ederek karar verecekleri senaryo tabanlı bir performans görevi vermiştir. Burak Bey'in bu uygulamasının TYMM Ortak Metni açısından değerlendirmesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Dijital ortamda yapıldığı için somut ve gözlemlenebilir öğrenme kanıtı üretmeye uygun değildir.",
+        "B": "Sadece geleneksel yazılı yoklamalar geçerli sayıldığından performans görevi yerine geçemez.",
+        "C": "Öğrencilerin kendilerini ifade etmelerini zorlaştırdığı için yalnızca lise son sınıflarda kullanılmalıdır.",
+        "D": "Simülasyon ve senaryo tabanlı dijital araçlarla performansa dayalı ölçmeyi zenginleştirir.",
+        "E": "Bilginin transferini engellediği için gerçek hayat problemleriyle ilişkilendirilemez."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de dijitalleşmeyle birlikte ölçme ve değerlendirmenin bireyselleştirilmiş oyun ve senaryo tabanlı uygulamalarla zenginleştirilebileceği, özellikle performansa dayalı ölçme-değerlendirme faaliyetlerinde simülasyon, senaryo oluşturma ve eğitsel oyun gibi dijital teknolojilerin kullanılabileceği açıkça belirtilir. Dijital araçlar öğrenme kanıtı üretmeyi engellemez, aksine destekler.",
+      "ilgili_kavramlar": ["Simülasyon", "Senaryo Tabanlı Uygulama", "Performansa Dayalı Ölçme", "Dijital Teknolojiler"]
+    },
+    {
+      "id": "m6-t8-s09",
+      "kazanim": "Özel gereksinimli ve farklı öğrenme profiline sahip öğrenciler için ölçme çeşitliliğini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda sosyal bilgiler öğretmeni Leyla Hanım'ın sınıfında yazılı ifadede güçlük yaşayan özel gereksinimli bir öğrenci ile görsel tasarımı çok güçlü bir başka öğrenci bulunmaktadır. Ünite sonu değerlendirmesinde Leyla Hanım, yazılı sınavın yanında uzatılmış zaman seçeneği, sözlü sunum, dijital hikâye ve uygulamalı poster gibi alternatif değerlendirme seçenekleri sunmuştur. Leyla Hanım'ın uygulaması hakkında en doğru yargı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Tüm öğrencilere aynı biçimde sınav yapmadığı için ölçme ve değerlendirmede adalet ilkesini zedelemiştir.",
+        "B": "Özel gereksinimli öğrenciye ek süre tanıyarak diğer öğrencilerin akademik haklarını ihlal etmiştir.",
+        "C": "Yöntemleri öğrenme profilleri ve özel gereksinimlere göre çeşitlendirerek adil değerlendirme yapmıştır.",
+        "D": "Yalnızca tek bir öğrenme kanıtı toplamak yerine çeşitlilik sunarak değerlendirme sürecinin nesnelliğini kaybetmiştir.",
+        "E": "Dijital hikâye ve sözlü sunum gibi araçlar resmi öğrenme kanıtı sayılmadığı için program dışına çıkmıştır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de ölçme-değerlendirme yöntemlerinin öğrencilerin yetenek, ihtiyaç, öğrenme profilleri ve özel gereksinimlerine göre çeşitlendirilmesinin adil ve destekleyici işleyişe katkı sağladığı; Öğrenme İçin Evrensel Tasarım kapsamında da uzatılmış zaman, farklı görev tamamlama seçenekleri ve alternatif ölçme biçimlerinin kullanılması gerektiği belirtilir. Tek tip sınavı dayatmak adalet değil, farklı gereksinimleri göz ardı etmektir.",
+      "ilgili_kavramlar": ["Özel Gereksinimler", "Öğrenme İçin Evrensel Tasarım", "Uzatılmış Zaman", "Adil Değerlendirme"]
+    },
+    {
+      "id": "m6-t8-s10",
+      "kazanim": "Okul yöneticisinin çevrim içi öğrenme platformları ve eğitsel oyun destekli ölçmeyi kurumsal düzeyde desteklemesini değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul müdürü, öğretmenlerin öğrenci gelişimini düzenli takip edebilmesi ve öğretim tasarımlarını bireyselleştirebilmesi amacıyla çevrim içi öğrenme platformlarının ve bireyselleştirilmiş eğitsel oyunların ölçme-değerlendirmede kullanılmasını desteklemektedir. Müdürün bu sürecin sağlıklı işlemesi için öğretmenlere yapacağı aşağıdaki uyarılardan hangisi TYMM Ortak Metni açısından **yanlıştır**?",
+      "siklar": {
+        "A": "Dijital araçlara geçildikten sonra sınıf içi gözlem ve yüz yüze geri bildirimin terk edilmesi",
+        "B": "Dijital araçların öğrencilerin kendilerini ifade etmelerini ve bilgiye hızlı ulaşmalarını destekleyecek biçimde seçilmesi",
+        "C": "Çevrim içi platformlardan elde edilen verilerin öğrenci ihtiyacına göre öğretim tasarımını bireyselleştirmede kullanılması",
+        "D": "Eğitsel oyun ve senaryo tabanlı uygulamaların geliştirilmek istenen bilgi ve becerilerin süreç bileşenleriyle uyumlu olması",
+        "E": "Elektronik platformlar aracılığıyla raporların, grafiklerin ve veri analizlerinin paydaşlarca kolay erişilebilir kılınması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin, dijital teknolojilerin ve çevrim içi platformların ölçme-değerlendirmeyi zenginleştiren ve destekleyen bir gereklilik olduğunu vurgularken aynı zamanda çok yönlü değerlendirme, sınıf içi tartışma, gözlem ve çoklu ortamlı geri bildirimi birlikte esas alır. Dijitalleşmeye geçerek yüz yüze gözlem ve sınıf içi etkileşimli kanıtları terk etmek çok boyutlu değerlendirme ilkesine aykırı olduğundan yanlıştır.",
+      "ilgili_kavramlar": ["Çevrim İçi Platformlar", "Eğitsel Oyun", "Çok Yönlü Değerlendirme", "Okul Yönetimi"]
+    }
+  ]
+}

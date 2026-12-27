@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-6",
+  "modul_adi": "Ölçme ve Değerlendirme",
+  "test_no": 6,
+  "test_adi": "Paydaşlara Raporlama İlkeleri ve Elektronik Platformlar",
+  "sorular": [
+    {
+      "id": "m6-t6-s01",
+      "kazanim": "Ölçme ve değerlendirme sonuçlarının paydaşlara raporlanmasındaki temel ilkeleri tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre öğrencilerin ölçme ve değerlendirme sonuçlarının farklı paydaşlara raporlanması sürecinin taşıması gereken temel nitelikler arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Adil, açık ve şeffaf bir değerlendirme süreci sunması",
+        "B": "Paydaşlar için anlaşılır ve bilgilendirici nitelik taşıması",
+        "C": "Değişimlere uyum sağlayabilmesi ve güncelliğini koruması",
+        "D": "Başarı kriterlerinin paydaşlardan gizlenmesi",
+        "E": "Karmaşık teknik terimlerden kaçınılarak sade bir dilde hazırlanması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de raporlama sürecinin adil, açık, şeffaf, anlaşılır ve bilgilendirici olması, güncelliğini koruması, karmaşık terimlerden kaçınılarak hazırlanması ve eğitim paydaşlarının ölçme kanıtlarının nasıl değerlendirildiğine ile başarı kriterlerine erişebilmesi gerektiği vurgulanır. Kriterlerin paydaşlardan gizlenmesi şeffaflık ilkesine aykırıdır.",
+      "ilgili_kavramlar": ["Raporlama İlkeleri", "Şeffaflık", "Açık Kriterler", "Anlaşılır Dil"]
+    },
+    {
+      "id": "m6-t6-s02",
+      "kazanim": "Raporların öğrencilerin hangi boyutlarını yansıtması gerektiğini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre her öğrencinin farklı ihtiyaçlara sahip olduğu dikkate alındığında, hazırlanan değerlendirme raporları aşağıdakilerden hangisini yansıtmalıdır?",
+      "siklar": {
+        "A": "Yalnızca öğrencinin eksik olduğu konuları ve disiplin uyarılarına ilişkin sayısal verileri",
+        "B": "Öğrencilerin güçlü ve zayıf yönlerini, gelişim gösterdikleri alanları ve potansiyellerini",
+        "C": "Sadece sınıfın en yüksek not alan öğrencileri ile en düşük not alan öğrencileri arasındaki farkı",
+        "D": "Öğretmenlerin yıl boyunca derste kullandıkları materyallerin maliyet ve tedarik bilgilerini",
+        "E": "Yalnızca dönem sonu yazılı sınavlarından elde edilen ağırlıklı sayısal puan ortalamalarını"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de her öğrencinin ihtiyaçlarının farklı olduğu, bu nedenle raporların öğrencilerin güçlü ve zayıf yönlerini, gelişim gösterdikleri alanları ve potansiyellerini yansıtması gerektiği açıkça ifade edilir. Yalnızca eksik yönlere veya salt sayısal ortalamalara odaklanmak bütüncül ve destekleyici raporlama anlayışına uymaz.",
+      "ilgili_kavramlar": ["Bireysel İhtiyaçlar", "Güçlü ve Zayıf Yönler", "Potansiyel", "Raporlama"]
+    },
+    {
+      "id": "m6-t6-s03",
+      "kazanim": "Raporların paylaşım birimini ve elektronik erişim araçlarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre ölçme ve değerlendirme faaliyetlerine ilişkin rapor ve değerlendirmelerin paylaşımında bilgiye erişimi kolaylaştıracak dijital araçlar arasında aşağıdakilerden hangisi doğrudan sayılmıştır?",
+      "siklar": {
+        "A": "İnteraktif grafikler, veri analizleri ve mobil uygulamalar",
+        "B": "Yalnızca ıslak imzalı basılı dosya arşivleri ve okul panolarına asılan genel listeler",
+        "C": "Sadece dönem sonunda veli imzasıyla teslim edilen tek sayfalık standart not çizelgeleri",
+        "D": "Kâğıt tabanlı kapalı zarf mektupları ve yıl sonu genel kurul tutanak özetleri",
+        "E": "Yalnızca okul müdürünün erişimine açık çevrimdışı yerel arşiv kayıt sistemleri"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de ölçme ve değerlendirme faaliyetlerinin elektronik platformlar aracılığıyla kolayca erişilebilir hâle getirilmesi gerektiği; interaktif grafikler, veri analizleri ve mobil uygulamaların bilgiye erişimi kolaylaştıracağı doğrudan belirtilmiştir. Yalnızca basılı ve tek sayfalık çizelgelerle yetinmek güncel ve etkileşimli raporlama yaklaşımını karşılamaz.",
+      "ilgili_kavramlar": ["Elektronik Platformlar", "İnteraktif Grafikler", "Veri Analizleri", "Mobil Uygulamalar"]
+    },
+    {
+      "id": "m6-t6-s04",
+      "kazanim": "Gelişim önerileri içeren raporların veli ve öğrencilere katkısını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre paydaşlara sunulan değerlendirme raporlarıyla ilgili olarak;\nI. Sadece sonuç odaklı değerlendirmeleri raporlamak yerine öğrencilerin nasıl gelişebilecekleri konusunda öneriler içeren raporlar hazırlanabilir.\nII. Gelişim önerileri içeren raporlar, veli ve öğrencilere somut hedefler belirlemeleri konusunda yardımcı olur.\nIII. Rapor ve değerlendirmeler, veli ve diğer paydaşların gelişimi izlemesi için ünite/tema/öğrenme alanı bazlı paylaşılabilir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de sadece sonuç odaklı raporlar yerine gelişim önerileri içeren raporların hazırlanabileceği, bu raporların veli ve öğrencilere somut hedefler belirlemede yardımcı olacağı ve raporların ünite/tema/öğrenme alanı bazlı paylaşılarak paydaşların gelişimi izlemesine fayda sağlayacağı açıkça belirtilir. Üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["Gelişim Önerileri", "Somut Hedef Belirleme", "Ünite-Tema Bazlı Raporlama"]
+    },
+    {
+      "id": "m6-t6-s05",
+      "kazanim": "Raporlama sürecinde şeffaflık ve doğru yorumlama ilkelerinin kapsamını belirleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'de raporlama sürecinin açık, şeffaf ve anlaşılır olması gerekliliği açıklanırken eğitim paydaşlarının aşağıdakilerden hangisine erişebilmesi özellikle vurgulanmıştır?",
+      "siklar": {
+        "A": "Okuldaki diğer tüm öğrencilerin bireysel gelişim dosyalarına ve kişisel sınav kâğıtlarına",
+        "B": "Öğretmenlerin hizmet puanı sıralamasına ve kişisel performans değerlendirme kayıtlarına",
+        "C": "Merkezi sınav sorularını hazırlayan komisyon üyelerinin mesleki özgeçmiş bilgilerine",
+        "D": "Kanıtların nasıl değerlendirildiğine ve başarı için gerekli kriterlere",
+        "E": "Sınıf içindeki diğer velilerin iletişim ve sosyoekonomik düzey anket yanıtlarına"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de raporlama sürecinin açık, şeffaf ve anlaşılır olmasının önemli olduğu; eğitim paydaşlarının toplanan ölçme kanıtlarının nasıl değerlendirildiğine ve öğrencilerin başarılı sayılması için gerekli olan kriterlere erişebilmesi gerektiği belirtilir. Diğer öğrencilerin kişisel dosyalarına erişim ise gizlilik ve etik ilkelere aykırıdır.",
+      "ilgili_kavramlar": ["Şeffaf Raporlama", "Başarı Kriterleri", "Ölçme Kanıtlarının Değerlendirilmesi"]
+    },
+    {
+      "id": "m6-t6-s06",
+      "kazanim": "Raporlamanın not verme dışındaki işlevini ve dil özelliğini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM Ortak Metni'ne göre değerlendirme raporlarının dili ve işlevine ilişkin;\nI. Raporlamalar, not verme amacı yanında öğrenciye geri bildirimlerle kendi durumları hakkında bilgi akışı sağlamalıdır.\nII. Raporlar karmaşık terimlerden kaçınılarak anlaşılır bir dilde hazırlanmalı ve paydaşların sonuçları doğru yorumlayabilmesine imkân sağlamalıdır.\nIII. Raporlama süreci yalnızca öğretim yılı sonunda bir kez düzenlenmeli, yıl içi güncellemelerden kaçınılmalıdır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin, raporlamaların not verme yanında öğrenciye kendi durumu hakkında geri bildirimle bilgi akışı sağlamasını, karmaşık terimlerden uzak anlaşılır bir dille hazırlanmasını ve doğru yorumlamaya imkân vermesini ister. III. öncül yanlıştır; çünkü raporlar ünite/tema/öğrenme alanı bazlı paylaşılabilir ve değişimlere uyum sağlayarak güncelliğini korumalıdır.",
+      "ilgili_kavramlar": ["Sade ve Anlaşılır Dil", "Bilgi Akışı", "Doğru Yorumlama", "Güncel Raporlama"]
+    },
+    {
+      "id": "m6-t6-s07",
+      "kazanim": "Raporlama sürecinin tasarlanma amacını ve paydaş desteğini kavrama",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'e göre ölçme ve değerlendirme sonuçlarının raporlanma süreci temel olarak hangi amaç doğrultusunda tasarlanmalıdır?",
+      "siklar": {
+        "A": "Öğrencilerin öğrenme süreçlerini anlamalarına, desteklemelerine ve geliştirmelerine yardımcı olmak",
+        "B": "Okullar arasında yarışmacı bir sıralama oluşturarak düşük puanlı okulları kamuoyuna ilan etmek",
+        "C": "Öğretmenlerin ders içi öğretim faaliyetlerini denetlemek ve idari yaptırımlar için gerekçe üretmek",
+        "D": "Velilerin eğitim sürecindeki rolünü yalnızca yıl sonu karnesini imzalama aşamasıyla sınırlandırmak",
+        "E": "Öğrencilerin zayıf yönlerini ön plana çıkararak farklı okul türlerine erken eleme yapılmasını hızlandırmak"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de raporlama sürecinin; öğrencilerin öğrenme süreçlerini anlamaları, desteklemeleri ve geliştirmelerine yardımcı olmak amacıyla tasarlanması gerektiği doğrudan belirtilir. Yarışmacı sıralama, erken eleme veya idari yaptırım amaçlı raporlama bu destekleyici yaklaşımla bağdaşmaz.",
+      "ilgili_kavramlar": ["Raporlama Amacı", "Öğrenmeyi Destekleme", "Paydaş Katılımı"]
+    },
+    {
+      "id": "m6-t6-s08",
+      "kazanim": "Karmaşık teknik dil içeren raporların paydaş iletişiminde yarattığı sorunu TYMM ilkeleriyle çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda zümreler tarafından velilere gönderilen ünite değerlendirme raporlarında 'psikometrik ayırt edicilik indeksi', 'bilişsel taksonomik sapma' gibi yoğun teknik kavramlara yer verilmiş, veliler ise çocuklarının hangi beceride zorlandığını ve evde nasıl destekleyeceklerini anlayamadıklarını belirtmiştir. Okul müdürünün bu sorunu çözmek için TYMM Ortak Metni doğrultusunda alması gereken en uygun önlem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Velilere yönelik zorunlu psikometri ve ölçme-değerlendirme kursu açarak rapor dilini aynen korumak",
+        "B": "Veli tepkilerini önlemek adına ünite bazlı raporlamayı tamamen iptal edip yalnızca dönem sonu karnesi vermek",
+        "C": "Raporların anlaşılır bir dille, başarı kriterlerini ve gelişim önerilerini içerecek biçimde hazırlanmasını sağlamak",
+        "D": "Raporlara yalnızca öğrencinin 100 üzerinden aldığı ham sınav puanını yazarak tüm nitel açıklamaları kaldırmak",
+        "E": "Raporların yalnızca okul yönetimi ve rehberlik servisi arasında paylaşılmasına karar verip veli erişimini tamamen kapatmak"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de raporların karmaşık terimlerden kaçınılarak anlaşılır bir dilde hazırlanması, paydaşların sonuçları doğru yorumlayabilmelerine imkân sağlaması, başarı kriterlerine erişim sunması ve nasıl gelişebileceklerine dair öneriler içermesi gerektiği vurgulanır. Ünite bazlı raporlamayı iptal etmek veya ham puanla yetinmek şeffaf ve geliştirici raporlama ilkelerine aykırıdır.",
+      "ilgili_kavramlar": ["Anlaşılır Dil", "Gelişim Önerileri", "Doğru Yorumlama", "Okul Yönetimi"]
+    },
+    {
+      "id": "m6-t6-s09",
+      "kazanim": "Ünite bazlı ve elektronik platform destekli raporlama sistemini okul ortamında değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise yönetimi, ölçme ve değerlendirme verilerini mobil uygulama ve çevrim içi platform üzerinden ünite bazlı olarak veli ve öğrencilerin erişimine sunmuştur. Sistemde öğrencinin güçlü yönleri, zorlandığı beceri süreçleri interaktif grafiklerle gösterilmekte ve değerlendirme ölçütleri açıkça paylaşılmaktadır. Bu uygulama hakkında aşağıdaki değerlendirmelerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Elektronik platformlar, interaktif grafikler ve mobil uygulamalarla bilgiye erişim kolaylaştırılmıştır.",
+        "B": "Ünite bazlı paylaşım sayesinde veli ve diğer paydaşların öğrenci gelişimini izlemesi desteklenmiştir.",
+        "C": "Değerlendirme ölçütlerinin paylaşılması raporlama sürecinin açık ve şeffaf olma ilkesine uygundur.",
+        "D": "Güçlü yönler ve zorlanılan beceri süreçlerinin sunulması bireyselleştirilmiş geri bildirimle örtüşmektedir.",
+        "E": "Sadece dönem sonu karne notuna odaklanılmadığı için TYMM raporlama ilkelerinden uzaklaşılmıştır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'e göre raporlamalar sadece sonuç odaklı not vermeye indirgenmemeli; ünite/tema bazlı paylaşım, elektronik platformlar, interaktif grafikler, mobil uygulamalar, şeffaf ölçütler ve bireyselleştirilmiş geri bildirimlerle öğrenci gelişimini desteklemelidir. Bu nedenle sadece karne notuna odaklanılmamasını TYMM'den uzaklaşma sayan yargı yanlıştır.",
+      "ilgili_kavramlar": ["Elektronik Platformlar", "İnteraktif Grafikler", "Ünite Bazlı Raporlama", "Şeffaflık"]
+    },
+    {
+      "id": "m6-t6-s10",
+      "kazanim": "Gelişim önerileri içeren raporun öğrenci ve veliye somut hedef belirlemedeki rolünü yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "İlkokul sınıf öğretmeni Elif Hanım, okuduğunu anlama temasının sonunda öğrencisi Arda için hazırladığı raporda Arda'nın metindeki ana fikri bulmada güçlü olduğunu, metinler arası karşılaştırma yaparken zorlandığını belirtmiş; günlük kısa metin eşleştirme etkinlikleri önermiştir. Arda ve velisi bu rapor sayesinde önümüzdeki ay için somut çalışma hedefleri belirlemiştir. Bu örnek, TYMM raporlama ilkelerinden hangisini doğrudan yansıtmaktadır?",
+      "siklar": {
+        "A": "Raporların yalnızca merkezi norm referanslı yüzdelik dilim bilgisi vermesi gerektiğini",
+        "B": "Gelişim önerileri içeren raporların veli ve öğrencilere somut hedefler belirlemede yardımcı olduğunu",
+        "C": "Öğrencilerin zayıf yönlerinin velilerden gizlenerek yalnızca olumlu ifadelerin paylaşılması gerektiğini",
+        "D": "Raporlama sürecinin yalnızca lise düzeyindeki akademik derslerle sınırlandırıldığını",
+        "E": "Öğrenme kanıtlarının veli ve öğrenciye erişime kapalı tutulmasının nesnelliği artırdığını"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de sadece sonuç odaklı değerlendirmeleri raporlamak yerine öğrencilerin nasıl gelişebilecekleri konusunda öneriler içeren raporların hazırlanabileceği ve bu tür raporların veli ve öğrencilere somut hedefler belirlemeleri konusunda yardımcı olacağı vurgulanır. Zayıf yönleri gizlemek değil, güçlü ve zayıf yönleri potansiyelle birlikte yapıcı biçimde yansıtmak esastır.",
+      "ilgili_kavramlar": ["Gelişim Önerileri", "Somut Hedefler", "Güçlü ve Zayıf Yönler", "Veli-Öğrenci Katılımı"]
+    }
+  ]
+}

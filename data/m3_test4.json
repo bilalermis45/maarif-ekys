@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-3",
+  "modul_adi": "Beceriler Çerçevesi (Kavramsal Beceriler, Eğilimler, SDB, Okuryazarlık)",
+  "test_no": 4,
+  "test_adi": "Fiziksel Beceriler ve Eğilimler I (Mizaç-Karakter-Kişilik-Şahsiyet, Benlik ve Sosyal Eğilimler)",
+  "sorular": [
+    {
+      "id": "m3-t4-s01",
+      "kazanim": "TYMM'de Fiziksel Becerilerin tanımını ve bütüncül niteliğini kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre Fiziksel Beceriler ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Yalnızca beden eğitimi dersine özgü olup diğer beceri setlerinden bağımsız yürütülür.",
+        "B": "Kol, bacak, gövde ve kas gruplarının doğru ve tutarlı hareketlerini bütüncül akışta kapsar.",
+        "C": "Zihinsel süreçleri dışarıda bırakarak sadece kas dayanıklılığı ve sportif performansları ölçer.",
+        "D": "Farklılaştırma süreçlerinde programın yapısına dâhil edilmeyen ek etkinliklerden oluşur.",
+        "E": "Yalnızca okul öncesi ve ilkokul düzeyinde uygulanıp üst kademelerde tamamen sonlandırılır."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de Fiziksel Beceriler, kol, bacak, gövde ve kas gruplarının doğru ve tutarlı hareketlerini ifade eder; sinir sistemi, kaslar ve beynin iletişim hâlinde birlikte çalışmasıyla zihinsel, sosyal, duygusal ve eğilim boyutlarını içeren bütüncül bir akışta gerçekleşir. Diğer beceri setlerinden bağımsız ele alındığı ya da farklılaştırma sürecine dâhil edilmediği ifadeleri kaynak metne aykırıdır.",
+      "ilgili_kavramlar": ["Fiziksel Beceriler", "Bütüncül Akış", "Farklılaştırma"]
+    },
+    {
+      "id": "m3-t4-s02",
+      "kazanim": "Mizaç, karakter, kişilik ve şahsiyet kavramları arasındaki ilişkisel ayrımı bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde bireyin eğilimleri, sosyal-duygusal öğrenme becerileri, erdem ve değerlerinin toplumsal yaşamdaki yansımaları ve tezahürlerinden oluşan yapı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Mizaç",
+        "B": "Karakter",
+        "C": "Şahsiyet",
+        "D": "Beceri kümesi",
+        "E": "Kişisel yatkınlık örüntüsü"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'in 1.4.1.3 Eğilimler bölümünde; mizaç doğuştan gelen nitelikler, karakter mizacın ve çevrenin etkilediği yapı, kişilik mizaç ile karakterin etkileşiminden oluşan gelişimsel çok boyutlu yapı, şahsiyet ise bireyin eğilimleri, sosyal-duygusal öğrenme becerileri, erdem ve değerlerinin toplumsal yaşamdaki yansımaları ve tezahürleri olarak tanımlanır. Karakter ise şahsiyetin değil, kişiliğin mizaçla etkileşen bileşenidir.",
+      "ilgili_kavramlar": ["Mizaç", "Karakter", "Kişilik", "Şahsiyet"]
+    },
+    {
+      "id": "m3-t4-s03",
+      "kazanim": "Benlik Eğilimleri (E1) ile Sosyal Eğilimler (E2) ve Entelektüel Eğilimler (E3) sınıflandırmasını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde tanımlanan altı Benlik Eğilimi (E1) arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Merak",
+        "B": "Bağımsızlık",
+        "C": "Seçicilik",
+        "D": "Girişkenlik",
+        "E": "Azim ve kararlılık"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de Benlik Eğilimleri (E1); merak (E1.1), bağımsızlık (E1.2), azim ve kararlılık (E1.3), kendine inanma/öz yeterlilik (E1.4), kendine güvenme/öz güven (E1.5) ve seçicilik (E1.6) olmak üzere altı eğilimden oluşur. Girişkenlik (E2.3) ise Benlik Eğilimleri arasında değil, beş Sosyal Eğilim (E2) kapsamında tanımlanmıştır.",
+      "ilgili_kavramlar": ["Benlik Eğilimleri (E1)", "Sosyal Eğilimler (E2)", "Girişkenlik (E2.3)"]
+    },
+    {
+      "id": "m3-t4-s04",
+      "kazanim": "Fiziksel becerilerin diğer alan becerileriyle ve program yapısıyla etkileşimini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde Fiziksel Becerilerin öğretim programlarındaki konumuna ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Matematiksel araç ve teknoloji ile çalışma, harita, deney yapma, konuşma ve yazma gibi beceriler eklem-kas hareketleriyle birlikte zihinsel süreçleri de gerektirir.\nII. Fiziksel beceriler diğer beceri setlerinden bağımsız bir şekilde yalnız spor dersleriyle sınırlandırılmıştır.\nIII. Program uygulayıcıları, öğrenme-öğretme yaşantılarının ve farklılaştırma sürecinin düzenlenmesinde fiziksel becerilerin program yapısına nüfuz etmesini sağlar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de harita, deney yapma, konuşma, yazma ve matematiksel araç-teknoloji ile çalışma becerilerinin hem eklem-kas hareketlerini hem zihinsel süreçleri gerektirdiği ve uygulayıcıların fiziksel becerilerin öğrenme-öğretme ile farklılaştırma süreçlerine nüfuz etmesini sağladığı belirtilir. II. öncül yanlıştır çünkü metin fiziksel becerilerin diğer beceri setlerinden bağımsız ele alınmadığını açıkça vurgular.",
+      "ilgili_kavramlar": ["Fiziksel Beceriler", "Alan Becerileri Etkileşimi", "Farklılaştırma"]
+    },
+    {
+      "id": "m3-t4-s05",
+      "kazanim": "E1.4 Kendine İnanma (Öz Yeterlilik) ile E1.5 Kendine Güvenme (Öz Güven) arasındaki ince ayrımı belirleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde 'belirlenen hedefleri gerçekleştirme sürecinde gerekli eylemleri planlama ve yürütme becerisine olan kişisel inanca ilişkin zihinsel örüntüler' şeklinde tanımlanan benlik eğilimi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kendine inanma (öz yeterlilik)",
+        "B": "Kendine güvenme (öz güven)",
+        "C": "Azim ve kararlılık eğilimi",
+        "D": "Bağımsızlık ve sorumluluk eğilimi",
+        "E": "Bilinçli tercih ve seçicilik eğilimi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de E1.4 Kendine İnanma (Öz Yeterlilik), belirlenen hedefleri gerçekleştirme sürecinde gerekli eylemleri planlama ve yürütme becerisine olan kişisel inanca ilişkin zihinsel örüntüler olarak tanımlanır. En güçlü çeldirici olan E1.5 Kendine Güvenme (Öz Güven) ise belirlenen bir hedefin, işin veya eylemin gerçekleştirilebileceğine ilişkin yeteneğe, kapasiteye ve yargılara olan inancı ifade eder.",
+      "ilgili_kavramlar": ["Kendine İnanma (E1.4)", "Kendine Güvenme (E1.5)", "Benlik Eğilimleri"]
+    },
+    {
+      "id": "m3-t4-s06",
+      "kazanim": "Sosyal Eğilimlerin (E2.1–E2.5) resmi tanımlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki Sosyal Eğilimler (E2) tanımlarına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Girişkenlik (E2.3), diğer kişilerin haklarına saygılı olmak koşuluyla belirli sınırlar içerisinde yapılmak istenileni ve istenilmeyeni belirleyebilme gücü ve enerjisini ifade eder.\nII. Güven (E2.4), arzulanan bir amaca ulaşmak için karşı tarafın niyet veya davranışlarının ahlaka uygun, adaletli, yapıcı ve fayda sağlaması açısından öngörülebilir olma inancıdır.\nIII. Oyunseverlik (E2.5), bilgi/konu/kavram veya davranışı öğrenme sürecinin keyifli ve eğlenceli hâle getirilebilmesine ilişkin zihinsel örüntülerdir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'in 23. sayfasında E2.3 Girişkenlik, E2.4 Güven ve E2.5 Oyunseverlik eğilimlerinin tanımları üç öncülde de kaynak metne birebir uygun biçimde verilmiştir. Özellikle güven eğiliminin 'öngörülebilir olma inancı' vurgusu ve oyunseverliğin öğrenme sürecini keyifli kılma boyutu dikkat edilmesi gereken ayırt edici ifadelerdir.",
+      "ilgili_kavramlar": ["Girişkenlik (E2.3)", "Güven (E2.4)", "Oyunseverlik (E2.5)", "Sosyal Eğilimler"]
+    },
+    {
+      "id": "m3-t4-s07",
+      "kazanim": "Benlik ve sosyal eğilimlerin resmi tanım eşleştirmelerindeki hataları tespit etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Aşağıdaki eğilim ve tanım eşleştirmelerinden hangisi Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre **yanlıştır**?",
+      "siklar": {
+        "A": "Merak (E1.1) – Yeni ve ilginç bir bilgi veya nesneyle karşılaşıldığında gözlemleme, araştırma, keşfetme ve anlama arzusu",
+        "B": "Azim ve Kararlılık (E1.3) – Bir işi yerine getirme gayreti ve kararları her türlü zorluğa karşı yılmaksızın uygulama çabası",
+        "C": "Empati (E2.1) – Çevresindeki kişilerin duygu ve düşüncelerini hissederek içselleştirip dönüt vermesine ilişkin örüntüler",
+        "D": "Sorumluluk (E2.2) – Başka kişi veya otoritenin baskısı olmadan yalnızca kendi özgün ürünlerini tasarlama yatkınlığı",
+        "E": "Bağımsızlık (E1.2) – Otorite baskısı olmadan düşünce, ifade ve eylemlerde özgür seçimler yapıp sorumluluğunu alabilme"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de E2.2 Sorumluluk, üstlenilen görev doğru ve zamanında yerine getirilirken verilen kararların ve yerine getirilen eylemlerin sonuçlarını üstlenerek gerektiğinde bu sonuçlarla ilgili hesap verilmesine ilişkin zihinsel örüntüler olarak tanımlanır. Otorite baskısı olmadan özgür seçim yapmak E1.2 Bağımsızlık eğiliminin, özgün ürün üretmek ise E3.3 Yaratıcılık eğiliminin kapsamındadır.",
+      "ilgili_kavramlar": ["Sorumluluk (E2.2)", "Bağımsızlık (E1.2)", "Empati (E2.1)", "Azim ve Kararlılık (E1.3)"]
+    },
+    {
+      "id": "m3-t4-s08",
+      "kazanim": "Sınıf içi senaryoda E1.6 Seçicilik eğiliminin göstergelerini ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise öğretmeni, araştırma ödevi sırasında öğrencilerin karşılaştıkları çok sayıdaki dijital içerik arasından anlamlı ve etkili olanı ayırt etmelerini; kendi amaç, değer, ilke ve ölçütlerine uygun olanı bilinçli biçimde tercih edip kararlarının arkasında gerekçeler bulundurarak öznel sorumluluk üstlenmelerini desteklemektedir. Öğretmenin bu uygulamayla doğrudan geliştirdiği benlik eğilimi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Bağımsızlık",
+        "B": "Seçicilik",
+        "C": "Merak eğilimi",
+        "D": "Kendine inanma",
+        "E": "Azim ve kararlılık"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de E1.6 Seçicilik; bireyin bir bilgi, durum ya da eylem karşısında anlamlı ve etkili olanı ayırt etmesi, kendi amaç, değer, ilke ve ölçütlerine uygun olanı bilinçli biçimde tercih etme veya etmeme yönünde zihinsel eleme yapması, kararlarının arkasında gerekçeler bulundurup öznel sorumluluk üstlenmesi şeklinde tanımlanır. Bağımsızlık ise otorite ve grup baskısı olmadan özgür seçimler yapabilmeye odaklanır.",
+      "ilgili_kavramlar": ["Seçicilik (E1.6)", "Bağımsızlık (E1.2)", "Benlik Eğilimleri"]
+    },
+    {
+      "id": "m3-t4-s09",
+      "kazanim": "Öğrenci davranış senaryolarında E1.2 Bağımsızlık ve E2.3 Girişkenlik eğilimlerini eşleştirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir rehber öğretmen, grup çalışmasında iki öğrencinin tutumunu şöyle gözlemlemiştir: Birinci öğrenci, akranlarının baskısına kapılmadan kendi düşüncesini özgürce seçmiş ve eyleminin sorumluluğunu almıştır. İkinci öğrenci ise diğer arkadaşlarının haklarına saygılı kalmak koşuluyla kendi sınırları içinde yapmak istediklerini ve istemediklerini net biçimde ortaya koymuştur. Bu iki öğrencinin sergilediği eğilimler sırasıyla aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Bağımsızlık – Girişkenlik",
+        "B": "Seçicilik – Sorumluluk eğilimi",
+        "C": "Kendine güvenme – Empati eğilimi",
+        "D": "Azim ve kararlılık – Güven eğilimi",
+        "E": "Kendine inanma – Oyunseverlik eğilimi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Birinci öğrencinin grup baskısı olmadan özgür seçimler yaparak sorumluluğunu alması E1.2 Bağımsızlık eğilimine; ikinci öğrencinin diğer kişilerin haklarına saygılı olmak koşuluyla belirli sınırlar içinde yapılmak istenileni ve istenilmeyeni belirleyebilme gücü göstermesi ise E2.3 Girişkenlik eğilimine karşılık gelir. Sorumluluk (E2.2) üstlenilen görevi zamanında yerine getirip sonuçlarıyla ilgili hesap verebilme vurgusuyla ayrılır.",
+      "ilgili_kavramlar": ["Bağımsızlık (E1.2)", "Girişkenlik (E2.3)", "Sorumluluk (E2.2)"]
+    },
+    {
+      "id": "m3-t4-s10",
+      "kazanim": "Okul yöneticisinin fiziksel becerileri tüm derslere bütüncül biçimde entegre etme rehberliğini belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda yapılan ders gözlemlerinde müdür yardımcısı, fen bilimleri ve sosyal bilgiler öğretmenlerinin deney araçlarını kullanma ve harita çizimi gibi görevlerde yalnızca kavramsal bilgiye odaklandığını, öğrencilerin fiziksel yeterlik ve hareket tutarlılığını ise yalnız beden eğitimi dersinin işi olarak gördüğünü tespit etmiştir. Ortak Metin'e göre yöneticinin zümrelere vermesi gereken en uygun geri bildirim aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Fiziksel beceriler diğer becerilerden bağımsız tanımlandığından yalnız spor kulüplerinde ele alınmalıdır.",
+        "B": "Deney yapma ve harita gibi görevlerde fiziksel yeterlik yalnızca notlandırma dışındaki serbest zamanlara bırakılmalıdır.",
+        "C": "Fiziksel becerilerin gelişimi sadece kas gücüne dayandığı için zihinsel süreçlerle eş güdümlü planlanmasına gerek yoktur.",
+        "D": "Harita ve deney gibi görevler eklem-kas ve zihinsel süreçleri birlikte gerektirdiğinden fiziksel beceriler programa katılmalıdır.",
+        "E": "Fiziksel beceriler yalnızca farklılaştırma gerektirmeyen standart etkinliklerde kullanılarak öğrenme yaşantılarından ayrılmalıdır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de harita becerisi, deney yapma becerisi, konuşma, yazma ve matematiksel araç-teknoloji ile çalışma gibi becerilerin eklem-kas gruplarının doğru ve tutarlı hareketleriyle birlikte zihinsel süreçleri de gerektirdiği vurgulanır; bu nedenle uygulayıcılar öğrenme-öğretme yaşantılarında ve farklılaştırma sürecinde fiziksel becerilerin programın yapısına nüfuz etmesini sağlar. Fiziksel becerileri yalnız beden eğitimi veya spor kulüplerine indirgemek modelin ilişkisel sistem anlayışıyla bağdaşmaz.",
+      "ilgili_kavramlar": ["Fiziksel Beceriler", "Programın Yapısına Nüfuz Etme", "Okul Yöneticisi Rehberliği"]
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4688",
+  "modul_adi": "4688 Sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+  "test_no": 35,
+  "test_adi": "4688 Sayılı Kanun — Derinlik Testi 1 (Kuruluş, Üyelik Yasakları, Temsilci ve Toplu Sözleşme)",
+  "sorular": [
+    {
+      "id": "mev-4688-t1-s01",
+      "kazanim": "4688 sayılı Kanun'da yer alan sendika ve konfederasyon kuruluş esasları ile temel sayıları bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre bir konfederasyonun kurulabilmesi için değişik hizmet kollarında kurulmuş en az kaç sendikanın bir araya gelmesi gerekir?",
+      "siklar": {
+        "A": "En az iki sendika bir araya gelmelidir",
+        "B": "En az üç sendika bir araya gelmelidir",
+        "C": "En az dört sendika bir araya gelmelidir",
+        "D": "En az beş sendika bir araya gelmelidir",
+        "E": "En az yedi sendika bir araya gelmelidir"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'un tanımlar maddesine göre konfederasyon, değişik hizmet kollarında bu Kanun'a tabi olarak kurulmuş en az beş sendikanın bir araya gelerek oluşturdukları tüzel kişiliği olan üst kuruluştur. En güçlü çeldirici olan B şıkkındaki üç sayısı, aynı hizmet kolu veya temsilcilik hesaplarıyla karıştırılan yaygın bir yanılgıdır.",
+      "ilgili_kavramlar": [
+        "Konfederasyon Kuruluşu",
+        "Hizmet Kolu",
+        "En Az 5 Sendika"
+      ]
+    },
+    {
+      "id": "mev-4688-t1-s02",
+      "kazanim": "4688 sayılı Kanun kapsamında işyeri sendika temsilcisi ile sendika işyeri temsilcisi ayrımını yapma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kanun'a göre bir işyerinde en çok üye kaydetmiş sendikaca o işyerinden seçilen kamu görevlisine ne ad verilir?",
+      "siklar": {
+        "A": "Sendika işyeri temsilcisi denir",
+        "B": "İşyeri sendika temsilcisi denir",
+        "C": "Hizmet kolu şube başkanı denir",
+        "D": "Kurum idari kurul üyesi denir",
+        "E": "Konfederasyon baş temsilcisi denir"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun uyarınca bir işyerinde en çok üye kaydetmiş sendikaca o işyerinden seçilen kamu görevlisine 'işyeri sendika temsilcisi' denir. En güçlü çeldirici olan A şıkkındaki 'sendika işyeri temsilcisi' kavramı ise en çok üye kaydetmiş sendika dışındaki her bir sendika tarafından o işyerinden seçilen kamu görevlisini ifade eder.",
+      "ilgili_kavramlar": [
+        "İşyeri Sendika Temsilcisi",
+        "Sendika İşyeri Temsilcisi",
+        "Yetkili Sendika"
+      ]
+    },
+    {
+      "id": "mev-4688-t1-s03",
+      "kazanim": "4688 sayılı Kanun'a göre sendika kurulamayacak esasları ve toplam hizmet kolu yapısını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kanun'a göre kamu görevlileri sendikaları aşağıdaki esasların hangisine göre kurulur?",
+      "siklar": {
+        "A": "Meslek ve unvan esasına göre kurulur",
+        "B": "İl ve bölge sınırı esasına göre kurulur",
+        "C": "Kurum ve işyeri esasına göre kurulur",
+        "D": "Sözleşme türü esasına göre kurulur",
+        "E": "Hizmet kolu esasına göre kurulur"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'a göre sendikalar hizmet kolu esasına göre, Türkiye çapında faaliyette bulunmak amacıyla bir hizmet kolundaki kamu işyerlerinde çalışan kamu görevlileri tarafından kurulur; aynı hizmet kolunda birden fazla sendika kurulabilir. A ve C şıklarında yer alan meslek veya işyeri esasına göre sendika kurulması ise Kanun'da açıkça yasaklanmıştır.",
+      "ilgili_kavramlar": [
+        "Hizmet Kolu Esası",
+        "11 Hizmet Kolu",
+        "Kuruluş Yasakları"
+      ]
+    },
+    {
+      "id": "mev-4688-t1-s04",
+      "kazanim": "4688 sayılı Kanun'da sendika üyesi olamayacak ve sendika kuramayacak kamu görevlilerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kanun'a göre aşağıdakilerden hangisi sendika üyesi olabilecek ve sendika kurabilecek kamu görevlilerindendir?",
+      "siklar": {
+        "A": "Diyanet İşleri Başkanlığı personeli",
+        "B": "Ceza infaz kurumu kamu görevlileri",
+        "C": "Emniyet hizmetleri sınıfı memurları",
+        "D": "Mülkî idare amirleri ve yardımcıları",
+        "E": "Fakülte dekanları ile rektör yardımcıları"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'a göre Cumhurbaşkanlığına bağlı kuruluşlarda çalışanlar sendika üyesi olamazken; Diyanet İşleri Başkanlığı, Savunma Sanayi Başkanlığı ve İletişim Başkanlığı bu yasağın dışında tutulmuştur. Ceza infaz kurumlarında çalışanlar, emniyet hizmetleri sınıfı, mülkî idare amirleri ile rektör ve dekanlar ise sendika üyesi olamayacaklar arasında açıkça sayılmıştır.",
+      "ilgili_kavramlar": [
+        "Üyelik Yasakları",
+        "Diyanet İşleri Başkanlığı",
+        "İstisnai Kurumlar"
+      ]
+    },
+    {
+      "id": "mev-4688-t1-s05",
+      "kazanim": "4688 sayılı Kanun'da kuruluş sonrası belgelerin gönderilmesi ve eksikliklerin giderilmesi sürecini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kanun'un kuruluş işlemleriyle ilgili;\nI. Valilik, tüzük ve belgelerin birer örneğini on beş iş günü içinde Çalışma ve Sosyal Güvenlik Bakanlığına gönderir.\nII. Belgelerin kanuna aykırı olduğu anlaşılırsa valilik eksikliklerin bir ay içinde tamamlanmasını ister.\nIII. Sendika veya konfederasyonlar, Bakanlığın yazılı onay belgesini aldıktan sonra tüzel kişilik kazanır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'a göre valilik kuruluş tüzüğü ve belgelerin birer örneğini 15 iş günü içinde ÇSGB'ye gönderir ve aykırılık tespitinde eksikliklerin 1 ay içinde tamamlanmasını ister. III. öncül yanlıştır çünkü sendika ve konfederasyonlar önceden izin almaksızın serbestçe kurulurlar ve gerekli belge ile tüzüklerin ilgili valiliğe verilmesiyle doğrudan tüzel kişilik kazanırlar.",
+      "ilgili_kavramlar": [
+        "Tüzel Kişilik Kazanma",
+        "15 İş Günü",
+        "ÇSGB Bildirimi"
+      ]
+    },
+    {
+      "id": "mev-4688-t1-s06",
+      "kazanim": "4688 sayılı Kanun'da yönetim, denetleme ve disiplin kurullarının üye sayılarına ilişkin hükümleri değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kanun'a göre sendika şubesi, sendika ve konfederasyon organlarının üye sayılarıyla ilgili;\nI. Sendika şubesi ve sendika yönetim kurulları en az üç, en çok yedi üyeden oluşur.\nII. Konfederasyon yönetim kurulları en az beş, en çok on üyeden oluşur.\nIII. Disiplin kurulu en az üç, en çok beş üyeden oluşur; şubelerde bir denetçi ile yetinilebilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun uyarınca sendika şubesi ve sendika yönetim kurulları 3-7 üyeden, konfederasyon yönetim kurulları 5-10 üyeden, disiplin ve denetleme kurulları ise 3-5 üyeden oluşur; ayrıca şubelerde bir denetçi ile yetinilebilir. Üç öncülün tamamı Kanun'da yer alan kesin sınırları doğru biçimde yansıtmaktadır.",
+      "ilgili_kavramlar": [
+        "Yönetim Kurulu",
+        "Disiplin Kurulu",
+        "Denetleme Kurulu"
+      ]
+    },
+    {
+      "id": "mev-4688-t1-s07",
+      "kazanim": "4688 sayılı Kanun'a göre uluslararası kuruluş üyeliği ve dış kaynaklı yardımlara ilişkin kuralları ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kanun'a göre sendika ve konfederasyonların uluslararası ilişkileri ve dış kaynaklı yardımlarıyla ilgili;\nI. Sendikalar, ancak bir konfederasyona üye olabilirler.\nII. Uluslararası kuruluşlara üyelik işlemleri gerçekleşme tarihinden itibaren on beş gün içinde ÇSGB'ye bildirilir.\nIII. Türkiye Cumhuriyeti Devletinin üyesi bulunduğu uluslararası kuruluşlardan dahi dış yardım kabul edilemez.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'a göre sendikalar yalnızca bir konfederasyona üye olabilir ve uluslararası kuruluş üyelik işlemlerini gerçekleşme tarihinden itibaren 15 gün içinde ÇSGB'ye bildirirler. III. öncül yanlıştır çünkü kendilerinin veya Türkiye Cumhuriyeti Devletinin üyesi bulunduğu uluslararası kuruluşlar bu yasağın dışındadır; bunlar dışındaki dış kaynaklardan ise Cumhurbaşkanının izni olmadan yardım ve bağış kabul edilemez.",
+      "ilgili_kavramlar": [
+        "Konfederasyon Üyeliği",
+        "Uluslararası Kuruluşlar",
+        "Dış Yardım Yasağı"
+      ]
+    },
+    {
+      "id": "mev-4688-t1-s08",
+      "kazanim": "4688 sayılı Kanun kapsamında toplu sözleşmenin geçerlilik süresi ve ikramiye dışındaki eşitlik ilkesini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kanun'un toplu sözleşmenin kapsamı ve etkisine ilişkin hükümleriyle ilgili;\nI. Toplu sözleşme hükümleri, sözleşmenin yapıldığı tarihi takip eden iki mali yıl için geçerlidir.\nII. Toplu sözleşme ikramiyesi hariç, sözleşme hükümlerinin uygulanmasında sendika üyesi olan ve olmayanlar arasında ayrım **yapılamaz**.\nIII. Toplu sözleşmenin imzalanan bölümlerine ilişkin olarak da Kamu Görevlileri Hakem Kuruluna başvurulabilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun uyarınca toplu sözleşme hükümleri izleyen iki mali yıl için geçerlidir ve toplu sözleşme ikramiyesi dışında sendika üyesi olanlarla olmayanlar arasında ayrım yapılamaz. III. öncül yanlıştır çünkü toplu sözleşmenin imzalanan bölümlerine ilişkin olarak Kamu Görevlileri Hakem Kuruluna başvurulamaz.",
+      "ilgili_kavramlar": [
+        "Toplu Sözleşme",
+        "Toplu Sözleşme İkramiyesi",
+        "Hakem Kurulu"
+      ]
+    },
+    {
+      "id": "mev-4688-t1-s09",
+      "kazanim": "4688 sayılı Kanun'a göre sendika ve konfederasyon gelirleri, giderleri ve denetim esaslarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kanun'un mali hükümleriyle ilgili;\nI. Sendika ve konfederasyonlar tüm nakdî gelirlerini bankalara yatırmak zorundadırlar.\nII. Vergi Usul Kanununa göre demirbaş sayılan eşya ve malzemeler gider olarak işlem göremez.\nIII. Gelirlerin en az yüzde yirmisi üyelerin mesleki bilgi ve tecrübelerini artırmak için kullanılır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'a göre tüm nakdî gelirlerin bankalara yatırılması zorunludur ve Vergi Usul Kanununa göre demirbaş sayılan eşya veya malzemeler demirbaş defterine kaydedilir, gider olarak işlem göremez. III. öncül yanlıştır çünkü üyelerin mesleki bilgi ve tecrübelerini artırmak için ayrılması zorunlu alt sınır gelirlerin yüzde yirmisi değil yüzde onudur.",
+      "ilgili_kavramlar": [
+        "Sendika Gelirleri",
+        "Demirbaş Kaydı",
+        "Yüzde On Eğitim Şartı"
+      ]
+    },
+    {
+      "id": "mev-4688-t1-s10",
+      "kazanim": "4688 sayılı Kanun'a göre Kamu Görevlileri Hakem Kurulunun yapısı, başvuru süresi ve karar alma usulünü analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kanun'da düzenlenen Kamu Görevlileri Hakem Kurulu süreciyle ilgili;\nI. Toplantı tutanağı imzalanmasından veya tespit tutanağından itibaren üç iş günü içinde Kurula başvurulabilir.\nII. Kurul, tarafların başvuru tarihinden itibaren beş gün içinde kararını verir.\nIII. Kurul kararları idari yargı denetimine açık olup tebliğden itibaren altmış gün içinde dava açılabilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'a göre uzlaşmazlık hâlinde 3 iş günü içinde Kamu Görevlileri Hakem Kuruluna başvurulabilir ve Kurul, başvuru tarihinden itibaren 5 gün içinde kararını verir; güncel uygulamada sekretarya hizmetleri de ÇSGB bünyesinde (eski adıyla Devlet Personel Başkanlığı) yürütülür. III. öncül yanlıştır çünkü Kurul kararları kesindir ve toplu sözleşme hükmündedir.",
+      "ilgili_kavramlar": [
+        "Hakem Kurulu",
+        "3 İş Günü Başvuru",
+        "5 Gün Karar Süresi"
+      ]
+    },
+    {
+      "id": "mev-4688-t1-s11",
+      "kazanim": "4688 sayılı Kanun'da işyeri sendika temsilcisi sayısı ve haftalık izin süresini okul senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Toplam 450 kamu görevlisinin çalıştığı büyük bir eğitim kampüsünde en çok üye kaydetmiş olan K Sendikası, işyeri sendika temsilcilerini belirlemek istemektedir. 4688 sayılı Kanun'a göre K Sendikası en çok kaç işyeri sendika temsilcisi seçebilir ve bu temsilciler haftada kaç saat izinli sayılırlar?",
+      "siklar": {
+        "A": "En çok bir temsilci; haftada iki saat izinli",
+        "B": "En çok iki temsilci; haftada iki saat izinli",
+        "C": "En çok üç temsilci; haftada dört saat izinli",
+        "D": "En çok dört temsilci; haftada bir gün izinlidir",
+        "E": "En çok iki temsilci; haftada dört saat izinli"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'a göre işyerindeki kamu görevlisi sayısı 201-600 arasında ise en çok iki işyeri sendika temsilcisi seçilebilir ve bu temsilciler görevlerini işyerinde haftada dört saat olmak üzere izinli sayılarak yerine getirirler. En güçlü çeldirici olan C şıkkındaki üç temsilci sınırı, 601-1000 kamu görevlisinin çalıştığı işyerleri için geçerlidir.",
+      "ilgili_kavramlar": [
+        "Temsilci Sayısı",
+        "201-600 Çalışan",
+        "Haftada 4 Saat İzin"
+      ]
+    },
+    {
+      "id": "mev-4688-t1-s12",
+      "kazanim": "4688 sayılı Kanun'da sendika yöneticisinin görevden ayrıldıktan sonra eski görevine dönüş usulünü senaryoda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda görevliyken sendika yönetim kurulu üyeliğine seçilip aylıksız izne ayrılan Elif Öğretmen, sendika organındaki görevinin sona erdiği tarihten itibaren on gün sonra eski okuluna dönmek için yazılı müracaatta bulunmuştur. 4688 sayılı Kanun'a göre Elif Öğretmenin başvuru hakkı ve kamu işvereninin yükümlülüğü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "On gün içinde başvuru geçersiz sayılır; altmış gün beklenmelidir",
+        "B": "İşveren Elif Öğretmeni on beş gün içinde eski görevine atar",
+        "C": "İşveren Elif Öğretmeni otuz gün içinde uygun göreve atamak zorundadır",
+        "D": "Elif Öğretmen sınavla yeniden ilk atama sürecine başvurmalıdır",
+        "E": "İşveren Elif Öğretmeni yalnızca bir sonraki eğitim yılında atayabilir"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun uyarınca aylıksız izinli sayılan sendika yöneticileri görevlerinin sona erme tarihinden itibaren 30 gün içinde kurumlarına yazılı başvururlarsa, kamu işvereni bu kimseleri 30 gün içinde eski görevlerine ya da uygun diğer bir göreve atamak zorundadır. En güçlü çeldirici olan B şıkkındaki 15 günlük süre, atama süresiyle değil üyelik ve çekilme bildiriminin işveren-sendika arasında iletilme süresiyle ilgilidir.",
+      "ilgili_kavramlar": [
+        "Aylıksız İzin",
+        "30 Gün Başvuru",
+        "Eski Göreve Dönüş"
+      ]
+    },
+    {
+      "id": "mev-4688-t1-s13",
+      "kazanim": "4688 sayılı Kanun'da üyelik başvurusunun kabulü, reddi ve işverene bildirim sürelerini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede görev yapan Mehmet Öğretmen, 1 Mart tarihinde üç nüsha olarak doldurduğu üyelik formu ile eğitim hizmet kolundaki Y Sendikasına başvurmuştur. Sendika yetkili organı 31 Mart tarihine kadar başvuruya ilişkin herhangi bir ret kararı vermemiştir. 4688 sayılı Kanun'a göre hukuki durum nedir?",
+      "siklar": {
+        "A": "Üyelik istemi kabul edilmiş sayılır; örnek on beş gün içinde işverene gider",
+        "B": "Otuz gün içinde onaylanmayan başvuru kendiliğinden reddedilmiş sayılmalıdır",
+        "C": "Mehmet Öğretmenin üyelik formunu yeniden doldurup ÇSGB'ye sunması gereklidir",
+        "D": "Üyelik istemi kabul edilir; ancak işverene bildirim için altmış gün bulunur",
+        "E": "Başvurunun geçerli olması için okul müdürünün yazılı muvafakati aranmalıdır"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'a göre üyelik başvurusu sendika tarafından en çok 30 gün içinde reddedilmediği takdirde üyelik istemi kabul edilmiş sayılır; sendika başvuru belgesinin bir örneğini üyelik ödentisine esas olmak üzere 15 gün içinde işverene gönderir. En güçlü çeldirici olan B şıkkı, zımni kabul kuralını zımni ret gibi sunarak yanılgı oluşturmaktadır.",
+      "ilgili_kavramlar": [
+        "Üyeliğin Kazanılması",
+        "30 Gün Zımni Kabul",
+        "15 Gün Bildirim"
+      ]
+    },
+    {
+      "id": "mev-4688-t1-s14",
+      "kazanim": "4688 sayılı Kanun'da farklı hizmet koluna atanma ile emekli olma hâllerinin organ üyeliğine etkisini senaryoda karşılaştırma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Aynı eğitim sendikasında şube yöneticisi ve aynı zamanda üst konfederasyon yönetim kurulu üyesi olan iki kişiden Ali Bey emekliye ayrılmış, Ayşe Hanım ise farklı bir hizmet kolundaki kuruma atanmıştır. 4688 sayılı Kanun'a göre Ali Bey ve Ayşe Hanımın sendika ve konfederasyon organlarındaki görevleri açısından aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Her ikisinin de şube ve konfederasyon görevleri derhâl sona erer",
+        "B": "Ali Beyin görevleri dönem sonuna dek sürer; Ayşe Hanımın konfederasyon görevi sürer",
+        "C": "Ali Beyin görevleri sona erer; Ayşe Hanımın tüm organ görevleri dönem sonuna dek sürer",
+        "D": "Her ikisinin de yalnızca şube görevleri sürer; konfederasyon görevleri sona erer",
+        "E": "Her ikisinin de sendika üyeliği ve organ görevleri yeni genel kurula kadar dondurulur"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'a göre emekliye ayrılanların sendika şubesi, sendika veya konfederasyon organlarındaki görevleri seçildikleri dönemin sonuna kadar devam eder. Farklı bir hizmet koluna giren kuruma atananların ise sendika üyelikleri, şube ve sendika organlarındaki görevleri sona erer; ancak varsa konfederasyon organlarındaki görevleri devam eder.",
+      "ilgili_kavramlar": [
+        "Emeklilikte Görev Devamı",
+        "Hizmet Kolu Değişikliği",
+        "Konfederasyon Organı"
+      ]
+    },
+    {
+      "id": "mev-4688-t1-s15",
+      "kazanim": "4688 sayılı Kanun'da üye sayılarının Resmî Gazete'de yayımına karşı itiraz süresi ve yetkili mahkemeyi senaryoda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Çalışma ve Sosyal Güvenlik Bakanlığı, 15 Mayıs tarihi itibarıyla tespit ettiği sendika ve konfederasyon üye sayılarını temmuz ayının ilk haftasında Resmî Gazete'de yayımlamıştır. Z Sendikası, kendi üye sayısının eksik gösterildiğini iddia ederek itiraz etmek istemektedir. 4688 sayılı Kanun'a göre Z Sendikası ne kadar süre içinde hangi mahkemeye başvurmalıdır?",
+      "siklar": {
+        "A": "On gün içinde sendika merkezinin bulunduğu il idare mahkemesine",
+        "B": "On beş gün içinde doğrudan Danıştay ilgili dairesine",
+        "C": "Yedi iş günü içinde Anayasa Mahkemesi genel kuruluna",
+        "D": "Beş iş günü içinde yetkili Ankara İş Mahkemesine",
+        "E": "Otuz gün içinde Ankara Cumhuriyet Başsavcılığına"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'a göre ÇSGB tarafından temmuz ayının ilk haftasında Resmî Gazete'de yayımlanan üye sayılarının yanlışlığı iddiasıyla, yayım tarihinden itibaren 5 iş günü içinde Ankara İş Mahkemesine itiraz edilebilir ve mahkeme itirazı 15 gün içinde karara bağlar. En güçlü çeldirici olan A şıkkındaki idare mahkemesi, idari işlemlerde genel görevli olsa da bu özel itirazda Ankara İş Mahkemesi yetkilidir.",
+      "ilgili_kavramlar": [
+        "15 Mayıs Sayımı",
+        "5 İş Günü İtiraz",
+        "Ankara İş Mahkemesi"
+      ]
+    }
+  ]
+}

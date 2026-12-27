@@ -1,0 +1,340 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-anayasa",
+  "modul_adi": "T.C. Anayasası",
+  "test_no": 29,
+  "test_adi": "Yargı — Seri 3 (Yüce Divan, Yüksek Seçim Kurulu, İdari Yargı ve Sayıştay Denetimi)",
+  "sorular": [
+    {
+      "id": "mev-yargi-t3-s01",
+      "kazanim": "Yüksek Seçim Kurulunun üye sayısını ve üyelerini seçen yüksek mahkemeleri bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre Yüksek Seçim Kurulu (YSK) toplam kaç üyeden oluşur ve bu üyeler hangi yüksek yargı organlarınca seçilir?",
+      "siklar": {
+        "A": "On üç üye — Anayasa Mahkemesi ve Sayıştay",
+        "B": "Dokuz üye — Yargıtay ve Uyuşmazlık Mahkemesi",
+        "C": "On bir üye — Yargıtay ve Danıştay Genel Kurulları",
+        "D": "On iki üye — Cumhurbaşkanı ve Türkiye Büyük Millet Meclisi",
+        "E": "On beş üye — Hâkimler ve Savcılar Kurulu ile Danıştay"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anayasa'nın 79. maddesine göre Yüksek Seçim Kurulu yedi asıl ve dört yedek olmak üzere toplam on bir üyeden oluşur; üyelerin altısı Yargıtay, beşi Danıştay Genel Kurullarınca kendi üyeleri arasından seçilir. En güçlü çeldirici olan on üç üye yapısı ise YSK'ya değil Hâkimler ve Savcılar Kuruluna aittir.",
+      "ilgili_kavramlar": [
+        "Yüksek Seçim Kurulu",
+        "On Bir Üye",
+        "Yargıtay",
+        "Danıştay"
+      ]
+    },
+    {
+      "id": "mev-yargi-t3-s02",
+      "kazanim": "Sayıştay Başkanı ve üyelerini seçen anayasal organı bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre Sayıştay Başkanı ve üyeleri aşağıdakilerden hangisi tarafından ve hangi oylama usulüyle seçilir?",
+      "siklar": {
+        "A": "Türkiye Büyük Millet Meclisi tarafından gizli oyla",
+        "B": "Cumhurbaşkanı tarafından doğrudan açık oyla seçilerek",
+        "C": "Anayasa Mahkemesi Genel Kurulunca işaret oyuyla",
+        "D": "Danıştay Genel Kurulu tarafından ad çekme yoluyla",
+        "E": "Hazine ve Maliye Bakanlığınca teklif üzerine"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 160. maddesi ve TBMM uygulama esaslarına göre Sayıştay, kamu hesaplarını TBMM adına denetlediği için Başkanı ve üyeleri TBMM Genel Kurulunca gizli oyla seçilir. En güçlü çeldirici olan Cumhurbaşkanı tarafından atanma ifadesi, yasama adına mali denetim yapan Sayıştayın bağımsızlığına aykırıdır.",
+      "ilgili_kavramlar": [
+        "Sayıştay",
+        "TBMM Seçimi",
+        "Gizli Oy",
+        "Mali Denetim"
+      ]
+    },
+    {
+      "id": "mev-yargi-t3-s03",
+      "kazanim": "Yüce Divan sıfatıyla yargılama yapan yüksek mahkemeyi bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'na göre Cumhurbaşkanını, Cumhurbaşkanı yardımcılarını, bakanları ve belirtilen yüksek görevlileri görevleriyle ilgili suçlardan dolayı Yüce Divan sıfatıyla yargılayan merci aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yargıtay Ceza Genel Kurulu",
+        "B": "Danıştay İdari Dava Daireleri",
+        "C": "Uyuşmazlık Mahkemesi Başkanı",
+        "D": "Yüksek Seçim Kurulu Genel Heyeti",
+        "E": "Anayasa Mahkemesi Genel Kurulu"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'nın 148. maddesine göre Anayasa Mahkemesi, görevleriyle ilgili suçlardan dolayı anayasada sayılan yüksek devlet görevlilerini Yüce Divan sıfatıyla yargılar. En güçlü çeldirici olan Yargıtay Ceza Genel Kurulu ise adli yargı alanındaki temyiz ve ceza denetimi organı olup Yüce Divan yetkisine sahip değildir.",
+      "ilgili_kavramlar": [
+        "Yüce Divan",
+        "Anayasa Mahkemesi",
+        "Görev Suçu",
+        "Anayasa m. 148"
+      ]
+    },
+    {
+      "id": "mev-yargi-t3-s04",
+      "kazanim": "İdari yargıda yürütmenin durdurulması kararının anayasal şartlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'nın 125. maddesine göre idari işlemin uygulanması hâlinde yürütmenin durdurulması kararı verilebilmesi için aşağıdaki şartlardan hangilerinin birlikte gerçekleşmesi gerekir?",
+      "siklar": {
+        "A": "İdarenin rıza göstermesi ve savcının olumlu görüş bildirmesi",
+        "B": "İşlemin bireysel olması ve üst amirin itiraz etmemesi",
+        "C": "Danıştaydan izin alınması ve harç bedelinin iki kat yatırılması",
+        "D": "Telafisi güç zarar doğması ve işlemin açıkça hukuka aykırı olması",
+        "E": "Kamu zararının oluşmaması ve davacının görev süresinin sona ermesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'nın 125. maddesine göre idari işlemin uygulanması hâlinde telafisi güç veya imkânsız zararların doğması ve idari işlemin açıkça hukuka aykırı olması şartlarının birlikte gerçekleşmesi durumunda gerekçe gösterilerek yürütmenin durdurulmasına karar verilebilir. En güçlü çeldirici olan bireysel işlem şartı ise yanlıştır çünkü düzenleyici işlemlere karşı da bu iki şart sağlandığında yürütmenin durdurulması verilebilir.",
+      "ilgili_kavramlar": [
+        "Yürütmenin Durdurulması",
+        "Açıkça Hukuka Aykırılık",
+        "Telafisi Güç Zarar",
+        "Anayasa m. 125"
+      ]
+    },
+    {
+      "id": "mev-yargi-t3-s05",
+      "kazanim": "Yüksek Seçim Kurulunun anayasal görev ve kesin karar niteliğini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 79. maddesinde düzenlenen Yüksek Seçim Kurulu (YSK) ile ilgili;\nI. Seçimlerin başlamasından bitimine kadar düzen içinde yönetimi ve dürüstlüğü ile ilgili bütün işlemleri yapma ve yaptırma yetkisine sahiptir.\nII. Milletvekili ve Cumhurbaşkanlığı seçim tutanaklarını kabul etme görevini yürütür.\nIII. YSK tarafından verilen nihai kararlara karşı altmış gün içinde Anayasa Mahkemesine iptal davası açılabilir.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 79. maddesine göre YSK, seçimlerin başlamasından bitimine kadar düzen içinde yönetimi ve dürüstlüğüyle ilgili bütün işlemleri yapar, şikâyet ve itirazları kesin karara bağlar ve TBMM ile Cumhurbaşkanlığı seçim tutanaklarını kabul eder. III. öncül yanlıştır çünkü Yüksek Seçim Kurulu kararları aleyhine başka bir mercie başvurulamaz.",
+      "ilgili_kavramlar": [
+        "Yüksek Seçim Kurulu",
+        "Seçim Tutanakları",
+        "Kesin Karar",
+        "Anayasa m. 79"
+      ]
+    },
+    {
+      "id": "mev-yargi-t3-s06",
+      "kazanim": "Sayıştayın anayasal görev alanını ve yüksek mahkemeler arasındaki statüsünü analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 160. maddesine göre Sayıştay ile ilgili;\nI. Merkezî yönetim bütçesi kapsamındaki kamu idareleri ile sosyal güvenlik kurumlarının bütün gelir ve giderleri ile mallarını TBMM adına denetler.\nII. Sorumluların hesap ve işlemlerini kesin hükme bağlar.\nIII. Anayasa'da yüksek mahkemeler arasında sayılan dört yüksek yargı organından biridir.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'nın 160. maddesine göre Sayıştay, merkezî yönetim bütçesi kapsamındaki kamu idareleri ile sosyal güvenlik kurumlarının gelir, gider ve mallarını TBMM adına denetler ve sorumluların hesap ve işlemlerini kesin hükme bağlar. III. öncül yanlıştır çünkü Anayasa'daki dört yüksek mahkeme Anayasa Mahkemesi, Yargıtay, Danıştay ve Uyuşmazlık Mahkemesidir; Sayıştay yüksek mahkeme sayılmaz.",
+      "ilgili_kavramlar": [
+        "Sayıştay",
+        "TBMM Adına Denetim",
+        "Kesin Hüküm",
+        "Yüksek Mahkemeler"
+      ]
+    },
+    {
+      "id": "mev-yargi-t3-s07",
+      "kazanim": "Yüce Divan yargılamasının kapsamı ve savcılık makamını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'na göre Yüce Divan yargılamasıyla ilgili;\nI. TBMM Başkanı, Genelkurmay Başkanı ile Kara, Deniz ve Hava Kuvvetleri Komutanları da görevleriyle ilgili suçlardan dolayı Yüce Divanda yargılanır.\nII. Yüce Divanda savcılık görevini Yargıtay Cumhuriyet Başsavcısı veya Cumhuriyet Başsavcıvekili yapar.\nIII. Yüce Divan kararları temyiz edilmek üzere Yargıtay Ceza Genel Kuruluna gönderilir.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 148. maddesine göre TBMM Başkanı, Genelkurmay Başkanı ve Kuvvet Komutanları görevleriyle ilgili suçlardan Yüce Divanda yargılanır ve Yüce Divanda savcılık görevini Cumhuriyet Başsavcısı veya vekili yürütür. III. öncül yanlıştır çünkü Yüce Divan kararlarına karşı yeniden inceleme başvurusu yapılabilir ve Genel Kurulun yeniden inceleme kararı kesindir; Yargıtaya temyize gidilmez.",
+      "ilgili_kavramlar": [
+        "Yüce Divan",
+        "Cumhuriyet Başsavcısı",
+        "Yeniden İnceleme",
+        "Görev Suçu"
+      ]
+    },
+    {
+      "id": "mev-yargi-t3-s08",
+      "kazanim": "İdari yargı denetiminin hukuka uygunluk sınırını ve idarenin sorumluluğunu analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 125. maddesinde düzenlenen idarenin yargısal denetimiyle ilgili;\nI. Yargı yetkisi, idari eylem ve işlemlerin hukuka uygunluğunun denetimi ile sınırlıdır.\nII. İdare, kendi eylem ve işlemlerinden doğan zararı ödemekle yükümlüdür.\nIII. Yargı organları hiçbir hâlde yerindelik denetimi yapamaz ve idari eylem ve işlem niteliğinde karar veremez.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anayasa'nın 125. maddesine göre yargı yetkisi idari eylem ve işlemlerin hukuka uygunluk denetimi ile sınırlıdır; yerindelik denetimi yapılamaz, yürütmenin yerine geçilerek idari işlem niteliğinde karar verilemez ve idare kendi eylem/işlemlerinden doğan zararı ödemekle yükümlüdür. Dolayısıyla verilen üç öncülün tamamı doğrudur.",
+      "ilgili_kavramlar": [
+        "Hukuka Uygunluk Denetimi",
+        "Yerindelik Denetimi Yasağı",
+        "İdarenin Mali Sorumluluğu",
+        "Anayasa m. 125"
+      ]
+    },
+    {
+      "id": "mev-yargi-t3-s09",
+      "kazanim": "Anayasal seçim ilkelerini ve seçim kanunu değişikliklerinin uygulanma süresini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'na göre seçimler ve halkoylaması ile ilgili;\nI. Seçimler ve halkoylaması; serbest, eşit, gizli, tek dereceli, genel oy, açık sayım ve döküm esaslarına göre yapılır.\nII. Seçimler yargı yönetim ve denetimi altında gerçekleştirilir.\nIII. Seçim kanunlarında yapılan değişiklikler, yürürlüğe girdiği tarihten itibaren altı ay içinde yapılacak seçimlerde doğrudan uygulanır.\nifadelerinden hangileri **yanlıştır**?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'nın 67. maddesine göre seçimler serbest, eşit, gizli, tek dereceli, genel oy, açık sayım ve döküm esaslarına göre yargı yönetim ve denetimi altında yapılır; dolayısıyla I ve II. öncüller doğrudur. III. öncül ise yanlıştır çünkü seçim kanunlarında yapılan değişiklikler, yürürlüğe girdiği tarihten itibaren bir yıl içinde yapılacak seçimlerde uygulanmaz.",
+      "ilgili_kavramlar": [
+        "Seçim İlkeleri",
+        "Bir Yıl Kuralı",
+        "Yargı Denetimi",
+        "Anayasa m. 67"
+      ]
+    },
+    {
+      "id": "mev-yargi-t3-s10",
+      "kazanim": "Sayıştay ve Danıştay kararları arasındaki uyuşmazlığın çözüm kuralını bilme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 160. maddesine göre;\nI. Mahallî idarelerin hesap ve işlemlerinin denetimi ve kesin hükme bağlanması Sayıştay tarafından yapılır.\nII. Vergi, benzeri malî yükümlülükler ve ödevler hakkındaki Danıştay ile Sayıştay kararları arasındaki uyuşmazlıklarda Danıştay kararları esas alınır.\nIII. Sayıştayın kesin hükümleri aleyhine her hâlükârda doğrudan Anayasa Mahkemesine iptal davası açılır.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 160. maddesine göre mahallî idarelerin hesap ve işlemlerinin denetimi ve kesin hükme bağlanması Sayıştay tarafından yapılır; vergi ve benzeri malî yükümlülüklere ilişkin Danıştay ile Sayıştay kararları çelişirse Danıştay kararları esas alınır. III. öncül yanlıştır çünkü Sayıştay kararları yargı organı olarak AYM'nin iptal davası denetimine tabi değildir.",
+      "ilgili_kavramlar": [
+        "Sayıştay",
+        "Danıştay",
+        "Malî Yükümlülük Uyuşmazlığı",
+        "Mahallî İdare Denetimi"
+      ]
+    },
+    {
+      "id": "mev-yargi-t3-s11",
+      "kazanim": "Yüksek Seçim Kurulu kararlarının kesinliğini uygulamalı olayda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir seçim çevresinde yapılan oylama sonrasında bazı sandıklarda usulsüzlük yapıldığı gerekçesiyle ilçe ve il seçim kurullarına itiraz edilmiş, dosya son olarak Yüksek Seçim Kuruluna (YSK) ulaşmıştır. YSK itirazı inceleyerek oy çokluğuyla reddetmiştir. İtiraz eden siyasi parti bu kararın iptali için Anayasa Mahkemesine başvurmak istemektedir. Anayasa'ya göre bu başvurunun sonucu ne olur?",
+      "siklar": {
+        "A": "Anayasa Mahkemesi beş gün içinde esasa girerek sandıkları yeniden saydırır",
+        "B": "Dosya görevli olmadığı gerekçesiyle Danıştay Vergi Dava Dairesine gönderilir",
+        "C": "Yargıtay Cumhuriyet Başsavcısı kararın yürütmesini geçici olarak durdurur",
+        "D": "YSK kararları kesin olduğundan başka hiçbir yargı merciine başvurulamaz",
+        "E": "TBMM Başkanlığı itirazı Genel Kurula getirerek oylamayla sonuçlandırır"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Anayasa'nın 79. maddesine göre seçim süresince ve seçimden sonra seçim konularıyla ilgili bütün yolsuzluk, şikâyet ve itirazları kesin karara bağlama görevi Yüksek Seçim Kuruluna aittir ve Kurul kararları aleyhine başka bir mercie başvurulamaz. En güçlü çeldirici olan Anayasa Mahkemesinin esasa girmesi seçeneği, YSK'ya tanınan anayasal kesinlik kuralına aykırıdır.",
+      "ilgili_kavramlar": [
+        "YSK Kesin Kararı",
+        "Seçim İtirazı",
+        "Anayasa m. 79",
+        "Başvuru Yasağı"
+      ]
+    },
+    {
+      "id": "mev-yargi-t3-s12",
+      "kazanim": "İdari yargıda yürütmenin durdurulması şartlarını somut öğretmen olayında uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğünün hizmet gereği şartı taşımayan bir öğretmeni başka bir ile re'sen ataması üzerine öğretmen, idare mahkemesinde iptal davası açarak yürütmenin durdurulmasını talep etmiştir. Mahkeme hem atama işleminin mevzuata açıkça aykırı olduğunu hem de uygulanması hâlinde öğretmenin telafisi güç ailevi ve maddi zarara uğrayacağını tespit etmiştir. Anayasa'ya göre mahkeme nasıl karar verir?",
+      "siklar": {
+        "A": "İki anayasal şart birlikte oluştuğundan gerekçe göstererek yürütmeyi durdurabilir",
+        "B": "Yürütmenin durdurulması yetkisi yalnızca Danıştaya ait olduğundan talebi reddeder",
+        "C": "İdare mahkemesi valilikten izin almadan yürütmenin durdurulması kararı veremez",
+        "D": "Mahkeme işlemi iptal etmek yerine öğretmeni kendi belirlediği okula atar",
+        "E": "Yalnızca ekonomik zararlarda karar verilebileceği için talebi usulden reddeder"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 125. maddesine göre idari işlemin uygulanması hâlinde telafisi güç veya imkânsız zararların doğması ve idari işlemin açıkça hukuka aykırı olması şartlarının birlikte gerçekleşmesi durumunda, gerekçe gösterilerek yürütmenin durdurulmasına karar verilebilir. En güçlü çeldirici olan mahkemenin öğretmeni başka okula ataması ise yerindelik denetimi ve yürütme yerine işlem tesisi yasağına aykırıdır.",
+      "ilgili_kavramlar": [
+        "Yürütmenin Durdurulması",
+        "İdare Mahkemesi",
+        "Açıkça Hukuka Aykırılık",
+        "Telafisi Güç Zarar"
+      ]
+    },
+    {
+      "id": "mev-yargi-t3-s13",
+      "kazanim": "Sayıştay ve Danıştay arasındaki uyuşmazlığı uygulamalı belediye olayında çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir belediyenin tahsil ettiği çevre temizlik vergisi ve benzeri malî yükümlülüklere ilişkin olarak Sayıştayın verdiği kesin hüküm ile Danıştayın aynı konudaki nihai kararı arasında çelişki ortaya çıkmıştır. Belediye yönetimi hangi yargısal karar doğrultusunda işlem yapması gerektiğini değerlendirmektedir. Anayasa'nın 160. maddesine göre bu uyuşmazlıkta hangi karar esas alınır?",
+      "siklar": {
+        "A": "Hazine ve Maliye Bakanlığının yayımladığı genelge hükmü esas alınır",
+        "B": "Danıştay tarafından verilen yargı kararı esas alınarak işlem yapılır",
+        "C": "Sayıştayın mali denetim yetkisi nedeniyle Sayıştay kararı esas alınır",
+        "D": "Uyuşmazlık Mahkemesi yeni karar alana kadar vergi tahsilatı durdurulur",
+        "E": "TBMM Bütçe Komisyonunun vereceği yorum kararı esas alınarak uygulanır"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 160. maddesine göre vergi, benzeri malî yükümlülükler ve ödevler hakkında Danıştay ile Sayıştay kararları arasındaki uyuşmazlıklarda Danıştay kararları esas alınır. En güçlü çeldirici olan Sayıştay kararının esas alınması görüşü, vergi ve malî yükümlülüklerde idari yargının üstünlüğünü düzenleyen anayasal kurala terstir.",
+      "ilgili_kavramlar": [
+        "Danıştay Kararı",
+        "Sayıştay Kararı",
+        "Vergi Uyuşmazlığı",
+        "Anayasa m. 160"
+      ]
+    },
+    {
+      "id": "mev-yargi-t3-s14",
+      "kazanim": "TBMM tarafından Yüce Divana sevk edilen bakanın yargılama ve savcılık sürecini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Görevde bulunduğu dönemde ihale mevzuatına aykırı eylemlerde bulunduğu iddia edilen bir bakan hakkında Meclis soruşturması tamamlanmış ve TBMM üye tam sayısının üçte ikisi olan 400 milletvekilinin gizli oyuyla Yüce Divana sevk kararı alınmıştır. Anayasa'nın 148. maddesine göre bu yargılamayı yapacak mahkeme ve savcılık görevini üstlenecek makam aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yargıtay Ceza Genel Kurulu — Adalet Bakan Yardımcısı makamı",
+        "B": "Anayasa Mahkemesi Bölümleri — Cumhuriyet Başsavcı Vekili",
+        "C": "Ankara Ağır Ceza Mahkemesi — İl Cumhuriyet Başsavcısı",
+        "D": "Danıştay Genel Kurulu — Danıştay Başsavcılığı makamı",
+        "E": "Anayasa Mahkemesi Genel Kurulu — Cumhuriyet Başsavcısı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Anayasa'nın 148. maddesine göre Yüce Divan sıfatıyla yargılamayı Anayasa Mahkemesi Genel Kurulu yapar ve Yüce Divanda savcılık görevini Yargıtay Cumhuriyet Başsavcısı veya Cumhuriyet Başsavcıvekili yürütür. En güçlü çeldirici olan Anayasa Mahkemesi Bölümleri seçeneği yanlıştır çünkü Bölümler yalnızca bireysel başvurulara bakar, Yüce Divan yargılaması Genel Kurulda yapılır.",
+      "ilgili_kavramlar": [
+        "Yüce Divan",
+        "Genel Kurul",
+        "Yargıtay Cumhuriyet Başsavcısı",
+        "Bakanın Sorumluluğu"
+      ]
+    },
+    {
+      "id": "mev-yargi-t3-s15",
+      "kazanim": "İdari yargıda yerindelik denetimi ve idare yerine işlem tesis etme yasağını uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdür yardımcısı, il millî eğitim müdürlüğünün yaptığı müdür ataması işleminin objektif ölçütlere aykırı olduğu gerekçesiyle iptal davası açmıştır. İdare mahkemesi, atama işlemini iptal etmekle yetinmeyip karar metninde davacının doğrudan ilgili okula müdür olarak atanmasına da hükmetmiştir. Anayasa'nın 125. maddesine göre mahkemenin bu ek hükmü nasıl değerlendirilir?",
+      "siklar": {
+        "A": "Hızlı adalet ilkesi gereğince idare mahkemesinin doğru bir tasarrufudur",
+        "B": "İdare mahkemesi takdir yetkisini yalnızca eğitim kurumlarında kullanabilir",
+        "C": "Yargı idari işlem tesis edemeyeceği için anayasal yetki sınırını aşar",
+        "D": "Atama işlemi bireysel nitelikte olduğundan ek hüküm doğrudan kesinleşir",
+        "E": "Okul müdürlüğü atamaları yargı denetimi dışında olduğundan dava reddedilir"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Anayasa'nın 125. maddesine göre yargı yetkisi idari eylem ve işlemlerin hukuka uygunluk denetimi ile sınırlıdır; mahkeme yürütme görevinin kanunlarda gösterilen şekil ve esaslara uygun olarak yerine getirilmesini kısıtlayacak veya idari eylem ve işlem niteliğinde olacak şekilde yargı kararı veremez. En güçlü çeldirici olan hızlı adalet gerekçesi, kuvvetler ayrılığına dayanan bu anayasal yasağı ortadan kaldıramaz.",
+      "ilgili_kavramlar": [
+        "Yerindelik Denetimi Yasağı",
+        "İdari İşlem Tesisi",
+        "Kuvvetler Ayrılığı",
+        "Anayasa m. 125"
+      ]
+    }
+  ]
+}

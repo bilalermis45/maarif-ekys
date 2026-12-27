@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-2",
+  "modul_adi": "Erdem-Değer-Eylem Çerçevesi",
+  "test_no": 4,
+  "test_adi": "İnsan (Huzurlu İnsan) Değer Alanı II — Mütevazılık, Sağlıklı Yaşam ve Çalışkanlık",
+  "sorular": [
+    {
+      "id": "m2-t4-s01",
+      "kazanim": "İnsan (Huzurlu İnsan) değer alanındaki altı değeri eksiksiz tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Erdem-Değer-Eylem Çerçevesi'nde 'İnsan (Huzurlu İnsan)' değer alanı içinde yer alan değerlerden biri aşağıdakilerden hangisi **değildir**?",
+      "siklar": {
+        "A": "Mütevazılık",
+        "B": "Sağlıklı Yaşam",
+        "C": "Çalışkanlık",
+        "D": "Dürüstlük",
+        "E": "Mahremiyet"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de kişisel hayat açısından önemli olan tasarruf, sabır, mahremiyet, mütevazılık, sağlıklı yaşam ve çalışkanlık olmak üzere altı değer 'İnsan (Huzurlu İnsan)' alanında konumlandırılmıştır. Dürüstlük ise toplumsal ilişkilerdeki işlevi nedeniyle 'Aile ve Sosyal Çevre (Huzurlu Aile ve Toplum)' değer alanında yer alır.",
+      "ilgili_kavramlar": ["İnsan Değer Alanı", "Mütevazılık", "Sağlıklı Yaşam", "Çalışkanlık", "Dürüstlük"]
+    },
+    {
+      "id": "m2-t4-s02",
+      "kazanim": "Çalışkanlık değerinin Ek-12'deki dört alt boyutunu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ek-12 Erdem-Değer-Eylem Tabloları'nda 'D3. Çalışkanlık' değeri aşağıdaki hangi dört alt değer başlığı altında yapılandırılmıştır?",
+      "siklar": {
+        "A": "Azimli olmak — Planlı olmak — Araştırmacı ve sorgulayıcı olmak — Çalışmalarda aktif rol almak",
+        "B": "Kendini tanımak — Planlı olmak — İstikrarlı olmak — Sosyal ve sportif etkinliklere katılmak",
+        "C": "Disiplinli olmak — Görev bilincine sahip olmak — İçsel motivasyon geliştirmek — Zamanı yönetmek",
+        "D": "Bilinçli tüketici olmak — İsraftan kaçınmak — Planlı olmak — Sahip olduklarının değerini bilmek",
+        "E": "Cesaretli ve girişimci olmak — Kararlı olmak — Araştırmacı ve sorgulayıcı olmak — Liyakate önem vermek"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ek-12'de D3. Çalışkanlık değerinin dört alt boyutu; azimli olmak (D3.1), planlı olmak (D3.2), araştırmacı ve sorgulayıcı olmak (D3.3) ve çalışmalarda aktif rol almak (D3.4) biçiminde sıralanır. Cesaretli ve girişimci olmak D11. Özgürlük, istikrarlı olmak D12. Sabır, görev bilincine sahip olmak ise D16. Sorumluluk değerinin alt başlığıdır.",
+      "ilgili_kavramlar": ["D3 Çalışkanlık", "Azimli Olmak", "Planlı Olmak", "Araştırmacı ve Sorgulayıcı Olmak"]
+    },
+    {
+      "id": "m2-t4-s03",
+      "kazanim": "Sağlıklı Yaşam değerinin Ek-12'deki alt değer başlıklarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ek-12'ye göre 'D13. Sağlıklı Yaşam' değerinin alt boyutları arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Yeterli, dengeli ve sağlıklı beslenmek",
+        "B": "Sosyal ve sportif etkinliklere katılmak",
+        "C": "Bağımlılıktan kaçınmak ve bağımlılıkla mücadele etmek",
+        "D": "İnsan sağlığını önemsemek",
+        "E": "Kişisel temizlik ve bakımına önem vermek"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ek-12'de D13. Sağlıklı Yaşam değeri; yeterli-dengeli-sağlıklı beslenmek (D13.1), sosyal ve sportif etkinliklere katılmak (D13.2), bağımlılıktan kaçınmak ve bağımlılıkla mücadele etmek (D13.3) ve insan sağlığını önemsemek (D13.4) olmak üzere dört alt boyuttan oluşur. 'Kişisel temizlik ve bakımına önem vermek' (D18.1) ise Fiziksel Çevre alanındaki D18. Temizlik değerinin alt boyutudur.",
+      "ilgili_kavramlar": ["D13 Sağlıklı Yaşam", "Bağımlılıkla Mücadele", "D18 Temizlik"]
+    },
+    {
+      "id": "m2-t4-s04",
+      "kazanim": "Mütevazılık değerinin öz saygı, öz güven-kibir ayrımı ve özgecilik göstergelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ek-12'deki 'D10. Mütevazılık' değerinin eylem göstergelerine göre aşağıdaki yargılardan hangileri doğrudur?\n\nI. Mütevazı insanların öz saygıya sahip olduğunu bilir ve kibir ile öz güven ayrımını yapar.\nII. Zayıf ve güçlü yönlerinin farkında olur; gerektiğinde başkalarından yardım talep eder.\nIII. Çevresindeki insanlara karşı duyarlı ve özgeci (diğerkâm) davranışlar gösterir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ek-12'ye göre D10. Mütevazılık değeri; mütevazı insanların öz saygıya sahip olduğunu bilme (D10.1.2), zayıf-güçlü yönlerinin farkında olup yardım talep etme (D10.1.1, D10.1.6), kibir ile öz güven ayrımını yapma (D10.2.3) ve özgeci/diğerkâm davranışlar gösterme (D10.3.6) göstergelerinin tümünü içerir. Bu nedenle mütevazılık öz saygıdan yoksunluk değil, kendini nesnel bilme ve kibirden uzak durma erdemidir.",
+      "ilgili_kavramlar": ["D10 Mütevazılık", "Kibir ile Öz Güven Ayrımı", "Özgecilik", "Öz Saygı"]
+    },
+    {
+      "id": "m2-t4-s05",
+      "kazanim": "Çalışkanlık değerindeki hırs-azim ayrımı ve akademik dürüstlük göstergelerini çözümleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ek-12'deki 'D3. Çalışkanlık' değerinin eylem göstergeleri dikkate alındığında aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Hırs ve azim arasındaki farkı ayırt etmek 'Azimli olmak' alt boyutunun ilk eylem göstergesidir.",
+        "B": "Ödev ve sorumluluklarını akademik dürüstlüğe uygun şekilde yerine getirmek 'Araştırmacı ve sorgulayıcı olmak' altında yer alır.",
+        "C": "Gıda okuryazarlığı konusunda bilinçlenip ürün etiketlerini anlamak 'Araştırmacı ve sorgulayıcı olmak' göstergesidir.",
+        "D": "İçsel motivasyon yolları arasında ilgi, merak, gelişim, özerklik ve keşif unsurları sıralanmıştır.",
+        "E": "Sosyal sorumluluk ve toplum hizmeti çalışmalarında aktif görev almak 'Çalışmalarda aktif rol almak' boyutundadır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ek-12'de gıda okuryazarlığı konusunda bilinçlenerek gıda üzerindeki bilgileri anlamak (D13.1.5) D3. Çalışkanlık değil, D13. Sağlıklı Yaşam değerinin 'Yeterli, dengeli ve sağlıklı beslenmek' alt boyutunda yer alır. Hırs-azim ayrımı (D3.1.1), içsel motivasyon yolları (D3.1.5), akademik dürüstlük (D3.3.7) ve toplum hizmeti (D3.4.2) ise D3. Çalışkanlık değerinin doğrudan göstergeleridir.",
+      "ilgili_kavramlar": ["D3 Çalışkanlık", "Hırs ve Azim", "Akademik Dürüstlük", "D13 Sağlıklı Yaşam"]
+    },
+    {
+      "id": "m2-t4-s06",
+      "kazanim": "Sağlıklı Yaşam değerinin davranış bağımlılığı ve ergonomik risk göstergelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ek-12'deki 'D13. Sağlıklı Yaşam' değerinin eylem göstergeleri arasında aşağıdakilerden hangileri bulunmaktadır?\n\nI. Teknoloji kullanımı ve alışveriş gibi konularda davranışlarının bağımlılığa dönüşmemesi için kontrollü davranır.\nII. Ergonomik risk faktörlerine ve kimyasal maddelerin zararlı etkilerine karşı önlem alır.\nIII. Yeterli ve düzenli uyku alışkanlığı edinir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ek-12'de D13.3.5 teknoloji kullanımı ve alışveriş gibi davranışsal bağımlılıklara karşı kontrollü davranmayı; D13.4.5 kimyasal maddelerin zararlı etkilerine, D13.4.6 ergonomik risk faktörlerine karşı önlem almayı ve D13.4.7 yeterli-düzenli uyku alışkanlığı edinmeyi Sağlıklı Yaşam değeri altında açıkça tanımlar. Özellikle alışveriş bağımlılığı ve ergonomik risk göstergeleri önemli ayırt edici detaylardır.",
+      "ilgili_kavramlar": ["D13 Sağlıklı Yaşam", "Davranış Bağımlılığı", "Ergonomik Risk Faktörleri", "Uyku Alışkanlığı"]
+    },
+    {
+      "id": "m2-t4-s07",
+      "kazanim": "Mütevazılık değerinin üç alt boyutundaki eylem göstergelerini sınıflandırma",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ek-12'ye göre 'Fiziksel özelliklerinin övünç kaynağı olmaması gerektiğini bilir' ve 'Çevresindekilerin başarılarını, olumlu ve güzel yanlarını takdir eder' göstergeleri sırasıyla D10. Mütevazılık değerinin hangi iki alt boyutuna aittir?",
+      "siklar": {
+        "A": "Kendini tanımak — Gösteriş ve övünmekten kaçınmak",
+        "B": "Gösteriş ve övünmekten kaçınmak — İnsan ilişkilerinde yapıcı olmak",
+        "C": "İnsan ilişkilerinde yapıcı olmak — Kendini tanımak",
+        "D": "Gösteriş ve övünmekten kaçınmak — Kendini tanımak ve değerlendirmek",
+        "E": "Kendini tanımak — İnsan ilişkilerinde yapıcı olmak ve ılımlı davranmak"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ek-12'de fiziksel özelliklerin övünç kaynağı olmaması gerektiğini bilmek (D10.2.4) 'Gösteriş ve övünmekten kaçınmak' alt boyutunda; çevresindekilerin başarılarını ve olumlu yanlarını takdir etmek (D10.3.3) ise 'İnsan ilişkilerinde yapıcı olmak' alt boyutunda yer alır. 'Kendini tanımak' (D10.1) alt boyutu ise zayıf-güçlü yönlerin farkındalığı, hataları değerlendirme ve eleştiriye açıklığa odaklanır.",
+      "ilgili_kavramlar": ["D10.2 Gösteriş ve Övünmekten Kaçınmak", "D10.3 İnsan İlişkilerinde Yapıcı Olmak", "D10 Mütevazılık"]
+    },
+    {
+      "id": "m2-t4-s08",
+      "kazanim": "Çalışkanlık değerinin bilimsel merak ve akademik dürüstlük göstergelerini okul senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen lisesinde öğretmenler, öğrencilerin proje ödevlerinde yapay zekâ ve internet kaynaklarını doğrulamadan kopyaladıklarını fark etmiştir. Bunun üzerine okul yönetimi rehberliğinde 'Güvenilir Bilgiye Erişim ve Bilimsel Etik' atölyeleri açılmış; öğrencilerin merak duygusuyla kaynak doğrulaması yapması, eleştirel değerlendirme becerisi geliştirmesi ve ödevlerini akademik dürüstlüğe uygun hazırlaması hedeflenmiştir. Bu uygulama Ek-12'de hangi değer ve alt boyutla doğrudan örtüşür?",
+      "siklar": {
+        "A": "D3. Çalışkanlık — Araştırmacı ve sorgulayıcı olmak",
+        "B": "D6. Dürüstlük — Samimi olmak ve tarafsız davranmak",
+        "C": "D8. Mahremiyet — Kişisel bilgilerin gizliliğini korumak",
+        "D": "D17. Tasarruf — Bilinçli tüketici olmak ve araştırma yapmak",
+        "E": "D1. Adalet — Hak ve özgürlüklerini bilmek ve korumak"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Senaryodaki bilimsel gelişim için merak duygusunu kullanma (D3.3.1), doğru ve güvenilir bilgiyi ayırt etme (D3.3.2), edindiği bilgileri eleştirel bakış açısıyla değerlendirme (D3.3.4) ve ödevlerini akademik dürüstlüğe uygun yerine getirme (D3.3.7) eylemleri doğrudan D3.3 'Araştırmacı ve sorgulayıcı olmak' alt boyutuna aittir. Akademik dürüstlük ifadesi güçlü bir çeldirici olarak D6. Dürüstlük değerini çağrıştırsa da Ek-12'de D3.3.7 koduyla Çalışkanlık altında yer alır.",
+      "ilgili_kavramlar": ["D3.3 Araştırmacı ve Sorgulayıcı Olmak", "Akademik Dürüstlük", "Güvenilir Bilgi", "D3 Çalışkanlık"]
+    },
+    {
+      "id": "m2-t4-s09",
+      "kazanim": "Sağlıklı Yaşam değerinin okul temelli ergonomi, beslenme ve bağımlılık önleme uygulamalarını analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, yeni eğitim yılında okul sağlığı eylem planı kapsamında; öğrencilerin sırt çantası ağırlığı ve sıra oturma düzeni kaynaklı ergonomik riskleri azaltmayı, kantin ürünlerinde etiket okuma ve dengeli beslenme bilinci oluşturmayı, ayrıca aşırı dijital oyun ve çevrim içi alışveriş alışkanlıklarına karşı rehberlik çalışmaları yürütmeyi planlamıştır. Müdürün bu eylem planı Ek-12'deki hangi değerin alt boyutlarını bütüncül biçimde kapsamaktadır?",
+      "siklar": {
+        "A": "D18. Temizlik",
+        "B": "D17. Tasarruf",
+        "C": "D13. Sağlıklı Yaşam",
+        "D": "D5. Duyarlılık ve Çevre Koruma",
+        "E": "D8. Mahremiyet ve Dijital Güvenlik"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Senaryoda yer alan ergonomik risk faktörlerine karşı önlem alma (D13.4.6), gıda okuryazarlığı ve dengeli beslenme (D13.1.1, D13.1.5) ile teknoloji kullanımı ve alışveriş gibi konularda davranış bağımlılığına karşı kontrollü davranma (D13.3.5) doğrudan D13. Sağlıklı Yaşam değerinin alt göstergeleridir. Alışveriş ifadesi Tasarruf'u, dijital oyun ifadesi Mahremiyet'i çağrıştırsa da davranış bağımlılığı ve ergonomi bütünüyle Sağlıklı Yaşam kapsamındadır.",
+      "ilgili_kavramlar": ["D13 Sağlıklı Yaşam", "Ergonomi", "Gıda Okuryazarlığı", "Teknoloji ve Alışveriş Bağımlılığı"]
+    },
+    {
+      "id": "m2-t4-s10",
+      "kazanim": "Mütevazılık değerinin yönetici tutumundaki nesnellik ve gösterişten kaçınma boyutlarını değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "İl genelinde ödül alan bir okulun müdürü, başarının tüm ekip ve velilerin katkısıyla oluştuğunu vurgulayarak kendi yöneticilik başarısını nesnel sınırlar içinde değerlendirmiş; okul bütçesini gösterişli törenler yerine sade etkinliklere yönlendirmiş, zayıf gördüğü yönetsel alanlarda diğer okul müdürlerinden tavsiye almaktan çekinmemiş ve yeni eleştirilere açık olmuştur. Müdürün bu tutumu Ek-12'deki hangi değerin göstergelerini en kapsamlı biçimde örneklendirir?",
+      "siklar": {
+        "A": "D1. Adalet",
+        "B": "D12. Sabır",
+        "C": "D20. Yardımseverlik",
+        "D": "D10. Mütevazılık",
+        "E": "D16. Sorumluluk ve Görev Bilinci"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Müdürün zayıf-güçlü yönlerinin farkında olup tavsiye ve eleştirilere açık olması (D10.1.1, D10.1.4), başarılarını nesnel değerlendirip sahip olduklarını üstünlük aracı yapmaması ve sadeliği tercih etmesi (D10.2.1, D10.2.2, D10.2.5) ile başkalarının başarılarını takdir etmesi (D10.3.3) doğrudan D10. Mütevazılık değerinin göstergeleridir. Adalet ve Sorumluluk çatı değerleri ise gösterişten kaçınma ve sadelik boyutlarını doğrudan karşılamaz.",
+      "ilgili_kavramlar": ["D10 Mütevazılık", "Sadelik", "Nesnel Öz Değerlendirme", "Eleştiriye Açıklık"]
+    }
+  ]
+}

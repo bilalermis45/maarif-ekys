@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-3071",
+  "modul_adi": "3071 Sayılı Dilekçe Hakkı Kanunu",
+  "test_no": 4,
+  "test_adi": "3071 Sayılı Kanun — Test 4 (Dilekçede Bulunması Zorunlu Şartlar ve Yanlış Makama Gönderilen Dilekçeler — m.4–5)",
+  "sorular": [
+    {
+      "id": "mev-3071-t4-s01",
+      "kazanim": "3071 sayılı Kanun'un 4'üncü maddesinde sayılan zorunlu şekil şartlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 4'üncü maddesine göre TBMM'ye veya yetkili makamlara verilen bir dilekçede aşağıdakilerden hangilerinin bulunması zorunludur?",
+      "siklar": {
+        "A": "Dilekçe sahibinin adı-soyadı, imzası ile iş veya ikametgâh adresi",
+        "B": "Dilekçe sahibinin T.C. kimlik numarası, telefon numarası ve e-posta adresi",
+        "C": "Dilekçe sahibinin nüfus cüzdanı fotokopisi, mesleği ve öğrenim durumu",
+        "D": "Dilekçe sahibinin adı-soyadı, vergi numarası ve noter tasdik şerhi",
+        "E": "Dilekçe sahibinin imzası, kan grubu, sicil numarası ve tanık beyanı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "3071 sayılı Kanun'un 4'üncü maddesine göre Türkiye Büyük Millet Meclisine veya yetkili makamlara verilen veya gönderilen dilekçelerde dilekçe sahibinin adı-soyadı ve imzası ile iş veya ikametgâh adresinin bulunması gerekir. B şıkkındaki T.C. kimlik numarası, telefon ve e-posta uygulamada kolaylık sağlasa da 3071 m. 4 kapsamında kanunen zorunlu şartlar arasında sayılmamıştır.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Madde 4",
+        "Zorunlu Şekil Şartları",
+        "Ad-Soyad İmza Adres"
+      ]
+    },
+    {
+      "id": "mev-3071-t4-s02",
+      "kazanim": "Konusuyla ilgili olmayan bir idari makama verilen dilekçede izlenecek yasal usulü bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 5'inci maddesine göre bir dilekçenin konusuyla ilgili olmayan bir idari makama verilmesi durumunda söz konusu makam nasıl bir işlem yapar?",
+      "siklar": {
+        "A": "Dilekçeyi hiç kayda almadan başvuru sahibine elden geri iade eder",
+        "B": "Dilekçeyi kurum arşivinde saklar ve otuz gün sonunda imha eder",
+        "C": "Dilekçe sahibine idari para cezası kesip yeniden başvurmasını ister",
+        "D": "Dilekçeyi doğrudan TBMM Dilekçe Komisyonuna gönderip dosyayı kapatır",
+        "E": "Yetkili idari makama gönderir ve dilekçe sahibine ayrıca bilgi verir"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "3071 sayılı Kanun'un 'Gönderilen makamda hata' başlıklı 5'inci maddesine göre dilekçe, konusuyla ilgili olmayan bir idari makama verilmesi durumunda, bu makam tarafından yetkili idari makama gönderilir ve ayrıca dilekçe sahibine de bilgi verilir. A şıkkındaki iade etme uygulaması vatandaşı mağdur edeceğinden Kanun'un açık hükmüne aykırıdır.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Madde 5",
+        "Gönderilen Makamda Hata",
+        "Yetkili Makama Sevk"
+      ]
+    },
+    {
+      "id": "mev-3071-t4-s03",
+      "kazanim": "Dilekçede bulunması zorunlu olmayan unsuru m. 4 çerçevesinde ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 4'üncü maddesine göre yetkili idari makamlara sunulan bir dilekçede aşağıdakilerden hangisinin bulunması zorunlu **değildir**?",
+      "siklar": {
+        "A": "Dilekçeyi sunan başvuru sahibinin adı ve soyadı",
+        "B": "Dilekçeyi sunan başvuru sahibinin kendi imzası",
+        "C": "Dilekçeyi sunan kişinin T.C. kimlik numarası",
+        "D": "Dilekçeyi sunan kişinin geçerli ikametgâh adresi",
+        "E": "Dilekçeyi sunan kişinin açık ulaşılabilir iş adresi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "3071 sayılı Kanun'un 4'üncü maddesi dilekçede yalnızca üç temel unsurun bulunmasını zorunlu kılar: dilekçe sahibinin adı-soyadı (A), imzası (B) ile iş (E) veya ikametgâh (D) adresi. T.C. kimlik numarası (C) günlük hayatta sıkça yazılsa da 3071 sayılı Kanun'un 4'üncü maddesinde sayılan zorunlu şartlardan biri değildir; eksikliği dilekçenin reddine gerekçe yapılamaz.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Madde 4",
+        "T.C. Kimlik Numarası",
+        "Şekil Şartları"
+      ]
+    },
+    {
+      "id": "mev-3071-t4-s04",
+      "kazanim": "Dilekçedeki adres ve imza zorunluluğunun kapsamını öncüller üzerinden analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 4'üncü maddesinde düzenlenen zorunlu şartlara ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Dilekçe sahibinin yalnızca iş adresini yazması, ikametgâh adresi olmasa bile adres şartını karşılar.\nII. Dilekçe sahibinin adı-soyadı ile imzasının dilekçede birlikte yer alması zorunludur.\nIII. Dilekçe sahibinin hem iş adresini hem de ikametgâh adresini aynı anda dilekçeye yazması zorunludur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "3071 sayılı Kanun'un 4'üncü maddesi 'iş veya ikametgâh adresi' ifadesini kullanarak seçimlik bir adres şartı öngörmüştür; dolayısıyla yalnız iş adresinin yazılması yeterlidir (I doğru) ve her iki adresin birlikte yazılması zorunlu değildir (III yanlış). Ad-soyad ve imza ise her dilekçede mutlaka birlikte bulunmalıdır (II doğru).",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Seçimlik Adres Şartı",
+        "İş veya İkametgâh Adresi",
+        "Madde 4"
+      ]
+    },
+    {
+      "id": "mev-3071-t4-s05",
+      "kazanim": "Gönderilen makamda hata yapılması hâlinde idarenin yükümlülüklerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 5'inci maddesine göre konusuyla ilgili olmayan bir idari makama verilen dilekçeye ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Dilekçeyi alan idari makam, dilekçeyi yetkili idari makama göndermekle yükümlüdür.\nII. Dilekçeyi yetkili makama gönderen idare, bu durum hakkında dilekçe sahibine de ayrıca bilgi verir.\nIII. Dilekçeyi yanlışlıkla alan idari makam, konuyu kendi yetkisi dışındaysa dahi esastan karara bağlar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "3071 sayılı Kanun'un 5'inci maddesi gereğince konusuyla ilgili olmayan idari makam, dilekçeyi yetkili idari makama gönderir (I) ve dilekçe sahibine de ayrıca bilgi verir (II). Yetkisiz bir idari makamın görev alanı dışındaki bir konuda esastan karar vermesi idare hukukundaki yetki kuralına ve m. 5'e aykırı olduğundan III numaralı öncül yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Yetkili Makama Gönderme",
+        "Bilgilendirme Yükümlülüğü",
+        "Madde 5"
+      ]
+    },
+    {
+      "id": "mev-3071-t4-s06",
+      "kazanim": "Dilekçede zorunlu şartlar ve makamda hata hükümleri arasındaki ilişkiyi değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 4 ve 5'inci maddelerine göre aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Dilekçede başvuru sahibinin adı-soyadı ve imzası mutlaka bulunmalıdır",
+        "B": "Dilekçe sahibinin iş adresini yazması ikametgâh adresi yerine geçer",
+        "C": "Yanlış idari makama verilen dilekçe yetkili idari makama sevk edilir",
+        "D": "Dilekçenin yetkili makama gönderildiği başvuru sahibine ayrıca bildirilir",
+        "E": "Yanlış makama verilen dilekçe sahibine iade edilerek yeni dilekçe istenir"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "3071 sayılı Kanun'un 5'inci maddesi uyarınca konusuyla ilgili olmayan bir idari makama verilen dilekçe, başvuru sahibine iade edilip yeniden yazılması istenmez; aksine teslim alan idari makam tarafından doğrudan yetkili idari makama gönderilir ve dilekçe sahibine de ayrıca bilgi verilir. A, B, C ve D şıkları m. 4 ve m. 5'in açık hükümleridir.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Madde 4 ve 5",
+        "İade Yasağı",
+        "Makamda Hata"
+      ]
+    },
+    {
+      "id": "mev-3071-t4-s07",
+      "kazanim": "Okul müdürlüğüne verilen dilekçede kanunen zorunlu olan ve olmayan unsurları ayrıştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Bir okul müdürlüğüne teslim edilen yazılı bir başvuruda aşağıdaki unsurlardan hangilerinin bulunması 3071 sayılı Kanun'un 4'üncü maddesi gereğince zorunludur?\n\nI. Başvuru sahibinin adı ve soyadı\nII. Başvuru sahibinin ıslak imzası\nIII. Başvuru sahibinin aktif cep telefonu numarası ve e-posta adresi",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "3071 sayılı Kanun'un 4'üncü maddesine göre dilekçede bulunması zorunlu olan şartlar dilekçe sahibinin adı-soyadı (I), imzası (II) ve iş veya ikametgâh adresidir. Cep telefonu numarası ve e-posta adresi (III) iletişim kolaylığı sağlamakla birlikte Kanun'un 4'üncü maddesinde sayılan zorunlu unsurlar arasında yer almaz; bu nedenle E şıkkı yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Zorunlu Unsurlar",
+        "İletişim Bilgileri",
+        "Madde 4"
+      ]
+    },
+    {
+      "id": "mev-3071-t4-s08",
+      "kazanim": "Sadece iş adresi bulunan ve T.C. kimlik numarası olmayan dilekçenin geçerliliğini senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda görev yapan fen bilimleri öğretmeni Burak Bey, hizmet puanı hesaplamasına itiraz etmek için yazdığı dilekçede adını-soyadını, ıslak imzasını ve görev yaptığı okulun tam adresini belirtmiş; ancak ev adresini ve T.C. kimlik numarasını yazmamıştır. İlçe millî eğitim müdürlüğündeki evrak görevlisi, ev adresi ve T.C. kimlik numarası eksik olduğu gerekçesiyle dilekçeyi işleme almayı reddetmiştir. 3071 sayılı Kanun'un 4'üncü maddesine göre görevlinin bu işlemi nasıl değerlendirilir?",
+      "siklar": {
+        "A": "Hukuka uygundur; kamu görevlilerinin dilekçelerinde T.C. kimlik numarası bulunması zorunludur",
+        "B": "Hukuka uygundur; iş adresi tek başına yeterli olmayıp ikametgâh adresi de yazılmalıdır",
+        "C": "Kısmen uygundur; T.C. kimlik numarası aranmaz ancak ev adresi yazılmadığı için eksiktir",
+        "D": "Hukuka aykırıdır; ad-soyad, imza ve iş adresi bulunduğu için kanuni şartlar tamdır",
+        "E": "Hukuka aykırıdır; çünkü memurların verdiği dilekçelerde hiçbir şekil şartı aranmaz"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "3071 sayılı Kanun'un 4'üncü maddesine göre dilekçede dilekçe sahibinin adı-soyadı, imzası ile 'iş veya ikametgâh adresi'nin bulunması yeterlidir. Burak Bey adını-soyadını, imzasını ve iş adresi olan okul adresini yazarak m. 4'teki tüm zorunlu şartları eksiksiz karşılamıştır. Ev adresinin ayrıca yazılması ve T.C. kimlik numarası eklenmesi 3071 sayılı Kanun'da zorunlu kılınmadığından görevlinin reddi hukuka aykırıdır.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "İş Adresi Yeterliliği",
+        "T.C. Kimlik Numarası",
+        "Evrak Kayıt İşlemi"
+      ]
+    },
+    {
+      "id": "mev-3071-t4-s09",
+      "kazanim": "Yanlış kamu kurumuna verilen tam şekilli dilekçede yapılacak işlemleri senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul velisi, okul kantinindeki hijyen denetimi talebini içeren ve tüm şekil şartlarını eksiksiz taşıyan dilekçesini yanlışlıkla ilçe millî eğitim müdürlüğü yerine ilçe nüfus müdürlüğüne teslim etmiştir. 3071 sayılı Kanun'un 5'inci maddesine göre ilçe nüfus müdürlüğünün yapması gereken doğru işlem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Dilekçeyi yetkili idari makama gönderir ve veliye bu konuda ayrıca bilgi verir",
+        "B": "Dilekçeyi kayda almadan veliye geri verir ve ilgili kuruma gitmesini söyler",
+        "C": "Kantin denetimini kendi personeliyle yapıp veliye otuz gün içinde cevap verir",
+        "D": "Dilekçeyi yetkili makama gönderir ancak veliye ayrıca bilgi verme zorunluluğu yoktur",
+        "E": "Dilekçeyi kaymakamlık arşivine kaldırır ve velinin yeniden başvurmasını bekler"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "3071 sayılı Kanun'un 5'inci maddesine göre konusuyla ilgili olmayan bir idari makama verilen dilekçe, bu makam tarafından yetkili idari makama gönderilir ve ayrıca dilekçe sahibine de bilgi verilir. En güçlü çeldirici olan D şıkkı dilekçe sahibine ayrıca bilgi verme yükümlülüğünü dışarıda bıraktığı için eksiktir; B şıkkı ise Kanun'da öngörülmeyen bir iade usulü önermektedir.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Madde 5",
+        "Yetkili Makama Gönderme",
+        "Veli Dilekçesi"
+      ]
+    },
+    {
+      "id": "mev-3071-t4-s10",
+      "kazanim": "Yanlış makama gelen dilekçede şekil şartı eksikliği ile tam şekilli dilekçe ayrımını senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürlüğüne posta yoluyla iki ayrı dilekçe ulaşmıştır. Birinci dilekçe, belediyenin görev alanına giren sokak aydınlatmasıyla ilgili olup ad-soyad, imza ve adres unsurlarını eksiksiz taşımaktadır. İkinci dilekçe ise okulun bahçe düzenlemesiyle ilgili olmasına rağmen üzerinde ne imza ne de adres bulunmaktadır. 3071 sayılı Kanun'un 4, 5 ve 6'ncı maddelerine göre okul müdürünün izlemesi gereken en doğru yol hangisidir?",
+      "siklar": {
+        "A": "Her iki dilekçeyi de belediyeye gönderir ve her iki başvuru sahibine yazılı bilgi verir",
+        "B": "Birinciyi yetkili makama sevk edip bilgi verir; ikinciyi şekil eksikliğinden incelemez",
+        "C": "Birinciyi konu dışı olduğu için reddeder; ikinciyi okul konusu olduğu için esastan inceler",
+        "D": "Her iki dilekçeyi de ilçe millî eğitim müdürlüğüne devrederek kendi sorumluluğundan çıkar",
+        "E": "Birinciyi sahibine iade eder; ikincinin sahibini bulup imzasını tamamlattıktan sonra inceler"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "3071 sayılı Kanun'un 5'inci maddesi gereğince tüm şekil şartlarını taşıyan ancak konusuyla ilgili olmayan birinci dilekçe yetkili idari makama (belediyeye) gönderilir ve sahibine ayrıca bilgi verilir. İkinci dilekçe ise okulun görev alanına girse dahi m. 4'teki imza ve adres şartlarını taşımadığı için m. 6/c uyarınca incelenemez. C şıkkı iki kuralı da tam tersi uyguladığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Makamda Hata",
+        "Şekil Şartı Eksikliği",
+        "Okul Müdürü Uygulaması"
+      ]
+    }
+  ]
+}

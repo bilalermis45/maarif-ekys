@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-3",
+  "modul_adi": "Beceriler Çerçevesi (Kavramsal Beceriler, Eğilimler, SDB, Okuryazarlık)",
+  "test_no": 2,
+  "test_adi": "Bütünleşik Beceriler I (KB2.1–KB2.12)",
+  "sorular": [
+    {
+      "id": "m3-t2-s01",
+      "kazanim": "KB2.1 Çelişki Giderme Becerisinin tanımını ve kapsamını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde 'iki veya daha fazla olay/konu/durum arasındaki tutarsızlığı düzeltme çabası' biçiminde tanımlanan bütünleşik beceri aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Çelişki giderme becerisi",
+        "B": "Mantıksal denetleme becerisi",
+        "C": "Sorgulama becerisi",
+        "D": "Karşılaştırma becerisi",
+        "E": "Çözümleme becerisi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de KB2.1 Çelişki Giderme Becerisi, iki veya daha fazla olay/konu/durum arasındaki tutarsızlığı düzeltme çabası olarak tanımlanır. Mantıksal denetleme becerisi ise bir önerme ya da çıkarımı formel olarak akıl ilkeleri ve akıl yürütme biçimlerine uygun şekilde işe koşmayı ifade ettiği için farklı bir bütünleşik beceridir.",
+      "ilgili_kavramlar": ["Çelişki Giderme (KB2.1)", "Bütünleşik Beceriler", "Tutarsızlık"]
+    },
+    {
+      "id": "m3-t2-s02",
+      "kazanim": "KB2.2 Gözlemleme Becerisinin tanımını diğer bütünleşik becerilerden ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde 'doğal ortamdaki nesne ve olaylara ait özelliklerin duyular aracılığıyla belirlenmesi' olarak tanımlanan bütünleşik beceri aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Bilgi toplama becerisi",
+        "B": "Sınıflandırma becerisi",
+        "C": "Gözlemleme becerisi",
+        "D": "Çıkarım yapma becerisi",
+        "E": "Gözleme dayalı tahmin etme becerisi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de KB2.2 Gözlemleme Becerisi, doğal ortamdaki nesne ve olaylara ait özelliklerin duyular aracılığıyla belirlenmesi şeklinde tanımlanmış ve amaç-ölçüt belirleme, uygun veri toplama aracıyla veri toplama, verileri sınıflandırma ve kaydetme süreç bileşenleriyle yapılandırılmıştır. Gözleme dayalı tahmin etme ise ön gözlem veya deneyimlerden yola çıkarak çıkarım yapma ve yargıda bulunma sürecidir.",
+      "ilgili_kavramlar": ["Gözlemleme (KB2.2)", "Gözleme Dayalı Tahmin Etme (KB2.11)", "Süreç Bileşenleri"]
+    },
+    {
+      "id": "m3-t2-s03",
+      "kazanim": "KB2.11 Gözleme Dayalı Tahmin Etme ile KB2.12 Mevcut Bilgiye/Veriye Dayalı Tahmin Etme arasındaki farkı kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde 'mevcut olaya/konuya/duruma ilişkin eldeki veriler üzerinden hesaplamalar yaparak yargıda bulunma' biçiminde tanımlanan bütünleşik beceri aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Gözleme dayalı tahmin etme becerisi",
+        "B": "Mevcut bilgiye/veriye dayalı tahmin etme becerisi",
+        "C": "Önerme ve varsayımlara dayalı çıkarım yapma becerisi",
+        "D": "Birden fazla durum arasındaki benzerlikleri karşılaştırma becerisi",
+        "E": "Nesneleri ölçme sonuçlarına göre gruplara ayırma becerisi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de KB2.12 Mevcut Bilgiye/Veriye Dayalı Tahmin Etme Becerisi, eldeki veriler üzerinden kurala dayalı hesaplamalar yaparak ileriye yönelik yargıda bulunma sürecini ifade eder. KB2.11 Gözleme Dayalı Tahmin Etme Becerisinde ise hesaplama yerine ön gözlem veya deneyimlerle ilişkilendirme yaparak çıkarım ve yargıya ulaşma esastır.",
+      "ilgili_kavramlar": ["Mevcut Bilgiye/Veriye Dayalı Tahmin Etme (KB2.12)", "Gözleme Dayalı Tahmin Etme (KB2.11)"]
+    },
+    {
+      "id": "m3-t2-s04",
+      "kazanim": "KB2.3 Özetleme Becerisinin süreç bileşenlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre KB2.3 Özetleme Becerisinin süreç bileşenleri arasında aşağıdakilerden hangileri yer alır?\n\nI. Metin/olay/konu/durum ile ilgili çözümleme yapmak\nII. Metin/olay/konu/durum ile ilgili sınıflandırma yapmak\nIII. Metni/olayı/konuyu/durumu kendi cümleleri ile aktararak yorumlamak",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de KB2.3 Özetleme Becerisi; bir metnin ya da konuşmanın özünü anlamayı, mantıksal çerçevede ana hatlarıyla kısaltarak yorumlamayı ve kendi cümleleriyle aktarmayı ifade eder. Süreç bileşenleri sırasıyla çözümleme yapmak (SB1), sınıflandırma yapmak (SB2) ve kendi cümleleri ile aktararak yorumlamak (SB3) olarak belirlenmiştir.",
+      "ilgili_kavramlar": ["Özetleme (KB2.3)", "Çözümleme", "Sınıflandırma", "Yorumlama"]
+    },
+    {
+      "id": "m3-t2-s05",
+      "kazanim": "KB2.5 Sınıflandırma Becerisinin süreç bileşenlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde tanımlanan KB2.5 Sınıflandırma Becerisinin süreç bileşenleri arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Nesnelere/olgulara/olaylara ilişkin değişkenleri ve ölçütleri belirlemek",
+        "B": "Nesneleri/olguları/olayları ayrıştırmak veya bölmek",
+        "C": "Nesneleri/olguları/olayları tasnif etmek",
+        "D": "Örüntüler üzerinden yeni önermede bulunmak",
+        "E": "Nesneleri/olguları/olayları etiketlemek"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de KB2.5 Sınıflandırma Becerisinin dört süreç bileşeni; değişkenleri/ölçütleri belirlemek, ayrıştırmak veya bölmek, tasnif etmek ve etiketlemek olarak sıralanır. Örüntüler üzerinden önermede bulunmak ise sınıflandırmanın değil, KB2.9 Genelleme Becerisinin son süreç bileşenidir (KB2.9.SB4).",
+      "ilgili_kavramlar": ["Sınıflandırma (KB2.5)", "Genelleme (KB2.9)", "Süreç Bileşenleri"]
+    },
+    {
+      "id": "m3-t2-s06",
+      "kazanim": "KB2.6 Bilgi Toplama ile KB2.8 Sorgulama becerilerinin süreç bileşenlerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde KB2.8 Sorgulama Becerisinin süreç bileşenlerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Merak ettiği konuyu tanımlama ve ilgili konu hakkında sorular sorma ilk iki süreç bileşenidir.\nII. İlgili konu hakkında bilgi toplama, sorgulama becerisinin süreç bileşenlerinden biridir.\nIII. Toplanan bilgilerin doğruluğunu değerlendirme ve bu bilgiler üzerinden çıkarım yapma sürecin devamında yer alır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de KB2.8 Sorgulama Becerisinin beş süreç bileşeni; merak ettiği konuyu tanımlamak, sorular sormak, bilgi toplamak, toplanan bilgilerin doğruluğunu değerlendirmek ve toplanan bilgiler üzerinden çıkarım yapmak olarak verilmiştir. Bilgi toplama hem bağımsız bir bütünleşik beceri (KB2.6) hem de sorgulama becerisinin üçüncü süreç bileşenidir.",
+      "ilgili_kavramlar": ["Sorgulama (KB2.8)", "Bilgi Toplama (KB2.6)", "Çıkarım Yapma"]
+    },
+    {
+      "id": "m3-t2-s07",
+      "kazanim": "KB2.7 Karşılaştırma, KB2.9 Genelleme ve KB2.10 Çıkarım Yapma becerilerinin ayırt edici niteliklerini belirleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Aşağıdaki bütünleşik beceri ve ayırt edici süreç bileşeni eşleştirmelerinden hangisi Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre **yanlıştır**?",
+      "siklar": {
+        "A": "Çözümleme (KB2.4) – Parçaları belirlemek ve parçalar arasındaki ilişkileri belirlemek",
+        "B": "Karşılaştırma (KB2.7) – Belirlenen özelliklere ilişkin benzerlikleri ve farklılıkları listelemek",
+        "C": "Genelleme (KB2.9) – Ortak ve ortak olmayan özellikleri belirleyip örüntüler üzerinden önermede bulunmak",
+        "D": "Çıkarım Yapma (KB2.10) – Ulaşılan bilgileri doğrulamak ve yalnızca kayıt altına almak",
+        "E": "Bilgi Toplama (KB2.6) – Kullanacağı araçları belirlemek, bilgileri bulmak, doğrulamak ve kaydetmek"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de KB2.10 Çıkarım Yapma Becerisi; mevcut bilgisi dâhilinde varsayımda bulunmak, örüntüleri listelemek, karşılaştırmak, önerme sunmak ve değerlendirmek süreç bileşenlerinden oluşur. Ulaşılan bilgileri doğrulamak ve kaydetmek ise çıkarım yapmanın değil, KB2.6 Bilgi Toplama Becerisinin süreç bileşenleridir.",
+      "ilgili_kavramlar": ["Çıkarım Yapma (KB2.10)", "Bilgi Toplama (KB2.6)", "Genelleme (KB2.9)", "Karşılaştırma (KB2.7)"]
+    },
+    {
+      "id": "m3-t2-s08",
+      "kazanim": "Sınıf içi uygulamada KB2.12 Mevcut Bilgiye/Veriye Dayalı Tahmin Etme Becerisini tanıma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen bilimleri öğretmeni, öğrencilerine son on yıla ait su tüketimi verilerini sunmuş; ardından öğrencilerden bu veriler üzerinde belirli bir oransal artış kuralına göre hesaplama yapmalarını ve gelecek beş yıldaki su rezervi durumuna ilişkin ileriye yönelik yargıda bulunmalarını istemiştir. Öğretmenin bu etkinlikte doğrudan işe koştuğu bütünleşik beceri aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Gözleme dayalı tahmin etme becerisi",
+        "B": "Mevcut bilgiye/veriye dayalı tahmin etme becerisi",
+        "C": "Doğal ortamda duyularla gözlemleme becerisi",
+        "D": "Olaylar arasındaki tutarsızlıkları giderme becerisi",
+        "E": "Nesne ve olayları değişkenlere göre sınıflandırma becerisi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Senaryoda öğrencilerin mevcut verileri kullanarak kurala dayalı hesaplama yapmaları ve ileriye yönelik yargıda bulunmaları doğrudan KB2.12 Mevcut Bilgiye/Veriye Dayalı Tahmin Etme Becerisinin süreç bileşenleriyle (SB1, SB2, SB3) birebir örtüşmektedir. Gözleme dayalı tahmin etmede ise kurala dayalı hesaplama yerine ön gözlem ve deneyimlerle ilişkilendirme yapılır.",
+      "ilgili_kavramlar": ["Mevcut Bilgiye/Veriye Dayalı Tahmin Etme (KB2.12)", "Gözleme Dayalı Tahmin Etme (KB2.11)"]
+    },
+    {
+      "id": "m3-t2-s09",
+      "kazanim": "Sınıf içi uygulamada KB2.1 Çelişki Giderme Becerisinin süreç bileşenlerini ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir tarih öğretmeni, aynı döneme ait iki farklı kaynakta bir olayın oluş tarihine ve nedenlerine ilişkin uyuşmazlık bulunduğunu öğrencilere göstermiştir. Öğrenciler önce uyuşmazlığın tam olarak nerede olduğunu belirlemiş, ardından bu durumu düzeltmek için olası araştırma yollarını incelemiş, uygun yolu seçerek uygulamış ve ulaştıkları sonucu değerlendirmiştir. Bu süreçte işe koşulan bütünleşik beceri aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Çelişki giderme becerisi",
+        "B": "Gözlemleme becerisi",
+        "C": "Özetleme becerisi",
+        "D": "Sınıflandırma becerisi",
+        "E": "Benzerlik ve farklılıkları karşılaştırma becerisi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Öğrencilerin izlediği adımlar (çelişkinin/tutarsızlığın nerede olduğunu belirlemek, olası yolları araştırmak, uygun yolu seçerek harekete geçip takip etmek ve elde edilen çözümü değerlendirmek) KB2.1 Çelişki Giderme Becerisinin dört süreç bileşenidir. Karşılaştırma becerisi benzerlik ve farklılıkları listelemekle sınırlıyken çelişki giderme tutarsızlığı düzeltmeye yönelik eylem ve değerlendirme içerir.",
+      "ilgili_kavramlar": ["Çelişki Giderme (KB2.1)", "Karşılaştırma (KB2.7)", "Süreç Bileşenleri"]
+    },
+    {
+      "id": "m3-t2-s10",
+      "kazanim": "KB2.3 Özetleme Becerisinin doğru pedagojik uygulamasını senaryo üzerinden belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Türkçe öğretmeni, öğrencilerinin uzun bir metni özetlerken yalnızca bazı paragrafları aynen kopyalayıp kısalttığını gözlemlemiştir. Türkiye Yüzyılı Maarif Modeli'ndeki KB2.3 Özetleme Becerisinin süreç bileşenlerine uygun bir öğretim tasarlamak isteyen öğretmenin öğrencilerden sırasıyla hangisini yapmasını istemesi gerekir?",
+      "siklar": {
+        "A": "Metindeki kavramları ezberleme, eksik bölümleri tahmin etme ve kaynak doğruluğunu kaydetme",
+        "B": "Metin hakkında sorular sorma, varsayımlar üretme ve örüntüleri tablo hâlinde listeleme",
+        "C": "Metinle ilgili çözümleme yapma, sınıflandırma yapma ve kendi cümleleriyle aktararak yorumlama",
+        "D": "Metnin değişkenlerini ölçme, etiketleme ve başka metinlerle karşılaştırıp farklılıkları çıkarma",
+        "E": "Metindeki tutarsızlıkları belirleme, çözüm yollarını araştırma ve sonucu ölçütlerle yargılama"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de KB2.3 Özetleme Becerisinin üç süreç bileşeni; metin/olay/konu/durum ile ilgili çözümleme yapmak (SB1), sınıflandırma yapmak (SB2) ve kendi cümleleri ile aktararak yorumlamak (SB3) olarak tanımlanır. Tutarsızlıkları belirleyip çözüm araştırmak Çelişki Giderme, varsayımlar üretip örüntü listelemek ise Çıkarım Yapma becerisinin adımlarıdır.",
+      "ilgili_kavramlar": ["Özetleme (KB2.3)", "Çözümleme", "Sınıflandırma", "Yorumlama"]
+    }
+  ]
+}

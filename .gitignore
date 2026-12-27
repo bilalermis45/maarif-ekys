@@ -1,0 +1,22 @@
+# Dependencies & Build Output
+node_modules/
+dist/
+
+# Local Environment & Secrets (ASLA GitHub'a yüklenmez!)
+.env
+.env.local
+.env.*.local
+
+# Logs & OS Files
+*.log
+.DS_Store
+Thumbs.db
+
+# Büyük ham PDF/DOCX kaynak dosyaları (tüm işlenmiş bilgi knowledge_base/ içinde GitHub'da saklanır)
+pdf kaynaklar/
+kaynaklar/*.pdf
+kaynaklar/*.docx
+ortak_metin.pdf
+
+# Ham OCR önbelleği (işlenmiş hâli knowledge_base/chunks/ içinde saklanır)
+knowledge_base/ocr/

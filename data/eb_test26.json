@@ -1,0 +1,325 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-okul-guvenligi",
+  "modul_adi": "Okul Güvenliği, Sağlığı ve Kriz Yönetimi",
+  "test_no": 26,
+  "test_adi": "Okul Güvenliği — Seri 5 (Risk Değerlendirme, Okul Sağlığı ve Kriz Senaryoları)",
+  "sorular": [
+    {
+      "id": "eb-t26-s01",
+      "kazanim": "Okul güvenliği kavramının çok boyutlu yapısını tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Öğrencilerin, öğretmenlerin ve diğer personelin okul ortamında kendilerini fiziksel, psikolojik ve duygusal bakımdan özgür ve güvende hissetmeleri ile öğrenmeye elverişli ortamın oluşturulması aşağıdakilerden hangisiyle tanımlanır?",
+      "siklar": {
+        "A": "Yalnızca kamera kayıt sistemi",
+        "B": "Sadece bina nöbet çizelgesi",
+        "C": "Kısa dönemli servis sözleşmesi",
+        "D": "Okul güvenliği kavramı",
+        "E": "Günlük sınıf devamsızlık kaydı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Okul güvenliği; tüm okul paydaşlarının fiziksel, psikolojik ve duygusal olarak kendilerini özgür hissetmeleri ve öğrenme için uygun, tehlikeden arındırılmış bir ortamın yaratılmasıdır. En güçlü çeldirici olan yalnızca kamera kayıt sistemi ise okul güvenliğinin sadece teknik gözetimle ilgili dar bir aracını ifade eder.",
+      "ilgili_kavramlar": [
+        "Okul Güvenliği",
+        "Psikolojik Güvenlik",
+        "Öğrenme Ortamı"
+      ]
+    },
+    {
+      "id": "eb-t26-s02",
+      "kazanim": "Okulda davranış ve duygusal bozuklukları ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Okul sağlığı kapsamında yürütülen ruh sağlığı çalışmalarında, kekemelik, tik, gece işemesi ve tırnak yeme gibi daha çok çocuğun kendisini etkileyen sorunlar aşağıdaki gruplardan hangisinde yer alır?",
+      "siklar": {
+        "A": "Çevre sağlığı ve hijyen sorunları",
+        "B": "Fiziksel kaza ve yaralanma türleri",
+        "C": "Beslenme ve yetersiz gıda etkileri",
+        "D": "Çevreyi etkileyen saldırganlık halleri",
+        "E": "Çocuğu etkileyen duygusal bozukluklar"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Okul çağındaki ruhsal sorunlarda kekemelik, tik, gece işemesi ve tırnak yeme gibi belirtiler doğrudan çocuğu etkileyen duygusal bozukluklar kapsamında sınıflandırılır. En güçlü çeldirici olan çevreyi etkileyen saldırganlık halleri ise huzursuzluk ve sinirlilikle birlikte davranış bozuklukları grubunda yer alır.",
+      "ilgili_kavramlar": [
+        "Okul Sağlığı",
+        "Ruh Sağlığı",
+        "Duygusal Bozukluklar"
+      ]
+    },
+    {
+      "id": "eb-t26-s03",
+      "kazanim": "Kriz anında etkilenen kişilere söylenebilecek uygun ifadeleri bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Okulda yaşanan bir kriz veya travma sonrasında etkilenen öğrenciye psikolojik ilk yardım ve duygusal destek sunan bir öğretmenin kullanabileceği en uygun ifade aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Abartacak bir şey yok, hemen unutmalısın.",
+        "B": "Şimdi güvendesin, konuşmana sevindim.",
+        "C": "Diğerleri daha kötü durumda, güçlü ol.",
+        "D": "Hemen normale dönmek zorunda kalacaksın.",
+        "E": "Soru sorma, detayı sonra öğreneceksin."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Travma yaşayan kişiye gerçekten güvenli olduğunda 'Şimdi güvendesin' ve 'Benimle konuştuğun için memnunum' gibi empatik ve güven verici ifadeler kullanılması önerilir. En güçlü çeldirici olan 'Abartacak bir şey yok' ifadesi ise bireyin yaşadığı duygusal tepkiyi küçümseyerek güven duygusunu zedeler.",
+      "ilgili_kavramlar": [
+        "Travma Desteği",
+        "Psikolojik İlk Yardım",
+        "Kriz İletişimi"
+      ]
+    },
+    {
+      "id": "eb-t26-s04",
+      "kazanim": "Okulda çevre sağlığı kapsamındaki unsurları belirleme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Okul sağlığı hizmetleri kapsamında okulun yeri, binası, altyapı tesisleri, tuvaletler, ısıtma, havalandırma, aydınlatma ve sınıfların büyüklüğü gibi konuları ele alan alan aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Okulda çevre sağlığı alanı",
+        "B": "Bireysel kariyer danışmanlığı",
+        "C": "Dijital medya ve basın yönetimi",
+        "D": "Öğrenci kulüp etkinlikleri planı",
+        "E": "Hizmet içi mesleki terfi süreci"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Okulda çevre sağlığı; okulun konumu, binası, altyapı ve atık yönetimi, tuvalet hijyeni, ısıtma, havalandırma, aydınlatma ve derslik büyüklüğü gibi fiziksel ortam koşullarının sağlığa uygunluğunu kapsar. En güçlü çeldirici olan dijital medya ve basın yönetimi ise kriz dönemlerindeki dış iletişim süreçleriyle ilgilidir.",
+      "ilgili_kavramlar": [
+        "Okulda Çevre Sağlığı",
+        "Fiziksel Ortam",
+        "Okul Sağlığı"
+      ]
+    },
+    {
+      "id": "eb-t26-s05",
+      "kazanim": "Okulda kriz tanımı ve göreceli yapısını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okullarda kriz kavramı ve kriz yönetimiyle ilgili;\n\nI. Kriz, okulun normal işlevlerini bozan ya da duraksatan, acil ilgi ve çözüm gerektiren sıra dışı bir durumdur.\nII. Her okulun yapısı, kültürü ve çevresi farklı olduğundan kriz tanımlamaları göreceli olarak değişebilir.\nIII. Bir kriz olayının etkileri yalnızca olayın geçtiği derslikle sınırlı kalır; veli ve toplumu etkilemez.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kriz, okulun normal işleyişini sekteye uğratan ve acil müdahale gerektiren beklenmedik durumlardır; her okulun özgün yapısı nedeniyle kriz algısı farklılaşabilir. Üçüncü öncül yanlıştır; çünkü büyük krizler öğrenci ve personel dışında aileler ile tüm toplum üzerinde güçlü etkiler yaratır.",
+      "ilgili_kavramlar": [
+        "Kriz Tanımı",
+        "Kriz Yönetimi",
+        "Okul Kültürü"
+      ]
+    },
+    {
+      "id": "eb-t26-s06",
+      "kazanim": "Okul Sağlığı Hizmetleri İşbirliği Protokolü esaslarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "MEB ve Sağlık Bakanlığı arasında yürütülen Okul Sağlığı Hizmetleri İşbirliği Protokolü ve Okulda Sağlığın Korunması ve Geliştirilmesi Programı ile ilgili;\n\nI. Çocukların bedenen, ruhen ve sosyal yönden tam iyilik halinde olmalarını ve sağlıklı çevrede gelişimlerini hedefler.\nII. Öğrencilerin yıllık periyodik muayene ve izlemlerinin kayıtlı oldukları aile hekimleri tarafından yapılmasını öngörür.\nIII. Yalnızca öğrenci sağlığını gözetir; okul çalışanları ve velilere yönelik sağlık teşvikini dışarıda bırakır.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Program, öğrencilerin bedensel, ruhsal ve sosyal yönden tam iyilik halini hedeflemekte ve periyodik izlemlerin aile hekimlerince sürdürülmesini öngörmektedir. Üçüncü öncül yanlıştır; çünkü 2017/10 sayılı Genelge kapsamında öğrencilerle birlikte okul çalışanları ve velilerin de sağlıklı beslenme ve hareketli yaşam konularında teşvik edilmesi amaçlanır.",
+      "ilgili_kavramlar": [
+        "Okul Sağlığı Protokolü",
+        "Aile Hekimi",
+        "Sağlıklı Yaşam"
+      ]
+    },
+    {
+      "id": "eb-t26-s07",
+      "kazanim": "Kriz sürecinde okul müdürünün görev ve yetkilerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okulda yaşanan bir kriz durumunda okul müdürünün görevleri arasında;\n\nI. Kriz ekibini göreve çağırıp yürütülecek çalışmaları koordine etmek,\nII. İlçe ve gerekirse il millî eğitim müdürlüğüne bilgi vermek ve güvenlik birimleriyle işbirliği yapmak,\nIII. Üst birimlerin onayını almadan olayın tüm ayrıntılarını doğrudan basına açıklamak\n\ngörevlerinden hangileri yer alır?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Okul müdürü kriz ekibini harekete geçirerek koordinasyonu sağlar, üst birimlere bilgi verir ve güvenlik ile ilgili kurumlarla işbirliği yürütür. Üçüncü öncül yanlıştır; çünkü okul müdürü basın açıklamasını ancak millî eğitim müdürlüğünün onayını alarak yapmalıdır.",
+      "ilgili_kavramlar": [
+        "Okul Müdürünün Görevleri",
+        "Kriz Ekibi",
+        "Basın Açıklaması"
+      ]
+    },
+    {
+      "id": "eb-t26-s08",
+      "kazanim": "Kriz olayının okulda duyurulması ilkelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okulda yaşanan bir kriz olayının duyurulması sürecinde dikkat edilmesi gereken kurallarla ilgili;\n\nI. Olay okul saatleri dışında gerçekleşmişse öğretmenler okula gelmeden önce telefon zinciri gibi yöntemlerle bilgilendirilmelidir.\nII. Öğrenciler öğretmenler aracılığıyla mümkün olduğunca aynı anda ve doğru bilgilerle haberdar edilerek söylentiler önlenmelidir.\nIII. Ölüm ve intihar gibi ağır kriz olayları vakit kaybetmeden genel okul mikrofonundan anons edilmelidir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Kriz duyurusunda öğretmenlerin okul öncesi bilgilendirilmesi ve öğrencilerin söylentileri engellemek amacıyla sınıf ortamında aynı anda doğru bilgiyle aydınlatılması esastır. Üçüncü öncül yanlıştır; çünkü ölüm ve intihar gibi olayların genel mikrofon veya toplu toplantılarla anons edilmemesi gerekir.",
+      "ilgili_kavramlar": [
+        "Kriz Duyurusu",
+        "Telefon Zinciri",
+        "Doğru Bilgilendirme"
+      ]
+    },
+    {
+      "id": "eb-t26-s09",
+      "kazanim": "Kriz yönetiminde rehberlik öğretmeninin rollerini belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul kriz ekibinde yer alan rehberlik öğretmeninin kriz sürecindeki görevleri arasında;\n\nI. Krizden en çok etkilenen sınıfları belirleyip ziyaret etmek ve öğretmenlere destek vermek,\nII. Etkilenen çocukların aileleriyle bağlantı kurarak kayıt tutma ve izleme çalışmaları yapmak,\nIII. İlçe kriz ekibi ile iletişim kurmak ve okul idaresinin bilgilendirme sürecine yardımcı olmak\n\nfaaliyetlerinden hangileri yer alır?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Rehberlik öğretmeni kriz sırasında etkilenen sınıfları belirler, öğretmen ve ailelerle iletişim kurar, kayıt ve izleme çalışmalarını yürütür ve ilçe kriz ekibiyle koordinasyona destek olur. Bu nedenle verilen üç öncülün tümü doğrudur.",
+      "ilgili_kavramlar": [
+        "Rehberlik Öğretmeni",
+        "Kriz Ekibi",
+        "Psikososyal İzleme"
+      ]
+    },
+    {
+      "id": "eb-t26-s10",
+      "kazanim": "Okul sağlığı eğitimi ve kayıtlarının kapsamını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul sağlığı hizmetleri kapsamındaki eğitim ve kayıt uygulamalarıyla ilgili;\n\nI. Sağlıklı beslenme, kişisel hijyen, kazalardan korunma ve ilk yardım konuları öğrencilere kazandırılmalıdır.\nII. Her öğrenci için yapılan muayene, gözlem, aşı ve tedavi bilgileri kişisel dosyalarda saklanmalıdır.\nIII. Okulda kazalardan korunma için önlem almak yeterli olup ilk yardım imkânlarının bulundurulmasına gerek yoktur.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Okul sağlığı eğitimi beslenme, hijyen, kazalardan korunma ve ilk yardım gibi temel başlıkları içerir; öğrenciye ait sağlık verileri de kişisel dosyalarda düzenli olarak saklanır. Üçüncü öncül yanlıştır; çünkü kazalarla ilgili hizmetler eğitim ve önlemin yanında okulda ilk yardım imkânlarının bulundurulmasını da gerektirir.",
+      "ilgili_kavramlar": [
+        "Sağlık Eğitimi",
+        "Sağlık Kayıtları",
+        "İlk Yardım"
+      ]
+    },
+    {
+      "id": "eb-t26-s11",
+      "kazanim": "Afet ve risk azaltma aşamasına yönelik yönetsel kararları analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Deprem riski yüksek bir bölgede görev yapan okul müdürü, henüz bir afet yaşanmadan önce sınıflardaki dolap ve kitaplıkları duvarlara sabitletmiş, tahliye ve acil çıkış planlarını her katta görünür noktalara astırmıştır. Müdürün gerçekleştirdiği bu çalışmalar kriz yönetimi sürecinin hangi boyutuna örnek oluşturur?",
+      "siklar": {
+        "A": "Kriz sonrası basın bülteni yayınına",
+        "B": "Krize hazırlık ve risk azaltma aşamasına",
+        "C": "Kriz anında doğrudan söndürme müdahalesine",
+        "D": "Yalnızca afet sonrası psikolojik izlemeye",
+        "E": "Krizi tamamen yok sayma davranışına"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Eşyaların sabitlenmesi ve acil çıkış planlarının asılması gibi önlemler afet öncesinde can ve mal kaybını azaltmaya dönük krize hazırlık ve risk azaltma çalışmalarıdır. En güçlü çeldirici olan kriz anında doğrudan müdahale ise olay gerçekleştiği anda yürütülen tahliye ve kurtarma görevlerini kapsar.",
+      "ilgili_kavramlar": [
+        "Risk Azaltma",
+        "Krize Hazırlık",
+        "Tahliye Planı"
+      ]
+    },
+    {
+      "id": "eb-t26-s12",
+      "kazanim": "Okulda yangın anındaki krize müdahale uygulamasını değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulun kalorifer dairesinde çıkan yangın sırasında görevli personelin önceden belirlenen sorumlulukları doğrultusunda yangına ilk müdahaleyi yapması ve nöbetçi öğretmenlerin öğrencileri belirlenen tahliye planına göre güvenli toplanma alanına yönlendirmesi aşağıdaki aşamalardan hangisiyle ilgilidir?",
+      "siklar": {
+        "A": "Uzun dönemli bina bakım planlamasına",
+        "B": "Yeni eğitim yılı sağlık kaydı tutmaya",
+        "C": "Kriz anında ilk müdahale aşamasına",
+        "D": "Öğrenci beslenme ve hijyen denetimine",
+        "E": "Yıllık güvenlik tahkikatı yapılmasına"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kriz esnasında görevli personelin sorumluluk alanına göre harekete geçmesi ve okulun planlı biçimde boşaltılması doğrudan krize müdahale aşamasını oluşturur. En güçlü çeldirici olan yıllık güvenlik tahkikatı ise kriz anındaki acil eylem değil, eğitim yılı başında yapılan önleyici personel kontrolüdür.",
+      "ilgili_kavramlar": [
+        "Krize Müdahale",
+        "Tahliye",
+        "Acil Durum"
+      ]
+    },
+    {
+      "id": "eb-t26-s13",
+      "kazanim": "Okul ortamındaki güvenlik risklerinin çeşitliliğini yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Eski bir binada eğitim veren ve laboratuvarı, atölyesi ile yoğun cadde kenarında bahçesi bulunan bir meslek lisesinde müdür yardımcısı risk değerlendirmesi yapacaktır. Okul güvenliği anlayışı gereği bu değerlendirmede müdür yardımcısının öncelikle aşağıdakilerden hangisini dikkate alması beklenir?",
+      "siklar": {
+        "A": "Sadece öğretmenlerin hizmet puanı sırasını",
+        "B": "Yalnızca kütüphanedeki roman sayısını",
+        "C": "Sadece ilçe dışı gezi bütçesi tutarını",
+        "D": "Fiziksel alanlara özgü farklı riskleri",
+        "E": "Yalnızca yıl sonu mezuniyet törenini"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Okulların bina yapısı, atölye, laboratuvar, bahçe ve çevre trafiği gibi alanları büyük farklılıklar gösterdiğinden her okulun taşıdığı sağlık ve güvenlik riskleri ile alınacak önlemler de bu alanlara özgü olarak belirlenmelidir. En güçlü çeldirici olan ilçe dışı gezi bütçesi ise okulun günlük fiziksel alan riskleriyle doğrudan ilişkili değildir.",
+      "ilgili_kavramlar": [
+        "Risk Değerlendirme",
+        "Okul Güvenliği",
+        "Fiziksel Alanlar"
+      ]
+    },
+    {
+      "id": "eb-t26-s14",
+      "kazanim": "Kriz sırasında öğretmenin sınıf içi rolünü uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okulda yaşanan ve öğrencileri tedirgin eden bir olayın ardından sınıf öğretmeni, öğrencilere söylentileri yalanlayarak doğru bilgi vermiş, gereksiz ayrıntılara girmeden soruları yanıtlamış ve öğrencilerin duygularını ifade etmesine izin vermiştir. Öğretmenin bu süreçte aşağıdakilerden hangisini yapması **uygun değildir**?",
+      "siklar": {
+        "A": "Uygun tepki vermede öğrencilere model olmak",
+        "B": "Destek gereken öğrencileri belirleyip yönlendirmek",
+        "C": "Öğrencilerin sorularına sakin biçimde yanıt vermek",
+        "D": "Okul kriz ekibiyle işbirliğini sürdürmek",
+        "E": "Korkuyu artıran doğrulanmamış ayrıntılar aktarmak"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Öğretmenin kriz anında doğru bilgiyle söylentileri önlemesi, duyguların ifadesine izin vermesi ve destek gereken öğrencileri belirlemesi beklenir; doğrulanmamış ve korku uyandıran ayrıntılar paylaşmak öğrencilerin travmasını derinleştirir. En güçlü çeldirici olan okul kriz ekibiyle işbirliğini sürdürmek ise öğretmenin temel sorumlulukları arasındadır.",
+      "ilgili_kavramlar": [
+        "Öğretmenin Rolü",
+        "Kriz İletişimi",
+        "Psikososyal Destek"
+      ]
+    },
+    {
+      "id": "eb-t26-s15",
+      "kazanim": "Okulda görevli özel güvenlik personelinin hazırlık esaslarını değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yeni eğitim-öğretim yılı başında okul müdürü, okulda görev yapacak özel güvenlik görevlilerinin güvenlik tahkikatlarının yaptırıldığını kontrol etmiş ve terör, şiddet ile asayiş olaylarına hazırlıklı olmaları için ilgili protokol kapsamında yıllık eğitimlere katılımlarını sağlamıştır. Bu uygulama aşağıdaki güvenlik ilkelerinden hangisiyle doğrudan örtüşür?",
+      "siklar": {
+        "A": "Önleyici ve hazırlıklı güvenlik anlayışı",
+        "B": "Olay sonrası yalnızca rapor tutma tutumu",
+        "C": "Yetkiyi tamamen dış medyaya devretme",
+        "D": "Okul içi iletişimi tamamen sonlandırma",
+        "E": "Yalnızca akademik başarıya odaklanma"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Görevlilerin dönem başında tahkikatlarının yapılması ve her yıl şiddet ile asayiş olaylarına karşı eğitim almaları, kriz yaşanmadan önce riski azaltmaya yönelik önleyici ve hazırlıklı güvenlik anlayışını yansıtır. En güçlü çeldirici olan olay sonrası rapor tutma tutumu ise risk gerçekleşmeden önceki hazırlık sürecini içermez.",
+      "ilgili_kavramlar": [
+        "Özel Güvenlik",
+        "Önleyici Güvenlik",
+        "Güvenlik Tahkikatı"
+      ]
+    }
+  ]
+}

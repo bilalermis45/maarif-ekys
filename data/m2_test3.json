@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-2",
+  "modul_adi": "Erdem-Değer-Eylem Çerçevesi",
+  "test_no": 3,
+  "test_adi": "İnsan (Huzurlu İnsan) Değer Alanı I — Tasarruf, Sabır ve Mahremiyet",
+  "sorular": [
+    {
+      "id": "m2-t3-s01",
+      "kazanim": "Tasarruf değerinin yer aldığı değer alanını ve temel kapsamını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Erdem-Değer-Eylem Çerçevesi'ne göre 'Tasarruf' değeri aşağıdaki değer alanlarından hangisi içinde sınıflandırılmıştır?",
+      "siklar": {
+        "A": "Fiziksel Çevre (Yaşanabilir Çevre)",
+        "B": "Aile ve Sosyal Çevre (Huzurlu Aile ve Toplum)",
+        "C": "İnsan (Huzurlu İnsan)",
+        "D": "Çatı Değerler Alanı",
+        "E": "Ekonomik ve Finansal Okuryazarlık Alanı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de kişisel hayat açısından önemli olan tasarruf, sabır, mahremiyet, mütevazılık, sağlıklı yaşam ve çalışkanlık değerlerinin 'İnsan (Huzurlu İnsan)' değer alanında yer aldığı belirtilir. Tasarruf, enerji ve kaynak kullanımıyla ilişkili olduğu için sıkça Fiziksel Çevre ile karıştırılsa da metinde daha çok katkı sağladığı alan dikkate alınarak İnsan alanına yerleştirilmiştir.",
+      "ilgili_kavramlar": ["D17 Tasarruf", "İnsan Değer Alanı", "Huzurlu İnsan", "Değer Alanları"]
+    },
+    {
+      "id": "m2-t3-s02",
+      "kazanim": "Sabır değerinin Ek-12'deki alt değer başlıklarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ek-12 Erdem-Değer-Eylem Tabloları'na göre 'D12. Sabır' değerinin alt boyutları aşağıdakilerin hangisinde doğru olarak verilmiştir?",
+      "siklar": {
+        "A": "Olumlu bakış açısına sahip olmak — Düşünce, duygu ve davranışlarında kontrollü olmak — İstikrarlı olmak",
+        "B": "Azimli olmak — Planlı olmak — Araştırmacı ve sorgulayıcı olmak — Çalışmalarda aktif rol almak",
+        "C": "Kendini tanımak — Gösteriş ve övünmekten kaçınmak — İnsan ilişkilerinde yapıcı olmak",
+        "D": "Bilinçli tüketici olmak — İsraftan kaçınmak — Sahip olduklarının değerini bilmek",
+        "E": "Vicdanlı olmak — Şefkatli olmak — İnsanı ve doğayı sevmek ile doğadaki tüm canlıların yaşam haklarını savunmak"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ek-12'de D12. Sabır değeri; olumlu bakış açısına sahip olmak (D12.1), düşünce, duygu ve davranışlarında kontrollü olmak (D12.2) ve istikrarlı olmak (D12.3) olmak üzere üç alt değerden oluşur. Azimli, planlı ve araştırmacı olmak ise aynı değer alanındaki D3. Çalışkanlık değerinin alt boyutlarıdır.",
+      "ilgili_kavramlar": ["D12 Sabır", "Olumlu Bakış Açısı", "İstikrarlı Olmak", "Duygu Kontrolü"]
+    },
+    {
+      "id": "m2-t3-s03",
+      "kazanim": "Mahremiyet değerinin Ek-12'deki dört alt değer boyutunu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Ek-12'ye göre 'D8. Mahremiyet' değerinin alt boyutları arasında aşağıdakilerden hangisi **bulunmaz**?",
+      "siklar": {
+        "A": "Kişisel özgürlük alanını korumak",
+        "B": "Kişisel bilgilerin gizliliğini korumak",
+        "C": "Aile içi ilişkilerde özel alanı dikkate almak",
+        "D": "Sosyal ilişkilerde kişisel alanları korumak",
+        "E": "Ekonomik sırları gizli tutmak"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ek-12'de D8. Mahremiyet değerinin dört alt boyutu; kişisel özgürlük alanını korumak (D8.1), kişisel bilgilerin gizliliğini korumak (D8.2), aile içi ilişkilerde özel alanı dikkate almak (D8.3) ve sosyal ilişkilerde kişisel alanları korumak (D8.4) olarak belirlenmiştir. Ekonomik sırları saklamaya yönelik bir alt boyut Ek-12'de yer almaz.",
+      "ilgili_kavramlar": ["D8 Mahremiyet", "Kişisel Bilgilerin Gizliliği", "Özel Alan"]
+    },
+    {
+      "id": "m2-t3-s04",
+      "kazanim": "Sabır değerinin edilgenlik değil etkin mücadele ve bilinçli bekleyiş olduğunu analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ek-12'deki 'D12. Sabır' değerinin eylem göstergelerine göre sabır kavramı hakkında aşağıdakilerden hangileri doğrudur?\n\nI. Sabrın yanlışa boyun eğmek değil, onunla mücadele etmek anlamına geldiği vurgulanır.\nII. Sabrın bilinçli ve etkin bir bekleyiş süreci olduğu kabul edilir.\nIII. Değiştirebileceği ve değiştiremeyeceği olayları ayırt etmek ile sorun değil çözüm odaklı düşünmek sabır kapsamında yer alır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ek-12'de D12.3.4 'Sabrın yanlışa boyun eğmek değil onunla mücadele etmek anlamına geldiğini bilir', D12.3.5 'Sabrın bilinçli ve etkin bir bekleyiş süreci olduğunu fark eder', D12.1.3 ve D12.1.4 ise değiştirebileceği-değiştiremeyeceği olayları ayırt etmeyi ve çözüm odaklı düşünmeyi doğrudan Sabır göstergeleri arasında sayar. Bu göstergeler sabrın pasif bir kabulleniş olmadığını net biçimde ortaya koyar.",
+      "ilgili_kavramlar": ["D12 Sabır", "Etkin Bekleyiş", "Yanlışla Mücadele", "Çözüm Odaklılık"]
+    },
+    {
+      "id": "m2-t3-s05",
+      "kazanim": "Mahremiyet değerinde suç teşkil eden durumların gizlilik sınırını ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ek-12 Erdem-Değer-Eylem Tabloları'ndaki 'D8. Mahremiyet' eylem göstergeleri dikkate alındığında aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Sosyal medyada kişisel bilgi, belge ve fotoğrafların erişilebilirliğini sınırlamak dijital mahremiyet kapsamındadır.",
+        "B": "Aile içi ilişkilerde suç teşkil edecek bir durumun dahi aile gizliliği adına kesinlikle dışarıya bildirilmemesi gerekir.",
+        "C": "Siber zorbalık içeren davranışlardan kaçınmak ve zorbalığa maruz kaldığında yardım istemek bu değerin göstergelerindendir.",
+        "D": "Başka insanların özel hayatını ve kusurlarını öğrenmeye çalışmamak sosyal ilişkilerde kişisel alanları koruma boyutundadır.",
+        "E": "Kendisiyle paylaşılan sosyal, kurumsal ya da kişisel bilgileri üçüncü kişilerle paylaşmamak gizliliği koruma gereğidir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ek-12'de D8.3.3 göstergesi açıkça 'Aile içi ilişkilerde gizliliğe önem verir, suç teşkil edecek bir durumu gizli tutmamasını gizliliğin bir ihlali değil gereği olarak değerlendirir.' ifadesini içerir. Dolayısıyla suç teşkil eden bir durumun gizli tutulmaması mahremiyet ihlali sayılmaz; aksine gizliliğin doğru sınırının bir gereğidir.",
+      "ilgili_kavramlar": ["D8.3.3 Gizlilik Sınırı", "D8 Mahremiyet", "Siber Zorbalık", "Dijital Mahremiyet"]
+    },
+    {
+      "id": "m2-t3-s06",
+      "kazanim": "Tasarruf değerinin bilinçli tüketim, zaman ve geri dönüşüm göstergelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Ek-12'deki 'D17. Tasarruf' değerinin eylem göstergeleri arasında aşağıdakilerden hangileri yer alır?\n\nI. Harcamalarında fiş ya da fatura alır ve aynı nitelikteki ürünler arasından yerli ve sürdürülebilirliğe katkısı olanı tercih eder.\nII. Zamanı verimli kullanmak için planlama yapar ve kullanım ömrünü tamamlamış ürünleri dönüştürür.\nIII. İhtiyaçlarını karşıladıktan sonra maddi kaynaklarının bir kısmıyla birikim yapar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ek-12'de D17. Tasarruf değeri yalnızca para biriktirmeyi değil; fiş/fatura alma ve yerli-sürdürülebilir ürün seçme (D17.1.2, D17.1.4), zamanı verimli kullanma (D17.2.3), birikim yapma (D17.2.6) ve kullanım ömrü biten ürünleri dönüştürme (D17.3.3) göstergelerinin tümünü kapsar. Zaman tasarrufu ve dönüşüm maddeleri sıklıkla yalnızca Çalışkanlık veya Temizlik altında sanılsa da D17'de açıkça yer alır.",
+      "ilgili_kavramlar": ["D17 Tasarruf", "Bilinçli Tüketici", "Zaman Yönetimi", "Dönüştürme"]
+    },
+    {
+      "id": "m2-t3-s07",
+      "kazanim": "Tasarruf değerinin üç alt boyutu arasındaki ayrımı çözümleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ek-12'de yer alan 'Satın alacağı ürünleri belirlerken isteklerine değil ihtiyaçlarına öncelik verir' ve 'Emek verilerek elde edilenlere değer verir' eylem göstergeleri sırasıyla D17. Tasarruf değerinin hangi alt boyutlarına aittir?",
+      "siklar": {
+        "A": "İsraftan kaçınmak — Bilinçli tüketici olmak",
+        "B": "Bilinçli tüketici olmak — Sahip olduklarının değerini bilmek",
+        "C": "Sahip olduklarının değerini bilmek — İsraftan kaçınmak",
+        "D": "Bilinçli tüketici olmak — İsraftan kaçınmak ve kanaat etmek",
+        "E": "İsraftan kaçınmak — Sahip olduklarının değerini bilmek ve korumak"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ek-12'ye göre istekler yerine ihtiyaçlara öncelik verme (D17.1.3) 'Bilinçli tüketici olmak' alt boyutunda; emek verilerek elde edilenlere değer verme (D17.3.1) ise 'Sahip olduklarının değerini bilmek' alt boyutunda yer alır. 'İsraftan kaçınmak' (D17.2) alt boyutu ise kanaat etme, gıda ve enerji israfını önleme, bütçe planlama ve birikim yapma eylemlerine odaklanır.",
+      "ilgili_kavramlar": ["D17.1 Bilinçli Tüketici", "D17.3 Sahip Olduklarının Değerini Bilmek", "D17.2 İsraftan Kaçınmak"]
+    },
+    {
+      "id": "m2-t3-s08",
+      "kazanim": "Mahremiyet değerinin dijital ve kurumsal bilgi gizliliği ilkelerini yönetici senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda bazı öğretmenlerin, öğrencilerin akademik puan listeleri ile özel rehberlik görüşme notlarını veli iletişim gruplarında ve kişisel sosyal medya hesaplarında izinsiz paylaştığı tespit edilmiştir. Okul müdürü bu durumu önlemek için öğretmenlere yönelik bir bilgilendirme toplantısı düzenlemiştir. Müdürün bu toplantıda doğrudan referans vereceği Ek-12 değeri ve ilgili alt boyutu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "D6. Dürüstlük — Doğru ve güvenilir olmak",
+        "B": "D14. Saygı — Çevresine, millî ve manevi değerlerine saygı duymak",
+        "C": "D16. Sorumluluk — Kendine karşı görevlerini yerine getirmek",
+        "D": "D8. Mahremiyet — Kişisel bilgilerin gizliliğini korumak",
+        "E": "D2. Aile Bütünlüğü — Aile içi iletişimi güçlendirmek ve istişare etmek"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Senaryodaki ihlal, Ek-12'deki D8.2 'Kişisel bilgilerin gizliliğini korumak' alt boyutunda yer alan kurumsal/kişisel bilgileri üçüncü kişilerle paylaşmama (D8.2.4), dijital araçları güvenli kullanma (D8.2.2) ve dijital mahremiyet ihlalinin yasal sorumluluğunu bilme (D8.2.5) göstergeleriyle doğrudan örtüşür. Dürüstlük değerinin doğru ve güvenilir olmak boyutu ise yalan-hileden kaçınma ve söz-davranış tutarlılığına odaklandığı için güçlü ama ikincil bir çeldiricidir.",
+      "ilgili_kavramlar": ["D8.2 Kişisel Bilgilerin Gizliliği", "Dijital Mahremiyet", "Kurumsal Bilgi Güvenliği"]
+    },
+    {
+      "id": "m2-t3-s09",
+      "kazanim": "Tasarruf değerini okul çapında eylem projesi senaryosunda analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü, okul kantininde ve yemekhanesinde artan gıda kaybını önlemek, sınıflarda gereksiz aydınlatma kullanımını azaltmak ve atıl durumdaki okul malzemelerini yeniden kullanılabilir ürünlere dönüştürmek amacıyla öğrenci kulüpleriyle ortak bir eylem planı başlatmıştır. Bu planın doğrudan hizmet ettiği değer ve bu değerin Ortak Metin'deki değer alanı aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+      "siklar": {
+        "A": "D17. Tasarruf — İnsan (Huzurlu İnsan)",
+        "B": "D17. Tasarruf — Fiziksel Çevre (Yaşanabilir Çevre)",
+        "C": "D5. Duyarlılık — İnsan (Huzurlu İnsan) ve Sürdürülebilir Yaşam",
+        "D": "D18. Temizlik — Aile ve Sosyal Çevre (Huzurlu Aile ve Toplum)",
+        "E": "D16. Sorumluluk — Fiziksel Çevre (Yaşanabilir Çevre) ve Kaynak Yönetimi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Gıda israfını önleme (D17.2.2), enerji tasarrufu planı uygulama (D17.2.4) ve kullanım ömrü biten ürünleri dönüştürme (D17.3.3) doğrudan D17. Tasarruf değerinin eylem göstergeleridir; Ortak Metin'de Tasarruf değeri Fiziksel Çevre alanında değil 'İnsan (Huzurlu İnsan)' değer alanında yer alır. Bu alan ayrımı sınavlarda en sık karıştırılan noktalardan biridir.",
+      "ilgili_kavramlar": ["D17 Tasarruf", "Huzurlu İnsan", "İsraftan Kaçınmak", "Değer Alanı Ayrımı"]
+    },
+    {
+      "id": "m2-t3-s10",
+      "kazanim": "Sabır değerinin problem çözme, metanet ve sebat göstergelerini okul senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir meslek lisesinde robotik yarışmasına hazırlanan öğrenci ekibi, prototipleri iki kez arızalanınca moral bozukluğu yaşamıştır. Danışman öğretmen, öğrencilerin öfke ve umutsuzluk tepkilerini dengelemelerine rehberlik ederek bu aksaklığı bir öğrenme fırsatı olarak görmelerini, değiştirebilecekleri teknik hatalara çözüm odaklı yaklaşmalarını ve yarışma gününe dek çalışmalarında sebat etmelerini sağlamıştır. Öğretmenin desteklediği bu süreç Ek-12'deki hangi değerin göstergelerini bütünüyle yansıtır?",
+      "siklar": {
+        "A": "D10. Mütevazılık",
+        "B": "D12. Sabır",
+        "C": "D11. Özgürlük",
+        "D": "D9. Merhamet",
+        "E": "D13. Sağlıklı Yaşam ve Psikolojik Dayanıklılık"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Senaryoda yer alan zorlukları öğrenme fırsatı olarak görme (D12.1.5), değiştirebileceği olayları ayırt edip çözüm odaklı düşünme (D12.1.3-4), duygularını dengeleyerek tepkilerini yönetme (D12.2.1) ve çalışmalarında sebat etme (D12.3.2) eylemlerinin tamamı D12. Sabır değerinin alt göstergeleridir. Mütevazılık daha çok kendini bilme ve kibirden kaçınmaya, özgürlük ise cesaret, girişimcilik ve hak sınırlarına odaklanır.",
+      "ilgili_kavramlar": ["D12 Sabır", "Sebat", "Duygu Yönetimi", "Öğrenme Fırsatı"]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-guncel",
+  "modul_adi": "Güncel Olaylar ve Genel Kültür Bilgileri",
+  "test_no": 21,
+  "test_adi": "Güncel & Kültür — Seri 6 (Uluslararası Örgütler, Ödüller, Bilim ve Sanat)",
+  "sorular": [
+    {
+      "id": "gk-t21-s01",
+      "kazanim": "Türk müzecilik ve güzel sanatlar eğitiminin öncü isimlerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1883 yılında Sanayi-i Nefise Mektebi ile ilk Türk müzesi olan İstanbul Arkeoloji Müzeleri'ni kurarak müdürlüklerini üstlenen ve Türk müzeciliğinin kurucusu kabul edilen isim aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İlk Türkçe gazete yayıncısı Agah Efendi",
+        "B": "Ünlü şair ve yazar İbrahim Şinasi",
+        "C": "Türk müzecilik öncüsü Osman Hamdi Bey",
+        "D": "İlk matbaacı bilgin İbrahim Müteferrika",
+        "E": "İlk açık hava müzecisi Halet Çambel"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Osman Hamdi Bey, 1883'te Sanayi-i Nefise Mektebi'ni (günümüz Mimar Sinan Güzel Sanatlar Üniversitesi) ve İstanbul Arkeoloji Müzeleri'ni kurmuş, Türk müzeciliğinin kurucusu sayılmıştır. Halet Çambel ise Türkiye'nin ilk açık hava müzesini kuran arkeologdur.",
+      "ilgili_kavramlar": ["Osman Hamdi Bey", "Sanayi-i Nefise", "Müzecilik"]
+    },
+    {
+      "id": "gk-t21-s02",
+      "kazanim": "Türkiye'de müzik ve sahne sanatları kurumlarının tarihçesini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye coğrafyasında ilk konservatuvar olarak 1917 yılında İstanbul'da kurulan ve daha sonra 1927'de Belediye Konservatuvarı'na dönüştürülen kurum aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Borsa öncüsü Dersaadet Tahvilat Borsası",
+        "B": "İlk güzel sanatlar okulu Sanayi-i Nefise",
+        "C": "Türk dili vakfı Yunus Emre Enstitüsü",
+        "D": "Osmanlı ilk gazetesi Takvim-i Vakayi",
+        "E": "İlk konservatuvar kurumu Darülelhan"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Darülelhan, 1917 yılında İstanbul'da kurulan ilk konservatuvar olup 1927'de Belediye Konservatuvarı'na dönüştürülmüştür. Ankara'da ise 1936'da Millî Eğitim Bakanlığına bağlı olarak Devlet Konservatuvarı faaliyete başlamıştır.",
+      "ilgili_kavramlar": ["Darülelhan", "Konservatuvar", "Sanat Kurumları"]
+    },
+    {
+      "id": "gk-t21-s03",
+      "kazanim": "Avrupa Konseyi ve uluslararası örgütlerin temel organlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "İnsan hakları, demokrasi ve hukukun üstünlüğünü savunan Avrupa Konseyi'nin danışma ve tartışma organı olarak görev yapan yapı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Avrupa Konseyi Parlamenter Meclisi organı",
+        "B": "Birleşmiş Milletler Güvenlik Konseyi",
+        "C": "Ekonomik iş birliği forumu G-20 platformu",
+        "D": "Türk Devletleri Teşkilatı Sekreteryası",
+        "E": "Küresel kültür örgütü olarak UNESCO"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Avrupa Konseyi Parlamenter Meclisi, Avrupa Konseyi'nin danışma ve tartışma organıdır. UNESCO ise Birleşmiş Milletler'in eğitim, bilim ve kültür alanlarında faaliyet gösteren uzmanlık kuruluşudur.",
+      "ilgili_kavramlar": ["Avrupa Konseyi", "Parlamenter Meclis", "Uluslararası Örgütler"]
+    },
+    {
+      "id": "gk-t21-s04",
+      "kazanim": "Türkiye'nin doğal kültür varlıklarını ve bulundukları illeri tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Dünyanın en uzun ikinci kanyonu olma özelliğini taşıyan Ulubey Kanyonu, Türkiye'nin aşağıdaki hangi il sınırları içerisinde yer almaktadır?",
+      "siklar": {
+        "A": "Salda Gölü ile ünlü olan Burdur ili",
+        "B": "Arslantepe Höyüğü bulunan Malatya ili",
+        "C": "Deyrulzafaran Manastırlı Mardin ili",
+        "D": "Ulubey Kanyonu'nun bulunduğu Uşak ili",
+        "E": "Bilişim Vadisi'ne ev sahipliği yapan Kocaeli"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Dünyanın en uzun ikinci kanyonu kabul edilen Ulubey Kanyonu Uşak ili sınırlarında yer almaktadır. Deyrulzafaran Süryani Manastırı Mardin'de, Arslantepe Höyüğü Malatya'da, Salda Gölü ise Burdur'dadır.",
+      "ilgili_kavramlar": ["Ulubey Kanyonu", "Uşak", "Doğal Miras"]
+    },
+    {
+      "id": "gk-t21-s05",
+      "kazanim": "Uluslararası örgütlerin merkezlerini ve temel görev alanlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Başlıca uluslararası kuruluşların merkezleri ve görev alanlarına ilişkin;\n\nI. Birleşmiş Milletler Güvenlik Konseyi'nin genel merkezi New York şehrindedir.\nII. Avrupa Birliği'nin kurumsal merkezi Brüksel şehrinde bulunmaktadır.\nIII. UNESCO'nun temel görevi yalnızca üye ülkeler arasındaki askerî savunma bütçelerini yönetmektir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Birleşmiş Milletler Güvenlik Konseyi'nin merkezi New York'ta, Avrupa Birliği'nin merkezi ise Brüksel'dedir. UNESCO askerî savunma bütçelerini yöneten bir örgüt değil, insanlığın ortak mirası olan doğa ve kültür varlıklarının korunması ile eğitim, bilim ve kültür iş birliğini yürüten kuruluştur.",
+      "ilgili_kavramlar": ["BM Güvenlik Konseyi", "Avrupa Birliği", "UNESCO"]
+    },
+    {
+      "id": "gk-t21-s06",
+      "kazanim": "Türkiye'ye uluslararası bilim ve sanat ödülü kazandıran isimleri eşleştirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'ye uluslararası alanda prestijli ödüller kazandıran isimlere ilişkin;\n\nI. Orhan Pamuk, 2006 yılında Edebiyat alanında Nobel Ödülü kazanmıştır.\nII. Prof. Dr. Aziz Sancar, DNA onarımı üzerine çalışmalarıyla 2015 Nobel Kimya Ödülü'nü almıştır.\nIII. Haluk Bilginer, Uluslararası Emmy Ödülleri'nde en iyi erkek oyuncu seçilen Türk oyuncudur.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Türkiye'ye ilk Nobel Ödülü'nü 2006'da edebiyat dalında Orhan Pamuk, ikinci Nobel Ödülü'nü ise 2015'te kimya ve moleküler biyoloji dalında Prof. Dr. Aziz Sancar getirmiştir. Haluk Bilginer ise Uluslararası Emmy Ödül Töreni'nde en iyi erkek oyuncu ödülünü kazanmıştır.",
+      "ilgili_kavramlar": ["Orhan Pamuk", "Aziz Sancar", "Haluk Bilginer"]
+    },
+    {
+      "id": "gk-t21-s07",
+      "kazanim": "Dünya sanat tarihindeki başyapıtlarla sanatçıları doğru eşleştirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Dünya sanat tarihinin önde gelen eserleri ve sanatçıları hakkında;\n\nI. Mona Lisa tablosuyla tanınan Leonardo da Vinci, resim yanında insan vücudunun oranları ve mühendislik alanlarında da çalışmıştır.\nII. Venüs'ün Doğuşu tablosu İtalyan Rönesans ressamı Sandro Botticelli'nin en ünlü eserlerindendir.\nIII. Çığlık adlı ünlü tablo, İspanyol ressam Pablo Picasso'ya aittir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Leonardo da Vinci çok yönlü bir sanatçı ve bilim insanı olup Mona Lisa'yla tanınır; Sandro Botticelli ise Venüs'ün Doğuşu adlı başyapıtıyla öne çıkar. Çığlık tablosu Pablo Picasso'ya değil Norveçli ressam Edvard Munch'a aittir; Picasso Avignonlu Kızlar ve Guernica gibi eserlerle bilinir.",
+      "ilgili_kavramlar": ["Leonardo da Vinci", "Sandro Botticelli", "Edvard Munch"]
+    },
+    {
+      "id": "gk-t21-s08",
+      "kazanim": "Türkiye'nin ekonomi, teknoloji ve kültür kurumlarının işlevlerini yorumlama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'nin teknoloji, finans ve kültür kurumlarına ilişkin olarak;\n\nI. Yerli otomobil tanıtımıyla birlikte açılışı yapılan Bilişim Vadisi, Kocaeli ilindedir.\nII. Borsa İstanbul'un tarihsel başlangıcı kabul edilen Osmanlı borsası, Dersaadet Tahvilat Borsası'dır.\nIII. Yunus Emre Enstitüsü, yalnızca yabancı ülkelerin döviz kurlarını belirlemek amacıyla kurulmuştur.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Bilişim Vadisi Kocaeli'nde konumlanmıştır; Borsa İstanbul'un tarihsel temeli ise Osmanlı dönemindeki Dersaadet Tahvilat Borsası'na dayanır. Yunus Emre Enstitüsü döviz kuru belirleme kurumu değil, Türkiye'yi, Türk dilini, tarihini, kültürünü ve sanatını yurt dışında tanıtan bir kültür vakfıdır.",
+      "ilgili_kavramlar": ["Bilişim Vadisi", "Dersaadet Tahvilat Borsası", "Yunus Emre Enstitüsü"]
+    },
+    {
+      "id": "gk-t21-s09",
+      "kazanim": "Uluslararası eğitim projeleri ve yazılı kültür tarihini ilişkilendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitim ve yazılı kültür tarihine ilişkin aşağıdaki yargılardan;\n\nI. Uluslararası Öğrenci Değerlendirme Programı (PISA), üç yılda bir uygulanmaktadır.\nII. PICTES, MEB ile AB Türkiye Delegasyonu tarafından yürütülen Suriyeli çocukların eğitim sistemine entegrasyon projesidir.\nIII. M.S. 868 yılında Çin'de basılan Diamond Sutra, dünyada bilinen ilk basılı kitap örneklerinden biridir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "PISA sınavları üçer yıllık dönemlerde uygulanır; PICTES ise MEB ve Avrupa Birliği iş birliğiyle yürütülen entegrasyon destek projesidir. Kuzeybatı Çin'de bulunan ve M.S. 868 tarihli Diamond Sutra da dünya tarihinin bilinen ilk basılı kitaplarından biri kabul edilir.",
+      "ilgili_kavramlar": ["PISA", "PICTES", "Diamond Sutra"]
+    },
+    {
+      "id": "gk-t21-s10",
+      "kazanim": "Türkiye'nin kurucu üyesi olduğu kuruluşları ve dünya mirasını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Küresel iş birliği ve dünya kültür mirasına ilişkin olarak;\n\nI. Birleşmiş Milletler ve Karadeniz Ekonomik İşbirliği Örgütü, Türkiye'nin kurucu üyesi olduğu kuruluşlardandır.\nII. Petra Antik Kenti (Ürdün), Machu Picchu (Peru) ve Taç Mahal (Hindistan) Dünyanın Yeni Yedi Harikası arasında yer alır.\nIII. 2024 Yaz Olimpiyat Oyunları'na ev sahipliği yapan ülke Japonya'dır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Türkiye Birleşmiş Milletler, İslam İşbirliği Teşkilatı ve Karadeniz Ekonomik İşbirliği Örgütü'nün kurucu üyelerindendir; Petra, Machu Picchu ve Taç Mahal de Dünyanın Yeni Yedi Harikası listesinde bulunur. 2024 Yaz Olimpiyat Oyunları'na ev sahipliği yapan ülke Japonya değil Fransa'dır.",
+      "ilgili_kavramlar": ["BM", "KEİ", "Yeni Yedi Harika"]
+    },
+    {
+      "id": "gk-t21-s11",
+      "kazanim": "Uluslararası örgütlerin görevlerini okul projesi bağlamında eşleştirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, Avrupa'daki kardeş okullarla 'Çocuk Hakları ve Kültür Mirası' temalı ortak bir proje yürütmek ister. Müdür yardımcısı, çocukların temel gereksinimlerinin karşılanması ve haklarının savunuculuğu için kaynak hazırlayan kuruluş ile tarihî ve doğal ortak mirasın korunmasını üstlenen kuruluşun adlarını broşüre yazacaktır. Broşürde sırasıyla yer alması gereken uluslararası kuruluşlar aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "NATO savunma örgütü ile KEİ birliği",
+        "B": "IMF para fonu ile Dünya Ticaret Örgütü",
+        "C": "G-20 forumu ile Avrupa Merkez Bankası",
+        "D": "UNICEF çocuk fonu ile UNESCO örgütü",
+        "E": "Avrupa Konseyi ile Dünya Sağlık Örgütü"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "UNICEF çocuk haklarını korumayı ve çocukların temel gereksinimlerini karşılamayı amaçlayan Birleşmiş Milletler fonudur; UNESCO ise insanlığın ortak doğal ve kültürel mirasının korunmasını üstlenir. NATO askerî savunma ittifakı, IMF ise uluslararası mali istikrar kuruluşudur.",
+      "ilgili_kavramlar": ["UNICEF", "UNESCO", "Kardeş Okul Projesi"]
+    },
+    {
+      "id": "gk-t21-s12",
+      "kazanim": "Türkiye'deki sanat eğitimi kurumlarının tarihsel evrimini uygulama senaryosunda sunma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir güzel sanatlar lisesinde 'Türkiye'de Müzik Eğitiminin Kurumsallaşması' konulu panel düzenlenir. Müzik öğretmeni, öğrencilere kronolojik bir poster hazırlatırken 1917 yılında İstanbul'da açılan ilk konservatuvarı başlangıç noktası olarak alır. Posterin devamında 1927 ve 1936 yıllarına ait kurumsal dönüşümleri doğru yansıtmak için öğrencilerin sırasıyla hangi bilgileri eklemesi gerekir?",
+      "siklar": {
+        "A": "Belediye Konservatuvarı ve Ankara Devlet Konservatuvarı",
+        "B": "İstanbul'da Sanayi-i Nefise Mektebi ve Arkeoloji Müzeleri",
+        "C": "Dersaadet Tahvilat Borsası ve İş Bankası şubesi",
+        "D": "Ceride-i Havadis idaresi ve Takvim-i Vakayi matbaası",
+        "E": "Yunus Emre Enstitüsü ve Türk Tarih Kurumu arşivi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1917'te İstanbul'da Darülelhan adıyla kurulan ilk konservatuvar, 1927'de Belediye Konservatuvarı'na dönüştürülmüş; 1936'da ise Ankara'da Millî Eğitim Bakanlığına bağlı Devlet Konservatuvarı faaliyete başlamıştır. Sanayi-i Nefise Mektebi ise 1883'te açılan güzel sanatlar okuludur.",
+      "ilgili_kavramlar": ["Darülelhan", "Belediye Konservatuvarı", "Devlet Konservatuvarı"]
+    },
+    {
+      "id": "gk-t21-s13",
+      "kazanim": "Türk sineması, edebiyatı ve kültür tarihindeki simge değerleri yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede Kültür ve Edebiyat Kulübü, '100 Yılın İz Bırakan Türk Eserleri' başlıklı bir etkinlik planlar. Öğrenciler sinema bölümünde Kültür ve Turizm Bakanlığı oylamasında birinci seçilen filmi, edebiyat bölümünde ise 'Göl Saatleri' ve 'Frankfurt Seyahatnamesi' eserlerinin yazarını tanıtmak istemektedir. Etkinlik programında doğru olarak yer alması gereken film ve yazar ikilisi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Selvi Boylum Al Yazmalım ve Cengiz Aytmatov",
+        "B": "Bir Düğün Gecesi ve Adalet Ağaoğlu",
+        "C": "Gül Yetiştiren Adam ve Rasim Özdenören",
+        "D": "Haluk'un Defteri ve şair Tevfik Fikret",
+        "E": "Susuz Yaz filmi ve şair Ahmet Haşim"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kültür ve Turizm Bakanlığı'nın '100 Yılın En İyi 100 Türk Filmi' oylamasında birinci olan film Susuz Yaz'dır. Göl Saatleri, Bize Göre ve Frankfurt Seyahatnamesi adlı eserlerin yazarı ise Ahmet Haşim'dir; Cengiz Aytmatov ise Selvi Boylum Al Yazmalım ve Gün Olur Asra Bedel eserleriyle tanınan yazardır.",
+      "ilgili_kavramlar": ["Susuz Yaz", "Ahmet Haşim", "Türk Sineması"]
+    },
+    {
+      "id": "gk-t21-s14",
+      "kazanim": "Uluslararası sanat ve spor başarılarını okul rehberlik etkinliğinde kullanma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulda 'İlham Veren İlklerimiz' temalı kariyer gününde iki farklı konuk profili tanıtılır. İlk profilde olimpiyatlara katılan ilk Türk kadın sporcu ve Türkiye'nin ilk açık hava müzesinin kurucusu, ikinci profilde ise Türkiye'ye Eurovision Şarkı Yarışması'ndaki tek birinciliği 2003 yılında Riga'da kazandıran sanatçı anlatılmaktadır. Buna göre panoda yer alması gereken iki isim aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Romancı Adalet Ağaoğlu ve yazar Nuri Pakdil",
+        "B": "Halet Çambel ve sanatçı Sertab Erener",
+        "C": "Elif Ada Güneş ve şair Tevfik Fikret",
+        "D": "Ahmet Muhip Dıranas ve Mevlana Rumi",
+        "E": "Haluk Bilginer ve oyuncu Aziz Sancar"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Olimpiyatlara katılan ilk Türk kadın sporcu ve Türkiye'nin ilk açık hava müzesinin kurucusu Halet Çambel'dir; 2003'te Riga'da Eurovision birinciliğini getiren sanatçı ise Sertab Erener'dir. Elif Ada Güneş ise Mars keşif aracı ekibiyle ilişkili kız çocukları projesiyle anılmaktadır.",
+      "ilgili_kavramlar": ["Halet Çambel", "Sertab Erener", "Eurovision 2003"]
+    },
+    {
+      "id": "gk-t21-s15",
+      "kazanim": "Temel ekonomi ve bilim tarihi kavramlarını yarışma senaryosunda doğru uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesinde düzenlenen bilgi yarışmasının final turunda öğrencilere iki tanım verilir: Birincisi 'sabit kur rejiminde ulusal paranın yabancı paralar karşısında değerinin düşürülmesi', ikincisi '1834-1907 yılları arasında yaşamış ve periyodik tablonun mucidi olarak kabul edilen bilim insanı'dır. Yarışmada tam puan almak isteyen bir öğrencinin vermesi gereken doğru cevap ikilisi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Konvertibilite kavramı ve mucit Thomas Edison",
+        "B": "Enflasyon kavramı ve bilimci Alexander Fleming",
+        "C": "Devalüasyon kavramı ve Dmitri Mendeleyev",
+        "D": "İhracat kavramı ve mucit Blaise Pascal",
+        "E": "Borsa endeksi kavramı ve ressam Vermeer"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Sabit kur rejiminde ulusal paranın yabancı paralar karşısındaki değerinin azaltılmasına devalüasyon denir; periyodik tablonun kurucusu kabul edilen bilim insanı ise Dmitri Mendeleyev'dir. Konvertibilite, bir ülke parasının diğer para birimlerine veya altına kolayca dönüştürülebilme özelliğini ifade eder.",
+      "ilgili_kavramlar": ["Devalüasyon", "Dmitri Mendeleyev", "Konvertibilite"]
+    }
+  ]
+}

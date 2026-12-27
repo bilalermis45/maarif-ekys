@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-3071",
+  "modul_adi": "3071 Sayılı Dilekçe Hakkı Kanunu",
+  "test_no": 5,
+  "test_adi": "3071 Sayılı Kanun — Test 5 (İncelenemeyecek Dilekçeler: Belli Konu İçermeyen, Yargı Görevine Giren, Zorunlu Şartları Taşımayan — m.6)",
+  "sorular": [
+    {
+      "id": "mev-3071-t5-s01",
+      "kazanim": "3071 sayılı Kanun'un 6'ncı maddesinde sayılan incelenemeyecek dilekçe hâllerini diğer durumlardan ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 6'ncı maddesine göre aşağıdakilerden hangisi TBMM veya yetkili makamlarca incelenemeyecek dilekçeler arasında **yer almaz**?",
+      "siklar": {
+        "A": "Belli bir konuyu ve somut talebi ihtiva etmeyen dilekçeler",
+        "B": "Yargı mercilerinin görevine giren konularla ilgili olan dilekçeler",
+        "C": "Dilekçe sahibinin adı ve soyadı bulunmayan dilekçeler",
+        "D": "Dilekçe sahibinin imzası veya adresi bulunmayan dilekçeler",
+        "E": "Konusuyla ilgili olmayan idari makama verilen tam dilekçeler"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "3071 sayılı Kanun'un 6'ncı maddesine göre belli bir konuyu ihtiva etmeyenler (A), yargı mercilerinin görevine giren konularla ilgili olanlar (B) ve 4'üncü maddedeki ad-soyad, imza, iş/ikametgâh adresi şartlarından herhangi birini taşımayanlar (C, D) incelenemez. Buna karşılık konusuyla ilgili olmayan idari makama verilen tam şekilli dilekçe (E) m. 5 uyarınca yetkili makama gönderilerek incelenir.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Madde 6",
+        "İncelenemeyecek Dilekçeler",
+        "Makamda Hata Ayrımı"
+      ]
+    },
+    {
+      "id": "mev-3071-t5-s02",
+      "kazanim": "Yargı mercilerinin görevine giren konulardaki dilekçelerin hukuki sonucunu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 6'ncı maddesine göre yargı mercilerinin görevine giren konularla ilgili olarak idari makamlara veya TBMM'ye verilen dilekçeler hakkında hangi işlem uygulanır?",
+      "siklar": {
+        "A": "İdari makamca otuz gün içinde esastan karara bağlanır",
+        "B": "Doğrudan Adalet Bakanlığına gönderilerek yargılama durdurulur",
+        "C": "Kanunun açık hükmü gereğince incelenemezler",
+        "D": "TBMM Dilekçe Komisyonunca mahkemeye bağlayıcı talimat yazılır",
+        "E": "Dilekçe sahibinin noter onayı getirmesi hâlinde incelemeye alınır"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "3071 sayılı Kanun'un 6'ncı maddesinin (b) bendine göre yargı mercilerinin görevine giren konularla ilgili olan dilekçeler TBMM veya yetkili idari makamlarca incelenemez. Bu düzenleme, Anayasa'nın 138'inci maddesinde güvence altına alınan mahkemelerin bağımsızlığı ve kuvvetler ayrılığı ilkesinin doğrudan bir sonucudur. A ve D şıkları yargı yetkisine müdahale anlamına geldiğinden yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Madde 6/b",
+        "Yargı Görev Alanı",
+        "Kuvvetler Ayrılığı"
+      ]
+    },
+    {
+      "id": "mev-3071-t5-s03",
+      "kazanim": "Belli bir konuyu ihtiva etmeyen dilekçelerin hukuki akıbetini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 6'ncı maddesine göre dilekçe sahibinin adı-soyadı, imzası ve adresi eksiksiz olsa dahi belli bir konuyu ihtiva etmeyen dilekçeler hakkında aşağıdakilerden hangisi geçerlidir?",
+      "siklar": {
+        "A": "Belli bir konuyu ihtiva etmediği için incelenemez",
+        "B": "Şekil şartları tam olduğundan otuz günde esastan incelenir",
+        "C": "İdare tarafından muhtemel konular tahmin edilerek cevaplanır",
+        "D": "Sadece TBMM Dilekçe Komisyonuna gönderilirse incelenebilir",
+        "E": "Konusu belli olmasa da idari soruşturma açılması zorunludur"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "3071 sayılı Kanun'un 6'ncı maddesinin (a) bendi gereğince belli bir konuyu ihtiva etmeyen dilekçeler, 4'üncü maddedeki ad-soyad, imza ve adres şartlarını eksiksiz taşısalar dahi incelenemezler. Çünkü idarenin veya TBMM'nin somut bir talep, dilek veya şikâyet içermeyen metinler üzerinde araştırma yapması mümkün değildir. B şıkkı m. 4 şartlarını m. 6/a şartının yerine koyduğu için yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Madde 6/a",
+        "Belli Bir Konu Şartı",
+        "İncelenememe"
+      ]
+    },
+    {
+      "id": "mev-3071-t5-s04",
+      "kazanim": "3071 sayılı Kanun'un 6'ncı maddesindeki üç incelememe nedenini birlikte analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 6'ncı maddesine göre TBMM'ye veya yetkili makamlara verilen dilekçelerden hangileri **incelenemez**?\n\nI. Belli bir konuyu ihtiva etmeyenler\nII. Yargı mercilerinin görevine giren konularla ilgili olanlar\nIII. 4'üncü maddede gösterilen şartlardan herhangi birini taşımayanlar",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "3071 sayılı Kanun'un 6'ncı maddesi incelenemeyecek dilekçeleri üç bent hâlinde açıkça sıralamıştır: belli bir konuyu ihtiva etmeyenler (I), yargı mercilerinin görevine giren konularla ilgili olanlar (II) ve 4'üncü maddede gösterilen şartlardan (ad-soyad, imza, iş veya ikametgâh adresi) herhangi birini taşımayanlar (III). Bu nedenle üç öncülün tümü incelenemeyecek dilekçelerdendir.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Madde 6",
+        "İncelememe Nedenleri",
+        "Şekil ve Konu Şartları"
+      ]
+    },
+    {
+      "id": "mev-3071-t5-s05",
+      "kazanim": "İncelenebilecek ve incelenemeyecek dilekçeleri somut nitelikler üzerinden ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 4 ve 6'ncı maddeleri dikkate alındığında aşağıdaki dilekçelerden hangileri yetkili idari makamca **incelenemez**?\n\nI. Adı-soyadı ve ikametgâh adresi yazılmış ancak imzalanmamış dilekçeler\nII. Somut bir talep veya olay içermeyip yalnızca genel sitem ifadeleri barındıran dilekçeler\nIII. Adı-soyadı, imzası ve iş adresi bulunan ancak ev adresi yazılmamış dilekçeler",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "3071 sayılı Kanun'un 6'ncı maddesine göre imzası bulunmayan dilekçe m. 4 şartını taşımadığı için (I), somut bir konu içermeyen dilekçe ise m. 6/a kapsamında belli bir konuyu ihtiva etmediği için (II) incelenemez. Buna karşılık III numaralı öncülde iş adresi yazıldığı için m. 4'teki 'iş veya ikametgâh adresi' şartı sağlanmıştır ve bu dilekçe incelenebilir. Dolayısıyla E şıkkı yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "İmza Eksikliği",
+        "Belli Konu",
+        "İş Adresi"
+      ]
+    },
+    {
+      "id": "mev-3071-t5-s06",
+      "kazanim": "İncelenemeyecek dilekçelere ilişkin yanlış hukuki yorumu tespit etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 6'ncı maddesi uyarınca incelenemeyecek dilekçeler hakkında aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Hem TBMM'ye hem de idari makamlara verilen dilekçeler için aynı incelememe nedenleri geçerlidir",
+        "B": "Dilekçede ad-soyad ve imza olsa dahi adres bilgisi hiç yoksa dilekçe incelenemez",
+        "C": "Yargı görevine giren bir dilekçe tüm şekil şartlarını taşıyorsa esastan incelenmek zorundadır",
+        "D": "Belli bir konuyu ihtiva etmeyen başvurular dilekçe hakkı kapsamında işleme alınamaz",
+        "E": "Dördüncü maddedeki zorunlu unsurlardan yalnızca birinin eksikliği incelememe için yeterlidir"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "3071 sayılı Kanun'un 6'ncı maddesindeki üç incelememe nedeni birbirinden bağımsızdır. Yargı mercilerinin görevine giren bir konuyla ilgili dilekçe, ad-soyad, imza ve adres gibi tüm şekil şartlarını eksiksiz taşısa dahi m. 6/b uyarınca kesinlikle incelenemez. Bu nedenle C şıkkı yanlıştır. E şıkkı ise 'şartlardan herhangi birini taşımayanlar' ifadesiyle m. 6/c'ye tam uygundur.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Madde 6/b",
+        "Bağımsız İncelememe Nedenleri",
+        "Yargı Alanı"
+      ]
+    },
+    {
+      "id": "mev-3071-t5-s07",
+      "kazanim": "Madde 4 eksikliğine bağlı incelememe hâllerini öncüller üzerinden çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 4 ve 6'ncı maddelerine göre, aşağıdakilerden hangisinin dilekçede tek başına eksik olması dilekçenin **incelenememesi** için yeterlidir?\n\nI. Dilekçe sahibinin adı ve soyadı\nII. Dilekçe sahibinin imzası\nIII. Dilekçe sahibinin hem iş adresinin hem de ikametgâh adresinin bulunmaması",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "3071 sayılı Kanun'un 6'ncı maddesinin (c) bendine göre 4'üncü maddede gösterilen şartlardan 'herhangi birini' taşımayan dilekçeler incelenemez. Dolayısıyla adı-soyadı olmaması (I), imzası olmaması (II) veya adres bilgisinin (ne iş ne ikametgâh) hiç yer almaması (III) hallerinden her biri tek başına dilekçenin incelenememesi sonucunu doğurur.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Madde 6/c",
+        "Şekil Şartı Eksikliği",
+        "Zorunlu Unsurlar"
+      ]
+    },
+    {
+      "id": "mev-3071-t5-s08",
+      "kazanim": "Özel hukuk uyuşmazlığı ve mahkeme kararına ilişkin dilekçeyi okul/ilçe senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulda görev yapan memur Selin Hanım, ev sahibiyle yaşadığı kira uyuşmazlığı nedeniyle sulh hukuk mahkemesinde aleyhine verilen tahliye kararının iptal edilmesi talebiyle adını-soyadını, imzasını ve iş adresini eksiksiz yazdığı bir dilekçeyi ilçe millî eğitim müdürlüğüne vermiştir. 3071 sayılı Kanun'un 6'ncı maddesine göre ilçe millî eğitim müdürlüğünün yapması gereken doğru değerlendirme hangisidir?",
+      "siklar": {
+        "A": "Dilekçe kendi personeli tarafından verildiği için mahkemeye resmî itiraz yazısı gönderir",
+        "B": "Konu yargı mercilerinin görevine girdiğinden dilekçeyi inceleme dışı bırakır",
+        "C": "Yanlış makama verildiği için dilekçeyi doğrudan sulh hukuk mahkemesine sevk eder",
+        "D": "Tüm şekil şartları tam olduğu için otuz gün içinde kira kararını idari yoldan durdurur",
+        "E": "Dilekçeyi TBMM Dilekçe Komisyonuna göndererek tahliye kararının kaldırılmasını ister"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "3071 sayılı Kanun'un 6'ncı maddesinin (b) bendine göre yargı mercilerinin görevine giren konularla ilgili dilekçeler incelenemez. Sulh hukuk mahkemesinde görülen kira/tahliye davası ve mahkeme kararına itiraz tamamen yargı mercilerinin görev alanına girer. En güçlü çeldirici olan C şıkkı hatalıdır; çünkü m. 5'teki yanlış makama sevk kuralı yalnızca 'idari makamlar' arasındaki yetki hataları için geçerlidir.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Yargı Mercilerinin Görevi",
+        "İdari Makam Ayrımı",
+        "Madde 6/b"
+      ]
+    },
+    {
+      "id": "mev-3071-t5-s09",
+      "kazanim": "Belli bir konu içermeyen soyut şikâyet dilekçesini okul yönetimi senaryosunda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul müdürlüğüne elden verilen bir dilekçede velinin adı-soyadı, ıslak imzası ve ikametgâh adresi eksiksiz yer almakta; ancak metin kısmında yalnızca 'Bu okulda hiçbir şey doğru yapılmıyor, çok şikâyetçiyim, gereğini yapınız' ifadesi bulunmakta, hangi olay veya kişi hakkında ne talep edildiği belirtilmemektedir. 3071 sayılı Kanun'un 6'ncı maddesine göre bu dilekçenin durumu nedir?",
+      "siklar": {
+        "A": "Ad-soyad, imza ve adres tam olduğundan okulun tüm faaliyetleri hakkında soruşturma açılır",
+        "B": "Veliye noter kanalıyla ihtar çekilerek dilekçesini yedi gün içinde detaylandırması emredilir",
+        "C": "Okul müdürlüğü dilekçeyi ilçe millî eğitim müdürlüğüne göndererek müfettiş görevlendirilmesini ister",
+        "D": "Belli bir konuyu ihtiva etmediği için 3071 sayılı Kanun'un 6'ncı maddesi uyarınca incelenemez",
+        "E": "Şikâyet eğitim kurumunu ilgilendirdiği için konusu belirsiz olsa bile otuz günde cevaplanması zorunludur"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "3071 sayılı Kanun'un 6'ncı maddesinin (a) bendi uyarınca belli bir konuyu ihtiva etmeyen dilekçeler incelenemez. Somut olayda dilekçenin şekil unsurları (m. 4) tam olsa da metinde somut bir olay, şikâyet konusu veya talep belirtilmemiştir; genel memnuniyetsizlik ifadeleri 'belli bir konu' sayılmaz. Bu nedenle dilekçe m. 6/a kapsamında incelenemez; A ve E şıkları bu şartı göz ardı ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "Belli Bir Konu",
+        "Soyut Şikâyet",
+        "Madde 6/a"
+      ]
+    },
+    {
+      "id": "mev-3071-t5-s10",
+      "kazanim": "İmzasız ancak adı-soyadı ve iş adresi yazılı dilekçeyi okul idaresi senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesinde görev yapan öğretmen Tarık Bey, nöbet gününün değiştirilmesi talebiyle bilgisayarda hazırladığı dilekçeye adını-soyadını ve okul adresini yazmış, ancak dalgınlıkla altını imzalamadan müdür yardımcısının masasına bırakmıştır. 3071 sayılı Kanun'un 4 ve 6'ncı maddelerine göre bu belge hukuken nasıl değerlendirilir?",
+      "siklar": {
+        "A": "İmza şartı eksik olduğundan 6'ncı madde gereğince incelenemeyecek dilekçe sayılır",
+        "B": "Okulda görev yapan bir öğretmene ait olduğu bilindiğinden imzasız da olsa incelenir",
+        "C": "Ad-soyad ve iş adresi mevcut olduğu için imza eksikliği dilekçenin geçerliliğini etkilemez",
+        "D": "Müdür yardımcısı dilekçeyi kendi imzalayıp onaylayarak geçerli hâle getirmek zorundadır",
+        "E": "İmzasız dilekçe sadece yetkili sendika temsilcisinin şerhi eklenirse işleme alınabilir"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "3071 sayılı Kanun'un 4'üncü maddesine göre dilekçede ad-soyad, imza ve iş veya ikametgâh adresinin bulunması zorunludur; 6'ncı maddenin (c) bendi ise bu şartlardan herhangi birini taşımayan dilekçelerin incelenemeyeceğini hükme bağlar. Dilekçeyi veren kişinin kurum personeli olarak tanınması (B) kanuni imza şartını ortadan kaldırmaz; dolayısıyla imzasız belge bu hâliyle incelenemez.",
+      "ilgili_kavramlar": [
+        "3071 Sayılı Kanun",
+        "İmza Şartı",
+        "Madde 4 ve 6",
+        "Okul Uygulaması"
+      ]
+    }
+  ]
+}

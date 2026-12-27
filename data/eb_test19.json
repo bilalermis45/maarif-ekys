@@ -1,0 +1,265 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-insan-kaynaklari",
+  "modul_adi": "Eğitimde İnsan Kaynakları Yönetimi",
+  "test_no": 19,
+  "test_adi": "İnsan Kaynakları — Seri 4 (360 Derece Değerlendirme, Ücret, İletişim ve Takım)",
+  "sorular": [
+    {
+      "id": "eb-t19-s01",
+      "kazanim": "360 derece performans değerlendirme yönteminin temel özelliğini tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir çalışanın veya okul yöneticisinin yalnızca üst amiri tarafından değil; aynı zamanda astları, meslektaşları, kendisi ve ilgili diğer paydaşlar tarafından çok yönlü olarak değerlendirildiği yöntem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yalnızca öz değerlendirme tekniği",
+        "B": "360 derece değerlendirme yöntemi",
+        "C": "Tek yönlü sicil raporlama modeli",
+        "D": "Kıdeme dayalı sıralama uygulaması",
+        "E": "Dış denetçi gözlem kontrol listesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "360 derece değerlendirme, bireyin iş performansına ilişkin verilerin yöneticiler, çalışma arkadaşları, astlar, paydaşlar ve kişinin kendisi gibi çoklu kaynaklardan toplanarak daha nesnel ve bütüncül bir geribildirim üretilmesini sağlar. En güçlü çeldirici olan öz değerlendirme tekniği ise yalnızca bireyin kendi performansına ilişkin algısına dayandığı için tek kaynaklıdır.",
+      "ilgili_kavramlar": ["360 Derece Değerlendirme", "Çoklu Kaynak", "Performans Yönetimi"]
+    },
+    {
+      "id": "eb-t19-s02",
+      "kazanim": "Ücret yönetiminde iç ve dış eşitlik kavramlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "İnsan kaynakları yönetiminde aynı veya benzer güçlük derecesindeki işleri yapan çalışanların kurum içinde birbirleriyle uyumlu ve adil düzeyde ücret almalarını ifade eden temel ilke aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sadece kıdeme dayalı zam ilkesi",
+        "B": "Kişisel takdire bağlı ödeme modeli",
+        "C": "Maliyeti düşürmeye dönük kesinti",
+        "D": "İç eşitlik temelli ücretleme ilkesi",
+        "E": "Dış rekabeti yok sayan ücret yapısı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ücret yönetiminde iç eşitlik, kurum içindeki işlerin değer ve sorumluluk ağırlığına göre çalışanlar arasında adil bir ücret dengesi kurulmasını gerektirir. En güçlü çeldirici olan kıdeme dayalı zam ilkesi ise işin niteliği ve katkısından ziyade yalnızca hizmet yılına odaklandığı için her zaman iç eşitliği sağlamaz.",
+      "ilgili_kavramlar": ["Ücret Yönetimi", "İç Eşitlik", "Adil Ödüllendirme"]
+    },
+    {
+      "id": "eb-t19-s03",
+      "kazanim": "Kişilerarası iletişimde ben dili kullanımının özelliklerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Örgüt içi iletişimde karşı tarafı suçlamadan veya yargılamadan, yalnızca gözlemlenen somut davranışı ve bu davranışın konuşanda oluşturduğu duyguyu ileterek yapıcı diyalog kuran iletişim yaklaşımı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ben dili kullanımı",
+        "B": "Sen dili yaklaşımı",
+        "C": "Yargılayıcı emir dili",
+        "D": "Tek yönlü yazılı uyarı",
+        "E": "Savunmacı örtük tepki"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ben dili, davranışa yönelik kişilik etiketlemesinden kaçınarak yaşanan durumun konuşan üzerindeki etkisini açıklar ve karşı tarafın savunmaya geçmeden çözüm üretmesini kolaylaştırır. En güçlü çeldirici olan sen dili ise suçlayıcı ve yargılayıcı ifadeler içerdiği için iletişim engeli oluşturur.",
+      "ilgili_kavramlar": ["Ben Dili", "Etkili İletişim", "İletişim Engelleri"]
+    },
+    {
+      "id": "eb-t19-s04",
+      "kazanim": "Takım çalışmasında sinerji kavramını açıklama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir okul takımındaki üyelerin bilgi ve becerilerini eşgüdüm içinde birleştirerek bireysel katkılarının aritmetik toplamından daha yüksek ve nitelikli bir sonuç üretmeleri aşağıdaki kavramlardan hangisiyle ifade edilir?",
+      "siklar": {
+        "A": "Bireysel görev paylaşımı",
+        "B": "Katı bürokratik iş bölümü",
+        "C": "Sosyal kaytarma eğilimi",
+        "D": "Grup içi sessiz uyum süreci",
+        "E": "Takım sinerjisi kavramı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Sinerji, takım üyelerinin karşılıklı etkileşim ve iş birliği yoluyla tek tek ortaya koyabileceklerinden çok daha büyük bir ortak performans ve yaratıcılık oluşturmalarıdır. En güçlü çeldirici olan sosyal kaytarma ise grup içinde bireylerin sorumluluğu başkalarına bırakarak çabalarını azaltmalarını ifade eden olumsuz bir durumdur.",
+      "ilgili_kavramlar": ["Takım Çalışması", "Sinerji", "İş Birliği"]
+    },
+    {
+      "id": "eb-t19-s05",
+      "kazanim": "360 derece değerlendirme yönteminin güçlü yönleri ve sınırlılıklarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul geliştirme ve insan kaynakları süreçlerinde kullanılan 360 derece değerlendirmeye ilişkin;\n\nI. Tek bir amirin kişisel önyargısından kaynaklanabilecek değerlendirme hatalarını azaltır.\nII. Bireyin kendi algısı ile paydaşların algısı arasındaki farkları görmesini sağlar.\nIII. Uygulanması ve verilerin çözümlenmesi hiçbir zaman maliyet, zaman veya gizlilik riski doğurmaz.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "360 derece değerlendirme çoklu kaynaktan veri topladığı için tekil önyargıyı azaltır ve bireye öz-farkındalık kazandırır. Üçüncü öncül ise yanlıştır; bu yöntem kapsamlı organizasyon, zaman, gizlilik güvencesi ve veri analizi gerektirdiği için çeşitli uygulama güçlükleri taşır.",
+      "ilgili_kavramlar": ["360 Derece Değerlendirme", "Öz-Farkındalık", "Veri Gizliliği"]
+    },
+    {
+      "id": "eb-t19-s06",
+      "kazanim": "İnsan kaynakları yönetiminde ücretleme ve özlük uygulamalarının amaçlarını yorumlama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "İnsan kaynakları yönetiminde adil bir ücret ve ödüllendirme sisteminin;\n\nI. Nitelikli çalışanları kuruma çekme ve kurumda tutma işlevini desteklemesi,\nII. Çalışanların iş tatmini ve örgütsel adalet algısını güçlendirmesi,\nIII. Yalnızca cezalandırıcı yaptırımlara dayanarak rekabet duygusunu körüklemesi\n\nözelliklerinden hangilerine sahip olması beklenir?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Adil bir ücret ve ödüllendirme sistemi hem nitelikli insan kaynağını kurumda tutmayı hem de iş tatmini ile örgütsel adalet algısını yükseltmeyi amaçlar. Üçüncü öncül yanlıştır; cezalandırıcı ve aşırı rekabetçi yaklaşımlar ekip uyumunu ve kurumsal bağlılığı zedeler.",
+      "ilgili_kavramlar": ["Ücret Yönetimi", "İş Tatmini", "Örgütsel Bağlılık"]
+    },
+    {
+      "id": "eb-t19-s07",
+      "kazanim": "Etkili dinleme ve örgüt içi iletişim ilkelerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Bir okul yöneticisinin öğretmenlerle etkili iletişim kurabilmesi için;\n\nI. Konuşan kişinin sözünü kesmeden hem sözel hem de beden dili mesajlarına dikkat etmelidir.\nII. Mesajı doğru anladığından emin olmak amacıyla özetleme ve geri bildirim sorularına yer vermelidir.\nIII. İletişim sürecinin yalnızca yukarıdan aşağıya yazılı talimatlarla yürütülmesini esas almalıdır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Etkin dinleme, sözel olmayan ipuçlarını gözetmeyi ve özetleme-geri bildirim yoluyla anlam birliğini doğrulamayı gerektirir. Üçüncü öncül yanlıştır çünkü yalnızca yukarıdan aşağıya tek yönlü yazılı iletişim, çift yönlü etkileşimi ve çalışan katılımını engeller.",
+      "ilgili_kavramlar": ["Etkin Dinleme", "Geri Bildirim", "Beden Dili"]
+    },
+    {
+      "id": "eb-t19-s08",
+      "kazanim": "Etkili okul takımlarının temel niteliklerini belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitim örgütlerinde oluşturulan bir takımın etkili ve üretken olabilmesi için;\n\nI. Ortak ve açık biçimde paylaşılmış bir amaç etrafında kenetlenmiş olması,\nII. Üyelerin rol ve sorumluluklarının net olarak tanımlanması,\nIII. Karşılıklı güvene ve yapıcı tartışma kültürüne dayalı iletişim kurulması\n\nkoşullarından hangilerinin bulunması gerekir?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak amaç birliği, net rol dağılımı ve psikolojik güvene dayalı açık iletişim etkili takımların üç temel yapı taşıdır. Bu unsurlardan herhangi birinin eksikliği ekip içinde rol çatışmasına, verim düşüklüğüne veya güvensizliğe yol açar.",
+      "ilgili_kavramlar": ["Etkili Takım", "Rol Netliği", "Ortak Amaç"]
+    },
+    {
+      "id": "eb-t19-s09",
+      "kazanim": "Performans değerlendirme sürecindeki sistematik hataları ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Performans değerlendirme sürecinde objektifliği zedeleyen değerlendirici hatalarına ilişkin;\n\nI. Merkeze yönelme hatası, tüm çalışanlara aşırı yüksek veya aşırı düşük uç puanlar verilmesidir.\nII. Hale (halo) etkisi, çalışanın tek bir olumlu özelliğinin diğer tüm boyutlarda da yüksek puan almasına yol açmasıdır.\nIII. Yakın zaman etkisi, dönem içindeki tüm performans yerine yalnızca değerlendirme öncesi son davranışların dikkate alınmasıdır.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "Yalnız III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Hale etkisi tek bir güçlü özelliğin genel yargıyı olumlu etkilemesi, yakın zaman etkisi ise sadece son dönemdeki performansın ölçüt alınmasıdır. Birinci öncül yanlıştır çünkü merkeze yönelme hatası uç puanlar vermek değil, tüm çalışanları riskten kaçınarak ortalama (orta) puanlarda toplamaktır.",
+      "ilgili_kavramlar": ["Hale Etkisi", "Merkeze Yönelme", "Yakın Zaman Etkisi"]
+    },
+    {
+      "id": "eb-t19-s10",
+      "kazanim": "Örgüt içi iletişim kanallarının işleyişini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Bir okuldaki örgütsel iletişim kanalları hakkında;\n\nI. Dikey iletişim, yönetici ile çalışanlar arasında aşağıdan yukarıya ve yukarıdan aşağıya bilgi akışını kapsar.\nII. Yatay iletişim, yalnızca okul müdürü ile ilçe millî eğitim müdürü arasında gerçekleşen resmî yazışmadır.\nIII. Biçimsel olmayan (informal) iletişim, resmî hiyerarşinin dışında çalışanların doğal etkileşimiyle oluşur.\n\nyargılarından hangileri **yanlıştır**?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "Yalnız II",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Yatay iletişim aynı hiyerarşik düzeydeki birimler veya öğretmenler arasındaki eşgüdüm ve bilgi paylaşımıdır. İkinci öncülde anlatılan okul müdürü ile ilçe müdürü arasındaki yazışma dikey iletişim örneği olduğu için yalnızca II yanlıştır.",
+      "ilgili_kavramlar": ["Dikey İletişim", "Yatay İletişim", "İnformal İletişim"]
+    },
+    {
+      "id": "eb-t19-s11",
+      "kazanim": "360 derece değerlendirmenin okul geliştirme sürecindeki kullanımını çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesi müdürü, okul geliştirme sürecinin değerlendirme aşamasında kendi liderlik becerilerini daha nesnel görmek istemiştir. Bu amaçla öz değerlendirme formunun yanı sıra müdür yardımcılarından, öğretmenlerden, okul aile birliği temsilcilerinden ve öğrenci meclisinden anonim geri bildirim toplamıştır. Müdürün bu uygulaması aşağıdakilerden hangisine doğrudan örnektir?",
+      "siklar": {
+        "A": "Tekil amir değerlendirme modeli",
+        "B": "Bürokratik teftiş raporu hazırlığı",
+        "C": "Sadece kıdem esaslı terfi puanlaması",
+        "D": "Yalnızca akran gözlemine dayalı eleştiri",
+        "E": "360 derece değerlendirme uygulaması"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kişinin kendisi, astları, çalışma arkadaşları ve dış paydaşlardan çok yönlü ve anonim geri bildirim toplaması 360 derece değerlendirmenin temel uygulamasıdır. A seçeneği olan tekil amir değerlendirmesi ise yalnızca üst yöneticinin gözlemine dayandığı için bu çok kaynaklı süreci açıklamaz.",
+      "ilgili_kavramlar": ["360 Derece Değerlendirme", "Okul Geliştirme", "Çoklu Geri Bildirim"]
+    },
+    {
+      "id": "eb-t19-s12",
+      "kazanim": "Ücret ve ek ders adaleti sorununu yönetici bakış açısıyla değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulda eşit sorumluluk gerektiren iki farklı kulüp çalışmasında görevli öğretmenlerden birine ek ders ve görevlendirme planlamasında düzenli olarak daha fazla ödeme yapıldığını fark eden diğer öğretmen, motivasyon kaybı yaşamıştır. Okul müdürünün bu sorunu çözmek için öncelikle hangi ilkeye uygun hareket etmesi gerekir?",
+      "siklar": {
+        "A": "Gizlilik altında bireysel ayrıcalık tanımak",
+        "B": "İç eşitlik ve şeffaf görevlendirme sağlamak",
+        "C": "Tüm kulüp etkinliklerini süresiz kapatmak",
+        "D": "Eleştiri getiren öğretmeni uyarı cezasıyla susturmak",
+        "E": "Kişisel yakınlığa göre dağılımı aynen sürdürmek"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Benzer sorumluluk ve iş yükü taşıyan çalışanlar arasında ücret/ek ders dengesinin korunması iç eşitlik ilkesinin gereğidir ve şeffaf görevlendirme ile güven ortamını yeniden kurar. D seçeneği olan cezalandırma yaklaşımı ise örgütsel adalet algısını daha da derinleştirecek bir yönetim hatasıdır.",
+      "ilgili_kavramlar": ["İç Eşitlik", "Şeffaf Görevlendirme", "Motivasyon"]
+    },
+    {
+      "id": "eb-t19-s13",
+      "kazanim": "Yöneticinin yapıcı iletişimde ben dili kullanımını senaryoda seçme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Zümre toplantı tutanaklarını sürekli geç teslim eden bir öğretmenle görüşecek olan müdür yardımcısı, öğretmeni savunmaya itmeden sorumluluk almasını sağlamak istemektedir. Müdür yardımcısının aşağıdaki ifadelerden hangisini kullanması ben diline ve etkili iletişime en uygundur?",
+      "siklar": {
+        "A": "Tutanaklar geç geldiğinde planlamada aksama yaşıyor ve endişeleniyorum.",
+        "B": "Siz her zamanki gibi sorumluluklarınızı sürekli son güne bırakıyorsunuz.",
+        "C": "Bu dikkatsiz tutumunuzla okulun genel işleyişini kasıtlı bozuyorsunuz.",
+        "D": "Diğer öğretmenler vaktinde getirirken sizin gecikmeniz kabul edilemez.",
+        "E": "Kuralları umursamıyorsanız bir sonraki toplantıda başka birini görevlendiririm."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ben dili, kişinin karakterini yargılamak yerine somut davranışın yarattığı sonucu ve hissedilen duyguyu paylaşarak iş birlikli çözüm kapısı açar. B seçeneği genelleme ve suçlama içeren klasik bir sen dili örneği olduğu için savunmacı tepki üretir.",
+      "ilgili_kavramlar": ["Ben Dili", "Yapıcı Geri Bildirim", "Yönetici İletişimi"]
+    },
+    {
+      "id": "eb-t19-s14",
+      "kazanim": "Takım çalışmasında rol çatışması ve belirsizliğini giderme yöntemini belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulda bilim şenliği için kurulan farklı branşlardan oluşan öğretmen takımı, hazırlık sürecinde bazı işlerin iki kez yapıldığını, bazı görevlerin ise sahipsiz kaldığını fark etmiştir. Takım lideri olan müdür yardımcısının öncelikle hangi adımı atması beklenir?",
+      "siklar": {
+        "A": "Tüm işleri tek başına üstlenip ekibi devre dışı bırakmak",
+        "B": "Görev aksaması yaşayan üyeler arasında rekabet başlatmak",
+        "C": "Belirsizliği göz ardı edip şenlik gününü beklemek",
+        "D": "Görev dağılımını ve rolleri açıkça yeniden tanımlamak",
+        "E": "Takım üyelerinin birbirleriyle haberleşmesini tamamen kısıtlamak"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Bazı işlerin tekrarlanması ve bazılarının sahipsiz kalması takım içinde rol belirsizliğinin tipik göstergesidir; bu nedenle görev ve sorumlulukların yazılı ve açık biçimde yeniden tanımlanması gerekir. A seçeneği ise ekip sinerjisini ve katılımcı liderliği ortadan kaldırır.",
+      "ilgili_kavramlar": ["Rol Belirsizliği", "Görev Dağılımı", "Takım Liderliği"]
+    },
+    {
+      "id": "eb-t19-s15",
+      "kazanim": "Performans değerlendirme sürecinde halo etkisinden kaçınma yolunu ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okul müdürü, öğrencilerin çok sevdiği ve iletişim becerisi yüksek bir öğretmenin tüm performans ölçütlerine —ölçme değerlendirme düzeni ve zümre raporlamasındaki eksikliklerine bakmaksızın— en yüksek puanı vermiştir. Müdürün düştüğü bu değerlendirme hatası aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Merkeze yönelme eğilimi hatası",
+        "B": "Yakın zaman odaklı hatırlama hatası",
+        "C": "Hale (halo) etkisi hatası",
+        "D": "Katı not verme ve cimrilik hatası",
+        "E": "Kontrast (karşılaştırma) etkisi hatası"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Hale (halo) etkisi, değerlendiricinin çalışanın tek bir güçlü veya olumlu özelliğinden etkilenerek diğer tüm boyutları da kanıtlardan bağımsız biçimde olumlu puanlamasıdır. A seçeneği olan merkeze yönelme hatasında ise çalışanlara uç yüksek puanlar değil, ayırt edicilikten uzak orta düzey puanlar verilir.",
+      "ilgili_kavramlar": ["Hale Etkisi", "Objektif Değerlendirme", "Performans Hatası"]
+    }
+  ]
+}

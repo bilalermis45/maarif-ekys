@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4688",
+  "modul_adi": "4688 Sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+  "test_no": 5,
+  "test_adi": "4688 Sayılı Kanun — Test 5 (Sendika ve Konfederasyon Kuruluşu, Tüzük, Şube Açma ve Zorunlu Organlar)",
+  "sorular": [
+    {
+      "id": "mev-4688-t5-s01",
+      "kazanim": "Sendika şubesinin kurulabilmesi için gereken asgari üye sayısını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre bir sendika şubesi en az kaç üye ile kurulabilir?",
+      "siklar": {
+        "A": "En az 400 üye ile kurulur",
+        "B": "En az 200 üye ile kurulur",
+        "C": "En az 500 üye ile kurulur",
+        "D": "En az 300 üye ile kurulur",
+        "E": "En az 1000 üye ile kurulur"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'un 18'inci maddesi uyarınca sendika şubeleri en az 400 üye ile kurulur; sendika şubesi bulunmayan il ve ilçelerde ise il ve ilçe temsilciliği kurulabilir. En güçlü çeldirici olan E şıkkındaki 1000 sayısı ise sendika genel kurulunun delegelerle yapılabilmesi için gereken üye sayısı eşiğidir.",
+      "ilgili_kavramlar": [
+        "Sendika Şubesi",
+        "400 Üye Şartı",
+        "İl ve İlçe Temsilciliği",
+        "4688 Sayılı Kanun"
+      ]
+    },
+    {
+      "id": "mev-4688-t5-s02",
+      "kazanim": "Sendika ve konfederasyonun tüzel kişilik kazanma anını ve valiliğin ÇSGB'ye bildirim süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre sendika veya konfederasyonun kuruluş tüzük ve belgelerini teslim alan valilik, bunların birer örneğini ne kadar süre içinde Çalışma ve Sosyal Güvenlik Bakanlığına gönderir?",
+      "siklar": {
+        "A": "Yedi iş günü içinde gönderir",
+        "B": "Otuz gün içinde gönderir",
+        "C": "On beş iş günü içinde iletir",
+        "D": "On iş günü içinde gönderir",
+        "E": "Yirmi iş günü içinde gönderir"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'un 6'ncı maddesine göre sendika veya konfederasyon, kuruluş belge ve tüzüklerinin ilgili valiliğe verilmesiyle tüzel kişilik kazanır ve valilik bu tüzük ve belgelerin birer örneğini on beş iş günü içinde Çalışma ve Sosyal Güvenlik Bakanlığına gönderir. En güçlü çeldirici olan B şıkkındaki otuz günlük süre ise genel kurulca zorunlu organlara seçilenlerin valilik ve Bakanlığa bildirilme süresidir.",
+      "ilgili_kavramlar": [
+        "Kuruluş İşlemleri",
+        "Tüzel Kişilik",
+        "On Beş İş Günü",
+        "4688 Madde 6"
+      ]
+    },
+    {
+      "id": "mev-4688-t5-s03",
+      "kazanim": "Sendika, şube ve konfederasyonların zorunlu organları ile üye sayılarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre aşağıdakilerden hangisi sendika şubesi, sendika ve konfederasyonların zorunlu organlarından biri **değildir**?",
+      "siklar": {
+        "A": "Genel kurul",
+        "B": "Yönetim kurulu",
+        "C": "Denetleme kurulu",
+        "D": "Disiplin kurulu",
+        "E": "Başkanlar kurulu"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'un 8'inci maddesine göre sendika şubesi, sendika ve konfederasyonların zorunlu organları genel kurul, yönetim kurulu, denetleme kurulu ve disiplin kuruludur. E şıkkındaki 'Başkanlar kurulu' zorunlu bir organ değildir; ancak sendikalar isterlerse tüzükleriyle zorunlu organlar dışında isteğe bağlı organlar kurabilirler. En güçlü çeldirici olan D şıkkındaki disiplin kurulu ise dört zorunlu organdan biridir.",
+      "ilgili_kavramlar": [
+        "Zorunlu Organlar",
+        "Genel Kurul",
+        "Disiplin Kurulu",
+        "4688 Madde 8"
+      ]
+    },
+    {
+      "id": "mev-4688-t5-s04",
+      "kazanim": "Genel kurulların oluşması, delege sınırı ve ilk/olağan genel kurul sürelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nda genel kurulların oluşması ve toplantı zamanlarıyla ilgili olarak:\nI. Sendika veya konfederasyonun ilk genel kurulu, tüzel kişilik kazanmasından başlayarak altı ay içinde yapılır.\nII. Olağan genel kurul toplantıları dört yılı aşmamak üzere tüzüklerde belirtilen sürede yapılır.\nIII. Konfederasyon genel kurulları, üye sendikalarca seçilen en çok beş yüz delegeden oluşur.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'un 9 ve 10'uncu maddelerine göre ilk genel kurul tüzel kişilik kazanılmasından itibaren 6 ay içinde, olağan genel kurullar ise en çok 4 yılda bir yapılır; konfederasyon genel kurulları üye sendikalarca seçilen en çok 500 delegeden oluşur. B şıkkı konfederasyon genel kurulundaki 500 delege üst sınırını sendika delegeliği (1000 üye) ile karıştıran adaylar için güçlü bir çeldiricidir.",
+      "ilgili_kavramlar": [
+        "İlk Genel Kurul",
+        "Dört Yıl",
+        "Beş Yüz Delege",
+        "4688 Madde 9-10"
+      ]
+    },
+    {
+      "id": "mev-4688-t5-s05",
+      "kazanim": "Olağanüstü genel kurul, toplantı-karar yeter sayıları ve kayyım tayinini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre genel kurul toplantı ve karar yeter sayılarıyla ilgili olarak:\nI. Olağanüstü genel kurul, yönetim kurulu veya denetleme kurulunun gerekli gördüğü durumlarda ya da genel kurul üye veya delegelerinin beşte birinin yazılı isteği üzerine en geç altmış gün içinde toplanır.\nII. Toplantı yeter sayısı üye veya delege tamsayısının salt çoğunluğudur; ilk toplantıda yeter sayı sağlanamazsa ikinci toplantı en çok on beş gün sonraya bırakılabilir ve bu toplantıda salt çoğunluk aranmaz.\nIII. Karar yeter sayısı üye veya delege tamsayısının üçte iki nitelikli çoğunluğudur.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'un 10'uncu maddesine göre olağanüstü genel kurul yönetim/denetleme kurulu kararı veya üye/delegelerin 1/5'inin yazılı isteğiyle en geç 60 gün içinde toplanır; toplantı yeter sayısı salt çoğunluk olup ikinci toplantı en çok 15 gün sonraya bırakılır ve salt çoğunluk aranmaz. III. öncül yanlıştır; çünkü karar yeter sayısı tamsayının üçte ikisi değil, toplantıya katılan üye veya delege sayısının salt çoğunluğudur.",
+      "ilgili_kavramlar": [
+        "Olağanüstü Genel Kurul",
+        "Toplantı Yeter Sayısı",
+        "Karar Yeter Sayısı",
+        "4688 Madde 10"
+      ]
+    },
+    {
+      "id": "mev-4688-t5-s06",
+      "kazanim": "Yönetim, denetleme ve disiplin kurullarının üye sayı sınırlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 12'nci maddesine göre zorunlu kurulların üye sayılarıyla ilgili olarak:\nI. Sendika şubesi ve sendika yönetim kurulları en az üç, en çok yedi üyeden oluşur.\nII. Konfederasyon yönetim kurulları en az beş, en çok on üyeden oluşur.\nIII. Denetleme kurulu en az üç, en çok beş denetçiden oluşur; ancak şubelerde bir denetçi ile yetinilebilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'un 12'nci maddesine göre sendika şubesi ve sendika yönetim kurulları 3–7 üyeden, konfederasyon yönetim kurulları 5–10 üyeden, disiplin kurulu 3–5 üyeden, denetleme kurulu ise 3–5 denetçiden oluşur ve şubelerde 1 denetçi ile yetinilebilir. B şıkkı şubelerde tek denetçi istisnasını bilmeyen adaylar için güçlü bir çeldiricidir.",
+      "ilgili_kavramlar": [
+        "Yönetim Kurulu Üye Sayısı",
+        "Denetleme Kurulu",
+        "Şube Tek Denetçi",
+        "4688 Madde 12"
+      ]
+    },
+    {
+      "id": "mev-4688-t5-s07",
+      "kazanim": "Genel kurulun görevleri ile yetki devri sınırlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre genel kurulların görev ve yetkileriyle ilgili olarak:\nI. Sendika şubesi açma, şubeleri birleştirme veya kapatma ile başlangıçtaki kuruluş şartlarını kaybeden şubeleri kapatma konusunda yönetim kuruluna yetki verme genel kurulun görevidir.\nII. Taşınmaz malların satın alınması veya mevcut taşınmaz malların satılması konusunda yönetim kuruluna yetki verme genel kurulun görevidir.\nIII. Tüzüklerinde belirtilmesi kaydıyla genel kurul da kendi görev ve yetkilerini kurulacak isteğe bağlı organlara devredebilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'un 11'inci maddesine göre şube açma/kapatma ve taşınmaz alım-satımı konularında yönetim kuruluna yetki vermek genel kurulun görevleri arasındadır. III. öncül yanlıştır; çünkü 8'inci maddeye göre isteğe bağlı organlara görev, yetki ve sorumluluk devri yalnızca 'genel kurul dışındaki organlar' tarafından yapılabilir; genel kurul kendi yetkilerini devredemez.",
+      "ilgili_kavramlar": [
+        "Genel Kurul Görevleri",
+        "Yetki Devri Yasağı",
+        "Şube Açma Yetkisi",
+        "4688 Madde 8 ve 11"
+      ]
+    },
+    {
+      "id": "mev-4688-t5-s08",
+      "kazanim": "Kuruluş belgelerindeki kanuna aykırılık hâlinde valilik ve iş mahkemesi süreçlerini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yeni kurulan bir kamu görevlileri sendikasının valiliğe sunduğu tüzükte kanuna aykırı hükümler bulunduğu tespit edilmiştir. Valilik, sendikaya eksikliklerin giderilmesi için yasal süreyi bildirmiş ancak sendika bu süre içinde düzeltme yapmamıştır. 4688 sayılı Kanun'un 6'ncı maddesine göre valiliğin ve mahkemenin izleyeceği süreler sırasıyla aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Valilik bir ay süre verir; tamamlanmazsa bir ay içinde iş mahkemesine başvurur; mahkeme altmış günü aşmayan süre verir.",
+        "B": "Valilik on beş gün süre verir; tamamlanmazsa doğrudan kapatır; sendika otuz gün içinde idare mahkemesine dava açar.",
+        "C": "Valilik altmış gün süre verir; tamamlanmazsa valilik bir ay içinde asliye hukuk mahkemesine başvurur; mahkeme otuz gün verir.",
+        "D": "Valilik otuz iş günü süre verir; tamamlanmazsa Çalışma Bakanlığı kapatma kararı verir; mahkeme doksan gün ek süre tanır.",
+        "E": "Valilik bir ay süre verir; tamamlanmazsa on beş gün içinde sulh hukuk mahkemesine başvurur; mahkeme kırk beş gün süre verir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'un 6'ncı maddesine göre tüzük veya belgelerde kanuna aykırılık hâlinde valilik eksikliklerin bir ay içinde tamamlanmasını ister; tamamlanmazsa faaliyetin durdurulması için bir ay içinde iş mahkemesine başvurur; mahkeme en çok altmış gün süre verir ve bu sürede de giderilmezse kapatmaya karar verir. En güçlü çeldirici olan C şıkkı mahkeme türünü (asliye hukuk) ve süreleri yanlış eşleştirmektedir.",
+      "ilgili_kavramlar": [
+        "Tüzük Aykırılığı",
+        "İş Mahkemesi",
+        "Altmış Gün Süre",
+        "4688 Madde 6"
+      ]
+    },
+    {
+      "id": "mev-4688-t5-s09",
+      "kazanim": "Sendika yönetim kurulunun genel kurul çağrı ve toplantı kurallarına uymaması hâlinde kayyım atanmasını uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir eğitim sendikasının yönetim kurulu, genel kurul delegelerinin beşte birinin yazılı isteğine rağmen altmış gün içinde olağanüstü genel kurulu toplamamış ve faaliyet raporlarını da süresi içinde delegelere göndermemiştir. Durumu tespit eden Çalışma ve Sosyal Güvenlik Bakanlığı yargıya başvurmuştur. 4688 sayılı Kanun'un 10'uncu maddesine göre görevli mahkeme nasıl karar verir?",
+      "siklar": {
+        "A": "Sendikanın tüzel kişiliğini doğrudan feshederek mal varlığını Hazineye devreder.",
+        "B": "Yönetim kuruluna el çektirir; genel kurulu altmış günde toplamak için bir veya üç kayyım atar.",
+        "C": "Yönetim kuruluna yalnızca idari para cezası verir ve olağanüstü genel kurul tarihini bir yıl süreyle erteler.",
+        "D": "Denetleme kurulunu doğrudan yeni yönetim kurulu olarak atar ve altı ay süreyle görevlendirir.",
+        "E": "Sendikanın faaliyetini iki yıl durdurur ve tüm şube yönetimlerini valilik emrine bağlar."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'un 10'uncu maddesine göre genel kurul toplantı ve çağrı hükümlerine aykırı hareket eden yönetim kuruluna, üyelerden birinin veya ÇSGB'nin başvurusu üzerine iş mahkemesi kararıyla işten el çektirilir ve genel kurulu en çok altmış gün içinde toplamak ve cari işleri yürütmek üzere Medenî Kanun hükümlerince bir veya üç kayyım tayin edilir. En güçlü çeldirici olan D şıkkı kayyım yerine denetleme kurulunun atanacağını iddia ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "İşten El Çektirme",
+        "Bir veya Üç Kayyım",
+        "Altmış Gün",
+        "4688 Madde 10"
+      ]
+    },
+    {
+      "id": "mev-4688-t5-s10",
+      "kazanim": "Şube bulunmayan il ve ilçelerde temsilcilik açma ile il/ilçe temsilcilerinin izin hakkını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir eğitim sendikasının 320 üyesinin bulunduğu X ilinde ve bu ile bağlı 65 üyesinin bulunduğu Y ilçesinde sendika şubesi açılamadığı için il ve ilçe temsilciliği kurulmuştur. 4688 sayılı Kanun'a göre bu il ve ilçede şube açılamamasının nedeni ile il ve ilçe temsilcilerinin haftalık sendikal izin hakkı aşağıdakilerden hangisinde doğru belirtilmiştir?",
+      "siklar": {
+        "A": "Şube için 500 üye gerekir; il temsilcisi haftada bir gün, ilçe temsilcisi haftada iki saat izinli sayılır.",
+        "B": "Şube için 350 üye gerekir; yalnızca il temsilcisi haftada dört saat izinli sayılır, ilçe temsilcisi izin kullanamaz.",
+        "C": "Şube için 400 üye gerekir; ilde 150, ilçede 75 üye bulunmadığından temsilcilerin ikisi de izin kullanamaz.",
+        "D": "Şube için 400 üye gerekir; ilde 100, ilçede 50 üye aşıldığından ikisi de haftada dört saat izinli sayılır.",
+        "E": "Şube için 400 üye gerekir; ilde 100 ve üzeri üye olduğundan ikisi de haftada bir tam gün izinli sayılır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'un 18'inci maddesine göre sendika şubeleri en az 400 üye ile kurulur; şube bulunmayan il ve ilçelerde temsilcilik kurulabilir ve ildeki üye sayısı 100 ve daha fazla olan sendikanın il temsilcisi ile ilçedeki üye sayısı 50 ve daha fazla olan sendikanın ilçe temsilcisi haftada dört saat izinli sayılır. En güçlü çeldirici olan E şıkkındaki 'haftada bir gün' izni ise aylıksız izne ayrılmayan yönetim kurulu üyelerine aittir.",
+      "ilgili_kavramlar": [
+        "İl ve İlçe Temsilcisi",
+        "100 ve 50 Üye Eşiği",
+        "Haftada Dört Saat İzin",
+        "400 Üye Şube Şartı"
+      ]
+    }
+  ]
+}

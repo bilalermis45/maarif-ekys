@@ -1,0 +1,265 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-uygulamalar",
+  "modul_adi": "Eğitim ve Öğretim Uygulamaları",
+  "test_no": 23,
+  "test_adi": "Eğitim-Öğretim — Seri 4 (Ölçme-Değerlendirme, Rehberlik ve Öğretim Modelleri)",
+  "sorular": [
+    {
+      "id": "eb-t23-s01",
+      "kazanim": "Ölçme araçlarında aranan üç temel niteliği tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir ölçme aracının hazırlanması, uygulanması ve puanlanmasının zaman, emek ve maliyet açısından ekonomik olması aşağıdaki niteliklerden hangisiyle ifade edilir?",
+      "siklar": {
+        "A": "Yapı geçerliği ve kapsam uyumu",
+        "B": "Yordama geçerliği korelasyonu",
+        "C": "Kararlılık ve yüksek güvenirlik",
+        "D": "Ölçme aracının kullanışlılığı",
+        "E": "Kapsam ve hedef davranış uyumu"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kullanışlılık, ölçme aracının hazırlanması, uygulanması ve puanlanmasının zaman, emek ve maliyet bakımından ekonomik olmasıdır. En güçlü çeldirici olan güvenirlik ise aracın hatadan arınmış, yansız ve kararlı sonuçlar verebilme derecesini ifade eder.",
+      "ilgili_kavramlar": ["Kullanışlılık", "Geçerlik", "Güvenirlik"]
+    },
+    {
+      "id": "eb-t23-s02",
+      "kazanim": "Ölçme aracının geçerlik ve güvenirlik kavramlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir ölçme aracının ölçmek istediği özelliği başka bir özellikle karıştırmadan ve amacına uygun biçimde ölçebilme derecesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Puanlama ekonomisi",
+        "B": "Ölçme aracının geçerliği",
+        "C": "Gözlem yetersizliği hatası",
+        "D": "Dereceli ölçek puanlaması",
+        "E": "Mutlak ölçüt kullanımı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Geçerlik, ölçme aracının ölçme amaçlarına ne derece hizmet ettiği ve ölçtüğü özelliği başka özelliklerle karıştırmadan ölçebilmesidir. En güçlü çeldirici olan mutlak ölçüt kullanımı ise bir test niteliği değil, değerlendirme kararında kullanılan standart türünü belirtir.",
+      "ilgili_kavramlar": ["Geçerlik", "Ölçme Niteliği", "Amaç Uyumu"]
+    },
+    {
+      "id": "eb-t23-s03",
+      "kazanim": "Yordama ve uygunluk (zamandaş) geçerliğini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir sınavdan elde edilen test puanları ile aynı zamanda veya daha önce ortaya çıkmış olan ölçüt puanları arasındaki korelasyonu inceleyen geçerlik türü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Uygunluk (zamandaş) geçerliği",
+        "B": "Geleceğe dönük yordama geçerliği",
+        "C": "Sözlü anlatım ve görünüş geçerliği",
+        "D": "Kısa vadeli kullanışlılık düzeyi",
+        "E": "Rastgele ve sistematik hata payı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Uygunluk (zamandaş) geçerliği, test puanları ile aynı zamanda ya da daha önce ortaya çıkmış ölçüt puanları arasındaki korelasyonu ifade eder. En güçlü çeldirici olan yordama geçerliği ise ölçüt puanların test uygulandıktan sonra gelecekte ortaya çıktığı durumları kapsar.",
+      "ilgili_kavramlar": ["Uygunluk Geçerliği", "Yordama Geçerliği", "Ölçüt Geçerliği"]
+    },
+    {
+      "id": "eb-t23-s04",
+      "kazanim": "Performans değerlendirmede kullanılan çetele ölçeğini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Öğrencinin performansı oluşturan belirli bir davranışı her gösterdiğinde işaretlenerek o davranışın gösterilme sıklığını belirlemeye yarayan ölçme aracı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yeterlilik ve kazanım başarı testi",
+        "B": "Düzey belirleme sınavı uygulaması",
+        "C": "Gözlem yetersizliği kayıt formu",
+        "D": "Yalnızca çoktan seçmeli bilgi testi",
+        "E": "Davranış sıklığı çetele ölçeği"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Çetele ölçeği, performansı oluşturan davranış her gözlendiğinde puan veya işaret verilerek davranışın gösterilme sıklığını belirlemek için kullanılır. En güçlü çeldirici olan düzey belirleme sınavı ise süreç içindeki davranış sıklığını değil, öğretim sonundaki genel başarı düzeyini ölçer.",
+      "ilgili_kavramlar": ["Çetele Ölçeği", "Performans Değerlendirme", "Davranış Sıklığı"]
+    },
+    {
+      "id": "eb-t23-s05",
+      "kazanim": "Düzey belirleme (summative / özetleyici) değerlendirmenin özelliklerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Öğretim süreci sonunda uygulanan düzey belirleme (özetleyici/değer biçme) değerlendirmesiyle ilgili;\n\nI. Hedeflere ulaşılma düzeyini belirlemeyi amaçlar ve not verme esasına dayanır.\nII. İlgili dersin tüm hedef-davranışlarını kapsayıcı sorulardan oluşan başarı ve mezuniyet testlerinde kullanılır.\nIII. Öğretim sürecinin en başında öğrencilerin hazırbulunuşluğunu saptamak için uygulanır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Düzey belirleme değerlendirmesi öğretim sonunda yapılır, not verme ve geçti-kaldı esasına dayanır ve ilgili dersin tüm hedef-davranışlarını kapsar. Üçüncü öncül yanlıştır; çünkü öğretim sürecinin başında hazırbulunuşluğu saptamak tanıma ve yerleştirmeye dönük değerlendirmenin amacıdır.",
+      "ilgili_kavramlar": ["Düzey Belirleme", "Özetleyici Değerlendirme", "Başarı Testi"]
+    },
+    {
+      "id": "eb-t23-s06",
+      "kazanim": "Kontrol listesi ve dereceli ölçek arasındaki farkı analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Performans değerlendirme araçlarından kontrol listesi ve dereceli ölçekle ilgili;\n\nI. Kontrol listesi, beklenen davranışların gösterilip gösterilmediğini (1/0 biçiminde) belirlemeye uygundur.\nII. Dereceli ölçek, davranışların 'geliştirilmeli, orta, iyi, çok iyi' gibi düzeylerini ayırt etmeye yardımcı olur.\nIII. Çetele ölçeği, yalnızca davranışın varlığını yokluğunu gösterir; tekrarlanma sıklığını ölçemez.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Kontrol listesi davranışların gösterilip gösterilmediğini (1/0), dereceli ölçek ise hangi düzeyde sergilendiğini belirler. Üçüncü öncül yanlıştır; çünkü çetele ölçeğinin temel amacı davranışın her gözlendiğinde işaretlenerek tekrarlanma sıklığını tespit etmektir.",
+      "ilgili_kavramlar": ["Kontrol Listesi", "Dereceli Ölçek", "Çetele Ölçeği"]
+    },
+    {
+      "id": "eb-t23-s07",
+      "kazanim": "Yapı geçerliğine ilişkin kanıt toplama yollarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Bir ölçme aracının yapı geçerliğiyle ilgili olarak;\n\nI. Ölçme aracının ilgili olduğu teorik ve kuramsal yapı ile ilişkili olma derecesini ifade eder.\nII. Ölçülen özelliğe sahip oluş dereceleri farklı gruplara uygulanarak bilenle bilmeyeni ayırması en güçlü kanıtlardandır.\nIII. Yapı geçerliğinin yüksek olması, aracın önceden doğrulanmış kuramsal yapılarla uyumlu olmasıyla desteklenir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Yapı geçerliği aracın kuramsal yapı ile uyumunu gösterir; farklı özellik düzeyine sahip grupları ayırt etmesi (bilenle bilmeyeni ayırması) ve doğrulanmış teorik yapılarla uyumlu sonuç vermesi yapı geçerliğine ilişkin temel kanıtlardır. Dolayısıyla verilen üç yargı da doğrudur.",
+      "ilgili_kavramlar": ["Yapı Geçerliği", "Kuramsal Yapı", "Ayırt Edicilik"]
+    },
+    {
+      "id": "eb-t23-s08",
+      "kazanim": "Puanlama hatalarını (mantık hatası, gözlem yetersizliği, kişisel yanlılık) ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Gözleme dayalı değerlendirme yapılırken karşılaşılan puanlama hatalarıyla ilgili;\n\nI. Mantık hatası, ölçülen özellikleri birbirinden ayıramayıp yeteneği ilgi ile karıştırmak gibi eğilimlerdir.\nII. Gözlem yetersizliği hatası, yeterli gözlem yapılmadan birkaç özellikten hareketle tahminsel puan verilmesidir.\nIII. Kişisel yanlılık, yalnızca öğrencinin sınav süresini iyi kullanamamasından kaynaklanan objektif bir hatadır.\n\nyargılarından hangileri **yanlıştır**?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Mantık hatası farklı özellikleri birbirine karıştırmaktan, gözlem yetersizliği ise eksik gözleme dayalı tahminsel kanaatle puanlamadan doğar. Üçüncü öncül yanlıştır; çünkü kişisel yanlılık öğrencinin sınav süresinden değil, puanlayıcının cömertlik, cimrilik veya merkeze kayma gibi öznel eğilimlerinden kaynaklanır.",
+      "ilgili_kavramlar": ["Mantık Hatası", "Gözlem Yetersizliği", "Kişisel Yanlılık"]
+    },
+    {
+      "id": "eb-t23-s09",
+      "kazanim": "Yapılandırmacı yaklaşım, tam öğrenme ve iş birlikli öğrenme ilkelerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Çağdaş öğretim modelleri ve öğrenme yaklaşımlarıyla ilgili olarak;\n\nI. Yapılandırmacı yaklaşımda öğrenci bilgiyi pasif biçimde almaz; ön bilgileriyle etkileşime sokarak kendisi yapılandırır.\nII. Tam öğrenme modelinde öğrencilere yeterli zaman ve uygun öğretim koşulları sağlandığında büyük çoğunluğunun öğrenebileceği savunulur.\nIII. İş birlikli öğrenme modelinde gruptaki her öğrencinin başarısı diğer arkadaşlarından tamamen bağımsızdır ve ortak ürün hedeflenmez.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Yapılandırmacı yaklaşımda öğrenen bilgiyi aktif biçimde inşa eder; tam öğrenmede ise uygun süre ve ek öğretimle öğrencilerin çoğunun hedeflere ulaşacağı kabul edilir. Üçüncü öncül yanlıştır; çünkü iş birlikli öğrenmenin temelinde olumlu bağımlılık ve ortak grup ürünü yer alır.",
+      "ilgili_kavramlar": ["Yapılandırmacılık", "Tam Öğrenme", "İş Birlikli Öğrenme"]
+    },
+    {
+      "id": "eb-t23-s10",
+      "kazanim": "Okul rehberlik hizmetlerinin temel ilkelerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitim kurumlarında yürütülen rehberlik ve psikolojik danışma hizmetlerine ilişkin;\n\nI. Rehberlik hizmetleri yalnızca sorun yaşayan öğrencilere değil, tüm öğrencilerin gelişimine yönelik sunulur.\nII. Öğrencilerin bireysel farklılıklarına saygı duyulur ve gönüllülük esasına özen gösterilir.\nIII. Rehberlik çalışmalarının tamamı yalnızca okul müdürünün tek başına yürüteceği idari yaptırım sürecidir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Rehberlik tüm öğrencilere açıktır, bireysel farklılıklara ve gönüllülük ilkesine dayanır. Üçüncü öncül yanlıştır; çünkü rehberlik bir idari yaptırım değil, tüm okul personelinin iş birliği içinde yürüttüğü profesyonel bir yardım hizmetidir.",
+      "ilgili_kavramlar": ["Rehberlik İlkeleri", "Gönüllülük", "Bireysel Farklılıklar"]
+    },
+    {
+      "id": "eb-t23-s11",
+      "kazanim": "Yordama geçerliğini gerçek eğitim-öğretim senaryosunda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir öğretmen yetiştirme kurumu, aday seçiminde yeni geliştirdiği bir giriş testi uygulamıştır. Adaylar atandıktan sonra ilk görev yıllarındaki öğretmenlik performans puanları toplanmış ve işe girişte aldıkları test puanları ile bu sonraki performans puanları arasındaki uyum incelenmiştir. Bu çalışmada testin hangi geçerlik türü araştırılmaktadır?",
+      "siklar": {
+        "A": "Sınavın görünüş ve biçim geçerliği",
+        "B": "Kapsam ve ünite dağılım geçerliği",
+        "C": "Önceki döneme ait uygunluk geçerliği",
+        "D": "Puanlayıcılar arası ekonomi ve hız",
+        "E": "Geleceğe yönelik yordama geçerliği"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "İşe giriş testinden alınan puanların gelecekte ortaya çıkan ilk yıl performans puanlarını ne derece doğru tahmin ettiğini incelemek yordama geçerliği çalışmasıdır. En güçlü çeldirici olan uygunluk geçerliği ise ölçüt puanların testle aynı zamanda veya daha önce elde edildiği durumlar için geçerlidir.",
+      "ilgili_kavramlar": ["Yordama Geçerliği", "Ölçüt Puan", "Korelasyon"]
+    },
+    {
+      "id": "eb-t23-s12",
+      "kazanim": "Puanlamada kişisel yanlılık (cömertlik/cimrilik/merkeze kayma) hatasını teşhis etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir resim öğretmeni, dönem sonunda öğrencilerin proje çalışmalarını değerlendirirken gerçekte çok farklı nitelikte ürünler ortaya çıkmasına rağmen öğrencilerin moralini bozmamak amacıyla hiçbir çalışmaya 60'ın altında puan vermemiş ve çoğunu 85–95 aralığında toplamıştır. Bu değerlendirmede öne çıkan ölçme hatası aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kavram ve soru metni semantik hatası",
+        "B": "Ölçme aracında fiziksel baskı hatası",
+        "C": "Yalnızca test süresi yetersizlik hatası",
+        "D": "Kişisel yanlılık (cömertlik) hatası",
+        "E": "Korelasyon ve uygunluk hesap hatası"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Puanlayıcının öğrenciye yönelik öznel eğilimleri nedeniyle puanları gerçek değerinden sistemli biçimde yüksek vermesi kişisel yanlılığın cömertlik hatası boyutudur. En güçlü çeldirici olan test süresi yetersizlik hatası ise puanlayıcı tutumundan değil uygulama koşullarından kaynaklanır.",
+      "ilgili_kavramlar": ["Kişisel Yanlılık", "Cömertlik Hatası", "Ölçme Hataları"]
+    },
+    {
+      "id": "eb-t23-s13",
+      "kazanim": "Dereceli ölçek ile kontrol listesi seçimini sınıf senaryosuna uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen bilimleri öğretmeni, laboratuvar çalışmasında öğrencilerin yalnızca güvenlik gözlüğü takıp takmadığını değil; mikroskop odaklama, veri kaydetme ve sonuç yorumlama becerilerini 'geliştirilmeli (1), orta (2), iyi (3), çok iyi (4)' düzeylerinde ayırt ederek değerlendirmek istemektedir. Öğretmenin bu amaçla kullanması en uygun araç aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Dereceli değerlendirme ölçeği",
+        "B": "İkili (var/yok) kontrol listesi",
+        "C": "Sadece davranış sıklığı çetelesi",
+        "D": "Yalnızca mezuniyet başarı testi",
+        "E": "Çoktan seçmeli doğru-yanlış testi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Performansın hangi kalite düzeyinde gösterildiğini 'geliştirilmeli, orta, iyi, çok iyi' gibi kademelerle ölçmek için dereceli ölçek kullanılır. En güçlü çeldirici olan kontrol listesi ise davranışın sadece gösterilip gösterilmediğini (1/0) belirlemeye yarar; kalite düzeyini ayırt etmez.",
+      "ilgili_kavramlar": ["Dereceli Ölçek", "Kontrol Listesi", "Performans Değerlendirme"]
+    },
+    {
+      "id": "eb-t23-s14",
+      "kazanim": "Uygunluk (zamandaş) geçerliğini okul senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaöğretim kurumunun rehberlik ve ölçme komisyonu, öğrencilerin ağırlıklı ortaöğretim başarı puanları ile aynı dönemde girdikleri üniversiteye giriş sınavı puanları arasındaki korelasyonu inceleyerek okul sınavlarının niteliğini değerlendirmektedir. Bu çalışma hangi geçerlik türüne örnek oluşturur?",
+      "siklar": {
+        "A": "Yalnızca görünüş geçerliği incelemesi",
+        "B": "Uygunluk (zamandaş) geçerliği çalışması",
+        "C": "Gelecekteki işi yordama geçerliği",
+        "D": "Öğretim aracı kullanışlılık ölçümü",
+        "E": "Sınıf içi disiplin gözlem değerlendirmesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Öğrencilerin daha önce oluşmuş ağırlıklı ortaöğretim başarı puanları ile aynı dönemde alınan üniversite giriş sınavı puanları arasındaki ilişkinin incelenmesi uygunluk (zamandaş) geçerliğidir. En güçlü çeldirici olan yordama geçerliği ise ölçüt puanın gelecekteki bir süreçte elde edilmesini gerektirir.",
+      "ilgili_kavramlar": ["Uygunluk Geçerliği", "Korelasyon", "Başarı Puanı"]
+    },
+    {
+      "id": "eb-t23-s15",
+      "kazanim": "Düzey belirleme değerlendirmesinde mutlak ölçüt kullanımını senaryoda analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir meslek yüksekokulunda elektrik güvenliği yeterlilik sınavı dönem sonunda tüm kazanımları kapsayacak şekilde yapılmıştır. Bölüm yönetimi, diğer öğrencilerin ortalamasından bağımsız olarak en az 70 puan alamayan öğrencilerin belge almaması yönünde karar almıştır. Bu uygulama hangi değerlendirme ve ölçüt türüyle uyumludur?",
+      "siklar": {
+        "A": "Tanıma ve yerleştirmeye dönük değerlendirme",
+        "B": "Süreç başı hazırbulunuşluk ve bağıl ölçüt",
+        "C": "Düzey belirleme ve mutlak ölçüt kullanımı",
+        "D": "Yalnızca izleme amaçlı notsuz geri bildirim",
+        "E": "Grup içi sıralamaya dayalı bağıl ölçüt"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Erişi testi dışındaki yeterlilik, mezuniyet ve bitirme sınavları düzey belirleme (özetleyici) değerlendirme kapsamındadır ve mutlak ölçüt (örneğin sabit 70 puan barajı) kullanılması gerekir. En güçlü çeldirici olan grup içi sıralamaya dayalı bağıl ölçüt ise belirli bir yeterlilik eşiğinin garanti edilmesini gerektiren belge sınavları için uygun değildir.",
+      "ilgili_kavramlar": ["Düzey Belirleme", "Mutlak Ölçüt", "Yeterlilik Testi"]
+    }
+  ]
+}

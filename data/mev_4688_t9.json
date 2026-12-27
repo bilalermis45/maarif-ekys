@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4688",
+  "modul_adi": "4688 Sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+  "test_no": 9,
+  "test_adi": "4688 Sayılı Kanun — Test 9 (İşyeri Sendika Temsilcisi, Sendika İşyeri Temsilcisi, Kurum İdari Kurulları ve Kamu Personeli Danışma Kurulu)",
+  "sorular": [
+    {
+      "id": "mev-4688-t9-s01",
+      "kazanim": "Kamu Personeli Danışma Kurulunun olağan toplanma aylarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 21'inci maddesine göre Kamu Personeli Danışma Kurulu her yıl hangi aylarda toplanır?",
+      "siklar": {
+        "A": "Nisan ve Ekim aylarında olağan olarak toplanır",
+        "B": "Mayıs ve Ağustos aylarında olağan olarak toplanır",
+        "C": "Ocak ve Temmuz aylarında olağan olarak toplanır",
+        "D": "Mart ve Kasım aylarında olağan olarak toplanır",
+        "E": "Şubat ve Eylül aylarında olağan olarak toplanır"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'un 21'inci maddesine göre Kamu Personeli Danışma Kurulu (KPDK) her yıl Mart ve Kasım aylarında toplanır. En güçlü çeldirici olan Nisan ve Ekim ayları ise Kamu Personeli Danışma Kurulunun değil, Kurum İdari Kurullarının (KİK) mevzuatta öngörülen olağan toplantı aylarıdır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Kamu Personeli Danışma Kurulu",
+        "Mart ve Kasım",
+        "Madde 21"
+      ]
+    },
+    {
+      "id": "mev-4688-t9-s02",
+      "kazanim": "Kurum İdari Kurullarının yılda kaç kez ve hangi aylarda toplandığını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 22'nci maddesi ve ilgili yönetmelik hükümlerine göre Kurum İdari Kurulları yılda kaç kez ve hangi aylarda toplanır?",
+      "siklar": {
+        "A": "Yılda iki kez; Mart ve Kasım aylarında toplanır",
+        "B": "Yılda iki kez; Nisan ve Ekim aylarında toplanır",
+        "C": "Yılda dört kez; her üç ayda bir düzenli toplanır",
+        "D": "Yılda iki kez; Mayıs ve Kasım aylarında toplanır",
+        "E": "Yılda üç kez; Ocak, Mayıs ve Eylül aylarında toplanır"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'un 22'nci maddesine göre kurum düzeyinde çalışma koşulları ve kanunların eşit uygulanması konularında görüş bildirmek üzere oluşturulan Kurum İdari Kurulları yılda iki kez toplanır; ilgili yönetmelik gereğince bu toplantılar Nisan ve Ekim aylarında yapılır. Mart ve Kasım ayları ise Kamu Personeli Danışma Kuruluna aittir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Kurum İdari Kurulu",
+        "Nisan ve Ekim",
+        "Madde 22"
+      ]
+    },
+    {
+      "id": "mev-4688-t9-s03",
+      "kazanim": "İşyeri sendika temsilcisinin haftalık izin süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 23'üncü maddesine göre işyerindeki kamu görevlilerinden en çok üye kaydetmiş sendika tarafından seçilen işyeri sendika temsilcileri görevlerini işyerinde haftada kaç saat izinli sayılarak yerine getirirler?",
+      "siklar": {
+        "A": "Haftada bir tam iş günü izinli sayılarak yerine getirirler",
+        "B": "Haftada iki saat izinli sayılarak yerine getirirler",
+        "C": "Haftada dört saat izinli sayılarak yerine getirirler",
+        "D": "Haftada altı saat izinli sayılarak yerine getirirler",
+        "E": "Haftada sekiz saat izinli sayılarak yerine getirirler"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'un 23'üncü maddesine göre kamu görevlilerinden en çok üye kaydetmiş sendikaca seçilen işyeri sendika temsilcileri görevlerini işyerinde haftada dört saat olmak üzere yerine getirirler ve bu sürede izinli sayılırlar. Haftada bir tam iş günü izin hakkı ise aylıksız izne ayrılmayan sendika veya şube yönetim kurulu üyelerine tanınmıştır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "İşyeri Sendika Temsilcisi",
+        "Haftada Dört Saat",
+        "Madde 23"
+      ]
+    },
+    {
+      "id": "mev-4688-t9-s04",
+      "kazanim": "Kamu Personeli Danışma Kurulunun oluşumunu ve üyelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 21'inci maddesine göre Kamu Personeli Danışma Kurulunun oluşumunda aşağıdakilerden hangileri yer alır?\n\nI. Cumhurbaşkanının görevlendireceği Cumhurbaşkanı yardımcısı veya bakan\nII. En çok üyeye sahip üç konfederasyonun genel başkanı\nIII. Her bir hizmet kolunda en çok üyeye sahip kamu görevlileri sendikasının başkanı",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "Yalnız I",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'un 21'inci maddesine göre Kamu Personeli Danışma Kurulu; Cumhurbaşkanının görevlendireceği Cumhurbaşkanı yardımcısı veya bakanın başkanlığında, en çok üyeye sahip üç konfederasyonun genel başkanı, her bir hizmet kolunda en çok üyeye sahip sendikanın başkanı ve Cumhurbaşkanınca belirlenen kamu kurum ve kuruluşlarının temsilcilerinden oluşur. Dolayısıyla üç öncülün tümü kurulun asli bileşenleridir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "KPDK Oluşumu",
+        "Üç Konfederasyon",
+        "Hizmet Kolu Yetkili Sendikası"
+      ]
+    },
+    {
+      "id": "mev-4688-t9-s05",
+      "kazanim": "İşyerindeki kamu görevlisi sayısına göre seçilebilecek işyeri sendika temsilcisi sayılarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 23'üncü maddesine göre işyerindeki kamu görevlisi sayısına bağlı olarak seçilebilecek işyeri sendika temsilcisi sayılarına ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Kamu görevlisi sayısı 200'e kadar ise 1 temsilci seçilebilir.\nII. Kamu görevlisi sayısı 201–600 arasında ise en çok 2 temsilci seçilebilir.\nIII. Kamu görevlisi sayısı 1001–2000 arasında ise en çok 4 temsilci seçilebilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'un 23'üncü maddesindeki kademelendirme şöyledir: 200'e kadar 1, 201–600 arasında en çok 2, 601–1000 arasında en çok 3, 1001–2000 arasında en çok 4 ve 2000'den fazla ise en çok 5 işyeri sendika temsilcisi seçilebilir. Üç öncüldeki sayısal eşleştirmelerin hepsi kanuna tam olarak uygundur; kısmi seçenekler eksiktir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Temsilci Sayısı",
+        "İşyeri Ölçeği",
+        "Baş Temsilci"
+      ]
+    },
+    {
+      "id": "mev-4688-t9-s06",
+      "kazanim": "Kurum İdari Kurullarının yapısını, görev alanını ve temsil esaslarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 22'nci maddesinde düzenlenen Kurum İdari Kurullarına ilişkin aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Kurum düzeyinde kamu görevlilerinin çalışma koşulları hakkında görüş bildirir",
+        "B": "Kanunların kamu görevlilerine eşit uygulanması konularında değerlendirme yapar",
+        "C": "Eşit sayıda kamu işveren vekili ile sendika temsilcilerinin katılımıyla oluşur",
+        "D": "Kurumda faaliyet gösteren her sendikadan ikişer temsilci kurula zorunlu katılır",
+        "E": "Kurula katılacak sendika temsilcileri yetkili sendikaca üyeleri arasından belirlenir"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'un 22'nci maddesine göre Kurum İdari Kurulları, eşit sayıda kamu işveren vekili ile 'en çok üyeye sahip sendikaca' üyeleri arasından belirlenen temsilcilerin katılımıyla oluşturulur. Kurumda faaliyet gösteren diğer sendikaların her birinden ikişer temsilcinin kurula zorunlu katılımı söz konusu değildir; yalnızca yetkili sendika temsil edilir.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Kurum İdari Kurulu",
+        "Eşit Temsil",
+        "Yetkili Sendika"
+      ]
+    },
+    {
+      "id": "mev-4688-t9-s07",
+      "kazanim": "İşyeri sendika temsilcisi ile sendika işyeri temsilcisi arasındaki hukuki farkları ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre 'işyeri sendika temsilcisi' ile 'sendika işyeri temsilcisi' kavramları karşılaştırıldığında aşağıdakilerden hangileri doğrudur?\n\nI. İşyeri sendika temsilcisini o işyerinde kamu görevlilerinden en çok üye kaydetmiş sendika seçer.\nII. Sendika işyeri temsilcisi, işyerinde en çok üyeye sahip sendika dışındaki diğer sendikalarca belirlenir.\nIII. Her iki temsilci de m.18 kapsamında sebep açık ve kesin belirtilmedikçe işyeri değiştirilememe güvencesinden yararlanır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'un 23'üncü maddesine göre işyeri sendika temsilcisi yetkili (en çok üyeli) sendikaca seçilirken, sendika işyeri temsilcisi işyerindeki diğer sendikalarca kendi üyeleri arasından belirlenir. 18'inci madde ise her iki temsilci unvanını ayrı ayrı zikrederek ikisine de sebep açık ve kesin belirtilmedikçe işyeri değiştirilememe güvencesi tanımıştır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "İşyeri Sendika Temsilcisi",
+        "Sendika İşyeri Temsilcisi",
+        "Temsilci Güvencesi"
+      ]
+    },
+    {
+      "id": "mev-4688-t9-s08",
+      "kazanim": "Büyük bir eğitim yerleşkesinde seçilecek işyeri sendika temsilcisi sayısını ve baş temsilci yetkisini vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Toplam 740 kamu görevlisinin (öğretmen, idareci ve memur) görev yaptığı büyük bir il millî eğitim müdürlüğü yerleşkesinde en çok üyeye sahip olan A Sendikası işyeri sendika temsilcilerini belirleyecektir. 4688 sayılı Kanun'un 23'üncü maddesine göre A Sendikası bu işyerinde en çok kaç işyeri sendika temsilcisi seçebilir ve baş temsilci nasıl belirlenir?",
+      "siklar": {
+        "A": "En çok iki temsilci seçer; baş temsilciyi kurum amiri görevlendirir",
+        "B": "En çok dört temsilci seçer; baş temsilciyi çalışanlar oyla belirler",
+        "C": "En çok üç temsilci seçer; baş temsilciyi ilçe müdürü onaylar",
+        "D": "En çok beş temsilci seçer; en kıdemli öğretmen baş temsilci olur",
+        "E": "En çok üç temsilci seçer; birini ilgili sendika baş temsilci yapar"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'un 23'üncü maddesine göre işyerindeki kamu görevlisi sayısı 601–1000 arasında ise en çok 3 işyeri sendika temsilcisi seçilebilir. Ayrıca bu temsilcilerden biri ilgili sendika tarafından baş temsilci olarak görevlendirilebilir. 740 kamu görevlisi bu aralığa girdiğinden en çok 3 temsilci seçilir; baş temsilcinin belirlenmesinde kurum amirinin veya ilçe müdürünün yetkisi yoktur.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "601-1000 Aralığı",
+        "Baş Temsilci",
+        "İşyeri Sendika Temsilcisi"
+      ]
+    },
+    {
+      "id": "mev-4688-t9-s09",
+      "kazanim": "Kurum İdari Kurulu toplantı kararlarının hukuki niteliğini okul ve il müdürlüğü senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Millî Eğitim Bakanlığı Kurum İdari Kurulunun Ekim ayı toplantısında, öğretmenlerin nöbet görevi ve hizmet içi eğitim planlamalarına ilişkin öneriler tutanağa bağlanmıştır. Bir okul müdürü, bu tutanakta yer alan önerilerin toplu sözleşme hükmü gibi doğrudan yasal zorunluluk doğurup doğurmadığı konusunda tereddüde düşmüştür. 4688 sayılı Kanun'un 22'nci maddesine göre Kurum İdari Kurullarının temel işlevi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Çalışma koşulları ve kanunların eşit uygulanması hakkında görüş bildirmektir",
+        "B": "Kurum personeli için bağlayıcı mali zam ve tazminat kararı almaktır",
+        "C": "Disiplin cezalarını inceleyip iptal eden yüksek yargı kurulu gibi çalışmaktır",
+        "D": "Toplu sözleşme yerine geçecek yerel düzeyde yeni sözleşme imzalamaktır",
+        "E": "Sendika üyelik ödentisi oranlarını kurum bazında yeniden belirlemektir"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'un 22'nci maddesine göre Kurum İdari Kurulları, kurum düzeyinde kamu görevlilerinin çalışma koşulları ve kanunların kamu görevlilerine eşit uygulanması konularında 'görüş bildirmek' üzere oluşturulan istişari kurullardır. Mali zam belirleme, yerel toplu sözleşme imzalama veya disiplin cezası iptali gibi bağlayıcı yetkileri bulunmamaktadır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Kurum İdari Kurulu",
+        "Görüş Bildirme",
+        "İstişari Nitelik"
+      ]
+    },
+    {
+      "id": "mev-4688-t9-s10",
+      "kazanim": "Okulda yetkili olmayan sendikanın temsilcisinin haftalık izin talebini mevzuata göre çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "45 öğretmenin görev yaptığı bir ilkokulda X Sendikasının 24, Y Sendikasının 12 üyesi bulunmaktadır. Y Sendikası, üyelerinden birini 'sendika işyeri temsilcisi' olarak okula bildirmiş ve bu temsilci her hafta dört saat sendikal izin kullanmak için okul müdürlüğüne dilekçe vermiştir. 4688 sayılı Kanun'un 23'üncü maddesine göre okul müdürü nasıl hareket etmelidir?",
+      "siklar": {
+        "A": "Her sendikanın temsilcisine haftada dört saat ücretli izin vermelidir",
+        "B": "Üye sayısına oranlayarak haftada iki saat sendikal izin kullandırmalıdır",
+        "C": "Dört saatlik iznin yalnızca yetkili sendika temsilcisine ait olduğunu belirtmelidir",
+        "D": "Y Sendikasının okulda herhangi bir temsilci belirleme hakkı olmadığını yazıyla bildirmelidir",
+        "E": "İlçe millî eğitim müdürlüğünden özel izin alarak dört saat izin vermelidir"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'un 23'üncü maddesine göre haftada dört saat izinli sayılma hakkı, işyerinde en çok üye kaydetmiş yetkili sendika tarafından seçilen 'işyeri sendika temsilcisi' için düzenlenmiştir. Yetkili olmayan diğer sendikalar okulda 'sendika işyeri temsilcisi' belirleyebilir (D seçeneği bu yüzden yanlıştır), ancak bu temsilcilere kanunda haftada dört saatlik izin hakkı tanınmamıştır.",
+      "ilgili_kavramlar": [
+        "4688 Sayılı Kanun",
+        "Yetkili Sendika",
+        "Sendika İşyeri Temsilcisi",
+        "Dört Saatlik İzin"
+      ]
+    }
+  ]
+}

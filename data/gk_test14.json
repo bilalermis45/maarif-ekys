@@ -1,0 +1,265 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-tarih",
+  "modul_adi": "Tarih (İslamiyet Öncesi, Türk-İslam ve Osmanlı)",
+  "test_no": 14,
+  "test_adi": "Tarih — Seri 5 (İslamiyet Öncesi, Selçuklu ve Osmanlı Ekonomisi/Toprak Sistemi)",
+  "sorular": [
+    {
+      "id": "gk-t14-s01",
+      "kazanim": "İslamiyet öncesi Türk devletlerinde yönetim görevlilerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "İslamiyet öncesi Türk devlet teşkilatında hazineden sorumlu olan ve devletin mali işlerini yürüten görevliye aşağıdaki unvanlardan hangisi verilmiştir?",
+      "siklar": {
+        "A": "Saray işleriyle görevli İç Buyruk",
+        "B": "Hazine işlerinden sorumlu Agılıg",
+        "C": "Resmî yazışmalara bakan Bitigci",
+        "D": "Devlet mührünü koruyan Tangaç",
+        "E": "Yargı işlerini yürüten Yarguci"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "İslamiyet öncesi Türk devletlerinde hazine ve mali işlerden sorumlu görevli Agılıg olarak adlandırılmıştır. En güçlü çeldirici olan Tangaç (Tamgacı) ise devletin resmî belgelerini mühürleyen damgacı görevlisidir.",
+      "ilgili_kavramlar": ["Agılıg", "İslamiyet Öncesi Türk Devletleri", "Devlet Teşkilatı"]
+    },
+    {
+      "id": "gk-t14-s02",
+      "kazanim": "Büyük Selçuklu saray görevlilerini ve işlevlerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Selçuklu saray teşkilatında sultanın yiyeceklerini hazırlatan ve zehirlenme ihtimaline karşı önce kendisi tadarak güvenliği sağlayan görevli aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sultanın av işlerini yöneten Emir-i Şikâr",
+        "B": "Saray mutfağını idare eden Hansalar görevlisi",
+        "C": "Sultanın içeceklerinden sorumlu Şarabdar",
+        "D": "Yiyeceklerin tadımını yapan Çaşnigir",
+        "E": "Yazı takımını koruyan Devaddar görevlisi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Çaşnigir, Selçuklu sarayında hükümdarın yiyecekleriyle ilgilenen ve sofra güvenliğini sağlayan görevlidir. En güçlü çeldirici olan Hansalar ise saray mutfağı ve genel sofra düzeninin idaresinden sorumlu görevlidir.",
+      "ilgili_kavramlar": ["Çaşnigir", "Selçuklu Saray Teşkilatı", "Hansalar"]
+    },
+    {
+      "id": "gk-t14-s03",
+      "kazanim": "Osmanlı Devleti'nde vergi türlerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Osmanlı Devleti'nde II. Bayezıd döneminden itibaren savaş, sel ve deprem gibi olağanüstü hâllerde ordunun ve devletin ihtiyacını karşılamak amacıyla geçici olarak konulan, Duraklama Dönemi'nde ise sürekli hâle getirilen örfî vergi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Olağanüstü hâl vergisi Avarız",
+        "B": "Küçükbaş hayvan vergisi Ağnam",
+        "C": "Çarşı pazar vergisi Bac resmi",
+        "D": "Köprü geçiş vergisi Derbent resmi",
+        "E": "Ruhsat işlemleri vergisi İhtisap"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Avarız, olağanüstü durumlarda alınan örfî bir vergi olup II. Bayezıd döneminde geçici olarak uygulanmaya başlanmış, XVII. yüzyılda mali sıkıntıların artmasıyla süreklilik kazanmıştır. En güçlü çeldirici olan İhtisap resmi ise çarşı ve esnaf ruhsatlarından alınan noter niteliğindeki vergidir.",
+      "ilgili_kavramlar": ["Avarız", "Tekâlif-i Örfiye", "Osmanlı Maliyesi"]
+    },
+    {
+      "id": "gk-t14-s04",
+      "kazanim": "Osmanlı iltizam sisteminin temel aktörünü tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Osmanlı Devleti'nde bir bölgedeki vergi gelirlerinin açık artırma yoluyla peşin para karşılığında belirli bir süre için kiralanması uygulamasında, vergiyi toplama hakkını kazanan kişiye verilen ad aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Vakıf idaresinin başındaki Mütevelli",
+        "B": "Esnaf loncalarını denetleyen Muhtesip",
+        "C": "Taşrada adaleti sağlayan Kadı naibi",
+        "D": "Köy asayişinden sorumlu Yiğitbaşı",
+        "E": "İltizamla vergi toplayan Mültezim"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "İltizam sisteminde devletin hazineye peşin nakit akışı sağlamak için açık artırmayla sattığı vergi toplama hakkını alan kişi Mültezim olarak adlandırılır. En güçlü çeldirici olan Mütevelli ise hayır ve sosyal hizmetlere ayrılan vakıf kurumlarının yönetiminden sorumlu kişidir.",
+      "ilgili_kavramlar": ["İltizam Sistemi", "Mültezim", "Mukataa"]
+    },
+    {
+      "id": "gk-t14-s05",
+      "kazanim": "İslamiyet öncesi Türk inanç ve hukuk kavramlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "İslamiyet öncesi Türklerde ahiret inancı ve devlet düzenine ilişkin;\n\nI. Ölen kişinin mezarına, hayattayken öldürdüğü düşman sayısınca dikilen taş heykellere balbal adı verilmiştir.\nII. Cenaze törenlerine yuğ, mezarlara kurgan ve cennet anlayışına uçmağ denilmiştir.\nIII. Kurultaya katılma hakkı bulunan devlet ileri gelenleri toygun unvanıyla anılmıştır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "İslamiyet öncesi Türklerde balbal taşları, yuğ töreni, kurgan mezar yapısı ve uçmağ (cennet) kavramları ahiret inancını gösteren temel kültürel unsurlardır; toygun ise toy ve kurultaya katılma hakkına sahip kişileri ifade eder. Yalnızca I ve II'yi doğru sayan seçenek toygun kavramını gözden kaçırdığı için eksiktir.",
+      "ilgili_kavramlar": ["Balbal", "Yuğ", "Kurgan", "Toygun"]
+    },
+    {
+      "id": "gk-t14-s06",
+      "kazanim": "Osmanlı dirlik sistemi içindeki toprak kademelerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Osmanlı Devleti'nde mirî arazi içinde yer alan dirlik sistemine ilişkin;\n\nI. Yıllık geliri 100.000 akçeden fazla olan has toprakları hanedan üyeleri, vezirler ve beylerbeylerine verilmiştir.\nII. Zeamet ve has sahipleri gelirlerinin her 5.000 akçesi için bir cebelü yetiştirmekle yükümlü tutulmuştur.\nIII. Tımar sahipleri gelirlerinin her 3.000 akçesi için bir atlı asker beslemek zorunda bırakılmıştır.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "Yalnız I"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Klasik dönem dirlik sisteminde has (100.000 akçe üstü) ve zeamet (20.000–100.000 akçe) sahipleri her 5.000 akçe için, tımar (3.000–20.000 akçe) sahipleri ise her 3.000 akçe için bir cebelü beslemekle yükümlüydü. İki öncüllü seçenekler cebelü oranlarından birini dışarıda bıraktığı için doğru değildir.",
+      "ilgili_kavramlar": ["Dirlik Sistemi", "Has", "Zeamet", "Tımar", "Cebelü"]
+    },
+    {
+      "id": "gk-t14-s07",
+      "kazanim": "Osmanlı tımar çeşitlerini görev alanlarına göre ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Osmanlı toprak düzeninde tımarların tahsis biçimlerine ilişkin olarak;\n\nI. Eşkinci (kılıç) tımarı savaşta yararlılık gösteren askerlere verilmiştir.\nII. Hizmet tımarı saraydaki çeşitli görevlilere ve hizmetlilere ayrılmıştır.\nIII. Müstahfız tımarı doğrudan cami imamları, hatipler ve medrese hocalarına tahsis edilmiştir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Osmanlı tımar sistemi askerî, saray ve din-eğitim hizmetlerini birlikte finanse eden üçlü bir yapıdaydı: eşkinci tımarı savaşçılara, hizmet tımarı saray hizmetlilerine, müstahfız tımarı ise cami ve medrese görevlilerine verilmiştir. En güçlü çeldirici olan I ve II seçeneği müstahfız tımarını yanlışlıkla ayrı bir mülk kategorisi sanmaktadır.",
+      "ilgili_kavramlar": ["Eşkinci Tımarı", "Hizmet Tımarı", "Müstahfız Tımarı"]
+    },
+    {
+      "id": "gk-t14-s08",
+      "kazanim": "Selçuklu taşra yönetimi görevlilerini tanıma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Büyük Selçuklu Devleti'nin eyalet ve taşra teşkilatında görev yapan memurlarla ilgili;\n\nI. Amid, vilayetlerde sivil yönetim işlerinden sorumlu görevlidir.\nII. Şıhne, taşrada hem askerî hem de idari yöneticilik görevini üstlenir.\nIII. Ulak, devletin resmî posta teşkilatında haberleşmeyi sağlayan görevlidir.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Selçuklu taşra yönetiminde sivil idareyi Amid, askerî-idari otoriteyi Şıhne ve posta-haberleşme düzenini Ulak yürütmüştür. Yalnızca I ve II'yi içeren çeldirici, Selçuklu haberleşme ağının temel unsuru olan Ulak görevlisini göz ardı etmiştir.",
+      "ilgili_kavramlar": ["Amid", "Şıhne", "Ulak", "Selçuklu Taşra Teşkilatı"]
+    },
+    {
+      "id": "gk-t14-s09",
+      "kazanim": "Osmanlı çiftçi ve arazi vergilerini doğru eşleştirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Osmanlı Devleti'nde köylü ve çiftçilerden alınan vergi uygulamalarına ilişkin aşağıdaki eşleştirmelerden hangileri doğrudur?\n\nI. Çift resmi — Müslüman halktan alınan arazi vergisi\nII. İspenç — Gayrimüslim tebaadan alınan arazi vergisi\nIII. Resm-i bennak — Bekâr çiftçilerden alınan kişisel vergi",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Osmanlı'da Müslüman çiftçiden arazi vergisi olarak çift resmi, gayrimüslim çiftçiden ise ispenç alınmıştır; evli çiftçilerden alınan vergi resm-i bennak, bekâr çiftçilerden alınan vergi ise resm-i mücerreddir. Üçüncü öncül bennak ile mücerred kavramlarını ters verdiği için I, II ve III seçeneği yanlıştır.",
+      "ilgili_kavramlar": ["Çift Resmi", "İspenç", "Resm-i Bennak", "Resm-i Mücerred"]
+    },
+    {
+      "id": "gk-t14-s10",
+      "kazanim": "Coğrafi Keşiflerin ve Sanayi İnkılabının Osmanlı ekonomisine etkilerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Osmanlı ekonomisinde XVI. yüzyıldan itibaren yaşanan yapısal dönüşümlere ilişkin olarak;\n\nI. Coğrafi Keşifler sonucunda yeni ticaret yollarının bulunması İpek ve Baharat yollarının önemini azaltmıştır.\nII. Avrupa'dan Osmanlı ülkesine giren değerli madenler para değerinin düşmesine ve fiyat artışlarına yol açmıştır.\nIII. Avrupa'daki Sanayi İnkılabı sonrasında lonca teşkilatı uluslararası rekabet karşısında giderek güçlenmiştir.\n\nyargılarından hangileri **söylenemez**?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "Yalnız III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Coğrafi Keşifler hem geleneksel ticaret yollarını zayıflatmış hem de bollaşan gümüşün yarattığı enflasyonla Osmanlı parasının değerini düşürmüştür. Buna karşılık Sanayi İnkılabı el emeğine dayalı Osmanlı lonca teşkilatını güçlendirmemiş, aksine zayıflatmıştır; bu nedenle üçüncü yargı söylenemez.",
+      "ilgili_kavramlar": ["Coğrafi Keşifler", "Lonca Teşkilatı", "Enflasyon"]
+    },
+    {
+      "id": "gk-t14-s11",
+      "kazanim": "İslamiyet öncesi yönetim ve hukuk kavramlarını okul etkinliğinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir sosyal bilgiler öğretmeni, 'Orta Asya Türk Devletlerinde Bürokrasi ve Diplomasi' konulu panoda öğrencilerine şu üç görev kartını dağıtmıştır:\n- Kart 1: Hükümdarın saray işleriyle ilgilenen bakan\n- Kart 2: Devletin ordu komutanı\n- Kart 3: Hükümdarın büyük oğlu ve veliaht unvanı\nÖğrencilerin kartları doğru unvanlarla eşleştirmesini isteyen öğretmenin kabul etmesi gereken doğru sıralama aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Tudun — Tarkan — Katun unvanı",
+        "B": "Bitigci — Yarguci — Tekin unvanı",
+        "C": "Agılıg — Subaşı — Apa unvanı",
+        "D": "İç Buyruk — Subaşı — Şad unvanı",
+        "E": "Tangaç — Toygun — Yabgu unvanı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "İslamiyet öncesi Türk devletlerinde saray işleriyle ilgilenen bakana İç Buyruk, ordu komutanına Subaşı ve hükümdarın büyük oğluna Şad unvanı verilmiştir. En güçlü çeldirici olan C seçeneğindeki Agılıg hazine görevlisi, Apa ise genel saray görevlisi olduğu için kartlardaki tanımlarla örtüşmez.",
+      "ilgili_kavramlar": ["İç Buyruk", "Subaşı", "Şad"]
+    },
+    {
+      "id": "gk-t14-s12",
+      "kazanim": "Osmanlı esnaf ve zanaat terimlerini kültür mirası dersinde doğru yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir mesleki ve teknik Anadolu lisesinde ahşap teknolojileri bölümü öğrencileriyle Osmanlı zanaat loncaları üzerine atölye düzenleyen Müdür Yardımcısı Selma Hanım, öğrencilere eski kayıtlarda geçen 'neccar' teriminin hangi zanaat alanıyla ilgili olduğunu sormuştur. Selma Hanım'ın beklediği doğru cevap aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ahşap ve marangozluk işçiliği",
+        "B": "Madenî silah ve zırh dökümcülüğü",
+        "C": "Kitap cildi ve deri süslemeciliği",
+        "D": "Cam eşya ve vitray renklendirme",
+        "E": "İpek kumaş ve halı dokumacılığı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Osmanlı çarşı ve zanaat teşkilatında neccar terimi ahşap işçiliği ve marangozlukla uğraşan ustaları ifade etmektedir. En güçlü çeldirici olan kitap cildi ve deri süslemeciliği mücellitlerin çalışma alanıdır; ahşap işçiliğiyle doğrudan ilişkili değildir.",
+      "ilgili_kavramlar": ["Neccar", "Osmanlı Esnafı", "Lonca"]
+    },
+    {
+      "id": "gk-t14-s13",
+      "kazanim": "Osmanlı'da özel mülkiyet, müsadere ve vakıf ayrımını senaryoda analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise tarih kulübünün 'Osmanlı'da Mülkiyet Güvencesi' tartışmasında bir öğrenci, 'Ölen devlet görevlisinin haksız kazanç elde ettiği belirlenirse mirasına hazinece el konulurdu; ancak bu uygulama özel mülkiyet anlayışıyla bağdaşmadığı için 1839 Tanzimat Fermanı ile kaldırıldı' bilgisini paylaşmıştır. Öğrencinin sözünü ettiği uygulama aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Çiftbozan tazminat vergisi uygulaması",
+        "B": "Müsadere adı verilen el koyma usulü",
+        "C": "İltizam yoluyla vergi ihalesi usulü",
+        "D": "Malikâne adıyla yaşam boyu tahsis",
+        "E": "Narh adıyla tavan fiyat belirleme"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Müsadere, haksız kazanç tespit edilen görevlilerin mallarının hazineye devredilmesi uygulamasıdır ve özel mülkiyeti güvence altına almak amacıyla 1839 Tanzimat Fermanı ile kaldırılmıştır. En güçlü çeldirici olan çiftbozan ise toprağını mazeretsiz boş bırakan köylüden alınan tarımsal süreklilik vergisidir.",
+      "ilgili_kavramlar": ["Müsadere", "Tanzimat Fermanı", "Özel Mülkiyet"]
+    },
+    {
+      "id": "gk-t14-s14",
+      "kazanim": "Selçuklu saray ve mutfak/silah/sancak görevlilerini senaryoda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Tarih öğretmeni Kenan Bey, Selçuklu saray hayatını canlandıracak üç öğrenciye şu rolleri vermiştir:\n- Ayşe: Padişah ve ailesinin elbiselerinden sorumlu olacak.\n- Burak: Savaşta sancak ve bayrağı taşıyacak.\n- Cem: Sarayın dış ve iç güvenliğini koruyacak.\nBuna göre öğrencilerin üstlendiği Selçuklu saray unvanları sırasıyla aşağıdakilerden hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Abdar — Şarabdar — Emir-i Meclis",
+        "B": "Hansalar — Bitikçi — Hares Emiri",
+        "C": "Emir-i Silahdar — Ulak — Hacip",
+        "D": "Devaddar — Şıhne — Emir-i Şikâr",
+        "E": "Camedâr — Alemdar — Candar"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Selçuklu sarayında Camedâr elbiselerden, Alemdar sancak ve bayrak taşımaktan, Candar ise sarayı korumaktan sorumlu görevlidir. En güçlü çeldirici olan A seçeneğindeki Abdar temizlikten, Şarabdar içeceklerden ve Emir-i Meclis ziyafet salonlarından sorumludur.",
+      "ilgili_kavramlar": ["Camedâr", "Alemdar", "Candar", "Selçuklu Sarayı"]
+    },
+    {
+      "id": "gk-t14-s15",
+      "kazanim": "Osmanlı toprak türleri ve vergi tahsil kayıtlarını okul gezisinde değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Osmanlı arşiv belgeleri üzerine proje hazırlayan bir okul müdürü, öğrencilerine 'Vergiler hangi resmî deftere kaydedilirdi ve devlete ait olmayan, alınıp satılabilen, miras bırakılabilen topraklara ne ad verilirdi?' sorusunu yöneltmiştir. Bu soruya öğrencilerin vermesi gereken doğru yanıt çifti aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Mühimme defteri — Vakıf arazi türü",
+        "B": "Ruznamçe defteri — Dirlik arazi türü",
+        "C": "Tahrir defteri — Mülk arazi türü",
+        "D": "Şer'iye sicili — Mirî arazi türü",
+        "E": "Avarız defteri — Zeamet arazi türü"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Osmanlı Devleti'nde arazi sınırları, nüfus ve vergi kayıtları Tahrir defterlerine yazılır; şahıslara ait olup alınıp satılabilen ve miras bırakılabilen topraklara ise Mülk arazi denir. En güçlü çeldirici olan Vakıf arazisi alınıp satılamaz ve geliri yalnızca hayır kurumları ile sosyal hizmetlere ayrılır.",
+      "ilgili_kavramlar": ["Tahrir Defteri", "Mülk Arazi", "Osmanlı Arşivi"]
+    }
+  ]
+}

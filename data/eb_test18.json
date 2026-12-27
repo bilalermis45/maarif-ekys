@@ -1,0 +1,265 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-yonetim-denetim",
+  "modul_adi": "Eğitim Yönetimi ve Denetimi",
+  "test_no": 18,
+  "test_adi": "Eğitim Yönetimi — Seri 4 (Örgütsel Adalet, Vatandaşlık, Bağlılık ve Denetim)",
+  "sorular": [
+    {
+      "id": "eb-t18-s01",
+      "kazanim": "Örgütsel adalet türlerinden dağıtımsal adaleti tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir okulda ek ders, görevlendirme, ödül ve sosyal haklar gibi kazanımların çalışanlara emek ve katkılarıyla orantılı biçimde paylaştırılıp paylaştırılmadığına ilişkin algı aşağıdaki adalet boyutlarından hangisidir?",
+      "siklar": {
+        "A": "Dağıtımsal adalet algısı",
+        "B": "Etkileşimsel adalet algısı",
+        "C": "Bilgisel adalet yaklaşımı",
+        "D": "İşlemsel adalet yaklaşımı",
+        "E": "Kişilerarası adalet boyutu"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Dağıtımsal adalet, örgütteki ödül, görevde yükselme, ücret ve sosyal haklar gibi sonuçların çalışanlar arasında hakkaniyetli biçimde dağıtılıp dağıtılmadığına odaklanır. En güçlü çeldirici olan işlemsel adalet ise sonucun kendisinden çok o sonuca ulaşılırken izlenen kural ve karar süreçlerinin adilliğini ifade eder.",
+      "ilgili_kavramlar": ["Örgütsel Adalet", "Dağıtımsal Adalet", "İşlemsel Adalet"]
+    },
+    {
+      "id": "eb-t18-s02",
+      "kazanim": "Örgütsel vatandaşlık davranışının alt boyutlarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir öğretmenin, zorunlu tutulmadığı hâlde derslere her zaman dakik girmesi, okul kaynaklarını özenle koruması ve görev kurallarına kendi iç motivasyonuyla titizlikle uyması hangi örgütsel vatandaşlık boyutunu yansıtır?",
+      "siklar": {
+        "A": "Diğerkâmlık davranışı",
+        "B": "Centilmenlik yaklaşımı",
+        "C": "Vicdanlılık davranışı",
+        "D": "Nezaket temelli tutum",
+        "E": "Sivil erdem yaklaşımı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Vicdanlılık (ileri görev bilinci), çalışanın kendisinden beklenen asgari rol tanımının ötesine geçerek devam, dakiklik ve kurallara uyum konularında gönüllü bir titizlik sergilemesidir. En güçlü çeldirici olan diğerkâmlık ise doğrudan iş arkadaşlarının yaşadığı bir sorunu çözmek için onlara yardım etmeyi ifade eder.",
+      "ilgili_kavramlar": ["Örgütsel Vatandaşlık", "Vicdanlılık", "Rol Ötesi Davranış"]
+    },
+    {
+      "id": "eb-t18-s03",
+      "kazanim": "Örgütsel bağlılık boyutlarından devam bağlılığını kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Çalıştığı okuldan ayrılması hâlinde kıdem, alışılmış düzen, sosyal çevre veya yeni iş bulma maliyetlerinin ağır olacağını düşündüğü için kurumunda kalmayı sürdüren bir öğretmenin bağlılık türü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Duygusal bağlılık yaklaşımı",
+        "B": "Normatif bağlılık düzeyi",
+        "C": "Kurumsal özdeşleşme bağı",
+        "D": "Gönüllü aidiyet duygusu",
+        "E": "Devam bağlılığı yaklaşımı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Devam bağlılığı, çalışanın örgütten ayrılmanın doğuracağı ekonomik, mesleki ve sosyal maliyetleri yüksek görmesi nedeniyle zorunluluk temelinde kurumda kalmayı sürdürmesidir. En güçlü çeldirici olan normatif bağlılık ise ayrılmanın maliyetinden değil, kuruma duyulan ahlaki görev ve vefa duygusundan kaynaklanır.",
+      "ilgili_kavramlar": ["Örgütsel Bağlılık", "Devam Bağlılığı", "Ayrılma Maliyeti"]
+    },
+    {
+      "id": "eb-t18-s04",
+      "kazanim": "Eğitim denetiminin temel ilkelerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Eğitim denetiminde amaç ve süreçlerde görevlilerden nelerin beklendiğinin belirsizliğe yer bırakmayacak biçimde paylaşılmasını, denetçi yöntem ve sonuçlarının şeffaf olmasını gerektiren temel ilke aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Amaçlılık ilkesi",
+        "B": "Açıklık ilkesi",
+        "C": "Bütünlük ilkesi",
+        "D": "Durumsallık ilkesi",
+        "E": "Planlılık ilkesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Açıklık ilkesi, denetim ölçütlerinin, süreçlerinin ve beklenen davranışların personele açıkça bildirilmesini sağlayarak belirsizliği giderir ve denetçiye duyulan güveni güçlendirir. En güçlü çeldirici olan bütünlük ilkesi ise olguların ve öğrenci başarısının tek bir değişkene değil sistemin tüm öğeleriyle birlikte değerlendirilmesini vurgular.",
+      "ilgili_kavramlar": ["Denetim İlkeleri", "Açıklık İlkesi", "Şeffaf Denetim"]
+    },
+    {
+      "id": "eb-t18-s05",
+      "kazanim": "Örgütsel adaletin boyutları arasındaki ilişkileri analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Örgütsel adalet algısına ilişkin aşağıdaki ifadelerden;\n\nI. İşlemsel adalet, kararların tutarlı, tarafsız ve çalışanların görüşleri alınarak verilmesiyle ilgilidir.\nII. Etkileşimsel adalet, yalnızca ek ders ve ödül miktarlarının eşit dağıtılmasını kapsayan sayısal bir boyuttur.\nIII. Bilgisel adalet, alınan kararların gerekçelerinin çalışanlara zamanında ve dürüstçe açıklanmasını içerir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "İşlemsel adalet karar alma süreçlerinin tutarlılığı ve katılımıyla, bilgisel adalet ise bu kararların gerekçelerinin açık ve dürüst biçimde paylaşılmasıyla ilgilidir. İkinci öncül etkileşimsel adaleti dağıtımsal adaletle karıştırdığı için yanlıştır; etkileşimsel adalet yöneticinin çalışanlara saygılı, nazik ve ilgili yaklaşımını kapsar.",
+      "ilgili_kavramlar": ["İşlemsel Adalet", "Etkileşimsel Adalet", "Bilgisel Adalet"]
+    },
+    {
+      "id": "eb-t18-s06",
+      "kazanim": "Örgütsel vatandaşlık davranışının bileşenlerini yorumlama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okullarda sergilenen örgütsel vatandaşlık davranışları kapsamında;\n\nI. Okulun politikalarına, kurullarına ve ortak etkinliklerine sorumlu biçimde katılmak sivil erdemdir.\nII. İş ortamındaki küçük sıkıntıları büyütmeden olumlu bir tutumla karşılamak centilmenliktir.\nIII. Meslektaşının işini etkileyebilecek bir adım öncesinde ona önceden bilgi vermek nezakettir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "Yalnız I",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Sivil erdem örgütün yönetişim ve kurul süreçlerine yapıcı katılımı, centilmenlik (sportmenlik) küçük aksaklıkları şikâyet etmeden tolere etmeyi, nezaket ise sorun çıkmadan önce iş arkadaşını bilgilendirerek önlem almayı ifade eder. Dolayısıyla üç öncül de örgütsel vatandaşlık davranışının kuramsal tanımıyla tam olarak örtüşmektedir.",
+      "ilgili_kavramlar": ["Sivil Erdem", "Centilmenlik", "Nezaket"]
+    },
+    {
+      "id": "eb-t18-s07",
+      "kazanim": "Örgütsel bağlılık türlerinin çalışan davranışlarına etkisini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Meyer ve Allen'in örgütsel bağlılık yaklaşımına göre;\n\nI. Duygusal bağlılığı yüksek öğretmenler, okulun amaç ve değerlerini benimsedikleri için gönüllü çaba gösterir.\nII. Normatif bağlılık, çalışanın kendisine yapılan yatırımlar nedeniyle kurumda kalmayı bir ahlaki borç görmesidir.\nIII. Devam bağlılığı en sağlıklı ve örgüte en yüksek yaratıcı katkıyı sağlayan bağlılık biçimi olarak kabul edilir.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Duygusal bağlılık içten benimsemeye ve gönüllü aidiyete, normatif bağlılık ise vefa ve ahlaki yükümlülük duygusuna dayanır. Üçüncü öncül yanlıştır çünkü maliyet korkusuna dayanan devam bağlılığı değil, gönüllü özdeşleşme sağlayan duygusal bağlılık örgüt performansına en güçlü katkıyı sunar.",
+      "ilgili_kavramlar": ["Duygusal Bağlılık", "Normatif Bağlılık", "Devam Bağlılığı"]
+    },
+    {
+      "id": "eb-t18-s08",
+      "kazanim": "Eğitim denetiminin çembersel öğelerini ve ilkelerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitim denetimi sürecinin bilimsel ve sistematik yürütülmesine ilişkin;\n\nI. Durum saptama, var olan gerçeği adeta bir fotoğraf gibi nesnel verilerle ortaya koyma aşamasıdır.\nII. Değerlendirme aşaması, toplanan verilerden hareketle karar seçeneklerine ağırlık vermeyi içerir.\nIII. Düzeltme ve geliştirme öğesi, amaç ve planlardan sapmaların giderilerek iyileştirici uygulamalara geçilmesini sağlar.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Eğitim denetimi birbirine bağımlı ve çembersel olarak işleyen durum saptama, değerlendirme ve düzeltme-geliştirme öğelerinin bütünleşmesiyle oluşur. Her üç öncül de bu öğelerin resmi denetim kuramındaki işlevini doğru biçimde yansıtmaktadır.",
+      "ilgili_kavramlar": ["Durum Saptama", "Değerlendirme", "Düzeltme ve Geliştirme"]
+    },
+    {
+      "id": "eb-t18-s09",
+      "kazanim": "Çağdaş denetim modellerinden sanatsal denetimin özelliklerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Çağdaş eğitim denetimi yaklaşımlarından sanatsal denetim modeline göre;\n\nI. Öğretmenin bireysel farklılıkları ile güçlü ve başarılı yönlerini geliştirmeyi esas alır.\nII. Denetçinin amacı eksiklikleri saptayıp raporlayarak tek doğru yöntemi öğretmene dayatmaktır.\nIII. Denetleyen ile denetlenen arasında karşılıklı güvene ve güçlü iletişim becerilerine dayalı diyalog kurulur.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "Yalnız II",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Sanatsal denetim rehberlik odaklıdır; öğretmenin özgün yöntem çeşitliliğini kabul eder, iyi taraflarını öne çıkarır ve karşılıklı güvene dayalı danışmanlık yapar. İkinci öncül ise hata ve evrak odaklı klasik (geleneksel) denetim anlayışını yansıttığı için yanlıştır.",
+      "ilgili_kavramlar": ["Sanatsal Denetim", "Çağdaş Denetim", "Rehberlik Odaklılık"]
+    },
+    {
+      "id": "eb-t18-s10",
+      "kazanim": "Geleneksel ve çağdaş eğitim denetimi modellerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Geleneksel (klasik) eğitim denetimi anlayışı için;\n\nI. Öğretmeni kendi kendini yönlendirmeye teşvik eden yatay ve diyaloga dayalı bir iş birliği sunar.\nII. Daha çok evrak, kural ve hata odaklı olup durum saptama ve raporlama ile sınırlı kalma eğilimindedir.\nIII. Olumlu yönü, eğitim uygulamalarında belirli bir standardın oluşturulmasına katkı sağlamasıdır.\n\nyargılarından hangileri **söylenemez**?",
+      "siklar": {
+        "A": "Yalnız II",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "Yalnız I",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Geleneksel denetim bürokratik, kontrol ve hata odaklıdır; buna karşın standart sağlaması olumlu yönü olarak görülür. Birinci öncülde anlatılan öz-yönlendirme, yatay iş birliği ve diyalog özellikleri ise geleneksel değil çağdaş denetim anlayışına aittir; bu nedenle yalnızca I söylenemez.",
+      "ilgili_kavramlar": ["Geleneksel Denetim", "Çağdaş Denetim", "Denetim Standartları"]
+    },
+    {
+      "id": "eb-t18-s11",
+      "kazanim": "Etkileşimsel ve bilgisel adalet ihlalini okul senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda ders dağıtım çizelgesi mevzuata uygun hazırlanmasına karşın, okul müdürü bu çizelgede değişiklik talep eden bir öğretmene yüksek sesle çıkışmış ve değişikliğin neden kabul edilmediğine dair hiçbir açıklama yapmamıştır. Bu durumda müdürün öncelikle hangi adalet boyutlarını zedelediği söylenebilir?",
+      "siklar": {
+        "A": "Yalnızca dağıtımsal adalet boyutunu",
+        "B": "Dağıtımsal ve teknik adalet boyutunu",
+        "C": "Etkileşimsel ve bilgisel adalet boyutunu",
+        "D": "Yalnızca bürokratik kural adaletini",
+        "E": "Ekonomik ve ücret odaklı adalet algısını"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ders dağıtımının mevzuata uygun olması dağıtımsal ve işlemsel kuralların sağlandığını gösterse de, öğretmene saygısız davranılması kişilerarası etkileşimsel adaleti, gerekçe sunulmaması ise bilgisel adaleti zedeler. A seçeneği yalnızca dağıtımsal sonuca odaklandığı için yönetici tutumundaki asıl ihlali açıklayamaz.",
+      "ilgili_kavramlar": ["Etkileşimsel Adalet", "Bilgisel Adalet", "Okul Yönetimi"]
+    },
+    {
+      "id": "eb-t18-s12",
+      "kazanim": "Örgütsel vatandaşlık boyutlarını okul iklimi senaryosunda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okulda yapılan onarım nedeniyle sınıf düzeni bir hafta boyunca geçici olarak bozulmuş, bazı ders araçlarına ulaşım güçleşmiştir. Çoğu öğretmen bu durumu sürekli eleştirirken bir sınıf öğretmeni şikâyet etmeksizin çözüm üretmeye odaklanmış ve meslektaşlarına moral vermiştir. Öğretmenin bu tutumu öncelikle hangi kavramla açıklanır?",
+      "siklar": {
+        "A": "Centilmenlik (sportmenlik) boyutu",
+        "B": "Kıdem odaklı devam bağlılığı algısı",
+        "C": "Klasik denetim kurallarına itaat",
+        "D": "Bürokratik sorumluluktan kaçınma",
+        "E": "Yasal zorunluluk temelli rol davranışı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Centilmenlik (sportmenlik), iş ortamında kaçınılmaz olarak ortaya çıkan küçük sıkıntıları büyütüp şikâyet konusu yapmadan olumlu ve yapıcı bir tutumla karşılamayı ifade eder. E seçeneği ise gönüllü ve rol ötesi olan bu davranışı yalnızca yasal görev zorunluluğuna indirgediği için yanlıştır.",
+      "ilgili_kavramlar": ["Centilmenlik", "Örgütsel Vatandaşlık", "Yapıcı Tutum"]
+    },
+    {
+      "id": "eb-t18-s13",
+      "kazanim": "Örgütsel bağlılık türleri arasındaki farkı uygulama örneğinde çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "On yıldır aynı lisede görev yapan bir rehber öğretmen, başka bir ilçede ulaşımı daha kolay bir okula geçme imkânı bulmasına rağmen, \"Bu okul bana ilk yıllarımda çok şey kattı, müdürüm ve meslektaşlarım bana emek verdi; şimdi burada yarım kalan projeleri bırakıp gitmeyi doğru bulmuyorum.\" diyerek tayin istememiştir. Öğretmenin bu kararı öncelikle hangi bağlılık türünü yansıtır?",
+      "siklar": {
+        "A": "Zorunlu devam bağlılığı yaklaşımını",
+        "B": "Ekonomik çıkar odaklı iş birliğini",
+        "C": "Dışsal ödül beklentili çalışmayı",
+        "D": "Örgütsel yabancılaşma davranışını",
+        "E": "Normatif (ahlaki) bağlılık türünü"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Normatif bağlılık, çalışanın kurumundan gördüğü destek ve emek karşısında orada kalmayı ahlaki bir sorumluluk ve vefa borcu olarak hissetmesine dayanır. A seçeneği olan devam bağlılığında ise vefa duygusu değil, ayrılmanın getireceği maddi veya sosyal kayıp endişesi belirleyici olur.",
+      "ilgili_kavramlar": ["Normatif Bağlılık", "Vefa Duygusu", "Öğretmen Tutumu"]
+    },
+    {
+      "id": "eb-t18-s14",
+      "kazanim": "Eğitim denetiminde durumsallık ilkesini yönetici kararında uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Farklı sosyoekonomik çevrelerde ve imkânlarda bulunan iki ilkokulu değerlendiren bir denetçi, kırsal ve birleştirilmiş sınıflı okulun performansını merkezdeki tam donanımlı okulun aynı ölçütleriyle doğrudan kıyaslamanın yanıltıcı olacağını belirterek okul koşullarını dikkate almıştır. Denetçinin bu tutumu hangi denetim ilkesine uygundur?",
+      "siklar": {
+        "A": "Katı bürokratik denetim ilkesine",
+        "B": "Durumsallık (görelilik) ilkesine",
+        "C": "Tek tip standartlaştırma ilkesine",
+        "D": "Hata ve ceza odaklı raporlamaya",
+        "E": "Merkeziyetçi kontrol yaklaşımına"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Durumsallık (görelilik) ilkesi, mutlaklık karşıtıdır; farklı yer, imkân ve koşullarda çalışan bireylerden ve okullardan aynı mutlak sonuçları beklemenin yanıltıcı olacağını savunur. C seçeneği olan tek tip standartlaştırma ise bağlam farklarını yok saydığı için bu denetçi tutumuyla doğrudan çelişmektedir.",
+      "ilgili_kavramlar": ["Durumsallık İlkesi", "Görelilik", "Okul Denetimi"]
+    },
+    {
+      "id": "eb-t18-s15",
+      "kazanim": "Klinik denetim modelinin uygulama özelliklerini senaryoda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, sınıf yönetiminde zorlanan bir öğretmenle dersten önce görüşerek gözlem odağını birlikte belirlemiş, dersi nesnel notlarla gözlemlemiş ve ardından yüz yüze bir toplantıda veriye dayalı geri bildirim sunarak ortak bir geliştirme planı oluşturmuştur. Okul müdürünün uyguladığı bu çağdaş denetim modeli aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Geleneksel evrak odaklı teftiş modeli",
+        "B": "Bürokratik kontrol ve yaptırım süreci",
+        "C": "Tek yönlü cezalandırıcı raporlama",
+        "D": "Klinik denetim ve iş birlikli geri bildirim",
+        "E": "Yalnızca dışarıdan haber vermeksizin kontrol"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Klinik denetim, öğretmen ile denetçi arasında yüz yüze iletişim kurmaya, gözlemden elde edilen nesnel verilerle geri bildirim sağlamaya ve sınıf içi sorunları iş birliğiyle çözüp öğretmenin mesleki gelişimini desteklemeye dayanır. A seçeneği olan evrak odaklı teftiş ise gözlem öncesi anlaşma ve ortak geliştirme planı içermez.",
+      "ilgili_kavramlar": ["Klinik Denetim", "Geri Bildirim", "Öğretmen Gelişimi"]
+    }
+  ]
+}

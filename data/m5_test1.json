@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-5",
+  "modul_adi": "Farklılaştırma ve Kapsayıcılık (Zenginleştirme, Destekleme, Okul Temelli Planlama)",
+  "test_no": 1,
+  "test_adi": "Farklılaştırılmış Öğretim Temel Kavramları, 6 İlke ve Esneklik Odağı",
+  "sorular": [
+    {
+      "id": "m5-t1-s01",
+      "kazanim": "Farklılaştırılmış öğretimin Ortak Metin'deki çatı kavram tanımını ve oluşturduğu eğitim ortamını kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre tüm öğrencilerin ilgi, yetenek ve ihtiyaçlarını göz önünde bulundurarak farklılaştırılmış öğretimin oluşturduğu eğitim ortamı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Rekabete dayalı ayrıştırıcı ortam",
+        "B": "Kapsayıcı bir eğitim ortamı",
+        "C": "Tek tip standartlaştırılmış öğretim ortamı",
+        "D": "Yalnızca üst düzey öğrencilere özgü hızlandırılmış ortam",
+        "E": "Öğretmen merkezli geleneksel aktarım ortamı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de farklılaştırılmış öğretim, öğrencilerin öğrenme ihtiyaçlarını karşılamaya yönelik bireyselleştirilmiş ve esnek bir çatı kavram olarak tanımlanır ve tüm öğrencilerin ilgi, yetenek ve ihtiyaçlarını gözeterek kapsayıcı bir eğitim ortamı oluşturduğu belirtilir. Rekabete dayalı ayrıştırıcı ortam ve yalnızca ileri düzey öğrencilere odaklanma, modelin yarıştırıcı anlayıştan uzak duran temel felsefesiyle çelişir.",
+      "ilgili_kavramlar": ["Farklılaştırılmış Öğretim", "Kapsayıcılık", "Bireysel Farklılıklar"]
+    },
+    {
+      "id": "m5-t1-s02",
+      "kazanim": "Farklılaştırmanın en önemli özelliği olan esnekliği ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde farklılaştırılmış öğretim ilkeleri açıklanırken 'farklılaştırmanın en önemli özelliği' olarak vurgulanan kavram aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Merkeziyetçi standartlaşma",
+        "B": "Sürekli tekrarlı anlatım",
+        "C": "Doğrusal müfredat takibi",
+        "D": "Esneklik",
+        "E": "Sonuç odaklı derecelendirme"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de farklılaştırılmış öğretim ilkeleri sıralandıktan sonra esnekliğin farklılaştırmanın en önemli özelliği olduğu; yer, zaman, materyal, gruplama ve öğretim açısından uyumlu ve esnek yaklaşımlar kullanılması gerektiği açıkça ifade edilir. Doğrusal müfredat takibi ve merkeziyetçi standartlaşma ise sınıfta sürekli aynı yol haritasının izlenmemesi gerektiği ilkesiyle bağdaşmaz.",
+      "ilgili_kavramlar": ["Esneklik", "Farklılaştırılmış Öğretim İlkeleri"]
+    },
+    {
+      "id": "m5-t1-s03",
+      "kazanim": "Farklılaştırılmış öğretimin altı temel ilkesini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Aşağıdakilerden hangisi Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde sıralanan altı farklılaştırılmış öğretim ilkesi arasında **yer almaz**?",
+      "siklar": {
+        "A": "Tüm sınıfın eş zamanlı tek hızda ilerlemesi",
+        "B": "Bireysel farklılıklara saygı",
+        "C": "Değişime açıklık",
+        "D": "Bireysel ve grup beklentileri dengesi",
+        "E": "Sürekli, geliştirici (biçimlendirici) ve çeşitli değerlendirme yöntemleri"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de yer alan altı farklılaştırılmış öğretim ilkesi; esneklik, bireysel farklılıklara saygı, değişime açıklık, bireysel ve grup beklentileri dengesi, her öğrencinin kendi hızında ilerlemesi ile sürekli, geliştirici ve çeşitli değerlendirme yöntemleridir. Tüm sınıfın eş zamanlı tek hızda ilerlemesi, beşinci ilke olan her öğrencinin kendi hızında ilerlemesi ilkesinin tam tersidir.",
+      "ilgili_kavramlar": ["Farklılaştırılmış Öğretim İlkeleri", "Kendi Hızında İlerleme", "Değişime Açıklık"]
+    },
+    {
+      "id": "m5-t1-s04",
+      "kazanim": "Farklılaştırmada özelleştirilen boyutlar ve temel alınan öğrenci özelliklerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki farklılaştırılmış öğretim yaklaşımına ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Eğitim süreçleri ve öğretim programlarında içerik, süreç ve ürün boyutları özelleştirilir.\nII. Özelleştirmeler öğrencilerin hazırbulunuşluk seviyeleri, ilgi alanları ve öğrenme profillerine uygun yapılır.\nIII. Öğrencilerin bireysel öğrenme yollarını keşfetmeleri ve potansiyellerini gerçekleştirmeleri desteklenir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'e göre farklılaştırılmış öğretimde içerik, süreç ve ürün boyutları öğrencilerin hazırbulunuşluk seviyeleri, ilgi alanları ve öğrenme profillerine göre özelleştirilir; böylece öğrencilerin bireysel öğrenme yollarını keşfederek potansiyellerini en iyi şekilde gerçekleştirebilecekleri ortamlar oluşturulur. Dolayısıyla üç öncülün tamamı doğru olup eksik eşleştiren diğer seçenekler yetersizdir.",
+      "ilgili_kavramlar": ["İçerik-Süreç-Ürün", "Hazırbulunuşluk", "İlgi Alanları", "Öğrenme Profilleri"]
+    },
+    {
+      "id": "m5-t1-s05",
+      "kazanim": "Esneklik ilkesinin sınıf içi uygulama boyutlarını çözümleme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ndeki farklılaştırılmış öğretim ilkeleri bağlamında esneklik özelliği ile ilgili aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Yer ve zaman düzenlemelerinde öğretim sürecine uyumlu uyarlamalar yapılmasını gerektirir.",
+        "B": "Materyal ve gruplama tercihlerinde tek bir kalıba bağlı kalınmamasını öngörür.",
+        "C": "Sınıfta kararlılık sağlamak amacıyla her ünitede aynı yol haritasının izlenmesini zorunlu kılar.",
+        "D": "Öğretim yöntemlerinin öğrencilerin ihtiyaç ve öğrenme tercihlerine göre çeşitlendirilmesini destekler.",
+        "E": "Farklılaştırılmış öğretimin temelini açıklayan ilkeler arasında en önemli özellik kabul edilir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de esnekliğin farklılaştırmanın en önemli özelliği olduğu belirtilirken 'Sınıfta sürekli aynı yol haritası takip edilmemelidir' ifadesine özellikle yer verilir. Yer, zaman, materyal, gruplama ve öğretim açısından uyumlu ve esnek yaklaşımlar kullanmak esastır; sabit yol haritası izlemek bu ilkeye aykırıdır.",
+      "ilgili_kavramlar": ["Esneklik", "Yol Haritası", "Farklılaştırılmış Öğretim"]
+    },
+    {
+      "id": "m5-t1-s06",
+      "kazanim": "Modelin fırsat eşitliği, eğitim hakkı ve kapsayıcılık temel yaklaşımını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nin fırsat eşitliği ve kapsayıcılık anlayışına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Eğitim herkesin hayat boyu erişiminin teminat altına alındığı temel hak ve toplumsal birliktelik bağlamında bir ödevdir.\nII. Öğrencilerin inanç, kimlik veya sosyoekonomik durumlarından kaynaklanabilecek olası dezavantajları giderici tedbirler alınır.\nIII. Bireysel farklılıklara duyarlı nitelikli çeşitlilik yalnızca seçkin öğrencileri ayrıştırma yöntemiyle sağlanır.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'in Temel Yaklaşım bölümünde eğitimin temel bir hak ve toplumsal ödev olduğu, inanç, kimlik ya da sosyoekonomik durum kaynaklı olası dezavantajları giderici tedbirlerle adil bir eğitim sürecinin tahkim edildiği belirtilir. III. öncül yanlıştır çünkü model yarıştıran ve ayrıştıran anlayışlardan uzak, tüm öğrencileri kapsayan bir farklılaştırma yaklaşımını benimser.",
+      "ilgili_kavramlar": ["Fırsat Eşitliği", "Eğitim Hakkı", "Kapsayıcılık", "Adil Eğitim"]
+    },
+    {
+      "id": "m5-t1-s07",
+      "kazanim": "Farklılaştırılmış öğretimde ölçme ve değerlendirmenin işlevini kavrama",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre farklılaştırılmış öğrenme yaşantılarında ölçme ve değerlendirme uygulamalarının temel işleyiş biçimi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yalnızca dönem sonunda not ortalamasına dayalı kesin sıralama yapma",
+        "B": "Standart tek tip çoktan seçmeli testlerle homojen sınıflar oluşturma",
+        "C": "Öğrencilerin eksikliklerini yalnızca veli toplantılarında geriye dönük biçimde raporlama",
+        "D": "Sürekli, geliştirici (biçimlendirici), çeşitli ve tanıya dayalı bir süreç olarak işleme",
+        "E": "Akademik başarısı yüksek öğrencileri ölçme sürecinden muaf tutarak ayrı proje yürütme"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de farklılaştırılmış öğretimin altıncı ilkesi 'sürekli, geliştirici (biçimlendirici) ve çeşitli değerlendirme yöntemleri' olarak tanımlanır ve ölçme-değerlendirme uygulamalarının sürekli ve tanıya dayalı bir süreç olarak işlediği vurgulanır. Yalnızca dönem sonu sıralama veya tek tip standart test yaklaşımı biçimlendirici ve tanıya dayalı anlayışla örtüşmez.",
+      "ilgili_kavramlar": ["Sürekli Değerlendirme", "Biçimlendirici Değerlendirme", "Tanıya Dayalı Değerlendirme"]
+    },
+    {
+      "id": "m5-t1-s08",
+      "kazanim": "Okul yöneticisinin farklılaştırılmış öğretim ilkelerini kurumsal rehberliğe dönüştürmesini değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Dönem başı öğretmenler kurulunda konuşan bir okul müdürü, öğretmenlere şu öneride bulunur: 'Öğrenciler kendi öğrenme yollarında bireysel hedeflerine ilerlerken aynı zamanda sınıf topluluğuna ait olduklarını hissetmeli; öğretmenler de süreç içinde ortaya çıkan ihtiyaçlara göre ders tasarımını yenilemeye açık olmalıdır.'\n\nOkul müdürünün bu vurgusu, farklılaştırılmış öğretimin hangi iki ilkesini doğrudan öne çıkarmaktadır?",
+      "siklar": {
+        "A": "Yalnızca öğretim hızı ile ekonomik kaynak kullanımı ilkelerini",
+        "B": "Bireysel ve grup beklentileri dengesi ile değişime açıklık ilkelerini",
+        "C": "Sadece fiziksel mekân düzenlemesi ile sonuç değerlendirmesi ilkelerini",
+        "D": "Tek tip standart program uygulaması ile merkezi denetim ilkelerini",
+        "E": "Program dışı sosyal sorumluluk ile kariyer planlaması ilkelerini"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Müdürün öğrencilerin bireysel öğrenme yollarında ilerlerken bir gruba ait olmalarını vurgulaması 'bireysel ve grup beklentileri dengesi' ilkesine, öğretmenlerin ihtiyaçlara göre tasarımı yenilemeye açık olması ise 'değişime açıklık' ilkesine karşılık gelir. Program dışı sosyal sorumluluk veya öğretim hızı farklı alt başlıklara ait olup bu iki ilkeyi karşılamaz.",
+      "ilgili_kavramlar": ["Bireysel ve Grup Beklentileri Dengesi", "Değişime Açıklık", "Okul Yönetimi"]
+    },
+    {
+      "id": "m5-t1-s09",
+      "kazanim": "Sınıf içi farklılaştırma uygulamasında esneklik ve sürekli uyarlama boyutlarını analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul sosyal bilgiler öğretmeni, aynı temayı işlerken ilk hafta öğrencilerden veri toplama etkinliğini kütüphanede ikili gruplarla yürütmüş; ikinci hafta sınıf içi tartışma ve bireysel okuma istasyonları kurmuş; süreç boyunca kısa tanılama kartlarıyla grupları yeniden düzenlemiştir.\n\nBu öğretmenin uygulaması Türkiye Yüzyılı Maarif Modeli'nin farklılaştırılmış öğretim yaklaşımındaki hangi temel unsurları birlikte örneklendirmektedir?",
+      "siklar": {
+        "A": "Sabit başarı gruplaması ve dönem sonu özetleyici değerlendirme",
+        "B": "Yalnızca ileri düzey öğrencilere yönelik hızlandırılmış içerik aktarımı",
+        "C": "Öğretmen merkezli düz anlatım ve tek kanallı materyal kullanımı",
+        "D": "Tüm haftalık ders saatlerinin yalnızca okul dışı sosyal sorumluluk projesine ayrılması",
+        "E": "Esnek gruplandırma, yer-materyal esnekliği ve sürekli tanıya dayalı uyarlama"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Öğretmenin kütüphane ve sınıf içi istasyonlar arasında geçiş yapması yer ve materyal esnekliğini, ikili çalışma ve bireysel etkinlikler arasında geçiş yapması esnek gruplandırmayı, tanılama kartlarıyla grupları yenilemesi ise sürekli değerlendirme ve uyarlama yaklaşımını gösterir. Sabit başarı gruplaması bu esnek yapıyla tamamen çelişir.",
+      "ilgili_kavramlar": ["Esnek Gruplandırma", "Sürekli Değerlendirme ve Uyarlama", "Yer ve Materyal Esnekliği"]
+    },
+    {
+      "id": "m5-t1-s10",
+      "kazanim": "Dezavantajları giderici ve ayrıştırıcı olmayan okul yönetimi uygulamalarını değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Sosyoekonomik imkânları farklı ailelerden gelen öğrencilerin bulunduğu bir okulda, bazı veliler yüksek başarılı öğrencilerin ayrı bir şubede toplanmasını talep etmektedir. Okul müdürü bu talebi reddederek tüm şubelerde zenginleştirme ve destekleme uygulamalarının birlikte yürütüleceğini, dijital ve basılı kaynak erişimindeki eksikliklerin okul imkânlarıyla telafi edileceğini açıklamıştır.\n\nOkul müdürünün bu tutumu Türkiye Yüzyılı Maarif Modeli'nin hangi yaklaşımıyla doğrudan örtüşmektedir?",
+      "siklar": {
+        "A": "Öğrencileri akademik puanlarına göre ayrıştıran yarışmacı okul kültürü anlayışıyla",
+        "B": "Bireysel farklılıkları yok sayarak tüm öğrencilere birebir aynı etkinliği uygulayan yaklaşımla",
+        "C": "Dezavantajları giderici tedbirlerle yarıştırıcı olmayan kapsayıcı fırsat eşitliğiyle",
+        "D": "Yalnızca ulusal sınav hazırlığına odaklanan tek boyutlu başarı stratejisiyle",
+        "E": "Eğitim hakkını sadece okul içi akademik derslerle sınırlandıran yaklaşımla"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'e göre TYMM, yarıştıran ve ayrıştıran anlayışlardan uzak durarak bireysel farklılıklara duyarlı nitelikli bir çeşitlilik (zenginleştirme ve destekleme) sağlar ve sosyoekonomik durum gibi faktörlerden doğabilecek dezavantajları giderici tedbirlerle adil bir eğitim sürecini tahkim eder. Farklılıkları yok sayarak tek tip etkinlik uygulamak ise gerçek fırsat eşitliğini sağlamaz.",
+      "ilgili_kavramlar": ["Fırsat Eşitliği", "Kapsayıcı Eğitim", "Zenginleştirme ve Destekleme"]
+    }
+  ]
+}

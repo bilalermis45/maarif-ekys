@@ -1,0 +1,340 @@
+{
+  "ders_id": "genel-kultur",
+  "ders_adi": "Genel Kültür",
+  "modul_id": "gk-cografya",
+  "modul_adi": "Türkiye Coğrafyası",
+  "test_no": 24,
+  "test_adi": "Coğrafya — Seri 9 (Yer Şekilleri, Akarsular, Göller, İklim, Bitki Örtüsü, Afetler ve Ekonomi)",
+  "sorular": [
+    {
+      "id": "gk-t24-s01",
+      "kazanim": "Türkiye'deki kırıklı (horst-graben) dağların bölgesel dağılışını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye'de kırıklı (horst) yapılı dağlar ağırlıklı olarak Ege Bölgesi'nde yoğunlaşmakla birlikte Akdeniz Bölgesi sınırları içinde de bu oluşum türüne ait önemli bir dağ sırası yer almaktadır. Akdeniz Bölgesi'nde bulunan bu kırıklı dağ aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Orta Toroslar içinde yer alan Bolkar Dağları",
+        "B": "Batı Karadeniz kıyısında uzanan Küre Dağları",
+        "C": "Hatay çevresinde uzanan Nur (Amanos) Dağları",
+        "D": "İç Anadolu'nun güneyinde yükselen Erciyes Dağı",
+        "E": "Doğu Karadeniz'in yüksek kesimindeki Kaçkar Dağları"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Türkiye'deki kırıklı (horst) dağlar Ege'de Kaz, Madra, Yunt, Boz, Aydın ve Menteşe Dağları ile Akdeniz'deki Nur (Amanos) Dağları'dır; Amik Ovası ise bu dağın doğusundaki graben alanıdır. Bolkar, Küre ve Kaçkar Dağları kıvrım; Erciyes Dağı ise volkanik kökenli olduğu için doğru yanıt olamaz.",
+      "ilgili_kavramlar": [
+        "Kırıklı Dağlar",
+        "Horst-Graben",
+        "Nur (Amanos) Dağları",
+        "Orojenez"
+      ]
+    },
+    {
+      "id": "gk-t24-s02",
+      "kazanim": "Türkiye'deki doğal set göllerini oluşum türlerine göre ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Yamaçlardan kopan büyük toprak ve kaya kütlelerinin akarsu vadilerinin önünü kapatmasıyla oluşan heyelan set gölleri Türkiye'de özellikle Karadeniz Bölgesi'nde yoğunlaşmıştır. Aşağıdaki göllerden hangisi bu yolla oluşmuş bir heyelan set gölüdür?",
+      "siklar": {
+        "A": "Erzurum sınırlarında yer alan Tortum Gölü",
+        "B": "Doğu Anadolu'daki volkanik setli Çıldır Gölü",
+        "C": "İstanbul kıyılarındaki kıyı setli Terkos Gölü",
+        "D": "İç Anadolu'nun tektonik çukurluğundaki Tuz Gölü",
+        "E": "Göller Yöresi'nde yer alan karstik Salda Gölü"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Tortum, Sera, Abant ve Yedigöller, yamaç kaymalarının vadi önlerini tıkamasıyla meydana gelen başlıca heyelan set gölleridir. Çıldır Gölü volkanik (lav) set gölü, Terkos Gölü lagün (kıyı set) gölü, Tuz Gölü ise tektonik oluşumlu olduğu için heyelan set gölü sınıfına girmez.",
+      "ilgili_kavramlar": [
+        "Heyelan Set Gölleri",
+        "Tortum Gölü",
+        "Volkanik Set Gölleri",
+        "Lagün"
+      ]
+    },
+    {
+      "id": "gk-t24-s03",
+      "kazanim": "Türkiye'deki bitki topluluklarını ve tahribat sonucu oluşan türleri bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Akdeniz iklim bölgesinde kızılçam ormanlarının tahrip edilmesiyle ortaya çıkan makilerin de insanlar tarafından tahrip edilmesi sonucunda oluşan, daha seyrek ve kısa boylu dikenli çalı topluluğuna ne ad verilir?",
+      "siklar": {
+        "A": "Karadeniz kıyılarında orman tahribiyle gelişen Psödomaki",
+        "B": "İç kesimlerde ormanların yok edilmesiyle oluşan Antropojen bozkır",
+        "C": "Erzurum-Kars platosunda yaz yağışlarıyla yeşeren Alpin çayır",
+        "D": "Akdeniz ikliminin asıl iğne yapraklı örtüsü olan Kızılçam ormanı",
+        "E": "Makilerin tahrip edilmesiyle ortaya çıkan kısa boylu Garig"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Akdeniz ikliminde kızılçam ormanlarının tahrip edilmesiyle maki, makilerin de tahrip edilmesiyle lavanta ve diken çalısı gibi türlerden oluşan garig (frigana) bitki topluluğu ortaya çıkar. Psödomaki Karadeniz kıyılarında orman tahribiyle gelişen yalancı maki örtüsü olduğundan doğru cevap olamaz.",
+      "ilgili_kavramlar": [
+        "Garig",
+        "Maki",
+        "Psödomaki",
+        "Bitki Örtüsü"
+      ]
+    },
+    {
+      "id": "gk-t24-s04",
+      "kazanim": "Türkiye'de devlet denetiminde yetiştirilen tarım ürünlerini ve gerekçelerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye'de bazı tarım ürünlerinin ekim alanları toplum sağlığı, ürün kalitesinin korunması veya güvenlik gerekçeleriyle devlet kontrolü altında tutulmaktadır. Su birikintileri içinde yetiştirildiği için sıtma hastalığına yol açabilecek sivrisinek üremesi riski nedeniyle yerleşim alanlarından uzakta ve devlet denetiminde üretilen ürün aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İç Ege'de üretimi sıkı izne bağlanan Haşhaş bitkisi",
+        "B": "Akarsu boylarında yetiştirilen Çeltik (pirinç) ürünü",
+        "C": "Ege ve Karadeniz'de kalite denetimli Tütün bitkisi",
+        "D": "Karasal iklim bölgelerinde ekilen Şeker pancarı ürünü",
+        "E": "Doğu Karadeniz kıyı şeridinde yetiştirilen Çay bitkisi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Çeltik (pirinç) tarımı su dolu tavalarda yapıldığı için sivrisinek üremesine ve sıtma riskine yol açabilmekte, bu nedenle yerleşim yerlerine belirli mesafede ve devlet denetiminde üretilmektedir. Haşhaş uyuşturucu yapımında kullanılma riski, tütün ise ürün kalitesini koruma amacıyla denetlendiğinden çeldiricidir.",
+      "ilgili_kavramlar": [
+        "Çeltik",
+        "Devlet Denetimindeki Ürünler",
+        "Tarım Coğrafyası"
+      ]
+    },
+    {
+      "id": "gk-t24-s05",
+      "kazanim": "Türkiye'deki platoları oluşum özelliklerine göre sınıflandırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'deki platoların oluşum kökenleri ve başlıca özellikleri dikkate alındığında;\nI. Erzurum-Kars ve Ardahan platoları, volkanik lav örtülerinin akarsularca parçalanmasıyla oluşan lav platolarıdır.\nII. Çatalca-Kocaeli Platosu, ortalama yükseltisi az olan ve nüfus yoğunluğu yüksek bir aşınım platosudur.\nIII. Taşeli ve Teke platoları, kalkerli arazinin yaygın olduğu yatay duruşlu tabaka düzlüğü platolarıdır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Erzurum-Kars ve Ardahan platoları volkanik (lav) plato, Çatalca-Kocaeli ise aşınım platosudur. Üçüncü öncül yanlıştır çünkü Taşeli ve Teke platoları yatay duruşlu tabaka düzlüğü değil, kalkerli arazinin çözünmesiyle şekillenmiş karstik platolardır; tabaka düzlüğü platolarına Haymana, Cihanbeyli ve Bozok örnek verilir.",
+      "ilgili_kavramlar": [
+        "Lav Platosu",
+        "Aşınım Platosu",
+        "Karstik Plato",
+        "Türkiye Platoları"
+      ]
+    },
+    {
+      "id": "gk-t24-s06",
+      "kazanim": "Türkiye'de görülen ve görülmeyen kıyı tiplerini konum faktörleriyle ilişkilendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'nin kıyı tipleri ile bu kıyıların oluşum nedenlerine ilişkin;\nI. Antalya'nın Kaş ve Finike çevresinde kıyıya paralel uzanan dağların çökmesiyle Dalmaçya kıyı tipi oluşmuştur.\nII. Türkiye kıyılarında fiyort ve skyer tipi kıyıların görülmemesi matematik (mutlak) konumun bir sonucudur.\nIII. Okyanuslara kıyısı olmaması nedeniyle Türkiye'de ria ve limanlı kıyı tiplerine rastlanmaz.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Kaş-Finike çevresinde Dalmaçya kıyıları görülür; fiyort ve skyer kıyılarının bulunmaması ise Türkiye'nin orta kuşakta yer alması (matematik konum) nedeniyle deniz seviyesinde buzul aşındırması yaşanmamasıyla ilgilidir. Üçüncü öncül yanlıştır: okyanuslara kıyımız olmaması nedeniyle görülmeyen kıyı tipleri haliç (estuar) ve watt'tır; ria ve limanlı kıyılar Türkiye'de görülür.",
+      "ilgili_kavramlar": [
+        "Dalmaçya Kıyı",
+        "Fiyort ve Skyer",
+        "Ria Kıyı",
+        "Matematik Konum"
+      ]
+    },
+    {
+      "id": "gk-t24-s07",
+      "kazanim": "Türkiye'yi etkileyen yerel rüzgârların yön ve sıcaklık etkilerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de etkili olan yerel rüzgârların estiği yönler ve sıcaklık üzerindeki etkileri hakkında;\nI. Kuzeybatıdan esen Karayel ve kuzeydoğudan esen Poyraz, kutup kökenli soğuk hava taşıyarak sıcaklığı düşürür.\nII. Güneydoğudan esen Samyeli (Keşişleme), özellikle Güneydoğu Anadolu'da kurutucu ve sıcaklığı artırıcı etki yapar.\nIII. Güneybatıdan esen Lodos, kış mevsiminde sıcaklığı yükselterek kar erimelerine ve baca zehirlenmelerine yol açabilir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Türkiye'de kuzey sektörlü Karayel, Yıldız ve Poyraz sıcaklığı düşürürken; güney sektörlü Samyeli, Kıble ve Lodos sıcaklığı artırır. Samyeli güneydoğudan çöl kökenli sıcak-kuru hava getirir; Lodos ise güneybatıdan ılık hava taşıyarak kışın kar erimesine ve ters rüzgârla soba zehirlenmelerine neden olabilir. Dolayısıyla üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "Karayel",
+        "Poyraz",
+        "Samyeli",
+        "Lodos"
+      ]
+    },
+    {
+      "id": "gk-t24-s08",
+      "kazanim": "Heyelan ve erozyon afetlerinin nedenlerini ve korunma yöntemlerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'de sık yaşanan doğal afetlerden heyelan ve erozyonla ilgili olarak;\nI. Heyelan; eğimli, bol yağışlı ve killi tabakaların bulunduğu Karadeniz Bölgesi'nde özellikle ilkbaharda kar erimeleriyle artar.\nII. Erozyon, verimli üst toprağın su ve rüzgârla süpürülmesi olup İç, Doğu ve Güneydoğu Anadolu'da yoğun etkilidir.\nIII. Nadas uygulamasını yaygınlaştırmak ve tarlaları eğim yönünde sürmek erozyonu önlemenin en etkili yoludur.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Heyelan eğim, yağış ve killi zemin koşullarında Karadeniz'de ilkbahar kar erimeleriyle yoğunlaşırken; erozyon kurak-yarı kurak iç bölgelerde üst toprağın taşınmasıdır. Üçüncü öncül yanlıştır çünkü nadas ve eğim yönünde sürüm erozyonu önlemez, aksine hızlandırır; erozyona karşı nöbetleşe ekim ve eğime dik sürüm uygulanmalıdır.",
+      "ilgili_kavramlar": [
+        "Heyelan",
+        "Erozyon",
+        "Nöbetleşe Ekim",
+        "Doğal Afetler"
+      ]
+    },
+    {
+      "id": "gk-t24-s09",
+      "kazanim": "Türkiye'de uygulanan tarım yöntemlerinin verim ve doğa üzerindeki etkilerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'deki tarım yöntemleri ve tarımsal verimlilikle ilgili olarak;\nI. Sulama, gübreleme ve tohum ıslahı ile birim alandan yüksek verim alınan modern yönteme intansif tarım denir.\nII. Ekstansif (yaygın) tarımda üretim büyük ölçüde iklim koşullarına bağlı olduğu için yıllara göre dalgalanma fazladır.\nIII. Sulama imkânlarının artması, toprağın bir yıl boş bırakıldığı nadas alanlarının genişlemesine yol açmaktadır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "İntansif (yoğun) tarım modern girdilerle yüksek verim sağlarken, ekstansif (yaygın) tarım doğal koşullara bağımlıdır ve verimde dalgalanma gösterir. Üçüncü öncül yanlıştır çünkü sulama olanaklarının gelişmesi toprağı nem biriktirmek için boş bırakma zorunluluğunu ortadan kaldırır ve nadas alanlarını genişletmez, daraltır.",
+      "ilgili_kavramlar": [
+        "İntansif Tarım",
+        "Ekstansif Tarım",
+        "Nadas",
+        "Sulama"
+      ]
+    },
+    {
+      "id": "gk-t24-s10",
+      "kazanim": "Türkiye'nin enerji kaynakları ile petrol rafinerilerinin dağılışını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye'deki enerji kaynakları ve sanayi tesislerinin dağılışına ilişkin;\nI. Türkiye'de çıkarılan petrolün büyük bölümü Güneydoğu Anadolu'da bulunmakta olup Batman Rafinerisi hammaddeye yakın kurulmuştur.\nII. Denizli Sarayköy ve Aydın Germencik çevresi, kırıklı yer yapısına bağlı olarak jeotermal elektrik üretiminin öne çıktığı sahalardır.\nIII. İzmit (İPRAŞ), İzmir (Aliağa) ve Mersin (ATAŞ) rafinerileri petrol çıkarılan sahaların tam üzerine kurulmuştur.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Türkiye'de petrol üretiminin neredeyse tamamı Güneydoğu Anadolu'da (Raman, Garzan, Adıyaman) gerçekleşir ve Batman Rafinerisi hammaddeye yakın kurulmuştur; ayrıca Denizli Sarayköy ve Aydın Germencik başlıca jeotermal santral sahalarıdır. Üçüncü öncül yanlıştır çünkü İzmit, Aliağa ve Mersin rafinerileri petrol çıkarıldığı için değil, deniz ulaşımı ve pazar avantajı nedeniyle kıyıya kurulmuştur.",
+      "ilgili_kavramlar": [
+        "Petrol Rafinerileri",
+        "Jeotermal Enerji",
+        "Batman Rafinerisi",
+        "Enerji Coğrafyası"
+      ]
+    },
+    {
+      "id": "gk-t24-s11",
+      "kazanim": "Heyelan riskini artıran ve azaltan faktörleri okul afet yönetimi senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Doğu Karadeniz'de eğimli bir yamaç eteğinde bulunan okulun müdürü, Afet ve Acil Durum Kulübü ile birlikte öğrencilere ve velilere yönelik 'Heyelan Farkındalığı' semineri düzenlemektedir. Seminerde heyelan riskini azaltmaya yönelik önlemler sıralanırken aşağıdaki uygulamalardan hangisinin heyelanı tek başına ve kesin olarak önlemesi **beklenmez**?",
+      "siklar": {
+        "A": "Yamaç eteklerine dayanıklı istinat duvarlarının inşa edilmesi",
+        "B": "Eğimli yamaca yalnızca ağaç dikilerek bitki örtüsünün artırılması",
+        "C": "Yeraltı ve yüzey sularını tahliye edecek drenaj kanalları açılması",
+        "D": "Yamaç dengesini bozan kontrolsüz yol ve kazı çalışmalarının durdurulması",
+        "E": "Riskli eğimli sahaların imar planlarında yapılaşmaya kapalı tutulması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Heyelan, yerçekimi etkisiyle toprağın altındaki killi tabakayla birlikte kütlesel olarak kaymasıdır; bu nedenle ağaçlandırma erozyonda çok etkili olsa da heyelanı tek başına ve kesin olarak önleyemez. İstinat duvarı, drenaj kanalları, yamaç dengesini koruma ve riskli alanları yapılaşmaya kapatma ise heyelan zararlarını azaltan doğrudan mühendislik ve planlama önlemleridir.",
+      "ilgili_kavramlar": [
+        "Heyelan Önlemleri",
+        "Drenaj",
+        "İstinat Duvarı",
+        "Okul Afet Yönetimi"
+      ]
+    },
+    {
+      "id": "gk-t24-s12",
+      "kazanim": "Türkiye'nin sınır aşan akarsularının kaynak ve dökülme yönlerini harita etkinliğinde ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda sosyal bilgiler zümresi, öğrencilerin akarsu havzalarını kavraması için sınıf panosunda iki sütun oluşturmuştur: 'Türkiye'den doğup ülke dışına dökülenler' ve 'Ülke dışından doğup Türkiye kıyılarından denize dökülenler'. Öğretmenlerin hazırladığı panoda ikinci sütuna yalnızca dışarıdan gelip Türkiye'den denize ulaşan akarsular yazılacağına göre, bu sütunda hangi ikili yer almalıdır?",
+      "siklar": {
+        "A": "Basra Körfezi'ne dökülen Fırat ve Dicle nehirleri",
+        "B": "Hazar Gölü'ne ulaşan Aras ve Kura nehirleri",
+        "C": "Karadeniz'e dökülen Kızılırmak ve Yeşilırmak nehirleri",
+        "D": "Gürcistan'dan Karadeniz'e çıkan Çoruh ve Fırat nehirleri",
+        "E": "Ege ve Akdeniz'e dökülen Meriç ve Asi nehirleri"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Meriç Nehri Bulgaristan'dan doğup Ege Denizi'ne, Asi Nehri ise Lübnan-Suriye topraklarından doğup Hatay'dan Akdeniz'e dökülür; yani ikisi de ülke dışından gelip Türkiye'den denize ulaşır. Fırat, Dicle, Çoruh, Aras ve Kura ise Türkiye'den doğup yurt dışında denize veya kapalı havzaya dökülen akarsulardır.",
+      "ilgili_kavramlar": [
+        "Meriç Nehri",
+        "Asi Nehri",
+        "Sınır Aşan Akarsular",
+        "Akarsu Havzaları"
+      ]
+    },
+    {
+      "id": "gk-t24-s13",
+      "kazanim": "Sulama projelerinin bölgesel tarım ve ekonomi üzerindeki sonuçlarını yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir tarım meslek lisesinde öğrenciler, Güneydoğu Anadolu Projesi (GAP) kapsamında sulama kanallarının devreye girmesiyle bölgenin tarımsal yapısında yaşanan dönüşümü inceleyen bir proje sunumu hazırlamaktadır. Öğrencilerin sunumunda yer alan aşağıdaki değerlendirmelerden hangisi sulamanın bölgeye etkileri bakımından **söylenemez**?",
+      "siklar": {
+        "A": "Bölgede nadasa bırakılan tarım alanlarının payı hızla artmıştır",
+        "B": "Pamuk üretiminde bölge Türkiye'de ilk sıraya yükselmiştir",
+        "C": "Tarımsal ürün çeşitliliği ve birim alandan alınan verim artmıştır",
+        "D": "Tarıma dayalı sanayi tesislerinin gelişme imkânı güçlenmiştir",
+        "E": "Kırsal kesimden dışarıya yönelik göç baskısında azalma görülmüştür"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "GAP ile sulama imkânlarının yaygınlaşması, çiftçilerin toprağı nem biriktirmek amacıyla bir yıl boş bırakma (nadas) zorunluluğunu ortadan kaldırmış ve nadas alanlarını artırmamış, aksine önemli ölçüde azaltmıştır. Pamuk üretiminde liderlik, ürün çeşitliliğinin artması ve tarıma dayalı sanayinin gelişmesi ise sulamanın doğrudan olumlu sonuçlarıdır.",
+      "ilgili_kavramlar": [
+        "GAP",
+        "Sulama",
+        "Pamuk Üretimi",
+        "Nadas"
+      ]
+    },
+    {
+      "id": "gk-t24-s14",
+      "kazanim": "Sanayi tesislerinin kuruluş yerlerini belirleyen coğrafi faktörleri senaryo içinde eşleştirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesinde düzenlenen ekonomi coğrafyası yarışmasında öğrencilerden 'hammaddeye yakınlık', 'enerji kaynağına yakınlık' ve 'ulaşım-liman imkânı' faktörlerine göre tesis eşleştirmesi yapmaları istenmiştir. Aşağıdaki eşleştirmelerden hangisinde sanayi tesisinin temel kuruluş faktörü doğru olarak verilmiştir?",
+      "siklar": {
+        "A": "Karabük Demir-Çelik Fabrikası — Demir madenine (hammaddeye) yakınlık",
+        "B": "Samsun Bakır İşletmesi — Bakır madeninin yerinde çıkarılması",
+        "C": "Rize Çay Fabrikaları — Çabuk bozulan hammaddeye yakınlık",
+        "D": "İskenderun Demir-Çelik Tesisi — Zengin taşkömürü yataklarına yakınlık",
+        "E": "Konya Şeker Fabrikası — Deniz yoluyla ucuz dış ticaret ulaşımı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Yaş çay yaprakları toplandıktan sonra kısa sürede işlenmediğinde bozulduğu için çay fabrikaları doğrudan hammadde üretim alanı olan Doğu Karadeniz'de (Rize) kurulmuştur. Çeldiricilerden Karabük demir madenine değil taşkömürüne (enerjiye), Samsun Bakır ve İskenderun Demir-Çelik ise liman ve ulaşım kolaylığına bağlı olarak kurulmuştur.",
+      "ilgili_kavramlar": [
+        "Sanayi Kuruluş Faktörleri",
+        "Hammaddeye Yakınlık",
+        "Enerji Kaynağı",
+        "Ulaşım"
+      ]
+    },
+    {
+      "id": "gk-t24-s15",
+      "kazanim": "Türkiye'nin büyük toprak grupları ile iklim-bitki örtüsü ilişkilerini saha raporunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisenin doğa ve çevre kulübü, Türkiye'nin farklı bölgelerindeki toprak ve bitki örtüsü ilişkilerini gösteren bir sergi panosu hazırlamıştır. Panodaki eşleştirme kartları incelendiğinde aşağıdaki kartlardan hangisinde verilen bilgi coğrafi gerçeklere göre **yanlıştır**?",
+      "siklar": {
+        "A": "Akdeniz kıyıları — Kalker üzerinde gelişen kırmızı renkli terra rossa toprakları",
+        "B": "Erzurum-Kars platosu — Uzun çayır örtüsü altında humusça zengin çernezyom toprakları",
+        "C": "Karadeniz kıyı kuşağı — Geniş yapraklı orman altında yıkanmış kahverengi orman toprakları",
+        "D": "İç Anadolu bozkırları — Yüksek yağışa bağlı aşırı yıkanmış podzol toprakları",
+        "E": "Çukurova ve Bafra deltaları — Akarsuların taşıdığı mineralce zengin alüvyal topraklar"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "İç Anadolu'nun yarı kurak bozkır sahalarında podzol değil, kireç birikimli kahverengi ve kestane renkli bozkır (step) toprakları yaygındır; podzol toprakları ise soğuk ve nemli iğne yapraklı orman kuşağında (özellikle Batı Karadeniz'in yüksek kesimlerinde) gelişir. Terra rossa, çernezyom, kahverengi orman ve alüvyal toprak eşleştirmeleri doğrudur.",
+      "ilgili_kavramlar": [
+        "Bozkır Toprakları",
+        "Podzol",
+        "Terra Rossa",
+        "Çernezyom",
+        "Alüvyal Toprak"
+      ]
+    }
+  ]
+}

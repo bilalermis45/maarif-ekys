@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-6",
+  "modul_adi": "Ölçme ve Değerlendirme",
+  "test_no": 3,
+  "test_adi": "Performans Görevleri İlkeleri",
+  "sorular": [
+    {
+      "id": "m6-t3-s01",
+      "kazanim": "TYMM öğretim programlarında performans görevlerinin asgari uygulama sıklığını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre performans görevlerinin öğretim programlarındaki uygulama sıklığına ilişkin esas alınan kural aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Her eğitim-öğretim yılında yalnızca bir kez dönem sonunda verilmesi",
+        "B": "Her ünite, tema veya öğrenme alanında en az bir kez verilmesi",
+        "C": "Sadece isteğe bağlı seçmeli derslerde dönem başına iki adet uygulanması",
+        "D": "Yalnızca üst düzey başarı gösteren öğrencilere ek ödev olarak verilmesi",
+        "E": "Sadece ilkokul ve ortaokul kademelerinde uygulanıp lisede kaldırılması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 1.4.7 Öğrenme Kanıtları bölümünde her ünitede/temada/öğrenme alanında en az bir tane performans görevinin verilmesi ve uygulanmasının esas alındığı açıkça belirtilir. Performans görevini yıl sonunda tek uygulamaya indirmek veya yalnızca belirli öğrenci gruplarıyla sınırlamak bu ilkeye aykırıdır.",
+      "ilgili_kavramlar": ["Performans Görevleri", "Ünite-Tema-Öğrenme Alanı", "Asgari Uygulama İlkesi"]
+    },
+    {
+      "id": "m6-t3-s02",
+      "kazanim": "Performans görevlerinin yürütülme ortamına ilişkin temel ilkeyi kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde sürece ilişkin ölçme ve değerlendirme uygulamalarının ve özellikle performans görevlerinin yürütülme ortamına ilişkin vurgulanan temel özen aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Mümkün olduğunca sınıf ortamında yapılacak şekilde yapılandırılması",
+        "B": "Tamamen öğrencilerin ev ortamında veli desteğiyle tamamlaması için kurgulanması",
+        "C": "Yalnızca okul dışı kurs ve etüt merkezlerinde hazırlanmasının sağlanması",
+        "D": "Ders saatleri dışında öğrencilerin tek başına kütüphanede yapacağı biçimde planlanması",
+        "E": "Sadece çevrim içi sınav merkezlerinde gözetmen eşliğinde uygulanması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de sürece ilişkin ölçme ve değerlendirme uygulamalarının ve özellikle performans görevlerinin mümkün olduğunca sınıf ortamında yapılacak şekilde yapılandırılmasına özen gösterildiği belirtilir. Görevin ev ortamında veli desteğiyle yapılmasına bırakılması, öğrencinin gerçek performansının öğretmen gözetiminde ve süreç içinde izlenmesini zorlaştırdığı için tercih edilmez.",
+      "ilgili_kavramlar": ["Performans Görevleri", "Sınıf İçi Yapılandırma", "Süreç Değerlendirme"]
+    },
+    {
+      "id": "m6-t3-s03",
+      "kazanim": "Performans görevlerinin taşıması gereken temel nitelikleri bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre beceriye dayalı öğrenme çıktıları ölçülürken öğrencilere verilecek performans görevlerinin nitelikleri arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Gerçek hayatla ilişkili olması",
+        "B": "Bilginin transferine imkân sağlaması",
+        "C": "Öğrenci için anlamlı ve ilgi çekici olması",
+        "D": "Bireysel ilgi ve ihtiyaçlara göre farklılaşabilme konusunda esneklik sunması",
+        "E": "Değerlendirme kriterlerinin gizli tutularak sonuç aşamasında açıklanması"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de performans görevlerinin gerçek hayatla ilişkili, bilginin transferine imkân sağlayan, öğrenci için anlamlı ve ilgi çekici, bireysel ilgi ve ihtiyaçlara göre farklılaşabilme konusunda esnekliğe imkân verecek şekilde belirlenmesi gerektiği ve değerlendirme kriterlerinin açık bir şekilde tanımlanması gerektiği vurgulanır. Kriterlerin gizli tutulması açık değerlendirme ilkesine aykırıdır.",
+      "ilgili_kavramlar": ["Performans Görevleri", "Gerçek Hayat İlişkisi", "Bilginin Transferi", "Esneklik", "Açık Kriterler"]
+    },
+    {
+      "id": "m6-t3-s04",
+      "kazanim": "Performans görevlerinde esneklik, açık kriter ve beceri odaklılık ilişkisini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ne göre performans görevleriyle ilgili olarak;\nI. Öğrencilere kazandırılması gereken bilgi ve becerileri ortaya koymaya yönelik olarak belirlenir.\nII. Değerlendirme kriterleri açık bir şekilde tanımlanır ve ölçme süreçleri adil biçimde uygulanır.\nIII. Bireysel ilgi ve ihtiyaçlara göre farklılaşabilmeye kapalı, her öğrenci için tek tip ürün ürettiren katı bir yapıdadır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de performans görevlerinin öğrencilere kazandırılması gereken bilgi ve becerileri ortaya koymaya yönelik olduğu, değerlendirme kriterlerinin açık biçimde tanımlanıp adil uygulandığı vurgulanır. III. öncül yanlıştır; çünkü performans görevleri bireysel ilgi ve ihtiyaçlara göre farklılaşabilme konusunda esnekliğe imkân verecek şekilde belirlenmelidir.",
+      "ilgili_kavramlar": ["Performans Görevleri", "Açık Kriterler", "Adil Uygulama", "Farklılaşma Esnekliği"]
+    },
+    {
+      "id": "m6-t3-s05",
+      "kazanim": "Performans görevlerinin yakın-uzak çevre problemleri ve aktif katılım bağlamındaki rolünü ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Ortak Metin'e göre ölçme ve değerlendirme sürecinde öğrencilere yakın veya uzak çevresinde karşılaşabileceği ilgi çekici problemlerin ve performans görevlerinin verilmesi öncelikle neyi destekler?",
+      "siklar": {
+        "A": "Öğrencilerin sınav süresini daha kısa sürede tamamlamasını ve not ortalamasının yükselmesini",
+        "B": "Öğrencilerin öğrenme-öğretme sürecine aktif katılımını ve değerlendirmenin anlamlı olmasını",
+        "C": "Öğretmenlerin puanlama yaparken öznel kanaatlerini ölçütlerin önüne koymasını",
+        "D": "Ünite konularının öğretmen merkezli düz anlatımla daha hızlı aktarılmasını",
+        "E": "Okul dışı hazır ödev kaynaklarının öğrenciler tarafından aynen kopyalanmasını"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de öğrencilerin öğrenme-öğretme sürecine aktif katılımının ölçme ve değerlendirme faaliyetlerinin anlamlı olmasını sağladığı; bu nedenle öğrencilere ilgi çekici, yakın veya uzak çevresinde karşılaşabileceği problemler/görevler verilmesinin aktif bir öğrenme sürecini desteklediği ifade edilir. Düz anlatımı hızlandırmak veya öznel kanaati öne çıkarmak bu amaçla bağdaşmaz.",
+      "ilgili_kavramlar": ["Aktif Katılım", "Gerçek Hayat Problemleri", "Performans Görevleri"]
+    },
+    {
+      "id": "m6-t3-s06",
+      "kazanim": "Performansa dayalı ölçmede dijital teknolojilerin ve bireyselleştirme ögelerinin yerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM Ortak Metni'nde yer alan performansa dayalı değerlendirme ve Öğrenme İçin Evrensel Tasarım ilkeleri birlikte değerlendirildiğinde;\nI. Performansa dayalı ölçme ve değerlendirme faaliyetlerinde simülasyon, senaryo oluşturma ve eğitsel oyun gibi dijital teknolojiler kullanılabilir.\nII. Öğrencilere proje, sunum veya sözlü sınav gibi farklı görev tamamlama seçenekleri sunulabilir.\nIII. Performans görevlerinde yalnızca yazılı rapor formatı kabul edilmeli, alternatif ürün biçimleri sınırlandırılmalıdır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de performansa dayalı ölçme-değerlendirme faaliyetlerinde simülasyon, senaryo oluşturma ve eğitsel oyun gibi dijital teknolojilerin kullanılabileceği; Öğrenme İçin Evrensel Tasarım ilkeleri kapsamında da proje, sunum veya sözlü sınav gibi farklı görev tamamlama seçeneklerinin sunulabileceği belirtilir. III. öncül ürün çeşitliliği ve esneklik ilkeleriyle çeliştiği için yanlıştır.",
+      "ilgili_kavramlar": ["Performansa Dayalı Ölçme", "Dijital Teknolojiler", "Evrensel Tasarım", "Üründe Çeşitlilik"]
+    },
+    {
+      "id": "m6-t3-s07",
+      "kazanim": "Zenginleştirme bağlamındaki ürün değerlendirme boyutlarını performans görevleriyle ilişkilendirme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "TYMM Ortak Metni'nde farklılaştırma (zenginleştirme) kapsamındaki 'Ürün' boyutunda belirtilen değerlendirme ilkeleri arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Gerçek ve ilgi çekici problemlere odaklanılması",
+        "B": "Projelerin gerçek hedef kitlelere sunulması",
+        "C": "Değerlendirmelerin profesyonel ürün kriterlerine göre yapılması",
+        "D": "Mevcut ürünlerin yeni bağlamlarda kullanılması ve değiştirilmesi",
+        "E": "Öğrencilerin aynı kalıp ürünü kopyalayarak teslim etmesi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de zenginleştirmenin ürün boyutunda Gerçek Hayat Problemleri, Gerçek Alıcı Kitle, Ürün Değerlendirmesi (profesyonel ürün kriterleri), Sentez Ürün (yaratıcı ve orijinal ürünler), Üründe Çeşitlilik ve Dönüşümler (mevcut ürünlerin yeni bağlamlarda kullanılması ve değiştirilmesi) ilkeleri yer alır. Tüm öğrencilerin aynı kalıp ürünü kopyalaması yaratıcı sentez ürün ve üründe çeşitlilik ilkelerine tamamen aykırıdır.",
+      "ilgili_kavramlar": ["Zenginleştirme", "Ürün Değerlendirmesi", "Sentez Ürün", "Gerçek Alıcı Kitle", "Dönüşümler"]
+    },
+    {
+      "id": "m6-t3-s08",
+      "kazanim": "Performans görevinin sınıf içi yapılandırma ilkesini okul yönetiminde hayata geçirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul müdürü, velilerden gelen geri bildirimlerde bazı sınıflarda verilen performans görevlerinin tamamının evde hazırlandığını, bu nedenle görevlerin öğrenciler yerine çoğunlukla veliler tarafından yapıldığını tespit etmiştir. Müdürün bu sorunu TYMM Ortak Metni doğrultusunda çözmek için öğretmenlere önereceği en uygun yaklaşım aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Performans görevlerini mümkün olduğunca sınıf ortamında, süreç içinde izlenecek biçimde yapılandırmak",
+        "B": "Velilerin müdahalesini önlemek amacıyla performans görevlerini tüm ünitelerden kaldırıp sadece yazılı sınavlara dönmek",
+        "C": "Görevlerin evde yapılmasını sürdürmek ancak velilerden göreve yardım etmediklerine dair imzalı dilekçe almak",
+        "D": "Performans görevlerini yalnızca dönem sonunda bir kez vererek iş yükünü azaltmak",
+        "E": "Değerlendirme kriterlerini veli ve öğrenciden gizleyerek evde yapılan ürünlerin puanını yarı yarıya düşürmek"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de sürece ilişkin ölçme-değerlendirme uygulamalarının ve özellikle performans görevlerinin mümkün olduğunca sınıf ortamında yapılacak şekilde yapılandırılmasına özen gösterildiği vurgulanır. Performans görevlerini kaldırmak ya da dönem sonunda tek uygulamaya indirmek ise her ünitede/temada en az bir performans görevi ilkesine aykırıdır.",
+      "ilgili_kavramlar": ["Sınıf İçi Yapılandırma", "Performans Görevleri", "Okul Yönetimi", "Süreç İzleme"]
+    },
+    {
+      "id": "m6-t3-s09",
+      "kazanim": "Transfer, gerçek hayat ve esneklik ilkelerine uygun performans görevi tasarımını ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Coğrafya öğretmeni Kemal Bey, 'Doğal Afetler ve Afet Yönetimi' ünitesinde öğrencilerin okul bahçesi ve yakın çevreleri için bir afet hazırlık eylem planı oluşturmalarını istemiş; değerlendirme ölçütlerini görevin başında sınıfça paylaşmış ve öğrencilere bu planı poster, dijital harita veya kısa sunum biçiminde hazırlama seçeneği sunmuştur. Kemal Bey'in bu tasarımı TYMM performans görevi ilkelerinden hangilerini bir arada yansıtmaktadır?",
+      "siklar": {
+        "A": "Yalnızca sonuç odaklı puanlama ve standart tek tip ürün üretimi yapılması",
+        "B": "Sadece ezbere dayalı bilgi yoklaması ve sınıf dışı bağımsız çalışma yürütülmesi",
+        "C": "Norm referanslı sıralama ve kriterlerin süreç sonunda topluca açıklanması",
+        "D": "Gerçek hayat ilişkisi, transfer, açık kriterler ve farklılaşma esnekliği",
+        "E": "Öğretmen merkezli sunuş ve tek boyutlu bilişsel ölçme uygulanması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kemal Bey'in yakın çevre için afet eylem planı hazırlatması gerçek hayatla ilişkiyi ve bilginin transferini, ölçütleri baştan paylaşması açık değerlendirme kriterlerini, farklı sunum biçimleri tanıması ise bireysel ilgi ve ihtiyaçlara göre farklılaşabilme esnekliğini yansıtır. Sonuç odaklı tek tip ürün veya norm referanslı sıralama bu tasarımla ilgisizdir.",
+      "ilgili_kavramlar": ["Gerçek Hayat İlişkisi", "Bilginin Transferi", "Açık Kriterler", "Farklılaşma Esnekliği"]
+    },
+    {
+      "id": "m6-t3-s10",
+      "kazanim": "Performans görevinde değerlendirme kriterlerinin açık tanımlanmaması durumunda ortaya çıkacak sorunu çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Matematik öğretmeni Deniz Hanım, ünite performans görevini sınıf içinde uygulamış ancak öğrenciler görev sırasında hangi davranış ve ürün özelliklerinin nasıl puanlanacağını bilmedikleri için tereddüt yaşamış ve sonuçlara itiraz etmiştir. TYMM Ortak Metni'ne göre Deniz Hanım'ın sonraki ünitede bu sorunu önlemek için yapması gereken öncelikli düzenleme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İtirazları önlemek için performans görevini notlandırma kapsamından tamamen çıkarmak",
+        "B": "Öğrencilerin itiraz etme olasılığını azaltmak adına yalnızca kapalı uçlu testlere yer vermek",
+        "C": "Puanlamayı yalnızca sınıfın en başarılı iki öğrencisinin ürününe kıyasla belirleyip ilan etmek",
+        "D": "Kriterleri planlama aşamasında açıkça tanımlayıp baştan paylaşmak ve adil uygulamak",
+        "E": "Görevi sınıf dışına taşıyarak öğrencilerin internetten buldukları hazır çözümleri sunmalarına izin vermek"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de performans kriterlerinin planlama aşamasında belirlenmesi, değerlendirme kriterlerinin açık bir şekilde tanımlanması, öğrencilerin hedeflenen öğrenme çıktısına ulaşma ölçütlerini kavramaları ve değerlendirme süreçlerinin adil uygulanması gerektiği vurgulanır. Yalnızca kapalı uçlu testlere geçmek veya en başarılı iki öğrenciye göre kıyaslamak beceri odaklı ve ölçüt temelli performans değerlendirmesi ilkelerine aykırıdır.",
+      "ilgili_kavramlar": ["Açık Değerlendirme Kriterleri", "Adil Uygulama", "Planlama Aşaması", "Performans Görevleri"]
+    }
+  ]
+}

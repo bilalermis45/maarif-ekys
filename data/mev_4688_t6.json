@@ -1,0 +1,230 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4688",
+  "modul_adi": "4688 Sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+  "test_no": 6,
+  "test_adi": "4688 Sayılı Kanun — Test 6 (Sendika Üyeliği, Üye Olamayacaklar, Çekilme ve Üyeliğin Sona Ermesi)",
+  "sorular": [
+    {
+      "id": "mev-4688-t6-s01",
+      "kazanim": "4688 sayılı Kanun'un 15'inci maddesine göre sendika üyesi olamayacakları ve olabilecekleri ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 15'inci maddesine göre aşağıdakilerden hangisi kamu görevlileri sendikalarına üye **olabilir**?",
+      "siklar": {
+        "A": "Devlet lisesi okul müdürü",
+        "B": "İlçe millî eğitim müdürü",
+        "C": "Ceza infaz kurumu memuru",
+        "D": "Bakanlık merkezi denetim elemanı",
+        "E": "Üniversite fakülte dekan yardımcısı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'un 15'inci maddesinde bölge, il ve ilçe teşkilatlarının en üst amirleri (ilçe millî eğitim müdürü), ceza infaz kurumlarında çalışanlar, merkezi denetim elemanları ile fakülte dekanları ve yardımcılarının sendika üyesi olamayacakları hükme bağlanmıştır. A şıkkındaki devlet lisesi okul müdürü ise ilçe teşkilatının en üst amiri olmadığından sendika üyesi olabilir; en güçlü çeldirici olan B şıkkındaki ilçe millî eğitim müdürü ilçe teşkilatının en üst amiri olduğu için üye olamaz.",
+      "ilgili_kavramlar": [
+        "Sendika Üyesi Olamayacaklar",
+        "Okul Müdürü",
+        "İlçe En Üst Amiri",
+        "4688 Madde 15"
+      ]
+    },
+    {
+      "id": "mev-4688-t6-s02",
+      "kazanim": "Sendika üyeliğinden çekilmenin geçerlilik süresini ve bildirimin işverence sendikaya gönderilme süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre sendika üyeliğinden çekilme bildirimi, kamu işverenine başvurma tarihinden başlayarak kaç gün sonra geçerli olur?",
+      "siklar": {
+        "A": "On beş gün sonra geçerli olur",
+        "B": "On iş günü sonra geçerli olur",
+        "C": "Otuz gün sonra geçerli olur",
+        "D": "Kırk beş gün sonra geçerli olur",
+        "E": "Altmış gün sonra geçerli olur"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'un 16'ncı maddesine göre üyelikten çekilme, kamu işverenine başvurma tarihinden başlayarak otuz gün sonra geçerli olur ve çekilenin bu süre içinde başka bir sendikaya üye olması hâlinde yeni sendikaya üyeliği bu sürenin bitim tarihinde kazanılır. En güçlü çeldirici olan A şıkkındaki on beş günlük süre ise kamu işvereninin çekilme bildiriminin bir örneğini sendikaya gönderme süresidir.",
+      "ilgili_kavramlar": [
+        "Üyelikten Çekilme",
+        "Otuz Gün",
+        "Yeni Sendika Üyeliği",
+        "4688 Madde 16"
+      ]
+    },
+    {
+      "id": "mev-4688-t6-s03",
+      "kazanim": "Sendikadan çıkarma kararını almaya yetkili organı ve itiraz süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre bir üyenin sendikadan çıkarılmasına hangi organ karar verir?",
+      "siklar": {
+        "A": "Sendika merkez yönetim kurulu karar verir",
+        "B": "Sendika merkez disiplin kurulu karar verir",
+        "C": "Bağlı bulunulan konfederasyon kurulu karar verir",
+        "D": "Sendika şubesi genel kurulu karar verir",
+        "E": "Sendika merkez genel kurulu karar verir"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'un 16'ncı maddesine göre üyenin sendikadan çıkarılma kararı sendika merkez genel kurulunca alınır; çıkarma kararı çıkarılana ve işverene yazı ile bildirilir. En güçlü çeldirici olan B şıkkındaki sendika merkez disiplin kurulu ise üyeyi doğrudan sendikadan çıkarma yetkisine sahip değildir, çıkarma nihai olarak sendika merkez genel kurulunun yetkisindedir.",
+      "ilgili_kavramlar": [
+        "Sendikadan Çıkarma",
+        "Sendika Merkez Genel Kurulu",
+        "Üyeliğin Sona Ermesi",
+        "4688 Madde 16"
+      ]
+    },
+    {
+      "id": "mev-4688-t6-s04",
+      "kazanim": "Sendika üyeliğinin kazanılması sürecindeki 30 gün ve 15 gün sürelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre sendika üyeliğinin kazanılmasına ilişkin:\nI. Üyelik başvurusu, sendika tarafından en çok otuz gün içinde reddedilmediği takdirde üyelik istemi kabul edilmiş sayılır.\nII. Haklı bir sebep gösterilmeden üyeliği kabul edilmeyen kamu görevlisi, ret kararının tebliğinden itibaren otuz gün içinde görevli iş mahkemesinde dava açabilir.\nIII. Sendika, üyeliği kesinleşen kamu görevlisinin başvuru belgesinin bir örneğini en geç on beş gün içinde işverene gönderir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'un 14'üncü maddesine göre üç nüsha üye formuyla yapılan başvuru en çok 30 gün içinde reddedilmezse kabul edilmiş sayılır; haklı sebep olmadan reddedilen kamu görevlisi tebliğden itibaren 30 gün içinde iş mahkemesinde dava açabilir; sendika da kesinleşen başvuru belgesinin bir örneğini 15 gün içinde işverene gönderir. B şıkkı 15 günlük işverene bildirim süresini 30 gün sanan adaylar için güçlü bir çeldiricidir.",
+      "ilgili_kavramlar": [
+        "Üyeliğin Kazanılması",
+        "Otuz Gün Zımni Kabul",
+        "On Beş Gün İşverene Bildirim",
+        "4688 Madde 14"
+      ]
+    },
+    {
+      "id": "mev-4688-t6-s05",
+      "kazanim": "Cumhurbaşkanlığı bağlı kuruluşları ve güvenlik personelinin sendika üyeliği istisnalarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 15'inci maddesine göre aşağıda sayılan kurumlardan hangilerinde çalışan kamu görevlileri sendika üyesi **olabilir**?\nI. Diyanet İşleri Başkanlığı\nII. Savunma Sanayii Başkanlığı\nIII. İletişim Başkanlığı",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'un 15'inci maddesinin (a) bendi uyarınca Cumhurbaşkanlığı merkez teşkilatında, bağlı kurullarında ve 'Diyanet İşleri Başkanlığı, Savunma Sanayii Başkanlığı ile İletişim Başkanlığı hariç olmak üzere' bağlı kuruluşlarında çalışan kamu görevlileri sendika üyesi olamazlar. Dolayısıyla bu üç başkanlık yasağın açık istisnası olup çalışanları sendika üyesi olabilir; A şıkkı yalnızca Diyanet İşleri Başkanlığını istisna sanma yanılgısına dayanır.",
+      "ilgili_kavramlar": [
+        "Madde 15 İstisnaları",
+        "Diyanet İşleri Başkanlığı",
+        "Savunma Sanayii Başkanlığı",
+        "İletişim Başkanlığı"
+      ]
+    },
+    {
+      "id": "mev-4688-t6-s06",
+      "kazanim": "Farklı hizmet koluna atanma ve emeklilik hâllerinde sendika/konfederasyon organ görevlerinin akıbetini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 16'ncı maddesine göre üyeliğin ve organ görevlerinin sona ermesiyle ilgili olarak:\nI. Farklı bir hizmet koluna giren kuruma atanan kamu görevlisinin sendika üyeliği ile varsa sendika şubesi ve sendika organlarındaki görevleri sona erer.\nII. Farklı bir hizmet koluna giren kuruma atanan kamu görevlisinin varsa konfederasyon organlarındaki görevleri devam eder.\nIII. Emekliye ayrılanların sendika şubesi, sendika veya konfederasyon organlarındaki görevleri emeklilik tarihinde derhal sona erer.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun'un 16'ncı maddesine göre farklı bir hizmet koluna atananların sendika üyeliği ile şube/sendika organ görevleri sona ererken konfederasyon organlarındaki görevleri devam eder. III. öncül yanlıştır; çünkü emekliye ayrılanların sendika şubesi, sendika veya konfederasyon organlarındaki görevleri derhal sona ermez, seçildikleri dönemin sonuna kadar devam eder.",
+      "ilgili_kavramlar": [
+        "Farklı Hizmet Kolu",
+        "Konfederasyon Organ Görevi",
+        "Emekliye Ayrılma",
+        "4688 Madde 16"
+      ]
+    },
+    {
+      "id": "mev-4688-t6-s07",
+      "kazanim": "Konfederasyon ve uluslararası kuruluş üyeliğine ilişkin kuralları analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 17'nci maddesine göre konfederasyon ve uluslararası kuruluş üyeliğiyle ilgili olarak:\nI. Sendikalar ancak bir konfederasyona üye olabilirler; birden çok konfederasyona üye olunması hâlinde sonraki üyelikler geçersizdir.\nII. Sendika veya konfederasyonlar, amaçlarına uyan uluslararası kuruluşlara üyelik işlemlerini ve faaliyetlerini gerçekleşme tarihinden itibaren on beş gün içinde Çalışma ve Sosyal Güvenlik Bakanlığına bildirir.\nIII. Sendika ve konfederasyonlar yabancı ülkelerdeki uluslararası kuruluş temsilcilerini Türkiye'ye davet edebilmek için İçişleri Bakanlığından önceden izin almak zorundadır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun'un 17'nci maddesine göre sendikalar yalnızca bir konfederasyona üye olabilir (sonraki üyelikler geçersizdir) ve uluslararası kuruluş üyeliği 15 gün içinde ÇSGB'ye bildirilir. III. öncül yanlıştır; çünkü Kanun'a göre sendika ve konfederasyonlar önceden izin almaksızın serbestçe yabancı ülkelerdeki amaçlarına uyan uluslararası kuruluş temsilcilerini Türkiye'ye davet edebilir veya kendi temsilcilerini yurt dışına gönderebilir.",
+      "ilgili_kavramlar": [
+        "Tek Konfederasyon Üyeliği",
+        "Uluslararası Kuruluş",
+        "Önceden İzin Almaksızın",
+        "4688 Madde 17"
+      ]
+    },
+    {
+      "id": "mev-4688-t6-s08",
+      "kazanim": "Üyelikten çekilme süresinde başka bir sendikaya üye olma hâlini somut tarihli senaryoda çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda görev yapan Türkçe öğretmeni Ayşe Hanım, üyesi olduğu A Sendikasından çekilmek üzere üç nüsha çekilme bildirimini 1 Mart tarihinde okul müdürlüğüne teslim etmiş ve kayıt tarihli suretini almıştır. Ayşe Hanım, 10 Mart tarihinde ise B Sendikasına üyelik başvurusunda bulunmuş ve başvurusu B Sendikasınca kabul edilmiştir. 4688 sayılı Kanun'un 16'ncı maddesine göre Ayşe Hanım'ın A Sendikasından çekilmesi ve B Sendikasına üyeliği hangi tarihte hüküm doğurur?",
+      "siklar": {
+        "A": "A Sendikasından çekilme 1 Mart'ta, B Sendikasına üyelik ise 10 Mart tarihinde kesinleşir.",
+        "B": "Çekilme 1 Mart'tan 30 gün sonra geçerli olur; B Sendikasına üyelik de bu sürenin bitiminde kazanılır.",
+        "C": "30 günlük süre dolmadan B Sendikasına başvurduğu için her iki sendika üyeliği de tamamen geçersiz sayılır.",
+        "D": "A Sendikasından çekilme 15 gün sonra geçerli olur; B Sendikasına üyelik ise 10 Mart'tan 30 gün sonra kazanılır.",
+        "E": "Okul müdürlüğü bildirimi sendikaya göndermeden B Sendikasına yapılan başvuru kabul edilmez ve 60 gün beklenir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'un 16'ncı maddesi uyarınca üyelikten çekilme, kamu işverenine başvurma tarihinden (1 Mart) başlayarak otuz gün sonra geçerli olur; çekilenin bu otuz günlük süre içinde başka bir sendikaya üye olması hâlinde yeni sendikaya (B Sendikasına) üyeliği de bu otuz günlük sürenin bitim tarihinde kazanılır. En güçlü çeldirici olan C şıkkı 30 günlük bekleme süresinde yeni başvuru yapmanın üyeliği geçersiz kılacağını varsaydığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Çekilme Süresi",
+        "Otuz Gün Bitimi",
+        "Sendika Değiştirme",
+        "4688 Madde 16"
+      ]
+    },
+    {
+      "id": "mev-4688-t6-s09",
+      "kazanim": "Sendikadan çıkarma kararına itiraz süresi, görevli mahkeme ve üyeliğin devamı kuralını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir eğitim sendikasının merkez genel kurulu, tüzüğe aykırı davranışları gerekçesiyle üyesi olan sınıf öğretmeni Hakan Bey'in sendikadan çıkarılmasına karar vermiş ve karar 5 Nisan tarihinde Hakan Bey'e yazılı olarak tebliğ edilmiştir. Hakan Bey karara itiraz etmek istemektedir. 4688 sayılı Kanun'un 16'ncı maddesine göre Hakan Bey nereye, kaç gün içinde başvurabilir ve yargılama sürecinde üyeliğinin durumu nedir?",
+      "siklar": {
+        "A": "Otuz gün içinde idare mahkemesine başvurabilir; tebliğ tarihinden itibaren üyeliği derhal sona erer.",
+        "B": "On beş gün içinde asliye hukuk mahkemesine başvurabilir; mahkeme altı ay içinde karar verir, üyelik askıya alınır.",
+        "C": "On beş gün içinde iş mahkemesine itiraz edebilir; mahkeme iki ayda kesin karar verir, üyelik kesinleşene dek sürer.",
+        "D": "Yedi gün içinde Çalışma ve Sosyal Güvenlik Bakanlığına itiraz edebilir; karar kesinleşene kadar yalnızca oy hakkı donar.",
+        "E": "Otuz gün içinde iş mahkemesine itiraz edebilir; mahkeme bir ay içinde karar verir, üyelik ilk duruşmada sona erer."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'un 16'ncı maddesine göre sendikadan çıkarma kararına karşı üye, bildirim tarihinden itibaren on beş gün içinde görevli iş mahkemesine itiraz edebilir; mahkeme iki ay içinde kesin karar verir ve üyelik çıkarma kararı kesinleşinceye kadar sürer. En güçlü çeldirici olan E şıkkı üyeliğin reddine karşı dava süresi olan 30 günü çıkarma itirazı (15 gün) ile karıştırmaktadır.",
+      "ilgili_kavramlar": [
+        "Çıkarma Kararına İtiraz",
+        "On Beş Gün",
+        "İki Ay Kesin Karar",
+        "4688 Madde 16"
+      ]
+    },
+    {
+      "id": "mev-4688-t6-s10",
+      "kazanim": "Okul müdürlüğünden ilçe millî eğitim müdürlüğüne atanma hâlinde sendika üyeliği yasağını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Eğitim hizmet kolundaki bir sendikanın üyesi ve aynı zamanda şube yönetim kurulu üyesi olarak görev yapan okul müdürü Selim Bey, yapılan atama sonucunda ilçe millî eğitim müdürü olarak görevlendirilmiştir. 4688 sayılı Kanun'un 15'inci maddesi kapsamında Selim Bey'in sendika üyeliği ve şube yöneticiliği görevinin hukuki durumu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Eğitim hizmet kolunda kalmaya devam ettiği için hem sendika üyeliği hem de şube yöneticiliği sürer.",
+        "B": "Şube yönetim kurulu üyeliği sona erer; ancak sıradan üye olarak sendika üyeliğini devam ettirebilir.",
+        "C": "Seçildiği genel kurul döneminin sonuna kadar ilçe millî eğitim müdürü olsa da yöneticiliği devam eder.",
+        "D": "İlçe kaymakamının yazılı iznini alması şartıyla sendika üyeliğini ve yöneticiliğini sürdürebilir.",
+        "E": "İlçe teşkilatının en üst amiri olduğundan sendika üyesi olamaz, üyeliği ve yöneticiliği sona erer."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'un 15'inci maddesinde bölge, il ve ilçe teşkilatlarının en üst amirlerinin sendika üyesi olamayacakları açıkça hükme bağlanmıştır. Okul müdürü iken sendika üyesi olabilen Selim Bey, ilçe millî eğitim müdürü atanmakla ilçe teşkilatının en üst amiri sıfatını kazandığından sendika üyeliği ve buna bağlı şube yöneticiliği sona erer. En güçlü çeldirici olan A şıkkı yalnızca hizmet kolunun değişmemesine odaklanarak m.15 yasağını gözden kaçırmaktadır.",
+      "ilgili_kavramlar": [
+        "İlçe Teşkilatı En Üst Amiri",
+        "İlçe Millî Eğitim Müdürü",
+        "Üyelik Yasağı",
+        "4688 Madde 15"
+      ]
+    }
+  ]
+}

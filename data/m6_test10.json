@@ -1,0 +1,178 @@
+{
+  "modul_id": "modul-6",
+  "modul_adi": "Ölçme ve Değerlendirme",
+  "test_no": 10,
+  "test_adi": "Okul Yöneticisi ve Öğretmen Gözüyle Ölçme-Değerlendirme Kapsamlı EKYS Denemesi",
+  "sorular": [
+    {
+      "id": "m6-t10-s01",
+      "kazanim": "TYMM ölçme-değerlendirme ilkelerinin temel kavramlarını bütüncül olarak tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre tüm ölçme ve değerlendirme sisteminde sürece dâhil edilmesi özellikle vurgulanan ve bilgi, beceri, eğilim ile değerlerdeki gelişimin izlenmesini sağlayan temel kavram aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğrenme kanıtları",
+        "B": "Standartlaştırılmış tek tip dönem sonu not çizelgeleri",
+        "C": "Sadece merkezi çoktan seçmeli sıralama sınavları",
+        "D": "Öğrencilerin yalnızca devamsızlık ve disiplin kayıtları",
+        "E": "Okul yönetimlerinin yıllık bütçe ve donanım raporları"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ortak Metin'de yeni öğretim programlarının tüm ölçme ve değerlendirme sisteminde öğrenme kanıtlarının sürece dâhil edilmesini vurguladığı ve öğrenme kanıtlarının bilgi, beceri, eğilim ve değerlerdeki gelişimin değerlendirilmesi için son derece önemli olduğu belirtilir. Tek tip dönem sonu çizelgeleri veya disiplin kayıtları bu çok boyutlu işlevi karşılamaz.",
+      "ilgili_kavramlar": ["Öğrenme Kanıtları", "Bilgi-Beceri-Eğilim-Değer", "Bütüncül Ölçme"]
+    },
+    {
+      "id": "m6-t10-s02",
+      "kazanim": "Öğretmen yansıtmalarının temel amacını diğer ölçme bileşenlerinden ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre 'Öğretmen Yansıtmaları'nın temel amacı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğrencilerin ulusal düzeydeki sınav sıralamalarını velilere resmî olarak duyurmak",
+        "B": "Öğretmen ve öğretimin gelişimini desteklemek",
+        "C": "Öğretmenlerin sınıf içi ölçme araçlarını tek tip şablona indirgeyerek denetlemek",
+        "D": "Öğrencilerin dönem sonu geçme-kalma kararlarını tek başına kesinleştirmek",
+        "E": "Okul dışı özel kursların performans görevlerini standart hâle getirmek"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 1.4.13 Öğretmen Yansıtmaları bölümünde yansıtmanın temel amacının öğretmen ve öğretimin gelişimini desteklemek olduğu; bu yolla öğretmenlerin hem kendilerinin hem de öğretim programlarının güçlü ve iyileştirilmesi gereken yönlerini değerlendirmelerinin beklendiği belirtilir. Tek tip denetim veya öğrenci sıralaması yansıtmanın amacı değildir.",
+      "ilgili_kavramlar": ["Öğretmen Yansıtmaları", "Öğretimin Gelişimi", "Mesleki Gelişim"]
+    },
+    {
+      "id": "m6-t10-s03",
+      "kazanim": "Ön değerlendirme ile farklılaştırma arasındaki yapısal bağı bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre ön değerlendirme sürecinden elde edilen sonuçlar, öğretimin sonraki aşamalarında özellikle hangi işlev açısından önem taşır?",
+      "siklar": {
+        "A": "Öğrencilerin yıl sonu diploma notlarının dönem başında hesaplanıp sabitlenmesi açısından",
+        "B": "Eğitim içeriğinin farklılaştırılması ve öğrenci ihtiyaçlarına uyarlanması açısından",
+        "C": "Öğrencilerin başarı sırasına göre birbirinden ayrı binalara nakledilmesi açısından",
+        "D": "Ünitedeki performans görevi sayısının sıfırlanarak yalnızca düz anlatıma geçilmesi açısından",
+        "E": "Okul yönetiminin veli toplantılarını yıl sonuna kadar tamamen ertelemesi açısından"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'in 1.4.8.2 bölümünde ön değerlendirme sonuçlarının eğitim içeriğinin farklılaştırılması ve öğrenci ihtiyaçlarına uygun hâle getirilmesi açısından önemli olduğu açıkça ifade edilir. Ön değerlendirme not sabitleme veya performans görevi kaldırma amacı taşımaz.",
+      "ilgili_kavramlar": ["Ön Değerlendirme", "Farklılaştırma", "Öğrenci İhtiyaçları"]
+    },
+    {
+      "id": "m6-t10-s04",
+      "kazanim": "TYMM ölçme-değerlendirme ilkelerinin temel kavramlarını öncüllü karşılaştırmayla çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ndeki ölçme ve değerlendirme uygulamalarına ilişkin aşağıdaki yargılardan;\nI. Her ünitede/temada/öğrenme alanında en az bir performans görevinin verilmesi ve uygulanması esas alınmıştır.\nII. Geliştirilecek ölçme araçları, öğrenme çıktılarının süreç bileşenlerini yoklayacak şekilde aşamalı olmalıdır.\nIII. Norm referanslı raporlama sistemi hem ülke çapında diğer öğrencilere göre durum hem de kişisel olarak yıllara göre gelişim hakkında objektif bilgi sunar.\n\nhangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de her ünitede/temada/öğrenme alanında en az bir performans görevi verilmesi, ölçme araçlarının süreç bileşenlerini yoklayacak biçimde aşamalı olması ve norm referanslı raporlama sisteminin ülke çapında durum ile yıllara göre kişisel gelişim hakkında objektif bilgi vermesi temel ilkeler olarak yer alır. Üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["Performans Görevleri", "Aşamalı Ölçme", "Norm Referanslı Raporlama"]
+    },
+    {
+      "id": "m6-t10-s05",
+      "kazanim": "Öğrenme kanıtları, geri bildirim ve raporlama kavramlarını birbiriyle karıştırmadan ayırt etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "TYMM Ortak Metni'ne göre ölçme ve değerlendirme süreçleriyle ilgili aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Öğretimin planlama aşaması — Ölçme araçlarını seçme ve performans kriterlerini belirleme",
+        "B": "Öğretimin uygulama aşaması — Veri toplama, analiz etme, geri bildirim sağlama ve tasarımı güncelleme",
+        "C": "Paydaşlara raporlama — Yalnızca sonuç puanını karmaşık terimlerle sunma",
+        "D": "Performansa dayalı dijital ölçme — Simülasyon, senaryo oluşturma ve eğitsel oyun kullanımı",
+        "E": "Öz ve akran değerlendirme — Bir sonraki aşamaya hazır oluş ve ek öğrenme deneyimi ihtiyacı hakkında bilgi verme"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'e göre paydaşlara raporlama süreci sadece sonuç odaklı sayısal puan sunmaya indirgenmemeli; karmaşık terimlerden kaçınılarak anlaşılır bir dille, öğrencinin güçlü-zayıf yönlerini, potansiyelini ve gelişim önerilerini içerecek şekilde hazırlanmalıdır. Diğer dört eşleştirme Ortak Metin'deki ilgili başlıklarla birebir örtüşmektedir.",
+      "ilgili_kavramlar": ["Raporlama İlkeleri", "Planlama-Uygulama Aşamaları", "Öz-Akran Değerlendirme", "Dijital Ölçme"]
+    },
+    {
+      "id": "m6-t10-s06",
+      "kazanim": "Zenginleştirme ürün değerlendirmesi ile Öğrenme İçin Evrensel Tasarım ögelerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM Ortak Metni'ndeki değerlendirme ve bireyselleştirme çerçeveleri incelendiğinde;\nI. Zenginleştirme kapsamında projelerin gerçek hedef kitlelere sunulması ve değerlendirmelerin profesyonel ürün kriterlerine göre yapılması öngörülür.\nII. Öğrenme İçin Evrensel Tasarım kapsamında öğrencilere ilerlemelerini görselleştirebilecekleri portfolyolar oluşturma ve çoklu ortamlarda geri bildirim alma fırsatları sunulur.\nIII. Farklılaştırılmış öğrenme yaşantılarında ölçme ve değerlendirme, öğretimin sonunda yalnızca bir kez yapılan sonuç değerlendirmesi olarak işler.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de zenginleştirmenin ürün boyutunda Gerçek Alıcı Kitle ve profesyonel ürün kriterleriyle Ürün Değerlendirmesi; Öğrenme İçin Evrensel Tasarım ögelerinde ise portfolyo oluşturma ve çoklu ortamlarda geri bildirim yer alır. III. öncül yanlıştır; çünkü farklılaştırılmış öğrenme yaşantılarında ölçme ve değerlendirme sürekli ve tanıya dayalı bir süreç olarak işler.",
+      "ilgili_kavramlar": ["Zenginleştirme", "Evrensel Tasarım", "Portfolyo", "Sürekli ve Tanıya Dayalı Ölçme"]
+    },
+    {
+      "id": "m6-t10-s07",
+      "kazanim": "Ölçme ve değerlendirme uygulamalarında dikkat edilecek temel ilkelerdeki hatalı yargıyı tespit etme",
+      "zorluk": 2,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'nde sıralanan 'ölçme ve değerlendirme uygulamalarında dikkat edilmesi gereken hususlar' arasında aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Öğretmenler geliştirmek istedikleri bilgi ve becerilere odaklanmalı, ölçme sürecini ölçülmek istenen yapıya göre belirlemelidir.",
+        "B": "Öğretim tasarımı ve buna bağlı ölçme-değerlendirme yöntemleri gerektiğinde tekrar gözden geçirilerek esnek bir yaklaşım benimsenmelidir.",
+        "C": "Öğrencilerin aktif olarak ölçme ve değerlendirme süreçlerine katılımı sağlanmalı ve öz düzenleme için yansıtıcı uygulamalara yer verilmelidir.",
+        "D": "Yetenek farklılıkları gözetilmeksizin tek bir standart ölçme aracı değiştirilmeden uygulanmalıdır.",
+        "E": "Öğrenci gelişiminin takibi ve öğretim tasarımının bireyselleştirilmesi mümkün olduğunca eğitim teknolojileri ve çevrim içi platformlarla desteklenmelidir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de öğrencilerin yetenek farklılıkları, özel gereksinimleri ve öğrenme profilleri göz önünde bulundurularak ölçme ve değerlendirme yöntemlerinin çeşitlendirilmesi ve öğrencilerin çok yönlü değerlendirilmesi gerektiği açıkça belirtilir. Tek bir standart ölçme aracında ısrar etmek hem yöntem çeşitliliği hem de esneklik ilkelerine aykırıdır.",
+      "ilgili_kavramlar": ["Yöntem Çeşitliliği", "Esnek Yaklaşım", "Özel Gereksinimler", "Ölçme İlkeleri"]
+    },
+    {
+      "id": "m6-t10-s08",
+      "kazanim": "Okul müdürünün dönem içi ölçme-değerlendirme denetiminde TYMM ilkelerine aykırı uygulamaları tespit etmesi",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, yıl ortasında zümrelerin ölçme-değerlendirme uygulamalarını incelediğinde şu dört durumu tespit etmiştir:\n1. Matematik zümresi her ünitede sınıf içi yürütülen, ölçütleri baştan paylaşılan bir performans görevi uygulamaktadır.\n2. Fen bilimleri zümresi deney becerilerini ölçerken simülasyon ve senaryo tabanlı dijital uygulamalardan yararlanmaktadır.\n3. Sosyal bilgiler zümresi veli raporlarını ünite bazlı, sade dille ve somut gelişim önerileriyle elektronik platformda paylaşmaktadır.\n4. Türkçe zümresi tüm yıl boyunca sadece dönem sonlarında çoktan seçmeli yazılı sınav yapmış, süreç içi geri bildirim ve öz değerlendirmeye yer vermemiştir.\n\nOkul müdürünün TYMM Ortak Metni'ne göre öncelikle iyileştirme ve rehberlik planlaması gereken zümre ve gerekçesi aşağıdakilerin hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Matematik zümresi; çünkü performans görevleri sınıf içinde değil, ev ortamında yürütülmelidir.",
+        "B": "Fen bilimleri zümresi; çünkü dijital simülasyonlar performansa dayalı değerlendirmede kullanılamaz.",
+        "C": "Sosyal bilgiler zümresi; çünkü raporlama yalnızca yıl sonunda ve basılı karne biçiminde yapılmalıdır.",
+        "D": "Türkçe zümresi; çünkü tek tip sonuç sınavı geliştirici ve çok yönlü yaklaşımla bağdaşmaz.",
+        "E": "Matematik ve sosyal bilgiler zümreleri; çünkü ölçütlerin önceden paylaşılması sınav güvenliğini azaltır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Matematik, fen bilimleri ve sosyal bilgiler zümrelerinin uygulamaları TYMM Ortak Metni'ndeki sınıf içi performans görevi, dijital simülasyon ve ünite bazlı elektronik raporlama ilkeleriyle tam uyumludur. Türkçe zümresinin yalnızca dönem sonu çoktan seçmeli sınava dayanması ise geliştirici (biçimlendirici) değerlendirme, çoklu öğrenme kanıtı, geri bildirim ve öz değerlendirme ilkelerine aykırı olduğundan öncelikle iyileştirilmelidir.",
+      "ilgili_kavramlar": ["Okul Yönetimi", "Geliştirici Değerlendirme", "Sınıf İçi Performans Görevi", "Dijital Ölçme", "Ünite Bazlı Raporlama"]
+    },
+    {
+      "id": "m6-t10-s09",
+      "kazanim": "Öğretmenin ön değerlendirme, çift yönlü geri bildirim ve yansıtma süreçlerini tek bir ünitede bütünleştirmesini analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Tarih öğretmeni Cem Bey, yeni üniteye başlarken sınıfı tartışmaya uygun biçimde fiziksel olarak düzenlemiş, öğrencilerin temel kabullerini ve beklentilerini ön değerlendirmeyle yoklamıştır. Ünite boyunca süreç bileşenlerini aşamalı ölçme araçlarıyla izlemiş, öğrencilere yargılayıcı olmayan geri bildirimler verirken öğrencilerden aldığı yansıtmalarla etkinliklerini güncellemiştir. Ünite sonunda ise zümre arkadaşlarıyla öğrenme kanıtlarını paylaşarak kendi öğretimi üzerine ders raporu yazmıştır. Cem Bey'in bu bütüncül uygulaması hakkında aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Ön değerlendirmeye fiziksel ortam düzenlemesiyle başlayıp temel kabul ve beklentileri yoklamıştır.",
+        "B": "Çift yönlü geri bildirim kullanarak öğretim tasarımını süreç içinde esnek biçimde güncellemiştir.",
+        "C": "Süreç bileşenlerini aşamalı ölçerek geliştirici (biçimlendirici) değerlendirme anlayışını uygulamıştır.",
+        "D": "Zümre paylaşımı ve ders raporu yoluyla öğretmen yansıtması süreçlerini işletmiştir.",
+        "E": "Öğrenme sürecinde derinleşmeyi ihmal ederek yalnızca norm referanslı sıralamaya odaklanmıştır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Cem Bey'in uygulaması; fiziksel düzenleme ve temel kabul yoklamasıyla ön değerlendirmeyi, aşamalı araçlarla süreç bileşenlerinin izlenmesini, çift yönlü geri bildirimle esnek güncellemeyi ve zümre paylaşımı ile ders raporu üzerinden öğretmen yansıtmasını TYMM Ortak Metni'ne eksiksiz uygun biçimde birleştirmiştir. Dolayısıyla derinleşmeyi ihmal edip yalnızca norm referanslı sıralamaya odaklandığı söylenemez.",
+      "ilgili_kavramlar": ["Ön Değerlendirme", "Aşamalı Ölçme", "Çift Yönlü Geri Bildirim", "Öğretmen Yansıtmaları", "Derinleşme"]
+    },
+    {
+      "id": "m6-t10-s10",
+      "kazanim": "Okul yöneticisinin ölçme-değerlendirme ekosistemini şeffaflık, dijitalleşme ve yansıtma ekseninde kurgulamasını değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yeni atanan bir okul müdürü, okulunda TYMM ölçme ve değerlendirme kültürünü kurumsallaştırmak için dört aşamalı bir eylem planı hazırlamıştır:\n- Paydaşların başarı kriterlerine ve değerlendirme yöntemlerine kolayca ulaşabileceği şeffaf bir elektronik raporlama sistemi kurmak,\n- Öğretmenlerin zümre raporları, anekdot kayıtları ve akademisyen/veli geri bildirimleriyle düzenli yansıtma yapmalarını teşvik etmek,\n- Öğrencilerin kendi hedeflerini belirleyip portfolyolarla ilerlemelerini izleyebilecekleri öz değerlendirme fırsatlarını artırmak,\n- Norm referanslı raporlama verileriyle öğrencilerin yıllara göre kişisel gelişimlerini izleyip destekleme-zenginleştirme planlarını güncellemek.\n\nBu eylem planı TYMM Ortak Metni'nin ölçme ve değerlendirme vizyonu açısından değerlendirildiğinde en kapsayıcı yargı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Şeffaf raporlama, yansıtma, öz değerlendirme ve boylamsal izlemeyi öğrenciyi destekleyici bir bütünde kurgulamıştır.",
+        "B": "Norm referanslı raporlama ile portfolyoyu aynı planda kullandığı için birbiriyle çelişen kuramsal temelleri bir araya getirmiştir.",
+        "C": "Akademisyen ve veli geri bildirimlerine öğretmen yansıtmalarında yer vererek okul içi mesleki özerkliği ortadan kaldırmıştır.",
+        "D": "Elektronik raporlama sistemine odaklanarak yüz yüze geri bildirim ve sınıf içi performans görevlerini bütünüyle geçersiz kılmıştır.",
+        "E": "Öğrencilerin kendi hedeflerini belirlemesine izin vererek öğretim programının ulusal standartlarını işlevsiz hâle getirmiştir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Müdürün eylem planındaki dört unsurun her biri TYMM Ortak Metni'nin 1.4.7, 1.4.8.2, 1.4.9 ve 1.4.13 bölümlerinde açıkça tanımlanan şeffaf elektronik raporlama, paydaş destekli öğretmen yansıtmaları, portfolyo/öz değerlendirme ve norm referanslı boylamsal izleme ilkeleriyle birebir uyumludur. Bu mekanizmalar birbiriyle çelişmez, aksine öğrenci gelişimini çok boyutlu destekleyen tek bir bütünü oluşturur.",
+      "ilgili_kavramlar": ["Okul Yönetimi", "Şeffaf Raporlama", "Öğretmen Yansıtmaları", "Portfolyo", "Norm Referanslı Raporlama"]
+    }
+  ]
+}
