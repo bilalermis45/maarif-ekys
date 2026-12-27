@@ -358,7 +358,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
 
         <button
           onClick={onGoToFlashcards}
-          className="rounded-xl border border-slate-200 bg-white p-4 text-left transition hover:border-[#1E3A5F]/40 hover:bg-[#EEF2F7]/40 cursor-pointer"
+          className="col-span-2 lg:col-span-1 rounded-xl border border-slate-200 bg-white p-4 text-left transition hover:border-[#1E3A5F]/40 hover:bg-[#EEF2F7]/40 cursor-pointer"
         >
           <div className="flex items-center justify-between text-[11px] font-semibold uppercase tracking-wider text-slate-500">
             <span>Kavram Kartları</span>

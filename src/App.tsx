@@ -8,7 +8,6 @@ import {
   Crown,
   Database,
   Download,
-  GraduationCap,
   KeyRound,
   Layers,
   LayoutDashboard,
@@ -288,21 +287,23 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-white text-slate-900 flex flex-col">
-      <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur-xs">
+      <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur-xs pt-safe">
         <div className="h-1 w-full bg-gradient-to-r from-[#1E3A5F] via-[#C9A227] to-[#1E3A5F]" />
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-2.5 sm:px-6">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 sm:gap-3 px-3 sm:px-6 py-2.5">
           <button
             onClick={() => setActiveTab('dashboard')}
-            className="flex items-center gap-2.5 text-left shrink-0 cursor-pointer"
+            className="flex items-center gap-2 sm:gap-2.5 text-left min-w-0 cursor-pointer"
           >
-            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#1E3A5F] text-[#F3DE9A] shadow-2xs">
-              <GraduationCap className="h-5 w-5" />
-            </div>
-            <div>
-              <div className="font-academic text-base font-bold leading-tight text-[#1E3A5F] whitespace-nowrap">
-                MEB EKYS • AI Portal
+            <img
+              src="./ekys-logo.png"
+              alt="EKYS"
+              className="h-8 w-8 sm:h-9 sm:w-9 shrink-0 rounded-xl shadow-2xs object-cover border border-[#C9A227]/30"
+            />
+            <div className="min-w-0">
+              <div className="font-academic text-sm sm:text-base font-bold leading-tight text-[#1E3A5F] truncate">
+                MEB EKYS <span className="hidden sm:inline">• AI Portal</span>
               </div>
-              <div className="text-[10px] font-medium text-slate-500 whitespace-nowrap">
+              <div className="hidden sm:block text-[10px] font-medium text-slate-500 whitespace-nowrap">
                 Tüm Dersler + Canlı Gemini Koç
               </div>
             </div>
