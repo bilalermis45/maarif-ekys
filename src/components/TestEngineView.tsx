@@ -12,12 +12,20 @@ import {
   Flag,
   KeyRound,
   Loader2,
+  Maximize2,
+  Minimize2,
   Play,
   RotateCcw,
   Sparkles,
   Wand2,
   XCircle,
 } from 'lucide-react';
+import {
+  type DrawStroke,
+  type DrawTool,
+  QuestionDrawCanvas,
+  QuestionDrawToolbar,
+} from './QuestionDrawOverlay';
 import { requestAiTest, requestQuestionAudit } from '../api/aiClient';
 import { MODULE_MAP, SUBJECT_MAP, SUBJECTS } from '../data/dataLoader';
 import {
@@ -156,6 +164,61 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
   const [auditing, setAuditing] = useState<boolean>(false);
   const [auditError, setAuditError] = useState<string | null>(null);
   const recordedExamRef = useRef<boolean>(false);
+
+  // Per-question drawing pen + Fullscreen Landscape mode
+  const [drawTool, setDrawTool] = useState<DrawTool>('off');
+  const [drawColor, setDrawColor] = useState<string>('#1E3A5F');
+  const [drawingsByQ, setDrawingsByQ] = useState<Record<string, DrawStroke[]>>({});
+  const [isFullscreenQuiz, setIsFullscreenQuiz] = useState<boolean>(false);
+  const quizContainerRef = useRef<HTMLDivElement>(null);
+
+  const exitFullscreenLandscape = async () => {
+    try {
+      const ori = screen.orientation as ScreenOrientation & { unlock?: () => void };
+      ori?.unlock?.();
+    } catch {
+      // ignore unsupported orientation unlock
+    }
+    try {
+      if (document.fullscreenElement) await document.exitFullscreen();
+    } catch {
+      // ignore
+    }
+    setIsFullscreenQuiz(false);
+  };
+
+  const toggleFullscreenLandscape = async () => {
+    if (isFullscreenQuiz) {
+      await exitFullscreenLandscape();
+      return;
+    }
+    setIsFullscreenQuiz(true);
+    try {
+      if (quizContainerRef.current?.requestFullscreen) {
+        await quizContainerRef.current.requestFullscreen();
+      }
+    } catch {
+      // fallback: CSS fixed inset-0 fullscreen still works cleanly!
+    }
+    try {
+      const ori = screen.orientation as ScreenOrientation & {
+        lock?: (o: string) => Promise<void>;
+      };
+      if (ori?.lock) await ori.lock('landscape');
+    } catch {
+      // iOS Safari / desktop ignores lock gracefully
+    }
+  };
+
+  useEffect(() => {
+    const onFsChange = () => {
+      if (!document.fullscreenElement && isFullscreenQuiz) {
+        // Keep CSS fullscreen unless explicitly toggled off
+      }
+    };
+    document.addEventListener('fullscreenchange', onFsChange);
+    return () => document.removeEventListener('fullscreenchange', onFsChange);
+  }, [isFullscreenQuiz]);
 
   const handleRunQualityAudit = async () => {
     if (!activeQuiz || auditing) return;
@@ -1691,12 +1754,25 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
     ? Math.max(0, activeQuiz.timeLimitSeconds - elapsedSeconds)
     : null;
 
+  const currentStrokes = drawingsByQ[currentQuestion.id] ?? [];
+
   return (
-    <div className="space-y-5">
-      <div className="rounded-xl border border-slate-200 bg-white px-5 py-3.5 flex flex-wrap items-center justify-between gap-3">
-        <div className="flex items-center gap-3">
+    <div
+      ref={quizContainerRef}
+      className={
+        isFullscreenQuiz
+          ? 'fixed inset-0 z-50 overflow-y-auto bg-slate-50 p-3 sm:p-5 space-y-3'
+          : 'space-y-4'
+      }
+    >
+      <div className="rounded-xl border border-slate-200 bg-white px-3.5 sm:px-5 py-3 flex flex-wrap items-center justify-between gap-2.5">
+        <div className="flex items-center gap-2.5">
           <button
-            onClick={() => setActiveQuiz(null)}
+            onClick={() => {
+              if (isFullscreenQuiz) exitFullscreenLandscape();
+              setDrawTool('off');
+              setActiveQuiz(null);
+            }}
             className="inline-flex items-center gap-1 rounded-lg border border-slate-200 px-2.5 py-1.5 text-xs font-semibold text-slate-600 hover:bg-slate-50 cursor-pointer"
           >
             <ArrowLeft className="h-3.5 w-3.5" />
@@ -1704,38 +1780,85 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
           </button>
           <div>
             <div className="flex flex-wrap items-center gap-2">
-              <span className="text-sm font-bold text-[#1E3A5F]">
+              <span className="text-xs sm:text-sm font-bold text-[#1E3A5F] truncate max-w-[180px] sm:max-w-none">
                 {activeQuiz.title}
               </span>
-              <span className="rounded bg-[#FBF6E6] border border-[#E8D595] px-2 py-0.5 text-[11px] font-semibold text-[#8E6F10]">
+              <span className="hidden sm:inline rounded bg-[#FBF6E6] border border-[#E8D595] px-2 py-0.5 text-[11px] font-semibold text-[#8E6F10]">
                 {activeQuiz.mode === 'exam' ? 'Sınav Modu' : 'Çalışma Modu'}
               </span>
             </div>
-            <p className="text-xs text-slate-500">
+            <p className="text-[11px] sm:text-xs text-slate-500">
               Soru {currentIndex + 1} / {activeQuiz.questions.length} •{' '}
               {answeredCount} yanıtlandı
             </p>
           </div>
         </div>
 
-        <div className="flex items-center gap-3">
-          <div className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-bold text-[#1E3A5F] tabular-nums">
+        <div className="flex items-center gap-2">
+          <div className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-[11px] sm:text-xs font-bold text-[#1E3A5F] tabular-nums">
             <Clock className="h-3.5 w-3.5 text-[#C9A227]" />
             {remainingSec !== null
               ? `Kalan: ${formatClock(remainingSec)}`
               : formatClock(elapsedSeconds)}
           </div>
           <button
-            onClick={handleFinishQuiz}
-            className="inline-flex items-center gap-1.5 rounded-lg bg-[#1E3A5F] px-3.5 py-1.5 text-xs font-bold text-white hover:bg-[#162C49] cursor-pointer"
+            type="button"
+            onClick={toggleFullscreenLandscape}
+            className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-[11px] sm:text-xs font-bold transition cursor-pointer ${
+              isFullscreenQuiz
+                ? 'border-[#C9A227] bg-[#FBF6E6] text-[#7D610C]'
+                : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
+            }`}
+            title={isFullscreenQuiz ? 'Tam Ekrandan Çık' : 'Tam Ekran Yatay Mod'}
+          >
+            {isFullscreenQuiz ? (
+              <Minimize2 className="h-3.5 w-3.5" />
+            ) : (
+              <Maximize2 className="h-3.5 w-3.5" />
+            )}
+            <span className="hidden sm:inline">
+              {isFullscreenQuiz ? 'Normal' : 'Tam Ekran'}
+            </span>
+          </button>
+          <button
+            onClick={() => {
+              if (isFullscreenQuiz) exitFullscreenLandscape();
+              setDrawTool('off');
+              handleFinishQuiz();
+            }}
+            className="inline-flex items-center gap-1 rounded-lg bg-[#1E3A5F] px-3 py-1.5 text-[11px] sm:text-xs font-bold text-white hover:bg-[#162C49] cursor-pointer"
           >
             <Flag className="h-3.5 w-3.5" />
-            {activeQuiz.mode === 'exam' ? 'Sınavı Bitir' : 'Oturumu Bitir'}
+            <span className="hidden sm:inline">
+              {activeQuiz.mode === 'exam' ? 'Sınavı Bitir' : 'Bitir'}
+            </span>
           </button>
         </div>
       </div>
 
-      <div className="rounded-xl border border-slate-200 bg-white p-6 sm:p-7 space-y-6 shadow-2xs">
+      {/* Draw Pen Toolbar (OUTSIDE the canvas so buttons always work!) */}
+      <QuestionDrawToolbar
+        tool={drawTool}
+        color={drawColor}
+        strokeCount={currentStrokes.length}
+        onChangeTool={setDrawTool}
+        onChangeColor={setDrawColor}
+        onUndo={() =>
+          setDrawingsByQ((prev) => ({
+            ...prev,
+            [currentQuestion.id]: (prev[currentQuestion.id] ?? []).slice(0, -1),
+          }))
+        }
+        onClear={() =>
+          setDrawingsByQ((prev) => {
+            const next = { ...prev };
+            delete next[currentQuestion.id];
+            return next;
+          })
+        }
+      />
+
+      <div className="rounded-xl border border-slate-200 bg-white p-4 sm:p-6 space-y-5 shadow-2xs">
         <div className="flex flex-wrap items-start justify-between gap-3 border-b border-slate-100 pb-4">
           <div className="space-y-1.5">
             <div className="flex flex-wrap items-center gap-2">
@@ -1778,11 +1901,25 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
           </button>
         </div>
 
-        <div className="text-base sm:text-[17px] font-medium text-slate-900">
-          <RichStem text={currentQuestion.soru_metni} />
-        </div>
+        {/* Drawing surface wraps ONLY stem + options, never Next/Prev buttons! */}
+        <div className="relative rounded-xl space-y-5">
+          <QuestionDrawCanvas
+            tool={drawTool}
+            color={drawColor}
+            strokes={currentStrokes}
+            onAddStroke={(stroke) =>
+              setDrawingsByQ((prev) => ({
+                ...prev,
+                [currentQuestion.id]: [...(prev[currentQuestion.id] ?? []), stroke],
+              }))
+            }
+          />
 
-        <div className="space-y-2.5">
+          <div className="text-base sm:text-[17px] font-medium text-slate-900">
+            <RichStem text={currentQuestion.soru_metni} />
+          </div>
+
+          <div className={isFullscreenQuiz ? 'grid grid-cols-1 md:grid-cols-2 gap-2.5' : 'space-y-2.5'}>
           {OPTION_KEYS.map((key) => {
             const isSelected = selectedOpt === key;
             const isCorrectOpt = key === currentQuestion.dogru_cevap;
@@ -1832,6 +1969,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
               </button>
             );
           })}
+          </div>
         </div>
 
         {isRevealed && (
