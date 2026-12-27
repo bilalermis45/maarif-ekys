@@ -5,6 +5,7 @@ import {
   BookOpenCheck,
   Brain,
   CheckCircle2,
+  Crown,
   Database,
   Download,
   GraduationCap,
@@ -24,6 +25,7 @@ import {
   triggerPdfReindex,
 } from './api/aiClient';
 import { AiAnalyticsView } from './components/AiAnalyticsView';
+import { AdminPanelModal } from './components/AdminPanelModal';
 import { AuthModal } from './components/AuthModal';
 import { DashboardView } from './components/DashboardView';
 import { ErrorNotebookView } from './components/ErrorNotebookView';
@@ -50,6 +52,7 @@ type TabId = 'dashboard' | 'lessons' | 'tests' | 'errors' | 'flashcards' | 'ai-a
 export default function App() {
   const auth = useAuth();
   const [showAuthModal, setShowAuthModal] = useState<boolean>(false);
+  const [showAdminModal, setShowAdminModal] = useState<boolean>(false);
 
   const {
     state,
@@ -337,6 +340,17 @@ export default function App() {
           </nav>
 
           <div className="flex items-center gap-1.5 shrink-0">
+            {auth.isAdmin && (
+              <button
+                onClick={() => setShowAdminModal(true)}
+                className="inline-flex items-center gap-1 whitespace-nowrap shrink-0 rounded-lg border border-[#C9A227] bg-[#1E3A5F] px-2.5 py-2 text-xs font-bold text-[#F3DE9A] hover:bg-[#162C49] cursor-pointer"
+                title="Yönetici Paneli"
+              >
+                <Crown className="h-3.5 w-3.5" />
+                <span className="hidden sm:inline">Admin</span>
+              </button>
+            )}
+
             <button
               onClick={() => setShowAuthModal(true)}
               className={`inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 rounded-lg border px-2.5 sm:px-3 py-2 text-xs font-semibold transition cursor-pointer ${
@@ -497,6 +511,12 @@ export default function App() {
           })}
         </div>
       </nav>
+
+      <AdminPanelModal
+        open={showAdminModal}
+        onClose={() => setShowAdminModal(false)}
+        isAdmin={auth.isAdmin}
+      />
 
       <AuthModal
         open={showAuthModal}

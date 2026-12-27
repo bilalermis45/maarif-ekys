@@ -6,6 +6,7 @@ export interface AuthState {
   session: Session | null;
   user: User | null;
   displayName: string;
+  isAdmin: boolean;
   loading: boolean;
   signInWithEmail: (email: string, password: string) => Promise<{ error: string | null }>;
   signUpWithEmail: (
@@ -129,10 +130,14 @@ export function useAuth(): AuthState {
     [session?.user]
   );
 
+  // Strictly from server-controlled app_metadata (never user_metadata!)
+  const isAdmin = session?.user?.app_metadata?.role === 'admin';
+
   return {
     session,
     user: session?.user ?? null,
     displayName,
+    isAdmin,
     loading,
     signInWithEmail,
     signUpWithEmail,
