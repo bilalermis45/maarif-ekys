@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4483",
+  "modul_adi": "4483 Sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+  "test_no": 11,
+  "test_adi": "4483 Vekillerin Durumu, Uydurma Suç İsnadı (m.15) ve Görevden Ayrılan Memurların Yargılanması (m.14–16)",
+  "sorular": [
+    {
+      "id": "mev-4483-t11-s01",
+      "kazanim": "4483 m.14 uyarınca vekillerin tabi olduğu yargılama usulünü bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'un 14. maddesine göre bu Kanun'un uygulanmasında vekillerin durumu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Doğrudan genel hükümlere göre yargılanırlar.",
+        "B": "Her durumda bir üst makamın iznine tabi olurlar.",
+        "C": "Asillerin tâbi olduğu usule tâbidirler.",
+        "D": "Soruşturma izni verilmeden görevden uzaklaştırılırlar.",
+        "E": "Yalnızca kendi kadrolarının bulunduğu usule uyarlar."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'un 'Vekillerin durumu' başlıklı 14. maddesi açıkça 'Bu Kanunun uygulanmasında vekiller, asillerin tâbi olduğu usule tâbidir.' hükmünü amirdir. Dolayısıyla bir makama vekâlet eden kamu görevlisi, vekâlet ettiği göreve ilişkin işlediği iddia edilen suçta asilin tâbi olduğu izin mercii ve yargılama usulüne tâbi olur. En güçlü çeldirici olan E şıkkı, vekilin kendi asli kadrosunu esas aldığı için Kanun'a aykırıdır.",
+      "ilgili_kavramlar": [
+        "4483 m.14",
+        "Vekillerin Durumu",
+        "Asile Tabi Olma"
+      ]
+    },
+    {
+      "id": "mev-4483-t11-s02",
+      "kazanim": "4483 m.15 uyarınca uydurma suç isnadı hâlinde savcılığın görevini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 15. maddesine göre memurlar hakkındaki ihbar ve şikâyetin garaz, kin veya mücerret hakaret için uydurma bir suç isnadı suretiyle yapıldığı anlaşılırsa haksız isnatta bulunanlar hakkında nasıl işlem yapılır?",
+      "siklar": {
+        "A": "İlgili okul müdürünün idari cezası ile yetinilir.",
+        "B": "Sadece şikâyet edilen memur isterse dava açılabilir.",
+        "C": "Yetkili disiplin kurulunca adli para cezası verilir.",
+        "D": "Haksız isnatta bulunan kişi hakkında yalnızca uyarı yapılır.",
+        "E": "Savcılıkça re'sen soruşturmaya geçilir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'un 15. maddesine göre ihbar ve şikâyetin garaz, kin veya mücerret hakaret için uydurma bir suç isnadı suretiyle yapıldığı hazırlık soruşturması sonucunda anlaşılır veya yargılama sonucunda sabit olursa haksız isnatta bulunanlar hakkında yetkili ve görevli Cumhuriyet başsavcılığınca re'sen soruşturmaya geçilir. En güçlü çeldirici olan B şıkkı, savcılığın re'sen harekete geçme görevini memurun şikâyet şartına bağladığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.15",
+        "Uydurma Suç İsnadı",
+        "Re'sen Soruşturma"
+      ]
+    },
+    {
+      "id": "mev-4483-t11-s03",
+      "kazanim": "4483 m.16 uyarınca eski kanuna yapılan atıfların nasıl uygulanacağını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 16. maddesine göre diğer kanunlarda mülga Memurin Muhakematı Hakkında Kanunu Muvakkatın uygulanacağı belirtilen hallerde hangi hükümler uygulanır?",
+      "siklar": {
+        "A": "4483 sayılı Kanun hükümleri uygulanır.",
+        "B": "657 sayılı Kanun disiplin hükümleri uygulanır.",
+        "C": "5271 sayılı genel usul hükümleri uygulanır.",
+        "D": "Doğrudan İdari Yargılama Usulü uygulanır.",
+        "E": "Mülga kanunun eski maddeleri aynen uygulanır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 16. maddesinin birinci fıkrasına göre kanunlarda Memurin Muhakematı Hakkında Kanunu Muvakkatın uygulanacağı belirtilen hallerde 4483 sayılı Kanun hükümleri uygulanır; ikinci fıkrasına göre uygulanmayacağı belirtilen hallerde ise genel hükümler uygulanır. En güçlü çeldirici olan C şıkkı, eski kanunun 'uygulanmayacağı' belirtilen haller için geçerli olan genel hüküm kuralını karıştırmıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.16",
+        "MMHKM Atıfları",
+        "Genel Hükümler"
+      ]
+    },
+    {
+      "id": "mev-4483-t11-s04",
+      "kazanim": "4483 m.15 uyarınca haksız isnada uğrayan memurun korunan haklarını öncüllerle çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 15. maddesine göre uydurma suç isnadına maruz kalan memurlar ve diğer kamu görevlilerinin;\n\nI. Kamu davası açılması için Cumhuriyet başsavcılığına başvurma hakkı saklıdır.\nII. Haksız isnatta bulunanlar hakkında genel hükümlere göre tazminat davası açma hakkı saklıdır.\nIII. İftira nedeniyle kendi kurumundan disiplin soruşturması açtırma zorunluluğu vardır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'un 15. maddesinin ikinci fıkrasına göre memurlar ve diğer kamu görevlilerinin uydurma suç isnadı durumunda kamu davası açılması için Cumhuriyet başsavcılığına başvurma (I) ve haksız isnatta bulunanlar hakkında genel hükümlere göre tazminat davası açma (II) hakları saklıdır. III. öncüldeki disiplin soruşturması açtırma zorunluluğu Kanun'da yer almaz. En güçlü çeldirici olan E şıkkı bu uydurma zorunluluğu doğru kabul ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.15/2",
+        "Tazminat Davası Hakkı",
+        "Kamu Davası Başvurusu"
+      ]
+    },
+    {
+      "id": "mev-4483-t11-s05",
+      "kazanim": "4483 m.15 kapsamında re'sen soruşturmaya geçiş anlarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 15. maddesine göre haksız isnatta bulunanlar hakkında Cumhuriyet başsavcılığınca re'sen soruşturmaya geçilmesi, uydurma suç isnadının aşağıdakilerden hangileri sonucunda anlaşılması veya sabit olması hâlinde gerçekleşir?\n\nI. Hazırlık soruşturması sonucunda anlaşılması\nII. Yargılama sonucunda sabit olması\nIII. Yalnızca okul idaresinin ön değerlendirme notunda yer alması",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'un 15. maddesi gereğince garaz, kin veya mücerret hakaret için uydurma bir suç isnadı suretiyle ihbar/şikâyette bulunulduğu 'hazırlık soruşturması sonucunda anlaşılır' (I) veya 'yargılama sonucunda sabit olursa' (II) yetkili ve görevli Cumhuriyet başsavcılığınca re'sen soruşturmaya geçilir. III. öncüldeki okul idaresinin ön değerlendirme notu Kanun'da sayılan adli tespit aşamalarından değildir.",
+      "ilgili_kavramlar": [
+        "4483 m.15/1",
+        "Hazırlık Soruşturması",
+        "Yargılama Sonucu"
+      ]
+    },
+    {
+      "id": "mev-4483-t11-s06",
+      "kazanim": "4483 m.2 ve m.3 kapsamında görevden ayrılan veya emekli olan memurların yargılanma usulünü çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Görev süresi içinde işlediği iddia edilen bir görev suçundan sonra emekliye ayrılan veya istifa ederek memuriyetten çıkan bir kamu görevlisi hakkında 4483 sayılı Kanun'un uygulanmasıyla ilgili aşağıdakilerden hangileri doğrudur?\n\nI. Suçun işlendiği sıradaki memuriyet sıfatı ve görevi esas alınarak 4483 hükümleri uygulanır.\nII. Emekli olduğu veya istifa ettiği için soruşturma izni alınmadan doğrudan dava açılır.\nIII. İzin vermeye yetkili merci, suçun işlendiği tarihteki görevine göre belirlenir.",
+      "siklar": {
+        "A": "I ve III",
+        "B": "Yalnız I",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 2. maddesi görev sebebiyle işlenen suçları kapsar; dolayısıyla fail suç tarihinden sonra emekli olsa veya memuriyetten ayrılsa dahi suçun işlendiği sıradaki sıfatı esas alınır (I) ve soruşturma izni verecek merci o tarihteki görevine göre belirlenir (III). Emeklilik veya istifa 4483 güvencesini ortadan kaldırmaz (II yanlış). En güçlü çeldirici olan C şıkkı ikinci öncülü doğru sandığı için hatalıdır.",
+      "ilgili_kavramlar": [
+        "4483 m.2-3",
+        "Görevden Ayrılan Memur",
+        "Suç Tarihindeki Sıfat"
+      ]
+    },
+    {
+      "id": "mev-4483-t11-s07",
+      "kazanim": "4483 m.14, m.15 ve m.16 hükümlerini birlikte kontrol ederek yanlış önermeyi bulma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 14, 15 ve 16. maddeleri dikkate alındığında aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Vekâleten görev yürütenler, asilin tâbi olduğu soruşturma usulüne tâbidir.",
+        "B": "Memurun uydurma isnat nedeniyle genel hükümlere göre tazminat hakkı saklıdır.",
+        "C": "Eski kanuna atıf yapılıp uygulanacağı belirtilen hallerde 4483 uygulanır.",
+        "D": "Eski kanunun uygulanmayacağı belirtilen hallerde genel hükümler uygulanır.",
+        "E": "Vekil memurların görev suçlarında hiçbir hâlde soruşturma izni aranmaz."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'un 14. maddesine göre vekiller, asillerin tâbi olduğu usule tâbidir; dolayısıyla asil hakkında soruşturma izni aranıyorsa vekil hakkında da aynı yetkili merciin soruşturma izni aranır. E şıkkındaki 'hiçbir hâlde soruşturma izni aranmaz' ifadesi açıkça yanlıştır. En güçlü çeldirici olan D şıkkı ise 16. maddenin ikinci fıkrasındaki genel hüküm kuralını doğru olarak aktarmaktadır.",
+      "ilgili_kavramlar": [
+        "4483 m.14-15-16",
+        "Vekâleten Görev",
+        "Tazminat Hakkı"
+      ]
+    },
+    {
+      "id": "mev-4483-t11-s08",
+      "kazanim": "Kaymakam vekili hakkında soruşturma izni ve yargılama usulünü senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede görev yapan kaymakamın yıllık izinde olduğu dönemde yerine vekâlet eden vali yardımcısı hakkında, vekâlet görevi sırasında işlediği iddia edilen bir görev suçu nedeniyle soruşturma izni kesinleşmiştir. 4483 sayılı Kanun m.12, m.13 ve m.14 birlikte değerlendirildiğinde bu görevlinin hazırlık soruşturmasını yapacak merci ve yargılanacağı mahkeme hangisidir?",
+      "siklar": {
+        "A": "İlçe C. Başsavcısı — İlçe Asliye Ceza Mahkemesi",
+        "B": "Yargıtay C. Başsavcısı — Yargıtay İlgili Ceza Dairesi",
+        "C": "İl C. Başsavcısı — İl Asliye Ceza Mahkemesi",
+        "D": "İl C. Başsavcısı — İl Ağır Ceza Mahkemesi",
+        "E": "Bölge Adliye Başsavcısı — İl Ağır Ceza Mahkemesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'un 14. maddesine göre vekiller, asillerin tâbi olduğu usule tâbidir. Suç kaymakam vekâleti görevinde işlendiği için asil kaymakamın usulü uygulanır. 12. madde uyarınca hazırlık soruşturmasını il Cumhuriyet başsavcısı veya başsavcıvekili yapar; 13. madde uyarınca da davaya bakmaya yetkili ve görevli mahkeme il ağır ceza mahkemesidir. En güçlü çeldirici olan C şıkkı dava merciini asliye ceza mahkemesi olarak gösterdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.12-13-14",
+        "Kaymakam Vekili",
+        "İl Ağır Ceza"
+      ]
+    },
+    {
+      "id": "mev-4483-t11-s09",
+      "kazanim": "Öğretmen hakkında uydurma suç isnadı durumunda savcılık ve tazminat sürecini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda görevli matematik öğretmeni hakkında husumet besleyen bir kişi, öğretmenin sınav sorularını para karşılığı sattığı yönünde tamamen uydurma bir ihbarda bulunmuştur. Verilen soruşturma izni üzerine yapılan hazırlık soruşturması sonucunda ihbarın kin ve garaz amacıyla uydurma suç isnadı suretiyle yapıldığı anlaşılmıştır. 4483 sayılı Kanun m.15'e göre bundan sonraki hukuki süreçle ilgili hangisi doğrudur?",
+      "siklar": {
+        "A": "Öğretmen başvurmazsa savcılık muhbir hakkında hiçbir işlem yapamaz.",
+        "B": "Savcılık re'sen soruşturur; öğretmenin tazminat hakkı saklıdır.",
+        "C": "Öğretmen yalnızca idare mahkemesinde tam yargı davası açabilir.",
+        "D": "Muhbir hakkında soruşturma iznini önce ilçe kaymakamlığı vermelidir.",
+        "E": "Re'sen soruşturma için mutlaka yargılamanın bitmesi beklenmelidir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'un 15. maddesine göre ihbar ve şikâyetin garaz, kin veya mücerret hakaret amacıyla uydurma bir suç isnadı suretiyle yapıldığı hazırlık soruşturması sonucunda anlaşılır veya yargılama sonucunda sabit olursa Cumhuriyet başsavcılığınca haksız isnatta bulunanlar hakkında re'sen soruşturmaya geçilir. Ayrıca memurun kamu davası başvurusu ve genel hükümlere göre tazminat davası hakkı saklıdır. En güçlü çeldirici olan E şıkkı yargılama sonunu zorunlu saydığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.15",
+        "Uydurma İhbar",
+        "Öğretmenin Tazminat Hakkı"
+      ]
+    },
+    {
+      "id": "mev-4483-t11-s10",
+      "kazanim": "Emekliye ayrılan okul müdürü hakkında görev suçunda 4483 izin sürecini değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçedeki ilkokulda görev yaptığı sırada okul aile birliği alımlarında usulsüzlük yaptığı iddia edilen okul müdürü, soruşturma başlamadan önce emekliye ayrılmıştır. İddia emeklilikten sonra ilçe Cumhuriyet başsavcılığına intikal etmiştir. 4483 sayılı Kanun'a göre başsavcılık nasıl hareket etmelidir?",
+      "siklar": {
+        "A": "Emekli olduğu için doğrudan genel hükümlerle kamu davası açmalıdır.",
+        "B": "Görevden ayrıldığı için suç zamanaşımına uğramış sayıp dosyayı kapatmalıdır.",
+        "C": "Suç tarihindeki görevi gereği il valisinden soruşturma izni istemelidir.",
+        "D": "Suç tarihindeki görevi gereği kaymakamdan izin istemelidir.",
+        "E": "Emekliler için yalnızca Yargıtay Cumhuriyet Başsavcılığına bilgi vermelidir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'un 2. maddesi görev sebebiyle işlenen suçlarda suçun işlendiği tarihteki memuriyet sıfatını esas alır. Fail sonradan emekli olsa dahi görev sebebiyle işlediği iddia edilen suçtan dolayı doğrudan soruşturulamaz; 3/a bendi gereğince ilçede görevli okul müdürü hakkında suç tarihindeki yetkili merci olan ilçe kaymakamından soruşturma izni istenmesi gerekir. En güçlü çeldirici olan A şıkkı emeklilikle 4483 güvencesinin kalktığını varsaydığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.2 ve m.3/a",
+        "Emekli Okul Müdürü",
+        "Kaymakam İzni"
+      ]
+    }
+  ]
+}

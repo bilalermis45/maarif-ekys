@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4483",
+  "modul_adi": "4483 Sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+  "test_no": 14,
+  "test_adi": "4483 Kapsam, Ön İnceleme, Cumhuriyet Savcısı ve Danıştay/BİM Süreci ÖSYM Final Tekrarı",
+  "sorular": [
+    {
+      "id": "mev-4483-t14-s01",
+      "kazanim": "4483 sayılı Kanun'un 2. maddesindeki kapsam dışı suçları ve istisnaları bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'un 2. maddesine göre aşağıdakilerden hangisi bu Kanun'un kapsamına **girmez**?",
+      "siklar": {
+        "A": "Memurların görevleri sebebiyle işledikleri suçlar",
+        "B": "Diğer kamu görevlilerinin görevleri sebebiyle işledikleri suçlar",
+        "C": "Ağır ceza mahkemesinin görevine giren suçüstü hâlleri",
+        "D": "Devletin idari işleyişine ilişkin görev suçu iddiaları",
+        "E": "Kamu hizmetinin yürütülmesiyle bağlantılı görev suçları"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'un 2. maddesinin birinci fıkrası Kanun'un memurlar ve diğer kamu görevlilerinin görevleri sebebiyle işledikleri suçları kapsadığını belirtir. Ancak üçüncü fıkrası 'Ağır ceza mahkemesinin görevine giren suçüstü hâlleri genel hükümlere tâbidir.' hükmüyle bu hâlleri kapsam dışı bırakmıştır. En güçlü çeldirici olan E şıkkı, görevle bağlantılı suçları ifade ettiğinden doğrudan 4483 kapsamındadır.",
+      "ilgili_kavramlar": [
+        "4483 m.2",
+        "Kapsam Dışı Haller",
+        "Ağır Ceza Suçüstü"
+      ]
+    },
+    {
+      "id": "mev-4483-t14-s02",
+      "kazanim": "4483 m.4 uyarınca Cumhuriyet başsavcısının yetkili merciden izin isteme aşamasındaki tek istisnayı bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 4. maddesine göre Cumhuriyet başsavcıları, bu Kanun kapsamına giren bir suçu öğrendiklerinde izin vermeye yetkili merciden soruşturma izni isterler; ancak hangi nitelikteki delilleri derhâl toplamakla yetkilidirler?",
+      "siklar": {
+        "A": "Yalnızca memurun yazılı savunmasına ait belgeleri",
+        "B": "İdari amirin gizli sicil ve performans raporlarını",
+        "C": "Yalnızca okul müdürünün onayladığı tutanakları",
+        "D": "Zaman aşımına uğramış eski adli ve idari soruşturma dosyalarını",
+        "E": "İvedilikle toplanacak, kaybolma riski olan delilleri"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'un 4. maddesinin ikinci fıkrasına göre Cumhuriyet başsavcıları, ihbar veya şikâyet edilen memuru veya diğer kamu görevlisini dinlemeksizin ve hiçbir işlem yapmaksızın yetkili merciden izin isterler; yalnızca ivedilikle toplanması gereken ve kaybolma ihtimali bulunan delilleri toplayabilirler. En güçlü çeldirici olan A şıkkı yanlıştır çünkü Kanun başsavcının bu aşamada memurun ifadesini almasını açıkça yasaklamıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.4/2",
+        "Delil Toplama İstisnası",
+        "İfade Alma Yasağı"
+      ]
+    },
+    {
+      "id": "mev-4483-t14-s03",
+      "kazanim": "4483 m.4/3 uyarınca ihbar ve şikâyetlerin işleme konulmaması şartını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 4. maddesine göre memurlar ve diğer kamu görevlileri hakkındaki ihbar ve şikâyetlerin işleme konulmaması için aranan temel ölçü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Soyut ve genel nitelikte olmaması; kişi ve olay belirtilmesi",
+        "B": "Soyut ve genel nitelikte olması veya kişi/olay belirtmemesi",
+        "C": "Yalnızca kamu görevlisi olmayanlar tarafından verilmiş olması",
+        "D": "En az üç tanığın noter onaylı imzasını taşımaması",
+        "E": "İlgili sendikanın yazılı onayına sunulmamış olması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'un 4. maddesinin üçüncü fıkrasına göre ihbar ve şikâyetlerin soyut ve genel nitelikte olmaması, ihbar veya şikâyetlerde kişi veya olay belirtilmesi, iddiaların ciddi bulgu ve belgelere dayanması ve dilekçede ad-soyad, imza ile iş veya ikametgâh adresinin doğru olması zorunludur. Bu şartları taşımayan ihbar ve şikâyetler işleme konulmaz. En güçlü çeldirici olan A şıkkı olumlu şartları saydığı için soru köküne terstir.",
+      "ilgili_kavramlar": [
+        "4483 m.4/3",
+        "İşleme Koymama",
+        "Soyut ve Genel İhbar"
+      ]
+    },
+    {
+      "id": "mev-4483-t14-s04",
+      "kazanim": "4483 m.1, m.2 ve m.3'teki temel kapsam ve yetki ilkelerini öncüllerle çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un amacı, kapsamı ve izin mercileriyle ilgili olarak aşağıdakilerden hangileri doğrudur?\n\nI. Disiplin hükümleri 4483 sayılı Kanun'un kapsamı dışındadır ve saklıdır.\nII. Görevleri sebebiyle işledikleri suçlar dışındaki şahsi suçlar 4483 kapsamı dışındadır.\nIII. Kaymakamların yokluğunda soruşturma izni verme yetkisini vekilleri kullanır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'un 2. maddesinin ikinci fıkrası disiplin hükümlerinin saklı olduğunu (I), birinci fıkrası ise yalnızca görevleri sebebiyle işlenen suçların kapsama girdiğini (II) düzenler. 3. maddenin son fıkrası gereğince de izin vermeye yetkili mercilerin yokluğunda bu yetkiyi vekilleri kullanır (III). Üç öncülün tümü Kanun'a uygundur; en güçlü çeldirici olan E şıkkı disiplin hükümlerinin saklı olduğunu atladığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "4483 m.2 ve m.3",
+        "Disiplin Hükümleri",
+        "Vekil Yetkisi"
+      ]
+    },
+    {
+      "id": "mev-4483-t14-s05",
+      "kazanim": "4483 m.6 uyarınca ön inceleme yapanın yetkileri ve sınırlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 6. maddesine göre ön inceleme ile görevlendirilen kişi veya kişilerle ilgili;\n\nI. Bakanlık müfettişleri ile kendilerini görevlendiren merciin bütün yetkilerine haizdirler.\nII. Hakkında inceleme yapılan memur veya diğer kamu görevlisinin ifadesini de alabilirler.\nIII. Ön inceleme sonucunda doğrudan kamu davası açılması için mahkemeye iddianame sunabilirler.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 6. maddesine göre ön inceleme ile görevlendirilenler, bakanlık müfettişleri ile kendilerini görevlendiren merciin bütün yetkilerini haizdirler (I), bu Kanun'da hüküm bulunmayan hususlarda Ceza Muhakemesi Kanunu'na göre işlem yapabilirler ve hakkında inceleme yapılan memurun ifadesini de alabilirler (II). Ancak iddianame düzenleyip kamu davası açmak yalnızca Cumhuriyet savcısına aittir (III yanlış). En güçlü çeldirici olan E şıkkı idari ön incelemeyle adli soruşturmayı karıştırmaktadır.",
+      "ilgili_kavramlar": [
+        "4483 m.6",
+        "Ön İnceleme Yetkileri",
+        "İfade Alma"
+      ]
+    },
+    {
+      "id": "mev-4483-t14-s06",
+      "kazanim": "4483 m.4, m.7, m.9 ve m.12'nin bütününü karşılaştırarak yanlış önermeyi ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun hükümleri dikkate alındığında aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Ön inceleme raporu üzerine yetkili merci soruşturma izni verir veya vermez.",
+        "B": "Soruşturma izni verilmesi veya verilmemesi kararları ilgili başsavcılığa bildirilir.",
+        "C": "Bölge İdare Mahkemesinin itiraz üzerine verdiği kararlar kesindir.",
+        "D": "Yetkili merciin karar süresi ön inceleme hariç olmak üzere 30 gündür.",
+        "E": "Valiler hakkında hazırlık soruşturmasını Yargıtay Cumhuriyet Başsavcısı yürütür."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'un 7. maddesine göre yetkili merci soruşturma izni konusundaki kararını suçun öğrenilmesinden itibaren 'ön inceleme dahil' en geç 30 gün içinde verir; zorunlu hâllerde 15 günü geçmemek üzere bir defa uzatılabilir. Dolayısıyla 'ön inceleme hariç' ifadesini kullanan D şıkkı kesinlikle söylenemez. En güçlü çeldirici olan B şıkkı 9. maddedeki bildirim yükümlülüğünü doğru olarak ifade etmektedir.",
+      "ilgili_kavramlar": [
+        "4483 m.7",
+        "Ön İnceleme Dahil 30 Gün",
+        "Final Tekrar"
+      ]
+    },
+    {
+      "id": "mev-4483-t14-s07",
+      "kazanim": "4483 m.12-13-14-15 final hükümlerini öncüllerle doğrulama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un son hükümleri (m.12–15) dikkate alındığında aşağıdakilerden hangileri doğrudur?\n\nI. Vekiller, bu Kanun'un uygulanmasında asillerin tâbi olduğu usule tâbidir.\nII. Kaymakamların yargılamasında görevli mahkeme il ağır ceza mahkemesidir.\nIII. Uydurma suç isnadı sabit olursa savcılık re'sen soruşturmaya geçer.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'un 14. maddesine göre vekiller asillerin tâbi olduğu usule tâbidir (I doğru). 13. maddesine göre kaymakamlar hakkında açılacak davaya il ağır ceza mahkemesi bakar (II doğru). 15. maddesine göre de kin, garaz veya mücerret hakaret amacıyla uydurma suç isnadında bulunulduğu hazırlık soruşturması sonucunda anlaşılır veya yargılamada sabit olursa Cumhuriyet başsavcılığı re'sen soruşturmaya geçer (III doğru). En güçlü çeldirici olan B şıkkı 15. maddeyi dışarıda bırakmıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.12-15",
+        "Vekillerin Durumu",
+        "Re'sen Soruşturma"
+      ]
+    },
+    {
+      "id": "mev-4483-t14-s08",
+      "kazanim": "Cumhuriyet savcısının izin öncesindeki hareket sınırını okul senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçedeki meslek lisesinde görevli atölye şefi öğretmenin görev suçu işlediği yönünde ilçe Cumhuriyet başsavcılığına somut belgeli bir ihbar yapılmıştır. Cumhuriyet savcısı, kaymakamlıktan soruşturma izni istemeden önce öğretmeni adliyeye çağırıp şüpheli sıfatıyla ifadesini almak ve aynı zamanda olay yerindeki kaybolma ihtimali bulunan kamera kayıtlarını muhafaza altına almak istemektedir. 4483 sayılı Kanun m.4'e göre savcının hangi işlemi hukuka uygundur?",
+      "siklar": {
+        "A": "İkisini de yapabilir; savcı izin beklemeden tüm adli işlemleri yürütür.",
+        "B": "Kamera kaydını alabilir; izin almadan ifade alamaz.",
+        "C": "İkisini de yapamaz; izin gelene kadar kamera kaydına bile dokunamaz.",
+        "D": "Öğretmenin ifadesini alabilir; ancak kamera kaydını kaymakamlık ister.",
+        "E": "Doğrudan okul müdürünü şüpheli yaparak öğretmeni tanık olarak dinler."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'un 4. maddesinin ikinci fıkrası uyarınca Cumhuriyet başsavcıları ihbarı aldıklarında yalnızca ivedilikle toplanması gereken ve kaybolma ihtimali bulunan delilleri (ör. silinme riski olan kamera kayıtlarını) toplayabilirler; bunun dışında hakkında ihbar yapılan memuru dinlemeksizin ve başka işlem yapmaksızın yetkili merciden izin isterler. En güçlü çeldirici olan A şıkkı izin alınmadan şüpheli ifadesi alınabileceğini varsaydığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.4/2",
+        "Kaybolma İhtimali Olan Delil",
+        "Savcı Yetki Sınırı"
+      ]
+    },
+    {
+      "id": "mev-4483-t14-s09",
+      "kazanim": "Ön inceleme, 30+15 gün, 10 gün itiraz ve BİM kesin kararını tek senaryoda sentezleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçedeki Anadolu lisesi müdürü hakkında görev suçu iddiası 1 Mayıs'ta kaymakamlıkça öğrenilmiştir. Kaymakam bir maarif müfettişini görevlendirmiş, zorunlu hâl nedeniyle süreyi 15 gün uzatmış ve 42. günde 'soruşturma izni verilmemesine' karar vermiştir. Karar şikâyetçiye tebliğ edilmiş, şikâyetçi 9. günde Bölge İdare Mahkemesine itiraz etmiştir. Bölge İdare Mahkemesi 2 ay sonra itirazı kabul ederek soruşturma izni verilmesine kesin karar vermiştir. 4483 sayılı Kanun'a göre bu süreç hakkında hangisi doğrudur?",
+      "siklar": {
+        "A": "Kaymakamın 42. günde verdiği karar 30 günü aştığı için kendiliğinden geçersizdir.",
+        "B": "Şikâyetçinin soruşturma izni verilmemesi kararına itiraz etme hakkı bulunmamaktadır.",
+        "C": "Bölge İdare Mahkemesi yerine itiraza Danıştay İkinci Dairesi bakmalıydı.",
+        "D": "Süreç tüm aşamalarda hukuka uygundur; dosya derhâl başsavcılığa gönderilir.",
+        "E": "Okul müdürü bu karara karşı 10 gün içinde Danıştay'a temyiz başvurusu yapabilir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'a göre tüm adımlar usule uygundur: Kaymakam 30+15=45 günlük azami süre içinde (42. günde) karar vermiştir (m.7). Şikâyetçi soruşturma izni verilmemesine karşı 10 günlük süre içinde (9. günde) yetkili itiraz mercii olan Bölge İdare Mahkemesine itiraz etmiştir (m.9). BİM en geç 3 ay içinde (2 ayda) kesin olarak karar vermiş ve itirazı kabul etmiştir. 11. madde uyarınca dosya derhâl başsavcılığa gönderilir; temyiz yolu kapalıdır (E yanlış).",
+      "ilgili_kavramlar": [
+        "4483 m.7-9-11",
+        "Uçtan Uca Süreç",
+        "Kesin Karar Sonrası"
+      ]
+    },
+    {
+      "id": "mev-4483-t14-s10",
+      "kazanim": "İdari izin süreci ile disiplin soruşturması bağımsızlığını okul vakasında uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir merkez ilçe ortaokulunda görevli okul müdürü hakkında kamu görevini kötüye kullandığı iddiasıyla yapılan başvuru üzerine vali tarafından 4483 sayılı Kanun kapsamında 'soruşturma izni verilmemesine' karar verilmiş ve bu karar itiraz edilmeden kesinleşmiştir. Okul müdürünün aynı fiil nedeniyle 657 sayılı Kanun kapsamında disiplin soruşturmasına tabi tutulup tutulamayacağı sorulmuştur. 4483 sayılı Kanun m.2/2'ye göre doğru cevap hangisidir?",
+      "siklar": {
+        "A": "Disiplin hükümleri saklıdır; aynı fiilden disiplin soruşturması yürütülebilir.",
+        "B": "4483'te izin verilmemesi disiplin cezası verilmesini hukuken kesin olarak engeller.",
+        "C": "Disiplin soruşturması için önce Danıştay İkinci Dairesinden ayrıca izin alınır.",
+        "D": "Sadece uyarma veya kınama verilebilir; diğer disiplin cezaları uygulanamaz.",
+        "E": "İdari izin verilmediği için dosya 30 gün içinde TBMM Dilekçe Komisyonuna gider."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 2. maddesinin ikinci fıkrası 'Disiplin hükümleri saklıdır.' hükmünü amirdir. Ceza yargılamasına yönelik 4483 soruşturma izni verilmemesi kararı, aynı eylemin idari ve disiplin hukuku açısından incelenmesine veya 657 sayılı Devlet Memurları Kanunu uyarınca disiplin cezası verilmesine engel teşkil etmez. En güçlü çeldirici olan B şıkkı ceza yargılaması ile disiplin soruşturmasını birbirine bağımlı saydığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.2/2",
+        "Disiplin Hükümlerinin Saklılığı",
+        "657 ve 4483 Bağımsızlığı"
+      ]
+    }
+  ]
+}

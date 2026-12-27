@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-cbk1",
+  "modul_adi": "1 Sayılı Cumhurbaşkanlığı Kararnamesi (MEB)",
+  "test_no": 11,
+  "test_adi": "1 Sayılı CBK (MEB) — Teftiş Kurulu Başkanlığı, Eğitim Müfettişleri ve Denetim Yetkileri (m.320)",
+  "sorular": [
+    {
+      "id": "mev-cbk1-t11-s01",
+      "kazanim": "Teftiş Kurulu Başkanlığının görevlerini kimin emri veya onayıyla yürüttüğünü bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'nin 320. maddesine göre Teftiş Kurulu Başkanlığı, görev ve yetkilerini aşağıdakilerden hangisinin emri veya onayı üzerine yerine getirir?",
+      "siklar": {
+        "A": "Doğrudan Valinin",
+        "B": "Millî Eğitim Bakanının",
+        "C": "İl Millî Eğitim Müdürünün",
+        "D": "Devlet Denetleme Kurulu Başkanının",
+        "E": "Talim ve Terbiye Kurulu Başkanının"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1 Sayılı CBK'nin 320. maddesinin birinci fıkrası 'Teftiş Kurulu Başkanlığı, Bakanın emri veya onayı üzerine aşağıdaki görevleri yapar' ifadesiyle başlar. Bu hüküm, Bakanlık merkez denetim biriminin doğrudan Bakana bağlı olarak çalıştığını gösterir. En güçlü çeldirici olan A şıkkındaki Vali yalnızca il sınırları içindeki idari koordinasyondan sorumlu olup merkez Teftiş Kurulu Başkanlığına doğrudan emir veya onay verme yetkisine sahip değildir.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK m.320",
+        "Teftiş Kurulu Başkanlığı",
+        "Bakan Emri veya Onayı"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t11-s02",
+      "kazanim": "Teftiş Kurulu Başkanlığının görev merkezi ile müfettiş istihdam dayanağını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'nin 320. maddesine göre Teftiş Kurulu Başkanlığında müfettiş ve müfettiş yardımcısı istihdamı aşağıdaki mevzuat hükümlerinden hangisi uyarınca yapılır?",
+      "siklar": {
+        "A": "4857 sayılı İş Kanunu'nun 25. maddesi uyarınca",
+        "B": "5018 sayılı Kamu Malî Yönetimi Kanunu'nun 60. maddesi uyarınca",
+        "C": "375 sayılı KHK'nin ek 24. maddesi uyarınca",
+        "D": "2547 sayılı Yükseköğretim Kanunu'nun 38. maddesi uyarınca",
+        "E": "657 sayılı Kanun'un ek 41. maddesi uyarınca"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1 Sayılı CBK'nin 320. maddesinin ikinci fıkrasına göre Teftiş Kurulu Başkanlığında 375 sayılı Kanun Hükmünde Kararname'nin ek 24. maddesi uyarınca müfettiş ve müfettiş yardımcısı istihdam edilebilir. Aynı dayanak il millî eğitim müdürlüklerindeki eğitim müfettişi ve yardımcıları için de m.327/3'te yer alır. En güçlü çeldirici olan E şıkkındaki 657 sayılı Kanun ek 41. madde ise müfettişler için değil, merkez teşkilattaki Millî Eğitim Uzmanları ve Uzman Yardımcıları için geçerlidir.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK m.320",
+        "375 Sayılı KHK Ek 24",
+        "Müfettiş İstihdamı"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t11-s03",
+      "kazanim": "İl millî eğitim müdürlüklerinde görev yapan denetim personelinin unvanlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'nin 327. maddesi ve geçiş hükümlerine göre, il millî eğitim müdürlüklerinde 375 sayılı KHK ek 24. maddesi uyarınca istihdam edilebilen denetim görevlilerinin güncel unvanları aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Okul denetmeni ve stajyer maarif müfettişi unvanları",
+        "B": "İl maarif başmüfettişi ve il teftiş uzmanı",
+        "C": "Bakanlık başmüfettişi ve Bakanlık müfettişi",
+        "D": "Eğitim müfettişi ve eğitim müfettiş yardımcısı",
+        "E": "Millî eğitim uzmanı ve eğitim kontrolörü"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1 Sayılı CBK'nin 327. maddesinin üçüncü fıkrasına göre il millî eğitim müdürlüklerinde 375 sayılı KHK'nin ek 24. maddesi uyarınca 'eğitim müfettişi' ve 'eğitim müfettiş yardımcısı' istihdam edilebilir. Geçiş hükümleriyle eski 'Maarif Müfettişi' ve 'Maarif Müfettiş Yardımcısı' unvanları bu unvanlara dönüştürülmüştür. En güçlü çeldirici olan C şıkkındaki başmüfettiş ve müfettiş unvanları ise taşrada değil, merkezdeki Teftiş Kurulu Başkanlığı ve çalışma merkezlerinde kullanılır.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK m.327",
+        "Eğitim Müfettişi",
+        "Eğitim Müfettiş Yardımcısı"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t11-s04",
+      "kazanim": "Teftiş Kurulu Başkanlığının rehberlik ve denetim yaklaşımını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'nin 320. maddesine göre Teftiş Kurulu Başkanlığının denetim, inceleme ve soruşturma anlayışı ve görev kapsamı hakkında aşağıdakilerden hangileri doğrudur?\n\nI. Bakanlık personeline, Bakanlık okul ve kurumlarına, özel öğretim kurumlarına ve gerçek ve tüzel kişilere rehberlik eder.\nII. Usulsüzlükleri önleyici, eğitici ve rehberlik yaklaşımını ön plana çıkaran bir anlayışla denetim, inceleme ve soruşturma yapar.\nIII. Süreç ve sonuçları mevzuata, önceden belirlenmiş amaç ve hedeflere, performans ölçütlerine ve kalite standartlarına göre analiz eder.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1 Sayılı CBK'nin 320. maddesi uyarınca Teftiş Kurulu Başkanlığı; Bakanlık personeli, okulları, özel öğretim kurumları ile gerçek ve tüzel kişilere rehberlik eder (I); usulsüzlükleri önleyici, eğitici ve rehberlik yaklaşımını ön plana çıkaran bir anlayışla denetim, inceleme ve soruşturma yapar (II); süreç ve sonuçları mevzuata, amaç-hedeflere, performans ölçütlerine ve kalite standartlarına göre analiz edip kanıtlara dayalı raporlar hazırlar (III). Üç öncül de doğrudan madde metninde yer alır.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK m.320",
+        "Önleyici ve Eğitici Denetim",
+        "Kanıta Dayalı Değerlendirme"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t11-s05",
+      "kazanim": "Teftiş Kurulu Başkanlığının teşkilat yapısını ve çalışma merkezlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'nin 320. maddesine göre Teftiş Kurulu Başkanlığının oluşumu ve çalışma merkezlerine ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Teftiş Kurulu Başkanlığı; Başkan ile Başkanlık birimlerinde ve çalışma merkezlerinde görevli başmüfettiş, müfettiş ve müfettiş yardımcılarından oluşur.\nII. Başkanlığın görev merkezi Ankara olup bu merkez, Başkanlık birimlerinde görevlendirilen müfettişlerin aynı zamanda çalışma merkezidir.\nIII. Gerekli görülen illerde çalışma merkezleri yalnızca Valinin tek taraflı onayıyla ve Cumhurbaşkanı kararı aranmaksızın kurulur.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1 Sayılı CBK'nin 320. maddesinin üçüncü fıkrasına göre Başkanlık; Başkan ile başmüfettiş, müfettiş ve müfettiş yardımcılarından oluşur (I). Görev merkezi Ankara'dır ve bu merkez, Başkanlık birimlerinde görevlendirilen müfettişlerin aynı zamanda çalışma merkezidir (II). Gerekli görülen illerde çalışma merkezleri Valinin değil, 'Bakan onayı' ile kurulabileceğinden III numaralı öncül yanlıştır.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK m.320",
+        "Çalışma Merkezleri",
+        "Ankara Görev Merkezi"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t11-s06",
+      "kazanim": "Teftiş Kurulu Başkanlığının eğitim müfettişleriyle koordinasyon görevini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'nin 320. maddesine göre Teftiş Kurulu Başkanlığının görevleri arasında aşağıdakilerden hangileri **yer almaz**?\n\nI. Eğitim müfettişlerinin çalışmalarının koordinasyonu ile rehberlik ve denetim hizmetlerinin yürütülmesinde bütünlüğü sağlamak\nII. Her derece ve türdeki örgün ve yaygın eğitim kurumları ile il ve ilçe millî eğitim müdürlüklerinin rehberlik, işbaşında yetiştirme, denetim ve soruşturma hizmetlerini yürütmek\nIII. Bakanlığın diğer kurum ve kuruluşlarla yapacağı ulusal ve uluslararası protokollere ilişkin koordinasyon çalışmalarını yürütmek",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "Yalnız III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1 Sayılı CBK'nin 320. maddesinin (d) ve (e) bentlerine göre her derece ve türdeki örgün ve yaygın eğitim kurumları ile il/ilçe millî eğitim müdürlüklerinin rehberlik, işbaşında yetiştirme, denetim, değerlendirme, inceleme ve soruşturma hizmetlerini yürütmek (II) ile eğitim müfettişlerinin çalışmalarının koordinasyonunu ve bütünlüğünü sağlamak (I) Teftiş Kurulu Başkanlığının görevidir. III numaralı öncüldeki protokol koordinasyonu ise Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğüne ait olduğu için yer almaz.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK m.320",
+        "Eğitim Müfettişi Koordinasyonu",
+        "AB ve Dış İlişkiler GM"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t11-s07",
+      "kazanim": "Teftiş Kurulu Başkanlığının görev ve çalışma esaslarını belirleme yetkisini ve normunu ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'nin 320. maddesinin son fıkrasına göre Teftiş Kurulu Başkanlığının ve çalışma merkezlerinin görev, yetki ve sorumlulukları ile çalışma usul ve esasları hangi düzenleyici işlemle belirlenir?",
+      "siklar": {
+        "A": "İl İdare Kurulu kararıyla belirlenir.",
+        "B": "Yönetmelikle düzenlenir.",
+        "C": "Yalnızca Teftiş Kurulu Başkanı genelgesiyle düzenlenir.",
+        "D": "Türkiye Büyük Millet Meclisi içtüzüğüyle belirlenir.",
+        "E": "Okul müdürleri kurulu ortak kararıyla belirlenir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1 Sayılı CBK'nin 320. maddesinin dördüncü fıkrası açıkça 'Teftiş Kurulu Başkanlığının ve çalışma merkezlerinin görev, yetki ve sorumlulukları, çalışma usul ve esasları ve diğer hususlar yönetmelikle düzenlenir.' hükmüne yer verir. En güçlü çeldirici olan C şıkkındaki Başkan genelgesi, kanun/CBK düzeyinde yönetmelikle düzenlenmesi emredilen çalışma usul ve esaslarını tek başına belirlemek için hukuken yetersizdir.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK m.320",
+        "Teftiş Kurulu Yönetmeliği",
+        "Çalışma Usul ve Esasları"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t11-s08",
+      "kazanim": "Özel öğretim kurumlarının Teftiş Kurulu denetim kapsamına girip girmediğini senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Özel bir eğitim kurumunun kurucusu, Bakanlık müfettişlerinin kurumda rehberlik ve denetim yapma girişimine 'Biz özel hukuk tüzel kişisiyiz, Teftiş Kurulu yalnızca resmî devlet okullarını denetleyebilir.' gerekçesiyle itiraz etmiştir. 1 Sayılı Cumhurbaşkanlığı Kararnamesi'nin 320. maddesine göre bu itirazın hukuki değerlendirmesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İtiraz haklıdır; özel öğretim kurumlarını yalnızca Özel Öğretim Kurumları Genel Müdürlüğü doğrudan denetleyebilir.",
+        "B": "İtiraz haklıdır; Teftiş Kurulu yalnızca resmî okullardaki kadrolu memurlara ve yöneticilere rehberlik edebilir.",
+        "C": "İtiraz yersizdir; Kurul özel öğretim kurumları ile gerçek ve tüzel kişilere rehberlik ve denetim yapabilir.",
+        "D": "İtiraz kısmen haklıdır; özel kurumlara yalnızca soruşturma açılabilir, hiçbir rehberlik hizmeti verilemez.",
+        "E": "İtiraz yersizdir; özel kurumlar Bakanlık onayı olmaksızın doğrudan Sayıştay denetimine tabi kılınmıştır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1 Sayılı CBK'nin 320. maddesinin birinci fıkrasının (a) bendi Teftiş Kurulu Başkanlığının görevlerini sayarken açıkça 'Bakanlığın görev alanına giren konularda Bakanlık personeline, Bakanlık okul ve kurumlarına, özel öğretim kurumlarına ve gerçek ve tüzel kişilere rehberlik etmek' hükmünü ve (ç) bendinde 'Bakanlığın denetimi altındaki her türlü kuruluşun' denetim, inceleme ve soruşturmasını yapma yetkisini düzenler. Bu nedenle kurucunun itirazı hukuken yersizdir.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK m.320",
+        "Özel Öğretim Kurumu Denetimi",
+        "Rehberlik ve Teftiş"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t11-s09",
+      "kazanim": "Denetim sürecinde performans ölçütü, kalite standardı ve raporlama zorunluluğunu senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğünde gerçekleştirilen kapsamlı denetim sonrasında görevli müfettişler, müdürlüğün süreç ve sonuçlarını kişisel kanaatlerine göre değil, önceden belirlenmiş hedefler ve kalite standartlarına göre ölçerek raporlamak istemektedir. 1 Sayılı Cumhurbaşkanlığı Kararnamesi'nin 320. maddesine göre aşağıdakilerden hangisi bu denetim sürecine uygun bir uygulamadır?",
+      "siklar": {
+        "A": "Bulguların kanıtlara dayalı olarak değerlendirilmesi ve rapor hâline getirilerek ilgili birim ve kişilere iletilmesi",
+        "B": "Sadece sözlü uyarı yapılarak hiçbir yazılı rapor veya analiz kaydı oluşturulmadan denetimin sonlandırılması",
+        "C": "Mevzuat ve performans ölçütleri dikkate alınmadan yalnızca veli şikâyet sayısına göre sıralama yapılması",
+        "D": "Denetim sonuçlarının ilgili birimlere gizli tutularak hiçbir iyileştirme önerisi geliştirilmeden rafa kaldırılması",
+        "E": "Yalnızca mali harcama kalemlerinin incelenip eğitim-öğretim süreç ve kalite standartlarının tamamen dışarıda bırakılması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1 Sayılı CBK'nin 320. maddesinin birinci fıkrasının (c) bendi uyarınca Teftiş Kurulu; süreç ve sonuçları mevzuata, önceden belirlenmiş amaç ve hedeflere, performans ölçütlerine ve kalite standartlarına göre analiz eder, karşılaştırır ve ölçer, kanıtlara dayalı olarak değerlendirir ve elde edilen sonuçları rapor hâline getirerek ilgili birimlere ve kişilere iletir. B şıkkındaki sözlü uyarı ve D şıkkındaki sonuçların gizli tutulması bu maddeye doğrudan aykırıdır.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK m.320",
+        "Kanıta Dayalı Raporlama",
+        "Performans ve Kalite Standartları"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t11-s10",
+      "kazanim": "Farklı coğrafi bölgelerde Teftiş Kurulu çalışma merkezi kurulması ve koordinasyonunu senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bakanlık, yoğun denetim ve rehberlik ihtiyacı nedeniyle doğu illerinden birinde Teftiş Kurulu Başkanlığına bağlı yeni bir çalışma merkezi açmayı planlamaktadır. Aynı ilde il millî eğitim müdürlüğü bünyesinde görev yapan eğitim müfettişleri de bulunmaktadır. 1 Sayılı Cumhurbaşkanlığı Kararnamesi'nin 320. maddesine göre aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Çalışma merkezi ancak Anayasa değişikliği ile açılabilir; mevcut ilde eğitim müfettişi çalışması sona erdirilir.",
+        "B": "Yeni çalışma merkezi yalnızca il özel idaresi bütçesiyle açılır; Ankara görev merkezi otomatik olarak kapatılır.",
+        "C": "Çalışma merkezinde yalnızca eğitim müfettiş yardımcıları görev alabilir; başmüfettiş görevlendirilmesi yasaktır.",
+        "D": "Yeni merkez Vali kararıyla kurulur; ildeki rehberlik ve denetim hizmetlerinin bütünlüğünü ilçe müdürü sağlar.",
+        "E": "Merkez Bakan onayıyla kurulabilir; eğitim müfettişlerinin koordinasyonu ve bütünlüğünü Teftiş Kurulu sağlar."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1 Sayılı CBK'nin 320. maddesinin üçüncü fıkrasına göre Bakanlık tarafından veya Bakanlığın denetiminde sunulan hizmetlerin rehberlik ve teftişini sağlamak amacıyla gerekli görülen illerde 'Bakan onayı ile' çalışma merkezleri kurulabilir. Aynı maddenin birinci fıkrasının (e) bendine göre de eğitim müfettişlerinin çalışmalarının koordinasyonu ile rehberlik ve denetim hizmetlerinin yürütülmesinde bütünlüğü sağlamak Teftiş Kurulu Başkanlığının görevidir.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK m.320",
+        "Bakan Onayı",
+        "Denetimde Bütünlük"
+      ]
+    }
+  ]
+}

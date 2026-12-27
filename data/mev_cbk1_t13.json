@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-cbk1",
+  "modul_adi": "1 Sayılı Cumhurbaşkanlığı Kararnamesi (MEB)",
+  "test_no": 13,
+  "test_adi": "1 Sayılı CBK (MEB) — Öğretim Programları, Ders Kitapları, Sınavlar ve Uluslararası İş Birliği",
+  "sorular": [
+    {
+      "id": "mev-cbk1-t13-s01",
+      "kazanim": "1 Sayılı CBK'ye göre merkezî sınav sorularının güvenliği ve saklanması görevini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre merkezî sistemle yürütülen sınavlarda sorulacak soruları hazırlamak, denetlemek ve güvenli şekilde saklanmasını sağlamak hangi birimin görevidir?",
+      "siklar": {
+        "A": "Ölçme, Değerlendirme ve Sınav Hizmetleri Biriminin",
+        "B": "Talim ve Terbiye Kurulu Başkanlığı ve Komisyonlarının",
+        "C": "Bilgi İşlem Genel Müdürlüğü ile İstatistik Biriminin",
+        "D": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğünün",
+        "E": "Basın ve Halkla İlişkiler Müşavirliği Biriminin"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1 Sayılı CBK uyarınca Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü; merkezî sistemle yürütülen resmî ve özel yerleştirme, bitirme ve karşılaştırma sınavlarını planlar, uygular, değerlendirir ve sınav sorularını hazırlamak/hazırlatmak, denetlemek ve güvenli bir şekilde saklanması için gerekli tedbirleri almakla görevlidir. En güçlü çeldirici olan B şıkkındaki Talim ve Terbiye Kurulu ise sınav sorusu değil, öğretim programları ve ders kitaplarını inceler.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "ÖDSGM",
+        "Sınav Güvenliği"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t13-s02",
+      "kazanim": "Öğretmenlerin alanlarına göre aylık karşılığı okutacağı dersleri düzenleyen normu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre öğretmenlerin alanlarına göre aylık karşılığı okutacağı dersler aşağıdakilerden hangisiyle belirlenir?",
+      "siklar": {
+        "A": "Doğrudan il millî eğitim müdürlüğünün genelgesiyle",
+        "B": "Yalnızca zümre öğretmenler kurulu tutanağıyla",
+        "C": "Bakanlık tarafından yürürlüğe konulan yönetmelikle",
+        "D": "Türkiye Büyük Millet Meclisi tarafından çıkarılan kanunla",
+        "E": "Okul aile birliğinin yıllık çalışma planıyla"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1 Sayılı CBK'nin 'Öğretmenlerin aylık karşılığı okutacağı dersler' maddesinde açıkça 'Öğretmenlerin, alanlarına göre aylık karşılığı okutacağı dersler Bakanlık tarafından yürürlüğe konulan yönetmelikle belirlenir.' hükmü yer alır. En güçlü çeldirici olan D şıkkı kanun düzeyini işaret ederek yanıltmaya çalışmaktadır; ancak CBK bu yetkiyi doğrudan Bakanlığın çıkaracağı yönetmeliğe bırakmıştır.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "Aylık Karşılığı Ders",
+        "Bakanlık Yönetmeliği"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t13-s03",
+      "kazanim": "Zorunlu eğitim dışındaki yaygın eğitim ve açık öğretim programlarını hazırlayan birimi bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre örgün eğitim sistemine girmemiş veya herhangi bir kademeden ayrılmış vatandaşlara yönelik yaygın eğitim programlarını ve ders kitaplarını hazırlayıp Talim ve Terbiye Kuruluna sunmak hangi birimin görevidir?",
+      "siklar": {
+        "A": "Temel Eğitim Genel Müdürlüğünün görevi",
+        "B": "Hayat Boyu Öğrenme Genel Müdürlüğünün görevi",
+        "C": "Özel Eğitim ve Rehberlik Hizmetleri Biriminin",
+        "D": "Ortaöğretim Genel Müdürlüğünün asli görevi",
+        "E": "Mesleki ve Teknik Eğitim Genel Müdürlüğünün"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1 Sayılı CBK'ye göre Hayat Boyu Öğrenme Genel Müdürlüğü; zorunlu eğitim dışında eğitim ve öğretimi hayat boyu devam edecek şekilde yaygınlaştırmak, yaygın eğitim ve açık öğretim hizmetlerini yürütmek ve bu kurumların eğitim-öğretim programları ile ders kitaplarını hazırlayarak Talim ve Terbiye Kuruluna sunmakla görevlidir. En güçlü çeldirici olan B şıkkındaki Mesleki ve Teknik Eğitim GM ise örgün mesleki okullar ile 3308 sayılı Kanun kapsamındaki çırak-kalfa-usta eğitiminden sorumludur.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "Hayat Boyu Öğrenme GM",
+        "Yaygın Eğitim Programları"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t13-s04",
+      "kazanim": "1 Sayılı CBK m.326 kapsamındaki Bakanlık birimlerinin ortak görevlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'nin 'Ortak görevler' başlıklı 326. maddesine göre Bakanlık birimlerinin sorumluluk alanlarıyla ilgili olarak aşağıdakilerden hangileri ortak görevler arasında yer alır?\n\nI. Okul, ilçe, il ve ülke düzeyinde yapılan eğitim, öğretim ve yönetim hizmetleri ile ilgili ölçme ve değerlendirme sonuçlarını değerlendirmek\nII. Öğretim programları, ders kitapları, öğretmen kılavuz kitapları ile diğer ders araç ve gereçlerine yönelik araştırmalar yapmak ve ilgili birimlere sunmak\nIII. Eğitim ve öğretim kurumlarının öğretime açılması ve kapatılmasına ilişkin usul ve esasları belirlemek",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1 Sayılı CBK'nin 326. maddesinde Bakanlık birimlerinin ortak görevleri sayılmıştır. Buna göre ölçme-değerlendirme sonuçlarını değerlendirmek (I), öğretim programları ve ders kitaplarına yönelik araştırmalar yapıp ilgili birimlere sunmak (II) ve eğitim-öğretim kurumlarının öğretime açılması ve kapatılmasına ilişkin usul ve esasları belirlemek (III) tüm birimlerin sorumluluk alanlarıyla ilgili ortak görevleridir. En güçlü çeldirici olan B şıkkı III. öncülü dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK m.326",
+        "Ortak Görevler",
+        "Kurum Açma ve Kapatma"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t13-s05",
+      "kazanim": "ÖDSGM'nin sınav koordinasyonu ve veri desteği görevlerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğünün görevleriyle ilgili aşağıdakilerden hangileri doğrudur?\n\nI. Sınavlara ilişkin değerlendirme ve sonuç belgelerinin düzenlenmesi ile itirazların incelenmesi işlemlerini yürütmek\nII. Sınavlarda görev alacak personeli belirlemek ve bu kişilere gerekli hizmet içi eğitimi vermek\nIII. Yapılan sınavların sonuçlarını değerlendirmek suretiyle ilgili hizmet birimlerine veri desteği sağlamak",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1 Sayılı CBK uyarınca Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü; sonuç belgelerinin düzenlenmesi ve itirazların incelenmesi işlemlerini yürütür (I), başvuru merkezleri ve sınav koordinatörlüklerini koordine ederek sınavda görev alacak personeli belirler ve hizmet içi eğitimlerini verir (II) ve sınav sonuçlarını değerlendirerek ilgili hizmet birimlerine veri desteği sağlar (III). Dolayısıyla üç öncülün tamamı doğrudur.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "ÖDSGM Görevleri",
+        "İtiraz ve Veri Desteği"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t13-s06",
+      "kazanim": "YEĞİTEK'in veri analizi, yayın ve siber güvenlik görevlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre aşağıdakilerden hangileri Yenilik ve Eğitim Teknolojileri Genel Müdürlüğünün görevleri arasında **yer almaz**?\n\nI. Yaygın eğitim ve öğretime yönelik olarak bilgi ve iletişim teknolojilerine dayalı program, film ve benzeri yayınları hazırlamak veya hazırlatmak\nII. Eğitim ve öğretimde durum analizinin yapılması amacıyla veriye dayalı analiz ve raporlama sistemlerini kurmak ve işletmek\nIII. Yurt dışı eğitim kurumlarından alınmış ilköğretim ve ortaöğretim diplomalarının denklik ilke kararlarını Bakanın onayına sunmak",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "Yalnız III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1 Sayılı CBK'ye göre yaygın eğitime yönelik bilişim tabanlı program ve film hazırlama (I) ile eğitimde veriye dayalı analiz ve raporlama sistemlerini kurup işletme (II) Yenilik ve Eğitim Teknolojileri Genel Müdürlüğünün görevidir. Buna karşılık III numaralı öncüldeki yurt dışı diploma denklik ilke kararlarını Bakanın onayına sunma görevi m.319 uyarınca Talim ve Terbiye Kurulu Başkanlığına ait olduğundan YEĞİTEK görevleri arasında yer almaz.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "YEĞİTEK",
+        "Veri Analizi ve Raporlama"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t13-s07",
+      "kazanim": "Yurt dışındaki okulların ve vatandaşların eğitim hizmetlerinde görevli birimi çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Bakanlığın yurt dışındaki okul ve kurumlarına yönelik yürütülen hizmetlerle ilgili olarak aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Bu okulların öğretim programları Yükseköğretim ve Yurt Dışı Eğitim GM tarafından hazırlanır.",
+        "B": "Bu okulların ders kitapları Talim ve Terbiye Kurulunun görüşüne sunulur.",
+        "C": "Bina yapımı, donatım, kefalet ücreti ve kira giderleri Bakanlık bütçesi ödeneğinden karşılanır.",
+        "D": "Yurt dışında bulunan vatandaşların yurda dönüşlerinde eğitim sistemimize uyumları sağlanır.",
+        "E": "Bu okulların ders kitapları hiçbir incelemeye tabi tutulmadan doğrudan belediyelerce onaylanır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1 Sayılı CBK'ye göre Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü, Bakanlığın yurt dışındaki okul ve kurumlarının eğitim ve öğretim programlarını, ders kitaplarını, eğitim araç ve gereçlerini hazırlar veya hazırlatır ve Talim ve Terbiye Kurulunun görüşüne sunar. Bu okulların hizmet binası yapımı, donatımı, kefalet ücreti ve kira giderleri ise Bakanlık bütçesine konulacak ödenekten karşılanır. Belediyelerin onay yetkisi kesinlikle yoktur; dolayısıyla E şıkkı yanlıştır.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "Yurt Dışı Okullar",
+        "TTKB Görüşü"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t13-s08",
+      "kazanim": "Uluslararası proje ve protokol koordinasyonu senaryosunu AB ve Dış İlişkiler GM göreviyle eşleştirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir meslek lisesi müdürü, Avrupa Birliği fonlarıyla desteklenen uluslararası bir öğrenci değişim ve mesleki beceri projesi hazırlamış ve proje kapsamında başka bir bakanlık ile iş birliği protokolü imzalanmasını önermiştir. Bakanlık düzeyinde bu projenin diğer birimlerin projeleriyle uyumlu uygulanması ve protokol koordinasyonu 1 Sayılı CBK'ye göre hangi birim tarafından yürütülür?",
+      "siklar": {
+        "A": "Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü",
+        "B": "Özel Öğretim Kurumları Genel Müdürlüğü",
+        "C": "Bilgi İşlem Genel Müdürlüğü ile Teftiş Kurulu",
+        "D": "İnşaat ve Emlak Genel Müdürlüğü",
+        "E": "Destek Hizmetleri Genel Müdürlüğü ve Özel Kalem"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1 Sayılı CBK'ye göre Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü; Bakanlık düzeyinde proje geliştirmek, diğer birimlerce yürütülen ulusal ve uluslararası projelerin uyumlu şekilde uygulanmasını ve koordinasyonunu sağlamak ve Bakanlığın diğer kurum ve kuruluşlarla yapacağı protokollere ilişkin koordinasyon çalışmalarını yürütmekle görevlidir. En güçlü çeldirici olan B şıkkındaki Özel Öğretim Kurumları GM ise 5580 sayılı Kanun kapsamındaki özel okullardan sorumludur.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "AB ve Dış İlişkiler GM",
+        "Proje ve Protokol Koordinasyonu"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t13-s09",
+      "kazanim": "Okulda yaşanan siber güvenlik ve etik teknoloji kullanımı ihtiyacında yetkili merkez birimini belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulda veliler ve öğrenciler arasında dijital ortamların güvenli kullanımı ve siber zorbalık konusunda farkındalık eksikliği tespit edilmiştir. Okul müdürü, bu alanda ulusal strateji geliştiren ve öğrenci, eğitim çalışanı ile velileri bilinçlendirmeye yönelik çalışmalar yürüten merkez biriminin materyallerinden yararlanmak istemektedir. 1 Sayılı CBK'ye göre müdür hangi genel müdürlüğün çalışmalarını esas almalıdır?",
+      "siklar": {
+        "A": "Hukuk Hizmetleri Genel Müdürlüğü",
+        "B": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü",
+        "C": "Ölçme, Değerlendirme ve Sınav Hizmetleri Birimi",
+        "D": "Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü",
+        "E": "Strateji Geliştirme Başkanlığı ile Destek Birimi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1 Sayılı CBK'nin güncel hükmüne göre Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü (YEĞİTEK), 'eğitim ve öğretimde siber güvenlik, bilgi ve iletişim teknolojilerinin etik ve güvenli kullanımı konularında strateji geliştirmek, öğrenci, eğitim çalışanı ve velileri bilinçlendirmeye yönelik çalışmalar yürütmek' ile doğrudan görevlidir. En güçlü çeldirici olan C şıkkındaki ÖDSGM ise sınav, ölçme ve yerleştirme hizmetlerinden sorumludur.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "YEĞİTEK",
+        "Siber Güvenlik Stratejisi"
+      ]
+    },
+    {
+      "id": "mev-cbk1-t13-s10",
+      "kazanim": "Sınav itirazı ve sınav hizmet bedellerinin döner sermayede tutulmasını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir kamu kurumu, personelinin görevde yükselme sınavını Millî Eğitim Bakanlığına yaptırmak üzere talepte bulunmuştur. Sınav sonrası bir aday sonucuna itiraz etmiştir. 1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre bu sınavın yürütülmesi, hizmet bedelinin tutulacağı hesap ve itirazın incelenmesi hakkında aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Sınavı Bilgi İşlem GM yürütür; bedel genel bütçeye aktarılır ve itirazı sadece Danıştay inceler.",
+        "B": "Sınavı Personel GM yürütür; ücret alınması yasaktır ve itirazları okul müdürlüğü sonuçlandırır.",
+        "C": "Sınavı Talim ve Terbiye Kurulu yürütür; hizmet bedeli il özel idaresine yatırılır.",
+        "D": "Sınavı ÖDSGM yürütür; hizmet bedeli döner sermaye hesabında tutulur ve itirazları ÖDSGM inceler.",
+        "E": "Sınavı Strateji Geliştirme Başkanlığı yürütür; itirazlar yalnızca Sayıştay tarafından karara bağlanır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1 Sayılı CBK uyarınca kamu kurum ve kuruluşları ile özel hukuk tüzel kişilerinin talep ettiği mesleğe giriş, yeterlik ve görevde yükselme sınavlarını Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğü (ÖDSGM) yürütür. Genel Müdürlükçe belirlenen sınav ve yerleştirme hizmet bedelleri tahsil edilerek döner sermaye hesabında tutulur; ayrıca sonuç belgelerinin düzenlenmesi ve itirazların incelenmesi de ÖDSGM tarafından yerine getirilir.",
+      "ilgili_kavramlar": [
+        "1 Sayılı CBK",
+        "ÖDSGM",
+        "Görevde Yükselme Sınavı"
+      ]
+    }
+  ]
+}

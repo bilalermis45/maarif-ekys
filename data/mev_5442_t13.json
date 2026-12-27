@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5442",
+  "modul_adi": "5442 Sayılı İl İdaresi Kanunu",
+  "test_no": 13,
+  "test_adi": "5442 İl ve İlçe İdare Kurulları, İdari Para Cezaları (Kabahatler Kanunu m.32 Atfı / m.66) ve Genel Emirlerin İlanı",
+  "sorular": [
+    {
+      "id": "mev-5442-t13-s01",
+      "kazanim": "İl ve ilçe idare kurullarının alabileceği karar türlerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 60. maddesine göre il ve ilçe idare kurulları aşağıdaki karar türlerinden hangilerini alırlar?",
+      "siklar": {
+        "A": "Yalnızca idari ve mali kararlar",
+        "B": "Yasama, yürütme ve yargı kararları",
+        "C": "İdari, istişari ve kazai kararlar",
+        "D": "Adli, askerî ve disiplin kararları",
+        "E": "Yalnızca istişari ve tavsiye kararları"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 60. maddesine göre il ve ilçe idare kurulları; idari, istişari (danışma) ve kazai (yargısal nitelikli) olmak üzere üç türlü karar alırlar. En güçlü çeldirici olan E şıkkı, idare kurullarının yalnızca danışma organı olduğunu varsaydığı için kanunun açık hükmüyle çelişmektedir.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 60",
+        "İdare Kurulu Karar Türleri"
+      ]
+    },
+    {
+      "id": "mev-5442-t13-s02",
+      "kazanim": "İl ve ilçe idare kurullarının toplantı yeter sayısını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 61. maddesine göre il ve ilçe idare kurullarının kazai, idari ve istişari görüşmeleri yapılabilmesi için mürettep (üye) sayısının en az ne kadarının hazır bulunması gerekir?",
+      "siklar": {
+        "A": "En az üçte birinin hazır olması",
+        "B": "En az dörtte üçünün hazır olması",
+        "C": "Kurul üyelerinin eksiksiz bütününün toplantıda hazır olması",
+        "D": "En az beşte üçünün hazır olması",
+        "E": "Mürettep üyenin yarıdan fazlasının hazır olması"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 61. maddesine göre idare kurullarının kazai, idari ve istişari görüşmeleri mürettep üyenin yarıdan fazlası hazır olmadıkça yapılamaz. Oyların eşitliği hâlinde başkanın bulunduğu taraf çokluk sayılır. En güçlü çeldirici olan C şıkkı, bütün üyelerin eksiksiz katılımını şart koştuğu için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 61",
+        "Toplantı Yeter Sayısı"
+      ]
+    },
+    {
+      "id": "mev-5442-t13-s03",
+      "kazanim": "5442 sayılı Kanun'un 66. maddesinin Kabahatler Kanunu m.32 atfını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 66. maddesi uyarınca, usulen tebliğ veya ilan olunan genel emir ve kararlara uymayanlar mahallî mülki amir tarafından hangi kanun hükmüne göre cezalandırılır?",
+      "siklar": {
+        "A": "5326 sayılı Kabahatler Kanunu m.32",
+        "B": "5237 sayılı Türk Ceza Kanunu m.257",
+        "C": "657 sayılı Devlet Memurları Kanunu m.125",
+        "D": "2577 sayılı İdari Yargılama Usulü Kanunu",
+        "E": "4483 sayılı Memurların Yargılanması Kanunu"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 66. maddesi uyarınca il genel kurulu veya idare kurulları yahut en büyük mülkiye amirleri tarafından kanunların verdiği yetkiye dayanarak alınan ve usulen tebliğ veya ilan olunan karar ve tedbirlere uymayanlar, mahallî mülki amir tarafından 5326 sayılı Kabahatler Kanunu'nun 32. maddesi (emre aykırı davranış) uyarınca idari para cezası ile cezalandırılır. En güçlü çeldirici olan B şıkkı adli suç olan görevi kötüye kullanmayı düzenlediğinden yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 66",
+        "Kabahatler Kanunu m.32"
+      ]
+    },
+    {
+      "id": "mev-5442-t13-s04",
+      "kazanim": "İl İdare Kurulunun oluşumunu ve valinin başkanlık devrini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 57. maddesine göre İl İdare Kurulunun oluşumuyla ilgili aşağıdakilerden hangileri doğrudur?\n\nI. Kurulun başkanı validir; vali, kurula başkanlık etmek üzere vali muavinini görevlendirebilir.\nII. Hukuk işleri müdürü, defterdar ve il millî eğitim müdürü kurulun üyeleri arasındadır.\nIII. İl belediye başkanı ve Cumhuriyet başsavcısı kurulun daimî üyeleridir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı Kanun'un 57. maddesine göre İl İdare Kurulu, valinin başkanlığı altında hukuk işleri müdürü, defterdar, millî eğitim, bayındırlık, sağlık ve sosyal yardım, tarım ve veteriner müdürlerinden oluşur (II). Vali, idare kuruluna başkanlık etmek üzere vali muavinini görevlendirebilir (I). Belediye başkanı ve Cumhuriyet başsavcısı kurulun daimî üyesi olmadığından III numaralı öncül yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 57",
+        "İl İdare Kurulu Üyeleri"
+      ]
+    },
+    {
+      "id": "mev-5442-t13-s05",
+      "kazanim": "Kurula dâhil olmayan şube başkanlarının toplantıya katılımını ve oy eşitliği kuralını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 59 ve 61. maddelerine göre il ve ilçe idare kurullarının çalışma usulüyle ilgili aşağıdakilerden hangileri doğrudur?\n\nI. Kurula dâhil olmayan idare şube başkanları, kendi idarelerine ait işlerin görüşülmesine üye sıfatıyla çağrılarak izahat verir ve oya katılırlar.\nII. Oyların eşitliği hâlinde başkanın bulunduğu taraf çokluk sayılır.\nIII. Kurula dışarıdan çağrılan şube başkanı yalnızca bilgi verir, kesinlikle oy kullanamaz.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı Kanun'un 59. maddesine göre gerek il gerek ilçe idare kurullarına dâhil olmayan idare şubelerinin başkanları, kendi idarelerine ait idari ve istişari işlerin görüşülmesinde üye sıfatıyla çağrılarak gerekli izahatı verir ve oya katılırlar (I). Bu nedenle oy kullanamayacağını öne süren III yanlıştır. 61. maddeye göre ise oyların eşitliği hâlinde başkanın bulunduğu taraf çokluk sayılır (II).",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 59",
+        "Oy Eşitliği"
+      ]
+    },
+    {
+      "id": "mev-5442-t13-s06",
+      "kazanim": "Genel emirlerin ilanı ve idari para cezası uygulamasındaki yanlış ifadeyi ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 9/Ç, 11/C ve 66. maddelerine göre genel emirler ve bunlara uyulmamasının yaptırımıyla ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Vali çıkardığı genel emirleri usulüne uygun şekilde ilan eder.",
+        "B": "Usulen ilan edilmemiş bir genel emre dayanılarak ceza kesilemez.",
+        "C": "Emre aykırı davranış hâlinde Kabahatler Kanunu m.32 uygulanır.",
+        "D": "İdari para cezası mahallî mülki amir tarafından uygulanır.",
+        "E": "Genel emre aykırılık hapis cezası ile yaptırıma bağlanır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 66. maddesi uyarınca ilan olunan karar ve tedbirlere uymayanlar hakkında 5326 sayılı Kabahatler Kanunu'nun 32. maddesi uyarınca 'idari para cezası' uygulanır; bu fiil hürriyeti bağlayıcı hapis cezası gerektirmez. Dolayısıyla E şıkkı yanlıştır. Diğer şıklar genel emrin ilan şartına ve Kabahatler Kanunu m.32 yaptırımına uygundur.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Genel Emir İlanı",
+        "İdari Para Cezası"
+      ]
+    },
+    {
+      "id": "mev-5442-t13-s07",
+      "kazanim": "İl/İlçe idare kurulu üyelerinde kadro noksanlığı kuralını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 61. maddesine göre idare kurullarında üye eksikliği bulunması hâliyle ilgili aşağıdakilerden hangileri doğrudur?\n\nI. Teşkilat noksanı veya tayin edilmemek sebebiyle eksik olan bir veya iki üye mürettep üye hesabına katılmaz.\nII. Eksik üyenin vekili bulunmadığı durumlarda nisap hesabında dikkate alınmaz.\nIII. Tek bir üye bile eksik olsa kurulun hiçbir toplantısı hukuken yapılamaz.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı Kanun'un 61. maddesine göre idare kurulu üyelerinden teşkilat noksanı veya tayin edilmemek ve vekili bulunmamak üzere bir veya ikisi noksan olursa bunlar mürettep üye ve belli heyet nisabında hesaba katılmaz (I ve II). Dolayısıyla tek bir üyenin eksikliğinde bile toplantı yapılamayacağını ileri süren III numaralı öncül açıkça yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Mürettep Üye",
+        "Nisap Hesabı"
+      ]
+    },
+    {
+      "id": "mev-5442-t13-s08",
+      "kazanim": "Usulen ilan edilmiş valilik genel emrine aykırılık hâlinde uygulanacak yaptırımı senaryoda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Valilik, okul çevrelerinde öğrencilerin güvenliğini sağlamak amacıyla yasal yetkisine dayanarak bir genel emir çıkarmış ve bunu usulüne uygun şekilde ilan etmiştir. Bir işletmeci, ilan edilen bu genel emirde yasaklanan bir faaliyeti sürdürmeye devam etmiştir. 5442 sayılı İl İdaresi Kanunu'nun 66. maddesine göre bu işletmeciye uygulanacak yasal işlem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Doğrudan vali tarafından altı aya kadar hapis cezası verilir.",
+        "B": "Yalnızca ilçe millî eğitim müdürlüğünce kınama cezası kesilir.",
+        "C": "Kabahatler Kanunu m.32 uyarınca idari para cezası uygulanır.",
+        "D": "İşletmeci devlet memuru olmadığından hiçbir yaptırım uygulanmaz.",
+        "E": "Yalnızca Danıştay izniyle işletmenin tapu kaydı iptal edilir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı Kanun'un 66. maddesine göre mülkiye amirlerinin kanunların verdiği yetkiye istinaden aldığı ve usulen tebliğ veya ilan ettiği karar ve tedbirlere uymayanlar, mahallî mülki amir tarafından 5326 sayılı Kabahatler Kanunu'nun 32. maddesi hükmü uyarınca idari para cezasıyla cezalandırılır. En güçlü çeldirici olan D şıkkı, genel emrin yalnızca memurları bağladığını varsaydığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Okul Çevresi Güvenliği",
+        "Emre Aykırı Davranış"
+      ]
+    },
+    {
+      "id": "mev-5442-t13-s09",
+      "kazanim": "İlçe İdare Kurulunda dışarıdan üye çağrılması ve oy eşitliği kuralını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Kaymakam başkanlığında toplanan İlçe İdare Kurulunda ilçe emniyet müdürlüğünü ilgilendiren idari bir konu görüşülmüş; toplantıya ilçe emniyet müdürü de davet edilerek oylamaya katılmıştır. Oylama sonucunda oylar eşit çıkmıştır. 5442 sayılı Kanun'un 59 ve 61. maddelerine göre bu oylamanın hukuki sonucu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Emniyet müdürü daimî üye olmadığından oy kullanması geçersizdir.",
+        "B": "Emniyet müdürünün oyu geçerlidir; eşitlikte kaymakam tarafı kazanır.",
+        "C": "Oylar eşit çıktığında karar yetkisi otomatik olarak valiye devredilir.",
+        "D": "Eşitlik hâlinde yazı işleri müdürünün bulunduğu taraf çokluk sayılır.",
+        "E": "Konu reddedilmiş sayılır ve altı ay boyunca tekrar gündeme alınamaz."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı Kanun'un 59. maddesine göre kurula dâhil olmayan şube başkanları kendi idarelerine ait idari ve istişari işlerin görüşülmesinde üye sıfatıyla çağrılır, izahat verir ve oya katılırlar. 61. maddeye göre de oyların eşitliği hâlinde başkanın (kaymakamın) bulunduğu taraf çokluk sayılır. En güçlü çeldirici olan A şıkkı 59. maddedeki açık oy hakkını yok saydığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 59 ve 61",
+        "İlçe İdare Kurulu Oylaması"
+      ]
+    },
+    {
+      "id": "mev-5442-t13-s10",
+      "kazanim": "İl İdare Kurulunda vali muavininin başkanlık etmesi durumunu senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yoğun il programı nedeniyle toplantıya bizzat katılamayacak olan vali, İl İdare Kuruluna başkanlık etmek üzere bir vali muavinini görevlendirmiştir. Bir üye, vali bizzat katılmadıkça kurulun toplanamayacağını ileri sürmüştür. 5442 sayılı İl İdaresi Kanunu'nun 57. maddesine göre bu itirazla ilgili doğru değerlendirme hangisidir?",
+      "siklar": {
+        "A": "Üyenin itirazı haklıdır; kurula vali dışında kimse başkanlık edemez.",
+        "B": "Kurula yalnızca defterdar vekâleten başkanlık etme yetkisine sahiptir.",
+        "C": "Vali katılmadığında kurul kararlarını yalnızca danışma amacıyla alabilir.",
+        "D": "İtiraz haksızdır; vali, kurul başkanlığına vali muavini görevlendirir.",
+        "E": "Başkanlık devri için her toplantıda Cumhurbaşkanlığı onayı şarttır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 57. maddesi açıkça 'Vali, idare kuruluna başkanlık etmek üzere vali muavinini görevlendirebilir' hükmünü taşımaktadır. Bu nedenle üyenin itirazı hukuki dayanaktan yoksundur. En güçlü çeldirici olan A şıkkı, valinin başkanlık görevlendirme yetkisini göz ardı ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 57",
+        "Vali Muavini"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5442",
+  "modul_adi": "5442 Sayılı İl İdaresi Kanunu",
+  "test_no": 10,
+  "test_adi": "5442 Kaymakamın Hukuk İşleri, Cezaevleri/Tutukevleri, Askeri Kurumlarla İlişkiler ve Olağanüstü/Acil Durum Yetkileri (m.32-42)",
+  "sorular": [
+    {
+      "id": "mev-5442-t10-s01",
+      "kazanim": "Kaymakamın ceza ve tutukevleri üzerindeki gözetim ve denetim yetkisini ve iş birliği yaptığı makamı bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 33. maddesine göre kaymakam, ceza ve tutukevlerinin muhafazasını ve hükümlü ile tutukluların sağlık şartlarını aşağıdaki makamlardan hangisiyle birlikte gözetim ve denetimi altında bulundurur?",
+      "siklar": {
+        "A": "İlçe emniyet müdürü",
+        "B": "İlçe belediye başkanı",
+        "C": "İlçe millî eğitim müdürü",
+        "D": "Cumhuriyet savcısı",
+        "E": "İlçe jandarma komutanı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 33. maddesi uyarınca kaymakam, ceza ve tevkifevlerinin (ceza ve tutukevlerinin) muhafazasını ve Cumhuriyet savcısı ile birlikte hükümlü ve tutukluların sağlık şartlarını gözetim ve denetimi altında bulundurur. En güçlü çeldiriciler olan A ve E şıkları kolluk amirlerini ifade etmekte olup sağlık şartlarının ortak gözetiminde yetkili makam Cumhuriyet savcısıdır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 33",
+        "Ceza ve Tutukevleri"
+      ]
+    },
+    {
+      "id": "mev-5442-t10-s02",
+      "kazanim": "Kaymakamın ilçedeki kanun ve kararların uygulanmasından doğan şikâyetleri dinleme görevini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 39. maddesine göre ilçede kanun, Cumhurbaşkanlığı kararnamesi ve diğer mevzuat ile Cumhurbaşkanınca alınmış karar ve tedbirlerin uygulanmasından doğan şikâyetleri dinleyip gerekli tedbirleri alma yetkisi kime aittir?",
+      "siklar": {
+        "A": "İlçe idare kuruluna",
+        "B": "Kaymakama",
+        "C": "Cumhuriyet savcısına",
+        "D": "İlçe belediye encümenine",
+        "E": "İlçe yazı işleri müdürüne"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 39. maddesine göre kaymakam, ilçede kanun, Cumhurbaşkanlığı kararnamesi ve diğer mevzuat ile Cumhurbaşkanınca alınmış karar ve tedbirlerin uygulanmasından doğan şikâyetleri dinler, gerekli tedbirleri alır ve emirleri verir. En güçlü çeldirici olan A şıkkındaki ilçe idare kurulu, istişari ve idari karar organı olup yürütme makamına ait bu şikâyet dinleme görevi doğrudan kaymakama aittir.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 39",
+        "Şikâyetleri Dinleme"
+      ]
+    },
+    {
+      "id": "mev-5442-t10-s03",
+      "kazanim": "Kaymakamın olağanüstü durumlarda bakanlıklarla doğrudan yazışma kuralını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 30. maddesi ve ilgili hükümlerine göre kaymakamlar, olağanüstü durumlarda bakanlıklarla doğrudan yazışma (muhabere) yaptıklarında bu durumu aşağıdaki makamlardan hangisine bildirmekle yükümlüdür?",
+      "siklar": {
+        "A": "Valiye",
+        "B": "Cumhuriyet başsavcısına",
+        "C": "İlçe idare kuruluna",
+        "D": "İl genel meclisine",
+        "E": "Bölge idare mahkemesine"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu uyarınca ilçe idaresinin işleri olağan hâllerde valilik kanalıyla yürütülür; ancak olağanüstü hâllerde kaymakamlar İçişleri Bakanlığına ve diğer bakanlıklara doğrudan muhabere edebilir ve bu muhabereden derhâl valiye bilgi verirler. En güçlü çeldirici olan C şıkkındaki ilçe idare kuruluna böyle bir bilgi verme zorunluluğu kanunda düzenlenmemiştir.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Olağanüstü Durum",
+        "Doğrudan Muhabere"
+      ]
+    },
+    {
+      "id": "mev-5442-t10-s04",
+      "kazanim": "Kaymakamın kolluk kuvvetleriyle önlenemeyen olağanüstü olaylarda askeri birliklerden yardım isteme usulünü çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 32/f maddesine göre kaymakam, ilçe içindeki kolluk kuvvetleriyle önlenemeyecek olağanüstü ve ani olaylar karşısında kaldığında aşağıdakilerden hangilerini yapar?\n\nI. Hemen valiye bilgi vererek yardım ister.\nII. En yakın kara, deniz ve hava askerî komutanlarına haber verir.\nIII. Gelen askerî kuvvetlere ilişkin görevlendirme 11/D maddesi esaslarına göre yürütülür.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 32/f maddesine göre kaymakam, çıkabilecek olayların emrindeki kolluk kuvvetleriyle önlenemeyeceği kanısına varır veya olağanüstü ve ani olaylar karşısında kalırsa hemen valiye bilgi vererek yardım ister (I) ve en yakın kara, deniz ve hava askerî komutanlarına haber verir (II). Yardıma gelen askerî kuvvet 11/D maddesi uyarınca kendisine verilecek görevi yerine getirir (III). Üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 32/f",
+        "Askerî Kuvvetlerden Yardım"
+      ]
+    },
+    {
+      "id": "mev-5442-t10-s05",
+      "kazanim": "Kaymakamın ilçe idare şube başkanlarıyla yazışma ve hukuka aykırı emir sürecini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 38. maddesine göre ilçe idare şube başkanının kaymakamın re'sen verdiği bir emri mevzuata aykırı görmesi hâlinde izlenecek süreçle ilgili aşağıdakilerden hangileri doğrudur?\n\nI. Şube başkanı, emrin mevzuata uygun olmadığı kanaatini kaymakama yazılı olarak bildirir.\nII. Kaymakam işin mevzuata uygunluğunda ısrar ederse yazılı emir verir ve durumu aynı zamanda valiye bildirir.\nIII. Validen cevap gelinceye kadar emir askıya alınır ve hiçbir koşulda uygulanmaz.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı Kanun'un 38. maddesine göre idare şube başkanı, kaymakamın re'sen verdiği emri mevzuata aykırı görürse durumu kaymakama yazar (I). Kaymakam ısrar ederse yazılı emir verir ve aynı zamanda valiye bildirir (II). Ancak cevap gelinceye kadar kaymakamın emri kendi sorumluluğu altında uygulanır; bu nedenle emrin askıya alınacağını ileri süren III numaralı öncül yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 38",
+        "Konusuz/Aykırı Emir"
+      ]
+    },
+    {
+      "id": "mev-5442-t10-s06",
+      "kazanim": "Kaymakamın ilçedeki tesis ve iş yerleri üzerindeki gözetim ve bilgi isteme yetkisini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 32/g maddesine göre devlet ve memleket emniyet ve asayişi ile iş hayatının düzenlenmesi bakımından kaymakamın gözetim ve denetimi altında bulunan kurum ve işletmelerle ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Devlete, il özel idaresine, belediye ve köylere ait daire ve müesseseler kapsama girer.",
+        "B": "Gerçek ve tüzel kişilerce işletilen ticari, sınai ve iktisadi işletmeler kapsamdadır.",
+        "C": "Askerî birlik, askerî fabrika ve adli merciler kaymakamın bu denetimi dışındadır.",
+        "D": "Kaymakam, çalışanların kimlik ve nitelikleri hakkında bilgi isteme yetkisine sahiptir.",
+        "E": "Özel kuruluşlar kaymakamın istediği bilgileri yalnızca yıllık raporlarla verir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 32/g maddesine göre kaymakam, kapsamdaki daire, müessese ve işletmelerde bulunan veya çalışanların kimlik ve nitelikleri hakkında bilgi isteyebilir ve istenilen bilgiler derhâl (hemen) verilir. Dolayısıyla bilgilerin yalnızca yıllık raporlarla verileceğini öne süren E şıkkı yanlıştır. C şıkkı ise 5442 sayılı Kanun'da adli ve askerî kurumların mülki amir denetimi dışında bırakılması kuralına uygundur.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 32/g",
+        "Bilgi İsteme Yetkisi"
+      ]
+    },
+    {
+      "id": "mev-5442-t10-s07",
+      "kazanim": "Kaymakamın belediye başkanları ve muhtarların yazışmaları ile heyet toplantıları üzerindeki yetkisini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 35 ve 40. maddeleri çerçevesinde aşağıdakilerden hangileri doğrudur?\n\nI. İlçe çevresindeki belediye başkanları ile muhtarlar, üst makamlara iş ve ihtiyaçlarıyla ilgili yazışmalarını kaymakamlık vasıtasıyla yaparlar.\nII. Kaymakamın heyet toplantısı için yaptığı çağrıya katılmamak vazifeden kaçınma sayılır.\nIII. Kaymakamın heyet toplantısında aldığı kararlar valiye bildirilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı Kanun'un 35. maddesine göre ilçe çevresindeki belediye başkanları ile muhtarlar, üst makamlara kendi idarelerinin iş ve ihtiyaçlarıyla ilgili yazışmalarını kaymakamlık vasıtasıyla yaparlar (I). 40. maddeye göre ise kaymakamın düzenlediği heyet toplantısı çağrısına gelmemek vazifeden kaçınma sayılır (II) ve alınan kararlar valiye bildirilir (III). Dolayısıyla üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 35",
+        "Madde 40"
+      ]
+    },
+    {
+      "id": "mev-5442-t10-s08",
+      "kazanim": "Kolluk kuvvetleriyle önlenemeyen ani olaylarda kaymakamın izlemesi gereken prosedürü senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede aniden büyüyen ve ilçe emniyet ile jandarma kuvvetlerinin mevcut imkânlarıyla önlenemeyen ciddi bir toplumsal olay baş göstermiştir. 5442 sayılı İl İdaresi Kanunu'nun 32/f maddesine göre kaymakamın atması gereken ilk yasal adımlar hangi seçenekte doğru verilmiştir?",
+      "siklar": {
+        "A": "Hemen valiye bilgi vererek yardım ister ve en yakın askerî komutanlara haber verir.",
+        "B": "Valiyi beklemeksizin askerî birliği doğrudan kendi emrine alıp sokağa çıkma yasağı koyar.",
+        "C": "İlçe idare kurulunun oy birliği kararını aldıktan sonra İçişleri Bakanından izin ister.",
+        "D": "Olayın yargıya intikali için yalnızca Cumhuriyet başsavcısına yazılı bildirimle yetinir.",
+        "E": "Askerî makamlara hiç haber vermeden yalnızca komşu ilçelerden zabıta desteği ister."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı Kanun'un 32/f maddesine göre kaymakam, ilçe içindeki kolluk kuvvetleriyle önlenemeyecek olağanüstü ve ani olaylar karşısında kalırsa hemen valiye bilgi vererek yardım ister ve en yakın kara, deniz ve hava askerî komutanlarına da haber verir. En güçlü çeldirici olan B şıkkı, valiye bilgi verme ve 11/D maddesindeki görevlendirme sınırını aşarak kaymakama doğrudan sokağa çıkma yasağı ve komuta yetkisi atfettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 32/f",
+        "Olağanüstü ve Ani Olaylar"
+      ]
+    },
+    {
+      "id": "mev-5442-t10-s09",
+      "kazanim": "İlçe idare şube başkanının kaymakamın emrine itiraz etmesi sürecini okul/ilçe senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede kaymakam, okul binalarının güvenliğiyle ilgili acil bir konuda ilçe millî eğitim müdürüne re'sen emir vermiştir. İlçe millî eğitim müdürü bu emrin yürürlükteki mevzuata uygun olmadığı kanaatine vararak durumu kaymakama yazılı bildirmiş; ancak kaymakam emrin mevzuata uygunluğunda ısrar etmiştir. 5442 sayılı Kanun'un 38. maddesine göre bundan sonraki süreç nasıl işler?",
+      "siklar": {
+        "A": "Kaymakam emri geri çekmek zorundadır; ısrar etmesi hâlinde disiplin soruşturması açılır.",
+        "B": "İlçe millî eğitim müdürü valilik kararı gelene kadar hiçbir işlem yapmadan bekler.",
+        "C": "Kaymakam yazılı emir verir, valiye bildirir; emir sorumluluğunda uygulanır.",
+        "D": "Konu doğrudan Danıştaya taşınır ve yüksek mahkeme karar verinceye kadar işlem bekletilir.",
+        "E": "İlçe idare kurulu salt çoğunlukla karar verirse emir kaymakamın rızası olmadan iptal edilir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı Kanun'un 38. maddesine göre ilçe idare şube başkanının yazılı bildirimi üzerine kaymakam işin mevzuata uygunluğunda ısrar ederse yazılı olarak emir verir ve aynı zamanda keyfiyeti valiye bildirir. Cevap gelinceye kadar kaymakamın emri kendi sorumluluğu altında uygulanır. En güçlü çeldirici olan B şıkkı, valilik cevabı beklenirken emrin uygulanmayacağını savunduğu için madde hükmüne açıkça aykırıdır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 38",
+        "Yazılı Emir ve Sorumluluk"
+      ]
+    },
+    {
+      "id": "mev-5442-t10-s10",
+      "kazanim": "İlçede bir cezaevinde çıkan sağlık/güvenlik sorununda kaymakamın yasal yetki sınırını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "İlçede bulunan kapalı cezaevinde salgın hastalık şüphesi ortaya çıkmış ve güvenlik zaafiyeti yaşanabileceği bildirilmiştir. 5442 sayılı İl İdaresi Kanunu'nun 33. maddesi ve genel mülki idare ilkelerine göre kaymakamın bu durumda yetki kullanımı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yargılama usulüne müdahale ederek tutuklu bulunan kişilerin tahliyesine karar verir.",
+        "B": "Cezaevi personelinin bütününü valiye danışmaksızın başka ilçelere sürekli tayin eder.",
+        "C": "Muhafazayı ve savcı ile birlikte hükümlülerin sağlık şartlarını gözetip denetler.",
+        "D": "Adli bir kurum olduğundan hiçbir gözetim ve denetim yetkisi kullanamayarak çekilir.",
+        "E": "Cezaevinin idaresini doğrudan ilçe belediye başkanlığına devrederek tedbir aldırır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı Kanun'un 33. maddesine göre kaymakam, ceza ve tutukevlerinin muhafazasını ve Cumhuriyet savcısı ile birlikte hükümlü ve tutukluların sağlık şartlarını gözetim ve denetimi altında bulundurur. En güçlü çeldirici olan D şıkkı, genel adli daire denetim yasağını (savcı/mahkeme yargı faaliyetleri) cezaevinin muhafazası ve sağlık şartlarına ilişkin 33. maddedeki özel istisnayla karıştırdığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 33",
+        "Sağlık Şartları Gözetimi"
+      ]
+    }
+  ]
+}

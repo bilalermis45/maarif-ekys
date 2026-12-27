@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5442",
+  "modul_adi": "5442 Sayılı İl İdaresi Kanunu",
+  "test_no": 11,
+  "test_adi": "5442 Vali ve Kaymakamların Karşılaştırmalı Yetkileri (Yetki Genişliği, Genel Emir, İzin, Disiplin, Kolluk)",
+  "sorular": [
+    {
+      "id": "mev-5442-t11-s01",
+      "kazanim": "Yetki genişliği ilkesinin yalnızca illerin idaresine ve valiye özgü olduğunu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 Anayasası'nın 126. maddesi ve 5442 sayılı İl İdaresi Kanunu uyarınca, merkezden bağımsız olarak merkeze danışmadan karar alabilme anlamına gelen 'yetki genişliği' ilkesi aşağıdaki mülki idare birimlerinden hangisinin idaresinde uygulanır?",
+      "siklar": {
+        "A": "İllerin idaresinde (vali)",
+        "B": "İlçelerin idaresinde (kaymakam)",
+        "C": "Bucakların idaresinde (müdür)",
+        "D": "Köylerin idaresinde (muhtar)",
+        "E": "Belediyelerin idaresinde (başkan)"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa'nın 126. maddesi ve 5442 sayılı İl İdaresi Kanunu'na göre illerin idaresi yetki genişliği esasına dayanır ve bu yetki yalnızca valiye tanınmıştır. Kaymakamın yetki genişliği yoktur; ilçede valinin emir ve talimatları doğrultusunda görev yapar. En güçlü çeldirici olan B şıkkı, kaymakamın da mülki idare amiri olmasından dolayı sıklıkla karıştırılsa da yetki genişliği münhasıran il idaresine ve valiye aittir.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Yetki Genişliği",
+        "Vali ve Kaymakam"
+      ]
+    },
+    {
+      "id": "mev-5442-t11-s02",
+      "kazanim": "Valinin ve kaymakamın genel emir çıkarma yetkisindeki kesin ayrımı bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 9/Ç ve 11/C maddeleri dikkate alındığında, kanun, Cumhurbaşkanlığı kararnamesi ve diğer mevzuatın verdiği yetkiyi kullanmak ve yüklediği ödevleri yerine getirmek amacıyla 'genel emir' çıkarma yetkisi aşağıdakilerden hangisine aittir?",
+      "siklar": {
+        "A": "İlçe millî eğitim müdürüne",
+        "B": "Yalnızca kaymakama",
+        "C": "Yalnızca valiye",
+        "D": "İlçe belediye başkanına",
+        "E": "İlçe idare kuruluna"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 9/Ç maddesine göre kanun, Cumhurbaşkanlığı kararnamesi ve diğer mevzuatın verdiği yetkiyi kullanmak ve bunların yüklediği ödevleri yerine getirmek için valiler genel emir çıkarabilir ve bunları ilan ederler. Kaymakamın ise genel emir çıkarma yetkisi yoktur. En güçlü çeldirici olan B şıkkı, kaymakamın 32. madde kapsamında önleyici kolluk tedbiri alma yetkisiyle genel emir yetkisini birbirine karıştırmaktadır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Genel Emir",
+        "Madde 9/Ç"
+      ]
+    },
+    {
+      "id": "mev-5442-t11-s03",
+      "kazanim": "Kaymakamlığa vekâlet edebilecek personel sınıfını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu ve ilgili mevzuata göre, kaymakamın izinde veya görevde bulunmadığı hâllerde kaymakamlığa aşağıdaki hizmet sınıflarından hangisine mensup görevliler vekâlet edebilir?",
+      "siklar": {
+        "A": "Genel idare hizmetleri sınıfı",
+        "B": "Eğitim ve öğretim hizmetleri sınıfı",
+        "C": "Avukatlık ve hukuk danışmanlığı hizmetleri sınıfı",
+        "D": "Emniyet ve asayiş hizmetleri sınıfı",
+        "E": "Mülki idare amirliği hizmetleri sınıfı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu çerçevesinde kaymakamlığa yalnızca mülki idare amirliği hizmetleri sınıfına mensup olanlar vekâlet edebilir. İllerde valiye vali yardımcıları vekâlet ederken, ilçelerde kaymakamlığa genel idare veya eğitim hizmetleri sınıfından bir müdürün vekâlet etmesi kural olarak mümkün değildir. En güçlü çeldirici olan A şıkkı, yazı işleri müdürü gibi memurları kapsadığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Kaymakamlığa Vekâlet",
+        "Mülki İdare Amirliği"
+      ]
+    },
+    {
+      "id": "mev-5442-t11-s04",
+      "kazanim": "Vali ve kaymakamın disiplin cezası verme yetkilerini karşılaştırarak çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 13 ve 31. maddelerine göre vali ile kaymakamın re'sen verebileceği disiplin cezaları karşılaştırıldığında aşağıdakilerden hangileri doğrudur?\n\nI. Vali, uyarma ve kınama cezalarının yanında beş günlüğe kadar aylıktan kesme cezası da verebilir.\nII. Kaymakam, savunmasını aldıktan sonra uyarma ve kınama cezalarını re'sen verebilir.\nIII. Hem vali hem kaymakam, memurlara re'sen kademe ilerlemesinin durdurulması cezası verebilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı Kanun'un 13. maddesine göre vali, ildeki memurlara savunmasını aldıktan sonra uyarma, kınama ve beş günlüğe kadar aylıktan kesme cezası verebilir (I). 31. maddeye göre ise kaymakam re'sen yalnızca uyarma ve kınama cezası verebilir (II). Kademe ilerlemesinin durdurulması cezasını re'sen verme yetkisi ne valiye ne de kaymakama tanınmadığından III numaralı öncül yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 13",
+        "Madde 31"
+      ]
+    },
+    {
+      "id": "mev-5442-t11-s05",
+      "kazanim": "Vali ve kaymakamın temsil sıfatları ile idari yürütme vasıtası konumlarını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 9 ve 27. maddelerine göre vali ve kaymakamın hukuki statüsüyle ilgili aşağıdakilerden hangileri doğrudur?\n\nI. Vali ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtasıdır.\nII. Kaymakam ilçede Cumhurbaşkanının temsilcisi değil, idari yürütme vasıtasıdır.\nIII. Vali ve kaymakam, kendi sınırları içinde adli ve askerî teşkilatların da amiridir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı Kanun'un 9. maddesine göre vali, ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtasıdır (I). 27. maddeye göre ise kaymakam, ilçede Cumhurbaşkanının temsilcisi olmayıp idari yürütme vasıtasıdır (II). Adli ve askerî teşkilatlar mülki idare amirlerinin emri ve denetimi altında olmadığından III numaralı öncül yanlıştır. Bu nedenle doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 9",
+        "Madde 27"
+      ]
+    },
+    {
+      "id": "mev-5442-t11-s06",
+      "kazanim": "Vali ve kaymakamın kolluk ve denetim yetkilerindeki farkları ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre vali ile kaymakamın yetkileri karşılaştırıldığında aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Kaymakam, kolluk personelinin yerini valisiz sürekli değiştirir.",
+        "B": "Vali, il genelindeki genel ve özel kolluk kuvvetlerinin en üst amiridir.",
+        "C": "Vali ve kaymakamın ikisi de hâkim ve savcıların görev yerini değiştiremez.",
+        "D": "Vali, bakanlıkların ve tüzel kişilerin ildeki kuruluşlarını denetleyebilir.",
+        "E": "Kaymakam, her yıl bucaklarıyla birlikte köylerinin en az yarısını teftiş eder."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı Kanun'un 32/e maddesi uyarınca kaymakam, ilçe genel ve özel kolluk kuvvetleri mensuplarının geçici veya sürekli olarak yerlerini ancak valinin tasvibiyle değiştirebilir. Dolayısıyla valinin tasvibi olmadan sürekli değişiklik yapabileceğini belirten A şıkkı yanlıştır. B şıkkı 11. maddeye, C şıkkı yargı bağımsızlığına, D şıkkı 9. maddeye ve E şıkkı 35/36. maddelere uygundur.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Kolluk Yetkisi",
+        "Valinin Tasvibi"
+      ]
+    },
+    {
+      "id": "mev-5442-t11-s07",
+      "kazanim": "Vali ve kaymakamın işten el çektirme ve izin yetkilerindeki farkları çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre vali ile kaymakamın memurlara ilişkin idari yetkileri hakkında aşağıdakilerden hangileri doğrudur?\n\nI. Kaymakam, acele hâllerde ilçe idare şube başkanlarına 8 güne kadar izin verebilir.\nII. Kaymakam, tayini kendisine ait memurlara yıllık izne mahsupen 1 aya kadar izin verebilir.\nIII. Kaymakam, ilçe idare şube başkanlarını hiçbir makama sormadan re'sen işten el çektirebilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı Kanun'un 31. maddesine göre kaymakam, acele hâllerde ilçe idare şube başkanlarına 8 güne kadar izin verebilir (I) ve tayini kendisine ait memurlara yıllık izin süresine mahsup edilmek üzere 1 aya kadar izin verebilir (II). Ancak ilçe idare şube başkanlarını işten el çektirme yetkisini re'sen değil, valinin muvafakatiyle kullanabileceğinden III numaralı öncül yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "İzin Yetkisi",
+        "İşten El Çektirme"
+      ]
+    },
+    {
+      "id": "mev-5442-t11-s08",
+      "kazanim": "Disiplin cezası yetkisinde vali ve kaymakam farkını okul yönetimi senaryosunda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçedeki okulda görev yapan bir memur hakkında yürütülen disiplin incelemesinde fiilin 'üç gün aylıktan kesme' cezasını gerektirdiği tespit edilmiştir. 5442 sayılı İl İdaresi Kanunu'nun 13 ve 31. maddeleri dikkate alındığında, mülki idare amirlerinden hangisi bu cezayı savunmasını alarak re'sen verebilir?",
+      "siklar": {
+        "A": "İlçe kaymakamı savunmayı aldıktan sonra re'sen doğrudan verebilir.",
+        "B": "İlçe millî eğitim müdürü kaymakam adına re'sen kesinleştirerek verir.",
+        "C": "İlçe idare kurulu salt çoğunluk oyuyla re'sen uygulayıp sicile işler.",
+        "D": "İki amir de aylıktan kesme cezasını re'sen vermeye kanunen yetkili olmaz.",
+        "E": "Vali beş günlüğe kadar aylıktan kesme yetkisiyle re'sen verebilir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı Kanun'un 13. maddesi gereği vali, memurlara savunmasını aldıktan sonra uyarma, kınama ve beş günlüğe kadar aylıktan kesme cezalarını re'sen verebilir. 31. madde gereği kaymakam ise yalnızca uyarma ve kınama cezalarını re'sen verebilir. Üç günlük aylıktan kesme cezası valinin 5 günlük sınırı içinde kaldığından E şıkkı doğrudur. En güçlü çeldirici olan A şıkkı kaymakama ait olmayan bir yetkiyi varsaymaktadır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Aylıktan Kesme",
+        "Yetki Karşılaştırması"
+      ]
+    },
+    {
+      "id": "mev-5442-t11-s09",
+      "kazanim": "Genel emir çıkarma yetkisi sınırını ilçe/il uygulamasında senaryoyla ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Kış mevsiminde buzlanma nedeniyle okul servislerinin güvenliğini artırmak isteyen bir ilçenin kaymakamı, tüm ilçe halkını bağlayan sürekli ve genel nitelikli yeni bir 'genel emir' yayımlamak istemektedir. 5442 sayılı İl İdaresi Kanunu'na göre bu durumla ilgili en doğru hukuki değerlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kaymakam ilçede Cumhurbaşkanı temsilcisi olduğundan genel emir çıkarabilir.",
+        "B": "Genel emir yetkisi valiye aittir; kaymakam ancak önleyici tedbir alabilir.",
+        "C": "İlçe idare kurulu oy birliğiyle karar alırsa kaymakam genel emir çıkarır.",
+        "D": "Belediye encümeni onay verdiği takdirde kaymakam genel emir ilan eder.",
+        "E": "Valinin yazılı izniyle kaymakam kanun hükmünde genel emir yayımlayabilir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı Kanun'un 9/Ç maddesi gereğince genel emir çıkarma ve ilan etme yetkisi yalnızca valiye aittir. Kaymakamın genel emir çıkarma yetkisi yoktur; ancak 32/d maddesi uyarınca ilçe sınırları içinde huzur, güvenlik ve kamu esenliğini sağlamak için gerekli karar ve tedbirleri alabilir. En güçlü çeldirici olan A şıkkı, kaymakamı yanlışlıkla Cumhurbaşkanı temsilcisi olarak nitelediği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Genel Emir Sınırı",
+        "Önleyici Kolluk"
+      ]
+    },
+    {
+      "id": "mev-5442-t11-s10",
+      "kazanim": "Kaymakamın ilçe idare şube başkanlarına acele hâlde izin verme sınırını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede görevli ilçe millî eğitim müdürü, ailevi acil bir mazeret nedeniyle kaymakamdan 10 günlük acele izin talep etmiştir. 5442 sayılı İl İdaresi Kanunu'nun 31. maddesi uyarınca kaymakamın ilçe idare şube başkanlarına acele hâllerde re'sen verebileceği azami izin süresi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "En fazla 3 güne kadar acele izin verebilir.",
+        "B": "En fazla 5 güne kadar acele izin verebilir.",
+        "C": "En fazla 10 güne kadar acele izin verebilir.",
+        "D": "En fazla 8 güne kadar acele izin verebilir.",
+        "E": "En fazla 15 güne kadar acele izin verebilir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 31. maddesi uyarınca kaymakam, acele hâllerde ilçe idare şube başkanlarına 8 güne kadar izin verebilir; tayini kendisine ait memurlara ise yıllık izin süresine mahsup edilmek üzere 1 aya kadar izin verebilir. Bu nedenle 10 günlük talep kaymakamın acele izin sınırını aşar. En güçlü çeldirici olan C şıkkı, 8 günlük kanuni sınırı 10 gün olarak gösterdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 31",
+        "Acele İzin"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-5442",
+  "modul_adi": "5442 Sayılı İl İdaresi Kanunu",
+  "test_no": 14,
+  "test_adi": "5442 İl ve İlçe Millî Eğitim Müdürlükleri ile Vali-Kaymakam İlişkileri Okul Yöneticisi Final Karma",
+  "sorular": [
+    {
+      "id": "mev-5442-t14-s01",
+      "kazanim": "İl ve ilçe millî eğitim müdürlerinin görevlerinin yürütülmesinde doğrudan sorumlu olduğu makamı bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 21 ve 37. maddelerine göre, kendi şubelerine verilen işlerin sürat ve intizam içinde görülmesinden il millî eğitim müdürü ve ilçe millî eğitim müdürü doğrudan doğruya sırasıyla kimlere karşı sorumludur?",
+      "siklar": {
+        "A": "Belediye başkanına ve muhtara",
+        "B": "İl ve ilçe idare kuruluna",
+        "C": "Bölge idare mahkemesi başkanına",
+        "D": "Valiye ve kaymakama",
+        "E": "Defterdara ve malmüdürüne"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 21. maddesine göre il idare şube başkanı olan il millî eğitim müdürü doğrudan doğruya valiye; 37. maddeye göre ilçe idare şube başkanı olan ilçe millî eğitim müdürü ise doğrudan doğruya kaymakama karşı sorumludur. En güçlü çeldirici olan B şıkkındaki idare kurulları hiyerarşik üst makam değil, kurul niteliğindeki karar organlarıdır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "İl ve İlçe Millî Eğitim Müdürü",
+        "İdare Şube Başkanları"
+      ]
+    },
+    {
+      "id": "mev-5442-t14-s02",
+      "kazanim": "Valinin il idare şube başkanlarına imza yetkisi devredebilme kapsamını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 10. maddesi ve ilgili hükümlerine göre valiler, aşağıdaki iş türlerinden hangilerinde il millî eğitim müdürü gibi idare şube başkanlarına vali adına imza yetkisi verebilirler?",
+      "siklar": {
+        "A": "Genel emir çıkarma ve ilan etme",
+        "B": "Hesabat ve teknik hususlara ait işler",
+        "C": "İlin idari sınırlarını değiştirme işleri",
+        "D": "Memurlara beş günlük aylıktan kesme",
+        "E": "Askerî birliklerden yardım isteme"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu uyarınca valiler, hesabata (mali/hesap işlerine) ve teknik hususlara ait işlerde kendi adlarına imza yetkisini idare şube başkanlarına verebilirler. Genel emir çıkarma, aylıktan kesme cezası verme ve askerî birliklerden yardım isteme gibi yetkiler ise şube başkanlarına devredilemez. En güçlü çeldirici olan A şıkkı münhasıran valiye ait bir düzenleyici yetkidir.",
+      "ilgili_kavramlar": [
+        "5442",
+        "İmza Yetkisi Devri",
+        "Hesabat ve Teknik İşler"
+      ]
+    },
+    {
+      "id": "mev-5442-t14-s03",
+      "kazanim": "Millî eğitim müdürlerinin İl ve İlçe İdare Kurullarındaki üyelik statüsünü bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 57 ve 58. maddelerine göre il ve ilçe millî eğitim müdürlerinin il ve ilçe idare kurullarındaki statüsü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sadece eğitim konularında oy hakkı olmadan dinleyici",
+        "B": "İl kurulunda daimî üye, ilçe kurulunda üye değil",
+        "C": "İlçe kurulunda daimî üye, il kurulunda üye değil",
+        "D": "Yalnızca başkanın yokluğunda çağrılan yedek üye",
+        "E": "Her iki kurulda da kanunen daimî üye"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 57. maddesi uyarınca il millî eğitim müdürü İl İdare Kurulunun; 58. maddesi uyarınca da ilçe millî eğitim müdürü İlçe İdare Kurulunun kanunen daimî üyesidir. En güçlü çeldirici olan A şıkkı, 59. madde kapsamında dışarıdan çağrılan diğer şube başkanlarının (ki onlar bile oy kullanabilir) statüsüyle millî eğitim müdürünün daimî üyeliğini karıştırmaktadır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 57 ve 58",
+        "Daimî Üyelik"
+      ]
+    },
+    {
+      "id": "mev-5442-t14-s04",
+      "kazanim": "Valinin il millî eğitim teşkilatı üzerindeki gözetim, disiplin ve teklif yetkilerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre valinin il millî eğitim müdürlüğü ve okullar üzerindeki yetkileriyle ilgili aşağıdakilerden hangileri doğrudur?\n\nI. Vali, ilin her yönden genel idare ve genel gidişini düzenlemek ve denetlemekten sorumludur.\nII. Yetkili disiplin mercileri, valinin teklif ve talebini inceleyerek bir karara bağlamaya mecburdur.\nIII. Vali, il millî eğitim müdürünün mevzuata uygun olmayan işlemlerini durdurma yetkisine sahip **değildir**.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı Kanun'un 9. maddesine göre vali, ilin her yönden genel idare ve genel gidişini düzenlemek ve denetlemekten sorumludur (I). 13. madde uyarınca yetkili disiplin mercileri, valinin teklif ve talebini inceleyerek bir karara bağlamaya mecburdur (II). Vali, hiyerarşik üst olarak il millî eğitim müdürünün işlemlerini denetleyip mevzuata aykırı hâlleri düzelttirebildiğinden III numaralı öncül yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Disiplin Teklifi",
+        "Hiyerarşik Denetim"
+      ]
+    },
+    {
+      "id": "mev-5442-t14-s05",
+      "kazanim": "Kaymakamın ilçe millî eğitim müdürü üzerindeki sicil, izin ve işten el çektirme yetkilerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun 31 ve 34. maddelerine göre kaymakamın ilçe millî eğitim müdürüyle ilişkilerinde aşağıdakilerden hangileri doğrudur?\n\nI. Kaymakam, ilçe millî eğitim müdürünün birinci derecede sicil amiridir.\nII. Kaymakam, ilçe millî eğitim müdürüne acele hâllerde 8 güne kadar izin verebilir.\nIII. Kaymakam, denetleme sırasında iş başında kalmasında mahzur gördüğü ilçe millî eğitim müdürünü valinin muvafakatiyle işten el çektirebilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı Kanun'un 34. maddesine göre kaymakam, ilçe idare şube başkanlarının (ilçe millî eğitim müdürü dâhil) birinci derecede sicil amiridir (I). 31. maddeye göre acele hâllerde ilçe idare şube başkanlarına 8 güne kadar izin verebilir (II) ve denetleme sırasında iş başında kalmalarında mahzur gördüğü ilçe idare şube başkanlarını valinin muvafakatiyle işten el çektirebilir (III). Üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 31",
+        "Madde 34"
+      ]
+    },
+    {
+      "id": "mev-5442-t14-s06",
+      "kazanim": "Okul yöneticileri ve mülki idare amirleri arasındaki yetki sınırlarını karma soruda ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'nun bütünlüğü dikkate alındığında, mülki idare amirleri ile eğitim kurumları arasındaki ilişkilere dair aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Vali, il genelinde okulların asayişi için önleyici kolluk tedbiri alabilir.",
+        "B": "Kaymakam, yıllık teftiş görevinde ilçedeki teşkilat ve köyleri denetler.",
+        "C": "İlçe millî eğitim müdürü, kaymakamın verdiği emri mevzuata aykırı görürse yazar.",
+        "D": "Kaymakam, okul müdürüne re'sen beş günlük aylıktan kesme cezası verir.",
+        "E": "Valinin ilan ettiği genel emre aykırılıkta Kabahatler Kanunu m.32 uygulanır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 31. maddesine göre kaymakam, re'sen yalnızca uyarma ve kınama cezaları verebilir. Beş günlüğe kadar aylıktan kesme cezası verme yetkisi 13. madde gereği yalnızca valiye aittir. Dolayısıyla kaymakamın okul müdürüne re'sen beş günlük aylıktan kesme cezası verebileceğini belirten D şıkkı söylenemez. Diğer şıklar 5442 sayılı Kanun'un ilgili maddelerine tam olarak uygundur.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Karma Değerlendirme",
+        "Yetki Sınırı"
+      ]
+    },
+    {
+      "id": "mev-5442-t14-s07",
+      "kazanim": "İl ve ilçe millî eğitim yöneticilerinin mülki idaredeki koordinasyon rolünü çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu kapsamında eğitim kurumlarıyla ilgili karar süreçlerinde aşağıdakilerden hangileri doğrudur?\n\nI. Kaymakam, çeşitli işler ve kanunların tatbikatını görüşmek üzere ilçe millî eğitim müdürü ile diğer yetkilileri heyet hâlinde toplayabilir.\nII. Heyet toplantısında alınan kararlar valiye bildirilir.\nIII. İlçe çevresindeki belediye başkanları ve muhtarlar, okul veya idareleriyle ilgili üst makamlara yapacakları yazışmaları kaymakamlık vasıtasıyla yaparlar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı Kanun'un 40. maddesine göre kaymakam, lüzum gördüğünde ilçe idare şube başkanlarıyla diğer memurları, belediye ve oda başkanlarını heyet hâlinde toplar (I) ve toplantıda alınan kararlar valiye bildirilir (II). 35. madde uyarınca da ilçe çevresindeki belediye başkanları ile muhtarlar üst makamlara yazışmalarını kaymakamlık vasıtasıyla yaparlar (III). Üç öncül de doğrudur.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Koordinasyon",
+        "Heyet Toplantısı"
+      ]
+    },
+    {
+      "id": "mev-5442-t14-s08",
+      "kazanim": "Okul çevresinde olağanüstü güvenlik durumu ile mülki amirin yetkilerini senaryoda birleştirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, okul çıkış saatinde okul çevresinde şiddetli bir asayiş olayı yaşanma ihtimalinin arttığını ve yerel kolluk kuvvetlerinin yetersiz kalabileceğini ilçe millî eğitim müdürü aracılığıyla kaymakama bildirmiştir. 5442 sayılı İl İdaresi Kanunu'nun 32. maddesi uyarınca kaymakamın kolluk teşkilatı üzerindeki yetki kullanımıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Emrindeki kolluk kuvvetlerine emir veremez; doğrudan okul müdürünü görevlendirir.",
+        "B": "Kolluk amiridir; olay önlenemezse hemen valiye bildirir ve yardım ister.",
+        "C": "Yalnızca ilçedeki jandarmayı görevlendirebilir; emniyete kesinlikle emir veremez.",
+        "D": "Olayın yargıya taşınmaması için Cumhuriyet savcısına bilgi vermeden gizler.",
+        "E": "İlçe belediye başkanından yazılı izin almadan hiçbir kolluk tedbiri alamaz."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı Kanun'un 32/a maddesine göre kaymakam, ilçe sınırları içinde bulunan genel ve özel kolluk kuvvet ve teşkilatının amiridir. 32/f maddesine göre çıkabilecek olayların emrindeki kolluk kuvvetleriyle önlenmesine olanak bulunmayacağı kanısına varırsa hemen valiye bilgi vererek yardım ister ve en yakın askerî komutanlara haber verir. En güçlü çeldirici olan C şıkkı emniyet teşkilatını yetki dışı bıraktığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Okul Güvenliği",
+        "Kolluk Amirliği"
+      ]
+    },
+    {
+      "id": "mev-5442-t14-s09",
+      "kazanim": "Heyet toplantısına mazeretsiz katılmamanın hukuki sonucunu senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yeni eğitim öğretim yılı öncesinde okul güvenliği, ulaşım ve kanunların tatbikatını görüşmek üzere kaymakam, 5442 sayılı Kanun'un 40. maddesine dayanarak ilçe idare şube başkanları ile belediye ve oda başkanlarını heyet toplantısına çağırmıştır. Bir şube başkanı geçerli mazereti olmaksızın toplantıya katılmamıştır. Bu durum kanunen nasıl nitelendirilir?",
+      "siklar": {
+        "A": "Çağrıya gelmemek kanunen vazifeden kaçınma sayılır.",
+        "B": "Mazeretsiz katılmama yalnızca nezaket kuralı ihlali sayılır.",
+        "C": "Kendisinin vekili olmasa da hiçbir yaptırım uygulanamaz.",
+        "D": "Kaymakamın toplantı çağırma yetkisi kanunda düzenlenmemiştir.",
+        "E": "Katılmayan kişi toplantıda alınan kararları reddetmiş sayılır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 40. maddesinde açıkça 'Toplantılar için yapılan çağrıya gelmemek vazifeden kaçınma sayılır. Toplantıda alınan kararlar valiye bildirilir.' hükmü yer almaktadır. Bu nedenle geçerli mazereti olmadan toplantıya katılmayan kamu görevlisinin davranışı vazifeden kaçınma olarak değerlendirilir. En güçlü çeldirici olan B şıkkı açık kanuni nitelemeyi hafiflettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 40",
+        "Vazifeden Kaçınma"
+      ]
+    },
+    {
+      "id": "mev-5442-t14-s10",
+      "kazanim": "Kaymakam ve valinin disiplin cezası verme ve üst mercie teklif yetkilerini karma senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçedeki okulda yürütülen teftiş sonucunda kaymakam, görevini ihmal ettiği belirlenen bir okul yöneticisi hakkında kınama cezası verilmesini uygun bulurken; aynı okulda daha ağır bir kusur işleyen başka bir görevli için ise aylıktan kesme cezası gerektiğini değerlendirmiştir. 5442 sayılı İl İdaresi Kanunu'nun 31. maddesine göre kaymakam bu iki kişi hakkında nasıl işlem yapar?",
+      "siklar": {
+        "A": "İki görevli hakkında da re'sen aylıktan kesme cezası vererek sicile işler.",
+        "B": "İkisine de ceza veremez; dosyaları doğrudan Millî Eğitim Bakanına gönderir.",
+        "C": "Kınamayı re'sen verir; aylıktan kesme için özel kanununa göre teklif yapar.",
+        "D": "Kınama için valinin onayını bekler; aylıktan kesmeyi re'sen kendisi verir.",
+        "E": "İki dosyayı da ilçe idare kurulunda yargılayıp kesin hüküm verir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 31. maddesine göre kaymakam, savunmasını aldıktan sonra uyarma ve kınama cezalarını re'sen verir ve uygular; daha ağır cezaların verilmesi için özel kanunu hükümlerine göre teklif ve talepte bulunur. Bu nedenle kınama cezasını re'sen vermesi, aylıktan kesme için teklif yapması hukuka uygundur. En güçlü çeldirici olan D şıkkı kaymakamın yetki sınırlarını tersine çevirdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5442",
+        "Madde 31",
+        "Re'sen Ceza ve Teklif"
+      ]
+    }
+  ]
+}

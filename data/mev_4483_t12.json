@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4483",
+  "modul_adi": "4483 Sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+  "test_no": 12,
+  "test_adi": "4483 Okul Müdürü, Müdür Yardımcısı ve Öğretmenlere İlişkin İzin Mercileri & Ast-Üst İştiraki Vaka Karma",
+  "sorular": [
+    {
+      "id": "mev-4483-t12-s01",
+      "kazanim": "4483 m.3/a uyarınca ilçede görevli memurlarda izin merciini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 3. maddesine göre ilçede görevli bir ilkokul müdürü, müdür yardımcısı veya öğretmen hakkında soruşturma izni vermeye yetkili merci aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İlçe millî eğitim müdürü",
+        "B": "İl millî eğitim müdürü",
+        "C": "İlçe kaymakamı",
+        "D": "İl valisi",
+        "E": "Millî Eğitim Bakanı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'un 3. maddesinin (a) bendine göre ilçede görevli memurlar ve diğer kamu görevlileri hakkında soruşturma izni vermeye yetkili merci kaymakamdır (büyükşehir belediye sınırları içindeki ilçeler dahil ilçe teşkilatlarında görevli okul personeli için). En güçlü çeldirici olan A şıkkındaki ilçe millî eğitim müdürü disiplin amiri olabilir ancak 4483 kapsamında soruşturma izni vermeye yetkili merci değildir.",
+      "ilgili_kavramlar": [
+        "4483 m.3/a",
+        "Kaymakam",
+        "İlçe Okul Personeli"
+      ]
+    },
+    {
+      "id": "mev-4483-t12-s02",
+      "kazanim": "4483 m.3/b uyarınca ilde ve merkez ilçede görevli memurlarda izin merciini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 3. maddesine göre ilde ve merkez ilçede görevli memurlar ve diğer kamu görevlileri hakkında soruşturma izni vermeye yetkili merci aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İlgili il müdürü",
+        "B": "Büyükşehir belediye başkanı",
+        "C": "Vali",
+        "D": "Bölge idare mahkemesi başkanı",
+        "E": "İçişleri Bakanı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'un 3. maddesinin (b) bendine göre ilde ve merkez ilçede görevli memurlar ve diğer kamu görevlileri hakkında soruşturma izni vermeye yetkili merci validir. Ayrıca merkez ilçede görevli okul müdürü ve öğretmenler bakımından da il merkezinde olduklarından izin mercii validir. En güçlü çeldirici olan B şıkkındaki il müdürü, okul personelinin hiyerarşik amiri olsa da 4483 uyarınca izin mercii değildir.",
+      "ilgili_kavramlar": [
+        "4483 m.3/b",
+        "Vali",
+        "İl ve Merkez İlçe"
+      ]
+    },
+    {
+      "id": "mev-4483-t12-s03",
+      "kazanim": "4483 m.10 uyarınca iştirak hâlinde işlenen suçlarda yargılama mercii kuralını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 10. maddesine göre bu Kanun kapsamındaki suçların iştirak hâlinde işlenmesi durumunda uygulanacak temel kural aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Her fail kendi statüsüne göre ayrı mahkemede yargılanır.",
+        "B": "Üst memur, ast memurun bağlı olduğu mahkemede yargılanır.",
+        "C": "Memur olan kişi, memur olmayan sivil şahısla genel mahkemede ayrılır.",
+        "D": "Tüm iştirakçiler doğrudan Danıştay İkinci Dairesinde birlikte yargılanır.",
+        "E": "Ast üstle, memur olmayan memurla aynı mahkemede yargılanır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'un 'İştirak halinde işlenen suçlar' başlıklı 10. maddesine göre bu Kanun kapsamındaki suçların iştirak hâlinde işlenmesi durumunda memur olmayan, memur olanla; ast memur, üst memurla aynı mahkemede yargılanır. En güçlü çeldirici olan A şıkkı, yargılama birliğini ve usul ekonomisini bozarak her failin ayrı mahkemede yargılanmasını öngördüğü için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.10",
+        "Ast-Üst İştiraki",
+        "Aynı Mahkemede Yargılanma"
+      ]
+    },
+    {
+      "id": "mev-4483-t12-s04",
+      "kazanim": "4483 m.3/f-g-a-b bentlerinde yetkili izin mercilerini öncüllerle çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 3. maddesine göre aşağıda belirtilen kamu görevlileri ve izin vermeye yetkili merciler eşleştirmelerinden hangileri doğrudur?\n\nI. İlçedeki bir ortaokulda görevli müdür yardımcısı — Kaymakam\nII. Merkez ilçedeki bir lisede görevli öğretmen — Vali\nIII. İlçedeki bir ilkokulda görevli okul müdürü — İlçe millî eğitim müdürü",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'un 3. maddesine göre ilçede görevli müdür yardımcısı hakkında kaymakam (m.3/a, I doğru), ilde ve merkez ilçede görevli öğretmen hakkında vali (m.3/b, II doğru) yetkilidir. III. öncül yanlıştır çünkü ilçede görevli okul müdürü hakkında soruşturma izni vermeye yetkili merci ilçe millî eğitim müdürü değil ilçe kaymakamıdır. En güçlü çeldirici olan E şıkkı disiplin amiri ile izin merciini karıştırdığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.3/a-b",
+        "Yetkili İzin Mercii",
+        "Okul Yöneticileri"
+      ]
+    },
+    {
+      "id": "mev-4483-t12-s05",
+      "kazanim": "4483 m.3/son uyarınca izin vermeye yetkili mercilerin yokluğunda vekili ve ast-üst kuralını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 3. maddesinin son fıkralarına göre ast ve üst memurun aynı suça iştiraki hâlinde izin vermeye yetkili merciin belirlenmesiyle ilgili;\n\nI. Ast memur ve üst memurun aynı fiile iştiraki hâlinde izin, üst memurun bağlı olduğu merciden istenir.\nII. İzin vermeye yetkili merciin yokluğunda bu yetkiyi vekilleri kullanır.\nIII. İlçe memuru ile kaymakamın iştiraki hâlinde izin ilçe kaymakamı tarafından verilir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'un 3. maddesine göre yetkili merciin yokluğunda vekilleri bu yetkiyi kullanır (II doğru). Ayrıca ast memur ile üst memurun aynı fiile iştiraki hâlinde soruşturma izni üst memurun bağlı olduğu merciden istenir (I doğru). III. öncül yanlıştır çünkü kaymakam hem kendisi hakkında izin veremez hem de üst memur olarak kaymakam hakkında izin mercii validir (m.3/d veya il düzeyinde üst merci).",
+      "ilgili_kavramlar": [
+        "4483 m.3",
+        "Üst Memurun Mercii",
+        "Vekil İzin Mercii"
+      ]
+    },
+    {
+      "id": "mev-4483-t12-s06",
+      "kazanim": "4483 m.5 uyarınca ön incelemeyi yapacak görevlilerin niteliklerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 5. maddesine göre okul müdürü veya öğretmen hakkında ön inceleme görevlisi görevlendirilmesiyle ilgili;\n\nI. Ön inceleme bizzat izin vermeye yetkili merci tarafından yapılabilir.\nII. Yetkili merci, denetim elemanlarını veya hakkında inceleme yapılanın üstü konumundaki memurları görevlendirebilir.\nIII. Hakkında inceleme yapılan öğretmenin astı konumundaki memur ön incelemeci olarak görevlendirilebilir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 5. maddesine göre izin vermeye yetkili merci ön incelemeyi bizzat yapabileceği gibi (I), görevlendireceği bir veya birkaç denetim elemanı ile hakkında inceleme yapılanın üstü konumundaki memur ve kamu görevlilerinden bir veya birkaçına da yaptırabilir (II). İnceleme yapılanın astı konumundaki bir memurun ön incelemeci yapılması Kanun'un hiyerarşik tarafsızlık ilkesine aykırıdır (III yanlış).",
+      "ilgili_kavramlar": [
+        "4483 m.5",
+        "Ön İnceleme Görevlisi",
+        "Üst Konum Şartı"
+      ]
+    },
+    {
+      "id": "mev-4483-t12-s07",
+      "kazanim": "4483 m.3 ve m.10 kapsamında okul ve ilçe düzeyindeki yanlış ifadeyi belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'a göre okul personeli ve iştirak hâlinde işlenen suçlarla ilgili aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Öğretmen ile sivil vatandaş aynı suça iştirak ederse memur olmayan, memur olanla aynı mahkemede yargılanır.",
+        "B": "İlçedeki okul müdürü ile kaymakam aynı suça iştirak ederse izin mercii üst memura göre belirlenir.",
+        "C": "Soruşturma izni verilmemesi kararına karşı şikâyetçi 10 gün içinde itiraz edebilir.",
+        "D": "Ön inceleme ile görevlendirilen kişi, inceleme sırasında 4483 m.6 uyarınca bilgi toplayabilir.",
+        "E": "İlçe millî eğitim müdürlüğünde görevli şube müdürü hakkında izin mercii bakanlık müsteşarıdır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'un 3/a bendine göre ilçede görevli memurlar (ilçe şube müdürü dahil) hakkında soruşturma izni vermeye yetkili merci kaymakamdır. Ayrıca günümüzde bakanlık müsteşarı unvanı kaldırılmıştır. Dolayısıyla E şıkkındaki ifade kesinlikle söylenemez. En güçlü çeldirici olan A şıkkı 10. maddedeki memur olmayanla memurun aynı mahkemede yargılanması kuralını doğru ifade etmektedir.",
+      "ilgili_kavramlar": [
+        "4483 m.3/a ve m.10",
+        "Şube Müdürü",
+        "İştirak Kuralı"
+      ]
+    },
+    {
+      "id": "mev-4483-t12-s08",
+      "kazanim": "Okul müdürü ve sivil yüklenicinin aynı suça iştirakinde yargılama merciini senaryoda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçedeki lisenin onarım ihalesinde okul müdürü, müdür yardımcısı ve özel bir inşaat şirketinin sahibi (sivil şahıs) birlikte hareket ederek kamu zararına yol açtıkları iddiasıyla şikâyet edilmiştir. 4483 sayılı Kanun m.3 ve m.10 birlikte değerlendirildiğinde soruşturma izni mercii ve yargılama yeri hakkında hangisi doğrudur?",
+      "siklar": {
+        "A": "Okul müdürüne kaymakam izin verir; üçü de aynı mahkemede yargılanır.",
+        "B": "Sivil şahıs ayrı dosyada genel mahkemede; müdürler ayrı mahkemede yargılanır.",
+        "C": "Üçü için de önce İçişleri Bakanından soruşturma izni alınması zorunludur.",
+        "D": "Müdür yardımcısına okul müdürü, okul müdürüne ilçe millî eğitim müdürü izin verir.",
+        "E": "Kamu zararı olduğu için tüm şüpheliler doğrudan Danıştay'da yargılanır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 3/a bendine göre ilçedeki okul müdürü ve müdür yardımcısı hakkında soruşturma izni vermeye yetkili merci ilçe kaymakamıdır. Kanun'un 10. maddesine göre de bu Kanun kapsamındaki suçların iştirak hâlinde işlenmesi durumunda memur olmayan (sivil yüklenici), memur olanla; ast memur (müdür yardımcısı), üst memurla (okul müdürü) aynı mahkemede yargılanır. En güçlü çeldirici olan B şıkkı iştirak birliğini bozduğu için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.3/a ve m.10",
+        "Sivil İştirakçi",
+        "Okul Onarım İhalesi"
+      ]
+    },
+    {
+      "id": "mev-4483-t12-s09",
+      "kazanim": "İlçe okul müdürü ile kaymakamın aynı suça iştirakinde izin merciini ve mahkemeyi senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçedeki halk eğitimi merkezinin açılış harcamalarıyla ilgili olarak merkez müdürü ve ilçe kaymakamının birlikte görev suçu işledikleri iddia edilmiştir. Soruşturma izni verilmesi kesinleştiğinde 4483 sayılı Kanun m.10, m.12 ve m.13'e göre izin vermeye yetkili merci ve iki görevlinin yargılanacağı mahkeme hangisidir?",
+      "siklar": {
+        "A": "İzin mercii kaymakamdır; ikisi de ilçe asliye ceza mahkemesinde yargılanır.",
+        "B": "İzin mercii validir; ikisi de il ağır ceza mahkemesinde yargılanır.",
+        "C": "İzin mercii ilçe millî eğitim müdürüdür; ikisi de il asliye ceza mahkemesinde yargılanır.",
+        "D": "Merkez müdürü ilçede, kaymakam ise il ağır ceza mahkemesinde ayrı ayrı yargılanır.",
+        "E": "İzin mercii TBMM Başkanıdır; ikisi de Yargıtay ilgili ceza dairesinde yargılanır."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'un 3. maddesine göre ast-üst iştirakinde izin mercii üst memurun bağlı olduğu mercidir; kaymakam hakkında ilde görevli üst merci olan vali (m.3/d veya il valisi) yetkilidir. Kanun'un 10. maddesi gereğince ast memur (merkez müdürü), üst memurla (kaymakam) aynı mahkemede yargılanır. 13. madde uyarınca kaymakam için görevli mahkeme il ağır ceza mahkemesi olduğundan ikisi de il ağır ceza mahkemesinde yargılanır. D şıkkı dosyaları ayırdığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.3-10-13",
+        "Kaymakam İştiraki",
+        "İl Ağır Ceza Mahkemesi"
+      ]
+    },
+    {
+      "id": "mev-4483-t12-s10",
+      "kazanim": "Merkez ilçe öğretmeni hakkında valinin görevlendirdiği ön inceleme sürecini değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilin merkez ilçesindeki Anadolu lisesinde görevli bir öğretmen hakkında veli şikâyeti üzerine 4483 sayılı Kanun kapsamında ön inceleme başlatılacaktır. Vali, ön incelemeyi yapmak üzere aynı lisede görevli bir memuru (öğretmenin astı konumunda) görevlendirmek istemektedir. 4483 sayılı Kanun m.3 ve m.5'e göre valinin bu işlemi hakkında hangisi doğrudur?",
+      "siklar": {
+        "A": "İzin mercii vali değil kaymakam olduğundan işlem başlangıçta yetkisizdir.",
+        "B": "Doğrudur; vali istediği herhangi bir kamu görevlisini ön incelemeci yapabilir.",
+        "C": "Doğrudur; aynı okulda çalışan personel olayı daha yakından bileceği için uygundur.",
+        "D": "Yanlıştır; denetim elemanı veya üst konumda memur atanmalıdır.",
+        "E": "Yanlıştır; merkez ilçedeki öğretmenler için ön incelemeyi yalnızca savcı yapar."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'un 3/b bendine göre merkez ilçedeki öğretmen hakkında vali yetkilidir. Ancak Kanun'un 5. maddesine göre vali ön incelemeyi bizzat yapabilir ya da denetim elemanları veya hakkında inceleme yapılanın üstü konumundaki memur ve kamu görevlilerinden bir veya birkaçına yaptırabilir. Ast konumundaki bir memurun görevlendirilmesi 5. maddeye aykırıdır. En güçlü çeldirici olan A şıkkı merkez ilçe için kaymakamı yetkili saydığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.3/b ve m.5",
+        "Merkez İlçe Öğretmeni",
+        "Ön İnceleme Yetkisi"
+      ]
+    }
+  ]
+}

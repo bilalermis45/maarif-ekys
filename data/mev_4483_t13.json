@@ -1,0 +1,220 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-4483",
+  "modul_adi": "4483 Sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+  "test_no": 13,
+  "test_adi": "4483 Süreler (30+15 Gün Karar, 10 Gün İtiraz, 3 Ay Kesin Karar) ve İtiraz Mercileri Karşılaştırma Karma",
+  "sorular": [
+    {
+      "id": "mev-4483-t13-s01",
+      "kazanim": "4483 m.7 uyarınca soruşturma izni karar süresini ve zorunlu hâllerdeki uzatmayı bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 7. maddesine göre yetkili merci, soruşturma izni konusundaki kararını suçun öğrenilmesinden itibaren ön inceleme dahil en geç kaç gün içinde verir ve zorunlu hâllerde bu süre en fazla kaç gün uzatılabilir?",
+      "siklar": {
+        "A": "15 gün — En fazla 15 gün",
+        "B": "30 gün — En fazla 15 gün",
+        "C": "30 gün — En fazla 30 gün",
+        "D": "45 gün — En fazla 15 gün",
+        "E": "60 gün — En fazla 30 gün"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'un 7. maddesine göre yetkili merci, soruşturma izni konusundaki kararını suçun öğrenilmesinden itibaren ön inceleme dahil en geç otuz (30) gün içinde verir. Bu süre, zorunlu hâllerde on beş (15) günü geçmemek üzere bir defa uzatılabilir. En güçlü çeldirici olan C şıkkındaki 30+30 gün, Kanun'un öngördüğü tek seferlik 15 günlük uzatma sınırını aşmaktadır.",
+      "ilgili_kavramlar": [
+        "4483 m.7",
+        "30+15 Gün Süresi",
+        "Bir Defa Uzatma"
+      ]
+    },
+    {
+      "id": "mev-4483-t13-s02",
+      "kazanim": "4483 m.9 uyarınca itiraz süresi ile itirazı karara bağlama süresini birlikte bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 9. maddesine göre soruşturma izni kararlarına karşı itiraz süresi ile yetkili yargı merciinin itirazı kesin olarak karara bağlama süresi sırasıyla aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "10 gün — 3 ay",
+        "B": "7 gün — 30 gün",
+        "C": "10 gün — 45 gün",
+        "D": "15 gün — 3 ay",
+        "E": "30 gün — 6 ay"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 9. maddesine göre yetkili merciin kararına karşı itiraz süresi, kararın tebliğinden itibaren on (10) gündür. İtirazlar, öncelikle incelenir ve en geç üç (3) ay içinde karara bağlanır; verilen kararlar kesindir. En güçlü çeldirici olan B şıkkındaki 7 gün, 657 sayılı Kanun'daki disiplin cezalarına itiraz süresidir ve 4483 sınav sorularında sıkça tuzak olarak kullanılır.",
+      "ilgili_kavramlar": [
+        "4483 m.9",
+        "10 Gün İtiraz",
+        "3 Ay Kesin Karar"
+      ]
+    },
+    {
+      "id": "mev-4483-t13-s03",
+      "kazanim": "4483 m.7/1'de yer alan 30 günlük sürenin başlangıç anını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun'un 7. maddesine göre yetkili merciin soruşturma izni verilmesine veya verilmemesine ilişkin kararı vermek için sahip olduğu 30 günlük süre hangi tarihten itibaren işlemeye başlar?",
+      "siklar": {
+        "A": "Suçun işlendiği iddia edilen günden",
+        "B": "Ön inceleme raporunun teslim edildiği günden",
+        "C": "Savcılığın ilk ihbarı aldığı günden",
+        "D": "Suçun 4. maddeye göre öğrenilmesinden",
+        "E": "Şikâyetçinin dilekçeyi yazdığı günden"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'un 7. maddesinin birinci fıkrasına göre yetkili merci, soruşturma izni konusundaki kararını suçun 4. maddenin birinci fıkrasına göre öğrenilmesinden itibaren ön inceleme dahil en geç otuz gün içinde verir. En güçlü çeldirici olan B şıkkındaki ön inceleme raporunun teslim tarihi yanlıştır çünkü 30 günlük süre ön inceleme süresini de içine alacak şekilde baştan itibaren işler.",
+      "ilgili_kavramlar": [
+        "4483 m.7/1 ve m.4/1",
+        "Sürenin Başlangıcı",
+        "Ön İnceleme Dahil"
+      ]
+    },
+    {
+      "id": "mev-4483-t13-s04",
+      "kazanim": "4483 m.7 ve m.9 süre kurallarını öncüllerle karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'daki sürelerle ilgili olarak aşağıdakilerden hangileri doğrudur?\n\nI. 30 günlük karar süresi, zorunlu hâllerde 15 günü geçmemek üzere en fazla bir defa uzatılabilir.\nII. İtiraz süresi olan 10 gün, kararın verildiği tarihten değil tebliği tarihinden itibaren başlar.\nIII. İtiraz merciinin en geç 3 ay içinde vereceği karara karşı temyiz yolu açıktır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun'un 7. maddesi gereğince 30 günlük karar süresi zorunlu hâllerde 15 günü geçmemek üzere bir defa uzatılabilir (I doğru). 9. madde gereğince 10 günlük itiraz süresi kararın tebliğinden itibaren işlemeye başlar (II doğru). Ancak itiraz üzerine verilen kararlar kesindir; yani temyiz yolu kapalıdır (III yanlış). En güçlü çeldirici olan E şıkkı kesinlik kuralını göz ardı ettiği için hatalıdır.",
+      "ilgili_kavramlar": [
+        "4483 m.7 ve m.9",
+        "Tebliğ Tarihi",
+        "Kesinlik Kuralı"
+      ]
+    },
+    {
+      "id": "mev-4483-t13-s05",
+      "kazanim": "Danıştay 2. Dairesi ve Bölge İdare Mahkemesi itiraz mercilerini eşleştirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 9. maddesine göre aşağıdaki kamu görevlilerinden hangileri hakkında verilen soruşturma izni kararlarına karşı itiraz **Bölge İdare Mahkemesinde** incelenir?\n\nI. Kaymakamın izin verdiği ilçedeki okul müdürü (m.3/a)\nII. Valinin izin verdiği merkez ilçedeki şube müdürü (m.3/b)\nIII. İçişleri Bakanının izin verdiği büyükşehir belediye başkanı (m.3/h)",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'un 9. maddesi uyarınca 3. maddenin (e), (f), (g) (Cumhurbaşkanınca verilen izin hariç) ve (h) bentlerinde sayılanlar için itiraza Danıştay İkinci Dairesi; diğer tüm bentler için yetkili merciin yargı çevresinde bulunduğu Bölge İdare Mahkemesi bakar. Dolayısıyla m.3/a (I) ve m.3/b (II) kapsamındaki görevliler için itiraz mercii Bölge İdare Mahkemesidir. III. öncüldeki büyükşehir belediye başkanı (m.3/h) için Danıştay İkinci Dairesi yetkilidir.",
+      "ilgili_kavramlar": [
+        "4483 m.9/4",
+        "Bölge İdare Mahkemesi",
+        "Danıştay 2. Dairesi"
+      ]
+    },
+    {
+      "id": "mev-4483-t13-s06",
+      "kazanim": "657 disiplin süreleri ile 4483 soruşturma izni sürelerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Bir okul yöneticisinin mevzuat sınavında sıkça karıştırılan süreleri karşılaştırdığı varsayıldığında, 4483 sayılı Kanun açısından aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Soruşturma izni verilmesi veya verilmemesi kararı en geç 30 günde verilir.",
+        "B": "30 günlük karar süresi zorunlu hâllerde 15 günü geçmemek üzere uzatılır.",
+        "C": "Soruşturma izni kararına karşı itiraz süresi tebliğden itibaren 7 gündür.",
+        "D": "İtirazlar öncelikle incelenir ve en geç 3 ay içinde karara bağlanır.",
+        "E": "İtiraz mercilerinin verdiği kararlar kesin olup temyiz edilemez."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'un 9. maddesine göre yetkili merciin soruşturma izni verilmesine veya verilmemesine ilişkin kararına karşı itiraz süresi kararın tebliğinden itibaren 7 gün değil, 10 gündür. 7 günlük itiraz süresi 657 sayılı Devlet Memurları Kanunu'nun 135. maddesindeki disiplin cezalarına itiraz süresidir. Dolayısıyla C şıkkındaki ifade yanlıştır. En güçlü çeldirici olan B şıkkı ise 4483 m.7'deki uzatma kuralını doğru ifade etmektedir.",
+      "ilgili_kavramlar": [
+        "4483 ve 657 Karşılaştırması",
+        "10 Gün - 7 Gün Ayrımı",
+        "İtiraz Süreleri"
+      ]
+    },
+    {
+      "id": "mev-4483-t13-s07",
+      "kazanim": "Soruşturma izni kararlarının bildirim ve itiraz sahiplerini birlikte çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 9. maddesine göre aşağıdaki eşleştirmelerden hangileri doğrudur?\n\nI. Soruşturma izni verilmesi kararı → Hakkında inceleme yapılan memur itiraz edebilir.\nII. Soruşturma izni verilmemesi kararı → Cumhuriyet başsavcılığı itiraz edebilir.\nIII. İşleme koymama kararı → Şikâyetçi itiraz edebilir.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'un 9. maddesinin ikinci fıkrasına göre; soruşturma izni verilmesine ilişkin karara karşı hakkında inceleme yapılan memur veya diğer kamu görevlisi (I), soruşturma izni verilmemesine ilişkin karara karşı Cumhuriyet başsavcılığı veya şikâyetçi (II), yetkili mercilerce verilen işleme koymama kararına karşı ise şikâyetçi (III) itiraz yoluna gidebilir. En güçlü çeldirici olan A şıkkı şikâyetçinin işleme koymama kararına itiraz hakkını dışarıda bıraktığı için eksiktir.",
+      "ilgili_kavramlar": [
+        "4483 m.9/2",
+        "İtiraz Hakkı Sahipleri",
+        "İşleme Koymama"
+      ]
+    },
+    {
+      "id": "mev-4483-t13-s08",
+      "kazanim": "30+15 günlük sürenin takvim hesabını okul müdürü vakasında uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede görevli okul müdürü hakkındaki görev suçu iddiası, kaymakamlık tarafından 1 Nisan tarihinde 4483 m.4 uyarınca öğrenilmiştir. Ön incelemenin tamamlanabilmesi için zorunlu bir hâl doğmuş ve süre bir defa uzatılmıştır. 4483 sayılı Kanun m.7'ye göre kaymakamlık ön inceleme dahil en geç toplam kaç gün içinde karar vermelidir ve süre ikinci kez uzatılabilir mi?",
+      "siklar": {
+        "A": "Toplam 45 gün içinde karar verilir; ikinci kez uzatılamaz.",
+        "B": "Toplam 60 gün içinde karar verilir; bir kez daha uzatılabilir.",
+        "C": "Toplam 30 gün içinde karar verilir; süre kesinlikle uzatılamaz.",
+        "D": "Toplam 45 gün içinde karar verilir; gerekirse 15 gün daha uzatılır.",
+        "E": "Toplam 90 gün içinde karar verilir; üçüncü uzatma için valilik onaylar."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 7. maddesine göre yetkili merci soruşturma izni kararını suçun öğrenilmesinden itibaren ön inceleme dahil en geç 30 gün içinde verir. Bu süre zorunlu hâllerde 15 günü geçmemek üzere 'bir defa' uzatılabilir. Dolayısıyla toplam azami süre 30 + 15 = 45 gündür ve ikinci kez uzatılması mümkün değildir. En güçlü çeldirici olan D şıkkı toplam 45 günü doğru verip ikinci uzatmaya izin verdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.7",
+        "Azami 45 Gün",
+        "Tek Seferlik Uzatma"
+      ]
+    },
+    {
+      "id": "mev-4483-t13-s09",
+      "kazanim": "Tebliğden itibaren 10 günlük itiraz süresinin aşımını vaka senaryosunda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir merkez ilçe ilkokulunda görevli öğretmen hakkında vali tarafından 'soruşturma izni verilmesine' karar verilmiştir. Karar 10 Haziran tarihinde öğretmene usulüne uygun şekilde tebliğ edilmiştir. Öğretmen, 25 Haziran tarihinde Bölge İdare Mahkemesine itiraz dilekçesi sunmuştur. 4483 sayılı Kanun m.9 ve m.11'e göre bu itiraz ve sonraki aşama hakkında hangisi doğrudur?",
+      "siklar": {
+        "A": "15 günlük süre içinde verildiği için Bölge İdare Mahkemesi itirazı kabul eder.",
+        "B": "Vali kararı yanlış olduğundan süre geçse de Danıştay dosyayı inceler.",
+        "C": "10 günlük süre geçtiğinden izin kesinleşir; dosya başsavcılığa gönderilir.",
+        "D": "Süre 30 gün olduğundan itiraz zamanındadır ve 3 ay içinde karara bağlanır.",
+        "E": "Öğretmen 10 gün içinde aynı valiliğe yeniden başvurarak süreyi yeniler."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'un 9. maddesine göre itiraz süresi kararın tebliğinden itibaren 10 gündür. 10 Haziran'da tebliğ edilen karara karşı 25 Haziran'da (15 gün sonra) yapılan itiraz süresindedir sayılamaz. Süresi içinde itiraz edilmediği için soruşturma izni kesinleşir ve 11. madde uyarınca dosya derhâl yetkili ve görevli Cumhuriyet başsavcılığına gönderilir. En güçlü çeldirici olan A şıkkı 15 günlük uzatma süresini itiraz süresiyle karıştırmıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.9 ve m.11",
+        "Süre Aşımı",
+        "İznin Kesinleşmesi"
+      ]
+    },
+    {
+      "id": "mev-4483-t13-s10",
+      "kazanim": "İtiraz mercii ve karar kesinliğini iki farklı kamu görevlisi üzerinden karşılaştırma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Aynı ilde iki ayrı soruşturma izni kararı verilmiştir: Birinci karar, bir ilçede görevli okul müdürü hakkında kaymakam tarafından verilmiş; ikinci karar ise ilçe belediye başkanı hakkında İçişleri Bakanı tarafından verilmiştir. Her iki karara karşı da 10 günlük süre içinde itiraz edilmiştir. 4483 sayılı Kanun m.9'a göre bu itirazları inceleyecek merciler ve azami karar süreleri aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+      "siklar": {
+        "A": "Her ikisi de Bölge İdare Mahkemesi — En geç 30 gün",
+        "B": "Her ikisi de Danıştay İkinci Dairesi — En geç 3 ay",
+        "C": "İlki Danıştay 2. Dairesi, ikincisi BİM — En geç 60 gün",
+        "D": "İlki BİM (30 gün), ikincisi Danıştay 2. Dairesi (3 ay)",
+        "E": "İlki BİM, ikincisi Danıştay 2. Dairesi (ikisi de 3 ay)"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'un 9. maddesine göre 3. maddenin (e), (f), (g) (Cumhurbaşkanınca verilen izin hariç) ve (h) bentlerindekiler için itiraza Danıştay İkinci Dairesi; diğerleri için yetkili merciin yargı çevresinde bulunduğu Bölge İdare Mahkemesi bakar. İlçedeki okul müdürü m.3/a kapsamında olduğundan Bölge İdare Mahkemesi, ilçe belediye başkanı m.3/h kapsamında olduğundan Danıştay İkinci Dairesi yetkilidir. Her iki merci de itirazı en geç 3 ay içinde kesin olarak karara bağlar. D şıkkı BİM süresini 30 gün sandığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "4483 m.9/4 ve son",
+        "BİM ve Danıştay Ayrımı",
+        "İkisi de 3 Ay"
+      ]
+    }
+  ]
+}
