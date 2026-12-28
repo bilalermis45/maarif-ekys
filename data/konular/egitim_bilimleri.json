@@ -200,6 +200,14 @@
         {
           "baslik": "Öğrenen Okul, Süper Liderlik ve Sinerjik Yönetim",
           "icerik": "Günümüz okul yöneticisinin vizyon-misyon geliştirmesi, önce kendini sonra personelini geliştiren 'süper lider' özellikleri taşıması, okulunu 'öğrenen organizasyon'a dönüştürmesi, ekip ruhuyla 'sinerjik yönetim' sergilemesi, gerektiğinde yetki devretmesi ve yeni teknolojileri okula kazandırarak katılımcı-demokratik bir yapı kurması beklenir."
+        },
+        {
+          "baslik": "Çağdaş Liderlik Stilleri ve Durumsal Modeller",
+          "icerik": "Öğretimsel liderlik doğrudan sınıf içi öğrenme ve program geliştirme odağındadır. Dönüşümcü (transformasyonel) liderlik vizyon ve ilhamla okul kültürünü dönüştürürken; etkileşimci (transaksiyonel) liderlik ödül-ceza ve görev takaslarına dayanır. Dağıtımcı (paylaşımcı) liderlik liderliği öğretmen ve zümrelere yayar; Hersey-Blanchard durumsal liderliği ise astların olgunluk düzeyine göre yönlendirme/destek derecesini uyarlar.",
+          "kodlama": {
+            "kod": "ÖDÜL-DÖNÜŞ-DAĞIT",
+            "acilim": "Etkileşimci = Ödül/takas; Dönüşümcü = Vizyon/dönüşüm; Dağıtımcı = Liderliği ekibe yayma; Öğretimsel = Öğrenme odağı."
+          }
         }
       ],
       "sinav_tuzagi": "Katz'ın üçlü yeterlik sınıflamasında 'okulun politikalarını ve bütçe-bina prosedürlerini yürütmek' teknik yeterlik iken, 'okulu toplum ve eğitim sistemi içinde bütünlüklü olarak görüp kuramsal gelişmeleri yorumlamak' kavramsal yeterliktir. Ayrıca Drucker'ın karar alma ilkesinde etkili kararın 'olgular üzerinde kolay uzlaşmadan değil, birbiriyle çelişen düşüncelere dayanan bir yargıdan' kaynaklandığı vurgusu sınavda tuzak öncül olarak sorulabilir.",
@@ -385,6 +393,150 @@
         ],
         "dogru_index": 2,
         "aciklama": "Toplumsal Çözülme Teorisi'ne göre okul toplumun aynasıdır ve okul güvenliği içinde bulunduğu toplumun ve ailenin güvenliğinden bağımsız ele alınamaz (okul güvenliği = toplum güvenliği + aile güvenliği)."
+      }
+    },
+    {
+      "id": "konu-eb-06",
+      "ders_id": "egitim-bilimleri",
+      "unit_id": "eb-yonetici",
+      "baslik": "Eğitimde Etik, Yönetici Etiği ve 5176 Etik İlkeleri",
+      "alt_baslik": "Etik Kuramları • Etik İkilemler • Kamu Görevlileri Etik Davranış İlkeleri",
+      "sure_dk": 10,
+      "ozet": "Okul yöneticileri sınırlı kaynak, veli baskısı ve öğretmen beklentileri arasında sürekli etik kararlar verir. EKYS'de temel etik kuramları (sonuçsal/deontolojik/erdem etiği) ile 5176 sayılı Kanun kapsamındaki kamu etiği ilkeleri sıkça sorulur.",
+      "hafiza_sifresi": {
+        "kod": "SO-DE-ER",
+        "sembol": "⚖️",
+        "acilim": "SOnuçsal (Teleolojik = yarar/sonuç), DEontolojik (Kant = ödev/kural), ERdem etiği (Aristoteles = karakter/ahlak)."
+      },
+      "kilit_maddeler": [
+        {
+          "baslik": "Temel Etik Kuramları",
+          "icerik": "Teleolojik (sonuçsal/faydacı) etik eylemin doğurduğu sonuca ve en çok kişi için en büyük yarara bakar. Deontolojik (ödev) etik sonuçtan bağımsız olarak evrensel ahlak kurallarına uymayı esas alır. Erdem etiği ise kurallardan çok yöneticinin dürüstlük, adalet ve ölçülülük gibi karakter özelliklerine odaklanır.",
+          "kodlama": {
+            "kod": "SONUÇ • ÖDEV • KARAKTER",
+            "acilim": "Teleolojik = Sonuç; Deontolojik = Ödev/kural; Erdem = Karakter."
+          }
+        },
+        {
+          "baslik": "5176 Sayılı Kanun ve Kamu Görevlileri Etik Kurulu",
+          "icerik": "Kamu Görevlileri Etik Kurulu 11 üyeden oluşur; üyeleri Cumhurbaşkanınca 4 yıllığına atanır. Kamu görevlileri göreve başlarken 1 ay içinde Etik Sözleşmesini imzalayarak özlük dosyasına koydurur.",
+          "kodlama": {
+            "kod": "11 ÜYE • 4 YIL • 1 AY",
+            "acilim": "Etik Kurulu 11 üye, görev süresi 4 yıl, Etik Sözleşmesi imzalama süresi 1 aydır."
+          }
+        },
+        {
+          "baslik": "Hediye Alma Yasağı ve Çıkar Çatışmasından Kaçınma",
+          "icerik": "Kamu görevlileri tarafsızlığını ve kararını etkileyebilecek hiçbir hediye veya menfaati kabul edemez. Yalnızca kitap, dergi, makale, kaset, takvim, cd gibi sembolik eğitim/kültür materyalleri ile resmî protokol hediyeleri istisnadır.",
+          "kodlama": {
+            "kod": "KİTAP HARİÇ HEDİYE YOK",
+            "acilim": "Tarafsızlığı etkileyecek hediye yasaktır; yalnızca kitap/dergi/protokol sembolleri istisnadır."
+          }
+        },
+        {
+          "baslik": "Okul Yöneticisinin Etik İkilemleri",
+          "icerik": "Adalet vs. Merhamet, Birey vs. Topluluk, Kısa Vade vs. Uzun Vade ve Doğruluk vs. Sadakat ikilemlerinde okul müdürü önce öğrencinin yüksek yararını, mevzuatı ve şeffaflığı birlikte gözetmelidir.",
+          "kodlama": {
+            "kod": "ÖĞRENCİ YARARI + ŞEFFAFLIK",
+            "acilim": "Etik ikilemde ilk pusula çocuğun/öğrencinin yüksek yararı ve eşitliktir."
+          }
+        }
+      ],
+      "gunluk_hayat_ornegi": {
+        "baslik": "Kantin İhalesi Öncesi Veli Hediyesi",
+        "senaryo": "Okul kantin ihalesine girecek bir işletmeci, ihale öncesi müdürün odasına pahalı bir kahve makinesi bırakmak ister. Müdür, 5176 sayılı Kanun ve çıkar çatışması ilkesi gereği hediyeyi kesin bir dille reddeder ve durumu tutanak altına alır."
+      },
+      "sinav_tuzagi": "5176 sayılı Kanun kapsamına Cumhurbaşkanı, TBMM üyeleri, TSK mensupları, yargı mensupları ve üniversite öğretim elemanları dâhil DEĞİLDİR; öğretmen ve okul yöneticileri ise kapsamdadır.",
+      "basit_anlatim": {
+        "ozet": "Etik ilkeler, mevzuatın boşluk bıraktığı yerde yöneticinin yönünü gösteren pusuladır.",
+        "adimlar": [
+          "Etik kuramları: Sonuçsal (yarar), Deontolojik (kural/ödev), Erdem (karakter).",
+          "5176 Etik Kurulu 11 üyeli/4 yıllıktır; memur 1 ay içinde Etik Sözleşmesi imzalar.",
+          "Tarafsızlığı zedeleyen her türlü hediye ve çıkar çatışması kesinlikle yasaktır."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "5176 sayılı Kamu Görevlileri Etik Kurulu Kanunu'na göre yeni göreve başlayan bir kamu görevlisi Etik Sözleşmesini en geç hangi süre içinde imzalayarak özlük dosyasına koydurur?",
+        "secenekler": [
+          "7 gün içinde",
+          "15 gün içinde",
+          "1 ay içinde",
+          "3 ay içinde"
+        ],
+        "dogru_index": 2,
+        "aciklama": "Kamu Görevlileri Etik Davranış İlkeleri Yönetmeliği uyarınca kamu görevlileri göreve başladıktan sonra en geç 1 ay içinde Etik Sözleşmesini imzalar."
+      }
+    },
+    {
+      "id": "konu-eb-07",
+      "ders_id": "egitim-bilimleri",
+      "unit_id": "eb-insan-kaynaklari",
+      "baslik": "Örgütsel Davranış, Motivasyon Kuramları ve Çatışma Yönetimi",
+      "alt_baslik": "Maslow • Herzberg • Vroom • Adams • Çatışma Stilleri • Örgütsel Bağlılık ve Adalet",
+      "sure_dk": 12,
+      "ozet": "Okulda öğretmen motivasyonu, örgütsel adalet, bağlılık, vatandaşlık davranışı ve çatışma çözme stilleri EKYS Eğitim Bilimleri bölümünün en yüksek soru getiren konularındandır.",
+      "hafiza_sifresi": {
+        "kod": "İÇ-SÜREÇ-ÇATIŞ",
+        "sembol": "🔥",
+        "acilim": "İÇerik kuramları (Maslow, Herzberg, McClelland) \"Ne motive eder?\", SÜREÇ kuramları (Vroom, Adams) \"Nasıl motive eder?\" sorusunu yanıtlar."
+      },
+      "kilit_maddeler": [
+        {
+          "baslik": "İçerik (Kapsam) Motivasyon Kuramları",
+          "icerik": "Maslow 5 basamaklı İhtiyaçlar Hiyerarşisini (fizyolojik, güvenlik, ait olma, saygı, kendini gerçekleştirme) sunar. Herzberg'in Çift Etmen Kuramında hijyen etmenleri (maaş, fiziki şartlar) yokluğunda doyumsuzluk yaratır ama tek başına motive etmez; güdüleyici etmenler (başarı, tanınma, sorumluluk) gerçek motivasyon sağlar. McClelland başarma, bağlanma ve güç ihtiyacını vurgular.",
+          "kodlama": {
+            "kod": "HİJYEN = EKSİKLİĞİ BOZAR",
+            "acilim": "Herzberg: Maaş/çalışma koşulu hijyendir; takdir/başarı/sorumluluk güdüleyicidir."
+          }
+        },
+        {
+          "baslik": "Süreç Motivasyon Kuramları (Vroom & Adams)",
+          "icerik": "Vroom'un Beklenti Kuramında Motivasyon = Beklenti × Araçsallık × Değerlik (Valens) çarpımıdır; biri sıfırsa motivasyon sıfır olur. Adams'ın Eşitlik Kuramında ise çalışan kendi girdi/çıktı oranını başkalarıyla kıyaslar; eşitsizlik algılarsa çabasını düşürür.",
+          "kodlama": {
+            "kod": "VROOM = B × A × V",
+            "acilim": "Beklenti, Araçsallık ve Valens çarpılır; Adams ise adalet/eşitlik kıyaslamasına bakar."
+          }
+        },
+        {
+          "baslik": "Çatışma Yönetimi Stilleri (Rahim / Thomas-Kilmann)",
+          "icerik": "Beş temel stil vardır: Tümleştirme (İş birliği — kazan/kazan, en etkili kalıcı çözüm), Uzlaşma (karşılıklı taviz), Uyma (karşı tarafın isteğini kabul), Kaçınma (görmezden gelme/erteleme) ve Hükmetme (rekabet — kazan/kaybet, acil krizlerde).",
+          "kodlama": {
+            "kod": "TÜM-UZ-UY-KAÇ-HÜK",
+            "acilim": "Tümleştirme = Kazan-Kazan; Hükmetme = Kazan-Kaybet; Uzlaşma = Ortada buluşma."
+          }
+        },
+        {
+          "baslik": "Örgütsel Bağlılık, Adalet, Vatandaşlık ve Mobbing",
+          "icerik": "Meyer-Allen bağlılık türleri: Duygusal (istediği için kalır — en değerli), Devam (mecburiyet/maliyet), Normatif (vefa/ahlaki görev). Örgütsel vatandaşlık gönüllü ekstra rol davranışıdır. Mobbing (psikolojik yıldırma) ise en az 6 ay süren sistematik ve kasıtlı dışlama/baskı sürecidir.",
+          "kodlama": {
+            "kod": "DUY-DEV-NOR",
+            "acilim": "Duygusal (istek), Devam (zorunluluk), Normatif (vefa); Mobbing = Sistematik + en az 6 ay."
+          }
+        }
+      ],
+      "gunluk_hayat_ornegi": {
+        "baslik": "Ders Programı Çatışmasında Tümleştirme",
+        "senaryo": "İki zümre başkanı laboratuvar saatleri konusunda anlaşamaz. Müdür tek taraflı emir (hükmetme) vermek yerine iki zümreyi ortak masada buluşturup blok ders ve dönüşümlü kullanım planı geliştirerek tümleştirme (kazan-kazan) stratejisi uygular."
+      },
+      "sinav_tuzagi": "Herzberg kuramında \"yüksek maaş veya iyi bina öğretmenleri doğrudan yüksek düzeyde motive eder\" yargısı YANLIŞTIR; maaş ve fiziki şartlar hijyen faktörüdür, sadece doyumsuzluğu giderir.",
+      "basit_anlatim": {
+        "ozet": "Hijyen faktörleri arabanın lastiği gibidir (patlaksa gitmez), güdüleyiciler ise yakıttır.",
+        "adimlar": [
+          "Herzberg: Maaş hijyen faktörüdür, takdir ve sorumluluk gerçek motivasyon sağlar.",
+          "Çatışmada en sağlıklı uzun vadeli çözüm Tümleştirme (kazan-kazan) stilidir.",
+          "Örgütsel bağlılıkta en istendik tür Duygusal Bağlılıktır."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "Herzberg'in Çift Etmen Kuramına göre aşağıdakilerden hangisi hijyen faktörü değil, doğrudan güdüleyici (motive edici) bir etmendir?",
+        "secenekler": [
+          "Ücret ve ek ders ödemeleri",
+          "Okul binasının fiziki koşulları",
+          "Başarı, tanınma ve sorumluluk alma",
+          "Kurum içi çalışma yönetmelikleri"
+        ],
+        "dogru_index": 2,
+        "aciklama": "Herzberg'e göre ücret, fiziki şartlar ve kurum politikaları hijyen faktörüdür; başarı, takdir edilme, işin kendisi ve sorumluluk ise güdüleyici faktörlerdir."
       }
     }
   ]

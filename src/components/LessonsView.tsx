@@ -1,22 +1,29 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import {
   AlertTriangle,
+  ArrowLeft,
+  ArrowRight,
   BookOpen,
+  Check,
   CheckCircle2,
   ChevronDown,
   ChevronUp,
   Clock,
   Eye,
+  EyeOff,
   HelpCircle,
   KeyRound,
   Lightbulb,
   Loader2,
+  NotebookPen,
   RefreshCw,
   Search,
   Sparkles,
+  Star,
   Wand2,
+  X,
 } from 'lucide-react';
-import { fetchKbExcerpt, requestAiExplain } from '../api/aiClient';
+import { requestAiExplain } from '../api/aiClient';
 import { portalData, SUBJECT_MAP, SUBJECTS } from '../data/dataLoader';
 import { getConceptMapsForLesson } from '../data/lessonConceptMaps';
 import type {
@@ -34,7 +41,12 @@ interface LessonsViewProps {
   aiHealth: AiHealthStatus | null;
   onToggleCompleted: (lessonId: string) => void;
   onOpenAiConfig: () => void;
-  onLaunchAiQuizForTopic: (subjectId: SubjectId, unitId: string, unitTitle: string, topicFocus: string) => void;
+  onLaunchAiQuizForTopic: (
+    subjectId: SubjectId,
+    unitId: string,
+    unitTitle: string,
+    topicFocus: string
+  ) => void;
 }
 
 export const LessonsView: React.FC<LessonsViewProps> = ({
@@ -46,8 +58,10 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
 }) => {
   const [viewMode, setViewMode] = useState<'lessons' | 'codes'>('lessons');
   const [selectedSubject, setSelectedSubject] = useState<SubjectId | 'all'>('all');
+  const [onlyBookmarked, setOnlyBookmarked] = useState<boolean>(false);
   const [search, setSearch] = useState('');
   const [mobileListOpen, setMobileListOpen] = useState(false);
+
   const [activeLessonId, setActiveLessonId] = useState<string>(() => {
     try {
       const saved = window.localStorage.getItem('ekys_last_lesson_id_v1');
@@ -58,7 +72,6 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
     return portalData.lessons[0]?.id ?? '';
   });
 
-  // Persist last opened lesson so user resumes where they left off
   useEffect(() => {
     if (!activeLessonId) return;
     try {
@@ -82,6 +95,26 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
       return {};
     }
   });
+  const [showNoteBox, setShowNoteBox] = useState<boolean>(false);
+
+  // Codes tab: Active Recall ("Açılımları Gizle") & collapsible subject groups
+  const [hideCodeAnswers, setHideCodeAnswers] = useState<boolean>(false);
+  const [revealedCodes, setRevealedCodes] = useState<Record<string, boolean>>({});
+  const [collapsedSubjects, setCollapsedSubjects] = useState<Record<string, boolean>>({});
+
+  // Mini check state per lesson
+  const [miniSelected, setMiniSelected] = useState<Record<string, number>>({});
+
+  // "Basit Anlat" panel state
+  const [showSimplePanel, setShowSimplePanel] = useState(false);
+  const [confusionInput, setConfusionInput] = useState('');
+  const [aiLoading, setAiLoading] = useState(false);
+  const [aiError, setAiError] = useState<string | null>(null);
+  const [aiExplain, setAiExplain] = useState<{
+    lessonId: string;
+    modelUsed: string;
+    data: AiExplainPayload;
+  } | null>(null);
 
   const toggleBookmark = (id: string) => {
     setBookmarks((prev) => {
@@ -108,87 +141,68 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
     });
   };
 
-  // Mini check state per lesson
-  const [miniSelected, setMiniSelected] = useState<Record<string, number>>({});
-
-  // Source excerpt drawer
-  const [showExcerpt, setShowExcerpt] = useState(false);
-  const [excerptLoading, setExcerptLoading] = useState(false);
-  const [excerptData, setExcerptData] = useState<{ text: string; sources: string[] } | null>(
-    null
-  );
-
-  // "Anlamadım" panel state
-  const [showSimplePanel, setShowSimplePanel] = useState(false);
-  const [confusionInput, setConfusionInput] = useState('');
-  const [aiLoading, setAiLoading] = useState(false);
-  const [aiError, setAiError] = useState<string | null>(null);
-  const [aiExplain, setAiExplain] = useState<{
-    lessonId: string;
-    modelUsed: string;
-    sources: string[];
-    data: AiExplainPayload;
-  } | null>(null);
+  const bookmarkCount = Object.values(bookmarks).filter(Boolean).length;
 
   const filteredLessons = useMemo(() => {
     const q = search.trim().toLocaleLowerCase('tr-TR');
     return portalData.lessons.filter((l) => {
       if (selectedSubject !== 'all' && l.ders_id !== selectedSubject) return false;
+      if (onlyBookmarked && !bookmarks[l.id]) return false;
       if (!q) return true;
       const inlineCodes = l.kilit_maddeler
         .map((m) => `${m.kodlama?.kod ?? ''} ${m.kodlama?.acilim ?? ''}`)
         .join(' ');
-      const hay = `${l.baslik} ${l.alt_baslik} ${l.ozet} ${l.hafiza_sifresi.kod} ${l.hafiza_sifresi.acilim} ${inlineCodes}`.toLocaleLowerCase(
-        'tr-TR'
-      );
+      const hay =
+        `${l.baslik} ${l.alt_baslik} ${l.ozet} ${l.hafiza_sifresi.kod} ${l.hafiza_sifresi.acilim} ${inlineCodes}`.toLocaleLowerCase(
+          'tr-TR'
+        );
       return hay.includes(q);
     });
-  }, [selectedSubject, search]);
+  }, [selectedSubject, onlyBookmarked, bookmarks, search]);
 
   const activeLesson: InteractiveLesson | null = useMemo(() => {
-    const found = filteredLessons.find((l) => l.id === activeLessonId);
-    return found ?? filteredLessons[0] ?? null;
+    return (
+      filteredLessons.find((l) => l.id === activeLessonId) ??
+      filteredLessons[0] ??
+      null
+    );
   }, [filteredLessons, activeLessonId]);
 
-  const completedCount = Object.values(state.completedLessons).filter(Boolean).length;
+  const activeIndex = activeLesson
+    ? filteredLessons.findIndex((l) => l.id === activeLesson.id)
+    : -1;
+  const prevLesson = activeIndex > 0 ? filteredLessons[activeIndex - 1] : null;
+  const nextLesson =
+    activeIndex >= 0 && activeIndex < filteredLessons.length - 1
+      ? filteredLessons[activeIndex + 1]
+      : null;
+
+  const completedCount = portalData.lessons.filter(
+    (l) => state.completedLessons[l.id]
+  ).length;
+
+  const totalInlineCodes = useMemo(
+    () =>
+      portalData.lessons.reduce(
+        (acc, l) =>
+          acc + 1 + l.kilit_maddeler.filter((m) => Boolean(m.kodlama)).length,
+        0
+      ),
+    []
+  );
 
   const handleSelectLesson = (lesson: InteractiveLesson) => {
     setActiveLessonId(lesson.id);
-    setMobileListOpen(false);
     setShowSimplePanel(false);
-    setShowExcerpt(false);
-    setExcerptData(null);
+    setShowNoteBox(false);
     setAiError(null);
     setConfusionInput('');
-  };
-
-  const handleToggleExcerpt = async () => {
-    if (!activeLesson) return;
-    if (showExcerpt) {
-      setShowExcerpt(false);
-      return;
-    }
-    setShowExcerpt(true);
-    setExcerptLoading(true);
-    try {
-      const res = await fetchKbExcerpt(
-        activeLesson.ders_id,
-        activeLesson.unit_id,
-        activeLesson.baslik
-      );
-      setExcerptData(res);
-    } catch {
-      setExcerptData({
-        text: 'Yerel bilgi tabanı sunucusuna bağlanılamadı. `npm run dev` ile API sunucusunun açık olduğundan emin olun.',
-        sources: [],
-      });
-    } finally {
-      setExcerptLoading(false);
-    }
+    setMobileListOpen(false);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const handleAskNotUnderstood = async (
-    mode: 'simple' | 'another_example' | 'deeper_visual' = 'simple'
+    mode: 'simple' | 'deeper_visual' | 'another_example' = 'simple'
   ) => {
     if (!activeLesson) return;
     setShowSimplePanel(true);
@@ -205,742 +219,836 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
         unitId: activeLesson.unit_id,
         topicTitle: activeLesson.baslik,
         conceptSummary: activeLesson.ozet,
+        userConfusion: confusionInput.trim() || undefined,
         mode,
-        userConfusion: confusionInput.trim(),
       });
       setAiExplain({
         lessonId: activeLesson.id,
         modelUsed: res.modelUsed,
-        sources: res.sources,
         data: res.data,
       });
     } catch (err) {
-      setAiError(err instanceof Error ? err.message : 'AI anlatım alınamadı.');
+      setAiError(
+        err instanceof Error
+          ? err.message
+          : 'Canlı AI açıklaması alınamadı. Yerleşik sade anlatımı kullanabilirsiniz.'
+      );
     } finally {
       setAiLoading(false);
     }
   };
 
-  const activeAiResult =
-    activeLesson && aiExplain && aiExplain.lessonId === activeLesson.id
+  const liveExplainForThisLesson =
+    aiExplain && activeLesson && aiExplain.lessonId === activeLesson.id
       ? aiExplain
       : null;
 
+  const hasNoteForActive = Boolean(activeLesson && notes[activeLesson.id]?.trim());
+
   return (
-    <div className="space-y-6">
-      {/* Top Filter Banner */}
-      <div className="rounded-xl border border-slate-200 bg-white p-5 space-y-4">
-        <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
-          <div>
-            <h1 className="font-academic text-2xl font-bold text-[#1E3A5F]">
-              Etkileşimli Konu Anlatımları ve Hafıza Şifreleri
+    <div className="space-y-4">
+      {/* Compact Borderless Top Bar */}
+      <div className="space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-2.5">
+          <div className="flex items-baseline gap-2.5">
+            <h1 className="font-academic text-xl sm:text-2xl font-bold text-[#1E3A5F]">
+              Konu Anlatımı
             </h1>
-            <p className="text-sm text-slate-600">
-              Her konuda günlük hayattan somut örnek, özel hafıza kodlaması, sınav tuzağı
-              ve canlı <strong>&ldquo;Anlamadım&rdquo;</strong> görsel AI anlatıcısı yer
-              alır.
-            </p>
+            <span className="text-xs font-medium text-slate-500 tabular-nums">
+              {completedCount}/{portalData.lessons.length} tamamlandı
+            </span>
           </div>
-          <div className="flex flex-wrap items-center gap-2 shrink-0">
-            <div className="inline-flex rounded-lg border border-slate-200 bg-slate-50 p-1 text-xs font-bold">
+
+          <div className="flex items-center gap-2">
+            <div className="inline-flex rounded-lg border border-slate-200 bg-white p-0.5 text-xs font-semibold">
               <button
+                type="button"
                 onClick={() => setViewMode('lessons')}
                 className={`inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 transition cursor-pointer ${
                   viewMode === 'lessons'
                     ? 'bg-[#1E3A5F] text-white'
-                    : 'text-slate-600 hover:text-[#1E3A5F]'
+                    : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
                 <BookOpen className="h-3.5 w-3.5" />
-                Konu Anlatımı
+                Konular
               </button>
               <button
+                type="button"
                 onClick={() => setViewMode('codes')}
                 className={`inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 transition cursor-pointer ${
                   viewMode === 'codes'
-                    ? 'bg-[#C9A227] text-slate-950'
-                    : 'text-[#8E6F10] hover:bg-[#FBF6E6]'
+                    ? 'bg-[#1E3A5F] text-white'
+                    : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
                 <KeyRound className="h-3.5 w-3.5" />
-                Kodlamalar (Ders & Konu)
+                Kodlamalar ({totalInlineCodes})
               </button>
             </div>
-            <span className="rounded-lg bg-[#EEF2F7] px-3 py-1.5 text-xs font-bold text-[#1E3A5F]">
-              {completedCount}/{portalData.lessons.length} Bitti
-            </span>
           </div>
         </div>
 
-        <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
-          <div className="flex flex-nowrap overflow-x-auto no-scrollbar gap-1.5 pb-1 sm:flex-wrap sm:pb-0">
+        {/* Single Compact Filter & Search Row */}
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+          <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
             <button
+              type="button"
               onClick={() => setSelectedSubject('all')}
-              className={`shrink-0 whitespace-nowrap rounded-full px-3.5 py-2 sm:py-1.5 text-xs font-semibold transition cursor-pointer ${
+              className={`shrink-0 whitespace-nowrap rounded-full px-3 py-1.5 text-xs font-semibold transition cursor-pointer ${
                 selectedSubject === 'all'
                   ? 'bg-[#1E3A5F] text-white'
-                  : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+                  : 'border border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
               }`}
             >
-              Tüm Dersler ({portalData.lessons.length})
+              Tümü
             </button>
-            {SUBJECTS.map((s) => {
-              const cnt = portalData.lessons.filter((l) => l.ders_id === s.id).length;
-              return (
-                <button
-                  key={s.id}
-                  onClick={() => setSelectedSubject(s.id)}
-                  className={`shrink-0 whitespace-nowrap rounded-full px-3.5 py-2 sm:py-1.5 text-xs font-semibold transition cursor-pointer ${
-                    selectedSubject === s.id
-                      ? 'bg-[#1E3A5F] text-white'
-                      : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
-                  }`}
-                >
-                  {s.shortName} ({cnt})
-                </button>
-              );
-            })}
+            {SUBJECTS.map((s) => (
+              <button
+                key={s.id}
+                type="button"
+                onClick={() => setSelectedSubject(s.id)}
+                className={`shrink-0 whitespace-nowrap rounded-full px-3 py-1.5 text-xs font-semibold transition cursor-pointer ${
+                  selectedSubject === s.id
+                    ? 'bg-[#1E3A5F] text-white'
+                    : 'border border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                }`}
+              >
+                {s.shortName}
+              </button>
+            ))}
+            {viewMode === 'lessons' && (
+              <button
+                type="button"
+                onClick={() => setOnlyBookmarked((v) => !v)}
+                className={`shrink-0 whitespace-nowrap inline-flex items-center gap-1 rounded-full border px-3 py-1.5 text-xs font-semibold transition cursor-pointer ${
+                  onlyBookmarked
+                    ? 'border-amber-300 bg-amber-50 text-amber-900'
+                    : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                }`}
+              >
+                <Star
+                  className={`h-3 w-3 ${onlyBookmarked ? 'fill-amber-500 text-amber-500' : ''}`}
+                />
+                Yer İmli ({bookmarkCount})
+              </button>
+            )}
           </div>
 
-          <div className="relative w-full lg:w-72">
-            <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+          <div className="relative w-full sm:w-60 shrink-0">
+            <Search className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-slate-400" />
             <input
               type="text"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              placeholder="Konu veya şifre ara (ör. 657, 5018, TYMM)..."
-              className="w-full rounded-lg border border-slate-200 bg-white py-2 pl-9 pr-3 text-xs text-slate-800 placeholder:text-slate-400 focus:border-[#1E3A5F] focus:outline-none"
+              placeholder="Konu veya şifre ara..."
+              className="w-full rounded-lg border border-slate-200 bg-white py-1.5 pl-8 pr-7 text-xs text-slate-800 placeholder:text-slate-400 focus:border-[#1E3A5F] focus:outline-none"
             />
+            {search && (
+              <button
+                type="button"
+                onClick={() => setSearch('')}
+                className="absolute right-2 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 cursor-pointer"
+                aria-label="Aramayı temizle"
+              >
+                <X className="h-3.5 w-3.5" />
+              </button>
+            )}
           </div>
         </div>
       </div>
 
+      {/* VIEW MODE 2: ACTIVE-RECALL MNEMONIC CODES DIRECTORY */}
       {viewMode === 'codes' ? (
-        /* DERS DERS & KONU KONU KODLAMALAR REHBERİ */
-        <div className="space-y-6">
+        <div className="space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-200 bg-white px-4 py-3">
+            <span className="text-xs font-medium text-slate-600">
+              Açılımları gizleyip şifreye dokunarak kendini hızlıca test edebilirsin.
+            </span>
+            <button
+              type="button"
+              onClick={() => {
+                setHideCodeAnswers((v) => !v);
+                setRevealedCodes({});
+              }}
+              className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold transition cursor-pointer ${
+                hideCodeAnswers
+                  ? 'border-[#1E3A5F] bg-[#1E3A5F] text-white'
+                  : 'border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100'
+              }`}
+            >
+              {hideCodeAnswers ? (
+                <>
+                  <Eye className="h-3.5 w-3.5" />
+                  Tüm Açılımları Göster
+                </>
+              ) : (
+                <>
+                  <EyeOff className="h-3.5 w-3.5" />
+                  Kendini Test Et (Açılımları Gizle)
+                </>
+              )}
+            </button>
+          </div>
+
           {SUBJECTS.filter(
             (s) => selectedSubject === 'all' || s.id === selectedSubject
           ).map((subj) => {
             const subjLessons = filteredLessons.filter((l) => l.ders_id === subj.id);
             if (subjLessons.length === 0) return null;
+            const isCollapsed = Boolean(collapsedSubjects[subj.id]);
 
             return (
               <section
                 key={subj.id}
                 className="rounded-xl border border-slate-200 bg-white overflow-hidden"
               >
-                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 bg-[#1E3A5F] px-5 py-3.5 text-white">
-                  <div className="flex items-center gap-2.5">
-                    <span className="rounded bg-[#C9A227] px-2 py-0.5 text-[11px] font-bold text-slate-950">
+                <button
+                  type="button"
+                  onClick={() =>
+                    setCollapsedSubjects((prev) => ({
+                      ...prev,
+                      [subj.id]: !prev[subj.id],
+                    }))
+                  }
+                  className="flex w-full items-center justify-between gap-2 px-4 py-3 text-left hover:bg-slate-50/70 transition cursor-pointer"
+                >
+                  <div className="flex items-center gap-2">
+                    <span className="rounded bg-[#1E3A5F] px-2 py-0.5 text-[11px] font-bold text-white">
                       {subj.code}
                     </span>
-                    <h2 className="font-academic text-base sm:text-lg font-bold">
-                      {subj.name} — Hafıza Kodlamaları
+                    <h2 className="font-academic text-base font-bold text-[#1E3A5F]">
+                      {subj.name}
                     </h2>
+                    <span className="text-xs text-slate-500">
+                      ({subjLessons.length} konu)
+                    </span>
                   </div>
-                  <span className="text-xs text-[#F3DE9A] font-semibold">
-                    {subjLessons.length} konu
-                  </span>
-                </div>
+                  {isCollapsed ? (
+                    <ChevronDown className="h-4 w-4 text-slate-400" />
+                  ) : (
+                    <ChevronUp className="h-4 w-4 text-slate-400" />
+                  )}
+                </button>
 
-                <div className="divide-y divide-slate-100">
-                  {subjLessons.map((lesson) => {
-                    const inlineCodes = lesson.kilit_maddeler.filter((m) => m.kodlama);
-                    return (
-                      <div key={lesson.id} className="p-4 sm:p-5 space-y-3">
-                        <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-                          <div className="flex items-center gap-2">
-                            <span className="text-lg">{lesson.hafiza_sifresi.sembol}</span>
-                            <div>
-                              <h3 className="text-sm sm:text-base font-bold text-[#1E3A5F]">
-                                {lesson.baslik}
-                              </h3>
-                              <p className="text-xs text-slate-500">{lesson.alt_baslik}</p>
-                            </div>
+                {!isCollapsed && (
+                  <div className="border-t border-slate-100 divide-y divide-slate-100">
+                    {subjLessons.map((lesson) => {
+                      const inlineItems = lesson.kilit_maddeler.filter((m) =>
+                        Boolean(m.kodlama)
+                      );
+                      const mainKey = `${lesson.id}-main`;
+                      const mainHidden = hideCodeAnswers && !revealedCodes[mainKey];
+
+                      return (
+                        <div key={lesson.id} className="p-4 space-y-2.5">
+                          <div className="flex items-center justify-between gap-2">
+                            <h3 className="text-sm font-bold text-slate-900">
+                              {lesson.baslik}
+                            </h3>
+                            <button
+                              type="button"
+                              onClick={() => {
+                                setViewMode('lessons');
+                                handleSelectLesson(lesson);
+                              }}
+                              className="shrink-0 text-xs font-semibold text-[#1E3A5F] hover:underline cursor-pointer"
+                            >
+                              Konuyu Aç →
+                            </button>
                           </div>
-                          <button
-                            onClick={() => {
-                              handleSelectLesson(lesson);
-                              setViewMode('lessons');
-                              window.scrollTo({ top: 0, behavior: 'smooth' });
-                            }}
-                            className="shrink-0 self-start sm:self-auto inline-flex items-center gap-1 rounded-lg border border-[#1E3A5F]/25 bg-[#EEF2F7]/60 px-3 py-1.5 text-xs font-semibold text-[#1E3A5F] hover:bg-[#1E3A5F] hover:text-white transition cursor-pointer"
+
+                          <div
+                            onClick={() =>
+                              hideCodeAnswers &&
+                              setRevealedCodes((p) => ({
+                                ...p,
+                                [mainKey]: !p[mainKey],
+                              }))
+                            }
+                            className={`border-l-2 border-[#C9A227] pl-3 py-1 space-y-1 ${
+                              hideCodeAnswers ? 'cursor-pointer hover:bg-amber-50/40 rounded-r' : ''
+                            }`}
                           >
-                            <BookOpen className="h-3.5 w-3.5" />
-                            Konu Anlatımına Git
-                          </button>
-                        </div>
-
-                        {/* Ana Konu Şifresi */}
-                        <div className="rounded-xl border border-[#E8D595] bg-[#FBF6E6]/70 p-3.5 space-y-1.5">
-                          <div className="flex flex-wrap items-center gap-2">
-                            <span className="rounded-md bg-[#1E3A5F] px-2.5 py-1 text-xs font-bold text-[#F3DE9A]">
-                              🔑 {lesson.hafiza_sifresi.kod}
-                            </span>
-                            <span className="text-[11px] font-semibold text-[#8E6F10]">
-                              Ana Konu Kodlaması
-                            </span>
+                            <div className="text-xs font-bold text-[#1E3A5F]">
+                              {lesson.hafiza_sifresi.kod}
+                            </div>
+                            {mainHidden ? (
+                              <p className="text-xs italic text-slate-400">
+                                Açılımı görmek için dokun...
+                              </p>
+                            ) : (
+                              <p className="text-xs sm:text-sm leading-relaxed text-slate-700">
+                                {lesson.hafiza_sifresi.acilim}
+                              </p>
+                            )}
                           </div>
-                          <p className="text-xs sm:text-sm leading-relaxed text-slate-800">
-                            {lesson.hafiza_sifresi.acilim}
-                          </p>
-                        </div>
 
-                        {/* Alt Başlıklara Entegre Kodlamalar */}
-                        {inlineCodes.length > 0 && (
-                          <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                            {inlineCodes.map((m, idx) => (
-                              <div
-                                key={idx}
-                                className="rounded-lg border border-slate-200 bg-slate-50/70 p-3 space-y-1"
-                              >
-                                <div className="text-[11px] font-bold text-slate-500">
-                                  {m.baslik}
-                                </div>
-                                <div className="inline-block rounded bg-[#FBF6E6] border border-[#E8D595] px-2 py-0.5 text-xs font-bold text-[#7D610C]">
-                                  {m.kodlama!.kod}
-                                </div>
-                                <p className="text-xs leading-relaxed text-slate-700">
-                                  {m.kodlama!.acilim}
-                                </p>
-                              </div>
-                            ))}
-                          </div>
-                        )}
-                      </div>
-                    );
-                  })}
-                </div>
+                          {inlineItems.length > 0 && (
+                            <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 pt-1">
+                              {inlineItems.map((m, idx) => {
+                                const subKey = `${lesson.id}-${idx}`;
+                                const subHidden =
+                                  hideCodeAnswers && !revealedCodes[subKey];
+                                return (
+                                  <div
+                                    key={idx}
+                                    onClick={() =>
+                                      hideCodeAnswers &&
+                                      setRevealedCodes((p) => ({
+                                        ...p,
+                                        [subKey]: !p[subKey],
+                                      }))
+                                    }
+                                    className={`rounded-lg border border-slate-100 bg-slate-50/60 px-3 py-2 space-y-0.5 ${
+                                      hideCodeAnswers
+                                        ? 'cursor-pointer hover:border-[#C9A227]/60'
+                                        : ''
+                                    }`}
+                                  >
+                                    <div className="text-xs font-bold text-[#1E3A5F]">
+                                      {m.kodlama!.kod}
+                                    </div>
+                                    <div className="text-[11px] font-medium text-slate-500">
+                                      {m.baslik}
+                                    </div>
+                                    {subHidden ? (
+                                      <p className="text-xs italic text-slate-400">
+                                        Dokun ve kontrol et...
+                                      </p>
+                                    ) : (
+                                      <p className="text-xs leading-relaxed text-slate-700">
+                                        {m.kodlama!.acilim}
+                                      </p>
+                                    )}
+                                  </div>
+                                );
+                              })}
+                            </div>
+                          )}
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
               </section>
             );
           })}
         </div>
       ) : (
         <>
-          {/* Mobile Collapsible Topic Picker Button */}
+          {/* Mobile Topic Picker Trigger */}
           <div className="lg:hidden">
             <button
+              type="button"
               onClick={() => setMobileListOpen((v) => !v)}
-              className="flex w-full items-center justify-between gap-2 rounded-xl border border-[#1E3A5F]/25 bg-[#EEF2F7]/70 px-4 py-3 text-left text-xs font-bold text-[#1E3A5F] cursor-pointer"
+              className="flex w-full items-center justify-between gap-2 rounded-xl border border-slate-200 bg-white px-4 py-3 text-left text-xs font-bold text-[#1E3A5F] cursor-pointer"
             >
               <span className="truncate">
                 Konu Listesi ({filteredLessons.length}) —{' '}
                 {activeLesson?.baslik ?? 'Konu Seç'}
               </span>
               {mobileListOpen ? (
-                <ChevronUp className="h-4 w-4 shrink-0" />
+                <ChevronUp className="h-4 w-4 shrink-0 text-slate-400" />
               ) : (
-                <ChevronDown className="h-4 w-4 shrink-0" />
+                <ChevronDown className="h-4 w-4 shrink-0 text-slate-400" />
               )}
             </button>
           </div>
 
-          {/* Main Split Layout */}
-          <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
-        {/* Left Topic Index (always visible on desktop, collapsible drawer on mobile) */}
-        <aside
-          className={`${
-            mobileListOpen ? 'block' : 'hidden'
-          } lg:block lg:col-span-4 space-y-2 max-h-[420px] lg:max-h-[760px] overflow-y-auto pr-1`}
-        >
-          {filteredLessons.length === 0 ? (
-            <div className="rounded-xl border border-dashed border-slate-300 p-6 text-center text-xs text-slate-500">
-              Aramanıza uygun konu bulunamadı.
-            </div>
-          ) : (
-            filteredLessons.map((lesson) => {
-              const isSelected = activeLesson?.id === lesson.id;
-              const isDone = Boolean(state.completedLessons[lesson.id]);
-              const subj = SUBJECT_MAP[lesson.ders_id];
-
-              return (
-                <button
-                  key={lesson.id}
-                  onClick={() => handleSelectLesson(lesson)}
-                  className={`w-full rounded-xl border p-3.5 text-left transition cursor-pointer ${
-                    isSelected
-                      ? 'border-[#1E3A5F] bg-[#EEF2F7]/75 shadow-2xs'
-                      : 'border-slate-200 bg-white hover:border-[#1E3A5F]/40 hover:bg-slate-50'
-                  }`}
-                >
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="rounded bg-[#1E3A5F]/10 px-2 py-0.5 text-[10px] font-bold text-[#1E3A5F]">
-                      {subj?.code ?? lesson.ders_id}
-                    </span>
-                    <div className="flex items-center gap-1.5 text-[11px] text-slate-500">
-                      <span>{lesson.sure_dk} dk</span>
-                      {isDone && (
-                        <CheckCircle2 className="h-4 w-4 text-emerald-600" />
-                      )}
-                    </div>
-                  </div>
-                  <div className="mt-1.5 text-sm font-bold text-slate-900 leading-snug">
-                    {lesson.baslik}
-                  </div>
-                  <div className="mt-1 flex items-center gap-1.5 text-[11px] text-[#8E6F10] font-medium truncate">
-                    <span>{lesson.hafiza_sifresi.sembol}</span>
-                    <span className="truncate">Şifre: {lesson.hafiza_sifresi.kod}</span>
-                  </div>
-                </button>
-              );
-            })
-          )}
-        </aside>
-
-        {/* Right Interactive Study Canvas */}
-        <div className="lg:col-span-8">
-          {!activeLesson ? (
-            <div className="rounded-xl border border-slate-200 bg-white p-10 text-center text-sm text-slate-500">
-              Soldaki listeden çalışmak istediğiniz konuyu seçin.
-            </div>
-          ) : (
-            <div className="rounded-xl border border-slate-200 bg-white p-6 sm:p-7 space-y-6">
-              {/* Lesson Header + Prominent "Anlamadım" Button */}
-              <div className="flex flex-col gap-4 border-b border-slate-100 pb-5 sm:flex-row sm:items-start sm:justify-between">
-                <div className="space-y-1.5">
-                  <div className="flex flex-wrap items-center gap-2">
-                    <span className="rounded bg-[#1E3A5F] px-2.5 py-0.5 text-xs font-bold text-white">
-                      {SUBJECT_MAP[activeLesson.ders_id]?.name}
-                    </span>
-                    <span className="inline-flex items-center gap-1 text-xs text-slate-500">
-                      <Clock className="h-3.5 w-3.5" /> {activeLesson.sure_dk} dk okuma
-                    </span>
-                  </div>
-                  <h2 className="font-academic text-2xl font-bold text-[#1E3A5F]">
-                    {activeLesson.baslik}
-                  </h2>
-                  <p className="text-sm text-slate-600">{activeLesson.alt_baslik}</p>
+          {/* Main Split Layout: Clean 3-col sticky sidebar + 9-col calm textbook reader */}
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 items-start">
+            <aside
+              className={`${
+                mobileListOpen ? 'block' : 'hidden'
+              } lg:block lg:col-span-3 lg:sticky lg:top-20 rounded-xl border border-slate-200 bg-white p-2 max-h-[65vh] lg:max-h-[calc(100vh-110px)] overflow-y-auto space-y-0.5`}
+            >
+              {filteredLessons.length === 0 ? (
+                <div className="p-5 text-center text-xs text-slate-500">
+                  {onlyBookmarked
+                    ? 'Henüz yer imli konu yok.'
+                    : 'Aramanıza uygun konu bulunamadı.'}
                 </div>
+              ) : (
+                filteredLessons.map((lesson) => {
+                  const isSelected = activeLesson?.id === lesson.id;
+                  const isDone = Boolean(state.completedLessons[lesson.id]);
+                  const isMarked = Boolean(bookmarks[lesson.id]);
+                  const subj = SUBJECT_MAP[lesson.ders_id];
 
-                <div className="flex flex-wrap items-center gap-2 shrink-0">
-                  <button
-                    onClick={() => handleAskNotUnderstood('simple')}
-                    className="inline-flex items-center gap-1.5 rounded-lg border border-[#E8D595] bg-[#FBF6E6] px-3 py-2 text-xs font-semibold text-[#7D610C] transition hover:bg-[#F3DE9A]/60 cursor-pointer"
-                  >
-                    <HelpCircle className="h-3.5 w-3.5" />
-                    Basit Anlat
-                  </button>
-                  <button
-                    onClick={() => toggleBookmark(activeLesson.id)}
-                    className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-semibold transition cursor-pointer ${
-                      bookmarks[activeLesson.id]
-                        ? 'border-amber-300 bg-amber-50 text-amber-800'
-                        : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
-                    }`}
-                  >
-                    {bookmarks[activeLesson.id] ? '★ Yer İmli' : '☆ Yer İmi'}
-                  </button>
-                  <button
-                    onClick={() => onToggleCompleted(activeLesson.id)}
-                    className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-semibold transition cursor-pointer ${
-                      state.completedLessons[activeLesson.id]
-                        ? 'border-emerald-300 bg-emerald-50 text-emerald-800'
-                        : 'border-slate-200 text-slate-700 hover:bg-slate-50'
-                    }`}
-                  >
-                    <CheckCircle2 className="h-3.5 w-3.5" />
-                    {state.completedLessons[activeLesson.id]
-                      ? 'Tamamlandı'
-                      : 'Tamamlandı İşaretle'}
-                  </button>
-                </div>
-              </div>
-
-              {/* Compact personal note per lesson */}
-              <div className="rounded-xl border border-slate-200 bg-slate-50/60 p-3">
-                <label className="block text-[11px] font-semibold text-slate-500 mb-1">
-                  Kişisel Notum (bu cihazda saklanır)
-                </label>
-                <textarea
-                  rows={2}
-                  value={notes[activeLesson.id] ?? ''}
-                  onChange={(e) => updateNote(activeLesson.id, e.target.value)}
-                  placeholder="Bu konuyla ilgili kendi hatırlatmanı veya şifreni yaz..."
-                  className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs text-slate-800 placeholder:text-slate-400 focus:border-[#1E3A5F] focus:outline-none"
-                />
-              </div>
-
-              {/* "ANLAMADIM" DYNAMIC AI & VISUAL PANEL */}
-              {showSimplePanel && (
-                <div className="rounded-2xl border-2 border-[#C9A227] bg-[#FBF6E6]/45 p-5 space-y-4">
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <div className="flex items-center gap-2">
-                      <Sparkles className="h-5 w-5 text-[#8E6F10]" />
-                      <h3 className="font-academic text-lg font-bold text-[#1E3A5F]">
-                        Sadeleştirilmiş & Görsel Anlatım Asistanı
-                      </h3>
-                    </div>
+                  return (
                     <button
-                      onClick={() => setShowSimplePanel(false)}
-                      className="text-xs font-semibold text-slate-500 hover:text-slate-800 cursor-pointer"
+                      key={lesson.id}
+                      type="button"
+                      onClick={() => handleSelectLesson(lesson)}
+                      className={`flex w-full items-start justify-between gap-2 rounded-lg px-3 py-2.5 text-left transition cursor-pointer ${
+                        isSelected
+                          ? 'bg-[#EEF2F7] text-[#1E3A5F]'
+                          : 'text-slate-700 hover:bg-slate-50'
+                      }`}
                     >
-                      Kapat
-                    </button>
-                  </div>
-
-                  {/* Optional specific confusion prompt */}
-                  <div className="flex flex-col gap-2 sm:flex-row">
-                    <input
-                      type="text"
-                      value={confusionInput}
-                      onChange={(e) => setConfusionInput(e.target.value)}
-                      placeholder="Özellikle takıldığın bir nokta var mı? (ör. 30 gün ile 60 gün farkı...)"
-                      className="flex-1 rounded-lg border border-[#E8D595] bg-white px-3 py-2 text-xs text-slate-800 placeholder:text-slate-400 focus:border-[#1E3A5F] focus:outline-none"
-                    />
-                    <button
-                      onClick={() => handleAskNotUnderstood('simple')}
-                      disabled={aiLoading}
-                      className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-[#1E3A5F] px-4 py-2 text-xs font-bold text-white hover:bg-[#162C49] disabled:opacity-50 cursor-pointer"
-                    >
-                      {aiLoading ? (
-                        <Loader2 className="h-3.5 w-3.5 animate-spin" />
-                      ) : (
-                        <Wand2 className="h-3.5 w-3.5" />
-                      )}
-                      {aiHealth?.aiConfigured ? 'Canlı AI ile Yeniden Anlat' : 'Sadeleştir'}
-                    </button>
-                  </div>
-
-                  {!aiHealth?.aiConfigured && (
-                    <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-amber-300 bg-white px-4 py-3 text-xs">
-                      <span className="text-slate-700">
-                        <strong>Çevrimdışı Hızlı Özet Gösteriliyor:</strong> Canlı Gemini AI
-                        ile sınırsız yeni günlük örnek ve özel SVG şema üretmek için ücretsiz
-                        Gemini API anahtarınızı bağlayın.
-                      </span>
-                      <button
-                        onClick={onOpenAiConfig}
-                        className="inline-flex items-center gap-1.5 rounded-lg bg-[#1E3A5F] px-3 py-1.5 font-bold text-white hover:bg-[#162C49] cursor-pointer"
-                      >
-                        <KeyRound className="h-3.5 w-3.5" />
-                        Gemini AI Bağla
-                      </button>
-                    </div>
-                  )}
-
-                  {aiError && (
-                    <div className="rounded-lg border border-rose-200 bg-rose-50 px-3.5 py-2.5 text-xs font-semibold text-rose-800">
-                      {aiError}
-                    </div>
-                  )}
-
-                  {aiLoading ? (
-                    <div className="flex items-center justify-center gap-2.5 py-10 text-sm font-semibold text-[#1E3A5F]">
-                      <Loader2 className="h-5 w-5 animate-spin text-[#C9A227]" />
-                      Gemini AI kaynak PDF&apos;den senin için sade anlatım ve görsel şema
-                      hazırlıyor...
-                    </div>
-                  ) : activeAiResult ? (
-                    <div className="space-y-4">
-                      <div className="rounded-xl border border-slate-200 bg-white p-4 space-y-2.5">
-                        <div className="flex items-center justify-between gap-2">
-                          <h4 className="text-base font-bold text-[#1E3A5F]">
-                            {activeAiResult.data.headline}
-                          </h4>
-                          <span className="rounded bg-emerald-50 border border-emerald-200 px-2 py-0.5 text-[10px] font-bold text-emerald-800">
-                            Canlı AI ({activeAiResult.modelUsed})
-                          </span>
+                      <div className="min-w-0 space-y-0.5">
+                        <div className="text-[11px] font-semibold text-slate-500">
+                          {subj?.code}
                         </div>
-                        <p className="text-sm leading-relaxed text-slate-800 whitespace-pre-line">
-                          {activeAiResult.data.simpleExplanation}
-                        </p>
+                        <div
+                          className={`text-xs leading-snug ${
+                            isSelected ? 'font-bold text-[#1E3A5F]' : 'font-medium'
+                          }`}
+                        >
+                          {lesson.baslik}
+                        </div>
+                      </div>
+                      <div className="flex items-center gap-1 shrink-0 pt-0.5">
+                        {isMarked && (
+                          <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-500" />
+                        )}
+                        {isDone && <Check className="h-3.5 w-3.5 text-emerald-600" />}
+                      </div>
+                    </button>
+                  );
+                })
+              )}
+            </aside>
+
+            {/* Right Calm Textbook Reading Pane */}
+            <div className="lg:col-span-9">
+              {!activeLesson ? (
+                <div className="rounded-xl border border-slate-200 bg-white p-10 text-center text-sm text-slate-500">
+                  Okumak için listeden bir konu seçin.
+                </div>
+              ) : (
+                <article className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-8 space-y-7">
+                  {/* Lesson Header */}
+                  <header className="space-y-4 border-b border-slate-100 pb-5">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <div className="flex items-center gap-2 text-xs text-slate-500">
+                        <span className="font-bold text-[#1E3A5F]">
+                          {SUBJECT_MAP[activeLesson.ders_id]?.name}
+                        </span>
+                        <span>•</span>
+                        <span className="inline-flex items-center gap-1">
+                          <Clock className="h-3.5 w-3.5" />
+                          {activeLesson.sure_dk} dk
+                        </span>
                       </div>
 
-                      {/* Live AI SVG Diagram */}
-                      {activeAiResult.data.svgDiagram && (
-                        <div className="rounded-xl border border-slate-200 bg-white p-4 space-y-2">
-                          <div className="text-xs font-bold uppercase tracking-wider text-[#1E3A5F]">
-                            Görsel Kavram Şeması
-                          </div>
-                          <div
-                            className="w-full overflow-x-auto flex justify-center [&>svg]:max-w-full [&>svg]:h-auto"
-                            dangerouslySetInnerHTML={{
-                              __html: activeAiResult.data.svgDiagram,
-                            }}
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <button
+                          type="button"
+                          onClick={() => handleAskNotUnderstood('simple')}
+                          className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition cursor-pointer ${
+                            showSimplePanel
+                              ? 'border-[#C9A227] bg-[#FBF6E6] text-[#7D610C]'
+                              : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                          }`}
+                        >
+                          <HelpCircle className="h-3.5 w-3.5" />
+                          Basit Anlat
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => setShowNoteBox((v) => !v)}
+                          className={`relative inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition cursor-pointer ${
+                            showNoteBox || hasNoteForActive
+                              ? 'border-[#1E3A5F]/30 bg-[#EEF2F7] text-[#1E3A5F]'
+                              : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                          }`}
+                        >
+                          <NotebookPen className="h-3.5 w-3.5" />
+                          Notum
+                          {hasNoteForActive && (
+                            <span className="h-1.5 w-1.5 rounded-full bg-[#C9A227]" />
+                          )}
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => toggleBookmark(activeLesson.id)}
+                          aria-label="Yer imi ekle veya kaldır"
+                          className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition cursor-pointer ${
+                            bookmarks[activeLesson.id]
+                              ? 'border-amber-300 bg-amber-50 text-amber-800'
+                              : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                          }`}
+                        >
+                          <Star
+                            className={`h-3.5 w-3.5 ${
+                              bookmarks[activeLesson.id]
+                                ? 'fill-amber-400 text-amber-500'
+                                : ''
+                            }`}
                           />
-                        </div>
-                      )}
-
-                      <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
-                        <div className="rounded-xl border border-[#1E3A5F]/15 bg-white p-4 space-y-1.5">
-                          <div className="text-xs font-bold text-[#1E3A5F]">
-                            💡 {activeAiResult.data.dailyAnalogy.title}
-                          </div>
-                          <p className="text-xs leading-relaxed text-slate-700">
-                            {activeAiResult.data.dailyAnalogy.story}
-                          </p>
-                        </div>
-                        <div className="rounded-xl border border-[#E8D595] bg-white p-4 space-y-1.5">
-                          <div className="text-xs font-bold text-[#8E6F10]">
-                            🔑 Yeni Şifre: {activeAiResult.data.mnemonic.code}
-                          </div>
-                          <p className="text-xs leading-relaxed text-slate-700">
-                            {activeAiResult.data.mnemonic.breakdown}
-                          </p>
-                        </div>
-                      </div>
-
-                      {activeAiResult.data.keyTakeaways?.length > 0 && (
-                        <div className="rounded-xl border border-slate-200 bg-white p-4 space-y-1.5">
-                          <div className="text-xs font-bold text-[#1E3A5F]">
-                            Sınavda Kurtarıcı Altın Kurallar
-                          </div>
-                          <ul className="list-disc pl-5 text-xs text-slate-700 space-y-1">
-                            {activeAiResult.data.keyTakeaways.map((t, i) => (
-                              <li key={i}>{t}</li>
-                            ))}
-                          </ul>
-                        </div>
-                      )}
-
-                      {/* Interactive Follow-ups */}
-                      <div className="flex flex-wrap gap-2 pt-1">
-                        <button
-                          onClick={() => handleAskNotUnderstood('another_example')}
-                          className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-[#1E3A5F] hover:bg-[#EEF2F7] cursor-pointer"
-                        >
-                          <RefreshCw className="h-3.5 w-3.5" />
-                          Farklı Bir Günlük Örnekle Anlat
                         </button>
                         <button
-                          onClick={() => handleAskNotUnderstood('deeper_visual')}
-                          className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-[#1E3A5F] hover:bg-[#EEF2F7] cursor-pointer"
+                          type="button"
+                          onClick={() => onToggleCompleted(activeLesson.id)}
+                          className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition cursor-pointer ${
+                            state.completedLessons[activeLesson.id]
+                              ? 'border-emerald-300 bg-emerald-50 text-emerald-800'
+                              : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                          }`}
                         >
-                          <Eye className="h-3.5 w-3.5" />
-                          Karşılaştırma Şeması Çiz
-                        </button>
-                        <button
-                          onClick={() =>
-                            onLaunchAiQuizForTopic(
-                              activeLesson.ders_id,
-                              activeLesson.unit_id,
-                              activeLesson.baslik,
-                              activeLesson.baslik
-                            )
-                          }
-                          className="inline-flex items-center gap-1.5 rounded-lg bg-[#1E3A5F] px-3 py-1.5 text-xs font-bold text-white hover:bg-[#162C49] cursor-pointer"
-                        >
-                          <Sparkles className="h-3.5 w-3.5 text-[#F3DE9A]" />
-                          Bu Konudan AI Testi Üret
+                          <CheckCircle2 className="h-3.5 w-3.5" />
+                          <span className="hidden sm:inline">
+                            {state.completedLessons[activeLesson.id]
+                              ? 'Tamamlandı'
+                              : 'Tamamla'}
+                          </span>
                         </button>
                       </div>
                     </div>
-                  ) : (
-                    /* Built-in visual step-by-step fallback */
-                    <div className="rounded-xl border border-slate-200 bg-white p-4 space-y-4">
-                      <p className="text-sm leading-relaxed text-slate-800">
-                        {activeLesson.basit_anlatim.ozet}
+
+                    <div className="space-y-1">
+                      <h2 className="font-academic text-2xl sm:text-[26px] font-bold leading-snug text-[#1E3A5F]">
+                        {activeLesson.baslik}
+                      </h2>
+                      <p className="text-sm text-slate-500">
+                        {activeLesson.alt_baslik}
                       </p>
-                      <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-3">
-                        {activeLesson.basit_anlatim.adimlar.map((step, idx) => (
-                          <div
-                            key={idx}
-                            className="rounded-xl border border-[#1E3A5F]/20 bg-[#EEF2F7]/50 p-3.5 space-y-1"
+                    </div>
+                  </header>
+
+                  {/* Collapsible Personal Note (hidden by default so reading starts immediately) */}
+                  {showNoteBox && (
+                    <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-3.5 space-y-1.5">
+                      <div className="flex items-center justify-between">
+                        <label className="text-xs font-semibold text-slate-600">
+                          Kişisel Notum (bu cihazda saklanır)
+                        </label>
+                        <button
+                          type="button"
+                          onClick={() => setShowNoteBox(false)}
+                          className="text-xs text-slate-500 hover:text-slate-800 cursor-pointer"
+                        >
+                          Kapat
+                        </button>
+                      </div>
+                      <textarea
+                        rows={3}
+                        value={notes[activeLesson.id] ?? ''}
+                        onChange={(e) => updateNote(activeLesson.id, e.target.value)}
+                        placeholder="Bu konuyla ilgili kendi hatırlatmanı veya şifreni yaz..."
+                        className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-800 placeholder:text-slate-400 focus:border-[#1E3A5F] focus:outline-none"
+                      />
+                    </div>
+                  )}
+
+                  {/* "Basit Anlat" Drawer (calm single-border, zero dead inputs when AI is off) */}
+                  {showSimplePanel && (
+                    <div className="rounded-xl border border-[#E8D595] bg-[#FBF6E6]/40 p-4 sm:p-5 space-y-4">
+                      <div className="flex items-center justify-between gap-2">
+                        <div className="flex items-center gap-2">
+                          <Sparkles className="h-4 w-4 text-[#8E6F10]" />
+                          <h3 className="text-sm font-bold text-[#1E3A5F]">
+                            Sadeleştirilmiş Anlatım
+                          </h3>
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => setShowSimplePanel(false)}
+                          className="text-xs font-semibold text-slate-500 hover:text-slate-800 cursor-pointer"
+                        >
+                          Kapat
+                        </button>
+                      </div>
+
+                      {aiHealth?.aiConfigured ? (
+                        <>
+                          <div className="flex flex-col gap-2 sm:flex-row">
+                            <input
+                              type="text"
+                              value={confusionInput}
+                              onChange={(e) => setConfusionInput(e.target.value)}
+                              placeholder="Takıldığın noktayı yaz (isteğe bağlı)..."
+                              className="flex-1 rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs text-slate-800 focus:border-[#1E3A5F] focus:outline-none"
+                            />
+                            <div className="flex flex-wrap gap-1.5">
+                              <button
+                                type="button"
+                                onClick={() => handleAskNotUnderstood('simple')}
+                                disabled={aiLoading}
+                                className="inline-flex items-center gap-1 rounded-lg bg-[#1E3A5F] px-3 py-2 text-xs font-semibold text-white hover:bg-[#162C49] disabled:opacity-60 cursor-pointer"
+                              >
+                                {aiLoading ? (
+                                  <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                                ) : (
+                                  <Wand2 className="h-3.5 w-3.5" />
+                                )}
+                                Sadeleştir
+                              </button>
+                              <button
+                                type="button"
+                                onClick={() => handleAskNotUnderstood('deeper_visual')}
+                                disabled={aiLoading}
+                                className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-[#1E3A5F] hover:bg-slate-50 disabled:opacity-60 cursor-pointer"
+                              >
+                                <Eye className="h-3.5 w-3.5" />
+                                Şema Çiz
+                              </button>
+                              <button
+                                type="button"
+                                onClick={() => handleAskNotUnderstood('another_example')}
+                                disabled={aiLoading}
+                                className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-[#1E3A5F] hover:bg-slate-50 disabled:opacity-60 cursor-pointer"
+                              >
+                                <RefreshCw className="h-3.5 w-3.5" />
+                                Başka Örnek
+                              </button>
+                            </div>
+                          </div>
+
+                          {aiError && (
+                            <div className="rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-xs text-rose-800">
+                              {aiError}
+                            </div>
+                          )}
+
+                          {aiLoading && (
+                            <div className="flex items-center gap-2 py-2 text-xs font-medium text-[#1E3A5F]">
+                              <Loader2 className="h-4 w-4 animate-spin text-[#C9A227]" />
+                              Konu içeriğinden sade anlatım hazırlanıyor...
+                            </div>
+                          )}
+
+                          {liveExplainForThisLesson && (
+                            <div className="space-y-3 rounded-xl border border-slate-200 bg-white p-4">
+                              <div className="text-sm font-bold text-[#1E3A5F]">
+                                {liveExplainForThisLesson.data.headline}
+                              </div>
+                              <p className="text-sm leading-relaxed text-slate-800">
+                                {liveExplainForThisLesson.data.simpleExplanation}
+                              </p>
+                              {liveExplainForThisLesson.data.keyTakeaways.length > 0 && (
+                                <ol className="list-decimal pl-5 space-y-1 text-sm text-slate-700">
+                                  {liveExplainForThisLesson.data.keyTakeaways.map((ad, idx) => (
+                                    <li key={idx}>{ad}</li>
+                                  ))}
+                                </ol>
+                              )}
+                              {liveExplainForThisLesson.data.svgDiagram && (
+                                <div
+                                  className="overflow-x-auto rounded-lg border border-slate-100 bg-slate-50/60 p-3"
+                                  dangerouslySetInnerHTML={{
+                                    __html: liveExplainForThisLesson.data.svgDiagram,
+                                  }}
+                                />
+                              )}
+                              {liveExplainForThisLesson.data.mnemonic?.code && (
+                                <div className="border-l-2 border-[#C9A227] pl-3 text-xs text-slate-700">
+                                  <strong className="text-[#8E6F10]">
+                                    {liveExplainForThisLesson.data.mnemonic.code}:{' '}
+                                  </strong>
+                                  {liveExplainForThisLesson.data.mnemonic.breakdown}
+                                </div>
+                              )}
+                            </div>
+                          )}
+                        </>
+                      ) : (
+                        <div className="flex items-center justify-between gap-2 text-xs text-slate-600">
+                          <span>Yerleşik 3 adımlı özet gösteriliyor.</span>
+                          <button
+                            type="button"
+                            onClick={onOpenAiConfig}
+                            className="font-semibold text-[#1E3A5F] hover:underline cursor-pointer"
                           >
-                            <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#1E3A5F] text-xs font-bold text-white">
-                              {idx + 1}
-                            </span>
-                            <p className="text-xs font-medium text-slate-800 leading-relaxed">
-                              {step}
+                            Canlı AI Bağla →
+                          </button>
+                        </div>
+                      )}
+
+                      {/* Built-in Instant Summary */}
+                      {!liveExplainForThisLesson && (
+                        <div className="space-y-2.5 rounded-xl border border-slate-200 bg-white p-4">
+                          <p className="text-sm leading-relaxed text-slate-800">
+                            {activeLesson.basit_anlatim.ozet}
+                          </p>
+                          <ol className="list-decimal pl-5 space-y-1 text-sm leading-relaxed text-slate-700">
+                            {activeLesson.basit_anlatim.adimlar.map((step, idx) => (
+                              <li key={idx}>{step}</li>
+                            ))}
+                          </ol>
+                        </div>
+                      )}
+                    </div>
+                  )}
+
+                  {/* Main Reading Flow (max-w-3xl, 15-16px, calm editorial spacing) */}
+                  <div className="max-w-3xl space-y-7">
+                    {/* Summary */}
+                    <section className="space-y-2">
+                      <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                        Konu Özeti
+                      </h3>
+                      <p className="text-[15px] sm:text-base leading-7 text-slate-800">
+                        {activeLesson.ozet}
+                      </p>
+                    </section>
+
+                    {/* Memory Code Callout (clean left-border, no heavy box) */}
+                    <section className="border-l-4 border-[#C9A227] bg-[#FBF6E6]/45 rounded-r-xl px-4 py-3.5 space-y-1.5">
+                      <div className="flex items-center gap-2 text-xs font-bold text-[#8E6F10]">
+                        <span>Hafıza Şifresi</span>
+                        <span className="rounded bg-[#1E3A5F] px-2 py-0.5 text-xs font-bold text-[#F3DE9A]">
+                          {activeLesson.hafiza_sifresi.kod}
+                        </span>
+                      </div>
+                      <p className="text-sm leading-relaxed text-slate-800">
+                        {activeLesson.hafiza_sifresi.acilim}
+                      </p>
+                    </section>
+
+                    {/* Key Points (numbered clean textbook blocks, no 2-column gray boxes) */}
+                    <section className="space-y-4">
+                      <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                        Kilit Noktalar
+                      </h3>
+                      <div className="divide-y divide-slate-100">
+                        {activeLesson.kilit_maddeler.map((item, idx) => (
+                          <div key={idx} className="py-4 first:pt-0 last:pb-0 space-y-2">
+                            <h4 className="text-[15px] font-bold text-[#1E3A5F]">
+                              {idx + 1}. {item.baslik}
+                            </h4>
+                            <p className="text-[15px] leading-7 text-slate-700">
+                              {item.icerik}
                             </p>
+                            {item.kodlama && (
+                              <div className="border-l-2 border-[#C9A227] pl-3 py-0.5 text-xs text-slate-700">
+                                <span className="font-bold text-[#8E6F10]">
+                                  Kodlama ({item.kodlama.kod}):{' '}
+                                </span>
+                                {item.kodlama.acilim}
+                              </div>
+                            )}
                           </div>
                         ))}
                       </div>
-                    </div>
-                  )}
-                </div>
-              )}
+                    </section>
 
-              {/* Lesson Summary */}
-              <div className="space-y-2">
-                <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                  Konu Özeti
-                </h3>
-                <p className="text-sm sm:text-[15px] leading-relaxed text-slate-800">
-                  {activeLesson.ozet}
-                </p>
-              </div>
+                    {/* Integrated Concept Map (placed after Key Points as visual reinforcement) */}
+                    <LessonConceptMap maps={getConceptMapsForLesson(activeLesson)} />
 
-              {/* Integrated Aesthetic Visual Concept Map */}
-              <LessonConceptMap maps={getConceptMapsForLesson(activeLesson)} />
-
-              {/* Memory Mnemonic / Code Card */}
-              <div className="rounded-xl border border-[#E8D595] bg-[#FBF6E6]/65 p-5 space-y-2">
-                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#8E6F10]">
-                  <span className="text-base">{activeLesson.hafiza_sifresi.sembol}</span>
-                  <span>Hafıza Şifresi & Sembolik Kodlama</span>
-                </div>
-                <div className="inline-block rounded-lg bg-[#1E3A5F] px-3.5 py-1.5 text-sm font-bold tracking-wide text-[#F3DE9A]">
-                  {activeLesson.hafiza_sifresi.kod}
-                </div>
-                <p className="text-sm leading-relaxed text-slate-800">
-                  {activeLesson.hafiza_sifresi.acilim}
-                </p>
-              </div>
-
-              {/* Key Points with Integrated Inline Mnemonic Codes */}
-              <div className="space-y-3">
-                <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500">
-                  Sınav Odaklı Kilit Noktalar & İlgili Kodlamalar
-                </h3>
-                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-                  {activeLesson.kilit_maddeler.map((item, idx) => (
-                    <div
-                      key={idx}
-                      className="rounded-xl border border-slate-200 bg-slate-50/50 p-4 space-y-2 flex flex-col justify-between"
-                    >
-                      <div className="space-y-1">
-                        <div className="text-xs font-bold text-[#1E3A5F]">
-                          {idx + 1}. {item.baslik}
+                    {/* Daily Life Example & Exam Trap (clean left-border callouts) */}
+                    <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+                      <div className="border-l-4 border-[#1E3A5F] bg-[#EEF2F7]/45 rounded-r-xl px-4 py-3.5 space-y-1.5">
+                        <div className="flex items-center gap-1.5 text-xs font-bold text-[#1E3A5F]">
+                          <Lightbulb className="h-3.5 w-3.5 text-[#C9A227]" />
+                          {activeLesson.gunluk_hayat_ornegi.baslik}
                         </div>
-                        <p className="text-xs leading-relaxed text-slate-700">
-                          {item.icerik}
+                        <p className="text-sm leading-relaxed text-slate-800">
+                          {activeLesson.gunluk_hayat_ornegi.senaryo}
                         </p>
                       </div>
-                      {item.kodlama && (
-                        <div className="rounded-lg border border-[#E8D595] bg-[#FBF6E6]/85 px-3 py-2 space-y-0.5">
-                          <div className="text-[11px] font-bold text-[#7D610C]">
-                            🔑 Kodlama: {item.kodlama.kod}
-                          </div>
-                          <p className="text-[11px] leading-snug text-slate-700">
-                            {item.kodlama.acilim}
-                          </p>
+
+                      <div className="border-l-4 border-rose-500 bg-rose-50/45 rounded-r-xl px-4 py-3.5 space-y-1.5">
+                        <div className="flex items-center gap-1.5 text-xs font-bold text-rose-800">
+                          <AlertTriangle className="h-3.5 w-3.5" />
+                          ÖSYM Sınav Tuzağı
+                        </div>
+                        <p className="text-sm leading-relaxed text-rose-950/90">
+                          {activeLesson.sinav_tuzagi}
+                        </p>
+                      </div>
+                    </div>
+
+                    {/* Interactive Mini Check */}
+                    <section className="rounded-xl border border-slate-200 bg-slate-50/40 p-4 sm:p-5 space-y-3">
+                      <div className="text-xs font-bold uppercase tracking-wider text-[#1E3A5F]">
+                        Hızlı Kavrama Kontrolü
+                      </div>
+                      <div className="text-sm sm:text-[15px] font-semibold text-slate-900 leading-relaxed">
+                        <RichStem text={activeLesson.mini_kontrol.soru} />
+                      </div>
+                      <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+                        {activeLesson.mini_kontrol.secenekler.map((opt, idx) => {
+                          const picked = miniSelected[activeLesson.id];
+                          const isPicked = picked === idx;
+                          const isRight = idx === activeLesson.mini_kontrol.dogru_index;
+                          let cls =
+                            'border-slate-200 bg-white text-slate-800 hover:border-[#1E3A5F]/40';
+                          if (picked !== undefined) {
+                            if (isRight)
+                              cls =
+                                'border-emerald-400 bg-emerald-50 font-semibold text-emerald-900';
+                            else if (isPicked)
+                              cls = 'border-rose-400 bg-rose-50 font-semibold text-rose-900';
+                            else cls = 'border-slate-200 bg-white text-slate-400';
+                          }
+                          return (
+                            <button
+                              key={idx}
+                              type="button"
+                              onClick={() =>
+                                setMiniSelected((prev) => ({
+                                  ...prev,
+                                  [activeLesson.id]: idx,
+                                }))
+                              }
+                              className={`rounded-lg border px-3.5 py-2.5 text-left text-xs sm:text-sm transition cursor-pointer ${cls}`}
+                            >
+                              <span className="font-bold mr-1.5">
+                                {['A', 'B', 'C', 'D', 'E'][idx]})
+                              </span>
+                              {opt}
+                            </button>
+                          );
+                        })}
+                      </div>
+                      {miniSelected[activeLesson.id] !== undefined && (
+                        <div className="rounded-lg bg-[#EEF2F7]/70 px-3.5 py-2.5 text-xs sm:text-sm text-slate-800 leading-relaxed">
+                          <strong className="text-[#1E3A5F]">Açıklama: </strong>
+                          {activeLesson.mini_kontrol.aciklama}
                         </div>
                       )}
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              {/* Daily Life / School Example + Exam Trap */}
-              <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-                <div className="rounded-xl border border-[#1E3A5F]/20 bg-[#EEF2F7]/50 p-4 space-y-1.5">
-                  <div className="flex items-center gap-1.5 text-xs font-bold text-[#1E3A5F]">
-                    <Lightbulb className="h-4 w-4 text-[#C9A227]" />
-                    {activeLesson.gunluk_hayat_ornegi.baslik}
+                    </section>
                   </div>
-                  <p className="text-xs sm:text-sm leading-relaxed text-slate-800">
-                    {activeLesson.gunluk_hayat_ornegi.senaryo}
-                  </p>
-                </div>
 
-                <div className="rounded-xl border border-rose-200 bg-rose-50/50 p-4 space-y-1.5">
-                  <div className="flex items-center gap-1.5 text-xs font-bold text-rose-800">
-                    <AlertTriangle className="h-4 w-4" />
-                    ÖSYM Sınav Tuzağı / Karıştırılan Nokta
-                  </div>
-                  <p className="text-xs sm:text-sm leading-relaxed text-rose-950/90">
-                    {activeLesson.sinav_tuzagi}
-                  </p>
-                </div>
-              </div>
+                  {/* Bottom Navigation Bar: Prev / AI Quiz / Next */}
+                  <footer className="flex flex-wrap items-center justify-between gap-2.5 border-t border-slate-100 pt-5">
+                    <button
+                      type="button"
+                      disabled={!prevLesson}
+                      onClick={() => prevLesson && handleSelectLesson(prevLesson)}
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+                    >
+                      <ArrowLeft className="h-3.5 w-3.5" />
+                      Önceki Konu
+                    </button>
 
-              {/* Interactive Mini Check Question */}
-              <div className="rounded-xl border border-slate-200 bg-white p-5 space-y-3">
-                <div className="text-xs font-bold uppercase tracking-wider text-[#1E3A5F]">
-                  Hızlı Kavrama Kontrolü
-                </div>
-                <div className="text-sm font-semibold text-slate-900">
-                  <RichStem text={activeLesson.mini_kontrol.soru} />
-                </div>
-                <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                  {activeLesson.mini_kontrol.secenekler.map((opt, idx) => {
-                    const picked = miniSelected[activeLesson.id];
-                    const isPicked = picked === idx;
-                    const isRight = idx === activeLesson.mini_kontrol.dogru_index;
-                    let cls =
-                      'border-slate-200 bg-slate-50/50 text-slate-800 hover:border-[#1E3A5F]/40';
-                    if (picked !== undefined) {
-                      if (isRight)
-                        cls =
-                          'border-emerald-400 bg-emerald-50 font-semibold text-emerald-900';
-                      else if (isPicked)
-                        cls = 'border-rose-400 bg-rose-50 font-semibold text-rose-900';
-                      else cls = 'border-slate-200 bg-white text-slate-400';
-                    }
-                    return (
-                      <button
-                        key={idx}
-                        onClick={() =>
-                          setMiniSelected((prev) => ({
-                            ...prev,
-                            [activeLesson.id]: idx,
-                          }))
-                        }
-                        className={`rounded-lg border px-3.5 py-2.5 text-left text-xs transition cursor-pointer ${cls}`}
-                      >
-                        <span className="font-bold mr-1.5">
-                          {['A', 'B', 'C', 'D'][idx]})
-                        </span>
-                        {opt}
-                      </button>
-                    );
-                  })}
-                </div>
-                {miniSelected[activeLesson.id] !== undefined && (
-                  <div className="rounded-lg bg-[#EEF2F7]/70 px-3.5 py-2.5 text-xs text-slate-800">
-                    <strong className="text-[#1E3A5F]">Açıklama: </strong>
-                    {activeLesson.mini_kontrol.aciklama}
-                  </div>
-                )}
-              </div>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        onLaunchAiQuizForTopic(
+                          activeLesson.ders_id,
+                          activeLesson.unit_id,
+                          activeLesson.baslik,
+                          activeLesson.baslik
+                        )
+                      }
+                      className={`inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-semibold transition cursor-pointer ${
+                        aiHealth?.aiConfigured
+                          ? 'bg-[#1E3A5F] text-white hover:bg-[#162C49]'
+                          : 'border border-slate-200 bg-slate-50 text-slate-600 hover:bg-slate-100'
+                      }`}
+                    >
+                      <Sparkles className="h-3.5 w-3.5" />
+                      Bu Konudan Test Üret
+                    </button>
 
-              {/* Official PDF Source Drawer + AI Test CTA */}
-              <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-4">
-                <button
-                  onClick={handleToggleExcerpt}
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 px-3.5 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer"
-                >
-                  <BookOpen className="h-3.5 w-3.5 text-[#1E3A5F]" />
-                  Resmî PDF Hafıza Metnini Gör
-                  {showExcerpt ? (
-                    <ChevronUp className="h-3.5 w-3.5" />
-                  ) : (
-                    <ChevronDown className="h-3.5 w-3.5" />
-                  )}
-                </button>
-
-                <button
-                  onClick={() =>
-                    onLaunchAiQuizForTopic(
-                      activeLesson.ders_id,
-                      activeLesson.unit_id,
-                      activeLesson.baslik,
-                      activeLesson.baslik
-                    )
-                  }
-                  className="inline-flex items-center gap-1.5 rounded-lg bg-[#1E3A5F] px-4 py-2 text-xs font-bold text-white hover:bg-[#162C49] cursor-pointer"
-                >
-                  <Sparkles className="h-3.5 w-3.5 text-[#F3DE9A]" />
-                  Bu Konudan Sınırsız AI Testi Oluştur
-                </button>
-              </div>
-
-              {showExcerpt && (
-                <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 space-y-2">
-                  {excerptLoading ? (
-                    <div className="flex items-center gap-2 text-xs text-slate-500">
-                      <Loader2 className="h-4 w-4 animate-spin" /> PDF hafızasından
-                      yükleniyor...
-                    </div>
-                  ) : (
-                    <>
-                      {excerptData?.sources && excerptData.sources.length > 0 && (
-                        <div className="text-[11px] font-bold text-[#1E3A5F]">
-                          Kaynaklar: {excerptData.sources.join(' • ')}
-                        </div>
-                      )}
-                      <pre className="max-h-72 overflow-y-auto whitespace-pre-wrap font-sans text-xs leading-relaxed text-slate-700">
-                        {excerptData?.text || 'Metin bulunamadı.'}
-                      </pre>
-                    </>
-                  )}
-                </div>
+                    <button
+                      type="button"
+                      disabled={!nextLesson}
+                      onClick={() => nextLesson && handleSelectLesson(nextLesson)}
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+                    >
+                      Sonraki Konu
+                      <ArrowRight className="h-3.5 w-3.5" />
+                    </button>
+                  </footer>
+                </article>
               )}
             </div>
-          )}
-        </div>
-      </div>
+          </div>
         </>
       )}
     </div>

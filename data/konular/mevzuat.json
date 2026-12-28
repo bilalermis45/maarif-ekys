@@ -94,7 +94,7 @@
       "kilit_maddeler": [
         {
           "baslik": "Mecburi İlköğretim Çağı, Kurum Türleri ve Uzatma",
-          "icerik": "Mecburi ilköğretim çağı 6-14 yaş gruplarını kapsar ve o yılın 31 Aralık tarihinde 72 ayını dolduran çocuklar için başlar. İlköğretim 4 yıl zorunlu ilkokul + 4 yıl zorunlu ortaokuldan oluşur. Mecburi kurumlar: ilköğretim okulları (gündüzlü, pansiyonlu, yatılı, gezici), yetiştirici ve tamamlayıcı sınıflar/kurslar ile özel eğitim okullarıdır. İsteğe bağlı kurumlar ise okul öncesi eğitim kurumları ile tamamlayıcı sınıflar ve kurslardır. Çağı bitirip okulu bitiremeyenlere en çok 2 öğretim yılı uzatma verilir; yine bitiremezse tasdikname ile kaydı silinir.",
+          "icerik": "Mecburi ilköğretim çağı 6-14 yaş gruplarını kapsar ve 7180 sayılı Kanun değişikliğiyle kayıtların yapıldığı yılın Eylül ayı sonu itibarıyla 69 ayını dolduran (5 yaşını bitirdiği yılın Eylül sonu başlayan) çocuklar için başlar. İlköğretim 4 yıl zorunlu ilkokul + 4 yıl zorunlu ortaokuldan oluşur. Mecburi kurumlar: ilköğretim okulları (gündüzlü, pansiyonlu, yatılı, gezici), yetiştirici ve tamamlayıcı sınıflar/kurslar ile özel eğitim okullarıdır. İsteğe bağlı kurumlar ise okul öncesi eğitim kurumları ile tamamlayıcı sınıflar ve kurslardır. Çağı bitirip okulu bitiremeyenlere en çok 2 öğretim yılı uzatma verilir; yine bitiremezse tasdikname ile kaydı silinir.",
           "kodlama": {
             "kod": "72 Ay = 6-14 Yaş Zorunlu Çağ | 4+4 Yıl, En Çok 2 Yıl Uzatma",
             "acilim": "6-14 yaş mecburi çağ o yılın 31 Aralık tarihinde 72 ayını doldurmakla başlar; 4 yıl ilkokul + 4 yıl ortaokul zorunludur. Yetiştirici ve tamamlayıcı sınıflar/kurslar mecburi, yalnız tamamlayıcı sınıflar/kurslar ile okul öncesi isteğe bağlıdır. Bitiremeyene en çok 2 öğretim yılı uzatma verilir."
@@ -564,7 +564,7 @@
         },
         {
           "baslik": "İç Kontrol, İç Denetim, Dış Denetim ve Yaptırımlar",
-          "icerik": "Üst yönetici bakanlıklarda Cumhurbaşkanınca belirlenen en üst yönetici (MSB'de Bakan), il özel idaresinde vali, belediyede belediye başkanıdır. İç denetim bağımsız iç denetçilerce yapılır ve rapor doğrudan üst yöneticiye sunulur (üst yönetici en geç 2 ayda İDKK'ye gönderir). Dış denetimi TBMM adına Sayıştay yapar. Ön ödemelerde mahsup süresi avanslarda 1 ay, kredilerde 3 aydır. Ödenek üstü harcama talimatı veren harcama yetkilisine ve gerçek dışı belge düzenleyenlere 1 aylık net ödemeler toplamının 2 katına kadar para cezası (üst yönetici tarafından) verilir ve aylık net ödemenin 1/4'ü kesilerek tahsil edilir. Kamu zararı ve para cezalarında zamanaşımı 10 yıldır; emanet ve alacak zamanaşımı ise 5 yıldır.",
+          "icerik": "Üst yönetici bakanlıklarda Cumhurbaşkanı tarafından belirlenen en üst yönetici (5018 m.11), il özel idaresinde vali, belediyede belediye başkanıdır. İç denetim bağımsız iç denetçilerce yapılır ve rapor doğrudan üst yöneticiye sunulur (üst yönetici en geç 2 ayda İDKK'ye gönderir). Dış denetimi TBMM adına Sayıştay yapar. Ön ödemelerde mahsup süresi avanslarda 1 ay, kredilerde 3 aydır. Ödenek üstü harcama talimatı veren harcama yetkilisine ve gerçek dışı belge düzenleyenlere 1 aylık net ödemeler toplamının 2 katına kadar para cezası (üst yönetici tarafından) verilir ve aylık net ödemenin 1/4'ü kesilerek tahsil edilir. Kamu zararı ve para cezalarında zamanaşımı 10 yıldır; emanet ve alacak zamanaşımı ise 5 yıldır.",
           "kodlama": {
             "kod": "Ödenek Üstü Yasak (2 Kat Net Maaş, 1/4 Kesinti) | Avans 1 Ay – Kredi 3 Ay – Emanet 5 Yıl – Kamu Zararı 10 Yıl",
             "acilim": "İç denetim raporu doğrudan üst yöneticiye (en geç 2 ayda İDKK'ye), dış denetim TBMM adına Sayıştay'a aittir. Mahsup süresi avansta 1 ay, kredide 3 aydır. Ödenek üstü harcamada üst yönetici 2 kat net maaşa kadar ceza verir (1/4 kesinti). Zamanaşımı emanet/alacakta 5 yıl, kamu zararı ve para cezasında 10 yıldır."
@@ -613,7 +613,7 @@
       "kilit_maddeler": [
         {
           "baslik": "İl, İlçe, Bucak ve Köy Kurulması/Değiştirilmesi Usulleri",
-          "icerik": "1) Kanun ile: İl ve ilçe kurulması, kaldırılması, merkezlerinin belirtilmesi, adlarının değiştirilmesi, bir ilçenin başka bir ile bağlanması. 2) Cumhurbaşkanı onayı ile: Bucak kurulması/kaldırılması, il-ilçe-bucak sınırlarının ve bucak adlarının değiştirilmesi, bir köy/kasaba/bucağın başka il veya ilçeye bağlanması, mühim mevki ve tabii arazi adlarının değiştirilmesi. 3) İçişleri Bakanlığının tasvibiyle: Yeniden köy kurulması veya yerinin değiştirilmesi (Bayındırlık ve Sağlık Bakanlıklarının mütalaasıyla), aynı ilçe içinde bucak değişikliği, köy adlarının değiştirilmesi, köylerin birleştirilmesi ve ayrılması.",
+          "icerik": "1) Kanun ile: İl ve ilçe kurulması, kaldırılması, merkezlerinin belirtilmesi, adlarının değiştirilmesi, bir ilçenin başka bir ile bağlanması. 2) Cumhurbaşkanı onayı ile: Bucak kurulması/kaldırılması, il-ilçe-bucak sınırlarının ve bucak adlarının değiştirilmesi, bir köy/kasaba/bucağın başka il veya ilçeye bağlanması, mühim mevki ve tabii arazi adlarının değiştirilmesi. 3) İçişleri Bakanlığının tasvibiyle: Yeniden köy kurulması veya yerinin değiştirilmesi (Bayındırlık ve Sağlık Bakanlıklarının mütalaasıyla), aynı ilçe içinde bucak değişikliği, köy adlarının değiştirilmesi, köylerin birleştirilmesi ve ayrılması. (Güncellik Notu: 6360 ve 6552 sayılı Kanunlarla bucak teşkilatı fiilen kaldırılmıştır; ancak 5442 kanun metnindeki usul kuralları sınavlarda sorulmaya devam etmektedir.)",
           "kodlama": {
             "kod": "İl-İlçe Kanunla | Sınır-Bucak-Başka İlçeye Bağlama Cumhurbaşkanı Onayıyla | Köy İçişleri Tasvibiyle",
             "acilim": "İl ve ilçe kurulması, kaldırılması, ad/merkez değişikliği ve ilçenin başka ile bağlanması Kanun ile; bucak kurulması, sınır değişikliği ve köy/bucağın başka il veya ilçeye bağlanması Cumhurbaşkanı onayı ile; köy kurulması, birleştirilmesi, ayrılması ve köy adı değişikliği İçişleri Bakanlığının tasvibiyle yapılır."
@@ -686,7 +686,7 @@
       "kilit_maddeler": [
         {
           "baslik": "MEB Teşkilat Yapısı ve Hizmet Birimleri",
-          "icerik": "MEB; merkez, taşra ve yurt dışı teşkilatından oluşur. Merkez hizmet birimleri arasında Temel Eğitim, Ortaöğretim, Meslekî ve Teknik Eğitim, Din Öğretimi, Özel Eğitim ve Rehberlik Hizmetleri, Hayat Boyu Öğrenme, Özel Öğretim Kurumları, Yenilik ve Eğitim Teknolojileri (YEĞİTEK), Ölçme Değerlendirme ve Sınav Hizmetleri (ÖDSGM), Yükseköğretim ve Yurt Dışı Eğitim, AB ve Dış İlişkiler, Personel, Hukuk Hizmetleri, Destek Hizmetleri, Bilgi İşlem ve İnşaat ve Emlak Genel Müdürlükleri ile Talim ve Terbiye Kurulu Başkanlığı, Teftiş Kurulu Başkanlığı, Strateji Geliştirme Başkanlığı, Basın ve Halkla İlişkiler Müşavirliği ve Özel Kalem Müdürlüğü bulunur. (Öğretmen Yetiştirme ve Geliştirme GM mülga edilmiştir.)",
+          "icerik": "MEB; merkez, taşra ve yurt dışı teşkilatından oluşur. Merkez hizmet birimleri arasında Temel Eğitim, Ortaöğretim, Meslekî ve Teknik Eğitim, Din Öğretimi, Özel Eğitim ve Rehberlik Hizmetleri, Hayat Boyu Öğrenme, Özel Öğretim Kurumları, Yenilik ve Eğitim Teknolojileri (YEĞİTEK), Ölçme Değerlendirme ve Sınav Hizmetleri (ÖDSGM), Yükseköğretim ve Yurt Dışı Eğitim, AB ve Dış İlişkiler, Personel, Hukuk Hizmetleri, Destek Hizmetleri, Bilgi İşlem ve İnşaat ve Emlak Genel Müdürlükleri ile Talim ve Terbiye Kurulu Başkanlığı, Teftiş Kurulu Başkanlığı, Strateji Geliştirme Başkanlığı, Basın ve Halkla İlişkiler Müşavirliği ve Özel Kalem Müdürlüğü bulunur. (Öğretmen Yetiştirme ve Geliştirme GM mülga edilmiştir.) 7528 sayılı Kanunla (2024) Öğretmen Yetiştirme ve Geliştirme GM kaldırılarak yerine doğrudan Bakanlığa bağlı Millî Eğitim Akademisi Başkanlığı kurulmuştur.",
           "kodlama": {
             "kod": "Üçlü Teşkilat: Merkez – Taşra – Yurt Dışı | Öğretmen Yetiştirme Genel Müdürlüğü Mülga",
             "acilim": "MEB merkez, taşra ve yurt dışı teşkilatından oluşur; merkezde öğretim ve hizmet genel müdürlüklerinin yanında TTKB, Teftiş Kurulu, Strateji Geliştirme, Basın ve Halkla İlişkiler Müşavirliği ve Özel Kalem bulunur. Öğretmen Yetiştirme ve Geliştirme Genel Müdürlüğü mülga edilmiştir."
@@ -746,6 +746,78 @@
         ],
         "dogru_index": 2,
         "aciklama": "1 Sayılı CBK'ya göre 4982 sayılı Bilgi Edinme Hakkı Kanunu uyarınca yapılacak bilgi edinme başvurularını etkin, süratli ve doğru şekilde sonuçlandırmak için gerekli tedbirleri alma görevi Basın ve Halkla İlişkiler Müşavirliğine verilmiştir. Bilgi İşlem Genel Müdürlüğü MEBBİS ve e-Okul gibi bilişim altyapısından, Hukuk Hizmetleri Genel Müdürlüğü ise 659 sayılı KHK kapsamındaki hukuk işlerinden sorumludur."
+      }
+    },
+    {
+      "id": "konu-mev-11",
+      "ders_id": "mevzuat",
+      "unit_id": "mev-cbk1",
+      "baslik": "7528 Sayılı Öğretmenlik Mesleği Kanunu ve Millî Eğitim Akademisi",
+      "alt_baslik": "Hazırlık Eğitimi • Kariyer Basamakları • Yönetici Yetiştirme • Şiddete Karşı Koruma",
+      "sure_dk": 10,
+      "ozet": "Ekim 2024'te yürürlüğe giren 7528 sayılı Kanun, 7354 sayılı Kanunu yürürlükten kaldırarak öğretmen yetiştirme, atama, kariyer basamakları (uzman/başöğretmenlik) ve okul yöneticisi yetiştirme süreçlerini Millî Eğitim Akademisi merkezinde yeniden düzenlemiştir.",
+      "hafiza_sifresi": {
+        "kod": "AKADEMİ-10-20",
+        "sembol": "🎓",
+        "acilim": "Millî Eğitim AKADEMİSİ hazırlık + yönetici eğitimi verir; 10 yıl hizmet = Uzman Öğretmen, 10 yıl uzmanlık (veya 20 yıl hizmet) = Başöğretmen (sınavsız, eğitim tamamlamalı)."
+      },
+      "kilit_maddeler": [
+        {
+          "baslik": "Millî Eğitim Akademisi ve Hazırlık Eğitimi",
+          "icerik": "Öğretmen adayları mesleğe başlamadan önce Millî Eğitim Akademisinde teorik ve uygulamalı hazırlık eğitimine alınır (3 veya 4 dönem). Hazırlık eğitiminde başarılı olanlar sözleşmeli öğretmen olarak atanır.",
+          "kodlama": {
+            "kod": "HAZIR-3/4",
+            "acilim": "Akademi hazırlık eğitimi 3–4 dönem sürer; başarılı aday sözleşmeli olarak göreve başlar."
+          }
+        },
+        {
+          "baslik": "Sınavsız Kariyer Basamakları (Uzman & Başöğretmen)",
+          "icerik": "En az 10 yıl hizmeti olan ve kademe ilerlemesinin durdurulması cezası bulunmayan öğretmenler Akademi eğitimini tamamlayarak Uzman Öğretmen; en az 10 yıl uzman öğretmenlik yapanlar (geçici maddeyle 20 yıl hizmeti tamamlayanlar dâhil) Başöğretmen unvanı alır.",
+          "kodlama": {
+            "kod": "10 UZMAN • 10+10 BAŞ",
+            "acilim": "Yazılı sınav şartı kaldırıldı; 10 yıl hizmet Uzman, +10 yıl (veya toplam 20 yıl) Başöğretmen."
+          }
+        },
+        {
+          "baslik": "İlk Defa Yönetici Görevlendirmede Akademi Şartı",
+          "icerik": "Okul müdürü veya müdür yardımcısı olarak ilk defa görevlendirilecek adayların, yazılı sınavda başarılı olduktan sonra Millî Eğitim Akademisinde düzenlenen yönetici yetiştirme programını başarıyla tamamlamaları gerekir.",
+          "kodlama": {
+            "kod": "EKYS + AKADEMİ",
+            "acilim": "İlk defa yöneticilikte yalnızca sınav yetmez, Akademi yönetici eğitimi de zorunludur."
+          }
+        },
+        {
+          "baslik": "Eğitim Çalışanlarına Yönelik Şiddete Karşı Düzenlemeler",
+          "icerik": "Öğretmen ve eğitim çalışanlarına görevleri sebebiyle işlenen kasten yaralama, tehdit, hakaret ve görevi yaptırmamak için direnme suçlarında cezalar yarı oranında (%50) artırılır ve hapis cezasının ertelenmesi hükümleri uygulanmaz.",
+          "kodlama": {
+            "kod": "YARI ARTIR • ERTELEME YOK",
+            "acilim": "Eğitim çalışanına şiddette ceza %50 artar, hapis cezası ertelenmez."
+          }
+        }
+      ],
+      "gunluk_hayat_ornegi": {
+        "baslik": "Okulda 20 Yıllık Öğretmenin Başöğretmenlik Başvurusu",
+        "senaryo": "Bir ilkokul müdürüne gelen 21 yıllık sınıf öğretmeni, daha önce uzman öğretmenlik unvanı almadığını belirterek doğrudan başöğretmenliğe başvurup başvuramayacağını sorar. Müdür, 7528 sayılı Kanun'un geçici düzenlemesi uyarınca 20 yıl hizmet şartını taşıyan öğretmenlerin uzmanlık süresi aranmaksızın Akademi eğitimini tamamlayarak başöğretmen olabileceğini açıklar."
+      },
+      "sinav_tuzagi": "7528 sayılı Kanun ile 7354 sayılı eski ÖMK yürürlükten kalkmıştır. Sınavda uzman/başöğretmenlik için hâlâ \"yazılı sınav şartı vardır\" veya \"kınama cezası engeldir\" diyen seçenekler tuzaktır; engel olan ceza yalnızca kademe ilerlemesinin durdurulmasıdır.",
+      "basit_anlatim": {
+        "ozet": "Millî Eğitim Akademisi, mesleğe ve yöneticiliğe girişteki uygulama mutfağı gibidir.",
+        "adimlar": [
+          "Millî Eğitim Akademisi hem yeni öğretmenleri hem ilk defa atanacak okul yöneticilerini eğitir.",
+          "10 yıl hizmetle Uzman, 10 yıl uzmanlık (veya 20 yıl hizmet) ile sınavsız Başöğretmen olunur.",
+          "Eğitim çalışanlarına yönelik şiddet suçlarında cezalar yarı oranında artırılır."
+        ]
+      },
+      "mini_kontrol": {
+        "soru": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre eğitim çalışanlarına görevleri sebebiyle işlenen kasten yaralama ve tehdit suçlarında cezalar hangi oranda artırılır?",
+        "secenekler": [
+          "Dörtte bir oranında artırılır",
+          "Yarı oranında artırılır ve hapis cezası ertelenmez",
+          "Üçte bir oranında artırılır",
+          "Yalnızca idari para cezasına çevrilir"
+        ],
+        "dogru_index": 1,
+        "aciklama": "7528 sayılı Kanun uyarınca eğitim çalışanlarına yönelik kasten yaralama, tehdit, hakaret ve direnme suçlarında cezalar yarı oranında (%50) artırılır ve erteleme hükümleri uygulanmaz."
       }
     }
   ]
