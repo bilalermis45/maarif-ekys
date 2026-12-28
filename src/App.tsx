@@ -297,9 +297,8 @@ export default function App() {
   ];
 
   return (
-    <div className="min-h-screen bg-white text-slate-900 flex flex-col">
-      <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur-xs pt-safe">
-        <div className="h-1 w-full bg-gradient-to-r from-[#1E3A5F] via-[#C9A227] to-[#1E3A5F]" />
+    <div className="min-h-screen bg-[#F7F8FA] text-slate-900 flex flex-col">
+      <header className="sticky top-0 z-30 border-b border-slate-200/80 bg-white/96 backdrop-blur-xs pt-safe">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 sm:gap-3 px-3 sm:px-6 py-2.5">
           <button
             onClick={() => setActiveTab('dashboard')}
@@ -308,14 +307,14 @@ export default function App() {
             <img
               src="./ekys-logo.png"
               alt="EKYS"
-              className="h-8 w-8 sm:h-9 sm:w-9 shrink-0 rounded-xl shadow-2xs object-cover border border-[#C9A227]/30"
+              className="h-8 w-8 sm:h-9 sm:w-9 shrink-0 rounded-lg object-cover border border-slate-200"
             />
             <div className="min-w-0">
               <div className="font-academic text-sm sm:text-base font-bold leading-tight text-[#1E3A5F] truncate">
-                MEB EKYS <span className="hidden sm:inline">• AI Portal</span>
+                MEB EKYS
               </div>
               <div className="hidden sm:block text-[10px] font-medium text-slate-500 whitespace-nowrap">
-                Tüm Dersler + Canlı Gemini Koç
+                2027 Sınav Hazırlığı
               </div>
             </div>
           </button>
@@ -406,7 +405,7 @@ export default function App() {
               />
               <Database className="h-3.5 w-3.5 text-[#C9A227]" />
               <span className="hidden sm:inline">
-                {aiHealth?.aiConfigured ? 'AI Canlı' : 'AI & Hafıza'}
+                {aiHealth?.aiConfigured ? 'Sistem' : 'Ayarlar'}
               </span>
             </button>
           </div>

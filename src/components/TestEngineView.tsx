@@ -721,12 +721,12 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                       { id: 'weak', title: 'Eksiklerim Paketi', desc: 'Çözülmemiş + yanlış yaptıklarım', mods: null, n: 20, min: 25, tone: 'rose', weak: true },
                     ];
                     return (
-                      <div className="rounded-2xl border border-[#E8D595] bg-gradient-to-br from-[#FBF6E6] to-white p-4 sm:p-5 space-y-3">
+                      <div className="rounded-xl border border-slate-200/90 border-t-2 border-t-[#1E3A5F] bg-white p-4 sm:p-5 space-y-3">
                         <div className="flex items-center justify-between gap-2">
-                          <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-[#8E6F10]">
-                            <Sparkles className="h-3.5 w-3.5" /> Karışık Mevzuat Paketleri
+                          <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-500">
+                            Karışık Mevzuat Paketleri
                           </span>
-                          <span className="text-[10px] font-semibold text-slate-500">Her açılışta yeni karışım</span>
+                          <span className="text-[10px] font-medium text-slate-400">Her açılışta yeni karışım</span>
                         </div>
                         <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
                           {packs.map((p) => {
