@@ -20,24 +20,32 @@
       },
       "dogru_cevap": "B",
       "aciklama": "Aksiyolojik olgunluk, modelin değerlere bakış boyutudur; ahlaki bilinç ile estetik duyarlılığın gelişimini kapsayarak Erdem-Değer-Eylem Çerçevesi'nin felsefi temelini oluşturur. Geçmiş-bugün-gelecek sürekliliği zamansal bütünlüğü (A), ruh-beden bütünlüğü ontolojik bütünlüğü (C), bilgi-bilgelik bağı ise epistemolojik bütünlüğü (D) ifade eder.",
-      "ilgili_kavramlar": ["Aksiyolojik Olgunluk", "Erdem-Değer-Eylem Çerçevesi", "Estetik Duyarlılık"]
+      "ilgili_kavramlar": [
+        "Aksiyolojik Olgunluk",
+        "Erdem-Değer-Eylem Çerçevesi",
+        "Estetik Duyarlılık"
+      ]
     },
     {
       "id": "m1-t11-s02",
       "kazanim": "TYMM'nin beş temel dengesi (NİZAM) içinde yer almayan kavramı ayırt etme",
-      "zorluk": 1,
-      "tur": "kavram",
-      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde aklıselim, kalbiselim ve zevkiselim nesiller yetiştirmek amacıyla gözetilen beş temel denge arasında aşağıdakilerden hangisi **yer almaz**?",
+      "zorluk": 2,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, öğretmenler kurulu toplantısında öğrencilerin yalnızca akademik bilgiyle değil; inanç, değer, sanat, spor ve yaşam becerileriyle bir bütün olarak gelişmesi gerektiğini vurgulayarak ders dışı etkinliklerin de öğretim planıyla bütünleştirilmesini istemiştir.\n\nOkul müdürünün bu yaklaşımı Türkiye Yüzyılı Maarif Modeli'nin aşağıdaki temel ilkelerinden hangisiyle en doğrudan örtüşür?",
       "siklar": {
-        "A": "Madde ile mana arasındaki denge",
-        "B": "Akıl ile duygu arasındaki denge",
-        "C": "Nefis ile vicdan arasındaki denge",
-        "D": "Birey ile ekonomi dengesi",
-        "E": "İnsan ile toplum arasındaki temel denge"
+        "A": "Öğrencinin tek boyutlu sınav başarısına göre erken yaşta ayrıştırılması",
+        "B": "Bütüncül eğitim yaklaşımıyla insanın tüm yönlerinin birlikte geliştirilmesi",
+        "C": "Tüm okullarda esnekliğe yer bırakmayan tek tip içerik aktarımı",
+        "D": "Değerler eğitiminin yalnızca belirli seçmeli derslerle sınırlandırılması",
+        "E": "Öğretmen merkezli sunuş yönteminin temel ölçüt olarak benimsenmesi"
       },
-      "dogru_cevap": "D",
-      "aciklama": "TYMM'nin beş temel dengesi madde-mana, akıl-duygu, nefis-vicdan, insan-toplum ve zaman-mekân dengesidir (NİZAM). Modelde insanı ve eğitimi salt piyasa mantığına indirgeyen 'birey ile ekonomi arasındaki denge' biçiminde bir temel denge yer almaz; en güçlü çeldirici olan madde-mana ise insanın maddi ve manevi yönlerinin dengesini anlatır.",
-      "ilgili_kavramlar": ["Beş Temel Denge", "Üç Selim", "Yetkin ve Erdemli İnsan"]
+      "dogru_cevap": "B",
+      "aciklama": "Doğru cevap B'dir. TYMM'nin temelini oluşturan bütüncül eğitim yaklaşımı; öğrencinin zihinsel, sosyal, duygusal, fiziksel ve ahlaki yönlerini birbirinden koparmadan birlikte geliştirmeyi esas alır. A, C, D ve E seçenekleri modelin esnek, öğrenci merkezli ve bütüncül yapısıyla çelişir.",
+      "ilgili_kavramlar": [
+        "Beş Temel Denge",
+        "Üç Selim",
+        "Yetkin ve Erdemli İnsan"
+      ]
     },
     {
       "id": "m1-t11-s03",
@@ -54,7 +62,11 @@
       },
       "dogru_cevap": "C",
       "aciklama": "Epistemolojik bütünlükte bilgi yalnızca sınav için ezberlenen yığınlar değildir; öğrencinin bilgiye erişme, onu gerçek yaşam problemlerini çözmede ve ahlaki karar almada kullanma sürecidir. Bilgi ile erdem birleştiğinde olgun insanın temel özelliği olan 'bilgelik' doğar; sadece teorik depolama (B) veya test hızı (A) bu bütünlüğü karşılamaz.",
-      "ilgili_kavramlar": ["Epistemolojik Bütünlük", "Bilgelik", "Bilgi ve Erdem"]
+      "ilgili_kavramlar": [
+        "Epistemolojik Bütünlük",
+        "Bilgelik",
+        "Bilgi ve Erdem"
+      ]
     },
     {
       "id": "m1-t11-s04",
@@ -71,7 +83,11 @@
       },
       "dogru_cevap": "A",
       "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu ile Türkiye Yeterlilikler Çerçevesi'ni (TYÇ) esas alan TYMM'de Türkçemiz, tüm öğretim programlarının birleştirici ve bütünleştirici ana unsuru olarak konumlandırılmıştır. Bilgi ve iletişim teknolojileri (B) önemli bir destekleyici araç olsa da programların ortak taşıyıcı ana unsuru Türkçedir.",
-      "ilgili_kavramlar": ["Türkçe", "Türkiye Yeterlilikler Çerçevesi", "1739 Sayılı Kanun"]
+      "ilgili_kavramlar": [
+        "Türkçe",
+        "Türkiye Yeterlilikler Çerçevesi",
+        "1739 Sayılı Kanun"
+      ]
     },
     {
       "id": "m1-t11-s05",
@@ -88,7 +104,11 @@
       },
       "dogru_cevap": "E",
       "aciklama": "Ontolojik bütünlük, insanı ruhsal, bedensel, zihinsel ve sosyal yönleriyle bölünmez bir bütün olarak görür. I. öncülde ruhun entelektüel-ahlaki-duygusal kapsamı, II. öncülde kendini yönetmenin akıl ve vicdan birlikteliğine dayandığı ve III. öncülde beden ile ruh sağlığının birlikte korunması doğru verilmiştir. Bu nedenle 'I ve II' veya 'II ve III' şıkları eksiktir.",
-      "ilgili_kavramlar": ["Ontolojik Bütünlük", "Ruh ve Beden Sağlığı", "Akıl ve Vicdan"]
+      "ilgili_kavramlar": [
+        "Ontolojik Bütünlük",
+        "Ruh ve Beden Sağlığı",
+        "Akıl ve Vicdan"
+      ]
     },
     {
       "id": "m1-t11-s06",
@@ -105,7 +125,11 @@
       },
       "dogru_cevap": "D",
       "aciklama": "Modelde yetkinlik (bilgi-beceri) ile erdem (ahlaki-ruhsal olgunluk) birbirini tamamlar; 10 profil özelliği (Ahlaklı, Bilge, Cesaretli, Estetik, İradeli, Merhametli, Sağlıklı, Sorgulayıcı, Üretken, Vatansever) bu iki merkez etrafında tanımlanmıştır. I ve II doğruyken III yanlıştır çünkü ahlaki-ruhsal olgunluk profilin ayrılmaz parçasıdır; dolayısıyla 'I, II ve III' çeldiricisi hatalıdır.",
-      "ilgili_kavramlar": ["Yetkin ve Erdemli İnsan", "Sağlıklı Profili", "İradeli ve Cesaretli Profili"]
+      "ilgili_kavramlar": [
+        "Yetkin ve Erdemli İnsan",
+        "Sağlıklı Profili",
+        "İradeli ve Cesaretli Profili"
+      ]
     },
     {
       "id": "m1-t11-s07",
@@ -122,7 +146,11 @@
       },
       "dogru_cevap": "B",
       "aciklama": "Zamansal bütünlük geçmiş-bugün-gelecek sürekliliğini (I doğru), epistemolojik bütünlük ise bilgi ve erdemin birleşiminden doğan bilgeliği (III doğru) ifade eder. II. öncülde verilen ruh-beden sağlık dengesi aksiyolojik olgunluk değil ontolojik bütünlük kapsamındadır; bu nedenle doğru yanıt Yalnız II'dir ve 'II ve III' şıkkı III'ü hatalı saydığı için yanlıştır.",
-      "ilgili_kavramlar": ["Zamansal Bütünlük", "Aksiyolojik Olgunluk", "Epistemolojik Bütünlük"]
+      "ilgili_kavramlar": [
+        "Zamansal Bütünlük",
+        "Aksiyolojik Olgunluk",
+        "Epistemolojik Bütünlük"
+      ]
     },
     {
       "id": "m1-t11-s08",
@@ -139,7 +167,11 @@
       },
       "dogru_cevap": "E",
       "aciklama": "TYMM'de 'üç selim' kavramı insanın zihinsel, vicdani ve estetik olgunluğunu birlikte ifade eder: Aklıselim dengeli zihni, kalbiselim temiz vicdanı, zevkiselim ise estetik duyarlılığı anlatır. Üç öncülün tamamı doğru olduğundan yalnızca iki öncülü içeren 'I ve II' veya 'I ve III' çeldiricileri eksik kalmaktadır.",
-      "ilgili_kavramlar": ["Aklıselim", "Kalbiselim", "Zevkiselim"]
+      "ilgili_kavramlar": [
+        "Aklıselim",
+        "Kalbiselim",
+        "Zevkiselim"
+      ]
     },
     {
       "id": "m1-t11-s09",
@@ -156,7 +188,11 @@
       },
       "dogru_cevap": "C",
       "aciklama": "TYMM, millî-manevi köklere dayanarak evrensel ufuk açan ve eğitimi hayat boyu erişilebilir bir temel hak ile toplumsal ödev olarak gören açık bir modeldir (I ve II doğru). III. öncül yanlıştır çünkü kültürel mirasla kurulan bağ kapalı bir toplum değil, geleceği inşa eden medeniyet kurucusu ve geliştiricisi bir insan profili hedefler.",
-      "ilgili_kavramlar": ["Köklerden Geleceğe", "Temel Hak", "Toplumsal Ödev"]
+      "ilgili_kavramlar": [
+        "Köklerden Geleceğe",
+        "Temel Hak",
+        "Toplumsal Ödev"
+      ]
     },
     {
       "id": "m1-t11-s10",
@@ -173,7 +209,11 @@
       },
       "dogru_cevap": "E",
       "aciklama": "TYMM'de tanımlanan 10 öğrenci profili özelliği; Ahlaklı, Bilge, Cesaretli, Estetik, İradeli, Merhametli, Sağlıklı, Sorgulayıcı, Üretken ve Vatansever'dir (I ve II doğru). III. öncüldeki rekabetçi, bireyci ve çıkarcı özellikler modelin yetkinlik ve erdem bütünlüğüyle açıkça çelişir; bu nedenle 'I ve III' veya 'II ve III' çeldiricileri yanlıştır.",
-      "ilgili_kavramlar": ["10 Öğrenci Profili", "Yetkinlik", "Erdem"]
+      "ilgili_kavramlar": [
+        "10 Öğrenci Profili",
+        "Yetkinlik",
+        "Erdem"
+      ]
     },
     {
       "id": "m1-t11-s11",
@@ -190,7 +230,12 @@
       },
       "dogru_cevap": "A",
       "aciklama": "Uyku-beslenme ve manevi iyilik hâli ruh-beden bütünlüğünü (Ontolojik), bilgiyi ahlaki kararlarla birleştirme bilgelik boyutunu (Epistemolojik), tarihî miras ile gelecek bağı sürekliliği (Zamansal), sanat ve nezaket kültürü ise değer ve estetik boyutunu (Aksiyolojik) karşılar. B ve C şıkları epistemolojik ile aksiyolojik boyutları karıştırdığı için yanlıştır.",
-      "ilgili_kavramlar": ["Ontolojik Bütünlük", "Epistemolojik Bütünlük", "Zamansal Bütünlük", "Aksiyolojik Olgunluk"]
+      "ilgili_kavramlar": [
+        "Ontolojik Bütünlük",
+        "Epistemolojik Bütünlük",
+        "Zamansal Bütünlük",
+        "Aksiyolojik Olgunluk"
+      ]
     },
     {
       "id": "m1-t11-s12",
@@ -207,7 +252,11 @@
       },
       "dogru_cevap": "D",
       "aciklama": "Öğrencilerin kendi çıkar ve öfke dürtülerini öz denetimle dengeleyip vicdani duyarlılık geliştirmesi 'nefis-vicdan' dengesini, bireyciliğin yerine ortak yaşam bilinci ve başkalarının haklarını gözetme ise 'insan-toplum' dengesini yansıtır. A şıkkındaki zaman-mekân ve madde-mana dengeleri bu senaryodaki dürtü kontrolü ve toplumsal hak ihlali odağını doğrudan karşılamaz.",
-      "ilgili_kavramlar": ["Nefis-Vicdan Dengesi", "İnsan-Toplum Dengesi", "Beş Temel Denge"]
+      "ilgili_kavramlar": [
+        "Nefis-Vicdan Dengesi",
+        "İnsan-Toplum Dengesi",
+        "Beş Temel Denge"
+      ]
     },
     {
       "id": "m1-t11-s13",
@@ -224,7 +273,11 @@
       },
       "dogru_cevap": "A",
       "aciklama": "Öğrencinin laboratuvar ve olimpiyat başarısı yetkinlik (bilgi-beceri) boyutunun güçlü olduğunu gösterse de çevreye zarar veren tutumu ve ekip paylaşımından kaçınması erdem ve bilgelik (bilgi+erdem) boyutlarının eksik kaldığını kanıtlar. C şıkkı yanlıştır çünkü epistemolojik bütünlük bilginin ahlaki kararlarda kullanılmasını da şart koşar.",
-      "ilgili_kavramlar": ["Yetkin ve Erdemli İnsan", "Epistemolojik Bütünlük", "Bilgelik"]
+      "ilgili_kavramlar": [
+        "Yetkin ve Erdemli İnsan",
+        "Epistemolojik Bütünlük",
+        "Bilgelik"
+      ]
     },
     {
       "id": "m1-t11-s14",
@@ -241,7 +294,11 @@
       },
       "dogru_cevap": "B",
       "aciklama": "Yüz yıllık tarihî miras (geçmiş), günümüz dijital araçları (bugün) ve gelecekteki sürdürülebilir tasarımlar (gelecek) doğrudan zamansal bütünlüğü; yerel mekânların zaman içindeki dönüşümünü kavramak ise zaman-mekân dengesini yansıtır. C şıkkındaki nefis-vicdan dengesi bireysel dürtü ve vicdanla ilgili olduğundan bu projeyi açıklamaz.",
-      "ilgili_kavramlar": ["Zamansal Bütünlük", "Zaman-Mekân Dengesi", "Kültürel Miras"]
+      "ilgili_kavramlar": [
+        "Zamansal Bütünlük",
+        "Zaman-Mekân Dengesi",
+        "Kültürel Miras"
+      ]
     },
     {
       "id": "m1-t11-s15",
@@ -258,7 +315,11 @@
       },
       "dogru_cevap": "C",
       "aciklama": "TYMM'de 10 öğrenci profili birbirinden yalıtılmış kutucuklar değildir; 'öfkesini kontrol eden' gibi göstergeler hem İradeli hem Cesaretli profilde kesişir ve 'Sağlıklı' profili fiziksel ile manevi sağlığı birlikte kapsar. Bu durum bütüncül insan tasavvurunu gösterir; A şıkkı profilleri birbirinden kopuk saydığı için modelin temel mantığıyla çelişir.",
-      "ilgili_kavramlar": ["10 Öğrenci Profili", "İradeli ve Cesaretli", "Bütüncül İnsan Tasavvuru"]
+      "ilgili_kavramlar": [
+        "10 Öğrenci Profili",
+        "İradeli ve Cesaretli",
+        "Bütüncül İnsan Tasavvuru"
+      ]
     }
   ]
 }

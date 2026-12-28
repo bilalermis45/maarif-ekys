@@ -36,6 +36,27 @@ function shuffle<T>(items: T[]): T[] {
 }
 
 /** Bir dersin kotasını üniteler arasında dengeli, zorlukta %30/%40/%30 ve öncelikle çözülmemiş sorulardan seçer. */
+function stemTokens(text: string): Set<string> {
+  const stop = new Set([
+    'bir', 've', 'ile', 'bu', 'da', 'de', 'için', 'göre', 'olan', 'olarak', 'aşağıdakilerden',
+    'hangisidir', 'hangisi', 'hangileri', 'verilen', 'ilgili', 'sayılı', 'kanunu', 'maddesine',
+  ]);
+  const words = text
+    .toLocaleLowerCase('tr-TR')
+    .replace(/[^a-zçğıöşü0-9\s]/g, ' ')
+    .split(/\s+/)
+    .filter((w) => w.length > 2 && !stop.has(w));
+  return new Set(words);
+}
+
+function isNearDuplicate(a: Set<string>, b: Set<string>): boolean {
+  if (!a.size || !b.size) return false;
+  let inter = 0;
+  const [small, big] = a.size <= b.size ? [a, b] : [b, a];
+  for (const w of small) if (big.has(w)) inter++;
+  return inter / (a.size + b.size - inter) >= 0.72;
+}
+
 function pickForSubject(
   pool: EnrichedQuestion[],
   quota: number,
@@ -58,6 +79,7 @@ function pickForSubject(
   }
   const units = shuffle(Array.from(byUnit.keys()));
   const picked: EnrichedQuestion[] = [];
+  const pickedTokens: Set<string>[] = [];
 
   let progressed = true;
   while (picked.length < quota && progressed) {
@@ -76,8 +98,13 @@ function pickForSubject(
         return solvedA - solvedB;
       });
 
-      const chosen = candidates.shift()!;
+      const chosenIdx = candidates.findIndex(
+        (q) => !pickedTokens.some((pt) => isNearDuplicate(pt, stemTokens(q.soru_metni)))
+      );
+      if (chosenIdx === -1) continue;
+      const [chosen] = candidates.splice(chosenIdx, 1);
       picked.push(chosen);
+      pickedTokens.push(stemTokens(chosen.soru_metni));
       if (need[chosen.zorluk] !== undefined) need[chosen.zorluk] -= 1;
       progressed = true;
     }

@@ -33,16 +33,16 @@
       "kazanim": "222 sayılı Kanun'da bir öğretmene düşebilecek azami öğrenci sayısını bilme",
       "zorluk": 1,
       "tur": "kavram",
-      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre birleştirilmiş sınıflar da dâhil olmak üzere bir öğretmene düşen öğrenci sayısı en fazla kaç olabilir?",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 59. maddesine göre köy okulları için köy ihtiyar heyetince okul binasına bitişik veya yakınında öğrencilerin tarım dersleri ve uygulamaları için ayrılması gereken uygulama bahçesinin büyüklüğü en az ve en çok kaç dönüm olmalıdır?",
       "siklar": {
-        "A": "40 öğrenci sınırı",
-        "B": "30 öğrenci sınırı",
-        "C": "35 öğrenci sınırı",
-        "D": "45 öğrenci sınırı",
-        "E": "50 öğrenci sınırı"
+        "A": "En az 1, en çok 5 dönüm",
+        "B": "En az 2, en çok 10 dönüm",
+        "C": "En az 5, en çok 15 dönüm",
+        "D": "En az 3, en çok 12 dönüm",
+        "E": "En az 4, en çok 20 dönüm"
       },
-      "dogru_cevap": "A",
-      "aciklama": "222 sayılı Kanun'un açık hükmüne göre birleştirilmiş sınıflar da dâhil olmak üzere bir öğretmene düşen öğrenci sayısı 40 kişiden fazla olamaz. 50 sayısı ise sınıf mevcuduna değil, okula gelir sağlamak amacıyla seçilebilecek en fazla arazi büyüklüğüne (50 dekar) ait bir sınırdır.",
+      "dogru_cevap": "B",
+      "aciklama": "Doğru cevap B'dir. 222 sayılı İlköğretim ve Eğitim Kanunu'nun 59. maddesi uyarınca her köy okulunun bitişiğinde veya yakınında öğrencilerin tarım uygulamaları için en az 2, en çok 10 dönümlük uygulama bahçesi ayrılır. Diğer seçeneklerdeki dönüm aralıkları kanun metnindeki sınırlarla örtüşmez.",
       "ilgili_kavramlar": [
         "222 Sayılı Kanun",
         "Birleştirilmiş Sınıflar",
