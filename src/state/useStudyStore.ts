@@ -202,7 +202,10 @@ export function useStudyStore(userId: string | null = null) {
       dirtyRef.current = false;
       void supabase
         .from('user_study_state')
-        .upsert({ user_id: userId, state: stateRef.current });
+        .upsert({ user_id: userId, state: stateRef.current })
+        .then(({ error }) => {
+          if (error) dirtyRef.current = true;
+        });
     };
     const onVisibility = () => {
       if (document.visibilityState === 'hidden') flushNow();

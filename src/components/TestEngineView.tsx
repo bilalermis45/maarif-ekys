@@ -180,6 +180,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
     quiz: ActiveQuizConfig;
     currentIndex: number;
     answers: Record<string, OptionKey>;
+    eliminatedByQ?: Record<string, OptionKey[]>;
     elapsedSeconds: number;
     savedAt: string;
   } | null>(() => {
@@ -193,6 +194,10 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
     }
     return null;
   });
+  const elapsedRef = useRef<number>(0);
+  elapsedRef.current = elapsedSeconds;
+  const eliminatedRef = useRef<Record<string, OptionKey[]>>({});
+  eliminatedRef.current = eliminatedByQ;
 
   const exitFullscreenLandscape = async () => {
     try {
@@ -299,7 +304,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
     return () => window.clearInterval(interval);
   }, [activeQuiz, isFinished]);
 
-  // Autosave active quiz progress so leaving the app / refreshing never loses work
+  // Autosave active quiz progress on navigation/answer/elimination changes (NOT every second!)
   useEffect(() => {
     if (!activeQuiz || isFinished) return;
     try {
@@ -307,15 +312,34 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
         quiz: activeQuiz,
         currentIndex,
         answers,
+        eliminatedByQ,
+        elapsedSeconds: elapsedRef.current,
+        savedAt: new Date().toISOString(),
+      };
+      window.localStorage.setItem(ACTIVE_QUIZ_SNAPSHOT_KEY, JSON.stringify(snap));
+    } catch {
+      // ignore storage quota errors
+    }
+  }, [activeQuiz, isFinished, currentIndex, answers, eliminatedByQ]);
+
+  // Throttle elapsedSeconds persistence to every 15 seconds to avoid 1 Hz JSON serialization lag
+  useEffect(() => {
+    if (!activeQuiz || isFinished || elapsedSeconds === 0 || elapsedSeconds % 15 !== 0) return;
+    try {
+      const snap = {
+        quiz: activeQuiz,
+        currentIndex,
+        answers,
+        eliminatedByQ: eliminatedRef.current,
         elapsedSeconds,
         savedAt: new Date().toISOString(),
       };
       window.localStorage.setItem(ACTIVE_QUIZ_SNAPSHOT_KEY, JSON.stringify(snap));
-      setSavedSnapshot(snap);
     } catch {
-      // ignore storage quota errors
+      // ignore
     }
-  }, [activeQuiz, isFinished, currentIndex, answers, elapsedSeconds]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [elapsedSeconds]);
 
   // Auto-submit when exam timer hits 00:00
   useEffect(() => {
@@ -664,6 +688,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                     Math.min(savedSnapshot.currentIndex, savedSnapshot.quiz.questions.length - 1)
                   );
                   setAnswers(savedSnapshot.answers);
+                  setEliminatedByQ(savedSnapshot.eliminatedByQ ?? {});
                   setElapsedSeconds(savedSnapshot.elapsedSeconds);
                   setIsFinished(false);
                   setOutcomes({});
@@ -2152,7 +2177,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
             }
 
             return (
-              <div key={key} className="flex items-stretch gap-1.5">
+              <div key={key} className="flex items-stretch gap-2">
               <button
                 onClick={() => handleSelectOption(key)}
                 disabled={isRevealed}
@@ -2179,7 +2204,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                   onClick={(e) => handleToggleEliminate(currentQuestion.id, key, e)}
                   title={isEliminated ? 'Elemeyi kaldır' : 'Şıkkı ele'}
                   aria-label={`${key} şıkkını ${isEliminated ? 'geri al' : 'ele'}`}
-                  className={`shrink-0 w-9 rounded-xl border text-xs font-bold transition cursor-pointer ${
+                  className={`shrink-0 w-11 rounded-xl border text-sm font-bold transition cursor-pointer ${
                     isEliminated
                       ? 'border-slate-300 bg-slate-200 text-slate-700'
                       : 'border-slate-200 bg-white text-slate-400 hover:bg-rose-50 hover:text-rose-600 hover:border-rose-200'
