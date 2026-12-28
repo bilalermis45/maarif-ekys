@@ -1,0 +1,325 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-cbk1",
+  "modul_adi": "1 Sayılı Cumhurbaşkanlığı Kararnamesi (MEB)",
+  "test_no": 16,
+  "test_adi": "7528 Sayılı ÖMK — Kariyer Basamakları, Yönetici Yetiştirme ve Atama (Test 16)",
+  "sorular": [
+    {
+      "id": "mev-7528-t2-s01",
+      "kazanim": "7528 sayılı Kanun'a göre hazırlık eğitimini tamamlayanların ilk atama statüsünü bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre Millî Eğitim Akademisindeki hazırlık eğitimini başarıyla tamamlayan öğretmen adayları, ilk olarak hangi statüde atanırlar?",
+      "siklar": {
+        "A": "657 sayılı Kanun'un 4/B maddesi kapsamında sözleşmeli öğretmen",
+        "B": "657 sayılı Kanun'un 4/A maddesi kapsamında doğrudan kadrolu öğretmen",
+        "C": "İl millî eğitim müdürlükleri emrinde ücretli ders okutan öğretmen",
+        "D": "657 sayılı Kanun'un 4/D maddesi kapsamında sürekli eğitim işçisi",
+        "E": "Belediyeler ve il özel idareleri bütçesinden geçici sözleşmeli personel"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "7528 sayılı Kanun'un 15. maddesine göre hazırlık eğitimini başarıyla tamamlayanlar, atamaya esas başarı puanı üstünlüğüne göre tercihleri dikkate alınarak 657 sayılı Devlet Memurları Kanunu'nun 4/B maddesi kapsamında sözleşmeli öğretmen olarak istihdam edilirler. B şıkkındaki kadroya geçiş ancak 3 yıllık sözleşmeli çalışma sonunda gerçekleşir; C, D ve E şıkları ise kanunda öğretmen istihdamı için öngörülen bir atama statüsü değildir.",
+      "ilgili_kavramlar": [
+        "Sözleşmeli Öğretmenlik",
+        "657 Sayılı Kanun 4/B",
+        "7528 Sayılı Kanun Md. 15"
+      ]
+    },
+    {
+      "id": "mev-7528-t2-s02",
+      "kazanim": "7528 sayılı Kanun'a göre sözleşmeli öğretmenlerin kadroya geçiş süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre sözleşmeli öğretmen olarak istihdam edilenler, kaç yıllık çalışma süresini tamamladıktan sonra talepleri hâlinde öğretmen kadrolarına atanırlar?",
+      "siklar": {
+        "A": "1 yıllık sözleşmeli çalışma süresini tamamladıktan sonra",
+        "B": "2 yıllık sözleşmeli çalışma süresini tamamladıktan sonra",
+        "C": "3 yıllık çalışma süresini tamamladıktan sonra",
+        "D": "4 yıllık sözleşmeli çalışma süresini tamamladıktan sonra",
+        "E": "5 yıllık sözleşmeli çalışma süresini tamamladıktan sonra"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "7528 sayılı Kanun'un 16. maddesine göre 3 yıllık çalışma süresini tamamlayan sözleşmeli öğretmenler, talepleri hâlinde görev yaptıkları yerde öğretmen kadrolarına atanırlar ve kadroya atananlar aynı yerde en az 1 yıl daha görev yaparlar. A, B, D ve E şıklarındaki 1, 2, 4 ve 5 yıllık süreler kanundaki 3+1 yıllık kadroya geçiş ve zorunlu çalışma kuralıyla uyuşmadığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Kadroya Geçiş Süresi",
+        "3+1 Yıl Kuralı",
+        "7528 Sayılı Kanun Md. 16"
+      ]
+    },
+    {
+      "id": "mev-7528-t2-s03",
+      "kazanim": "7528 sayılı Kanun'a göre öğretmenlik mesleği kariyer basamaklarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'nun 20. maddesine göre öğretmenlik mesleği kariyer basamakları aşağıdakilerden hangisinde doğru sıralanmıştır?",
+      "siklar": {
+        "A": "Aday öğretmen, sözleşmeli öğretmen, kadrolu öğretmen",
+        "B": "Stajyer öğretmen, öğretmen, kıdemli başöğretmen",
+        "C": "Öğretmen yardımcısı, öğretmen, eğitim başuzmanı",
+        "D": "Sözleşmeli öğretmen, uzman öğretmen, eğitim müfettişi",
+        "E": "Öğretmen, uzman öğretmen ve başöğretmen"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "7528 sayılı Kanun'un 20. maddesine göre öğretmenlik mesleği; öğretmen, uzman öğretmen ve başöğretmen olmak üzere üç kariyer basamağından oluşur. A şıkkındaki sözleşmeli ve kadrolu ayrımı istihdam statüsüdür; B ve C şıklarındaki unvanlar kanunda yer almaz; D şıkkındaki eğitim müfettişliği ise kariyer basamağı değil ayrı bir denetim kadrosudur.",
+      "ilgili_kavramlar": [
+        "Kariyer Basamakları",
+        "Uzman Öğretmen",
+        "Başöğretmen"
+      ]
+    },
+    {
+      "id": "mev-7528-t2-s04",
+      "kazanim": "7528 sayılı Kanun'a göre kariyer basamaklarında ilerlemeye engel olan tek disiplin cezasını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre uzman öğretmen veya başöğretmen unvanına başvuruda bulunmaya engel teşkil eden disiplin cezası aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Uyarma veya kınama cezalarından herhangi biri",
+        "B": "Kademe ilerlemesinin durdurulması cezası",
+        "C": "Aylıktan kesme veya kınama cezalarından biri",
+        "D": "Yalnızca son beş yıl içinde alınan kınama cezası",
+        "E": "Herhangi bir disiplin cezasının özlük dosyasında bulunması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "7528 sayılı Kanun'un 20. maddesine göre uzman öğretmenlik ve başöğretmenlik için aranan disiplin şartı, kademe ilerlemesinin durdurulması cezası bulunmamasıdır. Uyarma, kınama ve aylıktan kesme cezaları kariyer basamaklarında ilerlemeye engel değildir. A, C, D ve E şıkları kanunda engel sayılmayan cezaları kapsadığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Kademe İlerlemesinin Durdurulması",
+        "Kariyer Basamakları Şartları",
+        "7528 Sayılı Kanun Md. 20"
+      ]
+    },
+    {
+      "id": "mev-7528-t2-s05",
+      "kazanim": "7528 sayılı Kanun'da uzman öğretmenlik şartlarını öncüllerle çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre uzman öğretmen unvanı alabilmek için:\nI. Öğretmenlikte en az 10 yıl hizmet süresine sahip olma\nII. Kademe ilerlemesinin durdurulması cezası bulunmama\nIII. Millî Eğitim Akademisi tarafından düzenlenen uzman öğretmenlik eğitimini tamamlama\nIV. ÖSYM tarafından yapılan uzman öğretmenlik yazılı sınavından en az 70 puan alma\n\nşartlarından hangileri aranır?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "I, II ve IV",
+        "C": "II, III ve IV",
+        "D": "I, II ve III",
+        "E": "I, III ve IV"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "7528 sayılı Kanun'un 20. maddesi ile kariyer basamaklarındaki yazılı sınav şartı kaldırılmıştır. Uzman öğretmen olabilmek için öğretmenlikte en az 10 yıl hizmet (I), kademe ilerlemesinin durdurulması cezası bulunmaması (II) ve Akademi tarafından düzenlenen eğitimin tamamlanması (III) yeterlidir. IV. öncüldeki yazılı sınav şartı 7354 sayılı eski kanunda yer almaktaydı, 7528 sayılı Kanun'da bulunmamaktadır; bu nedenle A, B, C ve E şıkları yanlıştır.",
+      "ilgili_kavramlar": [
+        "Uzman Öğretmenlik Şartları",
+        "Sınavsız Kariyer İlerlemesi",
+        "Akademi Eğitimi"
+      ]
+    },
+    {
+      "id": "mev-7528-t2-s06",
+      "kazanim": "7528 sayılı Kanun'da eğitim kurumu yöneticiliğine ilk defa görevlendirme esaslarını öncüllerle değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'nun 22. maddesine göre eğitim kurumu yöneticisi olarak ilk defa görevlendirileceklerle ilgili:\nI. Millî Eğitim Akademisi tarafından düzenlenen yönetici yetiştirme programına alınırlar.\nII. Yönetici yetiştirme programına alınacaklar yazılı ve/veya sözlü sınav puanı üstünlüğüne göre belirlenir.\nIII. Eğitim kurumu yöneticiliği ikinci görev kapsamında yürütülür.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "7528 sayılı Kanun'un 22. maddesine göre eğitim kurumu müdürü veya müdür yardımcısı olarak ilk defa görevlendirilecekler Akademi tarafından düzenlenen yönetici yetiştirme programına alınır (I), programa katılacak adaylar yazılı ve/veya sözlü sınav puanı üstünlüğüne göre belirlenir (II) ve yöneticilik görevi ikinci görev kapsamında yürütülerek kazanılmış hak aylık derecesi oluşturmaz (III). Üç yargı da doğru olduğundan A, B, D ve E şıkları eksiktir.",
+      "ilgili_kavramlar": [
+        "Yönetici Yetiştirme Programı",
+        "İlk Defa Yönetici Görevlendirme",
+        "İkinci Görev"
+      ]
+    },
+    {
+      "id": "mev-7528-t2-s07",
+      "kazanim": "7528 sayılı Kanun'da yöneticilik görev sürelerini öncüller üzerinden bilme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre eğitim kurumu yöneticilerinin görev süreleriyle ilgili:\nI. Yöneticiler dört ders yılı için görevlendirilir.\nII. Aynı eğitim kurumunda aynı unvanla en fazla sekiz ders yılı görev yapılabilir.\nIII. Yönetici olarak görevlendirilenlerin öğretmenlik kadrosuyla ilişiği kesilir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "7528 sayılı Kanun'un 22. maddesine göre eğitim kurumu yöneticileri 4 ders yılı için görevlendirilir (I) ve aynı eğitim kurumunda aynı unvanla en fazla 8 ders yılı görev yapabilirler (II). III. öncül yanlıştır; çünkü yöneticilik ikinci görev olduğundan öğretmenlik kadrosuyla ilişik kesilmez, görev süresi biten yönetici öğretmenliğe dönebilir. Bu nedenle B, C, D ve E şıkları yanlıştır.",
+      "ilgili_kavramlar": [
+        "4 Ders Yılı Görevlendirme",
+        "8 Ders Yılı Sınırı",
+        "7528 Sayılı Kanun Md. 22"
+      ]
+    },
+    {
+      "id": "mev-7528-t2-s08",
+      "kazanim": "7528 sayılı Kanun'da geçici madde ile 20 yıl hizmet süresine sahip öğretmenlerin başöğretmenlik hakkını bilme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'nun geçici 3. maddesine göre Kanun'un yürürlüğe girdiği tarihte görevde bulunan öğretmen ve uzman öğretmenlerden başöğretmen unvanına başvuracaklarla ilgili:\nI. Öğretmenlikte ve/veya uzman öğretmenlikte en az 20 yıllık çalışma süresini tamamlamış olmaları gerekir.\nII. Uzman öğretmenlikte en az 10 yıl hizmet şartı aranmaz.\nIII. Kademe ilerlemesinin durdurulması cezası bulunmama ve Akademi eğitimini tamamlama şartı aranır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "7528 sayılı Kanun'un geçici 3. maddesi uyarınca Kanun'un yürürlüğe girdiği tarihte görevde bulunan öğretmen ve uzman öğretmenlerden en az 20 yıl çalışma süresini tamamlayanlar (I), uzman öğretmenlikte 10 yıl bekleme şartı aranmaksızın (II), kademe ilerlemesinin durdurulması cezası bulunmaması ve Akademi eğitimini tamamlama şartlarını sağlamak kaydıyla (III) başöğretmen unvanı için başvurabilirler. Bu nedenle A, B, C ve D şıkları eksiktir.",
+      "ilgili_kavramlar": [
+        "Geçici Madde 3",
+        "20 Yıl Başöğretmenlik Hakkı",
+        "Başöğretmenlik Şartları"
+      ]
+    },
+    {
+      "id": "mev-7528-t2-s09",
+      "kazanim": "7528 sayılı Kanun'da kariyer basamaklarında kazanılan mali ve özlük hakları öncüllerle çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre uzman öğretmen veya başöğretmen unvanını alanlara sağlanan haklarla ilgili:\nI. Her unvan için ayrı ayrı olmak üzere bir derece verilir.\nII. 657 sayılı Kanun kapsamında artırımlı eğitim öğretim tazminatı ödenir.\nIII. Unvanın kazanıldığı tarihten itibaren haftalık zorunlu ders saati yarıya indirilir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "7528 sayılı Kanun'un 20 ve 21. maddeleri uyarınca uzman öğretmen veya başöğretmen unvanı alanlara her unvan için ayrı ayrı bir derece verilir (I) ve 657 sayılı Kanun'un 152. maddesi kapsamında artırımlı eğitim öğretim tazminatı ödenir (II). III. öncül yanlıştır; çünkü uzman öğretmenlik veya başöğretmenlik unvanı haftalık zorunlu ders saatini yarıya indiren bir hüküm içermez. Bu nedenle A, C, D ve E şıkları yanlıştır.",
+      "ilgili_kavramlar": [
+        "Eğitim Öğretim Tazminatı",
+        "İlave Bir Derece",
+        "Kariyer Özlük Hakları"
+      ]
+    },
+    {
+      "id": "mev-7528-t2-s10",
+      "kazanim": "7528 sayılı Kanun'da öğretmenlerin yer değiştirme esaslarını öncüllerle belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'nun yer değiştirmeye ilişkin hükümlerine göre:\nI. Öğretmenlerin mazerete ve isteğe bağlı yer değiştirmelerinde hizmet puanı üstünlüğü esas alınır.\nII. Hizmet puanı hesabında görev yapılan eğitim kurumunun hizmet bölgesi ve görev süresi dikkate alınır.\nIII. Sözleşmeli öğretmenler göreve başladıkları ilk yıl içinde isteğe bağlı il dışı tayin isteyebilirler.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "7528 sayılı Kanun'un 18. maddesine göre öğretmenlerin yer değiştirmeleri hizmet puanı üstünlüğüne göre yapılır (I) ve hizmet puanı, görev yapılan yerin hizmet bölgesi, hizmet alanı ve çalışma süresi dikkate alınarak hesaplanır (II). III. öncül yanlıştır; çünkü sözleşmeli öğretmenler can güvenliği ve sağlık mazeretleri hariç 3 yıllık çalışma süresi boyunca yer değiştiremezler, ilk yıl isteğe bağlı tayin hakları yoktur. Bu nedenle A, B, C ve E şıkları yanlıştır.",
+      "ilgili_kavramlar": [
+        "Hizmet Puanı",
+        "Yer Değiştirme Esasları",
+        "7528 Sayılı Kanun Md. 18"
+      ]
+    },
+    {
+      "id": "mev-7528-t2-s11",
+      "kazanim": "7528 sayılı Kanun'a göre kademe ilerlemesinin durdurulması cezası alan öğretmenin kariyer başvurusunu senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "14 yıllık kadrolu matematik öğretmeni Murat Bey, 4 yıl önce kademe ilerlemesinin durdurulması cezası almıştır. Cezası hâlen özlük dosyasında bulunan Murat Bey, uzman öğretmenlik eğitimi için başvurmak istemektedir. 7528 sayılı Öğretmenlik Mesleği Kanunu'na göre Murat Bey'in durumu hakkında aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "10 yıl hizmet şartını fazlasıyla taşıdığı için hemen uzman öğretmenliğe başvurabilir",
+        "B": "Kademe ilerlemesinin durdurulması cezası nedeniyle ömür boyu kariyer hakkını kaybetmiştir",
+        "C": "Okul müdürünün olumlu görüş yazısı eklenirse cezaya rağmen programa kabul edilir",
+        "D": "Cezası özlük dosyasından silindikten sonra uzman öğretmenlik için başvurabilir",
+        "E": "Yalnızca kınama cezası engel sayıldığından başvurusu reddedilmeden onaylanır"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "7528 sayılı Kanun'un 20. maddesine göre kademe ilerlemesinin durdurulması cezası almış olanlar, bu cezaları özlük dosyasından silindikten sonra (657 sayılı Kanun m. 133 uyarınca 10 yıl sonunda) uzman öğretmen veya başöğretmen unvanı için başvurabilirler. A ve E şıkları bu cezanın engel niteliğini göz ardı ettiği için, B şıkkı ömür boyu yasak öngördüğü için, C şıkkı ise kanunda olmayan bir müdür görüşü istisnası getirdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Cezanın Özlük Dosyasından Silinmesi",
+        "657 Sayılı Kanun Md. 133",
+        "Kariyer Başvuru Şartı"
+      ]
+    },
+    {
+      "id": "mev-7528-t2-s12",
+      "kazanim": "7528 sayılı Kanun'a göre aylıktan kesme cezası alan öğretmenin uzman öğretmenlik başvurusunu senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "11 yıllık Türkçe öğretmeni Zeynep Hanım'ın özlük dosyasında 2 yıl önce aldığı bir aylıktan kesme cezası bulunmaktadır; başka hiçbir disiplin cezası yoktur. 7528 sayılı Öğretmenlik Mesleği Kanunu'na göre Zeynep Hanım'ın uzman öğretmenlik başvurusu hakkında aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Aylıktan kesme cezası engel sayılmadığından başvurabilir",
+        "B": "Aylıktan kesme cezası silinmeden başvuru yapması mümkün değildir",
+        "C": "Başvurusu kabul edilir ancak Akademi eğitimini iki kez tamamlaması gerekir",
+        "D": "Cezası bulunduğu için en az 15 yıl hizmet süresini doldurması beklenir",
+        "E": "Uzman öğretmen unvanı verilir ancak ilave bir derece hakkından yararlanamaz"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "7528 sayılı Kanun'un 20. maddesi uyarınca uzman öğretmenlik ve başöğretmenlik için engel teşkil eden tek disiplin cezası kademe ilerlemesinin durdurulması cezasıdır. Uyarma, kınama ve aylıktan kesme cezaları kariyer basamaklarına başvuruyu engellemez. Bu nedenle B şıkkındaki silinme şartı, C şıkkındaki çift eğitim zorunluluğu, D şıkkındaki 15 yıl şartı ve E şıkkındaki derece kısıtlaması kanuni dayanaktan yoksundur.",
+      "ilgili_kavramlar": [
+        "Aylıktan Kesme Cezası",
+        "Kariyer Engeli Olmayan Cezalar",
+        "7528 Sayılı Kanun Md. 20"
+      ]
+    },
+    {
+      "id": "mev-7528-t2-s13",
+      "kazanim": "7528 sayılı Kanun'a göre kadroya geçen sözleşmeli öğretmenin adaylık ve zorunlu çalışma durumunu senaryoda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Millî Eğitim Akademisi hazırlık eğitimini tamamlayarak sözleşmeli öğretmen olarak atanan Kerem, 3 yıllık çalışma süresini doldurup talebi üzerine görev yaptığı okulda öğretmen kadrosuna geçmiştir. 7528 sayılı Kanun'a göre Kerem'in bundan sonraki statüsüyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Kadroya geçtiği için bir yıllık yeni bir aday memurluk sürecine tabi tutulur",
+        "B": "Kadroya geçtiği gün mazeretsiz olarak başka bir ile tayin isteme hakkı kazanır",
+        "C": "Aynı kurumda en az 3 yıl daha kadrolu olarak görev yapmak zorundadır",
+        "D": "Kadroya geçişle birlikte doğrudan uzman öğretmen unvanına yükseltilir",
+        "E": "Adaylık hükümleri uygulanmaz ve aynı yerde en az 1 yıl daha görev yapar"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "7528 sayılı Kanun'un 16. maddesine göre 3 yıllık çalışma süresini tamamlayarak öğretmen kadrolarına atananlar hakkında adaylık hükümleri uygulanmaz ve bunlar aynı yerde en az 1 yıl daha görev yaparlar (toplam 3+1 yıl). A şıkkı yeni adaylık öngördüğü için, B şıkkı 1 yıllık bekleme kuralını ihlal ettiği için, C şıkkı 3 yıl ek zorunluluk getirdiği için, D şıkkı ise 10 yıl şartını atladığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Adaylık Muafiyeti",
+        "Kadroya Geçiş Sonrası 1 Yıl",
+        "7528 Sayılı Kanun Md. 16"
+      ]
+    },
+    {
+      "id": "mev-7528-t2-s14",
+      "kazanim": "7528 sayılı Kanun'a göre aynı okulda 8 ders yılı yöneticilik yapan müdürün durumunu senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Atatürk Anadolu Lisesinde 4+4 olmak üzere toplam 8 ders yılıdır okul müdürü olarak görev yapan Mehmet Bey'in ikinci görev süresi sona ermiştir. 7528 sayılı Öğretmenlik Mesleği Kanunu'na göre Mehmet Bey hakkında aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Aynı okulda müdür olarak bir 4 ders yılı daha kesintisiz görevlendirilebilir",
+        "B": "Aynı okulda aynı unvanla devam edemez; başka kuruma yönetici adayı olabilir",
+        "C": "Sekiz yıl sonunda tüm eğitim kurumlarında yöneticilik yapma hakkını yitirir",
+        "D": "Yöneticilik kazanılmış hak sayıldığından ilçe millî eğitim müdürü olarak atanır",
+        "E": "Müdürlük görevinden ayrılırsa öğretmenlik kadrosuna yeniden sınavla dönebilir"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "7528 sayılı Kanun'un 22. maddesine göre eğitim kurumu yöneticileri aynı eğitim kurumunda aynı unvanla en fazla 8 ders yılı görev yapabilirler. Bu süreyi dolduran yönetici aynı okulda aynı unvanla yeniden görevlendirilemez; ancak mevzuat çerçevesinde farklı bir eğitim kurumunda yöneticilik için başvurabilir veya öğretmenliğe dönebilir. A şıkkı 8 yıl üst sınırını aştığı için, C şıkkı başka okullarda yöneticiliği yasakladığı için, D şıkkı yöneticiliği kazanılmış hak saydığı için, E şıkkı ise öğretmenliğe dönüşte sınav şartı uydurduğu için yanlıştır.",
+      "ilgili_kavramlar": [
+        "8 Ders Yılı Üst Sınırı",
+        "Yeniden Görevlendirme",
+        "Eğitim Kurumu Yöneticiliği"
+      ]
+    },
+    {
+      "id": "mev-7528-t2-s15",
+      "kazanim": "7528 sayılı Kanun'un geçici 3. maddesi kapsamında 21 yıllık öğretmenin başöğretmenlik başvurusunu senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "7528 sayılı Kanun'un yürürlüğe girdiği tarihte 21 yıllık hizmet süresi bulunan, hiç uzman öğretmenlik unvanı almamış ve disiplin cezası bulunmayan sınıf öğretmeni Fatma Hanım, başöğretmen olmak istemektedir. 7528 sayılı Kanun'a göre Fatma Hanım'ın izleyeceği yol aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Önce uzman öğretmen olmalı, ardından başöğretmenlik için 10 yıl daha beklemelidir",
+        "B": "ÖSYM tarafından yapılacak başöğretmenlik yazılı sınavından en az 70 puan almalıdır",
+        "C": "Geçici 3. madde kapsamında Akademi eğitimini tamamlayarak başöğretmen olabilir",
+        "D": "Yüksek lisans diploması yoksa 20 yıl kuralından yararlanarak başvuru yapamaz",
+        "E": "20 yılını doldurduğu için Akademi eğitimine katılmadan doğrudan unvanını alır"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "7528 sayılı Kanun'un geçici 3. maddesine göre Kanun'un yürürlüğe girdiği tarihte görevde bulunan öğretmen ve uzman öğretmenlerden en az 20 yıllık çalışma süresini tamamlayan ve kademe ilerlemesinin durdurulması cezası bulunmayanlar, uzman öğretmenlikte 10 yıl hizmet şartı aranmaksızın Akademi tarafından düzenlenen eğitimi tamamlayarak başöğretmen unvanı alabilirler. A şıkkı geçici madde istisnasını yok saydığı için, B şıkkı kaldırılan yazılı sınavı aradığı için, D şıkkı yüksek lisans şartı uydurduğu için, E şıkkı ise Akademi eğitimi şartını atladığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Geçici 3. Madde Uygulaması",
+        "Doğrudan Başöğretmenlik",
+        "20 Yıl Hizmet Süresi"
+      ]
+    }
+  ]
+}

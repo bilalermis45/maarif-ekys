@@ -1,0 +1,326 @@
+{
+  "ders_id": "tymm",
+  "ders_adi": "MEB Türkiye Yüzyılı Maarif Modeli",
+  "modul_id": "modul-3",
+  "modul_adi": "Modül 3: Beceriler ve Okuryazarlık",
+  "test_no": 12,
+  "test_adi": "TYMM Modül 3 — Yönetici Senaryosu ve Öncüllü Analiz (Test 12)",
+  "sorular": [
+    {
+      "id": "m3-t12-s01",
+      "kazanim": "Kavramsal Beceriler (KB1, KB2, KB3) sınıflamasının yapısını öncüllerle çözümleme",
+      "zorluk": 1,
+      "tur": "oncul",
+      "soru_metni": "TYMM Kavramsal Beceriler yapısına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. KB1 Temel Beceriler, doğrudan gözlenebilen tek adımlı zihinsel eylemleri içerir.\nII. KB2 Bütünleşik Beceriler, birden fazla işlem basamağını içeren yirmi beceriden oluşur.\nIII. KB3 Üst Düzey Düşünme Becerileri yalnızca karar verme, problem çözme ve eleştirel düşünmedir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "TYMM Ortak Metni'nde Kavramsal Beceriler üç düzeyde sınıflanır: KB1 Temel Beceriler tek adımlı temel zihinsel eylemlerdir (I), KB2 Bütünleşik Beceriler 20 çok basamaklı beceriden oluşur (II) ve KB3 Üst Düzey Düşünme Becerileri yalnızca Karar Verme, Problem Çözme ve Eleştirel Düşünme (KEP) olarak tanımlanır (III). Üç öncül de doğru olduğundan A, B, C ve E elenir; doğru yanıt D'dir.",
+      "ilgili_kavramlar": [
+        "KB1 Temel Beceriler",
+        "KB2 Bütünleşik Beceriler",
+        "KB3 Üst Düzey Düşünme"
+      ]
+    },
+    {
+      "id": "m3-t12-s02",
+      "kazanim": "Bilgi ve Dijital Okuryazarlık becerilerini okul uygulaması senaryosunda tanıma",
+      "zorluk": 1,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, sosyal medyada hızla yayılan yanıltıcı haberlere karşı bilişim ve Türkçe zümreleriyle birlikte 'Kaynağını Doğrula, Güvenli Paylaş' atölyesini başlatarak öğrencilerin çevrim içi bilgileri eleştirel biçimde taramasını sağlamıştır.\n\nBu atölye TYMM'nin dokuz okuryazarlık becerisinden öncelikle hangi ikisini geliştirmeye yöneliktir?",
+      "siklar": {
+        "A": "Finansal okuryazarlık ile bütçe yönetimi ve sanat okuryazarlığı",
+        "B": "Bilgi okuryazarlığı ile dijital okuryazarlık becerileri",
+        "C": "Sürdürülebilirlik okuryazarlığı ile geleneksel kültür okuryazarlığı",
+        "D": "Görsel okuryazarlık ile yalnızca istatistiksel veri okuryazarlığı",
+        "E": "Vatandaşlık okuryazarlığı ile sanatsal estetik okuryazarlığı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "TYMM Ortak Metni'nde bilgiye erişme, kaynağın güvenilirliğini sorgulama ve etik kullanma OB1 Bilgi Okuryazarlığı; çevrim içi araçları bilinçli ve güvenli kullanma ise OB2 Dijital Okuryazarlık kapsamındadır (B doğru). A, C, D ve E şıkları senaryodaki bilgi doğrulama ve dijital güvenlik odağıyla doğrudan örtüşmeyen diğer okuryazarlık alanlarını vermektedir.",
+      "ilgili_kavramlar": [
+        "OB1 Bilgi Okuryazarlığı",
+        "OB2 Dijital Okuryazarlık",
+        "Kaynak Doğrulama"
+      ]
+    },
+    {
+      "id": "m3-t12-s03",
+      "kazanim": "Dokuz okuryazarlık becerisinin (OB1-OB9) kapsamını öncüller üzerinden ayırt etme",
+      "zorluk": 1,
+      "tur": "oncul",
+      "soru_metni": "TYMM Beceriler Çerçevesi'nde tanımlanan dokuz okuryazarlık becerisi arasında aşağıdakilerden hangileri yer alır?\n\nI. Finansal okuryazarlık ve veri okuryazarlığı\nII. Sürdürülebilirlik okuryazarlığı ve sanat okuryazarlığı\nIII. Kültür okuryazarlığı ve vatandaşlık okuryazarlığı",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "TYMM Ortak Metni'ndeki 9 okuryazarlık becerisi; Bilgi (OB1), Dijital (OB2), Finansal (OB3), Görsel (OB4), Kültür (OB5), Vatandaşlık (OB6), Veri (OB7), Sürdürülebilirlik (OB8) ve Sanat (OB9) okuryazarlığıdır. Üç öncülde sayılan altı becerinin hepsi bu listede eksiksiz yer alır. Bu nedenle A, B, D ve E eksik kalır; doğru yanıt C'dir.",
+      "ilgili_kavramlar": [
+        "Okuryazarlık Becerileri",
+        "OB1-OB9",
+        "Sistem Okuryazarlığı"
+      ]
+    },
+    {
+      "id": "m3-t12-s04",
+      "kazanim": "Finansal okuryazarlık becerisini okul yöneticisi senaryosu içinde tanıma",
+      "zorluk": 1,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul müdürü, öğrencilerin harçlıklarını planlaması, istek ve ihtiyaç ayrımını fark etmesi ve sınıf kermesi gelir-gider tablosunu birlikte hazırlaması için 'Bilinçli Bütçe' etkinliğini yıl boyu programa eklemiştir.\n\nBu etkinlik TYMM okuryazarlık becerilerinden hangisinin temel göstergelerini doğrudan kapsar?",
+      "siklar": {
+        "A": "OB3 Finansal Okuryazarlık becerisi",
+        "B": "OB4 Görsel Okuryazarlık ile grafik tasarım becerisi",
+        "C": "OB5 Kültür Okuryazarlığı ile miras aktarım becerisi",
+        "D": "OB6 Vatandaşlık Okuryazarlığı ile seçim katılımı becerisi",
+        "E": "OB9 Sanat Okuryazarlığı ile estetik eleştiri becerisi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "TYMM Ortak Metni'nde OB3 Finansal Okuryazarlık; bütçe yapma, istek-ihtiyaç ayrımı, bilinçli harcama ve tasarruf kararları alabilme becerilerini kapsar (A doğru). B şıkkı görsel iletileri çözümlemeyi, C şıkkı kültürel farkındalığı, D şıkkı hak ve sorumlulukları, E şıkkı ise sanatsal değerlendirmeyi kapsadığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "OB3 Finansal Okuryazarlık",
+        "İstek-İhtiyaç Ayrımı",
+        "Bütçe Planlama"
+      ]
+    },
+    {
+      "id": "m3-t12-s05",
+      "kazanim": "E1 Benlik, E2 Sosyal ve E3 Entelektüel Eğilimlerin sınıflamasını öncüllerle ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM'nin 21 eğilimlik yapısına ilişkin aşağıdaki sınıflamalardan hangileri doğrudur?\n\nI. Merak, bağımsızlık ve seçicilik E1 Benlik Eğilimleri arasındadır.\nII. Empati, girişkenlik ve oyunseverlik E2 Sosyal Eğilimler arasındadır.\nIII. Analitiklik, sistematiklik ve gerçeği arama E3 Entelektüel Eğilimler arasındadır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "TYMM Ortak Metni'nde 21 eğilim üç gruptadır: E1 Benlik Eğilimleri (6 adet: merak, bağımsızlık, azim ve kararlılık, kendine inanma, kendine güvenme, seçicilik), E2 Sosyal Eğilimler (5 adet: empati, sorumluluk, girişkenlik, güven, oyunseverlik) ve E3 Entelektüel Eğilimler (10 adet: odaklanma, yaratıcılık, gerçeği arama, açık fikirlilik, analitiklik, sistematiklik vb.). Üç öncül de doğru olduğundan A, B, C ve D elenir; doğru yanıt E'dir.",
+      "ilgili_kavramlar": [
+        "E1 Benlik Eğilimleri",
+        "E2 Sosyal Eğilimler",
+        "E3 Entelektüel Eğilimler"
+      ]
+    },
+    {
+      "id": "m3-t12-s06",
+      "kazanim": "SDB3 Ortak/Birleşik Becerilerini (uyum, esneklik, sorumlu karar verme) yönetici senaryosunda tanıma",
+      "zorluk": 2,
+      "tur": "senaryo",
+      "soru_metni": "Farklı bir ilden nakil gelen bir öğrencinin yeni okul ortamına alışmakta zorlandığını gören müdür yardımcısı, rehberlik birimiyle birlikte öğrencinin değişen koşullara uyum sağlamasını, beklenmedik durumlarda alternatif stratejiler geliştirmesini ve sonuçlarını gözeterek tercihler yapmasını destekleyen bir plan uygulamıştır.\n\nBu destek planı Sosyal-Duygusal Öğrenme Becerilerinin (SDB) hangi alt boyutuna doğrudan odaklanmaktadır?",
+      "siklar": {
+        "A": "Yalnızca temel okuma ve yazma becerilerini kapsayan KB1 Temel Beceriler",
+        "B": "Kendini tanıma ve kendini düzenlemeden oluşan SDB1 Benlik Becerileri",
+        "C": "İletişim, iş birliği ve sosyal farkındalıktan oluşan SDB2 Sosyal Yaşam Becerileri",
+        "D": "Uyum, esneklik ve sorumlu karar vermeden oluşan SDB3 Ortak/Birleşik Beceriler",
+        "E": "Analitiklik ve sistematiklikten oluşan E3 Entelektüel Eğilimler grubu"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "TYMM Ortak Metni'nde SDB3 Ortak/Birleşik Beceriler; Uyum, Esneklik ve Sorumlu Karar Verme'den oluşur ve senaryodaki üç davranışa tam karşılık gelir (D doğru). A şıkkı kavramsal temel becerileri, B şıkkı SDB1'i, C şıkkı SDB2'yi, E şıkkı ise entelektüel eğilimleri belirttiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "SDB3 Ortak/Birleşik Beceriler",
+        "Uyum",
+        "Esneklik",
+        "Sorumlu Karar Verme"
+      ]
+    },
+    {
+      "id": "m3-t12-s07",
+      "kazanim": "Sosyal-Duygusal Öğrenme Becerilerinin 3×3 yapısını öncüllerle çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM'deki Sosyal-Duygusal Öğrenme Becerileri (SDB) ile ilgili aşağıdaki eşleştirmelerden hangileri doğrudur?\n\nI. SDB1 Benlik Becerileri: Kendini tanıma, kendini düzenleme, kendine uyarlama\nII. SDB2 Sosyal Yaşam Becerileri: İletişim, iş birliği, sosyal farkındalık\nIII. SDB3 Ortak/Birleşik Beceriler: Merak, empati, oyunseverlik",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "TYMM Ortak Metni'nde SDB1 Benlik Becerileri kendini tanıma, kendini düzenleme ve kendine uyarlamadan (I doğru); SDB2 Sosyal Yaşam Becerileri iletişim, iş birliği ve sosyal farkındalıktan oluşur (II doğru). III. öncüldeki merak, empati ve oyunseverlik ise SDB3 değil, eğilimler (E1 ve E2) grubundadır; SDB3 uyum, esneklik ve sorumlu karar vermedir (III yanlış). Doğru yanıt B'dir.",
+      "ilgili_kavramlar": [
+        "SDB1 Benlik Becerileri",
+        "SDB2 Sosyal Yaşam Becerileri",
+        "SDB3 Ortak Beceriler"
+      ]
+    },
+    {
+      "id": "m3-t12-s08",
+      "kazanim": "Veri ve Sürdürülebilirlik Okuryazarlığı becerilerini okul enerji projesi senaryosunda yorumlama",
+      "zorluk": 2,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesinde okul müdürü, matematik ve fen bilimleri zümrelerinin rehberliğinde öğrencilerin altı aylık su ve elektrik faturalarını tablo ve grafiklerle analiz etmesini, ardından okulun karbon ayak izini düşürecek yıllık eylem planı hazırlamasını istemiştir.\n\nBu proje TYMM okuryazarlık becerilerinden hangi ikisini doğrudan bütünleştirmektedir?",
+      "siklar": {
+        "A": "Kültür okuryazarlığı ile yerel tarih ve sanat okuryazarlığı",
+        "B": "Dijital okuryazarlık ile yalnızca vatandaşlık okuryazarlığı",
+        "C": "Veri okuryazarlığı ile sürdürülebilirlik okuryazarlığı",
+        "D": "Bilgi okuryazarlığı ile yalnızca finansal okuryazarlık",
+        "E": "Görsel okuryazarlık ile sanatsal estetik okuryazarlığı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "TYMM Ortak Metni'nde tablo ve grafiklerdeki sayısal verileri toplayıp anlamlandırma OB7 Veri Okuryazarlığı; ekolojik dengeyi gözeterek kaynakları gelecek nesiller adına koruma ve karbon ayak izini azaltma ise OB8 Sürdürülebilirlik Okuryazarlığıdır (C doğru). A, B, D ve E şıkları senaryodaki veri analizi ve ekolojik sürdürülebilirlik eksenini tam karşılamaz.",
+      "ilgili_kavramlar": [
+        "OB7 Veri Okuryazarlığı",
+        "OB8 Sürdürülebilirlik Okuryazarlığı",
+        "Disiplinlerarası Proje"
+      ]
+    },
+    {
+      "id": "m3-t12-s09",
+      "kazanim": "KB2 Bütünleşik Beceriler ile KB3 Üst Düzey Düşünme Becerileri arasındaki farkı öncüllerle belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Aşağıda verilen kavramsal becerilerden hangileri TYMM'de KB3 Üst Düzey Düşünme Becerileri içinde değil, KB2 Bütünleşik Beceriler arasında sınıflandırılmıştır?\n\nI. Muhakeme etme ve sentezleme\nII. Değerlendirme ve çözümleme\nIII. Problem çözme ve karar verme",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "TYMM Ortak Metni'nde KB3 Üst Düzey Düşünme Becerileri yalnızca Karar Verme, Problem Çözme ve Eleştirel Düşünme'den oluşur (III bu nedenle KB3'tür). Bloom taksonomisinden alışkanlıkla üst düzey sanılabilen muhakeme etme, sentezleme, değerlendirme ve çözümleme becerileri ise TYMM'de 20 adet KB2 Bütünleşik Beceri içinde yer alır (I ve II doğru). Bu yüzden B, C, D ve E elenir; doğru yanıt A'dır.",
+      "ilgili_kavramlar": [
+        "KB2 Bütünleşik Beceriler",
+        "KB3 Üst Düzey Düşünme",
+        "Muhakeme"
+      ]
+    },
+    {
+      "id": "m3-t12-s10",
+      "kazanim": "Vatandaşlık okuryazarlığı becerisini okul meclisi senaryosunda değerlendirme",
+      "zorluk": 2,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, öğrenci temsilcisi seçimlerini yalnızca sandık koymakla sınırlamayıp adayların okul ihtiyaçlarına yönelik gerçekçi vaatler sunmasını, öğrencilerin hak-sorumluluk dengesini tartışmasını ve ortak karar alma kültürünü yaşamasını sağlamıştır.\n\nBu okul uygulaması TYMM'nin hangi okuryazarlık becerisine doğrudan hizmet etmektedir?",
+      "siklar": {
+        "A": "OB3 Finansal Okuryazarlık ile bütçe planlama becerisine",
+        "B": "OB7 Veri Okuryazarlığı ile istatistiksel modelleme becerisine",
+        "C": "OB8 Sürdürülebilirlik Okuryazarlığı ile ekolojik denge becerisine",
+        "D": "OB9 Sanat Okuryazarlığı ile sanatsal üretim ve yorum becerisine",
+        "E": "OB6 Vatandaşlık Okuryazarlığı ile demokratik katılım becerisine"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "TYMM Ortak Metni'nde OB6 Vatandaşlık Okuryazarlığı; bireyin hak ve sorumluluklarının bilincinde olmasını, demokratik katılım süreçlerine etkin biçimde dahil olmasını ve toplumsal sorunlara duyarlı kararlar almasını kapsar (E doğru). A şıkkı finansal, B şıkkı veri, C şıkkı ekolojik, D şıkkı ise sanatsal okuryazarlık kapsamındadır.",
+      "ilgili_kavramlar": [
+        "OB6 Vatandaşlık Okuryazarlığı",
+        "Demokratik Katılım",
+        "Okul Meclisi"
+      ]
+    },
+    {
+      "id": "m3-t12-s11",
+      "kazanim": "Eğilimlerin becerileri harekete geçiren tetikleyici rolünü öncüllerle analiz etme",
+      "zorluk": 3,
+      "tur": "oncul",
+      "soru_metni": "TYMM Beceriler Çerçevesi'nde 'eğilimler' ile 'beceriler' arasındaki ilişkiye dair aşağıdaki değerlendirmelerden hangileri doğrudur?\n\nI. Eğilimler, bireyin sahip olduğu becerileri gerçek yaşamda harekete geçirmesini sağlayan içsel itici güçtür.\nII. Bir beceriye sahip olmak, ilgili eğilim gelişmediği sürece o becerinin istikrarlı kullanılacağını garanti etmez.\nIII. Eğilimler becerilerden bağımsızdır ve öğretim programlarında ayrı bir ders olarak okutulur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "TYMM Ortak Metni'nde eğilimler, kazanılan becerilerin eyleme dönüşmesini tetikleyen ve sürdürülebilir kılan içsel yönelimler olarak tanımlanır (I ve II doğru). Eğilimler ayrı bir ders olarak değil, tüm derslerin öğrenme yaşantıları içine beceri ve değerlerle bütünleşik biçimde yerleştirilir (III yanlış). Bu nedenle A, B, D ve E elenir; doğru yanıt C'dir.",
+      "ilgili_kavramlar": [
+        "Eğilimler",
+        "Beceri-Eğilim Bütünleşmesi",
+        "İçsel Yönelim"
+      ]
+    },
+    {
+      "id": "m3-t12-s12",
+      "kazanim": "Görsel, Kültür ve Sanat Okuryazarlığı becerilerini disiplinlerarası proje senaryosunda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü, disiplinlerarası proje haftasında öğrencilerin Anadolu'nun geleneksel çini motiflerini tarihsel bağlamıyla incelemesini, bu motiflerin görsel sembollerini çözümlemesini ve özgün sergileme tasarımları üretmesini teşvik etmiştir.\n\nBu proje TYMM'deki hangi üç okuryazarlık becerisinin bir arada işlenmesine örnek oluşturur?",
+      "siklar": {
+        "A": "Finansal okuryazarlık, veri okuryazarlığı ve dijital okuryazarlık becerileri",
+        "B": "Kültür okuryazarlığı, görsel okuryazarlık ve sanat okuryazarlığı",
+        "C": "Vatandaşlık okuryazarlığı, finansal okuryazarlık ve bilgi okuryazarlığı",
+        "D": "Sürdürülebilirlik okuryazarlığı, veri okuryazarlığı ve vatandaşlık okuryazarlığı",
+        "E": "Dijital okuryazarlık, sürdürülebilirlik okuryazarlığı ve finansal okuryazarlık"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "TYMM Ortak Metni'nde geleneksel mirası tarihsel bağlamda tanıma OB5 Kültür Okuryazarlığı, motif ve sembolleri okuma OB4 Görsel Okuryazarlık, estetik ve sanatsal üretim yapma ise OB9 Sanat Okuryazarlığıdır (B doğru). A, C, D ve E şıkları proje içeriğinde yer almayan finansal, veri, dijital veya sürdürülebilirlik okuryazarlıklarını içerdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "OB4 Görsel Okuryazarlık",
+        "OB5 Kültür Okuryazarlığı",
+        "OB9 Sanat Okuryazarlığı"
+      ]
+    },
+    {
+      "id": "m3-t12-s13",
+      "kazanim": "SDB1 Benlik Becerileri ile E1 Benlik Eğilimleri arasındaki kavramsal farkı öncüllerle ayırt etme",
+      "zorluk": 3,
+      "tur": "oncul",
+      "soru_metni": "TYMM'de sıklıkla karıştırılan 'SDB1 Benlik Becerileri' ile 'E1 Benlik Eğilimleri' karşılaştırıldığında aşağıdakilerden hangileri doğrudur?\n\nI. Kendini tanıma, kendini düzenleme ve kendine uyarlama SDB1 Benlik Becerileridir.\nII. Azim ve kararlılık, kendine inanma ve seçicilik E1 Benlik Eğilimlerindendir.\nIII. E1 Benlik Eğilimleri toplam altı, SDB1 Benlik Becerileri ise toplam üç bileşenden oluşur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "TYMM Ortak Metni'nde SDB1 Benlik Becerileri 3 bileşenden (kendini tanıma, kendini düzenleme, kendine uyarlama), E1 Benlik Eğilimleri ise 6 bileşenden (merak, bağımsızlık, azim ve kararlılık, kendine inanma, kendine güvenme, seçicilik) oluşur. Her üç öncül de bu yapıyı eksiksiz ve doğru biçimde ortaya koyduğundan A, B, C ve D elenir; doğru yanıt E'dir.",
+      "ilgili_kavramlar": [
+        "SDB1 Benlik Becerileri",
+        "E1 Benlik Eğilimleri",
+        "Seçicilik"
+      ]
+    },
+    {
+      "id": "m3-t12-s14",
+      "kazanim": "Zümre planlarında alan becerileri ile kavramsal beceri, eğilim ve okuryazarlık entegrasyonunu yönetme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Zümre yıllık planlarını inceleyen bir okul müdürü, yalnızca ders içi konu başlıkları ve alan becerilerinin yazıldığını görmüş; öğretmenlerden her ünitede ilgili kavramsal becerilerin, eğilimlerin, SDB'lerin ve okuryazarlık bileşenlerinin nasıl bütünleştirileceğini de göstermelerini istemiştir.\n\nOkul müdürünün bu geri bildirimi TYMM'nin hangi temel tasarım ilkesine dayanmaktadır?",
+      "siklar": {
+        "A": "Alan becerilerinin kavramsal beceri, eğilim, SDB ve okuryazarlıkla bütünleşik işlenmesi",
+        "B": "Öğretmenlerin her ders saatinde dokuz okuryazarlık becerisini birden işlemesi",
+        "C": "Disipline özgü alan becerilerinin kaldırılarak yerine yalnızca genel becerilerin konması",
+        "D": "Sosyal-duygusal öğrenme becerilerinin sadece rehberlik servisinin sorumluluğuna bırakılması",
+        "E": "Kavramsal becerilerin yalnızca fen ve matematik derslerinin yıllık planlarında yer alması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "TYMM Ortak Metni'nde Beceriler Çerçevesi, alan becerilerinin tek başına değil; kavramsal beceriler, eğilimler, SDB ve okuryazarlık becerileriyle anlamlı bir bütünlük içinde kazandırılmasını öngörür (A doğru). B şıkkı gerçekçi olmayan aşırı yüklemeyi, C şıkkı alan becerilerinin yok sayılmasını, D şıkkı rehberliğe hapsetmeyi, E şıkkı ise ders ayrımcılığını savunduğu için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Alan Becerileri",
+        "Bütüncül Beceri Mimarisi",
+        "Zümre Planlaması"
+      ]
+    },
+    {
+      "id": "m3-t12-s15",
+      "kazanim": "TYMM Beceriler Çerçevesi'nin beş ana bileşeni arasındaki yapısal ilişkiyi öncüllerle değerlendirme",
+      "zorluk": 3,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Beceriler Çerçevesi'nin bütüncül mimarisine ilişkin aşağıdaki yargılardan hangileri **söylenemez**?\n\nI. Okuryazarlık becerileri yalnızca Türkçe ve edebiyat derslerinin kapsamındadır.\nII. KB3 Üst Düzey Düşünme Becerileri en az iki bütünleşik beceriyi içerir.\nIII. SDB'ler öğrencinin hem bireysel hem toplumsal uyumunu ve sorumlu karar almasını destekler.",
+      "siklar": {
+        "A": "Yalnız II",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "Yalnız I",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "TYMM Ortak Metni'nde 9 okuryazarlık becerisi yalnızca Türkçe/edebiyat derslerine değil, tüm disiplinlere yatay biçimde entegre edilir; bu nedenle I. öncül söylenemez. II. öncül KB3'ün tanımını, III. öncül ise SDB'nin (SDB1-SDB3) temel işlevini doğru biçimde aktarır. Söylenemez olan sorulduğu için A, B, C ve E elenir; doğru yanıt D'dir.",
+      "ilgili_kavramlar": [
+        "Beceriler Çerçevesi",
+        "Okuryazarlık Entegrasyonu",
+        "KB3"
+      ]
+    }
+  ]
+}

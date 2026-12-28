@@ -1,0 +1,265 @@
+{
+  "ders_id": "tymm",
+  "ders_adi": "MEB Türkiye Yüzyılı Maarif Modeli",
+  "modul_id": "modul-4",
+  "modul_adi": "Modül 4: Öğrenme-Öğretme Yaşantıları",
+  "test_no": 12,
+  "test_adi": "TYMM Modül 4 — Yönetici Senaryosu ve Öncüllü Analiz (Test 12)",
+  "sorular": [
+    {
+      "id": "m4-t12-s01",
+      "kazanim": "Temel kabuller aşamasının öğrenme-öğretme yaşantılarındaki işlevini analiz etme",
+      "zorluk": 1,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde (TYMM) öğrenme-öğretme yaşantılarının ilk adımı olan 'temel kabuller' aşamasına ilişkin aşağıdaki yargılardan hangileri doğrudur?\nI. Öğrencilerin yeni üniteye başlarken sahip olduğu varsayılan ön bilgi ve becerileri ifade eder.\nII. Öğretmenin yeni öğrenme sürecini hangi temel düzey üzerine inşa edeceğini planlamasına zemin hazırlar.\nIII. Dönem sonunda öğrencilerin başarı puanlarını kesinleştirerek sınıf geçme kararını belirler.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "TYMM Ortak Metni'ne göre temel kabuller, öğrencilerin yeni bir öğrenme alanına geçmeden önce sahip olduğu varsayılan ön öğrenmeleri tanımlar ve öğretmenin öğretim tasarımına başlangıç noktası sunar (I ve II doğru). III. öncül ise temel kabullerin değil, dönem sonu düzey belirleyici değerlendirme süreçlerinin işlevidir. Bu nedenle A tek yönlü eksik, C, D ve E şıkları ise hatalı olan III. öncülü içerdiği için yanlıştır.",
+      "ilgili_kavramlar": ["Temel Kabuller", "Ön Öğrenmeler", "Öğrenme-Öğretme Yaşantıları"]
+    },
+    {
+      "id": "m4-t12-s02",
+      "kazanim": "Okul yöneticisinin ders gözleminde ön değerlendirme sürecini ayırt etmesi",
+      "zorluk": 1,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, ders gözlemi sırasında sosyal bilgiler öğretmeninin yeni üniteye geçmeden önce kavram haritası etkinliği ve kısa açık uçlu sorularla öğrencilerin hazırbulunuşluk düzeylerini, konuya yönelik ilgilerini ve olası kavram yanılgılarını belirlediğini gözlemler. Müdürün gözlem raporuna kaydettiği bu uygulama, TYMM öğrenme-öğretme yaşantılarının hangi aşamasına doğrudan karşılık gelir?",
+      "siklar": {
+        "A": "Öğrenme çıktılarının yıl sonu özet raporlanması",
+        "B": "Program dışı sosyal sorumluluk planlaması",
+        "C": "Temel kabullerin zümre kurulunca varsayılması",
+        "D": "Ön değerlendirme sürecinin yürütülmesi",
+        "E": "Öğrenme-öğretme uygulamalarının tamamlanması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "TYMM'de ön değerlendirme süreci, temel kabullerde varsayılan ön öğrenmelerin gerçekte ne düzeyde bulunduğunu, öğrencilerin ilgi, ihtiyaç ve kavram yanılgılarını tanılayıcı etkinliklerle belirleme aşamasıdır (D doğru). A şıkkı düzey belirleyici raporlamayı, B şıkkı ders dışı etkinlikleri, C şıkkı ölçme yapmadan önceki varsayım basamağını, E şıkkı ise ünitenin son uygulama evresini anlattığı için yanlıştır.",
+      "ilgili_kavramlar": ["Ön Değerlendirme", "Hazırbulunuşluk", "Ders Gözlemi"]
+    },
+    {
+      "id": "m4-t12-s03",
+      "kazanim": "Köprü kurma aşamasının çok boyutlu yapısını öncüller üzerinden değerlendirme",
+      "zorluk": 1,
+      "tur": "oncul",
+      "soru_metni": "TYMM'de sınıf içi öğrenme yaşantılarının 'köprü kurma' aşamasıyla ilgili olarak aşağıdakilerden hangileri söylenebilir?\nI. Öğrencilerin mevcut ön bilgileri ile yeni öğrenecekleri kavramlar arasında anlamlı bağlantılar kurar.\nII. Yeni öğrenme içeriğinin günlük yaşam durumları ve farklı disiplinlerle ilişkilendirilmesini destekler.\nIII. Öğrencinin derse yalnızca pasif dinleyici olarak katılmasını esas alır.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Köprü kurma aşaması, ön değerlendirme ile tespit edilen mevcut bilgi birikimini yeni öğrenme alanına bağlar; aynı zamanda günlük yaşamla ve diğer disiplinlerle ilişki kurarak anlamlı öğrenmeyi başlatır (I ve II doğru). III. öncül TYMM'nin aktif katılım ve öğrenci merkezlilik ilkesine aykırıdır. B ve C şıkları doğru öncüllerden birini dışarıda bıraktığı, D ve E şıkları ise yanlış olan III. öncülü içerdiği için elenir.",
+      "ilgili_kavramlar": ["Köprü Kurma", "Anlamlı Öğrenme", "Günlük Yaşam Bağlantısı"]
+    },
+    {
+      "id": "m4-t12-s04",
+      "kazanim": "Yönetici senaryosunda epistemik bilgi kümesini diğer bilgi kümelerinden ayırt etme",
+      "zorluk": 1,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesi müdürü, tarih ve fen bilimleri zümrelerinin ortak toplantısında şu değerlendirmeyi yapar: 'Öğrencilerimiz yalnızca tarihî kronolojiyi veya bilimsel formülleri ezberlemekle kalmamalı; bir tarihçinin belgeyi nasıl sorguladığını, bir bilim insanının hipotezi nasıl doğruladığını ve o alanda bilginin nasıl üretildiğini kavramalıdır.' Müdürün vurguladığı bu boyut, TYMM içerik çerçevesindeki dört bilgi kümesinden hangisidir?",
+      "siklar": {
+        "A": "Disipline özgü olgusal bilgi kümesi",
+        "B": "Disiplinler arası transfer bilgi kümesi",
+        "C": "İşlemsel uygulama basamakları bilgisi",
+        "D": "Duyuşsal eğilim ve değerler bütünü",
+        "E": "Epistemik bilgi kümesi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "TYMM içerik çerçevesinde epistemik bilgi, belirli bir alandaki uzmanların nasıl düşündüğünü, kanıt ürettiğini ve o disiplinde bilginin doğasını anlamayı ifade eder (E doğru). A şıkkı alanın temel kavram ve ilkelerini, B şıkkı farklı disiplinler arası bilgi geçişini, C şıkkı bir işin nasıl yapılacağına dair işlem adımlarını, D şıkkı ise bilgi kümesi değil duyuşsal boyutu ifade ettiğinden yanlıştır.",
+      "ilgili_kavramlar": ["Epistemik Bilgi", "İçerik Çerçevesi", "Bilginin Doğası"]
+    },
+    {
+      "id": "m4-t12-s05",
+      "kazanim": "TYMM içerik çerçevesindeki dört bilgi kümesinin işlevlerini bütüncül analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM'nin içerik çerçevesinde yer alan bilgi kümelerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\nI. Disipline özgü bilgi, bir alana ait temel kavram, ilke, sembol ve olguları kapsar.\nII. Disiplinler arası bilgi, farklı derslerde edinilen bilgi ve kavramların yeni bağlamlara transfer edilmesini sağlar.\nIII. İşlemsel bilgi, belirli bir görevin veya problemin hangi sıralı adımlarla çözüleceğini ortaya koyar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "TYMM Ortak Metni'nde içerik çerçevesi dört bilgi kümesiyle yapılandırılmıştır: Disipline özgü bilgi alanın temel kavram ve ilkelerini (I), disiplinler arası bilgi farklı alanlar arasında transferi (II), işlemsel bilgi ise bir görevin nasıl yapılacağına dair aşamaları (III) kapsar; dördüncüsü ise epistemik bilgidir. Üç öncülün tamamı doğru olduğu için C seçeneği doğrudur; A, B, D ve E şıkları doğru öncüllerden bir kısmını dışarıda bıraktığı için yanlıştır.",
+      "ilgili_kavramlar": ["Disipline Özgü Bilgi", "Disiplinler Arası Bilgi", "İşlemsel Bilgi"]
+    },
+    {
+      "id": "m4-t12-s06",
+      "kazanim": "Laboratuvar uygulama senaryosunda işlemsel bilgi kümesini tanıma",
+      "zorluk": 2,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen lisesi müdür yardımcısı, kimya laboratuvarındaki ders ziyaretinde öğrencilerin titrasyon düzeneğini kurma, ölçüm alma ve güvenlik protokolünü belirli bir sırayla eksiksiz biçimde yürütme becerilerini inceler. Öğrencilerin bir görevi adım adım 'nasıl yapılacağını' bilerek uygulamaları, TYMM'nin dört bilgi kümesinden öncelikle hangisinin işe koşulduğunu gösterir?",
+      "siklar": {
+        "A": "İşlemsel bilgi",
+        "B": "Epistemik bilgi",
+        "C": "Disipline özgü kuramsal bilgi",
+        "D": "Disiplinler arası kavramsal bilgi",
+        "E": "Üstbilişsel yansıtma bilgisi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "İşlemsel bilgi, belirli bir eylemin, deneyin veya problemin hangi teknik ve sıralı adımlarla gerçekleştirileceğini ('nasıl yapılır?') ifade eder (A doğru). B şıkkındaki epistemik bilgi alan uzmanının düşünme doğasına odaklanır; C şıkkı kuramsal kavramlara, D şıkkı alanlar arası bağa, E şıkkı ise TYMM'nin dört bilgi kümesi içinde ayrı bir kategori olarak değil öz düzenleme kapsamında ele alınan üstbilişsel farkındalığa işaret ettiğinden yanlıştır.",
+      "ilgili_kavramlar": ["İşlemsel Bilgi", "Uygulama Becerisi", "İçerik Çerçevesi"]
+    },
+    {
+      "id": "m4-t12-s07",
+      "kazanim": "TYMM'nin temel öğrenme yaklaşımları ve öğretmen rolünü öncüllerle değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM'de öğrenme-öğretme yaşantılarına yön veren öğrenme yaklaşımları dikkate alındığında aşağıdakilerden hangileri doğrudur?\nI. Öğretmen, bilgiyi tek yönlü aktaran değil öğrenme sürecine rehberlik eden ve kolaylaştıran bir rol üstlenir.\nII. Öğrenme yaşantıları öğrencinin merkeze alındığı, deneyimleyerek ve sorgulayarak anlam ürettiği bir yapıda kurgulanır.\nIII. Tüm sınıflarda tek tip hız ve sabit yöntem kullanılarak bireysel farklılıkların etkisi tamamen ortadan kaldırılır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "TYMM'nin temel öğrenme yaklaşımları (derin, esnek, otantik, araştırma-sorgulama ve yaşantısal öğrenme), öğretmeni rehber ve kolaylaştırıcı olarak konumlandırır (I) ve öğrencinin aktif sorgulama ile anlam üretmesini esas alır (II). III. öncül ise esnek öğrenme ve farklılaştırma ilkeleriyle tamamen çelişir. A ve B şıkları eksik kaldığı, C ve E şıkları ise hatalı III. öncülü barındırdığı için yanlıştır.",
+      "ilgili_kavramlar": ["Öğretmen Rehberliği", "Aktif Öğrenme", "Esnek Öğrenme"]
+    },
+    {
+      "id": "m4-t12-s08",
+      "kazanim": "Gerçek yaşam problemi üzerinden otantik öğrenme yaklaşımını analiz etme",
+      "zorluk": 2,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe merkezindeki ortaokul müdürü, mahallede yaşanan su israfı ve yağmur suyu toplama sorununu okulun dönem teması hâline getirir. Matematik, fen bilimleri ve sosyal bilgiler öğretmenleri iş birliği yaparak öğrencilerin mahalle verilerini toplamasını, su tasarrufu modelleri tasarlamasını ve belediyeye öneri sunmasını sağlar. Bu okul uygulaması TYMM'nin hangi yaklaşımını en güçlü biçimde örneklendirir?",
+      "siklar": {
+        "A": "Bireysel tekrar odaklı geleneksel anlatım",
+        "B": "Otantik ve disiplinler arası öğrenme",
+        "C": "Sadece ders kitabına bağlı olgusal aktarım",
+        "D": "Sınav merkezli hızlı konu bitirme modeli",
+        "E": "Soyut kuramsal bilgiyi bağımsız ezberleme"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Gerçek yaşamdan alınan anlamlı bir sorunun birden fazla disiplinin bakış açısıyla araştırılıp somut çözüme dönüştürülmesi, TYMM'de otantik öğrenme ve disiplinler arası yaklaşımın temel örneğidir (B doğru). A, C, D ve E şıkları ezberci, tek yönlü, bağlamdan kopuk ve yalnızca sınav veya kitap odaklı uygulamaları yansıttığı için TYMM'nin bütüncül öğrenme-öğretme yaşantılarına aykırıdır.",
+      "ilgili_kavramlar": ["Otantik Öğrenme", "Disiplinler Arası Yaklaşım", "Gerçek Yaşam Problemi"]
+    },
+    {
+      "id": "m4-t12-s09",
+      "kazanim": "Öğrenme-öğretme uygulamaları aşamasının temel ilkelerini belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM'de sınıf içi sürecin dördüncü aşaması olan 'öğrenme-öğretme uygulamaları' tasarlanırken aşağıdaki ilkelerden hangilerinin gözetilmesi gerekir?\nI. Alan becerileri, kavramsal beceriler, eğilimler ve değerlerin bütüncül biçimde işe koşulması\nII. Öğrencilerin üst düzey düşünme, iş birliği ve iletişim becerilerini harekete geçiren etkinlikler seçilmesi\nIII. Öğrenme çıktıları ile uygulama etkinlikleri ve ölçme kanıtları arasında tutarlılık kurulması",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Öğrenme-öğretme uygulamaları aşamasında TYMM'nin beceri, eğilim ve değer bileşenleri ayrı ayrı değil bütüncül şekilde ele alınır (I); öğrencilerin aktif, iş birlikli ve üst düzey düşünme süreçleri desteklenir (II); hedeflenen öğrenme çıktıları, etkinlikler ve öğrenme kanıtları birbiriyle uyumlu planlanır (III). Bu nedenle E doğrudur; A, B, C ve D şıkları zorunlu ilkelerden bir veya ikisini dışarıda bıraktığı için yanlıştır.",
+      "ilgili_kavramlar": ["Öğrenme-Öğretme Uygulamaları", "Bütüncül Eğitim", "Tutarlılık"]
+    },
+    {
+      "id": "m4-t12-s10",
+      "kazanim": "Öğrenme yaşantıları ile ölçme kanıtları arasındaki tutarlılığı yönetici gözüyle değerlendirme",
+      "zorluk": 2,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü, dönem ortasında zümre dosyalarını incelerken bir dersin tüm uygulama saatlerinin düz anlatım ve tanım yazdırma şeklinde yürütüldüğünü, ancak öğrenme kanıtı olarak öğrencilere açık uçlu problem çözme ve özgün proje görevi verildiğini görür. Müdürün bu durumla ilgili tespit edeceği temel program uygulama sorunu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Proje görevlerinin TYMM'de öğrenme kanıtı sayılmaması",
+        "B": "Öğretmenlerin ders saatlerinde tanım kavramına yer vermesi",
+        "C": "Öğrenme yaşantıları ile öğrenme kanıtlarının uyumsuzluğu",
+        "D": "Açık uçlu soruların lise kademesinde uygulanamaması",
+        "E": "Zümre dosyalarının okul yönetimince incelenememesi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "TYMM'de öğrenme çıktıları, öğrenme-öğretme uygulamaları ve öğrenme kanıtları arasında yapısal tutarlılık bulunması zorunludur. Derste yalnızca düz anlatım yapıp değerlendirmede üst düzey proje ve problem çözme beklemek, yaşantı ile kanıt arasındaki uyumu bozar (C doğru). A ve D şıkları yanlıştır çünkü projeler ve açık uçlu görevler TYMM'nin temel kanıtlarıdır; B şıkkı sorunun odağını kaçırır; E şıkkı ise yöneticinin öğretimsel liderlik göreviyle çelişir.",
+      "ilgili_kavramlar": ["Öğrenme Kanıtları", "Program Tutarlılığı", "Öğretimsel Liderlik"]
+    },
+    {
+      "id": "m4-t12-s11",
+      "kazanim": "Derin öğrenme yaklaşımının göstergelerini yüzeysel öğrenmeden ayırt etme",
+      "zorluk": 3,
+      "tur": "oncul",
+      "soru_metni": "TYMM'de öne çıkan 'derin öğrenme' yaklaşımının sınıf ortamındaki göstergeleri arasında aşağıdakilerden hangileri yer alır?\nI. Öğrencinin edindiği bilgiyi yeni ve alışılmadık yaşam durumlarına transfer edebilmesi\nII. Öğrenilen kavramlar arasında neden-sonuç ve anlam ilişkileri kurarak kalıcı şemalar oluşturması\nIII. Bilgiyi yalnızca yaklaşan yazılı sınavda hatırlamak üzere kısa süreli bellekte tutması",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Derin öğrenme; öğrencinin bilgiyi yüzeysel ezberlemesi yerine anlamlandırmasını, kavramlar arası ilişkiler kurmasını (II) ve öğrendiklerini farklı bağlamlara transfer etmesini (I) hedefler. III. öncül ise sınav odaklı yüzeysel öğrenmenin tipik göstergesidir. Bu nedenle D doğrudur; A ve B eksik kaldığı, C ve E ise yüzeysel öğrenmeyi tanımlayan III. öncülü içerdiği için yanlıştır.",
+      "ilgili_kavramlar": ["Derin Öğrenme", "Bilgi Transferi", "Kalıcı Öğrenme"]
+    },
+    {
+      "id": "m4-t12-s12",
+      "kazanim": "Öğrenme yaşantısı aşamalarının atlanmasına karşı yönetsel çözüm geliştirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda matematik öğretmenleri, müfredatı hızlı yetiştirmek amacıyla ünite başlarında öğrencilerin ön bilgilerini yoklamadan ve günlük yaşamla bağ kurmadan doğrudan karmaşık problem çözümlerine geçmektedir. Sonuçta sınıfların büyük bölümü dersten kopmaktadır. Okul müdürünün zümre toplantısında önereceği en işlevsel TYMM çözümü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ön değerlendirme ve köprü kurma adımlarını planlı işletmek",
+        "B": "Karmaşık problemleri programdan çıkarıp sadece ezber yaptırmak",
+        "C": "Konuyu anlamayan öğrencileri ders dışı etütlere tamamen devretmek",
+        "D": "Temel kabulleri dikkate almadan haftalık ders saatini azaltmak",
+        "E": "Ölçme sorularını yalnızca çoktan seçmeli testlere dönüştürmek"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "TYMM'de öğrenme-öğretme yaşantılarının dört aşaması (temel kabuller, ön değerlendirme, köprü kurma, uygulamalar) birbirini besler. Ön değerlendirme ve köprü kurma atlandığında öğrenciler yeni bilgiyi mevcut şemalarına bağlayamaz ve dersten kopar; çözüm bu iki aşamayı planlı biçimde işletmektir (A doğru). B ve E şıkları TYMM'nin beceri temelli doğasını zedeler; C şıkkı sınıf içi sorumluluğu öteler; D şıkkı ise soruna çözüm üretmez.",
+      "ilgili_kavramlar": ["Ön Değerlendirme", "Köprü Kurma", "Zümre Liderliği"]
+    },
+    {
+      "id": "m4-t12-s13",
+      "kazanim": "Öğretmen yansıtmaları ve yöneticinin öğretimsel liderlik rolünü analiz etme",
+      "zorluk": 3,
+      "tur": "oncul",
+      "soru_metni": "TYMM'de yer alan 'öğretmen yansıtmaları' uygulamasının okul düzeyinde etkili biçimde yürütülmesi için okul yöneticisinin desteklemesi gereken yaklaşımlar arasında hangileri bulunur?\nI. Öğretmenlerin ders uygulamalarının güçlü ve geliştirilmeye açık yönlerini öz eleştiriyle değerlendirmesi\nII. Öğrenme yaşantılarının yerel bağlam ve öğrenci profiline göre esnek biçimde uyarlanması\nIII. Zümre içi deneyim paylaşımıyla mesleki öğrenme topluluklarının güçlendirilmesi",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "TYMM Ortak Metni'nde öğretmen yansıtmaları, öğretmenin kendi öğretim sürecini sürekli gözden geçirerek geliştirmesini (I), programın esnekliğini yerel ve öğrenci ihtiyaçlarına göre uyarlamasını (II) ve meslektaş iş birliğiyle kurumsal öğrenmeyi büyütmesini (III) amaçlar. Üç öncülün tamamı yöneticinin öğretimsel liderlik rolüyle örtüşür (E doğru). A, B, C ve D şıkları bu bütüncül yapının önemli bir parçasını dışarıda bıraktığı için yanlıştır.",
+      "ilgili_kavramlar": ["Öğretmen Yansıtmaları", "Esnek Program", "Mesleki Öğrenme Topluluğu"]
+    },
+    {
+      "id": "m4-t12-s14",
+      "kazanim": "TYMM öğrenme-öğretme yaşantısı ilkeleriyle çelişen uygulamayı tespit etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, dönem başı zümre çalıştayında öğretmenlerden TYMM'ye uygun sınıf içi öğrenme-öğretme yaşantısı örnekleri sunmalarını ister. Aşağıdaki öğretmen uygulamalarından hangisi TYMM'nin öğrenme-öğretme yaşantıları anlayışıyla **çelişmektedir**?",
+      "siklar": {
+        "A": "Ünite başında kavram yanılgılarını belirlemek için tanılayıcı etkinlik yapmak",
+        "B": "Öğrencilerin hata yapmasını engelleyip yalnızca doğru cevabı notla ödüllendirmek",
+        "C": "Yeni konuyu öğrencilerin günlük yaşam deneyimlerinden örneklerle ilişkilendirmek",
+        "D": "Farklı disiplinlerden kavramları ortak bir araştırma görevinde birleştirmek",
+        "E": "Uygulama sonunda öğrenme sürecine dair öğretmen yansıtma notları tutmak"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "TYMM, hatayı öğrenmenin doğal bir parçası ve geri bildirim fırsatı olarak gören, psikolojik açıdan güvenli bir keşif ortamını savunur. Öğrencilerin hata yapmasını bastırıp yalnızca doğru cevabı notla ödüllendirmek, araştırma-sorgulama ve derin öğrenme ruhuyla çelişir (B doğru). A şıkkı ön değerlendirmeyi, C şıkkı köprü kurmayı, D şıkkı disiplinler arası yaklaşımı, E şıkkı ise öğretmen yansıtmalarını doğru biçimde yansıttığı için yanlıştır.",
+      "ilgili_kavramlar": ["Psikolojik Güvenlik", "Hata ile Öğrenme", "Öğrenme-Öğretme İlkeleri"]
+    },
+    {
+      "id": "m4-t12-s15",
+      "kazanim": "TYMM'ye uygun öğrenme ortamlarının tasarım ilkelerini öncüllerle değerlendirme",
+      "zorluk": 3,
+      "tur": "oncul",
+      "soru_metni": "TYMM'nin öngördüğü etkili öğrenme ortamlarının tasarımına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\nI. Öğrencilerin fikirlerini özgürce paylaşabildiği, merak ve sorgulamanın desteklendiği güvenli bir iklim sunar.\nII. Fiziksel ve dijital kaynakların yalnızca öğretmen sunumu için değil, öğrenci üretimi için de erişilebilir olmasını sağlar.\nIII. Oturma düzeni ve etkinlik akışının yıl boyunca hiçbir koşulda değiştirilmemesini gerektirir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "TYMM'ye göre öğrenme ortamları; psikolojik güven, merak ve sorgulamayı teşvik eden (I), fiziksel ve dijital araçları öğrencilerin aktif üretimine açan (II) esnek yapılardır. III. öncüldeki katı ve değişmez düzen anlayışı esnek öğrenme ilkesine aykırıdır. Bu nedenle C doğrudur; A ve B şıkları tek boyutlu kaldığı, D ve E şıkları ise hatalı III. öncülü içerdiği için yanlıştır.",
+      "ilgili_kavramlar": ["Öğrenme Ortamı", "Esnek Öğrenme", "Dijital ve Fiziksel Kaynaklar"]
+    }
+  ]
+}

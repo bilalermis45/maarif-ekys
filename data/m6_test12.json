@@ -1,0 +1,265 @@
+{
+  "ders_id": "tymm",
+  "ders_adi": "MEB Türkiye Yüzyılı Maarif Modeli",
+  "modul_id": "modul-6",
+  "modul_adi": "Modül 6: Ölçme-Değerlendirme ve Program Dışı Etkinlikler",
+  "test_no": 12,
+  "test_adi": "TYMM Modül 6 — Yönetici Senaryosu ve Öncüllü Analiz (Test 12)",
+  "sorular": [
+    {
+      "id": "m6-t12-s01",
+      "kazanim": "TYMM ölçme ve değerlendirme yaklaşımının temel ilkelerini analiz etme",
+      "zorluk": 1,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nin (TYMM) ölçme ve değerlendirme anlayışına ilişkin aşağıdaki yargılardan hangileri doğrudur?\nI. Öğrenmeyi yalnızca sonuç puanıyla değil, gelişim sürecini izleyen çoklu araçlarla değerlendirir.\nII. Geri bildirim aracılığıyla öğrencinin öğrenme eksiklerini gidermesine ve kendini geliştirmesine rehberlik eder.\nIII. Beceri ve eğilimleri göz ardı ederek yalnızca olgusal bilgi ezberini ölçmeyi esas alır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "TYMM Ortak Metni'ne göre ölçme ve değerlendirme; süreç odaklı, çoklu ölçme araçlarıyla desteklenen (I) ve zamanında, geliştirici geri bildirimle öğrenmeyi besleyen (II) bir yapıdadır. III. öncül TYMM'nin beceri temelli ve bütüncül değerlendirme felsefesine taban tabana zıttır. D doğrudur; A ve B eksik, C ve E ise hatalı III. öncülü içerdiği için yanlıştır.",
+      "ilgili_kavramlar": ["Süreç Odaklı Değerlendirme", "Çoklu Ölçme Araçları", "Geri Bildirim"]
+    },
+    {
+      "id": "m6-t12-s02",
+      "kazanim": "Süreç ve ürün bütünlüğüne dayalı değerlendirmeyi yönetici senaryosunda tanıma",
+      "zorluk": 1,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, dönem başı zümre başkanları toplantısında şu hatırlatmayı yapar: 'Öğrencilerimizin başarısını yalnızca dönem sonundaki tek bir yazılı sınav puanına indirgemeyelim; ünite boyunca yaptıkları performans görevlerini, sınıf içi gözlemlerimizi ve ürettikleri özgün çalışmaları birlikte değerlendirelim.' Müdürün bu yönlendirmesi TYMM'nin hangi değerlendirme ilkesiyle doğrudan örtüşür?",
+      "siklar": {
+        "A": "Öğrencileri norm grubuna göre sıralama ve eleme ilkesi",
+        "B": "Yalnızca çoktan seçmeli testlerle nesnelliği sınırlama ilkesi",
+        "C": "Değerlendirmeyi öğretimden kopuk son adım görme ilkesi",
+        "D": "Beceri göstergelerini karne dışı bırakma ilkesi",
+        "E": "Süreç ve ürün bütünlüğüne dayalı değerlendirme ilkesi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "TYMM, öğrenmenin yalnızca son ürünüyle değil, ünite boyunca sergilenen performans, gözlem ve ürünlerin bütüncül biçimde değerlendirilmesini esas alır (E doğru). A şıkkı sıralayıcı-eleyici geleneksel anlayışı, B şıkkı tek tip araç sınırlamasını, C şıkkı öğretim-ölçme kopukluğunu, D şıkkı ise beceri temelli değerlendirme karşıtlığını ifade ettiğinden yanlıştır.",
+      "ilgili_kavramlar": ["Süreç ve Ürün Bütünlüğü", "Performans Görevi", "Bütüncül Değerlendirme"]
+    },
+    {
+      "id": "m6-t12-s03",
+      "kazanim": "Öğrenme kanıtları kavramının kapsadığı araçları öncüllerle belirleme",
+      "zorluk": 1,
+      "tur": "oncul",
+      "soru_metni": "TYMM öğretim programlarında yer alan 'öğrenme kanıtları' kapsamında kullanılabilecek ölçme ve değerlendirme araçları arasında aşağıdakilerden hangileri bulunur?\nI. Performans görevleri ve proje çalışmaları\nII. Dereceli puanlama anahtarları (rubrikler) ve kontrol listeleri\nIII. Öz değerlendirme ve akran değerlendirme formları",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "TYMM'de öğrenme kanıtları, öğrencinin hedeflenen beceri ve öğrenme çıktılarına ulaştığını gösteren tüm nitel ve nicel göstergeleri kapsar. Performans görevleri ve projeler (I), rubrik ve kontrol listeleri (II) ile öz ve akran değerlendirme formları (III) temel öğrenme kanıtı araçlarıdır. B doğrudur; A, C, D ve E şıkları bu geçerli araçlardan bir kısmını dışarıda bıraktığı için yanlıştır.",
+      "ilgili_kavramlar": ["Öğrenme Kanıtları", "Rubrik", "Öz ve Akran Değerlendirme"]
+    },
+    {
+      "id": "m6-t12-s04",
+      "kazanim": "Dereceli puanlama anahtarının (rubrik) şeffaf kullanımını senaryo üzerinden ayırt etme",
+      "zorluk": 1,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen bilimleri öğretmeni, öğrencilerine deney raporu hazırlama görevi verirken değerlendirme ölçütlerini (hipotez kurma, veri kaydı, sonuç çıkarma) ve her ölçütün performans düzeylerini (geliştirilmeli, orta, iyi, yetkin) görev öncesinde öğrencilerle paylaşır. Okul müdürünün ders gözleminde örnek uygulama olarak not aldığı bu araç aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Standartlaştırılmış çoktan seçmeli başarı testi",
+        "B": "Yapılandırılmamış serbest veli görüşme formu",
+        "C": "Dereceli puanlama anahtarı (Rubrik)",
+        "D": "Sadece evet-hayır yanıtlı yoklama çizelgesi",
+        "E": "Dönem sonu genel not ortalaması cetveli"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ölçütlerin ve her ölçütteki performans düzeylerinin tanımlanarak görev öncesinde öğrencilerle şeffaf biçimde paylaşılması, dereceli puanlama anahtarının (rubrik) temel işlevidir (C doğru). A şıkkı kapalı uçlu testi, B şıkkı veli görüşmesini, D şıkkı düzey derecelendirmesi içermeyen basit kontrol listesini, E şıkkı ise özet puan cetvelini ifade ettiği için yanlıştır.",
+      "ilgili_kavramlar": ["Rubrik", "Performans Düzeyleri", "Şeffaf Değerlendirme"]
+    },
+    {
+      "id": "m6-t12-s05",
+      "kazanim": "Öz değerlendirme ve akran değerlendirmenin pedagojik katkıları üzerine analiz yapma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM kapsamında sınıflarda öz değerlendirme ve akran değerlendirme uygulamalarına yer verilmesinin öğrencilere sağladığı katkılar arasında hangileri yer alır?\nI. Kendi öğrenme sürecindeki güçlü ve geliştirilmesi gereken yönleri fark ederek üstbilişsel beceri kazanmaları\nII. Ölçütlere dayalı yapıcı eleştiri yapma ve öğrenme sorumluluğunu üstlenme alışkanlığı edinmeleri\nIII. Öğretmenin ölçme ve geri bildirim sorumluluğunu tamamen ortadan kaldırmaları",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Öz ve akran değerlendirme, öğrencilerin üstbilişsel farkındalıklarını (I) ve ölçüt temelli sorumluluk bilincini (II) geliştirir. III. öncül yanlıştır çünkü bu araçlar öğretmenin değerlendirme ve rehberlik rolünü ortadan kaldırmaz, aksine tamamlar. A doğrudur; B ve C eksik kaldığı, D ve E ise hatalı III. öncülü içerdiği için yanlıştır.",
+      "ilgili_kavramlar": ["Öz Değerlendirme", "Akran Değerlendirme", "Üstbiliş"]
+    },
+    {
+      "id": "m6-t12-s06",
+      "kazanim": "Portfolyo (öğrenci ürün dosyası) kullanımını okul yönetimi senaryosunda tanıma",
+      "zorluk": 2,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul müdürü, veli toplantılarının yalnızca sayısal puan paylaşımından ibaret kalmaması için öğrencilerin yıl boyunca seçtikleri en iyi çalışmalarını, gelişim aşamalarını ve kendi yansıtma notlarını bir araya getiren dosyalar hazırlamalarını teşvik eder. Veliler, öğrencinin dönem başı ile dönem sonu arasındaki ilerlemesini bu dosya üzerinden somut biçimde izler. Müdürün yaygınlaştırdığı bu değerlendirme aracı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Merkezi kazanım kavrama izleme sınavı",
+        "B": "Portfolyo (Öğrenci Ürün Dosyası)",
+        "C": "Sınıf içi anlık hızlı doğru-yanlış testi",
+        "D": "Disiplin kurulu davranış takip tutanağı",
+        "E": "Ders kitabı sonu boşluk doldurma etkinliği"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Öğrencinin zaman içindeki gelişimini, seçilmiş ürünlerini ve kendi öz yansıtmalarını bütüncül biçimde belgeleyen araç portfolyodur (öğrenci ürün dosyası) (B doğru). A, C ve E şıkları anlık ve tek boyutlu geleneksel ölçme araçlarını, D şıkkı ise idari disiplin kaydını ifade ettiği için yanlıştır.",
+      "ilgili_kavramlar": ["Portfolyo", "Gelişim İzleme", "Öğrenci Yansıtması"]
+    },
+    {
+      "id": "m6-t12-s07",
+      "kazanim": "Biçimlendirici değerlendirmede etkili geri bildirimin niteliklerini belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM'de biçimlendirici (süreç) değerlendirme kapsamında verilen etkili bir geri bildirimin taşıması gereken nitelikler arasında hangileri bulunur?\nI. Öğrenciye yalnızca 'aferin' veya 'yetersiz' gibi genel yargılar sunmak yerine betimleyici ve yol gösterici olması\nII. Öğrenme süreci devam ederken, öğrencinin düzeltme yapabileceği uygun zamanda verilmesi\nIII. Öğrencinin bir sonraki adımda neyi nasıl geliştirebileceğine dair somut öneriler içermesi",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Etkili biçimlendirici geri bildirim; genel etiketleyici yargılar yerine betimleyici bilgi sunmalı (I), öğrenme sürerken zamanında verilmeli (II) ve öğrenciyi eyleme geçirecek somut iyileştirme adımları içermelidir (III). Üç öncülün tamamı TYMM'nin öğrenmeyi destekleyen değerlendirme anlayışına uygundur (C doğru). A, B, D ve E şıkları bu niteliklerden bir kısmını dışarıda bıraktığı için yanlıştır.",
+      "ilgili_kavramlar": ["Biçimlendirici Değerlendirme", "Etkili Geri Bildirim", "Betimleyici Rehberlik"]
+    },
+    {
+      "id": "m6-t12-s08",
+      "kazanim": "Program dışı sosyal sorumluluk etkinliklerini okul liderliği senaryosunda değerlendirme",
+      "zorluk": 2,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü, okul-toplum bağını güçlendirmek amacıyla öğrencilerin gönüllü katılımıyla huzurevi ziyaretleri, mahallede fidan dikimi ve atık pil geri dönüşüm kampanyaları planlar; her etkinlik sonrasında öğrencilerin yaşadıkları deneyimler üzerine kısa paylaşım çemberleri yapmasını sağlar. Bu kurumsal uygulama TYMM'nin hangi bileşeniyle doğrudan ilişkilidir?",
+      "siklar": {
+        "A": "Sınıf içi temel kabuller ve ön değerlendirme testi",
+        "B": "Dönem sonu yazılı değerlendirme ve puanlama yönergesi",
+        "C": "Disipline özgü olgusal bilgi ve kavram aktarımı",
+        "D": "Akademik hızlandırma ve sınav hazırlık kursu",
+        "E": "Program dışı sosyal sorumluluk etkinlikleri"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "TYMM'de program dışı etkinlikler; sosyal sorumluluk, gönüllülük, çevre duyarlılığı ve toplumsal dayanışma yoluyla Erdem-Değer-Eylem çerçevesinin gerçek yaşamda içselleştirilmesini sağlar (E doğru). A ve B şıkları ölçme süreçlerini, C şıkkı kuramsal ders içeriğini, D şıkkı ise akademik hızlandırma kursunu ifade ettiği için yanlıştır.",
+      "ilgili_kavramlar": ["Program Dışı Etkinlikler", "Sosyal Sorumluluk", "Erdem-Değer-Eylem"]
+    },
+    {
+      "id": "m6-t12-s09",
+      "kazanim": "Program dışı etkinliklerin TYMM'deki bütüncül işlevlerini öncüllerle analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM'de program dışı etkinliklerin eğitim sürecine katkıları konusunda aşağıdaki ifadelerden hangileri doğrudur?\nI. Öğrencilerin sosyal-duygusal becerilerini, aidiyet duygusunu ve okul iklimini güçlendirir.\nII. Değerlerin yalnızca teorik olarak bilinmesi yerine eylem düzeyinde yaşantıya dönüşmesini destekler.\nIII. Öğrencilerin ilgi ve yeteneklerini keşfederek hayat boyu öğrenme alışkanlığı kazanmalarına zemin hazırlar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "TYMM Ortak Metni'ne göre program dışı etkinlikler; sosyal-duygusal gelişimi ve olumlu okul iklimini besler (I), Erdem-Değer-Eylem bütünlüğünü gerçek yaşam eylemlerine dönüştürür (II) ve öğrencilerin ilgi-yetenek keşfiyle hayat boyu öğrenme yönelimini destekler (III). D doğrudur; A, B, C ve E şıkları bu bütüncül katkılardan bir kısmını dışarıda bıraktığı için yanlıştır.",
+      "ilgili_kavramlar": ["Program Dışı Etkinlikler", "Okul İklimi", "Hayat Boyu Öğrenme"]
+    },
+    {
+      "id": "m6-t12-s10",
+      "kazanim": "Program dışı etkinliklerin sınav hazırlığına dönüştürülmesine karşı yönetici tutumunu belirleme",
+      "zorluk": 2,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda bazı öğretmenlerin, sosyal etkinlik ve kulüp saatlerini 'LGS hazırlığına zaman kazandırmak' gerekçesiyle test çözüm saatine dönüştürdüğünü tespit eden okul müdürünün, TYMM perspektifiyle yapması gereken en doğru değerlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Program dışı etkinliklerin bütüncül gelişimin ayrılmaz parçası olduğunu vurgulamak",
+        "B": "Sınav senesindeki tüm sınıfları sosyal etkinlik ve kulüp çalışmalarından muaf tutmak",
+        "C": "Kulüp saatlerinin yalnızca akademik başarısı düşük öğrencilere ayrılmasını istemek",
+        "D": "Sosyal etkinlikleri yıl sonunda kâğıt üzerinde yapılmış gibi raporlamak",
+        "E": "Program dışı etkinlikleri sadece beden eğitimi öğretmenlerinin görevine devretmek"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "TYMM, insanı yalnızca sınav başarısına indirgemeyen, zihinsel, sosyal, duygusal ve ahlaki yönleriyle bir bütün olarak ele alan bir eğitim anlayışı benimser. Program dışı etkinlikler zaman kaybı değil, bütüncül gelişimin asli parçasıdır (A doğru). B, C, D ve E şıkları program dışı etkinlikleri dışlayan, şekilsel hâle getiren veya sorumluluğu daraltan hatalı yaklaşımlardır.",
+      "ilgili_kavramlar": ["Bütüncül Gelişim", "Sosyal Etkinlikler", "Yönetici Liderliği"]
+    },
+    {
+      "id": "m6-t12-s11",
+      "kazanim": "Okul dışı öğrenme ortamları ve hayat boyu öğrenme ilişkisini analiz etme",
+      "zorluk": 3,
+      "tur": "oncul",
+      "soru_metni": "TYMM kapsamında okul dışı öğrenme ortamlarının (müze, bilim merkezi, kütüphane, doğa alanları vb.) etkili kullanılabilmesi için aşağıdaki ilkelerden hangilerine dikkat edilmelidir?\nI. Gezi ve etkinliklerin plansız bir dinlenme faaliyeti değil, öğrenme çıktıları ve değerlerle ilişkili biçimde kurgulanması\nII. Etkinlik öncesinde hazırlık, etkinlik sırasında aktif gözlem ve sonrasında yansıtma-değerlendirme adımlarının işletilmesi\nIII. Yerel yönetimler, sivil toplum kuruluşları ve kültür kurumlarıyla eğitsel iş birliklerinin geliştirilmesi",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Okul dışı öğrenme ortamları TYMM'de tesadüfi geziler değil; program hedefleriyle bütünleştirilmiş (I), öncesi-sırası-sonrası planlanmış (II) ve toplumsal paydaş iş birlikleriyle zenginleştirilmiş (III) öğrenme yaşantılarıdır. Üç öncülün tamamı doğru olduğu için C seçeneği doğrudur; A, B, D ve E şıkları bu zorunlu ilkelerden bir kısmını dışarıda bıraktığı için yanlıştır.",
+      "ilgili_kavramlar": ["Okul Dışı Öğrenme Ortamları", "Paydaş İş Birliği", "Hayat Boyu Öğrenme"]
+    },
+    {
+      "id": "m6-t12-s12",
+      "kazanim": "Ölçme-değerlendirme sorunlarına yönelik okul düzeyinde iyileştirme planı oluşturma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü, dönem sonu ölçme-değerlendirme raporunu incelediğinde tüm derslerde yalnızca çoktan seçmeli sınav uygulandığını, öğrencilere sınav sonrası geri bildirim verilmediğini ve performans görevlerinde rubrik kullanılmadığını görür. Müdürün yeni dönem için oluşturacağı iyileştirme eylem planında aşağıdakilerden hangisinin yer alması **beklenmez**?",
+      "siklar": {
+        "A": "Zümrelerle birlikte açık uçlu soru ve performans görevi örnekleri geliştirmek",
+        "B": "Performans görevleri için şeffaf dereceli puanlama anahtarları hazırlanmasını sağlamak",
+        "C": "Sınav ve etkinlik sonrasında betimleyici geri bildirim oturumları planlamak",
+        "D": "Değerlendirme süresini kısaltmak için yalnızca çoktan seçmeli testleri zorunlu kılmak",
+        "E": "Öz değerlendirme ve portfolyo kullanımına ilişkin öğretmen paylaşım toplantıları yapmak"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "TYMM'nin çoklu ve süreç odaklı ölçme-değerlendirme yaklaşımına göre yalnızca çoktan seçmeli testleri zorunlu kılmak, tespit edilen sorunun çözümü değil devamıdır; dolayısıyla iyileştirme planında yer alması beklenmez (D doğru). A, B, C ve E şıkları ise beceri temelli ölçme, rubrik şeffaflığı, etkili geri bildirim ve çoklu değerlendirme araçlarını güçlendiren doğru yönetsel adımlardır.",
+      "ilgili_kavramlar": ["İyileştirme Eylem Planı", "Çoklu Ölçme", "Rubrik ve Geri Bildirim"]
+    },
+    {
+      "id": "m6-t12-s13",
+      "kazanim": "Bütüncül değerlendirmede duyuşsal boyut ve eğilimlerin izlenmesini analiz etme",
+      "zorluk": 3,
+      "tur": "oncul",
+      "soru_metni": "TYMM'de bilişsel becerilerin yanı sıra sosyal-duygusal öğrenme becerileri, eğilimler ve değerlerin de izlenmesi amacıyla kullanılabilecek değerlendirme yaklaşımları arasında hangileri yer alır?\nI. Yapılandırılmış gözlem formları ve anekdot kayıtları ile süreç içi davranış göstergelerinin izlenmesi\nII. Öğrenci yansıtma günlükleri ve grup çalışması değerlendirme ölçütlerinden yararlanılması\nIII. Değer ve eğilimlerin yalnızca dönem sonu çoktan seçmeli bilgi testleriyle puanlanması",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Sosyal-duygusal beceriler, eğilimler ve değerler; yalnızca bilgi testiyle değil, süreç içinde gözlem formları ve anekdot kayıtları (I) ile yansıtma günlükleri ve grup çalışması göstergeleri (II) üzerinden izlenir. III. öncül değer ve eğilimleri salt bilişsel çoktan seçmeli teste indirgediği için yanlıştır. A doğrudur; B ve C eksik, D ve E ise hatalı III. öncülü içerdiği için yanlıştır.",
+      "ilgili_kavramlar": ["Gözlem Formu", "Anekdot Kaydı", "Sosyal-Duygusal Değerlendirme"]
+    },
+    {
+      "id": "m6-t12-s14",
+      "kazanim": "Öğrenci kulüplerinde eylem odaklı değer içselleştirmesini yönetici gözüyle değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, öğrenci kulüplerinin yıl sonunda yalnızca imza çizelgeleriyle kapatılmasını önlemek için her kulübün dönem başında gerçek bir okul veya mahalle ihtiyacını belirlemesini, öğrencilerin planlama-uygulama sorumluluğunu üstlenmesini ve dönem sonunda topluluk önünde etki paylaşımı yapmasını ister. Müdürün bu yaklaşımı TYMM'nin hangi temel ilkesini hayata geçirmektedir?",
+      "siklar": {
+        "A": "Program dışı etkinliklerin yalnızca idari evrak denetimine odaklanması",
+        "B": "Kulüp çalışmalarında öğrenci katılımının pasif izleyiciyle sınırlanması",
+        "C": "Değer eğitiminin sadece ders kitaplarındaki metin okuma etkinlikleriyle verilmesi",
+        "D": "Sosyal sorumluluk projelerinin yalnızca okul dışındaki derneklere bırakılması",
+        "E": "Erdem-Değer-Eylem bütünlüğünün aktif öğrenci eylemiyle içselleştirilmesi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "TYMM'de değerler, soyut kavramlar olarak kalmamalı; öğrencinin planlama, uygulama ve yansıtma süreçlerinde aktif rol aldığı somut eylemlerle içselleştirilmelidir (Erdem-Değer-Eylem bütünlüğü) (E doğru). A şıkkı bürokratik şekilciliği, B şıkkı pasif katılımı, C şıkkı teorik sınırlamayı, D şıkkı ise okulun eğitim sorumluluğunu dışsallaştırmayı ifade ettiğinden yanlıştır.",
+      "ilgili_kavramlar": ["Erdem-Değer-Eylem", "Öğrenci Kulüpleri", "Aktif Katılım"]
+    },
+    {
+      "id": "m6-t12-s15",
+      "kazanim": "Ölçme-değerlendirme verilerinin okul düzeyinde veri temelli karar almada kullanımını analiz etme",
+      "zorluk": 3,
+      "tur": "oncul",
+      "soru_metni": "TYMM anlayışına göre okul düzeyinde elde edilen ölçme ve değerlendirme verilerinin yönetsel karar alma süreçlerinde kullanılmasına ilişkin aşağıdakilerden hangileri doğrudur?\nI. Öğrenme eksiklerini erken aşamada belirleyerek destekleme ve zenginleştirme planlarını güncellemek için kullanılır.\nII. Zümrelerin öğretim yöntemlerini ve mesleki gelişim ihtiyaçlarını veri temelli olarak değerlendirmesine katkı sağlar.\nIII. Öğrencileri ve öğretmenleri kamuoyuna açık başarı sıralamalarıyla damgalamak amacıyla kullanılır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "TYMM'de ölçme-değerlendirme verileri cezalandırma veya damgalama aracı değildir; öğrencilerin destekleme/zenginleştirme ihtiyaçlarını belirlemek (I) ve okul içi öğretimsel gelişim ile mesleki öğrenmeye yön vermek (II) amacıyla kullanılır. III. öncüldeki damgalayıcı sıralama anlayışı TYMM'nin insan odaklı eğitim felsefesine aykırıdır. B doğrudur; A eksik kaldığı, C, D ve E ise hatalı III. öncülü içerdiği için yanlıştır.",
+      "ilgili_kavramlar": ["Veri Temelli Karar Alma", "Destekleme ve Zenginleştirme", "Öğretimsel Gelişim"]
+    }
+  ]
+}

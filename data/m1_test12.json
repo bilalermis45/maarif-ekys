@@ -1,0 +1,325 @@
+{
+  "ders_id": "tymm",
+  "ders_adi": "MEB Türkiye Yüzyılı Maarif Modeli",
+  "modul_id": "modul-1",
+  "modul_adi": "Modül 1: Öğrenci Profili ve Temel Yaklaşım",
+  "test_no": 12,
+  "test_adi": "TYMM Modül 1 — Yönetici Senaryosu ve Öncüllü Analiz (Test 12)",
+  "sorular": [
+    {
+      "id": "m1-t12-s01",
+      "kazanim": "TYMM'nin dört felsefi bütünlük boyutunu öncüller üzerinden ayırt etme",
+      "zorluk": 1,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nin felsefi temellerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Ontolojik bütünlük, insanı ruhsal, zihinsel, bedensel ve sosyal yönleriyle bölünmez bir varlık olarak ele alır.\nII. Zamansal bütünlük, geçmiş ile gelecek arasındaki kültürel ve tarihsel sürekliliği gözetir.\nIII. Epistemolojik bütünlük, bilginin yalnızca sınav performansını ölçmek amacıyla ezberlenmesini esas alır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "TYMM Ortak Metni'ne göre ontolojik bütünlük insanın ruh, akıl, beden ve toplum boyutlarını birlikte ele alırken (I doğru), zamansal bütünlük 'köklerden geleceğe' anlayışıyla geçmiş-bugün-gelecek sürekliliğini kurar (II doğru). Epistemolojik bütünlük ise bilginin ezberlenmesini değil, erdemle bütünleşip bilgeliğe dönüşmesini hedefler (III yanlış). Bu nedenle A, B, D ve E elenir; doğru yanıt C'dir.",
+      "ilgili_kavramlar": [
+        "Ontolojik Bütünlük",
+        "Zamansal Bütünlük",
+        "Epistemolojik Bütünlük"
+      ]
+    },
+    {
+      "id": "m1-t12-s02",
+      "kazanim": "Okul yöneticisinin bütüncül eğitim yaklaşımını kurumsal uygulamalara yansıtmasını analiz etme",
+      "zorluk": 1,
+      "tur": "senaryo",
+      "soru_metni": "Yeni göreve başlayan bir lise müdürü, yıl başı kurulunda yalnızca merkezi sınav denemelerine odaklanan çalışma takvimini yenileyerek haftalık planın içine müzik, spor, gönüllülük ve değer atölyelerini kalıcı biçimde yerleştirmiştir.\n\nOkul müdürünün bu uygulaması TYMM'nin temel yaklaşımındaki hangi ilkeyi öncelikle hayata geçirmektedir?",
+      "siklar": {
+        "A": "Öğrencinin tüm gelişim alanlarını birlikte destekleyen bütüncül eğitim",
+        "B": "Akademik başarısı yüksek öğrencileri ayrı sınıflarda toplayan ayrıştırıcı yapı",
+        "C": "Tüm şubelerde yerel gereksinimleri dışlayan tek tip içerik aktarımı uygulaması",
+        "D": "Ders dışı etkinliklerin öğretim programından kopuk biçimde isteğe bırakılması",
+        "E": "Yalnızca bilişsel kazanımların yazılı yoklamalarla değerlendirilmesi yaklaşımı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "TYMM Ortak Metni'nde eğitim, insanın zihinsel, duygusal, fiziksel, sosyal ve ahlaki yönlerini ayrıştırmadan geliştiren bütüncül bir süreç olarak tanımlanır (A doğru). B şıkkı ayrıştırıcı yaklaşım, C şıkkı esneklik karşıtı tek tip uygulama, D şıkkı programdan kopukluk ve E şıkkı salt bilişsel ölçme anlayışı modelin bütüncül felsefesiyle çelişmektedir.",
+      "ilgili_kavramlar": [
+        "Bütüncül Eğitim",
+        "Madde-Mana Dengesi",
+        "Okul Kültürü"
+      ]
+    },
+    {
+      "id": "m1-t12-s03",
+      "kazanim": "Üç Selim kavramının (Akl-ı Selim, Kalb-i Selim, Zevk-i Selim) karşılıklarını öncüllerle çözümleme",
+      "zorluk": 1,
+      "tur": "oncul",
+      "soru_metni": "TYMM'nin yetkin ve erdemli insan tasavvurunda yer alan 'Üç Selim' kavramına ilişkin şu eşleştirmeler verilmiştir:\n\nI. Akl-ı Selim — Doğruyu yanlıştan ayırabilen, sağduyulu ve hikmet odaklı düşünme\nII. Kalb-i Selim — Kötülükten arınmış, merhametli, içten ve ahlaki duyarlılığa sahip gönül\nIII. Zevk-i Selim — Güzel ile çirkini ayırt edebilen gelişmiş estetik bilinç ve incelik\n\nVerilen eşleştirmelerden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "TYMM Ortak Metni'nde yetkin ve erdemli insanın içsel pusulası 'Üç Selim' ile ifade edilir: Akl-ı Selim sağduyulu ve hikmetli aklı (I), Kalb-i Selim ahlaki temizlik ve merhameti (II), Zevk-i Selim ise estetik inceliği ve güzellik duyarlılığını (III) temsil eder. Her üç eşleştirme de eksiksiz olduğundan A, B, C ve D elenir; doğru yanıt E'dir.",
+      "ilgili_kavramlar": [
+        "Akl-ı Selim",
+        "Kalb-i Selim",
+        "Zevk-i Selim"
+      ]
+    },
+    {
+      "id": "m1-t12-s04",
+      "kazanim": "Yerel-evrensel ve gelenek-yenilik dengesini okul yönetimi senaryosunda değerlendirme",
+      "zorluk": 1,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, bilim şenliğinde öğrencilerin hem Anadolu'nun tarihsel bilim insanlarının çalışmalarını incelemesini hem de yapay zekâ destekli güncel tasarım projeleri geliştirmesini teşvik etmiştir.\n\nMüdürün bu yönlendirmesi TYMM'nin hangi temel yaklaşımıyla en güçlü biçimde örtüşür?",
+      "siklar": {
+        "A": "Tarihsel birikimi dışlayarak yalnızca yeni teknolojilere odaklanan kopuk yaklaşım",
+        "B": "Köklerden geleceğe uzanan millî kültür ve evrensel bilim dengesi",
+        "C": "Evrensel bilimsel gelişmeleri göz ardı eden içe kapalı aktarım anlayışı",
+        "D": "Öğrencilerin yalnızca teorik metinleri özetlemesine dayalı geleneksel süreç",
+        "E": "Bilim şenliklerini sadece üst sınıfların katılabileceği yarışmalara dönüştürme"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "TYMM Ortak Metni, 'köklerden geleceğe' ilkesiyle millî ve manevi mirasa sahip çıkarken evrensel bilimsel ve teknolojik gelişmelere açık olmayı vurgular (B doğru). A şıkkı tarihsel mirası reddettiği, C şıkkı evrensel bilimi dışladığı, D şıkkı pasif teorik aktarıma indirgediği ve E şıkkı kapsayıcılığı bozduğu için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Köklerden Geleceğe",
+        "Millî ve Evrensel Denge",
+        "Zamansal Bütünlük"
+      ]
+    },
+    {
+      "id": "m1-t12-s05",
+      "kazanim": "Yetkin ve Erdemli İnsan profilinin 10 temel bileşenini öncüller üzerinden ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nin 'Yetkin ve Erdemli İnsan' öğrenci profili on temel özellik etrafında yapılandırılmıştır.\n\nI. Ahlaklı, bilge ve erdemli olma\nII. Estetik, iradeli ve merhametli olma\nIII. Rekabetçi, bireyci ve sonuç odaklı olma\nIV. Sağlıklı, sorgulayıcı, üretken ve vatansever olma\n\nYukarıdaki gruplardan hangileri TYMM öğrenci profilinde doğrudan yer alır?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "I ve IV",
+        "C": "II ve III",
+        "D": "I, II ve IV",
+        "E": "II, III ve IV"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "TYMM Ortak Metni'nde öğrenci profilinin 10 özelliği; ahlaklı, bilge, erdemli, estetik, iradeli, merhametli, sağlıklı, sorgulayıcı, üretken ve vatansever olarak sıralanır (I, II ve IV doğru). III. öncüldeki rekabetçi, bireyci ve salt sonuç odaklı nitelikler modelin iş birlikçi ve süreç odaklı felsefesinde yer almaz. Bu nedenle A, B, C ve E yanlış, D doğrudur.",
+      "ilgili_kavramlar": [
+        "Öğrenci Profili",
+        "Yetkin ve Erdemli İnsan",
+        "On Temel Özellik"
+      ]
+    },
+    {
+      "id": "m1-t12-s06",
+      "kazanim": "Okul meclisi uygulamasında iradeli ve sorgulayıcı öğrenci profili boyutlarını tanıma",
+      "zorluk": 2,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, kantin ve yemekhane düzenlemelerinde öğrencilerin yalnızca şikâyet bildirmesini değil; kanıt toplayarak öneri geliştirmesini, alınan kararların arkasında durarak süreci takip etmesini istemiştir.\n\nBu yönetsel tutum, TYMM öğrenci profilindeki hangi iki özelliği özellikle güçlendirmeye yöneliktir?",
+      "siklar": {
+        "A": "Yalnızca itaatkâr davranış sergileme ve kuralları sorgulamadan uygulama",
+        "B": "Akran rekabetini artırma ve bireysel çıkarları öne çıkarma eğilimi",
+        "C": "Sorgulayıcı düşünme ile kararlarının sorumluluğunu alan iradeli duruş",
+        "D": "Sorunların çözümünü yalnızca okul idaresinin tek taraflı kararına bırakma",
+        "E": "Kısa vadeli memnuniyet uğruna okul kurallarını sürekli esnetme yaklaşımı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "TYMM Ortak Metni'nde 'sorgulayıcı' öğrenci kanıta dayalı düşünen ve neden-sonuç ilişkisi kuran bireyi, 'iradeli' öğrenci ise bilinçli tercihler yapıp kararlılık gösteren bireyi tanımlar (C doğru). A şıkkı pasif itaati, B şıkkı bireyciliği, D şıkkı edilgenliği ve E şıkkı ilkesizliği ifade ettiği için modelin profil hedefleriyle bağdaşmaz.",
+      "ilgili_kavramlar": [
+        "Sorgulayıcı",
+        "İradeli",
+        "Katılımcı Okul Yönetimi"
+      ]
+    },
+    {
+      "id": "m1-t12-s07",
+      "kazanim": "TYMM'nin temel denge ilkelerini öncüllü karşılaştırmayla çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM'nin temel yaklaşımındaki denge anlayışıyla ilgili aşağıdaki yargılardan hangileri doğrudur?\n\nI. Bireysel gelişim ile toplumsal sorumluluk birbirini dışlayan değil, tamamlayan unsurlardır.\nII. Akıl ile duygu arasında kurulan denge, sağlıklı karar alma süreçlerini besler.\nIII. Maddi refah hedefi, manevi gelişim ve ahlaki olgunluğun önüne geçmelidir.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "TYMM Ortak Metni'ndeki denge yaklaşımı birey-toplum (I) ve akıl-duygu (II) uyumunu merkeze alır. Madde-mana dengesinde ise maddi kazanımın manevi ve ahlaki gelişimin önüne geçmesi değil, ikisinin ahenkli birlikteliği savunulur (III yanlış). Bu yüzden B, C, D ve E elenir; doğru yanıt A'dır.",
+      "ilgili_kavramlar": [
+        "Temel Dengeler",
+        "Birey-Toplum Dengesi",
+        "Akıl-Duygu Dengesi"
+      ]
+    },
+    {
+      "id": "m1-t12-s08",
+      "kazanim": "Okul fiziksel ortamının Zevk-i Selim ve estetik profil boyutuyla ilişkisini kurma",
+      "zorluk": 2,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul müdürü, okulun ortak alanlarını ve kütüphanesini sade, düzenli, doğal ışık alan ve öğrencilerin resim ile el işi çalışmalarının sergilendiği mekânlara dönüştürmüş; her ay farklı sanat dallarına yönelik buluşmalar başlatmıştır.\n\nOkul müdürünün bu çalışması TYMM'de hangi kavram çiftini doğrudan beslemektedir?",
+      "siklar": {
+        "A": "Mekânın salt idari kontrol aracı olarak kullanılması ve disiplin baskısı",
+        "B": "Sınav hazırlık hızını artırmaya dönük görsel sadeleştirme zorunluluğu",
+        "C": "Öğrencilerin sanat derslerinden muaf tutularak temel derslere yönlendirilmesi",
+        "D": "Kütüphanenin yalnızca sessiz test çözme salonu olarak yeniden tasarlanması",
+        "E": "Zevk-i Selim anlayışı ile öğrenci profilindeki estetik duyarlılık boyutu"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "TYMM Ortak Metni'ne göre estetik duyarlılık ve Zevk-i Selim, öğrencinin çevresindeki güzelliği fark etmesini, nitelikli mekânlarda yaşamasını ve sanatsal üretimle beslenmesini gerektirir (E doğru). A şıkkı otoriter kontrolü, B ve D şıkları salt sınav odaklılığı, C şıkkı ise sanatı dışlamayı öne sürdüğünden TYMM yaklaşımına aykırıdır.",
+      "ilgili_kavramlar": [
+        "Zevk-i Selim",
+        "Estetik",
+        "Öğrenme Ortamları"
+      ]
+    },
+    {
+      "id": "m1-t12-s09",
+      "kazanim": "Epistemolojik bütünlüğün bilgi, beceri ve bilgelik ilişkisini öncüllerle inceleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM'nin epistemolojik bütünlük yaklaşımına göre aşağıdaki ifadelerden hangileri söylenebilir?\n\nI. Bilgi, yalnızca depolanan veri değil; anlamlandırılan ve hayata aktarılan bir değerdir.\nII. Farklı disiplinler arasında bağ kurulması, parçalı öğrenmenin önüne geçer.\nIII. Bilginin erdem ve ahlakla bütünleşmesi, olgun insanın bilgelik yönünü inşa eder.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Epistemolojik bütünlük, bilginin yaşama aktarılmasını (I), disiplinlerarası bağlantılarla anlamlı bir bütün oluşturmasını (II) ve erdemle birleşerek bilgeliğe dönüşmesini (III) kapsar. Üç öncül de TYMM Ortak Metni'ndeki epistemolojik yaklaşımı doğrudan yansıttığından A, C, D ve E eksik kalır; doğru yanıt B'dir.",
+      "ilgili_kavramlar": [
+        "Epistemolojik Bütünlük",
+        "Bilgelik",
+        "Disiplinlerarasılık"
+      ]
+    },
+    {
+      "id": "m1-t12-s10",
+      "kazanim": "TYMM'nin esnek ve yerel bağlama duyarlı program yapısını veli iletişimi senaryosunda yorumlama",
+      "zorluk": 2,
+      "tur": "senaryo",
+      "soru_metni": "Kırsal bir ilçedeki ortaokulun müdürü, veli toplantısında yeni programın neden önceki dönemlere göre sadeleştirildiğini soran velilere; 'Konular azaltılmadı, aksine derinlemesine öğrenme için zaman açıldı ve tarım, doğa gibi yerel yaşam örnekleriyle ilişkilendirme esnekliği sağlandı.' yanıtını vermiştir.\n\nOkul müdürünün açıklaması TYMM'nin hangi temel özelliğini doğru biçimde yansıtmaktadır?",
+      "siklar": {
+        "A": "Öğretim programlarının ulusal düzeyde ortak çerçeve olmadan her okulda keyfi yazılması",
+        "B": "Ders içeriklerinin yüzeysel biçimde daraltılarak akademik beklentinin düşürülmesi",
+        "C": "Kırsal okullarda bilimsel kavramların tamamen bırakılıp mesleki eğitime geçilmesi",
+        "D": "Sadeleştirilmiş, derinlemesine öğrenmeye ve yerel bağlama alan açan esnek yapı",
+        "E": "Öğretmenlerin ders kitabı dışında hiçbir yaşam örneği kullanmaması zorunluluğu"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "TYMM Ortak Metni, içerik yoğunluğunu sadeleştirerek derinlemesine öğrenmeye, beceri gelişimine ve okul temelli/yerel bağlama uyarlamaya imkân tanıyan esnek bir program mimarisi sunar (D doğru). A şıkkı keyfiliği, B şıkkı akademik niteliğin düşmesini, C şıkkı bilimin terk edilmesini, E şıkkı ise katı ders kitabı bağımlılığını savunduğu için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Sadeleştirme",
+        "Derinlemesine Öğrenme",
+        "Esnek Program"
+      ]
+    },
+    {
+      "id": "m1-t12-s11",
+      "kazanim": "Zamansal bütünlükte geçmiş-bugün-gelecek bağını üst düzey öncüllerle analiz etme",
+      "zorluk": 3,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki 'zamansal bütünlük' boyutuna ilişkin aşağıdaki değerlendirmelerden hangileri **yanlıştır**?\n\nI. Geçmişin kültürel mirasını olduğu gibi dondurup güncel değişimlere kapalı kalmayı gerektirir.\nII. Öğrencinin kendi medeniyet köklerini tanıyarak geleceğin sorunlarına özgün çözümler üretmesini amaçlar.\nIII. Geleneksel değerlerle çağdaş bilimsel gelişmeler arasında çatışma yerine süreklilik kurar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Zamansal bütünlük geçmişi dondurup değişime kapanmayı değil, köklü mirastan beslenerek geleceği inşa etmeyi savunur; dolayısıyla I. öncül yanlıştır. II ve III. öncüller TYMM Ortak Metni'ndeki 'köklerden geleceğe' ve süreklilik anlayışını doğru biçimde tanımlar. Yanlış olan sorulduğu için B, C, D ve E elenir; doğru yanıt A'dır.",
+      "ilgili_kavramlar": [
+        "Zamansal Bütünlük",
+        "Kültürel Süreklilik",
+        "Yenilikçilik"
+      ]
+    },
+    {
+      "id": "m1-t12-s12",
+      "kazanim": "Okulda davranış yönetimini Kalb-i Selim ve ahlaki olgunluk açısından değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir Anadolu lisesinde iki öğrenci arasında yaşanan anlaşmazlık sonrası okul müdürü, doğrudan cezai yaptırım uygulamak yerine rehberlik servisiyle iş birliği yaparak tarafların birbirini dinlemesini, zararı telafi etmesini ve davranışın ahlaki sonuçları üzerinde düşünmesini sağlamıştır.\n\nOkul müdürünün bu yaklaşımı TYMM'nin felsefi temelleri açısından aşağıdakilerden hangisini en iyi örneklendirir?",
+      "siklar": {
+        "A": "Okul kurallarının tamamen kaldırılarak tüm sorumluluğun öğrencilere devredilmesi",
+        "B": "Disiplin olaylarının yalnızca idari tutanak sayısı üzerinden hızla kapatılması",
+        "C": "Bilişsel başarısı yüksek öğrencilerin davranış hatalarının görmezden gelinmesi",
+        "D": "Aksiyolojik olgunluk ve Kalb-i Selim odaklı onarıcı eğitim yaklaşımı",
+        "E": "Sorun yaşayan öğrencilerin okul sosyal etkinliklerinden süresiz uzaklaştırılması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "TYMM Ortak Metni'nde aksiyolojik olgunluk ahlaki bilincin gelişimini, Kalb-i Selim ise merhamet ve vicdani sorumluluğu ifade eder; onarıcı ve bilinç geliştirici yönetim bu yaklaşımla örtüşür (D doğru). A şıkkı kuralsızlığı, B şıkkı salt bürokratik yaklaşımı, C şıkkı adaletsizliği, E şıkkı ise dışlayıcı cezalandırmayı yansıttığından yanlıştır.",
+      "ilgili_kavramlar": [
+        "Aksiyolojik Olgunluk",
+        "Kalb-i Selim",
+        "Onarıcı Yaklaşım"
+      ]
+    },
+    {
+      "id": "m1-t12-s13",
+      "kazanim": "TYMM'nin temel öğretim ilkelerini (beceri, süreç, yaşamla bütünleşme) öncüllerle değerlendirme",
+      "zorluk": 3,
+      "tur": "oncul",
+      "soru_metni": "TYMM'nin öğretim programlarına yansıyan temel ilkeleri dikkate alındığında, bir okul yöneticisinin sınıf içi gözlemlerde aşağıdakilerden hangilerini desteklemesi beklenir?\n\nI. Bilginin gerçek yaşam problemleriyle ilişkilendirilerek derinlemesine işlenmesi\nII. Öğrenme sürecinin yalnızca dönem sonu sınav notuyla sınırlandırılması\nIII. Öğrencilerin aktif katılımıyla beceri, eğilim ve değerlerin bütünleşik geliştirilmesi",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "TYMM Ortak Metni, gerçek yaşamla bütünleşen derinlemesine öğrenmeyi (I) ve beceri-eğilim-değer bütünlüğünü (III) esas alır. Öğrenmeyi yalnızca dönem sonu sınavına indirgemek (II) ise modelin süreç odaklı ve çok yönlü değerlendirme ilkesine aykırıdır. Bu nedenle A, C, D ve E elenir; doğru yanıt B'dir.",
+      "ilgili_kavramlar": [
+        "Süreç Odaklılık",
+        "Yaşamla Bütünleşme",
+        "Beceri Temelli Yaklaşım"
+      ]
+    },
+    {
+      "id": "m1-t12-s14",
+      "kazanim": "Üretken ve vatansever öğrenci profili boyutlarını yönetici oryantasyonunda somutlaştırma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okul müdürü, yeni atanan öğretmenlere yönelik TYMM oryantasyonunda şöyle demiştir: 'Öğrencilerimizin ülkemizin doğal, kültürel ve ekonomik sorunlarına duyarlı olması yetmez; bu sorunlar için somut tasarımlar, projeler ve değer üreten çözümler geliştirebilmeleri gerekir.'\n\nMüdürün bu vurgusu TYMM öğrenci profilindeki hangi iki özelliğin bütünlüğüne işaret etmektedir?",
+      "siklar": {
+        "A": "Sadece teorik bilgi biriktirme ve sınıf içi kurallara sessizce uyma alışkanlığı",
+        "B": "Ulusal sorunlardan kopuk biçimde yalnızca kişisel kariyer planlama yaklaşımı",
+        "C": "Üretim süreçlerini ileri yaşlara erteleyip yalnızca ezber çalışma yapma tutumu",
+        "D": "Toplumsal meseleleri yalnızca eleştirip çözüm sürecine katılmama davranışı",
+        "E": "Ülkesine karşı sorumluluk duyan vatanseverlik ile çözüm üreten üretkenlik"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "TYMM Ortak Metni'nde 'vatansever' öğrenci ülkesinin değerlerine ve sorunlarına sahip çıkan bireyi, 'üretken' öğrenci ise bilgi ve becerisini somut ürün ve çözümlere dönüştüren bireyi tanımlar (E doğru). A şıkkı pasif teoriyi, B şıkkı bireyciliği, C şıkkı ezberciliği, D şıkkı ise eylemsiz eleştiriyi yansıttığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Vatansever",
+        "Üretken",
+        "Öğrenci Profili"
+      ]
+    },
+    {
+      "id": "m1-t12-s15",
+      "kazanim": "Aksiyolojik olgunluk ile ontolojik bütünlük arasındaki ayrımı öncüller üzerinden çözümleme",
+      "zorluk": 3,
+      "tur": "oncul",
+      "soru_metni": "TYMM'nin felsefi boyutlarından 'ontolojik bütünlük' ile 'aksiyolojik olgunluk' karşılaştırıldığında aşağıdaki yargılardan hangileri doğrudur?\n\nI. Ontolojik bütünlük insanın varlık yapısındaki ruh-beden-zihin birliğine odaklanır.\nII. Aksiyolojik olgunluk ahlaki bilinç ile estetik duyarlılığın gelişimini merkeze alır.\nIII. İki boyut da insanı tek yönlü akademik performans nesnesi olarak görmeyi reddeder.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "TYMM Ortak Metni'nde ontolojik bütünlük insanın çok boyutlu varlık bütünlüğünü (I), aksiyolojik olgunluk ise değer, ahlak ve estetik gelişimini (II) ifade eder. Her iki boyut da insanı salt sınav veya akademik performans nesnesine indirgeyen yaklaşımı reddederek bütüncül gelişimi savunur (III). Üç öncül de doğru olduğundan A, B, D ve E elenir; doğru yanıt C'dir.",
+      "ilgili_kavramlar": [
+        "Ontolojik Bütünlük",
+        "Aksiyolojik Olgunluk",
+        "İnsan Tasavvuru"
+      ]
+    }
+  ]
+}

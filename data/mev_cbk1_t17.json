@@ -1,0 +1,325 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-cbk1",
+  "modul_adi": "1 Sayılı Cumhurbaşkanlığı Kararnamesi (MEB)",
+  "test_no": 17,
+  "test_adi": "7528 Sayılı ÖMK — Haklar, Ödevler, Şiddete Karşı Koruma ve Disiplin (Test 17)",
+  "sorular": [
+    {
+      "id": "mev-7528-t3-s01",
+      "kazanim": "7528 sayılı Kanun'a göre eğitim çalışanlarına karşı işlenen şiddet suçlarında ceza artırım oranını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'nun 33. maddesine göre eğitim çalışanlarına karşı görevleri sebebiyle işlenen kasten yaralama, tehdit, hakaret ve görevi yaptırmamak için direnme suçlarında tayin edilecek cezalar hangi oranda artırılır?",
+      "siklar": {
+        "A": "Üçte bir oranında artırılır",
+        "B": "Dörtte bir oranında artırılır",
+        "C": "Yarı oranında artırılır",
+        "D": "İki katı oranında artırılır",
+        "E": "Üç katı oranında artırılır"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "7528 sayılı Kanun'un 33. maddesine göre eğitim çalışanlarına karşı görevleri sebebiyle işlenen kasten yaralama, tehdit, hakaret ve görevi yaptırmamak için direnme suçlarında ilgili Türk Ceza Kanunu maddelerine göre tayin edilecek cezalar yarı oranında (%50) artırılır. A, B, D ve E şıklarındaki artırım oranları kanun metninde yer almadığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Eğitim Çalışanına Şiddet",
+        "Yarı Oranında Ceza Artırımı",
+        "7528 Sayılı Kanun Md. 33"
+      ]
+    },
+    {
+      "id": "mev-7528-t3-s02",
+      "kazanim": "7528 sayılı Kanun'a göre öğrencilerin ses ve görüntülerini mevzuata aykırı paylaşmanın disiplin yaptırımını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'nun 24. maddesine göre öğrencilere ve eğitim süreçlerine ilişkin ses veya görüntüleri ilgili mevzuatta belirlenen usuller dışında paylaşan öğretmene aşağıdaki disiplin cezalarından hangisi verilir?",
+      "siklar": {
+        "A": "Kınama cezası",
+        "B": "Uyarma cezası",
+        "C": "Aylıktan kesme cezası",
+        "D": "Kademe ilerlemesinin durdurulması cezası",
+        "E": "Devlet memurluğundan çıkarma cezası"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "7528 sayılı Kanun'un 24. maddesinin 1. fıkrası uyarınca öğrencilere ve eğitim süreçlerine ilişkin ses veya görüntüleri ilgili mevzuatta belirlenen usuller dışında paylaşan öğretmenlere kınama cezası verilir. B şıkkındaki uyarma daha hafif bir cezadır; C şıkkındaki aylıktan kesme kanunda özel ders verme ve yönlendirme gibi fiiller için düzenlenmiştir; D ve E şıkları ise daha ağır disiplin fiillerini kapsar.",
+      "ilgili_kavramlar": [
+        "Öğrenci Görüntüsü Paylaşımı",
+        "Kınama Cezası",
+        "7528 Sayılı Kanun Md. 24"
+      ]
+    },
+    {
+      "id": "mev-7528-t3-s03",
+      "kazanim": "7528 sayılı Kanun'a göre kanuna aykırı özel ders verme fiilinin disiplin yaptırımını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre kanunlarda açıkça izin verilen hâller dışında özel ders veren veya özel ders verilmesine aracılık eden öğretmene aşağıdaki disiplin cezalarından hangisi uygulanır?",
+      "siklar": {
+        "A": "Uyarma cezası uygulanır",
+        "B": "Kınama cezası uygulanır",
+        "C": "Görev yerinin değiştirilmesi uygulanır",
+        "D": "Aylıktan kesme cezası uygulanır",
+        "E": "Öğretmenlikten çıkarma cezası uygulanır"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "7528 sayılı Kanun'un 24. maddesi uyarınca kanunlarda açıkça izin verilen hâller dışında özel ders veren, özel ders verilmesine aracılık eden veya öğrencileri özel öğretim kurumlarına yönlendiren öğretmenlere aylıktan kesme cezası verilir. A ve B şıkları daha hafif cezalar olduğu için, C şıkkı 657 sayılı Kanun'da yer alan bir disiplin cezası türü olmadığı için, E şıkkı ise kanunda öngörülenden ağır olduğu için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Özel Ders Yasağı",
+        "Aylıktan Kesme Cezası",
+        "7528 Sayılı Kanun Md. 24"
+      ]
+    },
+    {
+      "id": "mev-7528-t3-s04",
+      "kazanim": "7528 sayılı Kanun'a göre müfettiş değerlendirmesi ve Akademi eğitimi sonrası ikinci kez yetersiz bulunan öğretmenin atandığı hizmet sınıfını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre öğretmenlik mesleği yeterlikleri bakımından yetersizliği tespit edilip Akademide eğitime alınan ve ikinci değerlendirmede de yetersiz bulunan öğretmenler hangi hizmet sınıfındaki kadrolara atanırlar?",
+      "siklar": {
+        "A": "Yardımcı Hizmetler Sınıfına",
+        "B": "Teknik Hizmetler Sınıfına",
+        "C": "Eğitim ve Öğretim Hizmetleri Sınıfına",
+        "D": "Avukatlık ve Denetim Hizmetleri Sınıfına",
+        "E": "Genel İdare Hizmetleri Sınıfına"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "7528 sayılı Kanun'un 34. maddesine göre müfettiş değerlendirmesi sonucu yetersizliği tespit edilerek Akademi tarafından eğitime alınan ve takip eden dönemde farklı müfettişlerce yapılan ikinci değerlendirmede de yetersizliği belirlenen öğretmenler, Genel İdare Hizmetleri Sınıfında durumlarına uygun kadrolara atanırlar. A, B, C ve D şıklarındaki hizmet sınıfları bu madde kapsamında öngörülmediği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Mesleki Yeterlilik Değerlendirmesi",
+        "Genel İdare Hizmetleri Sınıfı",
+        "7528 Sayılı Kanun Md. 34"
+      ]
+    },
+    {
+      "id": "mev-7528-t3-s05",
+      "kazanim": "7528 sayılı Kanun'da şiddete karşı koruma maddesi kapsamındaki suçları öncüller üzerinden ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'nun 33. maddesi kapsamında eğitim çalışanlarına karşı görevleri sebebiyle işlendiğinde cezası yarı oranında artırılan suçlar arasında aşağıdakilerden hangileri yer alır?\nI. Kasten yaralama\nII. Tehdit ve hakaret\nIII. Görevi yaptırmamak için direnme",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "7528 sayılı Kanun'un 33. maddesinde cezası yarı oranında artırılacak ve hapis cezasının ertelenmesi hükümleri uygulanmayacak dört suç tipi açıkça sayılmıştır: Kasten yaralama (I), tehdit ve hakaret (II) ile görevi yaptırmamak için direnme (III). Üç öncülün de kapsama girmesi nedeniyle A, C, D ve E şıkları eksik kalmaktadır.",
+      "ilgili_kavramlar": [
+        "Kasten Yaralama",
+        "Tehdit ve Hakaret",
+        "Görevi Yaptırmamak İçin Direnme"
+      ]
+    },
+    {
+      "id": "mev-7528-t3-s06",
+      "kazanim": "7528 sayılı Kanun'da şiddete karşı koruma kapsamındaki personel gruplarını öncüllerle değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'nun 33. maddesinde düzenlenen şiddete karşı ceza artırımı ve erteleme yasağı kapsamına aşağıdakilerden hangileri girer?\nI. Resmî eğitim kurumlarında görev yapan yönetici, öğretmen ve usta öğreticiler\nII. Özel öğretim kurumlarında görev yapan yönetici, öğretmen, uzman öğretici ve usta öğreticiler\nIII. Resmî ve özel eğitim kurumlarında ders ücreti karşılığı ders okutanlar",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "7528 sayılı Kanun'un 33. maddesi koruma kapsamını geniş tutmuştur: Resmî eğitim kurumlarındaki yönetici, öğretmen ve usta öğreticiler (I), özel öğretim kurumlarındaki yönetici, öğretmen, uzman öğretici ve usta öğreticiler (II) ile resmî ve özel eğitim kurumlarında ders ücreti karşılığı ders okutanlar (III) görevleri sebebiyle kendilerine karşı işlenen söz konusu suçlarda koruma altındadır. Bu nedenle A, B, C ve E şıkları eksiktir.",
+      "ilgili_kavramlar": [
+        "Özel Öğretim Kurumu Öğretmenleri",
+        "Ücretli Öğretmen Koruması",
+        "Şiddete Karşı Koruma Kapsamı"
+      ]
+    },
+    {
+      "id": "mev-7528-t3-s07",
+      "kazanim": "7528 sayılı Kanun'da öğretmenlik mesleğini sona erdiren suçları öncüllerle çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'nun 24. maddesine göre aşağıda yer alan Türk Ceza Kanunu suçlarından hangilerinden mahkûm olunması hâlinde öğretmenlik mesleği sona erer?\nI. Cinsel dokunulmazlığa karşı suçlar\nII. Uyuşturucu veya uyarıcı madde imal ve ticareti\nIII. Müstehcenlik ve fuhuş suçları",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "7528 sayılı Kanun'un 24. maddesine göre Türk Ceza Kanunu'nda yer alan cinsel dokunulmazlığa karşı suçlar (I), uyuşturucu veya uyarıcı madde imal ve ticareti ile kullanılmasını kolaylaştırma (II), hayâsızca hareketler, müstehcenlik ve fuhuş (III) suçlarından mahkûm olanların öğretmenlik mesleği sona erer ve bu kişiler öğretmen olarak istihdam edilemez. Üç öncül de kanunda sayıldığı için A, C, D ve E şıkları eksiktir.",
+      "ilgili_kavramlar": [
+        "Öğretmenliğin Sona Ermesi",
+        "Mesleğe Engel Suçlar",
+        "7528 Sayılı Kanun Md. 24"
+      ]
+    },
+    {
+      "id": "mev-7528-t3-s08",
+      "kazanim": "7528 sayılı Kanun'da öğretmenlerin ödev ve sorumluluklarını öncüller üzerinden değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'nun öğretmenlerin ödev ve sorumluluklarına ilişkin hükümlerine göre:\nI. Öğrencilerin bedensel, zihinsel, duygusal, sosyal ve ahlaki gelişimlerine rehberlik etmekle yükümlüdürler.\nII. Eğitim-öğretim faaliyetlerini Millî Eğitimin genel amaçları ve temel ilkeleri doğrultusunda yürütürler.\nIII. Öğrencilere yönelik ticari ve kazanç getirici faaliyetlerde bulunabilirler.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "7528 sayılı Kanun'un 5 ve 6. maddelerine göre öğretmenler öğrencilerin çok yönlü gelişimine rehberlik etmek (I) ve görevlerini Millî Eğitimin genel amaçları ile temel ilkelerine uygun biçimde yerine getirmekle (II) yükümlüdürler. III. öncül yanlıştır; çünkü öğretmenlerin öğrencilere veya velilere yönelik ticari ve kazanç getirici faaliyetlerde bulunması açıkça yasaklanmıştır. Bu nedenle A, B, D ve E şıkları yanlıştır.",
+      "ilgili_kavramlar": [
+        "Öğretmen Ödev ve Sorumlulukları",
+        "Ticari Faaliyet Yasağı",
+        "7528 Sayılı Kanun Md. 5-6"
+      ]
+    },
+    {
+      "id": "mev-7528-t3-s09",
+      "kazanim": "7528 sayılı Kanun'da mesleki yetersizlik sürecinin aşamalarını öncüllerle çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'nun 34. maddesinde düzenlenen mesleki yetersizlik süreciyle ilgili:\nI. İlk yetersizlik tespiti Bakanlık müfettişleri veya eğitim müfettişleri tarafından yapılır.\nII. Yetersizliği tespit edilen öğretmen önce Millî Eğitim Akademisinde eğitime alınır.\nIII. İkinci değerlendirme mutlaka ilk değerlendirmeyi yapan aynı müfettişler tarafından gerçekleştirilir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "7528 sayılı Kanun'un 34. maddesine göre öğretmenlik yeterlikleri açısından yetersizlik tespiti Bakanlık veya eğitim müfettişlerince yapılır (I) ve yetersiz bulunan öğretmen Akademide eğitime alınır (II). III. öncül yanlıştır; çünkü kanun objektifliği sağlamak amacıyla ikinci değerlendirmenin ilk değerlendirmeyi yapanlar dışındaki müfettişlerce yapılmasını zorunlu kılmıştır. Bu nedenle B, C, D ve E şıkları yanlıştır.",
+      "ilgili_kavramlar": [
+        "Müfettiş Değerlendirmesi",
+        "İkinci Değerlendirme Objektifliği",
+        "7528 Sayılı Kanun Md. 34"
+      ]
+    },
+    {
+      "id": "mev-7528-t3-s10",
+      "kazanim": "7528 sayılı Kanun'da şiddete karşı hapis cezasının ertelenmesi yasağını ve kapsamını öncüllerle değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'nun 33. maddesi kapsamında eğitim çalışanlarına görevleri sebebiyle işlenen şiddet suçlarıyla ilgili:\nI. Hükmedilen hapis cezası hakkında Türk Ceza Kanunu'nun 51. maddesindeki erteleme hükümleri uygulanmaz.\nII. Özel öğretim kurumlarında çalışan öğretmenler de bu suçlar bakımından kamu görevlisi sayılır.\nIII. Ceza artırımı yalnızca okul binası içinde işlenen fiillerle sınırlandırılmıştır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "7528 sayılı Kanun'un 33. maddesine göre eğitim çalışanlarına görevleri sebebiyle işlenen kasten yaralama, tehdit, hakaret ve direnme suçlarında TCK'nin 51. maddesindeki hapis cezasının ertelenmesi hükümleri uygulanmaz (I) ve özel öğretim kurumlarındaki yönetici, öğretmen, uzman öğretici ve usta öğreticiler de bu suçlar bakımından kamu görevlisi sayılır (II). III. öncül yanlıştır; çünkü kanun ölçüt olarak fiilin 'okul binası içinde' değil 'görevleri sebebiyle' işlenmesini esas alır. Bu nedenle A, B, C ve D şıkları yanlıştır.",
+      "ilgili_kavramlar": [
+        "Hapis Cezasının Ertelenmemesi",
+        "TCK Md. 51",
+        "Kamu Görevlisi Sayılma"
+      ]
+    },
+    {
+      "id": "mev-7528-t3-s11",
+      "kazanim": "7528 sayılı Kanun'a göre özel okul öğretmenine görevinden dolayı hakaret ve tehdit fiilini senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Özel bir lisede görev yapan fizik öğretmeni Ahmet Bey, sınav notuna itiraz eden bir öğrenci velisi tarafından görevinden dolayı tehdit edilmiş ve hakarete uğramıştır. 7528 sayılı Öğretmenlik Mesleği Kanunu'na göre bu olayda yargılama ve yaptırım süreciyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Özel okulda çalıştığı için 7528 sayılı Kanun'daki ceza artırımı uygulanmaz",
+        "B": "Veliye verilecek ceza yalnızca dörtte bir oranında artırılıp ertelenebilir",
+        "C": "Ahmet Bey kamu görevlisi sayılır; ceza yarı oranında artırılır ve ertelenmez",
+        "D": "Olay okul idaresince uzlaştırma komisyonuna gönderilerek ceza davası kapatılır",
+        "E": "Yalnızca kasten yaralama varsa artırım yapılır, tehdit ve hakaret kapsam dışıdır"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "7528 sayılı Kanun'un 33. maddesine göre özel öğretim kurumlarında görev yapan yönetici, öğretmen, uzman öğretici ve usta öğreticiler de görevleri sebebiyle kendilerine karşı işlenen kasten yaralama, tehdit, hakaret ve görevi yaptırmamak için direnme suçlarında kamu görevlisi sayılır; tayin edilecek ceza yarı oranında artırılır ve hapis cezasının ertelenmesi hükümleri uygulanmaz. A şıkkı özel okul öğretmenlerini dışladığı için, B şıkkı artırım oranı ve erteleme yasağında yanıldığı için, D şıkkı okul idaresine yargı yetkisi verdiği için, E şıkkı ise tehdit ve hakareti kapsam dışı bıraktığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Özel Okul Öğretmeni Koruması",
+        "Tehdit ve Hakaret Artırımı",
+        "Erteleme Yasağı"
+      ]
+    },
+    {
+      "id": "mev-7528-t3-s12",
+      "kazanim": "7528 sayılı Kanun'a göre öğrenci görüntülerini izinsiz sosyal medyada paylaşan öğretmen hakkında okul müdürünün işlem sürecini senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulda görev yapan sınıf öğretmeni Deniz Hanım, sınıf içi etkinlik sırasında öğrencilerin yüzlerinin açıkça göründüğü videoları veli izni ve mevzuata uygun usuller olmaksızın kendi herkese açık sosyal medya hesabından paylaşmıştır. Okul Müdürü bu durumu tespit ettiğinde 7528 sayılı Kanun kapsamında disiplin süreci hangi yaptırım çerçevesinde değerlendirilir?",
+      "siklar": {
+        "A": "Eğitim etkinliği olduğu için herhangi bir disiplin sorumluluğu doğmaz",
+        "B": "Doğrudan öğretmenlik mesleğinin sona ermesi yaptırımı uygulanır",
+        "C": "Kademe ilerlemesinin durdurulması cezası teklifiyle il kuruluna gönderilir",
+        "D": "Aylıktan kesme cezası verilir ve bir yıl ek ders ücreti ödenmez",
+        "E": "Usule aykırı görüntü paylaşımı nedeniyle kınama cezası verilir"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "7528 sayılı Kanun'un 24. maddesine göre öğrencilere ve eğitim süreçlerine ilişkin ses veya görüntüleri ilgili mevzuatta belirlenen usuller dışında paylaşmak kınama cezasını gerektiren disiplin fiili olarak açıkça düzenlenmiştir. A şıkkı açık kanun yasağını göz ardı ettiği için, B, C ve D şıkları ise bu fiil için kanunda öngörülenden daha ağır disiplin yaptırımları öne sürdüğü için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Sosyal Medyada Öğrenci Görüntüsü",
+        "Kınama Cezası",
+        "Okul Müdürü Disiplin Süreci"
+      ]
+    },
+    {
+      "id": "mev-7528-t3-s13",
+      "kazanim": "7528 sayılı Kanun'a göre öğrencilerini özel kursa yönlendiren ve ücretli özel ders veren öğretmen hakkındaki disiplin yaptırımını senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda görev yapan fen bilimleri öğretmeni Burak Bey'in, dersine girdiği öğrencilere kanunda izin verilen hâller dışında ücret karşılığı özel ders verdiği ve bazı öğrencileri belirli bir özel öğretim kursuna yönlendirdiği soruşturma sonucu kanıtlanmıştır. 7528 sayılı Kanun'a göre Burak Bey'e verilecek disiplin cezası aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yalnızca uyarma cezası verilerek yazılı ikazda bulunulur",
+        "B": "7528 sayılı Kanun m. 24 uyarınca aylıktan kesme cezası verilir",
+        "C": "Sadece kınama cezası uygulanarak okul değişikliği yapılır",
+        "D": "Millî Eğitim Akademisinde zorunlu mesleki yeterlilik eğitimine alınır",
+        "E": "Öğretmenlik mesleği doğrudan sona erdirilerek GİH sınıfına aktarılır"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "7528 sayılı Kanun'un 24. maddesi uyarınca kanunlarda açıkça izin verilen hâller dışında özel ders vermek, özel ders verilmesine aracılık etmek veya öğrencileri özel öğretim kurumlarına yönlendirmek aylıktan kesme cezasını gerektirir. A ve C şıkları kanunda öngörülenden hafif cezalar önerdiği için, D ve E şıkları ise mesleki yetersizlik prosedürünü (m. 34) disiplin suçuyla karıştırdığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Özel Kursa Yönlendirme",
+        "Özel Ders Verme",
+        "Aylıktan Kesme"
+      ]
+    },
+    {
+      "id": "mev-7528-t3-s14",
+      "kazanim": "7528 sayılı Kanun'a göre mesleki yetersizlik sürecinde ilk ve ikinci değerlendirme kurallarını senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Eğitim müfettişlerince yapılan denetimde öğretmenlik mesleği yeterlikleri bakımından yetersizliği tespit edilen bir öğretmen, Millî Eğitim Akademisinde eğitime alınmış ve eğitimini tamamlamıştır. 7528 sayılı Kanun'a göre takip eden dönemde bu öğretmenle ilgili uygulanacak prosedür aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Akademi eğitimini bitirdiği için hiçbir yeni değerlendirme yapılmadan devam eder",
+        "B": "Aynı müfettişler tarafından değerlendirilir; yetersizse meslekten çıkarılır",
+        "C": "Okul müdürünün tek başına yapacağı değerlendirmeyle başka okula gönderilir",
+        "D": "Farklı müfettişlerce değerlendirilir; yine yetersizse GİH sınıfına atanır",
+        "E": "Üç yıl boyunca sözleşmeli öğretmen statüsüne düşürülerek adaylık eğitimi alır"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "7528 sayılı Kanun'un 34. maddesine göre mesleki yetersizliği tespit edilerek Akademide eğitime alınan öğretmen, eğitimin tamamlanmasını takip eden eğitim-öğretim dönemi içinde ilk değerlendirmeyi yapanlar dışındaki Bakanlık veya eğitim müfettişlerince yeniden değerlendirilir; ikinci değerlendirmede de yetersizliği tespit edilenler Genel İdare Hizmetleri Sınıfında durumlarına uygun kadrolara atanırlar. A, B, C ve E şıkları bu kanuni aşamalarla çeliştiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Yeniden Değerlendirme",
+        "Farklı Müfettiş Şartı",
+        "GİH Kadrosuna Atanma"
+      ]
+    },
+    {
+      "id": "mev-7528-t3-s15",
+      "kazanim": "7528 sayılı Kanun'a göre eğitim çalışanına yönelik şiddet olayında okul yöneticisinin bilmesi gereken hukuki çerçeveyi senaryoda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir mesleki ve teknik Anadolu lisesinde görevli atölye öğretmeni ve ücretli usta öğretici, bir öğrencinin yakını tarafından görevleri sebebiyle okul bahçesinde darbedilmiştir. 7528 sayılı Öğretmenlik Mesleği Kanunu'nun 33. maddesine göre bu olayda aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Ücretli usta öğretici kadrolu olmadığından artırımdan yararlanamaz",
+        "B": "Kasten yaralama suçundan verilecek ceza yarı oranında artırılır",
+        "C": "Hükmedilecek hapis cezası hakkında TCK m. 51 uyarınca erteleme yapılmaz",
+        "D": "Atölye öğretmeni görevinden dolayı işlenen bu fiilde koruma kapsamındadır",
+        "E": "Fiilin görev sebebiyle işlenmiş olması ceza artırımı için temel koşuldur"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "7528 sayılı Kanun'un 33. maddesi, resmî eğitim kurumlarında görev yapan yönetici, öğretmen, usta öğretici ve ders ücreti karşılığı ders okutanları da açıkça şiddete karşı koruma kapsamına almıştır. Bu nedenle ücretli usta öğreticinin kadrolu olmadığı gerekçesiyle ceza artırımından yararlanamayacağını ileri süren A şıkkı yanlıştır. B şıkkındaki yarı oranında artırım, C şıkkındaki erteleme yasağı, D şıkkındaki atölye öğretmeni koruması ve E şıkkındaki görev sebebiyle işlenme koşulu kanunla tamamen uyumludur.",
+      "ilgili_kavramlar": [
+        "Usta Öğretici Koruması",
+        "Kasten Yaralama Artırımı",
+        "7528 Sayılı Kanun Md. 33"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "ders_id": "tymm",
+  "ders_adi": "MEB Türkiye Yüzyılı Maarif Modeli",
+  "modul_id": "modul-5",
+  "modul_adi": "Modül 5: Farklılaştırma (Zenginleştirme & Destekleme)",
+  "test_no": 12,
+  "test_adi": "TYMM Modül 5 — Yönetici Senaryosu ve Öncüllü Analiz (Test 12)",
+  "sorular": [
+    {
+      "id": "m5-t12-s01",
+      "kazanim": "TYMM'de farklılaştırma yaklaşımının temel ilkelerini ve bileşenlerini analiz etme",
+      "zorluk": 1,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde (TYMM) yer alan 'farklılaştırma' yaklaşımına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\nI. Öğrencilerin ilgi, ihtiyaç, hazırbulunuşluk ve öğrenme profillerindeki çeşitliliği gözetir.\nII. Zenginleştirme ve destekleme olmak üzere iki tamamlayıcı uygulama bileşeninden oluşur.\nIII. Sadece özel eğitim raporu bulunan öğrencilere yönelik ayrı bir müfredat oluşturmayı amaçlar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "TYMM Ortak Metni'nde farklılaştırma, tüm öğrencilerin bireysel farklılıklarına duyarlı bir öğretim sunmayı (I) ve bunu zenginleştirme ile destekleme bileşenleriyle yürütmeyi (II) esas alır. III. öncül yanlıştır çünkü farklılaştırma yalnızca özel eğitim öğrencileri için değil, sınıftaki tüm öğrenciler için kapsayıcı biçimde uygulanır. A ve B eksik kaldığı, D ve E ise hatalı III. öncülü içerdiği için yanlıştır.",
+      "ilgili_kavramlar": ["Farklılaştırma", "Zenginleştirme", "Destekleme"]
+    },
+    {
+      "id": "m5-t12-s02",
+      "kazanim": "Sınıf içi zenginleştirme uygulamasını senaryo üzerinden ayırt etme",
+      "zorluk": 1,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul müdürü, 4. sınıf ders ziyaretinde ünite hedeflerine akranlarından daha hızlı ulaşan bir grup öğrenciye öğretmenin aynı konudan fazladan alıştırma kağıdı vermek yerine, ilgili konuda ileri düzey araştırma yapma ve özgün bir poster sunumu tasarlama görevi verdiğini görür. Bu uygulama TYMM kapsamında öncelikle aşağıdakilerden hangisine örnektir?",
+      "siklar": {
+        "A": "Zenginleştirme uygulaması",
+        "B": "Temel destekleme çalışması",
+        "C": "Düzey belirleyici telafi programı",
+        "D": "Ön değerlendirme sınavı uygulaması",
+        "E": "Kapsam daraltıcı hızlandırma süreci"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "TYMM'de zenginleştirme; öğrenme hedeflerine erken ulaşan, konuya derin ilgi ve yüksek hazırbulunuşluk gösteren öğrencilerin aynı düzeyde ek iş yüküyle değil, derinleştirici ve özgün üretim odaklı etkinliklerle desteklenmesidir (A doğru). B ve C şıkları öğrenme eksiği yaşayanlara yönelik destekleme/telafi süreçlerini, D şıkkı başlangıç tanılamasını, E şıkkı ise içerik daraltmayı ifade ettiği için yanlıştır.",
+      "ilgili_kavramlar": ["Zenginleştirme", "Derinleştirme", "Özgün Ürün"]
+    },
+    {
+      "id": "m5-t12-s03",
+      "kazanim": "Destekleme bileşeninin uygulama ilkelerini öncüllerle belirleme",
+      "zorluk": 1,
+      "tur": "oncul",
+      "soru_metni": "TYMM'de 'destekleme' uygulamalarına ilişkin aşağıdaki yargılardan hangileri doğrudur?\nI. Öğrenme sürecinde güçlük yaşayan öğrencilere ek zaman, somut materyal ve kademeli ipucu sunulmasını içerir.\nII. Öğrencilerin temel öğrenme çıktılarına ulaşabilmesi için alternatif açıklama ve rehberlik yolları oluşturur.\nIII. Akran öğrenmesi ve küçük grup çalışmalarıyla öğrencinin öz güveninin desteklenmesine katkı sağlar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "TYMM'de destekleme; öğrenme hızında veya ön bilgilerinde desteğe ihtiyaç duyan öğrencilere ek süre, görsel-somut araçlar ve yapı iskelesi (I), alternatif öğretim yolları (II) ve akran iş birliğiyle güvenli öğrenme desteği (III) sunmayı kapsar. Üç öncülün tamamı doğru olduğu için E seçeneği doğrudur; A, B, C ve D şıkları doğru öncüllerden bir kısmını dışarıda bıraktığı için yanlıştır.",
+      "ilgili_kavramlar": ["Destekleme", "Yapı İskelesi", "Akran Öğrenmesi"]
+    },
+    {
+      "id": "m5-t12-s04",
+      "kazanim": "Etiketlemeden kaçınma ve kapsayıcı farklılaştırma ilkesini yönetici kararında uygulama",
+      "zorluk": 1,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda bazı veliler, okul müdürüne başvurarak akademik başarısı yüksek öğrencilerin ayrı bir şubede, öğrenme güçlüğü yaşayan öğrencilerin ise başka bir şubede kalıcı olarak toplanmasını talep eder. Okul müdürü bu talebi TYMM'nin farklılaştırma anlayışına aykırı bularak reddeder. Müdürün bu kararının en temel pedagojik gerekçesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Şube mevcudunun yıl ortasında veli talebiyle güncellenememesi",
+        "B": "Farklılaştırmanın etiketleyici değil kapsayıcı olması",
+        "C": "Akademik başarısı yüksek öğrencilerin zenginleştirmeye ihtiyaç duymaması",
+        "D": "Öğrenme hızı farklı öğrencilerin aynı ders kitabını kullanamaması",
+        "E": "Veli taleplerinin okul aile birliği toplantılarında görüşülememesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "TYMM'de farklılaştırma, öğrencileri sabit seviye sınıflarına ayırıp damgalamayı değil; karma ve kapsayıcı sınıf ortamında esnek gruplama, zenginleştirme ve destekleme yollarıyla her öğrenciyi geliştirmeyi amaçlar (B doğru). A ve E şıkları idari prosedürlere indirgenmiş alakasız gerekçelerdir; C şıkkı zenginleştirme kavramıyla çelişir; D şıkkı ise farklılaştırmanın materyal çeşitlendirmesini yanlış yorumlar.",
+      "ilgili_kavramlar": ["Kapsayıcı Eğitim", "Esnek Gruplama", "Etiketlemeden Kaçınma"]
+    },
+    {
+      "id": "m5-t12-s05",
+      "kazanim": "Farklılaştırmanın içerik, süreç, ürün ve öğrenme ortamı boyutlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Farklılaştırılmış öğretimin uygulama boyutlarına ilişkin aşağıdaki eşleştirmelerden hangileri doğrudur?\nI. İçerik boyutunda farklılaştırma: Öğrencinin hazırbulunuşluğuna göre bilgiye erişim kaynaklarının ve metin düzeylerinin çeşitlendirilmesi\nII. Süreç boyutunda farklılaştırma: Öğrencilerin konuyu anlamlandırma yollarının (deney, tartışma, görsel şema vb.) çeşitlendirilmesi\nIII. Ürün boyutunda farklılaştırma: Öğrencilerin öğrendiklerini yalnızca tek tip yazılı sınavla sergilemesinin zorunlu tutulması",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Farklılaştırmada içerik boyutu öğrenilecek kaynak ve materyallerin çeşitlendirilmesini (I), süreç boyutu öğrencinin bilgiyi işleme etkinliklerinin çeşitlendirilmesini (II) ifade eder. Ürün boyutu ise öğrencilerin öğrendiklerini farklı formatlarda (sunum, maket, rapor, dijital ürün vb.) göstermesine olanak tanır; dolayısıyla III. öncül yanlıştır. D seçeneği doğrudur; A ve B eksik, C ve E hatalı III. öncülü içerdiği için yanlıştır.",
+      "ilgili_kavramlar": ["İçerik Boyutu", "Süreç Boyutu", "Ürün Boyutu"]
+    },
+    {
+      "id": "m5-t12-s06",
+      "kazanim": "Ürün boyutunda farklılaştırmayı ders gözlemi senaryosunda tanıma",
+      "zorluk": 2,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü, coğrafya dersinde iklim değişikliği ünitesinin sonunda öğretmenin tüm öğrencilerden aynı öğrenme çıktılarını gözeterek kimilerinin kısa belgesel videosu, kimilerinin infografik poster, kimilerinin ise politika öneri raporu hazırlamasına imkân tanıdığını gözlemler. Müdürün takdir ettiği bu uygulama, farklılaştırmanın hangi boyutunu doğrudan yansıtmaktadır?",
+      "siklar": {
+        "A": "Temel kabullerin standartlaştırılması boyutu",
+        "B": "Fiziksel öğrenme ortamının daraltılması boyutu",
+        "C": "Ön değerlendirme sorularının sabitlenmesi boyutu",
+        "D": "Öğrenme çıktılarının öğrenciye göre azaltılması boyutu",
+        "E": "Ürün boyutunda farklılaştırma uygulaması"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Öğrencilerin aynı temel öğrenme çıktılarına ulaştıklarını kendi ilgi ve yeteneklerine uygun farklı çıktılarla (video, infografik, rapor) ortaya koymaları, ürün boyutunda farklılaştırmadır (E doğru). A ve C şıkları farklılaştırmanın doğasına aykırı standartlaştırmayı, B şıkkı ortam kısıtlamasını, D şıkkı ise hedef düşürmeyi ifade ettiği için yanlıştır.",
+      "ilgili_kavramlar": ["Ürün Boyutu", "Çoklu Temsil", "Öğrenme Çıktısı"]
+    },
+    {
+      "id": "m5-t12-s07",
+      "kazanim": "Zenginleştirme ve destekleme arasındaki ortak ilkeleri değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM'de zenginleştirme ve destekleme uygulamalarının ortak özellikleri arasında aşağıdakilerden hangileri yer alır?\nI. Her iki uygulama da ön değerlendirme ve süreç içi gözlem verilerine dayalı olarak dinamik biçimde planlanır.\nII. Öğrencilerin belirli bir gruba kalıcı olarak hapsedilmesini önleyen esnek bir yapı taşır.\nIII. Öğrencinin yalnızca bilişsel eksiklerini ölçüp sosyal-duygusal yönünü tamamen dışarıda bırakır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "TYMM'de hem zenginleştirme hem destekleme, ön değerlendirme ve sürekli izleme verilerine göre esnek biçimde yürütülür (I) ve öğrenci bir konuda destekleme alırken başka bir konuda zenginleştirme etkinliklerine katılabilir (II). III. öncül yanlıştır çünkü her iki uygulama da sosyal-duygusal gelişim ve öz güveni destekler. B doğrudur; A eksik kaldığı, C, D ve E ise hatalı III. öncülü içerdiği için yanlıştır.",
+      "ilgili_kavramlar": ["Dinamik Planlama", "Esnek Gruplama", "Zenginleştirme ve Destekleme"]
+    },
+    {
+      "id": "m5-t12-s08",
+      "kazanim": "Zenginleştirmeye ilişkin yaygın yanılgıyı yönetici perspektifiyle düzeltme",
+      "zorluk": 2,
+      "tur": "senaryo",
+      "soru_metni": "Öğretmenler kurulu toplantısında bir branş öğretmeni, 'Zenginleştirme uygulamaları yalnızca BİLSEM'e devam eden tanılanmış özel yetenekli öğrenciler için yapılmalıdır, diğer öğrencilere gerek yoktur' görüşünü dile getirir. Okul müdürünün TYMM doğrultusunda vereceği en doğru açıklama aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Zenginleştirme yalnızca ortaöğretim kademesindeki fen liselerine özgüdür",
+        "B": "Zenginleştirme sadece yıl sonu karne notu en yüksek öğrenciye uygulanır",
+        "C": "Zenginleştirme ilgi ve hazırbulunuşluk gösteren tüm öğrencilere açıktır",
+        "D": "Zenginleştirme okul rehberlik servisinin tek başına yürüttüğü bir süreçtir",
+        "E": "Zenginleştirme yalnızca ders dışı hafta sonu kurslarında yapılabilir"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "TYMM Ortak Metni'ne göre zenginleştirme, yalnızca tanılanmış özel yetenekli öğrencilere sınırlı değildir; herhangi bir ünite veya temada yüksek ilgi, merak ve hazırbulunuşluk gösteren tüm öğrencilere sınıf içinde esnek biçimde sunulabilir (C doğru). A, B, D ve E şıkları zenginleştirmeyi belirli okul türüne, tek bir nota, yalnızca rehberlik servisine veya ders dışı zamana hapseden hatalı sınırlandırmalardır.",
+      "ilgili_kavramlar": ["Zenginleştirme", "Fırsat Eşitliği", "Kapsayıcılık"]
+    },
+    {
+      "id": "m5-t12-s09",
+      "kazanim": "Ön değerlendirme ile farklılaştırma kararları arasındaki ilişkiyi analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM'de farklılaştırma kararlarının etkili olabilmesi için ön değerlendirme sürecinin taşıması gereken özellikler arasında hangileri bulunur?\nI. Öğrencilerin yalnızca bilgi düzeyini değil ilgi alanlarını ve öğrenme tercihlerini de görünür kılması\nII. Öğretim başlamadan önce hangi öğrencinin desteklemeye, hangisinin zenginleştirmeye ihtiyaç duyduğuna dair ipucu vermesi\nIII. Öğrencilere dönem sonu başarı notu vermek amacıyla tek seferlik katı bir eleme aracı olarak kullanılması",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Ön değerlendirme, farklılaştırmanın pusulasıdır: Öğrencinin hazırbulunuşluğuyla birlikte ilgi ve öğrenme profilini ortaya çıkarır (I) ve öğretmene destekleme ile zenginleştirme adımlarını planlama verisi sunar (II). III. öncül ise ön değerlendirmenin not verme ve eleme amacı taşımadığı ilkesine aykırıdır. A doğrudur; B ve C eksik, D ve E ise hatalı III. öncülü içerdiği için yanlıştır.",
+      "ilgili_kavramlar": ["Ön Değerlendirme", "Öğrenme Profili", "Farklılaştırma Planlaması"]
+    },
+    {
+      "id": "m5-t12-s10",
+      "kazanim": "Süreç boyutunda destekleme ve yapı iskelesi uygulamasını senaryoda belirleme",
+      "zorluk": 2,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, 5. sınıf matematik dersinde kesirlerle işlemler konusunda temel kavram eksiği bulunan öğrenciler için öğretmenle birlikte bir destek planı hazırlar. Bu kapsamda öğrencilere önce kesir takımları ve görsel modellerle somutlaştırma yaptırılır, ardından adım adım kademeli ipuçları azaltılarak bağımsız problem çözmeye geçilir. Bu uygulama öncelikle aşağıdakilerden hangisini örneklendirir?",
+      "siklar": {
+        "A": "Üst sınıf konularına erken geçiş sağlayan hızlandırma",
+        "B": "Öğrencilerin temel öğrenme çıktılarından muaf tutulması",
+        "C": "İleri düzey bağımsız araştırma projesiyle zenginleştirme",
+        "D": "Süreç boyutunda yapı iskelesiyle destekleme uygulaması",
+        "E": "Düzey belirleyici merkezi sınav provası yapılması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Somut materyallerle başlanıp kademeli ipucu azaltılarak (yapı iskelesi / scaffolding) öğrencinin temel kavramı kavramasının sağlanması, süreç boyutunda destekleme uygulamasının klasik bir örneğidir (D doğru). A ve C şıkları zenginleştirme/hızlandırma süreçlerini, B şıkkı hedeften vazgeçmeyi, E şıkkı ise sınav provasını anlattığı için yanlıştır.",
+      "ilgili_kavramlar": ["Destekleme", "Süreç Boyutu", "Yapı İskelesi"]
+    },
+    {
+      "id": "m5-t12-s11",
+      "kazanim": "Zenginleştirmede niteliksel derinleşme ile niceliksel iş yükü farkını analiz etme",
+      "zorluk": 3,
+      "tur": "oncul",
+      "soru_metni": "TYMM'de nitelikli bir zenginleştirme etkinliğini 'aynı düzeyde daha fazla ödev/soru verme' yanılgısından ayıran temel ölçütler aşağıdakilerden hangileridir?\nI. Konunun karmaşıklık ve derinlik düzeyini artırarak üst düzey düşünme becerilerini harekete geçirmesi\nII. Öğrenciye disiplinler arası bağlantılar kurma ve özgün problem çözme alanı açması\nIII. Öğrencinin boş kalmaması için aynı kazanımdan standart çalışma yapraklarının sayısını iki katına çıkarması",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Gerçek zenginleştirme 'daha çok iş' değil, 'nitelik olarak daha derin ve karmaşık iş' anlamına gelir: Üst düzey düşünmeyi tetikler (I) ve disiplinler arası özgün üretim fırsatı sunar (II). III. öncül ise hızlı bitiren öğrenciyi daha fazla mekanik tekrar ile oyalamayı ifade eden tipik bir yanılgıdır. B doğrudur; A eksik kaldığı, C, D ve E ise hatalı III. öncülü içerdiği için yanlıştır.",
+      "ilgili_kavramlar": ["Zenginleştirme", "Üst Düzey Düşünme", "Derinleştirme"]
+    },
+    {
+      "id": "m5-t12-s12",
+      "kazanim": "Destekleme uygulamalarında hedef düşürme yanılgısına karşı yönetsel müdahale geliştirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul müdürü, destekleme grubundaki öğrencilerin çalışmalarını incelediğinde, öğretmenlerin bu öğrencilere sürekli bir alt sınıf düzeyinde mekanik boyama ve kopyalama etkinlikleri verdiğini, sınıf düzeyinin temel öğrenme çıktılarından ise tamamen vazgeçtiğini tespit eder. Müdürün zümre toplantısında vurgulaması gereken en kritik TYMM ilkesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Destekleme öğrencilerinin yalnızca görsel sanat etkinliklerine yönlendirilmesi gerekir",
+        "B": "Temel öğrenme çıktıları sadece yüksek hazırbulunuşluklu öğrenciler için zorunludur",
+        "C": "Alt sınıf etkinlikleri öğrencinin öz güvenini koruduğu için yeterlidir",
+        "D": "Destekleme çalışmaları okul yönetimi yerine yalnızca veli sorumluluğundadır",
+        "E": "Destekleme hedef düşürmek değil temel çıktılara ulaşmayı kolaylaştırmaktır"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "TYMM'de destekleme, beklentiyi ve temel öğrenme çıktılarını düşürmek değil; doğru araç, ek süre ve rehberlik köprüleri kurarak öğrencinin sınıf düzeyindeki temel çıktılara ulaşmasını mümkün kılmaktır (E doğru). A, B ve C şıkları öğrencileri düşük beklentiye hapseden hatalı yaklaşımlardır; D şıkkı ise okulun pedagojik sorumluluğunu reddettiği için yanlıştır.",
+      "ilgili_kavramlar": ["Destekleme", "Yüksek Beklenti", "Temel Öğrenme Çıktıları"]
+    },
+    {
+      "id": "m5-t12-s13",
+      "kazanim": "Farklılaştırmanın kurumsallaşmasında okul yöneticisinin liderlik rollerini değerlendirme",
+      "zorluk": 3,
+      "tur": "oncul",
+      "soru_metni": "Bir okulda farklılaştırma (zenginleştirme ve destekleme) kültürünün sürdürülebilir biçimde yerleşmesi için okul yöneticisinin öncelik vermesi gereken kurumsal adımlar arasında hangileri yer alır?\nI. Zümreler arası ortak zenginleştirme ve destekleme materyal havuzu oluşturulmasını teşvik etmek\nII. Rehberlik servisi, sınıf öğretmenleri ve veliler arasında düzenli iş birliği mekanizmaları kurmak\nIII. Öğretmenlerin farklılaştırma tasarım becerilerini geliştirecek okul içi paylaşım oturumları düzenlemek",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Farklılaştırmanın tek tek öğretmenlerin bireysel çabasında kalmaması için okul yöneticisinin materyal paylaşım kültürü oluşturması (I), rehberlik-öğretmen-veli eş güdümünü sağlaması (II) ve mesleki gelişimi desteklemesi (III) gerekir. Üç öncülün tamamı TYMM'nin bütüncül okul yaklaşımıyla uyumludur (C doğru). A, B, D ve E şıkları bu kurumsal liderlik boyutlarından bir kısmını dışarıda bıraktığı için yanlıştır.",
+      "ilgili_kavramlar": ["Öğretimsel Liderlik", "Materyal Havuzu", "Okul-Veli-Rehberlik İş Birliği"]
+    },
+    {
+      "id": "m5-t12-s14",
+      "kazanim": "Dil bariyeri yaşayan öğrenciler için çoklu temsil ve destekleme planını analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Göç alan bir bölgedeki ortaokulun müdürü, Türkçe okuduğunu anlama konusunda zorlanan öğrencilerin fen ve sosyal bilgiler derslerinde kavramları anlayamadığını belirler. Müdürün koordinesinde zümreler, ders materyallerine görsel sözlükler, kavram şemaları, sesli özetler ve yapılandırılmış akran eşleştirmesi ekler. Bu kurumsal müdahale TYMM bağlamında aşağıdakilerden hangisiyle en doğru biçimde açıklanır?",
+      "siklar": {
+        "A": "İçeriğin tamamen sadeleştirilip temel kavramların çıkarılmasıyla",
+        "B": "Yabancı uyruklu öğrencilerin ayrı bir okul binasına nakledilmesiyle",
+        "C": "Zenginleştirme kapsamında ileri düzey akademik makale okutulmasıyla",
+        "D": "Çoklu temsil ve akran desteğiyle kapsayıcı destekleme sağlanmasıyla",
+        "E": "Sadece dönem sonu telafi sınavlarının kolaylaştırılmasıyla"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Görsel sözlük, kavram şeması, sesli özet gibi çoklu temsil araçları ile akran eşleştirmesi, dil bariyeri yaşayan öğrencilerin temel kavramlara erişimini kolaylaştıran kapsayıcı bir destekleme uygulamasıdır (D doğru). A şıkkı temel kavramlardan vazgeçmeyi, B şıkkı ayrıştırmayı, C şıkkı öğrenci ihtiyacına uymayan zenginleştirmeyi, E şıkkı ise sürece değil yalnızca sınavı kolaylaştırmaya odaklanmayı ifade ettiğinden yanlıştır.",
+      "ilgili_kavramlar": ["Çoklu Temsil", "Kapsayıcı Destekleme", "Akran Eşleştirmesi"]
+    },
+    {
+      "id": "m5-t12-s15",
+      "kazanim": "Öğrenme ortamı boyutunda farklılaştırmanın bileşenlerini öncüllerle değerlendirme",
+      "zorluk": 3,
+      "tur": "oncul",
+      "soru_metni": "Farklılaştırmanın 'öğrenme ortamı' boyutuna ilişkin aşağıdaki ifadelerden hangileri doğrudur?\nI. Sınıfta hem bireysel sessiz çalışma hem de iş birlikli küçük grup etkileşimine uygun esnek alanlar oluşturulmasını içerir.\nII. Öğrencilerin birbirinin farklı öğrenme hızına saygı duyduğu, psikolojik olarak güvenli bir aidiyet iklimi kurmayı kapsar.\nIII. Yalnızca akıllı tahta ve projeksiyon cihazı gibi teknolojik donanımların yenilenmesiyle sınırlıdır.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "TYMM'de öğrenme ortamı boyutunda farklılaştırma, yalnızca fiziksel donanımı değil; esnek çalışma alanlarının düzenlenmesini (I) ve farklılıklara saygılı, psikolojik olarak güvenli sosyal-duygusal sınıf iklimini (II) birlikte kapsar. III. öncül ortamı sadece donanıma indirgediği için yanlıştır. A doğrudur; B ve C tek yönlü eksik kaldığı, D ve E ise hatalı III. öncülü içerdiği için yanlıştır.",
+      "ilgili_kavramlar": ["Öğrenme Ortamı", "Psikolojik Güvenlik", "Esnek Çalışma Alanları"]
+    }
+  ]
+}

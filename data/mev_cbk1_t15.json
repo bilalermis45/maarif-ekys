@@ -1,0 +1,325 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-cbk1",
+  "modul_adi": "1 Sayılı Cumhurbaşkanlığı Kararnamesi (MEB)",
+  "test_no": 15,
+  "test_adi": "7528 Sayılı ÖMK — Millî Eğitim Akademisi ve Hazırlık Eğitimi (Test 15)",
+  "sorular": [
+    {
+      "id": "mev-7528-t1-s01",
+      "kazanim": "7528 sayılı Öğretmenlik Mesleği Kanunu'nun yürürlükten kaldırdığı kanunu ve temel kapsamını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "18 Ekim 2024 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7528 sayılı Öğretmenlik Mesleği Kanunu ile aşağıdaki kanunlardan hangisi yürürlükten kaldırılmıştır?",
+      "siklar": {
+        "A": "1739 sayılı Millî Eğitim Temel Kanunu",
+        "B": "7354 sayılı Öğretmenlik Meslek Kanunu",
+        "C": "222 sayılı İlköğretim ve Eğitim Kanunu",
+        "D": "5580 sayılı Özel Öğretim Kurumları Kanunu",
+        "E": "3308 sayılı Mesleki Eğitim Kanunu"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "7528 sayılı Öğretmenlik Mesleği Kanunu'nun 36. maddesi ile 3/2/2022 tarihli ve 7354 sayılı Öğretmenlik Meslek Kanunu yürürlükten kaldırılmıştır. A şıkkındaki 1739 sayılı Kanun eğitim sisteminin genel çerçevesini, C şıkkındaki 222 sayılı Kanun zorunlu ilköğretimi, D şıkkındaki 5580 sayılı Kanun özel öğretim kurumlarını, E şıkkındaki 3308 sayılı Kanun ise çıraklık ve mesleki eğitimi düzenlemeye devam etmektedir.",
+      "ilgili_kavramlar": [
+        "7528 Sayılı ÖMK",
+        "7354 Sayılı Kanunun İlgası",
+        "Öğretmenlik Mesleği"
+      ]
+    },
+    {
+      "id": "mev-7528-t1-s02",
+      "kazanim": "7528 sayılı Kanun'a göre hazırlık eğitiminin süresini ve yükseköğretim programına göre uygulanmasını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre Millî Eğitim Akademisi tarafından verilen öğretmenlik mesleğine hazırlık eğitiminin süresi aşağıdakilerden hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "En az 1 dönem, mezuniyet alanına göre en fazla 2 dönemdir",
+        "B": "Standart olarak 2 dönem olup hiçbir koşulda kısaltılamaz",
+        "C": "Mezuniyet alanına göre 2 dönem veya 3 dönem olarak uygulanır",
+        "D": "4 dönem olup mezun olunan programa göre 3 dönem uygulanabilir",
+        "E": "Teorik aşama 3 dönem, uygulamalı aşama 3 dönem olmak üzere 6 dönemdir"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "7528 sayılı Kanun'un 9. maddesi uyarınca hazırlık eğitiminin süresi 4 dönemdir; ancak öğretmen adayının mezun olduğu yükseköğretim programına göre bu süre 3 dönem olarak uygulanabilir. A, B ve C şıklarındaki 1 veya 2 dönemlik süreler kanunda yer almadığı için, E şıkkındaki 6 dönemlik süre ise kanuni üst sınırı aştığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Hazırlık Eğitimi Süresi",
+        "Millî Eğitim Akademisi",
+        "7528 Sayılı Kanun Md. 9"
+      ]
+    },
+    {
+      "id": "mev-7528-t1-s03",
+      "kazanim": "7528 sayılı Kanun'a göre Millî Eğitim Akademisinin bağlı olduğu kurumu ve temel işlevini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre öğretmen adaylarına hazırlık eğitimi, yöneticilere yetiştirme eğitimi ve öğretmenlere mesleki gelişim eğitimi vermek üzere kurulan Millî Eğitim Akademisi nereye bağlıdır?",
+      "siklar": {
+        "A": "Millî Eğitim Bakanlığına",
+        "B": "Yükseköğretim Kuruluna",
+        "C": "Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığına",
+        "D": "Talim ve Terbiye Kurulu Başkanlığına",
+        "E": "Devlet Personel ve Ölçme Seçme Merkezine"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "7528 sayılı Kanun'un 25. maddesine göre öğretmenlik mesleğine hazırlık eğitimi, yönetici yetiştirme ve personelin mesleki gelişimini yürütmek üzere doğrudan Millî Eğitim Bakanlığına bağlı olarak Millî Eğitim Akademisi kurulmuştur. B şıkkındaki YÖK yükseköğretim kurumlarını düzenler; C şıkkındaki Başkanlık bütçe ve strateji kurumudur; D şıkkındaki Talim ve Terbiye Kurulu Bakanlığın bilimsel danışma organıdır; E şıkkında ise kanunda tanımlı böyle bir bağlılık bulunmamaktadır.",
+      "ilgili_kavramlar": [
+        "Millî Eğitim Akademisi",
+        "MEB Bağlı Kuruluş",
+        "7528 Sayılı Kanun Md. 25"
+      ]
+    },
+    {
+      "id": "mev-7528-t1-s04",
+      "kazanim": "7528 sayılı Kanun'a göre hazırlık eğitiminde teorik ve uygulamalı ders başarı taban puanlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre Millî Eğitim Akademisindeki hazırlık eğitiminde başarılı sayılabilmek için teorik dersler ile uygulamalı derslerden alınması gereken en az başarı puanları sırasıyla kaçtır?",
+      "siklar": {
+        "A": "Teorik derslerde 50 puan, uygulamalı derslerde 60 puan",
+        "B": "Teorik derslerde 60 puan, uygulamalı derslerde 60 puan",
+        "C": "Teorik derslerde 60 puan, uygulamalı derslerde 70 puan",
+        "D": "Teorik derslerde 70 puan, uygulamalı derslerde 75 puan",
+        "E": "Teorik derslerde 70 puan, uygulamalı derslerde 80 puan"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "7528 sayılı Kanun'un 10. maddesine göre hazırlık eğitiminde her teorik dersten en az iki yazılı sınav yapılır ve başarılı sayılmak için 100 üzerinden en az 60 puan alınması gerekir. Uygulamalı derslerde ise değerlendirme puanının 100 üzerinden en az 70 olması şarttır. A, B, D ve E şıklarındaki puan eşikleri kanundaki 60 (teorik) ve 70 (uygulamalı) taban puanlarıyla örtüşmediği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Hazırlık Eğitimi Başarı Puanı",
+        "Teorik ve Uygulamalı Dersler",
+        "7528 Sayılı Kanun Md. 10"
+      ]
+    },
+    {
+      "id": "mev-7528-t1-s05",
+      "kazanim": "7528 sayılı Kanun'da öğretmenlik mesleğine hazırlık eğitimine kabul şartlarını öncüller üzerinden değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre hazırlık eğitimine alınacak öğretmen adaylarıyla ilgili:\nI. Öğretmenliğe kaynaklık eden yükseköğretim programlarından mezun olma şartı aranır.\nII. Adaylar, ÖSYM tarafından yapılan sınavdan alınan puan üstünlüğüne göre belirlenir.\nIII. Hazırlık eğitimine alınan her aday doğrudan kadrolu memur statüsü kazanır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "7528 sayılı Kanun'un 8 ve 9. maddelerine göre hazırlık eğitimine alınacakların öğretmenliğe kaynaklık eden yükseköğretim programlarından mezun olmaları (I) ve ÖSYM tarafından yapılan sınavda aldıkları puan üstünlüğüne göre seçilmeleri (II) zorunludur. III. öncül yanlıştır; çünkü hazırlık eğitimindeki öğretmen adayları bu süreçte kadrolu memur statüsü kazanmaz, eğitimi başarıyla tamamladıktan sonra sözleşmeli öğretmen olarak atanırlar. Bu nedenle A, B, C ve D şıkları elenir.",
+      "ilgili_kavramlar": [
+        "Hazırlık Eğitimine Kabul",
+        "ÖSYM Sınav Puanı",
+        "Öğretmen Adayı Statüsü"
+      ]
+    },
+    {
+      "id": "mev-7528-t1-s06",
+      "kazanim": "7528 sayılı Kanun'da hazırlık eğitimi sürecindeki mali ve sosyal hakları öncüllerle çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre hazırlık eğitimine alınan öğretmen adaylarının mali ve sosyal haklarıyla ilgili:\nI. Her ay kanunda belirlenen gösterge rakamının memur aylık katsayısıyla çarpımı tutarında ödeme yapılır.\nII. Hazırlık eğitimi süresince genel sağlık sigortası primleri Bakanlıkça karşılanır.\nIII. Adayların askerlik hizmetleri hazırlık eğitimi süresince ertelenir.\n\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "7528 sayılı Kanun'un 11 ve 12. maddelerine göre hazırlık eğitimindeki öğretmen adaylarına her ay 23.310 gösterge rakamının memur aylık katsayısıyla çarpımı sonucu bulunacak tutarda (damga vergisi hariç vergi kesintisi yapılmaksızın) ödeme yapılır (I), genel sağlık sigortası primleri Bakanlıkça ödenir (II) ve askerlik hizmetleri hazırlık eğitimi boyunca ertelenir (III). Üç öncül de kanun metniyle birebir örtüştüğünden A, C, D ve E şıkları eksiktir.",
+      "ilgili_kavramlar": [
+        "Öğretmen Adayı Ödemesi",
+        "Genel Sağlık Sigortası",
+        "Askerlik Erteleme"
+      ]
+    },
+    {
+      "id": "mev-7528-t1-s07",
+      "kazanim": "7528 sayılı Kanun'da Millî Eğitim Akademisinin görev alanlarını öncüller üzerinden ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre aşağıdakilerden hangileri Millî Eğitim Akademisinin görevleri arasında yer alır?\nI. Öğretmenlik mesleğine hazırlık eğitimini yürütmek\nII. Eğitim kurumu yöneticisi yetiştirme programlarını düzenlemek\nIII. Öğretmenlerin ve diğer personelin mesleki gelişim eğitimlerini gerçekleştirmek",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "7528 sayılı Kanun'un 26. maddesi uyarınca Millî Eğitim Akademisi; öğretmen adaylarına hazırlık eğitimi vermek (I), eğitim kurumu yöneticisi olarak görevlendirilecekler için yönetici yetiştirme programları düzenlemek (II) ve öğretmen, yönetici ile diğer personelin mesleki gelişim ve hizmet içi eğitimlerini planlayıp yürütmekle (III) görevlidir. Üç görev de Akademinin asli yetki alanında bulunduğundan A, B, C ve E şıkları eksik kalmaktadır.",
+      "ilgili_kavramlar": [
+        "Akademinin Görevleri",
+        "Yönetici Yetiştirme",
+        "Mesleki Gelişim"
+      ]
+    },
+    {
+      "id": "mev-7528-t1-s08",
+      "kazanim": "7528 sayılı Kanun'da atamaya esas başarı puanının hesaplanma ağırlıklarını bilme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre hazırlık eğitiminde atamaya esas başarı puanının belirlenmesiyle ilgili:\nI. Teorik derslerin başarı puanı ortalamasının %40'ı hesaba katılır.\nII. Uygulamalı derslerin başarı puanı ortalamasının %60'ı hesaba katılır.\nIII. Hazırlık eğitimine girişte kullanılan ÖSYM sınav puanının %50'si sonuca eklenir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "7528 sayılı Kanun'un 10. maddesine göre hazırlık eğitimi sonunda atamaya esas başarı puanı; teorik derslerin başarı puanlarının aritmetik ortalamasının %40'ı (I) ile uygulamalı derslerin başarı puanlarının aritmetik ortalamasının %60'ının (II) toplanmasıyla hesaplanır. III. öncül yanlıştır; çünkü ÖSYM sınav puanı hazırlık eğitimine kabulde kullanılır, atamaya esas başarı puanına %50 oranında eklenmez. Bu nedenle B, C, D ve E şıkları yanlıştır.",
+      "ilgili_kavramlar": [
+        "Atamaya Esas Başarı Puanı",
+        "Teorik %40 Uygulama %60",
+        "7528 Sayılı Kanun Md. 10"
+      ]
+    },
+    {
+      "id": "mev-7528-t1-s09",
+      "kazanim": "7528 sayılı Kanun'da hazırlık eğitimi uygulamalı ders değerlendirmesini yapan bileşenleri bilme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre hazırlık eğitimindeki uygulamalı derslerin değerlendirilmesi sürecinde aşağıdakilerden hangileri yer alır?\nI. Uygulama öğretmeni\nII. Uygulama yapılan eğitim kurumunun müdürü\nIII. Millî Eğitim Akademisi eğitim personeli",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "7528 sayılı Kanun'un 10. maddesi gereğince hazırlık eğitiminde uygulamalı dersler Bakanlığa bağlı eğitim kurumlarında yürütülür ve değerlendirmeler; uygulama öğretmeni (I), uygulamanın yapıldığı eğitim kurumunun müdürü (II) ve Akademi eğitim personeli (III) tarafından yapılan ayrı değerlendirmelerin belirlenen ağırlıklarla birleştirilmesi sonucu oluşturulur. Üç bileşenin de süreçte rolü olduğundan A, B, D ve E şıkları eksiktir.",
+      "ilgili_kavramlar": [
+        "Uygulamalı Ders Değerlendirmesi",
+        "Uygulama Öğretmeni",
+        "Eğitim Kurumu Müdürü"
+      ]
+    },
+    {
+      "id": "mev-7528-t1-s10",
+      "kazanim": "7528 sayılı Kanun'da Millî Eğitim Akademisinde eğitim personeli olarak görevlendirilebilecekleri bilme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre Millî Eğitim Akademisinde eğitim personeli olarak aşağıdakilerden hangileri istihdam edilebilir veya görevlendirilebilir?\nI. Yükseköğretim kurumlarından görevlendirilen öğretim elemanları\nII. Bakanlık kadrolarında görev yapan uzman öğretmen ve başöğretmenler\nIII. Sözleşmeli olarak istihdam edilen alan uzmanı eğitim personeli",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "7528 sayılı Kanun'un 29 ve 30. maddelerine göre Millî Eğitim Akademisinde eğitim faaliyetlerini yürütmek üzere yükseköğretim kurumlarından öğretim elemanları görevlendirilebilir (I), Bakanlık kadrolarındaki uzman öğretmen ve başöğretmenler eğitim personeli olarak görevlendirilebilir (II) ve belirli şartları taşıyan kişiler sözleşmeli eğitim personeli olarak istihdam edilebilir (III). Üç kaynak da kanunda öngörüldüğünden A, B, C ve D şıkları eksiktir.",
+      "ilgili_kavramlar": [
+        "Akademi Eğitim Personeli",
+        "Öğretim Elemanı Görevlendirme",
+        "Sözleşmeli Eğitim Personeli"
+      ]
+    },
+    {
+      "id": "mev-7528-t1-s11",
+      "kazanim": "7528 sayılı Kanun'a göre hazırlık eğitiminde teorik dersten başarısız olan adaya uygulanacak işlemi senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Millî Eğitim Akademisinde hazırlık eğitimi alan öğretmen adayı Selin, bir teorik dersten yapılan iki yazılı sınavın ortalamasında 56 puan alarak 60 taban puanının altında kalmıştır. 7528 sayılı Öğretmenlik Mesleği Kanunu'na göre bu durumda Selin hakkında uygulanacak işlem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Hiçbir ek sınav hakkı tanınmaksızın Akademi ile ilişiği derhâl kesilir",
+        "B": "Başarısız olduğu ders için ek sınav hakkı verilir; bunda da kalırsa ilişiği kesilir",
+        "C": "Teorik dersten kaldığı hâlde uygulamalı ders puanı 70 üzerindeyse başarılı sayılır",
+        "D": "Aynı dersi bir sonraki öğretim yılında ücretini ödeyerek yeniden alma hakkı tanınır",
+        "E": "Puanı 55'in üzerinde olduğu için Akademik Kurul kararıyla şartlı geçirilir"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "7528 sayılı Kanun'un 10. maddesine göre teorik derslerden başarılı sayılabilmek için 100 üzerinden en az 60 puan almak gerekir; başarısız olunan her bir teorik ders için adaylara bir defa ek sınav hakkı tanınır ve ek sınavda da 60 puanın altında kalınması hâlinde Akademi ile ilişik kesilir. A şıkkı ek sınav hakkını yok saydığı için, C şıkkı teorik başarısızlığı uygulamalı puanla telafi ettiği için, D şıkkı ücretli tekrar öngördüğü için, E şıkkı ise kanunda olmayan şartlı geçme uydurduğu için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Ek Sınav Hakkı",
+        "Akademi İlişik Kesme",
+        "Teorik Ders Başarısı"
+      ]
+    },
+    {
+      "id": "mev-7528-t1-s12",
+      "kazanim": "7528 sayılı Kanun'a göre hazırlık eğitiminde devamsızlık ve disiplin nedeniyle ilişik kesme durumunu senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir eğitim ve uygulama merkezinde hazırlık eğitimine devam eden öğretmen adayı Hakan, mazeretsiz devamsızlık sınırını aşmış ve ayrıca yapılan bir teorik sınavda kopya çektiği tutanakla tespit edilmiştir. 7528 sayılı Öğretmenlik Mesleği Kanunu'na göre Hakan hakkında verilecek nihai karar aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yalnızca kınama cezası verilerek hazırlık eğitimine devam etmesine izin verilir",
+        "B": "Bir dönem uzaklaştırma cezası uygulanır ve eğitimi bir yıl uzatılır",
+        "C": "Aylık ödemesinden bir aylık tutar kesilir ve sınavı yeniden yapılır",
+        "D": "Hazırlık eğitimi disiplin hükümleri gereği Akademi ile ilişiği kesilir",
+        "E": "İlk olarak sözleşmeli atanır, disiplin soruşturması görev yerinde tamamlanır"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "7528 sayılı Kanun'un 13. maddesine göre hazırlık eğitiminde mazeretsiz devamsızlık sınırını aşanlar veya sınavlarda kopya çekme gibi Akademiden çıkarılmayı gerektiren disiplin fiillerini işleyen öğretmen adaylarının Millî Eğitim Akademisi ile ilişiği kesilir. A, B ve C şıkları kanunun öngördüğü ilişik kesme yaptırımını hafiflettiği için, E şıkkı ise hazırlık eğitimini tamamlamadan atama yapılamayacağı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Hazırlık Eğitimi Disiplin",
+        "Devamsızlık ve İlişik Kesme",
+        "7528 Sayılı Kanun Md. 13"
+      ]
+    },
+    {
+      "id": "mev-7528-t1-s13",
+      "kazanim": "7528 sayılı Kanun'a göre sağlık mazereti nedeniyle hazırlık eğitimine devam edemeyen adayın haklarını senaryoda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Hazırlık eğitiminin ikinci döneminde ciddi bir ameliyat geçiren öğretmen adayı Ayşe, sağlık kurulu raporuyla bu dönem eğitimine devam edemeyeceğini belgelemiştir. 7528 sayılı Öğretmenlik Mesleği Kanunu'na göre Ayşe'nin durumu hakkında aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Sağlık mazeretini belgeleyerek hazırlık eğitimini dondurabilir",
+        "B": "Sağlık mazereti ne olursa olsun devamsızlık yüzünden ilişiği kesilir",
+        "C": "Eğitimi dondurulan sürede aylık ödemesini tam almaya devam eder",
+        "D": "Sınavlara girmeden yalnızca rapor süresi sonunda doğrudan atanır",
+        "E": "Bir daha Millî Eğitim Akademisine başvuru yapma hakkını kaybeder"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "7528 sayılı Kanun'un 13. maddesi uyarınca belgeye dayalı sağlık mazereti bulunan öğretmen adaylarının talepleri üzerine hazırlık eğitimleri belirli süreyle dondurulabilir ve mazeretin bitiminde eğitimlerine kaldıkları yerden devam ederler. B ve E şıkları mazeret hakkını reddettiği için, C şıkkı dondurma döneminde ödeme yapılmadığı için, D şıkkı ise eğitimi başarıyla tamamlamadan atama yapılamayacağı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Kayıt Dondurma",
+        "Sağlık Mazereti",
+        "Hazırlık Eğitimi Hakları"
+      ]
+    },
+    {
+      "id": "mev-7528-t1-s14",
+      "kazanim": "7528 sayılı Kanun'a göre uygulama okulundaki müdürün hazırlık eğitimi sürecindeki görevini senaryoda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda görev yapan Okul Müdürü Kemal Bey'in okuluna, Millî Eğitim Akademisinde hazırlık eğitimi alan 4 öğretmen adayı uygulamalı dersler için gönderilmiştir. 7528 sayılı Öğretmenlik Mesleği Kanunu kapsamında Kemal Bey'in bu süreçteki görev ve yetkisi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Adayların teorik ders yazılı sınavlarını hazırlamak ve uygulamak",
+        "B": "Adayların Akademi ile ilişiğini doğrudan kesme kararı almak",
+        "C": "Adayların uygulamalı ders performanslarını değerlendirmek",
+        "D": "Adayların aylık ödemelerini okul aile birliği bütçesinden yapmak",
+        "E": "Adayların sözleşmeli öğretmenlik atama kararnamelerini onaylamak"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "7528 sayılı Kanun'un 10. maddesi gereğince hazırlık eğitiminin uygulamalı ders aşamasında uygulama yapılan eğitim kurumunun müdürü, uygulama öğretmeni ve Akademi eğitim personeliyle birlikte adayın uygulamalı ders değerlendirmesinde görev alır. A şıkkındaki teorik sınavlar Akademi tarafından yapılır; B şıkkındaki ilişik kesme Akademi yetkisindedir; D şıkkındaki ödemeler Bakanlık bütçesinden yapılır; E şıkkındaki atama ise Bakanlıkça gerçekleştirilir.",
+      "ilgili_kavramlar": [
+        "Uygulama Okulu Müdürü",
+        "Uygulamalı Eğitim Değerlendirmesi",
+        "Okul Yöneticisi Sorumluluğu"
+      ]
+    },
+    {
+      "id": "mev-7528-t1-s15",
+      "kazanim": "7528 sayılı Kanun'a göre Millî Eğitim Akademisi Akademik Kurulunun görev ve niteliğini senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Millî Eğitim Akademisi bünyesinde öğretmenlik mesleğine hazırlık eğitiminin müfredat ilkeleri, yönetici yetiştirme programlarının akademik çerçevesi ve bilimsel kalite standartları yeniden ele alınmaktadır. 7528 sayılı Kanun'a göre bu akademik politikaları görüşüp karara bağlayan organ aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İl Millî Eğitim Müdürleri Danışma Kurulu",
+        "B": "Okul Aile Birliği Üst Koordinasyon Komisyonu",
+        "C": "Bakanlık Yüksek Disiplin ve Denetim Kurulu",
+        "D": "Ölçme, Seçme ve Yerleştirme Yönetim Kurulu",
+        "E": "Millî Eğitim Akademisi Akademik Kurulu"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "7528 sayılı Kanun'un 27 ve 28. maddelerine göre Millî Eğitim Akademisinin eğitim programlarının ilke ve standartlarını belirlemek, akademik faaliyetlere yön vermek ve bilimsel kaliteyi gözetmek Akademi bünyesinde oluşturulan Akademik Kurulun görevidir. A ve B şıklarında kanunda tanımlı böyle bir kurul bulunmaz; C şıkkındaki Yüksek Disiplin Kurulu disiplin cezalarına bakar; D şıkkındaki ÖSYM ise sınav yürütme kurumudur.",
+      "ilgili_kavramlar": [
+        "Akademik Kurul",
+        "Millî Eğitim Akademisi Teşkilatı",
+        "7528 Sayılı Kanun Md. 28"
+      ]
+    }
+  ]
+}
