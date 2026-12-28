@@ -134,22 +134,28 @@ export const AdminPanelModal: React.FC<AdminPanelModalProps> = ({
   }, [open, isAdmin, loadOverview]);
 
   const handleResolveReport = async (id: string, nextStatus: string) => {
+    setError(null);
     const { error: uErr } = await supabase
       .from('question_reports')
       .update({ status: nextStatus })
       .eq('id', id);
-    if (!uErr) {
-      setReports((prev) =>
-        prev.map((r) => (r.id === id ? { ...r, status: nextStatus } : r))
-      );
+    if (uErr) {
+      setError(`Bildirim güncellenemedi: ${uErr.message}`);
+      return;
     }
+    setReports((prev) =>
+      prev.map((r) => (r.id === id ? { ...r, status: nextStatus } : r))
+    );
   };
 
   const handleDeleteReport = async (id: string) => {
+    setError(null);
     const { error: dErr } = await supabase.from('question_reports').delete().eq('id', id);
-    if (!dErr) {
-      setReports((prev) => prev.filter((r) => r.id !== id));
+    if (dErr) {
+      setError(`Bildirim silinemedi: ${dErr.message}`);
+      return;
     }
+    setReports((prev) => prev.filter((r) => r.id !== id));
   };
 
   if (!open || !isAdmin) return null;

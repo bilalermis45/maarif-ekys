@@ -57,6 +57,7 @@ export default function App() {
   const [showAuthModal, setShowAuthModal] = useState<boolean>(false);
   const [showAdminModal, setShowAdminModal] = useState<boolean>(false);
   const [showPomodoro, setShowPomodoro] = useState<boolean>(false);
+  const [showMoreMenu, setShowMoreMenu] = useState<boolean>(false);
 
   const {
     state,
@@ -82,6 +83,13 @@ export default function App() {
   const [selectedModulForTests, setSelectedModulForTests] = useState<string>('all');
   const [aiPrefill, setAiPrefill] = useState<AiFactoryPrefill | null>(null);
   const [externalQuiz, setExternalQuiz] = useState<ActiveQuizConfig | null>(null);
+
+  // Clear any in-flight quiz / filter context when the signed-in account changes
+  useEffect(() => {
+    setExternalQuiz(null);
+    setSelectedSubjectForTests('all');
+    setSelectedModulForTests('all');
+  }, [auth.user?.id]);
 
   // Live AI & PDF Memory modal state
   const [aiHealth, setAiHealth] = useState<AiHealthStatus | null>(null);
@@ -352,6 +360,19 @@ export default function App() {
 
           <div className="flex items-center gap-1.5 shrink-0">
             <button
+              onClick={() => setShowMoreMenu((v) => !v)}
+              className={`lg:hidden inline-flex items-center justify-center rounded-lg border p-2 text-xs font-semibold transition cursor-pointer ${
+                showMoreMenu || activeTab === 'flashcards' || activeTab === 'ai-analysis'
+                  ? 'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F]'
+                  : 'border-slate-200 bg-white text-slate-600'
+              }`}
+              title="Kartlar ve AI Analiz"
+              aria-label="Kartlar ve AI Analiz"
+            >
+              <Layers className="h-3.5 w-3.5" />
+            </button>
+
+            <button
               onClick={() => setShowPomodoro((v) => !v)}
               className={`inline-flex items-center justify-center rounded-lg border p-2 text-xs font-semibold transition cursor-pointer ${
                 showPomodoro
@@ -504,38 +525,79 @@ export default function App() {
         </div>
       </footer>
 
-      {/* Native-Style Fixed Bottom Tab Bar for Mobile & Tablet */}
+      {/* Native-Style Fixed Bottom Tab Bar for Mobile & Tablet (5 Clean Primary Tabs) */}
       <nav
         aria-label="Mobil Gezinme"
         className="lg:hidden fixed bottom-0 inset-x-0 z-40 border-t border-slate-200 bg-white/96 backdrop-blur-md pb-safe shadow-[0_-4px_18px_rgba(15,23,42,0.06)]"
       >
-        <div className="grid grid-cols-7 gap-0.5 px-1 pt-1.5">
-          {navItems.map((item) => {
-            const isActive = activeTab === item.id;
-            return (
-              <button
-                key={item.id}
-                onClick={() => {
-                  setActiveTab(item.id);
-                  window.scrollTo({ top: 0, behavior: 'smooth' });
-                }}
-                className={`relative flex flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 min-h-[48px] text-[10px] font-semibold transition cursor-pointer ${
-                  isActive
-                    ? 'bg-[#EEF2F7] text-[#1E3A5F] font-bold'
-                    : 'text-slate-500 active:bg-slate-100'
-                }`}
-              >
-                {item.icon}
-                <span className="truncate max-w-full px-0.5">{item.mobileLabel}</span>
-                {item.badge !== undefined && (
-                  <span className="absolute top-0.5 right-1.5 min-w-[16px] rounded-full bg-[#C9A227] px-1 text-center text-[9px] font-bold text-slate-950 leading-4">
-                    {item.badge > 99 ? '99+' : item.badge}
-                  </span>
-                )}
-              </button>
-            );
-          })}
+        <div className="grid grid-cols-5 gap-1 px-1.5 pt-1.5">
+          {navItems
+            .filter((item) =>
+              ['dashboard', 'lessons', 'tests', 'maps', 'errors'].includes(item.id)
+            )
+            .map((item) => {
+              const isActive = activeTab === item.id;
+              return (
+                <button
+                  key={item.id}
+                  onClick={() => {
+                    setShowMoreMenu(false);
+                    setActiveTab(item.id);
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                  }}
+                  className={`relative flex flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 min-h-[50px] text-[11px] font-semibold transition cursor-pointer ${
+                    isActive
+                      ? 'bg-[#EEF2F7] text-[#1E3A5F] font-bold'
+                      : 'text-slate-500 active:bg-slate-100'
+                  }`}
+                >
+                  <div className="relative flex items-center justify-center">
+                    {item.icon}
+                    {item.badge !== undefined && (
+                      <span className="absolute -top-1.5 -right-3 min-w-[16px] rounded-full bg-[#C9A227] px-1 text-center text-[10px] font-bold text-slate-950 leading-4">
+                        {item.badge > 99 ? '99+' : item.badge}
+                      </span>
+                    )}
+                  </div>
+                  <span className="truncate max-w-full px-0.5">{item.mobileLabel}</span>
+                </button>
+              );
+            })}
         </div>
+        {showMoreMenu && (
+          <div className="border-t border-slate-100 bg-white px-3 py-2.5 flex items-center gap-2">
+            <button
+              onClick={() => {
+                setActiveTab('flashcards');
+                setShowMoreMenu(false);
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              }}
+              className={`flex-1 inline-flex items-center justify-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-semibold cursor-pointer ${
+                activeTab === 'flashcards'
+                  ? 'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F]'
+                  : 'border-slate-200 bg-white text-slate-700'
+              }`}
+            >
+              <Layers className="h-4 w-4" />
+              Kartlar
+            </button>
+            <button
+              onClick={() => {
+                setActiveTab('ai-analysis');
+                setShowMoreMenu(false);
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              }}
+              className={`flex-1 inline-flex items-center justify-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-semibold cursor-pointer ${
+                activeTab === 'ai-analysis'
+                  ? 'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F]'
+                  : 'border-slate-200 bg-white text-slate-700'
+              }`}
+            >
+              <Brain className="h-4 w-4" />
+              AI Analiz
+            </button>
+          </div>
+        )}
       </nav>
 
       <PomodoroModal open={showPomodoro} onClose={() => setShowPomodoro(false)} />

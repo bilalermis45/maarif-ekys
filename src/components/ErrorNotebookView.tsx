@@ -31,6 +31,8 @@ export const ErrorNotebookView: React.FC<ErrorNotebookViewProps> = ({
   onRemoveFromPool,
 }) => {
   const [selectedSubject, setSelectedSubject] = useState<SubjectId | 'all'>('all');
+  const [reasonFilter, setReasonFilter] = useState<'all' | 'wrong' | 'unsure'>('all');
+  const [batchSize, setBatchSize] = useState<10 | 20 | 'all'>('all');
   const [quizMode, setQuizMode] = useState<QuizMode>('study');
   const [expandedId, setExpandedId] = useState<string | null>(null);
 
@@ -51,20 +53,26 @@ export const ErrorNotebookView: React.FC<ErrorNotebookViewProps> = ({
   }, [state.errorPool, questionById]);
 
   const filteredItems = useMemo(() => {
-    if (selectedSubject === 'all') return poolItems;
-    return poolItems.filter((item) => item.question.ders_id === selectedSubject);
-  }, [poolItems, selectedSubject]);
+    return poolItems.filter((item) => {
+      if (selectedSubject !== 'all' && item.question.ders_id !== selectedSubject) return false;
+      if (reasonFilter === 'wrong' && !item.entry.reasons.includes('wrong')) return false;
+      if (reasonFilter === 'unsure' && !item.entry.reasons.includes('unsure')) return false;
+      return true;
+    });
+  }, [poolItems, selectedSubject, reasonFilter]);
 
   const handleLaunch = () => {
     if (filteredItems.length === 0) return;
-    const label =
+    const baseLabel =
       selectedSubject === 'all'
         ? 'Tüm EKYS Dersleri'
         : SUBJECT_MAP[selectedSubject]?.name ?? selectedSubject;
+    const picked =
+      batchSize === 'all' ? filteredItems : filteredItems.slice(0, batchSize);
     onStartReinforcementQuiz(
-      filteredItems.map((i) => i.question),
+      picked.map((i) => i.question),
       quizMode,
-      label
+      batchSize === 'all' ? baseLabel : `${baseLabel} (Son ${picked.length})`
     );
   };
 
@@ -112,22 +120,60 @@ export const ErrorNotebookView: React.FC<ErrorNotebookViewProps> = ({
               </button>
             </div>
 
+            <div className="inline-flex rounded-lg border border-slate-200 bg-slate-50 p-1 text-xs font-semibold">
+              {([10, 20, 'all'] as const).map((n) => (
+                <button
+                  key={String(n)}
+                  onClick={() => setBatchSize(n)}
+                  className={`rounded-md px-2.5 py-1.5 transition cursor-pointer ${
+                    batchSize === n
+                      ? 'bg-[#1E3A5F] text-white'
+                      : 'text-slate-600 hover:text-slate-900'
+                  }`}
+                >
+                  {n === 'all' ? 'Tümü' : `${n}`}
+                </button>
+              ))}
+            </div>
+
             <button
               onClick={handleLaunch}
               disabled={filteredItems.length === 0}
-              className="inline-flex items-center gap-2 rounded-lg bg-[#C9A227] px-5 py-2.5 text-sm font-bold text-slate-950 transition hover:bg-[#D8B238] disabled:opacity-45 disabled:cursor-not-allowed cursor-pointer"
+              className="inline-flex items-center gap-2 rounded-lg bg-[#C9A227] px-4 py-2.5 text-sm font-bold text-slate-950 transition hover:bg-[#D8B238] disabled:opacity-45 disabled:cursor-not-allowed cursor-pointer"
             >
               <Play className="h-4 w-4 fill-current" />
-              Pekiştirme Testi Oluştur ({filteredItems.length})
+              Pekiştirme Başlat (
+              {batchSize === 'all'
+                ? filteredItems.length
+                : Math.min(batchSize, filteredItems.length)}
+              )
             </button>
           </div>
         </div>
 
-        {/* 5-Subject Filter Pills */}
-        <div className="mt-5 flex flex-wrap gap-2 pt-4 border-t border-slate-100">
+        {/* Reason & 5-Subject Filter Strip (horizontal scroll on mobile) */}
+        <div className="mt-5 flex flex-nowrap overflow-x-auto no-scrollbar gap-2 pt-4 border-t border-slate-100">
+          {([
+            ['all', 'Tümü'],
+            ['wrong', 'Yanlışlar'],
+            ['unsure', 'Emin Değilim'],
+          ] as const).map(([val, lbl]) => (
+            <button
+              key={val}
+              onClick={() => setReasonFilter(val)}
+              className={`shrink-0 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs font-semibold transition cursor-pointer ${
+                reasonFilter === val
+                  ? 'border-[#C9A227] bg-[#FBF6E6] text-[#7D610C]'
+                  : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+              }`}
+            >
+              {lbl}
+            </button>
+          ))}
+          <span className="h-6 w-px bg-slate-200 self-center shrink-0" />
           <button
             onClick={() => setSelectedSubject('all')}
-            className={`rounded-full px-3.5 py-1.5 text-xs font-semibold transition cursor-pointer ${
+            className={`shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-xs font-semibold transition cursor-pointer ${
               selectedSubject === 'all'
                 ? 'bg-[#1E3A5F] text-white'
                 : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
@@ -141,7 +187,7 @@ export const ErrorNotebookView: React.FC<ErrorNotebookViewProps> = ({
               <button
                 key={s.id}
                 onClick={() => setSelectedSubject(s.id)}
-                className={`rounded-full px-3.5 py-1.5 text-xs font-semibold transition cursor-pointer ${
+                className={`shrink-0 whitespace-nowrap rounded-full px-3.5 py-1.5 text-xs font-semibold transition cursor-pointer ${
                   selectedSubject === s.id
                     ? 'bg-[#1E3A5F] text-white'
                     : 'bg-slate-100 text-slate-700 hover:bg-slate-200'

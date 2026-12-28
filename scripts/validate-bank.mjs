@@ -3,6 +3,7 @@ import path from 'node:path';
 
 const ROOT = process.cwd();
 const DATA_DIR = path.join(ROOT, 'data');
+const AI_TESTS_DIR = path.join(DATA_DIR, 'ai_tests');
 const LESSONS_DIR = path.join(DATA_DIR, 'konular');
 const DEEP_REPORT = process.argv.includes('--report');
 
@@ -250,6 +251,26 @@ if (DEEP_REPORT) {
     console.log('  Yakın Kopya Örnek  :', JSON.stringify(warnings.nearDuplicates.slice(0, 10), null, 2));
   }
   console.log('==========================================================\n');
+}
+
+// Also validate AI-generated tests inside data/ai_tests/ if present
+if (fs.existsSync(AI_TESTS_DIR)) {
+  for (const file of fs.readdirSync(AI_TESTS_DIR).sort()) {
+    if (!file.endsWith('.json')) continue;
+    try {
+      const data = JSON.parse(fs.readFileSync(path.join(AI_TESTS_DIR, file), 'utf8'));
+      const qs = Array.isArray(data.sorular) ? data.sorular : [];
+      for (const q of qs) {
+        if (!q?.id || !q?.soru_metni || !q?.siklar || !q?.dogru_cevap) {
+          console.log(`INVALID AI QUESTION: ai_tests/${file} -> ${q?.id || 'unknown'}`);
+          issues++;
+        }
+      }
+    } catch (err) {
+      console.log(`INVALID AI TEST JSON: ai_tests/${file} -> ${err.message}`);
+      issues++;
+    }
+  }
 }
 
 console.log(

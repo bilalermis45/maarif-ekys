@@ -51,7 +51,7 @@ export const QuestionDrawToolbar: React.FC<DrawToolbarProps> = ({
   const palette = tool === 'highlighter' ? HIGHLIGHT_COLORS : PEN_COLORS;
 
   return (
-    <div className="flex flex-wrap items-center gap-1.5 rounded-xl border border-slate-200 bg-slate-50/90 px-2.5 py-1.5">
+    <div className="flex flex-nowrap items-center gap-1.5 overflow-x-auto no-scrollbar rounded-xl border border-slate-200 bg-slate-50/90 px-2 py-1.5">
       <button
         type="button"
         onClick={() => onChangeTool('off')}
@@ -157,8 +157,8 @@ export const QuestionDrawToolbar: React.FC<DrawToolbarProps> = ({
       )}
 
       {tool !== 'off' && (
-        <span className="ml-auto text-[10px] font-semibold text-amber-800 bg-amber-50 border border-amber-200 rounded-md px-2 py-0.5">
-          1 Parmak: Çiz • 2 Parmak: Kaydır
+        <span className="ml-auto shrink-0 whitespace-nowrap text-[11px] font-medium text-amber-800 bg-amber-50 border border-amber-200 rounded-md px-2 py-0.5">
+          2 parmak: kaydır
         </span>
       )}
     </div>
@@ -201,56 +201,55 @@ export const QuestionDrawCanvas: React.FC<QuestionDrawCanvasProps> = ({
   const lastMidXRef = useRef<number>(0);
   const toolRef = useRef<DrawTool>(tool);
   const colorRef = useRef<string>(color);
+  const strokesRef = useRef<DrawStroke[]>(strokes);
   const onAddStrokeRef = useRef(onAddStroke);
 
   toolRef.current = tool;
   colorRef.current = color;
+  strokesRef.current = strokes;
   onAddStrokeRef.current = onAddStroke;
 
-  const renderAll = useCallback(
-    (extra?: DrawStroke | null) => {
-      const canvas = canvasRef.current;
-      if (!canvas) return;
-      const ctx = canvas.getContext('2d');
-      if (!ctx) return;
+  const renderAll = useCallback((extra?: DrawStroke | null) => {
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
 
-      const w = canvas.width;
-      const h = canvas.height;
-      ctx.clearRect(0, 0, w, h);
+    const w = canvas.width;
+    const h = canvas.height;
+    ctx.clearRect(0, 0, w, h);
 
-      const list = extra ? [...strokes, extra] : strokes;
-      for (const s of list) {
-        if (s.points.length < 2) continue;
-        ctx.save();
-        ctx.lineCap = 'round';
-        ctx.lineJoin = 'round';
+    const list = extra ? [...strokesRef.current, extra] : strokesRef.current;
+    for (const s of list) {
+      if (s.points.length < 2) continue;
+      ctx.save();
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
 
-        if (s.tool === 'eraser') {
-          ctx.globalCompositeOperation = 'destination-out';
-          ctx.strokeStyle = 'rgba(0,0,0,1)';
-          ctx.lineWidth = s.width * (window.devicePixelRatio || 1);
-        } else if (s.tool === 'highlighter') {
-          ctx.globalCompositeOperation = 'multiply';
-          ctx.globalAlpha = 0.36;
-          ctx.strokeStyle = s.color;
-          ctx.lineWidth = s.width * (window.devicePixelRatio || 1);
-        } else {
-          ctx.globalCompositeOperation = 'source-over';
-          ctx.strokeStyle = s.color;
-          ctx.lineWidth = s.width * (window.devicePixelRatio || 1);
-        }
-
-        ctx.beginPath();
-        ctx.moveTo(s.points[0].x * w, s.points[0].y * h);
-        for (let i = 1; i < s.points.length; i++) {
-          ctx.lineTo(s.points[i].x * w, s.points[i].y * h);
-        }
-        ctx.stroke();
-        ctx.restore();
+      if (s.tool === 'eraser') {
+        ctx.globalCompositeOperation = 'destination-out';
+        ctx.strokeStyle = 'rgba(0,0,0,1)';
+        ctx.lineWidth = s.width * (window.devicePixelRatio || 1);
+      } else if (s.tool === 'highlighter') {
+        ctx.globalCompositeOperation = 'multiply';
+        ctx.globalAlpha = 0.36;
+        ctx.strokeStyle = s.color;
+        ctx.lineWidth = s.width * (window.devicePixelRatio || 1);
+      } else {
+        ctx.globalCompositeOperation = 'source-over';
+        ctx.strokeStyle = s.color;
+        ctx.lineWidth = s.width * (window.devicePixelRatio || 1);
       }
-    },
-    [strokes]
-  );
+
+      ctx.beginPath();
+      ctx.moveTo(s.points[0].x * w, s.points[0].y * h);
+      for (let i = 1; i < s.points.length; i++) {
+        ctx.lineTo(s.points[i].x * w, s.points[i].y * h);
+      }
+      ctx.stroke();
+      ctx.restore();
+    }
+  }, []);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -274,7 +273,7 @@ export const QuestionDrawCanvas: React.FC<QuestionDrawCanvasProps> = ({
 
   useEffect(() => {
     renderAll();
-  }, [renderAll]);
+  }, [strokes, renderAll]);
 
   // Native touch events: 1 finger draws, 2 fingers scroll smoothly without stray marks!
   useEffect(() => {

@@ -21,7 +21,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
   onSetStatus,
 }) => {
   const [selectedSubject, setSelectedSubject] = useState<SubjectId | 'all'>('all');
-  const [statusFilter, setStatusFilter] = useState<'all' | 'review' | 'learned'>('all');
+  const [statusFilter, setStatusFilter] = useState<'all' | 'review' | 'learned'>('review');
   const [query, setQuery] = useState<string>('');
   const [cardIndex, setCardIndex] = useState<number>(0);
   const [isFlipped, setIsFlipped] = useState<boolean>(false);

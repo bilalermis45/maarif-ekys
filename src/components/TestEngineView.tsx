@@ -170,8 +170,29 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
   const [drawTool, setDrawTool] = useState<DrawTool>('off');
   const [drawColor, setDrawColor] = useState<string>('#1E3A5F');
   const [drawingsByQ, setDrawingsByQ] = useState<Record<string, DrawStroke[]>>({});
+  const [eliminatedByQ, setEliminatedByQ] = useState<Record<string, OptionKey[]>>({});
+  const [showPalette, setShowPalette] = useState<boolean>(false);
   const [isFullscreenQuiz, setIsFullscreenQuiz] = useState<boolean>(false);
   const quizContainerRef = useRef<HTMLDivElement>(null);
+
+  const ACTIVE_QUIZ_SNAPSHOT_KEY = 'ekys_active_quiz_snapshot_v1';
+  const [savedSnapshot, setSavedSnapshot] = useState<{
+    quiz: ActiveQuizConfig;
+    currentIndex: number;
+    answers: Record<string, OptionKey>;
+    elapsedSeconds: number;
+    savedAt: string;
+  } | null>(() => {
+    try {
+      const raw = window.localStorage.getItem('ekys_active_quiz_snapshot_v1');
+      if (!raw) return null;
+      const parsed = JSON.parse(raw);
+      if (parsed?.quiz?.questions?.length > 0) return parsed;
+    } catch {
+      // ignore
+    }
+    return null;
+  });
 
   const exitFullscreenLandscape = async () => {
     try {
@@ -278,6 +299,33 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
     return () => window.clearInterval(interval);
   }, [activeQuiz, isFinished]);
 
+  // Autosave active quiz progress so leaving the app / refreshing never loses work
+  useEffect(() => {
+    if (!activeQuiz || isFinished) return;
+    try {
+      const snap = {
+        quiz: activeQuiz,
+        currentIndex,
+        answers,
+        elapsedSeconds,
+        savedAt: new Date().toISOString(),
+      };
+      window.localStorage.setItem(ACTIVE_QUIZ_SNAPSHOT_KEY, JSON.stringify(snap));
+      setSavedSnapshot(snap);
+    } catch {
+      // ignore storage quota errors
+    }
+  }, [activeQuiz, isFinished, currentIndex, answers, elapsedSeconds]);
+
+  // Auto-submit when exam timer hits 00:00
+  useEffect(() => {
+    if (!activeQuiz || isFinished || !activeQuiz.timeLimitSeconds) return;
+    if (elapsedSeconds >= activeQuiz.timeLimitSeconds) {
+      handleFinishQuiz();
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [elapsedSeconds, activeQuiz, isFinished]);
+
   useEffect(() => {
     if (activeQuiz && !isFinished) {
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -316,10 +364,21 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
     setCurrentIndex(0);
     setAnswers({});
     setOutcomes({});
+    setEliminatedByQ({});
+    setShowPalette(false);
     setElapsedSeconds(0);
     setIsFinished(false);
     recordedExamRef.current = false;
   }
+
+  const handleToggleEliminate = (qId: string, opt: OptionKey, e: React.MouseEvent) => {
+    e.stopPropagation();
+    setEliminatedByQ((prev) => {
+      const list = prev[qId] ?? [];
+      const next = list.includes(opt) ? list.filter((x) => x !== opt) : [...list, opt];
+      return { ...prev, [qId]: next };
+    });
+  };
 
   const handleStartSelectedTest = () => {
     if (previewQuestions.length === 0) return;
@@ -484,6 +543,12 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
       elapsedSeconds
     );
 
+    try {
+      window.localStorage.removeItem(ACTIVE_QUIZ_SNAPSHOT_KEY);
+      setSavedSnapshot(null);
+    } catch {
+      // ignore
+    }
     setIsFinished(true);
   };
 
@@ -564,6 +629,54 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
             özgün ÖSYM sorusu
           </span>
         </div>
+
+        {savedSnapshot && (
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#1E3A5F]/20 bg-[#EEF2F7]/65 px-4 py-3">
+            <div className="min-w-0">
+              <div className="text-xs font-bold text-[#1E3A5F]">
+                Yarım Kalan Testin Var: {savedSnapshot.quiz.title}
+              </div>
+              <div className="text-[11px] text-slate-600">
+                Soru {savedSnapshot.currentIndex + 1}/{savedSnapshot.quiz.questions.length} •{' '}
+                {Object.keys(savedSnapshot.answers).length} yanıtlandı
+              </div>
+            </div>
+            <div className="flex items-center gap-2 shrink-0">
+              <button
+                type="button"
+                onClick={() => {
+                  try {
+                    window.localStorage.removeItem(ACTIVE_QUIZ_SNAPSHOT_KEY);
+                  } catch {
+                    // ignore
+                  }
+                  setSavedSnapshot(null);
+                }}
+                className="rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-[11px] font-semibold text-slate-600 hover:bg-slate-50 cursor-pointer"
+              >
+                Sil
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setActiveQuiz(savedSnapshot.quiz);
+                  setCurrentIndex(
+                    Math.min(savedSnapshot.currentIndex, savedSnapshot.quiz.questions.length - 1)
+                  );
+                  setAnswers(savedSnapshot.answers);
+                  setElapsedSeconds(savedSnapshot.elapsedSeconds);
+                  setIsFinished(false);
+                  setOutcomes({});
+                  recordedExamRef.current = false;
+                }}
+                className="inline-flex items-center gap-1 rounded-lg bg-[#1E3A5F] px-3 py-1.5 text-[11px] font-bold text-white hover:bg-[#162C49] cursor-pointer"
+              >
+                <Play className="h-3 w-3" />
+                Devam Et
+              </button>
+            </div>
+          </div>
+        )}
 
         {/* SUB-TAB A: READY TEST SERIES (Clean 3-Tier Hierarchical Categorization) */}
         {subTab === 'bank' && (() => {
@@ -1466,17 +1579,40 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
             </div>
 
             <div className="flex flex-wrap gap-2.5">
+              {wrong > 0 && (
+                <button
+                  onClick={() => {
+                    const wrongQs = activeQuiz.questions.filter(
+                      (q) => answers[q.id] && answers[q.id] !== q.dogru_cevap
+                    );
+                    if (wrongQs.length === 0) return;
+                    startQuizConfig({
+                      title: `${activeQuiz.title} — Yanlışlarım`,
+                      subtitle: `${wrongQs.length} yanlış soru üzerinden hızlı pekiştirme`,
+                      dersId: activeQuiz.dersId,
+                      modulId: activeQuiz.modulId,
+                      mode: 'study',
+                      isReinforcement: true,
+                      questions: wrongQs,
+                    });
+                  }}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-rose-200 bg-rose-50 px-4 py-2 text-xs font-bold text-rose-800 hover:bg-rose-100 cursor-pointer"
+                >
+                  <RotateCcw className="h-3.5 w-3.5" />
+                  Yanlışlarımdan Tekrar ({wrong})
+                </button>
+              )}
               <button
                 onClick={handleRunQualityAudit}
                 disabled={auditing}
-                className="inline-flex items-center gap-1.5 rounded-lg border border-[#E8D595] bg-[#FBF6E6] px-4 py-2 text-xs font-bold text-[#8E6F10] hover:bg-[#F3DE9A]/60 disabled:opacity-60 cursor-pointer"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-slate-600 hover:bg-slate-50 disabled:opacity-60 cursor-pointer"
               >
                 {auditing ? (
                   <Loader2 className="h-3.5 w-3.5 animate-spin" />
                 ) : (
                   <Sparkles className="h-3.5 w-3.5" />
                 )}
-                AI Kalite Denetle
+                AI Denetle
               </button>
               <button
                 onClick={() => startQuizConfig(activeQuiz)}
@@ -1796,16 +1932,28 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
         </div>
 
         <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={() => setShowPalette((v) => !v)}
+            className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1.5 text-[11px] font-bold transition cursor-pointer ${
+              showPalette
+                ? 'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F]'
+                : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+            }`}
+            title="Soru gezinti paletini aç/kapat"
+          >
+            Boş: {Math.max(0, activeQuiz.questions.length - answeredCount)}
+          </button>
           <div className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-[11px] sm:text-xs font-bold text-[#1E3A5F] tabular-nums">
             <Clock className="h-3.5 w-3.5 text-[#C9A227]" />
             {remainingSec !== null
-              ? `Kalan: ${formatClock(remainingSec)}`
+              ? `${formatClock(remainingSec)}`
               : formatClock(elapsedSeconds)}
           </div>
           <button
             type="button"
             onClick={toggleFullscreenLandscape}
-            className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-[11px] sm:text-xs font-bold transition cursor-pointer ${
+            className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1.5 text-[11px] sm:text-xs font-bold transition cursor-pointer ${
               isFullscreenQuiz
                 ? 'border-[#C9A227] bg-[#FBF6E6] text-[#7D610C]'
                 : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
@@ -1823,19 +1971,66 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
           </button>
           <button
             onClick={() => {
+              const blanks = Math.max(0, activeQuiz.questions.length - answeredCount);
+              const msg =
+                blanks > 0
+                  ? `${blanks} boş sorun var. Testi bitirmek istediğine emin misin?`
+                  : 'Testi bitirip sonucu görmek istiyor musun?';
+              if (!window.confirm(msg)) return;
               if (isFullscreenQuiz) exitFullscreenLandscape();
               setDrawTool('off');
               handleFinishQuiz();
             }}
-            className="inline-flex items-center gap-1 rounded-lg bg-[#1E3A5F] px-3 py-1.5 text-[11px] sm:text-xs font-bold text-white hover:bg-[#162C49] cursor-pointer"
+            className="inline-flex items-center gap-1 rounded-lg bg-[#1E3A5F] px-2.5 sm:px-3 py-1.5 text-[11px] sm:text-xs font-bold text-white hover:bg-[#162C49] cursor-pointer"
           >
             <Flag className="h-3.5 w-3.5" />
-            <span className="hidden sm:inline">
-              {activeQuiz.mode === 'exam' ? 'Sınavı Bitir' : 'Bitir'}
-            </span>
+            <span>Bitir</span>
           </button>
         </div>
       </div>
+
+      {showPalette && (
+        <div className="rounded-xl border border-slate-200 bg-white p-3 shadow-2xs">
+          <div className="mb-2 flex items-center justify-between text-[11px] font-semibold text-slate-500">
+            <span>Hızlı Soru Gezintisi ({activeQuiz.questions.length} soru)</span>
+            <button
+              type="button"
+              onClick={() => setShowPalette(false)}
+              className="text-[#1E3A5F] hover:underline cursor-pointer"
+            >
+              Kapat
+            </button>
+          </div>
+          <div className="flex flex-wrap gap-1.5 max-h-40 overflow-y-auto">
+            {activeQuiz.questions.map((q, idx) => {
+              const ans = answers[q.id];
+              const isCur = idx === currentIndex;
+              const isUns = Boolean(state.errorPool[q.id]?.reasons.includes('unsure'));
+              return (
+                <button
+                  key={q.id}
+                  type="button"
+                  onClick={() => {
+                    setCurrentIndex(idx);
+                    setShowPalette(false);
+                  }}
+                  className={`h-8 w-8 rounded-lg border text-xs font-bold transition cursor-pointer ${
+                    isCur
+                      ? 'border-[#1E3A5F] bg-[#1E3A5F] text-white'
+                      : ans
+                      ? 'border-emerald-300 bg-emerald-50 text-emerald-800'
+                      : isUns
+                      ? 'border-amber-300 bg-amber-50 text-amber-800'
+                      : 'border-slate-200 bg-slate-50 text-slate-600'
+                  }`}
+                >
+                  {idx + 1}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      )}
 
       {/* Draw Pen Toolbar (OUTSIDE the canvas so buttons always work!) */}
       <QuestionDrawToolbar
@@ -1930,6 +2125,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
           {OPTION_KEYS.map((key) => {
             const isSelected = selectedOpt === key;
             const isCorrectOpt = key === currentQuestion.dogru_cevap;
+            const isEliminated = (eliminatedByQ[currentQuestion.id] ?? []).includes(key);
 
             let styleClass =
               'border-slate-200 bg-white hover:border-[#1E3A5F]/50 hover:bg-[#EEF2F7]/35 text-slate-800';
@@ -1950,14 +2146,17 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
               styleClass =
                 'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F] font-semibold ring-1 ring-[#1E3A5F]';
               badgeClass = 'bg-[#1E3A5F] text-white border-[#1E3A5F]';
+            } else if (isEliminated) {
+              styleClass =
+                'border-slate-200 bg-slate-50/60 text-slate-400 line-through opacity-70';
             }
 
             return (
+              <div key={key} className="flex items-stretch gap-1.5">
               <button
-                key={key}
                 onClick={() => handleSelectOption(key)}
                 disabled={isRevealed}
-                className={`flex w-full items-start gap-3 sm:gap-3.5 rounded-xl border p-3.5 sm:p-4 min-h-[54px] text-left text-sm sm:text-[15px] leading-snug transition active:scale-[0.99] ${styleClass} ${
+                className={`flex flex-1 items-start gap-3 sm:gap-3.5 rounded-xl border p-3.5 sm:p-4 min-h-[54px] text-left text-sm sm:text-[15px] leading-snug transition active:scale-[0.99] ${styleClass} ${
                   isRevealed ? 'cursor-default' : 'cursor-pointer'
                 }`}
               >
@@ -1974,6 +2173,22 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                   <XCircle className="h-5 w-5 shrink-0 text-rose-600 mt-0.5" />
                 )}
               </button>
+              {!isRevealed && (
+                <button
+                  type="button"
+                  onClick={(e) => handleToggleEliminate(currentQuestion.id, key, e)}
+                  title={isEliminated ? 'Elemeyi kaldır' : 'Şıkkı ele'}
+                  aria-label={`${key} şıkkını ${isEliminated ? 'geri al' : 'ele'}`}
+                  className={`shrink-0 w-9 rounded-xl border text-xs font-bold transition cursor-pointer ${
+                    isEliminated
+                      ? 'border-slate-300 bg-slate-200 text-slate-700'
+                      : 'border-slate-200 bg-white text-slate-400 hover:bg-rose-50 hover:text-rose-600 hover:border-rose-200'
+                  }`}
+                >
+                  ×
+                </button>
+              )}
+              </div>
             );
           })}
           </div>

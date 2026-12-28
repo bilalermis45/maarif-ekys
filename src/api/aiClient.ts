@@ -63,6 +63,16 @@ class BackendUnavailableError extends Error {
   }
 }
 
+async function fetchWithTimeout(url: string, options: RequestInit = {}, timeoutMs = 30000): Promise<Response> {
+  const controller = new AbortController();
+  const timer = window.setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    return await fetch(url, { ...options, signal: controller.signal });
+  } finally {
+    window.clearTimeout(timer);
+  }
+}
+
 async function apiJson<T>(url: string, options?: RequestInit): Promise<T> {
   const browserKey = getBrowserGeminiKey();
   const browserModel = getBrowserGeminiModel();
@@ -74,15 +84,22 @@ async function apiJson<T>(url: string, options?: RequestInit): Promise<T> {
 
   let res: Response;
   try {
-    res = await fetch(url, {
-      headers: {
-        'Content-Type': 'application/json',
-        ...extraHeaders,
-        ...(options?.headers || {}),
+    res = await fetchWithTimeout(
+      url,
+      {
+        headers: {
+          'Content-Type': 'application/json',
+          ...extraHeaders,
+          ...(options?.headers || {}),
+        },
+        ...options,
       },
-      ...options,
-    });
-  } catch {
+      35000
+    );
+  } catch (err) {
+    if (err instanceof DOMException && err.name === 'AbortError') {
+      throw new Error('İstek zaman aşımına uğradı (35 sn). Lütfen tekrar deneyin.');
+    }
     throw new BackendUnavailableError();
   }
 
@@ -119,10 +136,11 @@ function sanitizeSvg(svg: unknown): string {
   const trimmed = svg.trim();
   if (!trimmed.startsWith('<svg')) return '';
   return trimmed
-    .replace(/<script[\s\S]*?>[\s\S]*?<\/script>/gi, '')
-    .replace(/\son\w+="[^"]*"/gi, '')
-    .replace(/\son\w+='[^']*'/gi, '')
-    .replace(/javascript:/gi, '');
+    .replace(/<(script|foreignObject|iframe|object|embed|style|use|image)[\s\S]*?(?:<\/\1>|\/?>)/gi, '')
+    .replace(/\s+on[a-z]+\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)/gi, '')
+    .replace(/\s+(?:xlink:)?href\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)/gi, '')
+    .replace(/javascript\s*:/gi, '')
+    .replace(/data\s*:/gi, '');
 }
 
 async function callGeminiDirect(prompt: string, expectJson = true, overrideKey?: string, overrideModel?: string) {
@@ -145,28 +163,42 @@ async function callGeminiDirect(prompt: string, expectJson = true, overrideKey?:
       const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
         m
       )}:generateContent?key=${encodeURIComponent(apiKey)}`;
-      const res = await fetch(endpoint, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          contents: [{ parts: [{ text: prompt }] }],
-          generationConfig: expectJson
-            ? { responseMimeType: 'application/json', temperature: 0.45 }
-            : { temperature: 0.5 },
-        }),
-      });
+      const res = await fetchWithTimeout(
+        endpoint,
+        {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            contents: [{ parts: [{ text: prompt }] }],
+            generationConfig: expectJson
+              ? { responseMimeType: 'application/json', temperature: 0.45 }
+              : { temperature: 0.5 },
+          }),
+        },
+        35000
+      );
       const json = (await res.json().catch(() => ({}))) as {
         error?: { message?: string };
         candidates?: { content?: { parts?: { text?: string }[] } }[];
       };
       if (!res.ok) {
-        throw new Error(json?.error?.message || `Gemini API hatası (${res.status})`);
+        const msg = json?.error?.message || `Gemini API hatası (${res.status})`;
+        // Do not retry other models on permanent client/auth/quota errors
+        if (res.status === 400 || res.status === 401 || res.status === 403 || res.status === 429) {
+          throw Object.assign(new Error(msg), { fatal: true });
+        }
+        throw new Error(msg);
       }
       const text = json?.candidates?.[0]?.content?.parts?.map((p) => p.text || '').join('') || '';
       if (!text) throw new Error('Gemini boş yanıt döndürdü.');
       return { text, modelUsed: m };
     } catch (e) {
+      if (e instanceof DOMException && e.name === 'AbortError') {
+        lastErr = new Error('Gemini yanıtı zaman aşımına uğradı (35 sn).');
+        break;
+      }
       lastErr = e instanceof Error ? e : new Error(String(e));
+      if ((e as { fatal?: boolean })?.fatal) break;
     }
   }
 

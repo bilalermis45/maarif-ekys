@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import type { Session, User } from '@supabase/supabase-js';
 import { supabase } from '../lib/supabase';
 
@@ -34,7 +34,10 @@ export function useAuth(): AuthState {
   const [displayName, setDisplayName] = useState<string>('');
   const [loading, setLoading] = useState<boolean>(true);
 
+  const profileReqRef = useRef(0);
+
   const loadProfile = useCallback(async (user: User | null) => {
+    const reqId = ++profileReqRef.current;
     if (!user) {
       setDisplayName('');
       return;
@@ -45,6 +48,7 @@ export function useAuth(): AuthState {
       .eq('id', user.id)
       .maybeSingle();
 
+    if (reqId !== profileReqRef.current) return;
     const fallback =
       (user.user_metadata?.display_name as string | undefined) ||
       user.email?.split('@')[0] ||

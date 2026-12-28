@@ -72,21 +72,25 @@ export interface AnswerOutcome {
 
 export function useStudyStore(userId: string | null = null) {
   const [state, setState] = useState<StudyState>(() => loadState(storageKeyForUser(userId)));
+  const [ownerUserId, setOwnerUserId] = useState<string | null>(userId);
   const stateRef = useRef<StudyState>(state);
   stateRef.current = state;
 
   const [syncStatus, setSyncStatus] = useState<'idle' | 'syncing' | 'synced' | 'error'>('idle');
   const [lastSyncedAt, setLastSyncedAt] = useState<string | null>(null);
   const cloudReadyRef = useRef<boolean>(false);
+  const dirtyRef = useRef<boolean>(false);
   const activeUserRef = useRef<string | null>(userId);
 
   // Switch local cache & pull from Supabase whenever user changes
   useEffect(() => {
     activeUserRef.current = userId;
     cloudReadyRef.current = false;
+    dirtyRef.current = false;
 
     if (!userId) {
       setState(loadState(STORAGE_KEY));
+      setOwnerUserId(null);
       setSyncStatus('idle');
       return;
     }
@@ -96,6 +100,7 @@ export function useStudyStore(userId: string | null = null) {
     const cachedUser = loadState(userKey);
     const guestState = loadState(STORAGE_KEY);
     setState(cachedUser);
+    setOwnerUserId(userId);
     setSyncStatus('syncing');
 
     (async () => {
@@ -108,8 +113,8 @@ export function useStudyStore(userId: string | null = null) {
 
         if (cancelled) return;
         if (error) {
+          // Do NOT mark cloudReadyRef true on pull error — prevents offline device overwriting newer cloud data
           setSyncStatus('error');
-          cloudReadyRef.current = true;
           return;
         }
 
@@ -124,8 +129,10 @@ export function useStudyStore(userId: string | null = null) {
         if (hasCloudData) {
           const next = normalizeState(data.state as Partial<StudyState>);
           setState(next);
+          setOwnerUserId(userId);
           setLastSyncedAt(data.updated_at ?? new Date().toISOString());
           setSyncStatus('synced');
+          cloudReadyRef.current = true;
         } else {
           // First sign-in: migrate existing device progress if present
           const guestCount =
@@ -134,6 +141,7 @@ export function useStudyStore(userId: string | null = null) {
             guestState.sessions.length;
           const seed = guestCount > 0 ? guestState : cachedUser;
           setState(seed);
+          setOwnerUserId(userId);
           const { error: upErr } = await supabase
             .from('user_study_state')
             .upsert({ user_id: userId, state: seed });
@@ -143,12 +151,11 @@ export function useStudyStore(userId: string | null = null) {
           } else {
             setLastSyncedAt(new Date().toISOString());
             setSyncStatus('synced');
+            cloudReadyRef.current = true;
           }
         }
       } catch {
         if (!cancelled) setSyncStatus('error');
-      } finally {
-        if (!cancelled) cloudReadyRef.current = true;
       }
     })();
 
@@ -157,24 +164,28 @@ export function useStudyStore(userId: string | null = null) {
     };
   }, [userId]);
 
-  // Persist locally to the active user's isolated key
+  // Persist locally ONLY when state belongs to the active user (prevents cross-user overwrite on switch)
   useEffect(() => {
+    if (ownerUserId !== activeUserRef.current) return;
     try {
-      window.localStorage.setItem(storageKeyForUser(activeUserRef.current), JSON.stringify(state));
+      window.localStorage.setItem(storageKeyForUser(ownerUserId), JSON.stringify(state));
     } catch {
       // localStorage quota exceeded or disabled
     }
-  }, [state]);
+  }, [state, ownerUserId]);
 
-  // Debounced cloud sync when signed in
+  // Debounced cloud sync when signed in + flush on tab hide/close
   useEffect(() => {
-    if (!userId || !cloudReadyRef.current) return;
+    if (!userId || !cloudReadyRef.current || ownerUserId !== userId) return;
+    dirtyRef.current = true;
     const timer = window.setTimeout(async () => {
+      dirtyRef.current = false;
       setSyncStatus('syncing');
       const { error } = await supabase
         .from('user_study_state')
         .upsert({ user_id: userId, state: stateRef.current });
       if (error) {
+        dirtyRef.current = true;
         setSyncStatus('error');
       } else {
         setLastSyncedAt(new Date().toISOString());
@@ -182,7 +193,27 @@ export function useStudyStore(userId: string | null = null) {
       }
     }, 1200);
     return () => window.clearTimeout(timer);
-  }, [state, userId]);
+  }, [state, userId, ownerUserId]);
+
+  useEffect(() => {
+    if (!userId) return;
+    const flushNow = () => {
+      if (!cloudReadyRef.current || !dirtyRef.current || activeUserRef.current !== userId) return;
+      dirtyRef.current = false;
+      void supabase
+        .from('user_study_state')
+        .upsert({ user_id: userId, state: stateRef.current });
+    };
+    const onVisibility = () => {
+      if (document.visibilityState === 'hidden') flushNow();
+    };
+    window.addEventListener('pagehide', flushNow);
+    document.addEventListener('visibilitychange', onVisibility);
+    return () => {
+      window.removeEventListener('pagehide', flushNow);
+      document.removeEventListener('visibilitychange', onVisibility);
+    };
+  }, [userId]);
 
   const pushLocalToCloud = useCallback(async () => {
     if (!userId) return;

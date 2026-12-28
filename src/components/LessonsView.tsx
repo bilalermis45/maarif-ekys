@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import {
   AlertTriangle,
   BookOpen,
@@ -48,9 +48,65 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
   const [selectedSubject, setSelectedSubject] = useState<SubjectId | 'all'>('all');
   const [search, setSearch] = useState('');
   const [mobileListOpen, setMobileListOpen] = useState(false);
-  const [activeLessonId, setActiveLessonId] = useState<string>(
-    portalData.lessons[0]?.id ?? ''
-  );
+  const [activeLessonId, setActiveLessonId] = useState<string>(() => {
+    try {
+      const saved = window.localStorage.getItem('ekys_last_lesson_id_v1');
+      if (saved && portalData.lessons.some((l) => l.id === saved)) return saved;
+    } catch {
+      // ignore
+    }
+    return portalData.lessons[0]?.id ?? '';
+  });
+
+  // Persist last opened lesson so user resumes where they left off
+  useEffect(() => {
+    if (!activeLessonId) return;
+    try {
+      window.localStorage.setItem('ekys_last_lesson_id_v1', activeLessonId);
+    } catch {
+      // ignore
+    }
+  }, [activeLessonId]);
+
+  const [bookmarks, setBookmarks] = useState<Record<string, boolean>>(() => {
+    try {
+      return JSON.parse(window.localStorage.getItem('ekys_lesson_bookmarks_v1') || '{}');
+    } catch {
+      return {};
+    }
+  });
+  const [notes, setNotes] = useState<Record<string, string>>(() => {
+    try {
+      return JSON.parse(window.localStorage.getItem('ekys_lesson_notes_v1') || '{}');
+    } catch {
+      return {};
+    }
+  });
+
+  const toggleBookmark = (id: string) => {
+    setBookmarks((prev) => {
+      const next = { ...prev, [id]: !prev[id] };
+      if (!next[id]) delete next[id];
+      try {
+        window.localStorage.setItem('ekys_lesson_bookmarks_v1', JSON.stringify(next));
+      } catch {
+        // ignore
+      }
+      return next;
+    });
+  };
+
+  const updateNote = (id: string, val: string) => {
+    setNotes((prev) => {
+      const next = { ...prev, [id]: val };
+      try {
+        window.localStorage.setItem('ekys_lesson_notes_v1', JSON.stringify(next));
+      } catch {
+        // ignore
+      }
+      return next;
+    });
+  };
 
   // Mini check state per lesson
   const [miniSelected, setMiniSelected] = useState<Record<string, number>>({});
@@ -368,7 +424,7 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
               className="flex w-full items-center justify-between gap-2 rounded-xl border border-[#1E3A5F]/25 bg-[#EEF2F7]/70 px-4 py-3 text-left text-xs font-bold text-[#1E3A5F] cursor-pointer"
             >
               <span className="truncate">
-                📚 Konu Listesi ({filteredLessons.length}) —{' '}
+                Konu Listesi ({filteredLessons.length}) —{' '}
                 {activeLesson?.baslik ?? 'Konu Seç'}
               </span>
               {mobileListOpen ? (
@@ -459,25 +515,49 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                 <div className="flex flex-wrap items-center gap-2 shrink-0">
                   <button
                     onClick={() => handleAskNotUnderstood('simple')}
-                    className="inline-flex items-center gap-1.5 rounded-lg bg-[#C9A227] px-4 py-2.5 text-xs font-bold text-slate-950 shadow-2xs transition hover:bg-[#D8B238] cursor-pointer"
+                    className="inline-flex items-center gap-1.5 rounded-lg border border-[#E8D595] bg-[#FBF6E6] px-3 py-2 text-xs font-semibold text-[#7D610C] transition hover:bg-[#F3DE9A]/60 cursor-pointer"
                   >
-                    <HelpCircle className="h-4 w-4" />
-                    Anlamadım — Basit & Görsel Anlat
+                    <HelpCircle className="h-3.5 w-3.5" />
+                    Basit Anlat
+                  </button>
+                  <button
+                    onClick={() => toggleBookmark(activeLesson.id)}
+                    className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-semibold transition cursor-pointer ${
+                      bookmarks[activeLesson.id]
+                        ? 'border-amber-300 bg-amber-50 text-amber-800'
+                        : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                    }`}
+                  >
+                    {bookmarks[activeLesson.id] ? '★ Yer İmli' : '☆ Yer İmi'}
                   </button>
                   <button
                     onClick={() => onToggleCompleted(activeLesson.id)}
-                    className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-2.5 text-xs font-semibold transition cursor-pointer ${
+                    className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-semibold transition cursor-pointer ${
                       state.completedLessons[activeLesson.id]
                         ? 'border-emerald-300 bg-emerald-50 text-emerald-800'
                         : 'border-slate-200 text-slate-700 hover:bg-slate-50'
                     }`}
                   >
-                    <CheckCircle2 className="h-4 w-4" />
+                    <CheckCircle2 className="h-3.5 w-3.5" />
                     {state.completedLessons[activeLesson.id]
                       ? 'Tamamlandı'
                       : 'Tamamlandı İşaretle'}
                   </button>
                 </div>
+              </div>
+
+              {/* Compact personal note per lesson */}
+              <div className="rounded-xl border border-slate-200 bg-slate-50/60 p-3">
+                <label className="block text-[11px] font-semibold text-slate-500 mb-1">
+                  Kişisel Notum (bu cihazda saklanır)
+                </label>
+                <textarea
+                  rows={2}
+                  value={notes[activeLesson.id] ?? ''}
+                  onChange={(e) => updateNote(activeLesson.id, e.target.value)}
+                  placeholder="Bu konuyla ilgili kendi hatırlatmanı veya şifreni yaz..."
+                  className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs text-slate-800 placeholder:text-slate-400 focus:border-[#1E3A5F] focus:outline-none"
+                />
               </div>
 
               {/* "ANLAMADIM" DYNAMIC AI & VISUAL PANEL */}
