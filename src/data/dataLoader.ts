@@ -298,6 +298,14 @@ function loadPortalDataset(): PortalDataset {
     return a.id.localeCompare(b.id);
   });
 
+  flashcards.sort((a, b) => {
+    const sA = SUBJECT_ORDER[a.ders_id] ?? 99;
+    const sB = SUBJECT_ORDER[b.ders_id] ?? 99;
+    if (sA !== sB) return sA - sB;
+    if (a.modul_id !== b.modul_id) return a.modul_id.localeCompare(b.modul_id);
+    return a.id.localeCompare(b.id);
+  });
+
   const allQuestions = tests.flatMap((t) => t.sorular);
   const questionById: Record<string, EnrichedQuestion> = Object.fromEntries(
     allQuestions.map((q) => [q.id, q])

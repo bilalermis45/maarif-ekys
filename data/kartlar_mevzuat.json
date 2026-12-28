@@ -5,135 +5,702 @@
       "ders_id": "mevzuat",
       "modul_id": "mev-anayasa",
       "kavram": "Mevzuata Aykırı (Kanunsuz) Emir",
-      "tanim": "1982 T.C. Anayasası'na göre kamu hizmetinde çalışan kimsenin üstünden aldığı emri yönetmelik, Cumhurbaşkanlığı kararnamesi, kanun veya Anayasa hükümlerine aykırı görmesi hâlinde emri yerine getirmeyip aykırılığı üstüne bildirmesi, üstün yazılı ısrarı hâlinde ise sorumluluk emri verene ait olmak üzere yerine getirmesidir.",
+      "tanim": "Üstten alınan emri mevzuata aykırı gören memur bunu üstüne bildirir; üst yazılı ısrar ederse emri yerine getirir, sorumluluk üstte kalır.",
       "karistirilan_kavram": "Konusu Suç Teşkil Eden Emir",
-      "farki": "Mevzuata aykırı ancak suç oluşturmayan emirde üst yazılı olarak ısrar ederse memur emri yerine getirir ve sorumlu olmaz; buna karşılık konusu suç teşkil eden emir yazılı olarak verilse dahi hiçbir suretle yerine getirilmez ve yerine getiren kimse sorumluluktan kurtulamaz."
+      "farki": "Konusu suç olan emir yazılı verilse bile kesinlikle yerine getirilmez; yerine getiren memur sorumluluktan kurtulamaz."
     },
     {
       "id": "kk-mev-02",
       "ders_id": "mevzuat",
       "modul_id": "mev-222",
-      "kavram": "Yetiştirici ve Tamamlayıcı Sınıflar ve Kurslar (Mecburi Kurum)",
-      "tanim": "222 sayılı Kanun'da mecburi ilköğretim kurumları arasında sayılan; mecburi öğrenim çağında olup öğrenimini yaşıtlarıyla zamanında yapmamış çocuklara kısa yoldan ilköğrenim vermek, okula hazırlamak veya üst öğrenime gidemeyeceklere iş-üretim becerisi kazandırmak amacıyla açılan kurumlardır.",
-      "karistirilan_kavram": "Tamamlayıcı Sınıflar ve Kurslar (İsteğe Bağlı Kurum)",
-      "farki": "'Yetiştirici ve tamamlayıcı' ifadesi mecburi ilköğretim kurumudur ve 6-14 yaş çağındaki çocuklara yöneliktir; yalnızca 'tamamlayıcı sınıflar ve kurslar' ise okul öncesi kurumlarla birlikte isteğe bağlı ilköğretim kurumları arasında yer alır ve ilköğrenim çağı dışına çıkmış yurttaşlara yöneliktir."
+      "kavram": "Yetiştirici ve Tamamlayıcı Sınıflar",
+      "tanim": "222 sayılı Kanun'da mecburi ilköğretim kurumudur; 6–14 yaş çağında olup öğrenimini zamanında yapmamış çocuklara yöneliktir.",
+      "karistirilan_kavram": "Tamamlayıcı Sınıflar ve Kurslar",
+      "farki": "'Yetiştirici' kelimesi yoksa isteğe bağlı ilköğretim kurumudur ve ilköğrenim çağı dışına çıkmış yurttaşlara yöneliktir."
     },
     {
       "id": "kk-mev-03",
       "ders_id": "mevzuat",
       "modul_id": "mev-657",
       "kavram": "Görevden Uzaklaştırma (657 DMK)",
-      "tanim": "Devlet kamu hizmetlerinin gerektirdiği hâllerde, görevi başında kalmasında sakınca görülen Devlet memurları hakkında atamaya yetkili amirler, bakanlık/genel müdürlük müfettişleri, valiler veya kaymakamlarca alınan ihtiyati bir tedbirdir; 10 iş gününde soruşturma başlar, 2/3 aylık ödenir ve disiplin kovuşturmasında en çok 3 ay sürer.",
-      "karistirilan_kavram": "Disiplin Cezası (Özellikle Memurluktan Çıkarma / Aylıktan Kesme)",
-      "farki": "Görevden uzaklaştırma bir disiplin cezası değil geçici bir ihtiyati tedbirdir; soruşturma sonucunda memur suçsuz bulunursa kesilen 1/3 aylıklar geri ödenir ve görevine iade edilir. Disiplin cezaları ise savunma alınarak (en az 7 gün) soruşturma sonunda verilen kesin yaptırımlardır."
+      "tanim": "Atamaya yetkili amir, müfettiş, vali veya kaymakamca alınan ihtiyati tedbirdir; 10 iş gününde soruşturma başlar, 2/3 aylık ödenir, disiplin için en çok 3 ay sürer.",
+      "karistirilan_kavram": "Disiplin Cezası",
+      "farki": "Görevden uzaklaştırma ceza değil geçici tedbirdir; suçsuz çıkarsa kesilen 1/3 aylık iade edilir. Disiplin cezası en az 7 gün savunmayla verilen yaptırımdır."
     },
     {
       "id": "kk-mev-04",
       "ders_id": "mevzuat",
       "modul_id": "mev-1739",
-      "kavram": "Fırsat ve İmkân Eşitliği İlkesi (1739)",
-      "tanim": "1739 sayılı Millî Eğitim Temel Kanunu'na göre eğitimde kadın-erkek herkese fırsat ve imkân eşitliği sağlanması; maddi imkânlardan yoksun başarılı öğrencilere parasız yatılılık, burs, kredi gibi yardımlar yapılması ve özel eğitime/korunmaya muhtaç çocuklar için özel tedbirler alınmasıdır.",
+      "kavram": "Fırsat ve İmkân Eşitliği (1739)",
+      "tanim": "Maddi imkânı yetersiz başarılı öğrencilere burs, parasız yatılılık ve kredi; özel eğitime muhtaç çocuklara özel tedbirler sağlanmasıdır.",
       "karistirilan_kavram": "Genellik ve Eşitlik İlkesi",
-      "farki": "Genellik ve eşitlik ilkesi eğitim kurumlarının dil, ırk, cinsiyet, engellilik ve din ayrımı gözetilmeksizin herkese açık olmasını ve hiçbir kişiye, aileye, zümreye veya sınıfa imtiyaz tanınmamasını ifade ederken; fırsat ve imkân eşitliği ekonomik/özel dezavantajları burs, yatılılık ve özel tedbirlerle telafi etmeye odaklanır."
+      "farki": "Genellik ve eşitlik hiçbir ayrım/imtiyaz olmadan kurumların herkese açık olmasıdır; fırsat eşitliği ekonomik/özel dezavantajları telafi eder."
     },
     {
       "id": "kk-mev-05",
       "ders_id": "mevzuat",
       "modul_id": "mev-3071",
-      "kavram": "Yetkili İdari Makamlara Yapılan Dilekçe (30 Gün)",
-      "tanim": "3071 sayılı Kanun'a göre Türk vatandaşlarının ve karşılıklılık ile Türkçe yazım şartıyla Türkiye'de ikamet eden yabancıların yetkili idari makamlara (okul, ilçe MEM, valilik vb.) yaptığı başvurulara en geç 30 gün içinde gerekçeli olarak cevap verilmesi kuralıdır.",
-      "karistirilan_kavram": "TBMM'ye Gönderilen Dilekçe (60 Gün)",
-      "farki": "TBMM'ye gönderilen dilekçelerin Dilekçe Komisyonunda incelenip karara bağlanması ve başvuru sahibine cevaplanması 60 gündür; ancak dikkat edilmesi gereken tuzak şudur: TBMM Dilekçe Komisyonunca ilgili kamu kurum ve kuruluşlarına gönderilen dilekçelerin kurumlarca cevaplandırılma süresi yine 30 gündür."
+      "kavram": "İdari Makamlara Dilekçe (30 Gün)",
+      "tanim": "Yetkili idari makamlara (okul, MEM, valilik) verilen dilekçelere en geç 30 gün içinde gerekçeli olarak cevap verilmesi zorunludur.",
+      "karistirilan_kavram": "TBMM'ye Verilen Dilekçe (60 Gün)",
+      "farki": "TBMM Dilekçe Komisyonu dilekçeleri 60 günde karara bağlar; ancak Komisyonun kamu kurumlarına gönderdiği dilekçelere kurum cevabı yine 30 gündür."
     },
     {
       "id": "kk-mev-06",
       "ders_id": "mevzuat",
       "modul_id": "mev-4483",
-      "kavram": "Suçun Hukuki Niteliğinin Değişmesi (4483)",
-      "tanim": "4483 sayılı Kanun kapsamında soruşturma izni verildikten sonra yürütülen hazırlık soruşturması sırasında, aynı olaya ilişkin suçun hukuki tanımlamasının (örneğin görevi kötüye kullanmadan ihmalle görevi ihmale) değişmesi durumudur.",
-      "karistirilan_kavram": "Tamamen Ayrı veya Farklı Bir Suç Fiilinin Ortaya Çıkması",
-      "farki": "Soruşturma sırasında suçun hukuki niteliğinin değişmesi yeniden soruşturma izni alınmasını gerektirmez; buna karşılık izin verilen olay ve konudan tamamen ayrı veya farklı bir suç olarak nitelendirilebilecek yeni bir fiil ortaya çıktığında yetkili merciden yeniden soruşturma izni alınması zorunludur."
+      "kavram": "Suçun Hukuki Niteliğinin Değişmesi",
+      "tanim": "Soruşturma izni verildikten sonra aynı olaya ilişkin suç tanımının (ör. görevi kötüye kullanmadan ihmale) değişmesi hâlidir.",
+      "karistirilan_kavram": "Tamamen Ayrı Yeni Suç Fiili",
+      "farki": "Hukuki nitelik değişiminde yeniden izin gerekmez; ancak izin verilen olaydan tamamen ayrı yeni bir suç ortaya çıkarsa yeniden soruşturma izni alınır."
     },
     {
       "id": "kk-mev-07",
       "ders_id": "mevzuat",
       "modul_id": "mev-4688",
-      "kavram": "İşyeri Sendika Temsilcisi (4688)",
-      "tanim": "4688 sayılı Kanun'a göre bir kamu işyerinde en çok üye kaydetmiş (yetkili) sendika tarafından o işyerinden seçilen kamu görevlisidir. Personel sayısına göre 1 ila 5 kişi seçilebilir ve görevlerini işyerinde haftada 4 saat izinli sayılarak yürütürler.",
+      "kavram": "İşyeri Sendika Temsilcisi",
+      "tanim": "İşyerinde en çok üye kaydetmiş (yetkili) sendikaca seçilen temsilcidir (1–5 kişi); görevini haftada 4 saat izinli sayılarak yürütür.",
       "karistirilan_kavram": "Sendika İşyeri Temsilcisi",
-      "farki": "Kelime sırası kritik bir sınav tuzağıdır: 'İşyeri sendika temsilcisi' yalnızca en çok üyeye sahip yetkili sendikaca seçilir; 'Sendika işyeri temsilcisi' ise o işyerinde en çok üye kaydetmiş sendika dışındaki diğer her bir sendika tarafından seçilen temsilcidir."
+      "farki": "Kelime sırası tuzaktır: 'İşyeri sendika temsilcisi' yalnızca yetkili sendikaca; 'Sendika işyeri temsilcisi' ise diğer sendikalarca seçilir."
     },
     {
       "id": "kk-mev-08",
       "ders_id": "mevzuat",
       "modul_id": "mev-5018",
       "kavram": "Harcama Yetkilisi (5018)",
-      "tanim": "5018 sayılı Kanun'a göre bütçeyle ödenek tahsis edilen her bir harcama biriminin en üst yöneticisidir. Harcama talimatı verir, ödeneklerin etkili-ekonomik-verimli kullanımından sorumludur; harcama yetkisini devretse dahi idari sorumluluğu ortadan kalkmaz.",
-      "karistirilan_kavram": "Gerçekleştirme Görevlisi ve Muhasebe Yetkilisi",
-      "farki": "Gerçekleştirme görevlisi harcama talimatı üzerine mal/hizmet alımı, teslim alma ve ödeme emri belgesi düzenleme işlerini yapar; muhasebe yetkilisi ise yalnızca imza, belge tamlığı, maddi hata ve hak sahibi kimliğini kontrol edip ödemeyi gerçekleştirir. Harcama yetkilisi ile muhasebe yetkilisi görevi aynı kişide birleşemez."
+      "tanim": "Bütçeyle ödenek tahsis edilen harcama biriminin en üst yöneticisidir; harcama talimatı verir, yetki devretse bile idari sorumluluğu sürer.",
+      "karistirilan_kavram": "Gerçekleştirme ve Muhasebe Yetkilisi",
+      "farki": "Gerçekleştirme görevlisi ödeme emrini düzenler; muhasebe yetkilisi belge/imza kontrolü yapıp öder. Harcama ve muhasebe yetkilisi aynı kişi olamaz."
     },
     {
       "id": "kk-mev-09",
       "ders_id": "mevzuat",
       "modul_id": "mev-5442",
-      "kavram": "Valinin Hukuki Statüsü ve Yetkileri (5442)",
-      "tanim": "5442 sayılı İl İdaresi Kanunu'na göre ilde Cumhurbaşkanının hem temsilcisi hem idari yürütme vasıtasıdır. Yetki genişliğine sahiptir, bakanlıklarla doğrudan yazışır, savunma alarak uyarma, kınama ve 5 günlüğe kadar aylıktan kesme cezası verebilir ve bütün il memurlarına re'sen işten el çektirebilir.",
-      "karistirilan_kavram": "Kaymakamın Hukuki Statüsü ve Yetkileri",
-      "farki": "Kaymakam ilçede Cumhurbaşkanının temsilcisi değil yalnızca idari yürütme vasıtasıdır; olağan hâllerde bakanlıklarla doğrudan yazışamaz (sadece OHAL'de yazışıp valiye bilgi verir); disiplin cezası olarak yalnızca uyarma ve kınama verebilir (aylıktan kesme veremez) ve ilçe idare şube başkanlarına ancak valinin muvafakatiyle işten el çektirebilir."
+      "kavram": "Valinin Statüsü ve Yetkileri (5442)",
+      "tanim": "İlde Cumhurbaşkanının hem temsilcisi hem idari yürütme vasıtasıdır. Yetki genişliğine sahiptir, bakanlıklarla doğrudan yazışır; uyarma, kınama ve 5 güne kadar aylıktan kesme verebilir.",
+      "karistirilan_kavram": "Kaymakamın Statüsü ve Yetkileri",
+      "farki": "Kaymakam yalnızca idari yürütme vasıtasıdır; olağan hâlde bakanlıklarla doğrudan yazışamaz, aylıktan kesme veremez (sadece uyarma/kınama)."
     },
     {
       "id": "kk-mev-10",
       "ders_id": "mevzuat",
       "modul_id": "mev-cbk1",
-      "kavram": "Talim ve Terbiye Kurulu Başkanlığı (1 Sayılı CBK)",
-      "tanim": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Millî Eğitim Bakanlığının bilimsel danışma ve inceleme organıdır; öğretim programlarını ve ders kitaplarını inceleyip görüşünü Bakana sunar ve yurt dışı ilköğretim-ortaöğretim diplomalarının denklik ilke kararlarını Bakan onayına arz eder.",
-      "karistirilan_kavram": "Teftiş Kurulu Başkanlığı ve Öğretim Genel Müdürlükleri",
-      "farki": "Öğretim programlarını ve ders kitaplarını hazırlamak ilgili öğretim genel müdürlüklerinin (Temel Eğitim, Ortaöğretim vb.), basılı kitapları temin etmek Destek Hizmetleri GM'nin, rehberlik-denetim-soruşturma yürütmek ise Bakan onayıyla Teftiş Kurulu Başkanlığının görevidir; TTKB bilimsel inceleme ve danışma merciidir."
+      "kavram": "Talim ve Terbiye Kurulu Başkanlığı",
+      "tanim": "MEB'in bilimsel danışma ve inceleme organıdır; öğretim programlarını ve ders kitaplarını inceleyip Bakana sunar, yurt dışı denklik ilke kararlarını hazırlar.",
+      "karistirilan_kavram": "Öğretim Genel Müdürlükleri / Teftiş Kurulu",
+      "farki": "Program ve ders kitaplarını ilgili genel müdürlükler hazırlar, basılı temini Destek Hizmetleri GM yapar, denetim-soruşturmayı Teftiş Kurulu yürütür."
     },
     {
       "id": "kk-mev-11",
       "ders_id": "mevzuat",
       "modul_id": "mev-anayasa",
-      "kavram": "TBMM Toplantı Yeter Sayısı vs. Karar Yeter Sayısı",
-      "tanim": "1982 Anayasası'na göre TBMM üye tamsayısının en az 1/3'ü (200 milletvekili) ile toplanır; toplantıya katılanların salt çoğunluğu ile karar verir ancak karar yeter sayısı hiçbir şekilde üye tamsayısının 1/4'ünün bir fazlasından (151) az olamaz.",
+      "kavram": "TBMM Toplantı ve Karar Yeter Sayısı",
+      "tanim": "TBMM üye tamsayısının en az 1/3'ü (200) ile toplanır; katılanların salt çoğunluğuyla karar alır, ancak karar sayısı 1/4'ün bir fazlasından (151) az olamaz.",
       "karistirilan_kavram": "Üye Tamsayısının Salt Çoğunluğu (301)",
-      "farki": "Olağan kanunlarda 301 aranmaz, en az 151 yeterlidir; 301 (üye tamsayısının salt çoğunluğu) ise Cumhurbaşkanınca geri gönderilen kanunun aynen kabulü gibi nitelikli hâllerde aranır."
+      "farki": "Olağan kanunlarda en az 151 yeterlidir; 301 ise Cumhurbaşkanının geri gönderdiği kanunu aynen kabul gibi nitelikli durumlarda aranır."
     },
     {
       "id": "kk-mev-12",
       "ders_id": "mevzuat",
       "modul_id": "mev-anayasa",
-      "kavram": "1982 Anayasası Yazılı Soru (15 Gün) vs. 3071 Dilekçe Cevabı (30 Gün)",
-      "tanim": "Milletvekillerinin Cumhurbaşkanı yardımcıları ve bakanlara yönelttiği yazılı sorular en geç 15 gün içinde cevaplanır; TBMM'de kabul edilen kanunlar da Cumhurbaşkanınca 15 gün içinde yayımlanır.",
-      "karistirilan_kavram": "3071 Dilekçe Kanunu 30 Gün / 60 Gün Süreleri",
-      "farki": "Anayasa'daki yazılı soru ve kanun yayımlama süresi 15 gündür; 3071 sayılı Kanun'da idari makam cevabı 30 gün, TBMM Dilekçe Komisyonu karara bağlama süresi 60 gündür."
+      "kavram": "Anayasa 15 Günlük Süreler",
+      "tanim": "Milletvekillerinin yazılı soruları en geç 15 gün içinde cevaplanır; TBMM'de kabul edilen kanunlar da Cumhurbaşkanınca 15 gün içinde yayımlanır.",
+      "karistirilan_kavram": "3071 Dilekçe 30 / 60 Gün Süreleri",
+      "farki": "Anayasa yazılı soru ve kanun yayımlama 15 gündür; 3071 idari makam cevabı 30 gün, TBMM Dilekçe Komisyonu kararı 60 gündür."
     },
     {
       "id": "kk-mev-13",
       "ders_id": "mevzuat",
       "modul_id": "mev-657",
-      "kavram": "657 DMK Kapsamında Olanlar vs. Özel Kanuna Tabi Olanlar",
+      "kavram": "657 DMK Kapsamında Olanlar",
       "tanim": "Genel/katma bütçeli kurumlar, il özel idareleri, belediyeler, kanunla kurulan fonlar, kefalet sandıkları ve Beden Terbiyesi Bölge Müdürlüğü memurları 657'ye tabidir.",
-      "karistirilan_kavram": "Spor-Toto Personeli, Sayıştay ve Sanatkâr Memurlar",
-      "farki": "Beden Terbiyesi Bölge Müdürlüğü memurları 657'ye tabi iken; Spor-Toto Teşkilatı personeli, hâkim-savcılar, Sayıştay meslek mensupları, öğretim elemanları, Emniyet ve TSK personeli ile Devlet Tiyatrosu/Opera sanatkârları özel kanunlarına tabidir."
+      "karistirilan_kavram": "Özel Kanuna Tabi Personel",
+      "farki": "Spor-Toto personeli, hâkim-savcılar, Sayıştay mensupları, öğretim elemanları, TSK/Emniyet ve Devlet Tiyatrosu sanatkârları özel kanunlarına tabidir."
     },
     {
       "id": "kk-mev-14",
       "ders_id": "mevzuat",
       "modul_id": "mev-657",
-      "kavram": "Usulüne Uygun Çekilme (1 Ay) vs. Kesintisiz Görev Terki (10 Gün)",
-      "tanim": "Yazılı çekilme isteğinde bulunan memur yerine atanan gelene veya istifa kabulüne kadar görevde kalır; 1 aya kadar kimse gelmezse üstüne haber verip ayrılabilir. Mazeretsiz kesintisiz 10 gün görevi terk eden ise çekilmiş (müstafi) sayılır.",
-      "karistirilan_kavram": "Yeniden Atanma Sınırı (En Çok 2 Defa)",
-      "farki": "Kendi isteğiyle çekilenler veya çekilmiş sayılanlar 3 değil en fazla 2 defadan fazla olmamak üzere (en çok 2 kez) yeniden memuriyete atanabilirler."
+      "kavram": "Usulüne Uygun Çekilme (1 Ay)",
+      "tanim": "Yazılı çekilme isteyen memur yerine atanan gelene kadar görevde kalır; 1 aya kadar kimse gelmezse üstüne haber verip ayrılabilir.",
+      "karistirilan_kavram": "Müstafi Sayılma (10 Gün)",
+      "farki": "Mazeretsiz kesintisiz 10 gün görevi terk eden çekilmiş (müstafi) sayılır ve 1 yıl memuriyete dönemez; usulüne uygun çekilen 6 ay bekler."
     },
     {
       "id": "kk-mev-15",
       "ders_id": "mevzuat",
       "modul_id": "mev-222",
-      "kavram": "222 Sayılı Kanun Öğretmen İzni vs. Yönetici ve Tek Öğretmenli Okul İzni",
-      "tanim": "İlköğretim öğretmenleri yaz tatilinde aralıksız 2 ay izinlidir. Okul müdürü ve müdür yardımcıları ise tatilde okul işlerini düzenlemek şartıyla ve sıra ile izin kullanırlar.",
+      "kavram": "İlköğretim Öğretmen Yaz Tatili İzni",
+      "tanim": "222 sayılı Kanun'a göre ilköğretim öğretmenleri yaz tatilinde aralıksız 2 ay izinlidir; müdür ve yardımcıları okul işlerini düzenleyerek sırayla izin kullanır.",
       "karistirilan_kavram": "Tek Öğretmenli Okul İzin Yetkilisi",
-      "farki": "Tek öğretmenli okullarda öğretmenin yaz tatili izni okulun korunması gözetilerek Bölge İlköğretim Müfettişleriyle İlçe Eğitim Müdürü tarafından birlikte ayarlanır."
+      "farki": "Tek öğretmenli okullarda öğretmenin yaz izni, okulun korunması gözetilerek Bölge İlköğretim Müfettişleri ile İlçe Millî Eğitim Müdürü tarafından birlikte ayarlanır."
+    },
+    {
+      "id": "kk-mev-16",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-anayasa",
+      "kavram": "Anayasa Değiştirilemez Maddeler (1–3)",
+      "tanim": "1. md. Devletin şekli (Cumhuriyet), 2. md. Cumhuriyetin nitelikleri, 3. md. bütünlük/dil/bayrak/marş/başkenttir; 4. md. bunların değiştirilmesinin teklif dahi edilemeyeceğini hükme bağlar.",
+      "karistirilan_kavram": "Başlangıç Kısmı ve 4. Madde",
+      "farki": "Değiştirilemezlik güvencesi bizzat 4. maddede yer alır; 2. madde yoluyla Başlangıç'ta belirtilen temel ilkeler de koruma altındadır."
+    },
+    {
+      "id": "kk-mev-17",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-anayasa",
+      "kavram": "Temel Hakların Sınırlandırılması (Md. 13)",
+      "tanim": "Temel hak ve hürriyetler özlerine dokunulmaksızın yalnızca Anayasa'nın ilgili maddelerinde belirtilen sebeplerle ve ancak kanunla sınırlanabilir.",
+      "karistirilan_kavram": "Temel Hakların Durdurulması (Md. 15)",
+      "farki": "Sınırlama olağan dönemde kanunla yapılır; durdurma ise yalnızca savaş, seferberlik veya OHAL'de olur ve çekirdek haklara dokunulamaz."
+    },
+    {
+      "id": "kk-mev-18",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-anayasa",
+      "kavram": "Çekirdek Haklar (Md. 15)",
+      "tanim": "Savaş ve OHAL'de bile dokunulamayan 5 hak: yaşama hakkı, maddi/manevi bütünlük, din-vicdan-düşünce açıklamaya zorlanamama, suç-cezanın geçmişe yürümemesi, masumiyet karinesi.",
+      "karistirilan_kavram": "Kişi Hürriyeti ve Konut Dokunulmazlığı",
+      "farki": "Kişi hürriyeti, konut dokunulmazlığı ve yerleşme-seyahat hürriyeti çekirdek hak değildir; OHAL'de ölçülülük ilkesiyle durdurulabilir."
+    },
+    {
+      "id": "kk-mev-19",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-anayasa",
+      "kavram": "Yasama Sorumsuzluğu",
+      "tanim": "Milletvekillerinin Meclis çalışmalarındaki oy, söz ve düşüncelerinden dolayı hiçbir zaman hukuki veya cezai sorumlu tutulamamasıdır.",
+      "karistirilan_kavram": "Yasama Dokunulmazlığı",
+      "farki": "Sorumsuzluk süreklidir ve TBMM tarafından kaldırılamaz; dokunulmazlık ise geçicidir, milletvekilliği bitince kalkar ve TBMM kararıyla kaldırılabilir."
+    },
+    {
+      "id": "kk-mev-20",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-anayasa",
+      "kavram": "Anayasa Değişikliği Nisapları",
+      "tanim": "Teklif en az 1/3 (200) milletvekiliyle yapılır; 3/5 (360) ile 2/3 (400) arası kabulde zorunlu halkoylaması, 2/3 (400) ve üstü kabulde ihtiyari halkoylaması vardır.",
+      "karistirilan_kavram": "Genel ve Özel Af Nisabı",
+      "farki": "Genel ve özel af ilanı da TBMM üye tamsayısının 3/5 (360) çoğunluğuyla alınır ancak halkoylamasına sunulmaz."
+    },
+    {
+      "id": "kk-mev-21",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-anayasa",
+      "kavram": "Olağan Cumhurbaşkanlığı Kararnamesi",
+      "tanim": "Yürütme yetkisine ilişkin konularda çıkarılır; temel haklar (kişi hakları ve siyasi haklar) düzenlenemez, kanunla çelişirse kanun uygulanır.",
+      "karistirilan_kavram": "OHAL Cumhurbaşkanlığı Kararnamesi",
+      "farki": "OHAL CBK'sı kanun hükmündedir, konu sınırlaması yoktur (çekirdek haklar hariç), aynı gün TBMM'ye sunulur ve 3 ayda görüşülmezse yürürlükten kalkar."
+    },
+    {
+      "id": "kk-mev-22",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-anayasa",
+      "kavram": "Anayasa Mahkemesi (AYM)",
+      "tanim": "15 üyeden oluşur (12'sini Cumhurbaşkanı, 3'ünü TBMM seçer); üyeler 12 yıl görev yapar ve bir kimse iki defa seçilemez.",
+      "karistirilan_kavram": "Hâkimler ve Savcılar Kurulu (HSK)",
+      "farki": "HSK 13 üyeden oluşur (Adalet Bakanı başkan, Bakan Yardımcısı doğal üye, 4 CB, 7 TBMM seçer) ve görev süresi 4 yıldır."
+    },
+    {
+      "id": "kk-mev-23",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-anayasa",
+      "kavram": "İdari Vesayet",
+      "tanim": "Merkezi idarenin, yerinden yönetim kuruluşları (belediye, üniversite, baro vb.) üzerinde yalnızca kanunla öngörülen hâllerde uyguladığı denetim yetkisidir.",
+      "karistirilan_kavram": "Hiyerarşi Yetkisi",
+      "farki": "Hiyerarşi aynı tüzel kişilik içindeki ast-üst ilişkisidir ve geneldir; idari vesayet ayrı tüzel kişilikler arasında istisnaidir ve açık kanun hükmü gerektirir."
+    },
+    {
+      "id": "kk-mev-24",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-anayasa",
+      "kavram": "Danıştay",
+      "tanim": "İdari mahkemelerce verilen kararların son inceleme mercii ve en yüksek idari danışma organıdır; üyelerinin 3/4'ünü HSK, 1/4'ünü Cumhurbaşkanı seçer.",
+      "karistirilan_kavram": "Yargıtay ve Sayıştay",
+      "farki": "Yargıtay adli yargının son inceleme merciidir (üyelerini HSK seçer); Sayıştay ise TBMM adına mali denetim yapar ve yüksek mahkeme sayılmaz."
+    },
+    {
+      "id": "kk-mev-25",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-657",
+      "kavram": "Aday Memurluk Süresi (657 DMK)",
+      "tanim": "Adaylık süresi 1 yıldan az, 2 yıldan çok olamaz; bu sürede temel eğitim, hazırlayıcı eğitim ve staj yapılır, başka kurumlara nakil yapılamaz.",
+      "karistirilan_kavram": "Asli Memurluğa Atanma",
+      "farki": "Adaylıkta başarısız olan veya aylıktan kesme/kademe ilerlemesi cezası alanın ilişiği kesilir ve sağlık nedenleri hariç 3 yıl memuriyete alınmaz."
+    },
+    {
+      "id": "kk-mev-26",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-657",
+      "kavram": "657 Disiplin Cezası Verme Yetkisi",
+      "tanim": "Uyarma, kınama ve aylıktan kesmeyi disiplin amirleri; kademe ilerlemesinin durdurulmasını disiplin kurulu kararıyla atamaya yetkili amir; çıkarmayı Yüksek Disiplin Kurulu verir.",
+      "karistirilan_kavram": "Vali ve Kaymakamın 5442 Yetkisi",
+      "farki": "5442'de kaymakam aylıktan kesme veremezken 657'de disiplin amiri sıfatıyla uyarma, kınama ve aylıktan kesme verebilir; çıkarma yetkisi yalnızca YDK'dadır."
+    },
+    {
+      "id": "kk-mev-27",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-657",
+      "kavram": "Disiplin Soruşturma Zamanaşımı",
+      "tanim": "Fiilin öğrenildiği tarihten itibaren uyarma-kınama-aylıktan kesme-kademe durdurmada 1 ay, memurluktan çıkarmada 6 ay içinde soruşturmaya başlanmalıdır.",
+      "karistirilan_kavram": "Ceza Verme Zamanaşımı (2 Yıl)",
+      "farki": "Fiilin işlendiği tarihten itibaren nihayet 2 yıl içinde disiplin cezası verilmediği takdirde ceza verme yetkisi zamanaşımına uğrar."
+    },
+    {
+      "id": "kk-mev-28",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-657",
+      "kavram": "Disiplin Savunma ve İtiraz Süresi",
+      "tanim": "Memura savunma için en az 7 gün süre verilir; verilen disiplin cezasına karşı tebliğden itibaren 7 gün içinde itiraz edilebilir.",
+      "karistirilan_kavram": "İtirazın Karara Bağlanma Süresi (30 Gün)",
+      "farki": "Savunma ve itiraz 7 gündür; itiraz mercilerinin (Disiplin Kurulu / YDK) itirazı karara bağlama süresi ise 30 gündür."
+    },
+    {
+      "id": "kk-mev-29",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-657",
+      "kavram": "Disiplin Cezalarının Özlükten Silinmesi",
+      "tanim": "Uyarma ve kınama 5 yıl, aylıktan kesme ve kademe ilerlemesinin durdurulması 10 yıl sonra atamaya yetkili amire başvurularak özlük dosyasından silinebilir.",
+      "karistirilan_kavram": "Kademe Durdurmada Ek Şart",
+      "farki": "Uyarma, kınama ve aylıktan kesmeyi atamaya yetkili amir doğrudan silebilirken; kademe ilerlemesinin durdurulmasında disiplin kurulunun görüşü alınır."
+    },
+    {
+      "id": "kk-mev-30",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-657",
+      "kavram": "Yıllık İzin Süreleri (657 DMK)",
+      "tanim": "Hizmeti 1 yıldan 10 yıla kadar (10 yıl dâhil) olan memurlara 20 gün, 10 yıldan fazla olanlara 30 gün yıllık izin verilir.",
+      "karistirilan_kavram": "İzin Devri ve Yol İzni",
+      "farki": "Cari yıl ile bir önceki yılın izni birleştirilebilir (daha önceki yıllar düşer). Zorunlu hâllerde gidiş-dönüş en çok 2+2 gün yol izni eklenebilir."
+    },
+    {
+      "id": "kk-mev-31",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-657",
+      "kavram": "Mazeret İzinleri (Md. 104)",
+      "tanim": "Doğum öncesi 8 + sonrası 8 hafta (çoğul gebelikte +2 hafta); babalık 10 gün; evlilik/ölüm 7 gün; amir takdiriyle mazeret izni yılda en çok 10+10 gündür.",
+      "karistirilan_kavram": "Süt İzni Süresi",
+      "farki": "Kadın memura analık izni bitiminden itibaren ilk 6 ayda günde 3 saat, ikinci 6 ayda günde 1,5 saat süt izni verilir; saat tercihi memura aittir."
+    },
+    {
+      "id": "kk-mev-32",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-657",
+      "kavram": "Hastalık ve Refakat İzni (Md. 105)",
+      "tanim": "Kanser/verem/akıl hastalığında 18 aya, diğer hastalıklarda 12 aya kadar (gerekirse aynı süre 1 kat uzatılır) izin verilir; refakat izni 3+3 aydır.",
+      "karistirilan_kavram": "Aylıksız Refakat İzni",
+      "farki": "Aylıklı refakat izni 3+3 = 6 aydır; bunun bitiminde memurun isteğiyle 18 aya kadar aylıksız izin ayrıca verilebilir."
+    },
+    {
+      "id": "kk-mev-33",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-657",
+      "kavram": "Aylıksız İzin Hakları (Md. 108)",
+      "tanim": "Doğum yapan memura 24 ay, eşi doğum yapan memura 24 ay, 5 hizmet yılını tamamlayan memura memuriyeti boyunca en fazla 2 defada toplam 1 yıl aylıksız izin verilebilir.",
+      "karistirilan_kavram": "Mazeret İzni ile Farkı",
+      "farki": "Aylıksız izinde maaş kesilir; 5 yıl hizmet şartlı 1 yıllık aylıksız izin en çok 2 parçada kullanılabilir (diğerlerinde bu şart yoktur)."
+    },
+    {
+      "id": "kk-mev-34",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-657",
+      "kavram": "Çekilme Sonrası Bekleme Süreleri",
+      "tanim": "Usulüne uygun çekilen 6 ay, usulsüz çekilen/müstafi 1 yıl, devir-teslim yapmadan ayrılan 3 yıl, OHAL/savaşta izinsiz ayrılan hiçbir surette dönemez.",
+      "karistirilan_kavram": "Yeniden Atanma Sınırı (2 Defa)",
+      "farki": "Kendi isteğiyle çekilen veya çekilmiş sayılanlar beklemeyi doldursa bile en fazla 2 defa yeniden memuriyete atanabilir."
+    },
+    {
+      "id": "kk-mev-35",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-657",
+      "kavram": "Başarı ve Üstün Başarı Belgesi",
+      "tanim": "Olağanüstü gayret gösteren memura bakan/vali/kaymakamca Başarı Belgesi verilir; 3 Başarı Belgesi alan Üstün Başarı Belgesi alır.",
+      "karistirilan_kavram": "Ödül Kotası (%20 vs. %10)",
+      "farki": "Üstün Başarı Belgesi alanlara en yüksek Devlet memuru aylığının %200'üne kadar ödül verilebilir; yıllık ödül kotası MEB'de binde 20 (%2), diğer kurumlarda binde 10'dur."
+    },
+    {
+      "id": "kk-mev-36",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-657",
+      "kavram": "Memurların Yasakları (657 DMK)",
+      "tanim": "Ticaret ve kazanç getirici faaliyet, siyasi partiye üye olma, grev, toplu eylem, hediye alma/menfaat sağlama ve basına izinsiz bilgi verme yasaktır.",
+      "karistirilan_kavram": "Eşin Ticari Faaliyeti Bildirimi",
+      "farki": "Memurun eşi veya reşit olmayan çocukları ticaret yapabilir; ancak memur bunu 15 gün içinde kurumuna yazılı olarak bildirmek zorundadır."
+    },
+    {
+      "id": "kk-mev-37",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-657",
+      "kavram": "Mal Bildirimi Süreleri",
+      "tanim": "Görevin başında, sonu 0 ve 5 ile biten yılların en geç Şubat ayı sonuna kadar yenilenir; önemli mal artışında 1 ay içinde ek bildirim yapılır.",
+      "karistirilan_kavram": "Mal Bildirimini Yapmama Cezası",
+      "farki": "Belirlenen sürelerde mal bildiriminde bulunmamak 657 DMK m.125/D uyarınca 'kademe ilerlemesinin durdurulması' disiplin cezasını gerektirir."
+    },
+    {
+      "id": "kk-mev-38",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-1739",
+      "kavram": "Yöneltme İlkesi (1739)",
+      "tanim": "Fertlerin eğitimleri süresince ilgi, istidat ve kabiliyetleri ölçüsünde çeşitli programlara veya okullara yöneltilerek yetiştirilmesidir.",
+      "karistirilan_kavram": "Ferdin ve Toplumun İhtiyaçları",
+      "farki": "Yöneltme rehberlik ve objektif ölçme araçlarıyla öğrenciyi uygun programa yerleştirmeye; ferdin/toplumun ihtiyaçları ise genel kalkınma ve meslek ihtiyacına odaklanır."
+    },
+    {
+      "id": "kk-mev-39",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-1739",
+      "kavram": "Süreklilik İlkesi (1739)",
+      "tanim": "Fertlerin genel ve mesleki eğitimlerinin hayat boyunca devam etmesi esastır; gençlerin yanında yetişkinlerin de sürekli eğitilmesi için tedbir alınır.",
+      "karistirilan_kavram": "Her Yerde Eğitim İlkesi",
+      "farki": "Süreklilik zaman boyutunu (yaşam boyu eğitim); her yerde eğitim ise mekân boyutunu (ev, çevre, iş yeri, özel/resmî her yer) vurgular."
+    },
+    {
+      "id": "kk-mev-40",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-1739",
+      "kavram": "Planlılık ve Bilimsellik (1739)",
+      "tanim": "Bilimsellik öğretim program ve yöntemlerinin bilimsel/teknolojik esaslara dayanması; planlılık ise eğitimin kalkınma planlarına göre düzenlenmesidir.",
+      "karistirilan_kavram": "Karma Eğitim İlkesi",
+      "farki": "Karma eğitim okullarda kız ve erkeklerin birlikte eğitim görmesini esas alır (eğitimin türü ve zorunluluklara göre yalnızca kız/erkek okulları da açılabilir)."
+    },
+    {
+      "id": "kk-mev-41",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-1739",
+      "kavram": "Örgün Eğitim Basamakları (1739)",
+      "tanim": "Okul öncesi eğitim, ilköğretim (4 yıl ilkokul + 4 yıl ortaokul), ortaöğretim (4 yıl) ve yükseköğretim olmak üzere 4 kademeden oluşur.",
+      "karistirilan_kavram": "Yaygın Eğitim",
+      "farki": "Yaygın eğitim örgün eğitime hiç girmemiş, herhangi bir kademede bulunan veya ayrılmış bireylere örgün eğitimin yanında/dışında verilen eğitimdir."
+    },
+    {
+      "id": "kk-mev-42",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-1739",
+      "kavram": "Okul Açma Yetkisi (1739 Md. 58)",
+      "tanim": "Türkiye'de ilkokul, ortaokul, lise veya dengi okullar Millî Eğitim Bakanlığının izni olmaksızın açılamaz.",
+      "karistirilan_kavram": "Diğer Bakanlıklara Bağlı Okullar",
+      "farki": "Askerî okullar hariç diğer bakanlıklara bağlı lise ve dengi okulların derece/denklikleri ile programları yine MEB'in görüş ve denetimine tabidir."
+    },
+    {
+      "id": "kk-mev-43",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-1739",
+      "kavram": "Okul-Aile İş Birliği (1739 Md. 16)",
+      "tanim": "Eğitim kurumlarının amaçlarının gerçekleştirilmesine katkıda bulunmak için okul ile aile arasında iş birliği sağlanır; bu amaçla okul-aile birlikleri kurulur.",
+      "karistirilan_kavram": "Okul-Aile Birliği Mali Denetimi",
+      "farki": "Okul-aile birlikleri okulların eğitim-öğretimle ilgili ihtiyaçlarını karşılamak üzere bağış kabul edebilir; tüm iş ve işlemleri MEB denetimine tabidir."
+    },
+    {
+      "id": "kk-mev-44",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-222",
+      "kavram": "Zorunlu İlköğretim Çağı (222)",
+      "tanim": "222 sayılı Kanun'a göre mecburi ilköğretim çağı 6–14 yaş grubundaki çocukları kapsar (5 yaşını bitiren eylül sonunda başlar, 14 yaşını bitirdiği öğretim yılı sonunda biter).",
+      "karistirilan_kavram": "Öğrenim Süresi (4+4 Yıl)",
+      "farki": "İlköğretim 4 yıl ilkokul + 4 yıl ortaokul toplam 8 yıldır; mecburi çağ ise 6–14 yaş aralığıdır."
+    },
+    {
+      "id": "kk-mev-45",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-222",
+      "kavram": "Bir Öğretmene Düşen Öğrenci Sınırı",
+      "tanim": "222 sayılı Kanun m.50 uyarınca birleştirilmiş sınıflar dâhil bir öğretmene düşecek öğrenci sayısı 40'tan fazla olamaz.",
+      "karistirilan_kavram": "Okul Uygulama Bahçesi (2–10 Dönüm)",
+      "farki": "Aynı kanunun 59. maddesinde köy okulları için ayrılacak uygulama bahçesi en az 2, en çok 10 dönüm olarak belirlenmiştir."
+    },
+    {
+      "id": "kk-mev-46",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-222",
+      "kavram": "İlköğretim Gelir Oranları (222 Md. 76)",
+      "tanim": "Devlet gelirlerinin en az %3'ü, il özel idare bütçelerinin en az %20'si ve köy bütçelerinin en az %10'u ilköğretime ayrılır.",
+      "karistirilan_kavram": "Köy ve Özel İdare Oranlarının Karışması",
+      "farki": "Sınavda en sık karıştırılan oranlar: Devlet %3 — Köy %10 — İl Özel İdaresi %20 (küçükten büyüğe 3 – 10 – 20)."
+    },
+    {
+      "id": "kk-mev-47",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-222",
+      "kavram": "Devamsızlıkta İdari Para Cezası (222)",
+      "tanim": "Çocuğunu okula göndermeyen veliye muhtar/mülki amir tebliğine rağmen devam etmezse her gün için 15 TL; buna rağmen göndermeyene 500 TL idari para cezası verilir.",
+      "karistirilan_kavram": "Cezayı Veren Merci",
+      "farki": "222 sayılı Kanun'da öngörülen idari para cezaları mahalli mülki amir (vali/kaymakam) tarafından verilir; okul müdürü ceza kesemez."
+    },
+    {
+      "id": "kk-mev-48",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-222",
+      "kavram": "Okul Çevresi 100 Metre Kuralı (222)",
+      "tanim": "Meyhane, kahvehane, kıraathane, bar, elektronik oyun merkezleri ve açık alkollü yerler okul binalarından kapıdan kapıya en az 100 metre uzak olmalıdır.",
+      "karistirilan_kavram": "Turizm Bölgeleri İstisnası",
+      "farki": "Turizmin yoğun olduğu yörelerdeki okulların tatil olduğu dönemlerde 100 metre şartı aranmaz."
+    },
+    {
+      "id": "kk-mev-49",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-222",
+      "kavram": "Öğretim Yılı Başlama ve Bitişi (222)",
+      "tanim": "Bir öğretim yılı, okulda derslerin başlamasından bir hafta önceki tarihten son sınıf sınavlarının bittiği güne kadar olan süredir; ders yılı en az 180 iş günüdür.",
+      "karistirilan_kavram": "Kayıt ve Kabul Süresi",
+      "farki": "Her yıl derslere başlamadan en az 15 gün önce muhtarlar okul müdürüyle birlikte çağ nüfusunu gösteren çizelgeyi hazırlar."
+    },
+    {
+      "id": "kk-mev-50",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-4483",
+      "kavram": "Soruşturma İzni Yetkili Merciler",
+      "tanim": "İlçede görevli memurlar için kaymakam, ilde ve merkez ilçede görevli memurlar için vali, bakanlık merkez teşkilatında görevli memurlar için en üst idari amir yetkilidir.",
+      "karistirilan_kavram": "Cumhurbaşkanı Kararıyla Atananlar",
+      "farki": "Cumhurbaşkanı kararıyla atanan memurlar ve genel müdürler hakkında soruşturma iznini Cumhurbaşkanı veya ilgili Bakan verir."
+    },
+    {
+      "id": "kk-mev-51",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-4483",
+      "kavram": "4483 Ön İnceleme Süresi (30 + 15 Gün)",
+      "tanim": "Yetkili merci, suçun öğrenilmesinden itibaren ön inceleme dâhil en geç 30 gün içinde karar verir; zorunlu hâllerde bu süre en fazla 15 gün uzatılabilir.",
+      "karistirilan_kavram": "İtiraz ve Karar Süreleri (10 Gün / 3 Ay)",
+      "farki": "İzin kararına itiraz süresi tebliğden itibaren 10 gündür; itiraz merciinin (BİM / Danıştay) karar süresi en geç 3 aydır ve karar kesindir."
+    },
+    {
+      "id": "kk-mev-52",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-4483",
+      "kavram": "4483 İtiraz Mercileri",
+      "tanim": "Vali ve kaymakam kararlarına karşı Bölge İdare Mahkemesine (BİM); Cumhurbaşkanı, bakan veya üst yöneticilerin kararlarına karşı Danıştay 2. Dairesine itiraz edilir.",
+      "karistirilan_kavram": "Kimler İtiraz Edebilir?",
+      "farki": "Soruşturma izni verilmesine karşı yalnızca memur; izin verilmemesine karşı ise Cumhuriyet başsavcılığı veya şikâyetçi 10 gün içinde itiraz edebilir."
+    },
+    {
+      "id": "kk-mev-53",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-4483",
+      "kavram": "4483 Kapsamı Dışı Suçlar",
+      "tanim": "Ağır ceza mahkemesinin görevine giren suçüstü hâlleri, 3628 sayılı Kanun (rüşvet, irtikâp, zimmet, kaçakçılık) ve işkence/eziyet suçlarında izin aranmaz.",
+      "karistirilan_kavram": "Görev Sebebiyle İşlenen Suçlar",
+      "farki": "4483 yalnızca görevleri sebebiyle işlenen suçlarda uygulanır; memurun kişisel suçlarında (ör. özel kavgada yaralama) genel hükümlere göre doğrudan soruşturma yapılır."
+    },
+    {
+      "id": "kk-mev-54",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-4483",
+      "kavram": "İhbar ve Şikâyetlerin İşleme Konulmaması",
+      "tanim": "Soyut, genel nitelikte veya somut olay/kişi göstermeyen, ad-soyad ve imza taşımayan ihbarlar işleme konulmaz.",
+      "karistirilan_kavram": "Somut Belge İçeren İsimsiz İhbar",
+      "farki": "Ad-soyad olmasa bile iddiaların sıhhati şüpheye mahal vermeyecek somut belgelerle ortaya konmuşsa ihbar işleme konulur."
+    },
+    {
+      "id": "kk-mev-55",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-4483",
+      "kavram": "4483 Müşterek Suçlarda Yetki",
+      "tanim": "Ast memur ile üst memurun aynı fiile iştiraki hâlinde soruşturma izni üst memurun bağlı olduğu merciden istenir.",
+      "karistirilan_kavram": "Memur ile Sivil Kişinin İştiraki",
+      "farki": "Memur olmayan kişiler memurla birlikte aynı suça katılsa bile memur hakkında izin süreci işletilir, yargılama aynı mahkemede görülür."
+    },
+    {
+      "id": "kk-mev-56",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-5018",
+      "kavram": "Genel Yönetim Kapsamı (5018)",
+      "tanim": "Merkezi yönetim (I Genel, II Özel, III Düzenleyici-Denetleyici cetveller), Sosyal Güvenlik Kurumları (IV) ve Mahalli İdarelerden oluşur.",
+      "karistirilan_kavram": "KİT'ler ve Meslek Kuruluşları",
+      "farki": "Kamu İktisadi Teşebbüsleri (KİT) ile baro/oda gibi meslek kuruluşları 5018 sayılı Kanun kapsamında genel yönetime dâhil değildir."
+    },
+    {
+      "id": "kk-mev-57",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-5018",
+      "kavram": "Üst Yönetici (5018 Md. 11)",
+      "tanim": "Bakanlıklarda Bakan, diğer kamu idarelerinde en üst yönetici, il özel idarelerinde vali ve belediyelerde belediye başkanıdır.",
+      "karistirilan_kavram": "Bakanın Sorumluluğu",
+      "farki": "Bakanlar mali kaynakların etkili ve ekonomik kullanımından Cumhurbaşkanına karşı sorumludur; Milli Savunma Bakanlığında üst yönetici Bakan'dır."
+    },
+    {
+      "id": "kk-mev-58",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-5018",
+      "kavram": "İç Kontrol vs. İç Denetim (5018)",
+      "tanim": "İç kontrol harcama öncesi ve süreci kapsayan mali yönetim/kontrol sistemidir; iç denetim ise nesnel güvence ve danışmanlık sağlayan bağımsız değerlendirmedir.",
+      "karistirilan_kavram": "Dış Denetim (Sayıştay)",
+      "farki": "Dış denetim harcama sonrası Sayıştay tarafından TBMM adına yapılır; iç denetçi ise sertifikalı olup üst yöneticiye bağlı çalışır."
+    },
+    {
+      "id": "kk-mev-59",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-5018",
+      "kavram": "Kamu Zararı ve Zamanaşımı (5018)",
+      "tanim": "Kamu görevlilerinin kasıt, kusur veya ihmalinden doğan kamu kaynağındaki azalmadır; zararın oluştuğu mali yılı izleyen yılbaşından itibaren 10 yılda zamanaşımına uğrar.",
+      "karistirilan_kavram": "Ödenek Üstü Harcama Cezası",
+      "farki": "Ödeneği olmadan harcama talimatı veren harcama yetkilisine, her türlü aylık/ödenek toplamının 2 katına kadar para cezası verilir."
+    },
+    {
+      "id": "kk-mev-60",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-5018",
+      "kavram": "Bütçe İlkeleri (5018 Md. 13)",
+      "tanim": "Genellik, birlik, doğruluk, samimiyet, alenilik, yıllık olma, denklik ve önceden izin alma ilkeleri esas alınır; belirli gelirlerin belirli giderlere tahsis edilmemesi (adem-i tahsis) esastır.",
+      "karistirilan_kavram": "Kesin Hesap Kanunu",
+      "farki": "Bütçe kanunu mali yıl başlamadan önce TBMM'de kabul edilir; kesin hesap kanunu ise mali yıl sonundan itibaren en geç 6 ay içinde (Haziran sonu) TBMM'ye sunulur."
+    },
+    {
+      "id": "kk-mev-61",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-5018",
+      "kavram": "Stratejik Plan ve Performans Programı",
+      "tanim": "Stratejik plan idarenin orta-uzun vadeli (genellikle 5 yıllık) misyon ve hedeflerini; performans programı ise yıllık faaliyet ve kaynak ihtiyacını gösterir.",
+      "karistirilan_kavram": "İdare Faaliyet Raporu",
+      "farki": "Stratejik plan ve performans programı uygulama öncesidir; faaliyet raporu ise yıl sonunda sonuçları kamuoyuna ve Sayıştay'a açıklayan hesap verme belgesidir."
+    },
+    {
+      "id": "kk-mev-62",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-4688",
+      "kavram": "Sendika Üyesi Olamayacaklar (4688)",
+      "tanim": "Üst yöneticiler, mülki idare amirleri, hâkim-savcılar, TSK, Emniyet, MİT, ceza infaz kurumu personeli ve 100+ personelli kurumların en üst amirleri üye olamaz.",
+      "karistirilan_kavram": "Okul Müdürü ve Müdür Yardımcısı",
+      "farki": "Okul müdürleri ve müdür yardımcıları (100+ işçi/memur çalıştıran kurum amiri yasağı kapsamına girmedikçe) sendikaya üye olabilir; ancak müfettişler ve il/ilçe MEM müdürleri olamaz."
+    },
+    {
+      "id": "kk-mev-63",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-4688",
+      "kavram": "Sendika Üyeliğinden Çekilme (30 Gün)",
+      "tanim": "Üyelikten çekilme bildirimleri kurumca 15 gün içinde sendikaya gönderilir; çekilme, kamu işverenine başvuru tarihinden itibaren 30 gün sonra geçerli olur.",
+      "karistirilan_kavram": "Başka Sendikaya Üyelik",
+      "farki": "Çekilen memur bu 30 günlük süre içinde başka bir sendikaya üye olursa, yeni üyelik 30 günlük sürenin bitiminde kazanılmış sayılır."
+    },
+    {
+      "id": "kk-mev-64",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-4688",
+      "kavram": "Toplu Sözleşme ve Hakem Kurulu",
+      "tanim": "Toplu sözleşme görüşmeleri son rakamı tek olan yılların Ağustos ayında yapılır ve 2 mali yıl geçerlidir; uzlaşmazlıkta 11 üyeli Kamu Görevlileri Hakem Kurulu 5 günde kesin karar verir.",
+      "karistirilan_kavram": "Kurum İdari Kurulu (Nisan–Ekim)",
+      "farki": "Toplu sözleşme ulusal düzeyde 2 yılda bir yapılır; Kurum İdari Kurulu ise kurum içi çalışma koşullarını görüşmek üzere yılda 2 kez (Nisan ve Ekim) toplanır."
+    },
+    {
+      "id": "kk-mev-65",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-4688",
+      "kavram": "Sendika Yöneticilerinin İzin Hakları",
+      "tanim": "Sendika/konfederasyon yönetim kurulu üyeleri isterlerse aylıksız izne ayrılır; ayrılmayan şube yönetim kurulu üyeleri haftada 1 gün izinli sayılır.",
+      "karistirilan_kavram": "İşyeri Sendika Temsilcisi İzni (4 Saat)",
+      "farki": "Şube yönetim kurulu üyesi haftada 1 gün, işyeri sendika temsilcisi ise haftada 4 saat izinli sayılır."
+    },
+    {
+      "id": "kk-mev-66",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-4688",
+      "kavram": "Sendika Kuruluş Şartları (4688)",
+      "tanim": "Sendikalar önceden izin almaksızın serbestçe kurulur; tüzük ve belgelerin merkezin bulunduğu il valiliğine verilmesiyle tüzel kişilik kazanılır.",
+      "karistirilan_kavram": "Konfederasyon Kuruluşu (5 Sendika)",
+      "farki": "Konfederasyon kurabilmek için değişik hizmet kollarında en az 5 sendikanın bir araya gelmesi gerekir."
+    },
+    {
+      "id": "kk-mev-67",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-5442",
+      "kavram": "İl, İlçe ve Köy Kurulması (5442)",
+      "tanim": "İl ve ilçe kurulması, kaldırılması, merkez ve adlarının değiştirilmesi kanunla; köy kurulması ve yerinin değiştirilmesi İçişleri Bakanlığı kararıyla yapılır.",
+      "karistirilan_kavram": "Bucak ve Sınır Değişikliği",
+      "farki": "Bir köyün başka bir ilçeye bağlanması veya il sınırlarının kısmen değiştirilmesi Cumhurbaşkanı onayı ile olur; il/ilçe kurmak mutlaka kanun gerektirir."
+    },
+    {
+      "id": "kk-mev-68",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-5442",
+      "kavram": "İl İdare Kurulu Üyeleri",
+      "tanim": "Vali başkanlığında; hukuk işleri müdürü, defterdar, millî eğitim, çevre-şehircilik, sağlık ve tarım-orman il müdürlerinden oluşur.",
+      "karistirilan_kavram": "İlçe İdare Kurulu Üyeleri",
+      "farki": "İlçe İdare Kurulunda kaymakam başkanlığında yazı işleri müdürü, malmüdürü, hükümet hekimi, ilçe MEM müdürü ve tarım-orman müdürü yer alır (hukuk işleri müdürü yoktur)."
+    },
+    {
+      "id": "kk-mev-69",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-5442",
+      "kavram": "Valinin Askerî Yardım İsteme Yetkisi",
+      "tanim": "Vali, ilde olağanüstü durumlarda kolluk kuvvetleri yetersiz kalırsa en yakın kara, deniz ve hava komutanlığından askerî yardım isteyebilir; komutan gecikmeksizin yerine getirir.",
+      "karistirilan_kavram": "Kaymakamın Yetkisi",
+      "farki": "Kaymakam doğrudan askerî birliklerden yardım isteyemez; olağanüstü durumlarda durumu derhal valiye bildirerek valilik aracılığıyla yardım talep eder."
+    },
+    {
+      "id": "kk-mev-70",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-5442",
+      "kavram": "Vali ve Kaymakamın Yazışma Usulü",
+      "tanim": "Vali bakanlıklarla doğrudan yazışır; kaymakam ise olağan hâllerde ilçe işleri için valilik aracılığıyla yazışır, ancak olağanüstü hâllerde bakanlıklarla doğrudan yazışıp valiye bilgi verir.",
+      "karistirilan_kavram": "Şube Başkanlarının Yazışması",
+      "farki": "İl/ilçe idare şube başkanları tereddüt ettikleri hususları vali veya kaymakamı atlayarak doğrudan bakanlığa soramazlar."
+    },
+    {
+      "id": "kk-mev-71",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-5442",
+      "kavram": "Vali ve Kaymakamın Denetim Yetkisi",
+      "tanim": "Vali ve kaymakam, adli ve askerî teşkilat hariç il/ilçedeki tüm genel ve özel idareleri, devlet dairelerini ve kurumları denetleyebilir.",
+      "karistirilan_kavram": "Denetim Dışı Kurumlar",
+      "farki": "Adli yargı organları (mahkemeler/savcılıklar) ve askerî birlikler mülki idare amirlerinin denetim yetkisi dışındadır."
+    },
+    {
+      "id": "kk-mev-72",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-cbk1",
+      "kavram": "MEB Merkez Hizmet Birimleri",
+      "tanim": "Temel Eğitim, Ortaöğretim, MTEGM, Din Öğretimi, ÖERGM, HBÖGM, Özel Öğretim Kurumları GM, YEĞİTEK, Ölçme-Değerlendirme, Personel, Destek Hizmetleri ve Hukuk GM'den oluşur.",
+      "karistirilan_kavram": "Mülga (Kaldırılan) Birimler",
+      "farki": "Bilgi İşlem Dairesi Başkanlığı ve İnşaat-Emlak Dairesi Başkanlığı genel müdürlüğe dönüştürülmüş; Öğretmen Yetiştirme ve Geliştirme GM 7528 sayılı Kanun'la Millî Eğitim Akademisine devredilmiştir."
+    },
+    {
+      "id": "kk-mev-73",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-cbk1",
+      "kavram": "Teftiş Kurulu Başkanlığı (1 Sayılı CBK)",
+      "tanim": "Doğrudan Bakana bağlı olup Bakanın emri veya onayı üzerine rehberlik, denetim, inceleme ve soruşturma faaliyetlerini yürütür.",
+      "karistirilan_kavram": "Strateji Geliştirme Başkanlığı",
+      "farki": "Teftiş Kurulu denetim ve soruşturma yapar; Strateji Geliştirme Başkanlığı ise 5018 kapsamında bütçe, stratejik planlama ve ön mali kontrol görevlerini yürütür."
+    },
+    {
+      "id": "kk-mev-74",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-cbk1",
+      "kavram": "Millî Eğitim Şûrası",
+      "tanim": "Millî Eğitim Bakanlığının en yüksek danışma kuruludur; eğitim sistemini geliştirmek ve niteliğini yükseltmek için tavsiye kararları alır.",
+      "karistirilan_kavram": "Talim ve Terbiye Kurulu",
+      "farki": "Millî Eğitim Şûrası periyodik toplanan en yüksek danışma kuruludur; TTKB ise sürekli çalışan bilimsel inceleme, program/kitap onay danışma organıdır."
+    },
+    {
+      "id": "kk-mev-75",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-cbk1",
+      "kavram": "YEĞİTEK vs. Ölçme Değerlendirme GM",
+      "tanim": "YEĞİTEK (Yenilik ve Eğitim Teknolojileri GM) EBA, FATİH ve eğitim teknolojilerini yönetir; Ölçme Değerlendirme ve Sınav Hizmetleri GM merkezî sınavları (LGS vb.) yürütür.",
+      "karistirilan_kavram": "Bilgi İşlem Genel Müdürlüğü",
+      "farki": "Bilgi İşlem GM Bakanlığın kurumsal bilişim altyapısını (MEBBİS, e-Okul) yürütür; YEĞİTEK ise doğrudan öğretim teknolojileri ve dijital eğitim içeriklerinden sorumludur."
+    },
+    {
+      "id": "kk-mev-76",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-3071",
+      "kavram": "Dilekçede Zorunlu Unsurlar (3071)",
+      "tanim": "Dilekçede dilekçe sahibinin adı-soyadı, imzası ve iş veya ikametgâh adresinin bulunması zorunludur.",
+      "karistirilan_kavram": "İncelenemeyecek Dilekçeler",
+      "farki": "Belli bir konuyu ihtiva etmeyenler, yargı mercilerinin görevine girenler ve zorunlu unsurları (ad-soyad, imza, adres) taşımayan dilekçeler incelenemez."
+    },
+    {
+      "id": "kk-mev-77",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-3071",
+      "kavram": "Yanlış Makama Verilen Dilekçe (3071)",
+      "tanim": "Konusuyla ilgili olmayan bir idari makama verilen dilekçe, bu makam tarafından yetkili idari makama gönderilir ve durum dilekçe sahibine de bildirilir.",
+      "karistirilan_kavram": "Reddedilip İade Edilme",
+      "farki": "Yanlış makama verilen dilekçe 'görevimiz değil' denilerek reddedilmez; yetkili makama sevk edilip başvurucuya bilgi verilmesi zorunludur."
+    },
+    {
+      "id": "kk-mev-78",
+      "ders_id": "mevzuat",
+      "modul_id": "mev-3071",
+      "kavram": "Yabancıların Dilekçe Hakkı (3071)",
+      "tanim": "Türkiye'de ikamet eden yabancılar, karşılıklılık esası gözetilmek ve dilekçelerinin Türkçe yazılması şartıyla 3071 sayılı Kanun'dan yararlanabilir.",
+      "karistirilan_kavram": "Türk Vatandaşlarının Başvurusu",
+      "farki": "Yabancılar için 3 şart birlikte aranır: Türkiye'de ikamet + karşılıklılık (mütekabiliyet) + Türkçe yazım."
     }
   ]
 }

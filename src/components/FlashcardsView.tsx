@@ -2,13 +2,15 @@ import React, { useEffect, useMemo, useState } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
+  Check,
   CheckCircle2,
-  GitCompareArrows,
+  List,
   RotateCw,
   Search,
   Shuffle,
+  X,
 } from 'lucide-react';
-import { MODULE_MAP, portalData, SUBJECT_MAP, SUBJECTS } from '../data/dataLoader';
+import { portalData, SUBJECT_MAP, SUBJECTS } from '../data/dataLoader';
 import type { FlashcardStatus, StudyState, SubjectId } from '../types';
 
 interface FlashcardsViewProps {
@@ -16,22 +18,47 @@ interface FlashcardsViewProps {
   onSetStatus: (cardId: string, status: FlashcardStatus | null) => void;
 }
 
+function getUnitShortLabel(dersId: SubjectId, modulId: string): string {
+  const subj = SUBJECT_MAP[dersId];
+  const unit = subj?.units.find((u) => u.id === modulId);
+  if (!unit) return modulId;
+  // Compact label for card header (e.g. "657 Sayılı DMK", "Modül 1", etc.)
+  return unit.title.length > 34 ? `${unit.title.slice(0, 32)}…` : unit.title;
+}
+
 export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
   state,
   onSetStatus,
 }) => {
   const [selectedSubject, setSelectedSubject] = useState<SubjectId | 'all'>('all');
+  const [selectedUnit, setSelectedUnit] = useState<string>('all');
   const [statusFilter, setStatusFilter] = useState<'all' | 'review' | 'learned'>('review');
   const [query, setQuery] = useState<string>('');
+  const [showSearch, setShowSearch] = useState<boolean>(false);
+  const [showDirectory, setShowDirectory] = useState<boolean>(false);
   const [cardIndex, setCardIndex] = useState<number>(0);
   const [isFlipped, setIsFlipped] = useState<boolean>(false);
   const [shuffledOrder, setShuffledOrder] = useState<string[] | null>(null);
   const [touchStartX, setTouchStartX] = useState<number | null>(null);
 
+  // Available units for the currently selected subject (only those that have cards)
+  const subjectUnits = useMemo(() => {
+    if (selectedSubject === 'all') return [];
+    const subj = SUBJECT_MAP[selectedSubject];
+    if (!subj) return [];
+    const cardModuls = new Set(
+      portalData.flashcards
+        .filter((c) => c.ders_id === selectedSubject)
+        .map((c) => c.modul_id)
+    );
+    return subj.units.filter((u) => cardModuls.has(u.id));
+  }, [selectedSubject]);
+
   const filteredCards = useMemo(() => {
     const qLower = query.trim().toLocaleLowerCase('tr-TR');
     let list = portalData.flashcards.filter((card) => {
       if (selectedSubject !== 'all' && card.ders_id !== selectedSubject) return false;
+      if (selectedUnit !== 'all' && card.modul_id !== selectedUnit) return false;
       const st = state.flashcardStatus[card.id];
       if (statusFilter === 'learned' && st !== 'learned') return false;
       if (statusFilter === 'review' && st === 'learned') return false;
@@ -51,35 +78,51 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
     }
 
     return list;
-  }, [selectedSubject, statusFilter, query, state.flashcardStatus, shuffledOrder]);
+  }, [
+    selectedSubject,
+    selectedUnit,
+    statusFilter,
+    query,
+    state.flashcardStatus,
+    shuffledOrder,
+  ]);
 
   useEffect(() => {
     setCardIndex(0);
     setIsFlipped(false);
-  }, [selectedSubject, statusFilter, query]);
+  }, [selectedSubject, selectedUnit, statusFilter, query]);
 
   const safeIndex = Math.min(cardIndex, Math.max(0, filteredCards.length - 1));
   const currentCard = filteredCards[safeIndex] ?? null;
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) {
-        return;
-      }
-      if (e.code === 'Space' && currentCard) {
+      const tag = (e.target as HTMLElement | null)?.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+      if (e.code === 'Space') {
         e.preventDefault();
         setIsFlipped((f) => !f);
-      } else if (e.key === 'ArrowRight' && filteredCards.length > 0) {
+      } else if (e.key === 'ArrowRight') {
         setIsFlipped(false);
-        setCardIndex((i) => (i + 1) % filteredCards.length);
-      } else if (e.key === 'ArrowLeft' && filteredCards.length > 0) {
+        setCardIndex((prev) =>
+          filteredCards.length ? (prev + 1) % filteredCards.length : 0
+        );
+      } else if (e.key === 'ArrowLeft') {
         setIsFlipped(false);
-        setCardIndex((i) => (i - 1 + filteredCards.length) % filteredCards.length);
+        setCardIndex((prev) =>
+          filteredCards.length
+            ? (prev - 1 + filteredCards.length) % filteredCards.length
+            : 0
+        );
       }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [currentCard, filteredCards.length]);
+  }, [filteredCards.length]);
+
+  const learnedCount = portalData.flashcards.filter(
+    (c) => state.flashcardStatus[c.id] === 'learned'
+  ).length;
 
   const handleShuffle = () => {
     const ids = portalData.flashcards.map((c) => c.id);
@@ -92,308 +135,418 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
     setIsFlipped(false);
   };
 
-  const learnedTotal = Object.values(state.flashcardStatus).filter(
-    (s) => s === 'learned'
-  ).length;
+  const goNext = () => {
+    if (!filteredCards.length) return;
+    setIsFlipped(false);
+    setCardIndex((prev) => (prev + 1) % filteredCards.length);
+  };
+
+  const goPrev = () => {
+    if (!filteredCards.length) return;
+    setIsFlipped(false);
+    setCardIndex((prev) => (prev - 1 + filteredCards.length) % filteredCards.length);
+  };
+
+  const markCard = (status: FlashcardStatus) => {
+    if (!currentCard) return;
+    onSetStatus(currentCard.id, status);
+    setIsFlipped(false);
+    if (statusFilter === 'review' && status === 'learned') {
+      // Filtered list shrinks by 1, keep index within bounds
+      setCardIndex((prev) => Math.min(prev, Math.max(0, filteredCards.length - 2)));
+    } else if (filteredCards.length > 1) {
+      setCardIndex((prev) => (prev + 1) % filteredCards.length);
+    }
+  };
+
+  const progressPct =
+    filteredCards.length > 0
+      ? Math.round(((safeIndex + 1) / filteredCards.length) * 100)
+      : 0;
 
   return (
-    <div className="space-y-6">
-      <div className="rounded-xl border border-slate-200 bg-white p-6 space-y-4">
-        <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
-          <div>
-            <h1 className="font-academic text-2xl font-bold text-[#1E3A5F]">
-              Karşılaştırmalı Kavram Kartları (Tüm EKYS Dersleri)
-            </h1>
-            <p className="text-sm text-slate-600">
-              Ön yüzde sınav kavramı, arka yüzde resmî kaynak tanımı ve en sık
-              karıştırılan kavramla net farkı yer alır.
-            </p>
-          </div>
-          <div className="flex items-center gap-2.5">
-            <span className="rounded-lg bg-[#EEF2F7] px-3 py-1.5 text-xs font-bold text-[#1E3A5F]">
-              {learnedTotal} / {portalData.flashcards.length} Öğrenildi
-            </span>
-            <button
-              onClick={handleShuffle}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer"
-            >
-              <Shuffle className="h-3.5 w-3.5" />
-              Karıştır
-            </button>
-          </div>
+    <div className="mx-auto max-w-2xl space-y-4">
+      {/* Row 1: Calm borderless header + 3 subtle utility icons */}
+      <div className="flex items-center justify-between gap-2">
+        <div className="flex items-baseline gap-2.5 min-w-0">
+          <h1 className="font-academic text-xl sm:text-2xl font-bold text-[#1E3A5F] truncate">
+            Kavram Kartları
+          </h1>
+          <span className="text-xs font-medium text-slate-500 tabular-nums shrink-0">
+            {learnedCount}/{portalData.flashcards.length} öğrenildi
+          </span>
         </div>
 
-        {/* 5-Subject Filter Pills (horizontal swipe on mobile) */}
-        <div className="flex flex-nowrap overflow-x-auto no-scrollbar gap-2 pb-1 sm:flex-wrap sm:pb-0">
+        <div className="flex items-center gap-1.5 shrink-0">
           <button
-            onClick={() => setSelectedSubject('all')}
-            className={`shrink-0 whitespace-nowrap rounded-full px-3.5 py-2 sm:py-1.5 text-xs font-semibold transition cursor-pointer ${
-              selectedSubject === 'all'
-                ? 'bg-[#1E3A5F] text-white'
-                : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+            type="button"
+            onClick={() => {
+              setShowSearch((v) => !v);
+              if (showSearch) setQuery('');
+            }}
+            className={`inline-flex h-9 w-9 items-center justify-center rounded-lg border transition cursor-pointer ${
+              showSearch || query
+                ? 'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F]'
+                : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
             }`}
+            title="Kartlarda ara"
+            aria-label="Kartlarda ara"
           >
-            Tüm Dersler ({portalData.flashcards.length})
+            <Search className="h-4 w-4" />
           </button>
-          {SUBJECTS.map((s) => {
-            const count = portalData.flashcards.filter((c) => c.ders_id === s.id).length;
-            return (
-              <button
-                key={s.id}
-                onClick={() => setSelectedSubject(s.id)}
-                className={`shrink-0 whitespace-nowrap rounded-full px-3.5 py-2 sm:py-1.5 text-xs font-semibold transition cursor-pointer ${
-                  selectedSubject === s.id
-                    ? 'bg-[#1E3A5F] text-white'
-                    : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
-                }`}
-              >
-                {s.shortName} ({count})
-              </button>
-            );
-          })}
-        </div>
-
-        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between pt-2 border-t border-slate-100">
-          <div className="relative flex-1 max-w-md">
-            <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
-            <input
-              type="text"
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder="Kavram, kanun veya fark ara (ör. 4483, SDB3, Lozan)..."
-              className="w-full rounded-lg border border-slate-200 bg-white py-2 pl-9 pr-3 text-sm text-slate-800 placeholder:text-slate-400 focus:border-[#1E3A5F] focus:outline-none"
-            />
-          </div>
-
-          <div className="inline-flex rounded-lg border border-slate-200 bg-slate-50 p-1 text-xs font-semibold">
-            {(
-              [
-                { id: 'all', label: 'Tümü' },
-                { id: 'review', label: 'Tekrar Edilecek' },
-                { id: 'learned', label: 'Öğrenildi' },
-              ] as const
-            ).map((tab) => (
-              <button
-                key={tab.id}
-                onClick={() => setStatusFilter(tab.id)}
-                className={`rounded-md px-3 py-1.5 transition cursor-pointer ${
-                  statusFilter === tab.id
-                    ? 'bg-[#1E3A5F] text-white'
-                    : 'text-slate-600 hover:text-slate-900'
-                }`}
-              >
-                {tab.label}
-              </button>
-            ))}
-          </div>
+          <button
+            type="button"
+            onClick={handleShuffle}
+            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 hover:text-[#1E3A5F] transition cursor-pointer"
+            title="Kartları karıştır"
+            aria-label="Kartları karıştır"
+          >
+            <Shuffle className="h-4 w-4" />
+          </button>
+          <button
+            type="button"
+            onClick={() => setShowDirectory((v) => !v)}
+            className={`inline-flex h-9 w-9 items-center justify-center rounded-lg border transition cursor-pointer ${
+              showDirectory
+                ? 'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F]'
+                : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+            }`}
+            title="Kart dizinini aç/kapat"
+            aria-label="Kart dizinini aç/kapat"
+          >
+            <List className="h-4 w-4" />
+          </button>
         </div>
       </div>
 
+      {/* Optional Inline Search (hidden by default) */}
+      {showSearch && (
+        <div className="relative">
+          <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+          <input
+            type="text"
+            autoFocus
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Kavram, kanun veya anahtar kelime ara..."
+            className="w-full rounded-xl border border-slate-200 bg-white py-2.5 pl-9 pr-9 text-sm text-slate-800 placeholder:text-slate-400 focus:border-[#1E3A5F] focus:outline-none"
+          />
+          {query && (
+            <button
+              type="button"
+              onClick={() => setQuery('')}
+              className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded p-1 text-slate-400 hover:text-slate-600 cursor-pointer"
+              aria-label="Aramayı temizle"
+            >
+              <X className="h-4 w-4" />
+            </button>
+          )}
+        </div>
+      )}
+
+      {/* Row 2: Single compact filter strip (subjects + status segmented control) */}
+      <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+        <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+          <button
+            type="button"
+            onClick={() => {
+              setSelectedSubject('all');
+              setSelectedUnit('all');
+            }}
+            className={`shrink-0 whitespace-nowrap rounded-full px-3 py-1.5 text-xs font-semibold transition cursor-pointer ${
+              selectedSubject === 'all'
+                ? 'bg-[#1E3A5F] text-white'
+                : 'bg-white border border-slate-200 text-slate-600 hover:bg-slate-50'
+            }`}
+          >
+            Tümü
+          </button>
+          {SUBJECTS.map((s) => (
+            <button
+              key={s.id}
+              type="button"
+              onClick={() => {
+                setSelectedSubject(s.id);
+                setSelectedUnit('all');
+              }}
+              className={`shrink-0 whitespace-nowrap rounded-full px-3 py-1.5 text-xs font-semibold transition cursor-pointer ${
+                selectedSubject === s.id
+                  ? 'bg-[#1E3A5F] text-white'
+                  : 'bg-white border border-slate-200 text-slate-600 hover:bg-slate-50'
+              }`}
+            >
+              {s.shortName}
+            </button>
+          ))}
+        </div>
+
+        <div className="inline-flex self-start sm:self-auto shrink-0 rounded-lg border border-slate-200 bg-white p-0.5 text-xs font-semibold">
+          {(
+            [
+              ['review', 'Tekrar'],
+              ['learned', 'Öğrenildi'],
+              ['all', 'Tümü'],
+            ] as const
+          ).map(([val, lbl]) => (
+            <button
+              key={val}
+              type="button"
+              onClick={() => setStatusFilter(val)}
+              className={`rounded-md px-2.5 py-1 transition cursor-pointer ${
+                statusFilter === val
+                  ? 'bg-[#1E3A5F] text-white'
+                  : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              {lbl}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      {/* Optional Unit / Law sub-filter when a specific subject is selected */}
+      {subjectUnits.length > 1 && (
+        <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+          <button
+            type="button"
+            onClick={() => setSelectedUnit('all')}
+            className={`shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1 text-[11px] font-semibold transition cursor-pointer ${
+              selectedUnit === 'all'
+                ? 'bg-[#EEF2F7] text-[#1E3A5F]'
+                : 'text-slate-500 hover:bg-slate-100'
+            }`}
+          >
+            Tüm Üniteler
+          </button>
+          {subjectUnits.map((u) => (
+            <button
+              key={u.id}
+              type="button"
+              onClick={() => setSelectedUnit(u.id)}
+              className={`shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1 text-[11px] font-semibold transition cursor-pointer ${
+                selectedUnit === u.id
+                  ? 'bg-[#EEF2F7] text-[#1E3A5F]'
+                  : 'text-slate-500 hover:bg-slate-100'
+              }`}
+            >
+              {u.title.length > 26 ? `${u.title.slice(0, 24)}…` : u.title}
+            </button>
+          ))}
+        </div>
+      )}
+
+      {/* Main Card Stage */}
       {!currentCard ? (
-        <div className="rounded-xl border border-dashed border-slate-300 bg-slate-50/50 py-14 text-center">
-          <p className="text-sm font-semibold text-slate-700">
-            Seçili filtrelere uygun kavram kartı bulunamadı.
+        <div className="rounded-2xl border border-slate-200 bg-white py-14 px-6 text-center space-y-2">
+          <CheckCircle2 className="mx-auto h-9 w-9 text-emerald-600" />
+          <p className="text-sm font-semibold text-slate-800">
+            {statusFilter === 'review' && !query
+              ? 'Bu filtredeki tüm kartları öğrendin!'
+              : 'Seçili filtreye uygun kart bulunamadı.'}
           </p>
+          {statusFilter === 'review' && !query && (
+            <button
+              type="button"
+              onClick={() => setStatusFilter('all')}
+              className="mt-1 inline-flex items-center rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-semibold text-[#1E3A5F] hover:bg-slate-50 cursor-pointer"
+            >
+              Tüm Kartları Göster
+            </button>
+          )}
         </div>
       ) : (
-        <div className="mx-auto max-w-3xl space-y-5">
-          <div className="flex items-center justify-between text-xs font-semibold text-slate-500">
-            <span>
-              Kart {safeIndex + 1} / {filteredCards.length}
-            </span>
-            <span>Çevirmek için karta tıklayın veya Boşluk (Space) tuşuna basın</span>
+        <div className="space-y-4">
+          {/* Thin progress bar + single counter */}
+          <div className="space-y-1.5">
+            <div className="flex items-center justify-between text-xs text-slate-500">
+              <span className="font-semibold text-slate-700 tabular-nums">
+                {safeIndex + 1} / {filteredCards.length}
+              </span>
+              <span className="truncate max-w-[70%] text-right">
+                {SUBJECT_MAP[currentCard.ders_id]?.shortName} •{' '}
+                {getUnitShortLabel(currentCard.ders_id, currentCard.modul_id)}
+              </span>
+            </div>
+            <div className="h-1 w-full overflow-hidden rounded-full bg-slate-200/80">
+              <div
+                className="h-full rounded-full bg-[#1E3A5F] transition-all duration-300"
+                style={{ width: `${progressPct}%` }}
+              />
+            </div>
           </div>
 
+          {/* Clean Calm Card (no nested boxes, no loud gradients) */}
           <div
-            className="flip-perspective cursor-pointer select-none"
             onClick={() => setIsFlipped((f) => !f)}
             onTouchStart={(e) => setTouchStartX(e.touches[0]?.clientX ?? null)}
             onTouchEnd={(e) => {
-              if (touchStartX === null || filteredCards.length < 2) return;
+              if (touchStartX === null) return;
               const endX = e.changedTouches[0]?.clientX ?? touchStartX;
-              const delta = endX - touchStartX;
+              const diff = endX - touchStartX;
               setTouchStartX(null);
-              if (Math.abs(delta) > 55) {
-                setIsFlipped(false);
-                setCardIndex((i) =>
-                  delta < 0
-                    ? (i + 1) % filteredCards.length
-                    : (i - 1 + filteredCards.length) % filteredCards.length
-                );
+              if (Math.abs(diff) > 55) {
+                if (diff < 0) goNext();
+                else goPrev();
               }
             }}
+            role="button"
+            tabIndex={0}
+            aria-label={isFlipped ? 'Kartın ön yüzünü göster' : 'Kartın arka yüzünü göster'}
+            className={`relative rounded-2xl border bg-white p-6 sm:p-9 min-h-[310px] sm:min-h-[340px] flex flex-col justify-between shadow-2xs transition cursor-pointer select-none ${
+              isFlipped
+                ? 'border-slate-200 border-t-[3px] border-t-[#C9A227]'
+                : 'border-slate-200 hover:border-slate-300'
+            }`}
           >
-            <div
-              className={`flip-card-inner min-h-[290px] sm:min-h-[340px] ${
-                isFlipped ? 'is-flipped' : ''
-              }`}
-            >
-              <div className="flip-face absolute inset-0 flex flex-col justify-between rounded-2xl border-2 border-[#1E3A5F]/15 bg-white p-5 sm:p-6 shadow-sm">
-                <div className="flex items-center justify-between gap-2">
-                  <span className="rounded-md bg-[#1E3A5F] px-2.5 py-1 text-xs font-bold text-white">
-                    {SUBJECT_MAP[currentCard.ders_id]?.shortName}
-                    {MODULE_MAP[currentCard.modul_id]
-                      ? ` • M${MODULE_MAP[currentCard.modul_id].no}`
-                      : ''}
+            {!isFlipped ? (
+              /* FRONT: Only 3 clean elements */
+              <>
+                <div className="flex items-center justify-between text-xs text-slate-500">
+                  <span className="font-medium">
+                    {SUBJECT_MAP[currentCard.ders_id]?.code} •{' '}
+                    {getUnitShortLabel(currentCard.ders_id, currentCard.modul_id)}
                   </span>
                   {state.flashcardStatus[currentCard.id] === 'learned' && (
-                    <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 text-xs font-semibold text-emerald-800">
-                      <CheckCircle2 className="h-3.5 w-3.5" /> Öğrenildi
+                    <span
+                      className="inline-flex h-5 w-5 items-center justify-center rounded-full bg-emerald-50 text-emerald-700"
+                      title="Öğrenildi"
+                    >
+                      <Check className="h-3.5 w-3.5" />
                     </span>
                   )}
                 </div>
 
-                <div className="my-auto py-6 text-center space-y-4">
-                  <div className="text-xs font-bold uppercase tracking-widest text-[#8E6F10]">
-                    EKYS KARŞILAŞTIRMALI KAVRAM
-                  </div>
-                  <h2 className="font-academic text-2xl sm:text-3xl font-bold text-[#1E3A5F] leading-snug">
+                <div className="my-auto py-6 text-center space-y-3">
+                  <h2 className="font-academic text-2xl sm:text-3xl font-bold leading-snug text-[#1E3A5F]">
                     {currentCard.kavram}
                   </h2>
-                  <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-4 py-1.5 text-xs text-slate-600">
-                    <GitCompareArrows className="h-3.5 w-3.5 text-[#C9A227]" />
-                    Karıştırılan:{' '}
-                    <strong className="text-slate-800">
-                      {currentCard.karistirilan_kavram}
-                    </strong>
-                  </div>
-                </div>
-
-                <div className="flex items-center justify-center gap-1.5 text-xs font-semibold text-[#1E3A5F]">
-                  <RotateCw className="h-3.5 w-3.5" />
-                  Tanımı ve Farkı Görmek İçin Çevir
-                </div>
-              </div>
-
-              <div className="flip-face flip-face-back absolute inset-0 flex flex-col justify-between rounded-2xl border-2 border-[#C9A227] bg-white p-5 sm:p-6 shadow-sm overflow-y-auto">
-                <div className="space-y-4">
-                  <div className="flex items-center justify-between gap-2 border-b border-slate-100 pb-3">
-                    <h3 className="font-academic text-lg font-bold text-[#1E3A5F]">
-                      {currentCard.kavram}
-                    </h3>
-                    <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
-                      Arka Yüz
-                    </span>
-                  </div>
-
-                  <div className="space-y-1.5">
-                    <div className="text-[11px] font-bold uppercase tracking-wider text-slate-500">
-                      Resmî Kaynak Tanımı
-                    </div>
-                    <p className="text-sm sm:text-[15px] leading-relaxed text-slate-800">
-                      {currentCard.tanim}
+                  {currentCard.karistirilan_kavram && (
+                    <p className="text-sm text-slate-500 leading-snug">
+                      Karıştırılan:{' '}
+                      <span className="font-medium text-slate-700">
+                        {currentCard.karistirilan_kavram}
+                      </span>
                     </p>
-                  </div>
+                  )}
+                </div>
 
-                  <div className="rounded-xl border border-[#E8D595] bg-[#FBF6E6]/75 p-4 space-y-1.5">
-                    <div className="flex items-center gap-1.5 text-xs font-bold text-[#8E6F10]">
-                      <GitCompareArrows className="h-4 w-4" />
-                      Karıştırılan Kavramla Farkı ({currentCard.karistirilan_kavram})
+                <div className="flex justify-end text-slate-300">
+                  <RotateCw className="h-4 w-4" />
+                </div>
+              </>
+            ) : (
+              /* BACK: Only 2 clean blocks (Definition + Left-bordered Difference) */
+              <div className="flex flex-1 flex-col justify-between gap-5">
+                <div className="space-y-2.5">
+                  <div className="text-xs font-semibold text-slate-500">
+                    {currentCard.kavram}
+                  </div>
+                  <p className="text-[15px] sm:text-base leading-relaxed text-slate-800">
+                    {currentCard.tanim}
+                  </p>
+                </div>
+
+                {currentCard.farki && (
+                  <div className="border-l-2 border-[#C9A227] pl-3.5 space-y-1">
+                    <div className="text-xs font-semibold text-[#8E6F10]">
+                      Farkı — {currentCard.karistirilan_kavram}
                     </div>
-                    <p className="text-sm leading-relaxed text-slate-800">
+                    <p className="text-sm leading-relaxed text-slate-700">
                       {currentCard.farki}
                     </p>
                   </div>
-                </div>
-
-                <div className="pt-3 text-center text-xs text-slate-400">
-                  Ön yüze dönmek için karta tıklayın
-                </div>
+                )}
               </div>
-            </div>
+            )}
           </div>
 
-          <div className="flex flex-wrap items-center justify-between gap-3">
+          {/* Single-row Contextual Action Bar (never wraps awkwardly on mobile) */}
+          <div className="flex items-center gap-2">
             <button
-              onClick={() => {
-                setIsFlipped(false);
-                setCardIndex(
-                  (i) => (i - 1 + filteredCards.length) % filteredCards.length
-                );
-              }}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer"
+              type="button"
+              onClick={goPrev}
+              aria-label="Önceki kart"
+              className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 hover:text-[#1E3A5F] active:scale-95 transition cursor-pointer"
             >
-              <ArrowLeft className="h-4 w-4" />
-              Önceki
+              <ArrowLeft className="h-5 w-5" />
             </button>
 
-            <div className="flex items-center gap-2">
+            {!isFlipped ? (
               <button
-                onClick={() => {
-                  onSetStatus(currentCard.id, 'review');
-                  setIsFlipped(false);
-                  if (filteredCards.length > 1) {
-                    setCardIndex((i) => (i + 1) % filteredCards.length);
-                  }
-                }}
-                className={`rounded-lg border px-4 py-2.5 text-xs font-semibold transition cursor-pointer ${
-                  state.flashcardStatus[currentCard.id] === 'review'
-                    ? 'border-amber-400 bg-amber-50 text-amber-900'
-                    : 'border-slate-200 bg-white text-slate-700 hover:border-amber-300 hover:bg-amber-50/50'
-                }`}
+                type="button"
+                onClick={() => setIsFlipped(true)}
+                className="flex-1 h-12 rounded-xl bg-[#1E3A5F] text-sm font-semibold text-white hover:bg-[#162C49] active:scale-[0.99] transition cursor-pointer"
               >
-                Tekrar Et
+                Cevabı Göster
               </button>
-              <button
-                onClick={() => {
-                  onSetStatus(currentCard.id, 'learned');
-                  setIsFlipped(false);
-                  if (filteredCards.length > 1) {
-                    setCardIndex((i) => (i + 1) % filteredCards.length);
-                  }
-                }}
-                className={`inline-flex items-center gap-1.5 rounded-lg px-4 py-2.5 text-xs font-bold transition cursor-pointer ${
-                  state.flashcardStatus[currentCard.id] === 'learned'
-                    ? 'bg-emerald-700 text-white'
-                    : 'bg-[#1E3A5F] text-white hover:bg-[#162C49]'
-                }`}
-              >
-                <CheckCircle2 className="h-4 w-4" />
-                Öğrendim
-              </button>
-            </div>
+            ) : (
+              <div className="grid flex-1 grid-cols-2 gap-2">
+                <button
+                  type="button"
+                  onClick={() => markCard('review')}
+                  className="h-12 rounded-xl border border-amber-300 bg-amber-50/80 text-sm font-semibold text-amber-900 hover:bg-amber-100 active:scale-[0.99] transition cursor-pointer"
+                >
+                  Tekrar Et
+                </button>
+                <button
+                  type="button"
+                  onClick={() => markCard('learned')}
+                  className="h-12 rounded-xl bg-emerald-600 text-sm font-semibold text-white hover:bg-emerald-700 active:scale-[0.99] transition cursor-pointer"
+                >
+                  Öğrendim
+                </button>
+              </div>
+            )}
 
             <button
-              onClick={() => {
-                setIsFlipped(false);
-                setCardIndex((i) => (i + 1) % filteredCards.length);
-              }}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-4 py-2.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer"
+              type="button"
+              onClick={goNext}
+              aria-label="Sonraki kart"
+              className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 hover:text-[#1E3A5F] active:scale-95 transition cursor-pointer"
             >
-              Sonraki
-              <ArrowRight className="h-4 w-4" />
+              <ArrowRight className="h-5 w-5" />
             </button>
           </div>
         </div>
       )}
 
-      {filteredCards.length > 0 && (
-        <div className="rounded-xl border border-slate-200 bg-white p-5 space-y-3">
-          <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500">
-            Hızlı Kart Dizini ({filteredCards.length} kart)
-          </h3>
-          <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
+      {/* Hidden-by-default Card Directory (opens only when user taps List icon) */}
+      {showDirectory && filteredCards.length > 0 && (
+        <div className="rounded-2xl border border-slate-200 bg-white p-4 space-y-3">
+          <div className="flex items-center justify-between">
+            <h3 className="text-xs font-bold text-slate-700">
+              Kart Dizini ({filteredCards.length})
+            </h3>
+            <button
+              type="button"
+              onClick={() => setShowDirectory(false)}
+              className="text-xs font-semibold text-slate-500 hover:text-[#1E3A5F] cursor-pointer"
+            >
+              Kapat
+            </button>
+          </div>
+          <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-2 max-h-72 overflow-y-auto pr-1">
             {filteredCards.map((c, idx) => {
+              const active = idx === safeIndex;
               const isLearned = state.flashcardStatus[c.id] === 'learned';
-              const isActive = idx === safeIndex;
               return (
                 <button
                   key={c.id}
+                  type="button"
                   onClick={() => {
                     setCardIndex(idx);
                     setIsFlipped(false);
+                    setShowDirectory(false);
                   }}
-                  className={`flex items-center justify-between gap-2 rounded-lg border px-3 py-2 text-left text-xs transition cursor-pointer ${
-                    isActive
-                      ? 'border-[#1E3A5F] bg-[#EEF2F7] font-bold text-[#1E3A5F]'
-                      : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
+                  className={`flex items-center justify-between gap-2 rounded-lg px-3 py-2 text-left text-xs transition cursor-pointer ${
+                    active
+                      ? 'bg-[#EEF2F7] font-bold text-[#1E3A5F]'
+                      : 'text-slate-700 hover:bg-slate-50'
                   }`}
                 >
-                  <span className="truncate">
-                    {SUBJECT_MAP[c.ders_id]?.code} • {c.kavram}
-                  </span>
+                  <span className="truncate">{c.kavram}</span>
                   {isLearned && (
-                    <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-emerald-600" />
+                    <Check className="h-3.5 w-3.5 shrink-0 text-emerald-600" />
                   )}
                 </button>
               );
