@@ -1,0 +1,264 @@
+{
+  "ders_id": "tymm",
+  "modul_id": "modul_2_erdem_deger_eylem",
+  "modul_adi": "Erdem-Değer-Eylem Çerçevesi",
+  "test_no": 11,
+  "test_adi": "3 Çatı Değer + 17 Değer (6 Kişisel, 7 Sosyal, 4 Fiziksel DEMET) Yönetici Senaryoları Testi",
+  "sorular": [
+    {
+      "id": "m2-t11-s01",
+      "kazanim": "Erdem-Değer-Eylem Çerçevesi'ndeki 3 çatı değeri doğru tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Erdem-Değer-Eylem Çerçevesi'nde diğer tüm değerlerle yoğun kesişim noktalarına sahip olan ve tüm yaşam alanlarının ortak taşıyıcı kolonu olarak konumlandırılan üç çatı değer aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sevgi, dürüstlük ve yardımseverlik",
+        "B": "Adalet, saygı ve sorumluluk",
+        "C": "Çalışkanlık, sabır ve tasarruf",
+        "D": "Duyarlılık, estetik ve temizlik",
+        "E": "Merhamet, özgürlük ve vatanseverlik"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'de 3 çatı değer açıkça Adalet, Saygı ve Sorumluluk olarak tanımlanmıştır; diğer 17 değer bu üç çatı değer etrafında 3 yaşam alanına dağılır. En güçlü çeldirici olan A şıkkındaki sevgi, dürüstlük ve yardımseverlik 'Huzurlu Aile ve Toplum' alanındaki 7 sosyal çevre değerinden üçüdür; çatı değer değildir.",
+      "ilgili_kavramlar": ["3 Çatı Değer", "Adalet", "Saygı", "Sorumluluk"]
+    },
+    {
+      "id": "m2-t11-s02",
+      "kazanim": "Merhamet değerinin Fiziksel Çevre (DEMET) alanına ait olduğunu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nin 2025 Ortak Metni'ne göre, aşağıdakilerden hangisi 'Yaşanabilir Çevre (Fiziksel Çevre)' alanında yer alan dört değerden biridir?",
+      "siklar": {
+        "A": "Tasarruf",
+        "B": "Aile bütünlüğü",
+        "C": "Yardımseverlik",
+        "D": "Merhamet",
+        "E": "Mütevazılık"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Yaşanabilir Çevre (Fiziksel Çevre) alanındaki 4 değer Duyarlılık, Estetik, Merhamet ve Temizlik'tir (DEMET). Adaylar sıklıkla Merhamet'i sosyal alana, Tasarruf'u (A) ise fiziksel çevreye koyarak hata yaparlar; oysa Tasarruf ve Mütevazılık 'Huzurlu İnsan' (kişisel), Aile bütünlüğü ve Yardımseverlik 'Huzurlu Aile ve Toplum' (sosyal) alanındadır.",
+      "ilgili_kavramlar": ["Yaşanabilir Çevre", "Merhamet", "DEMET"]
+    },
+    {
+      "id": "m2-t11-s03",
+      "kazanim": "Tasarruf ve Mahremiyet değerlerinin Huzurlu İnsan (Kişisel Hayat) alanında olduğunu ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Erdem-Değer-Eylem Çerçevesi'nde 'Huzurlu İnsan (Kişisel Hayat)' alanını oluşturan altı değer arasında aşağıdakilerden hangisi **bulunmaz**?",
+      "siklar": {
+        "A": "Dürüstlük",
+        "B": "Çalışkanlık",
+        "C": "Mahremiyet",
+        "D": "Sağlıklı yaşam",
+        "E": "Tasarruf"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Huzurlu İnsan (Kişisel Hayat) alanındaki 6 değer Çalışkanlık, Mahremiyet, Mütevazılık, Sabır, Sağlıklı Yaşam ve Tasarruf'tur. Dürüstlük ise bireyin başkaları ve toplumla kurduğu nitelikli ilişkileri kapsayan 'Huzurlu Aile ve Toplum' (7 sosyal çevre değeri) alanında yer alır; bu nedenle en güçlü çeldirici olan Tasarruf (E) kişisel alandadır.",
+      "ilgili_kavramlar": ["Huzurlu İnsan", "Kişisel Hayat Değerleri", "Dürüstlük"]
+    },
+    {
+      "id": "m2-t11-s04",
+      "kazanim": "Eylem → Değer → Erdem zincirinin doğru kavramsal sırasını ve nihai hedefini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Erdem-Değer-Eylem Çerçevesi'nde gözlenebilir davranışlardan güçlü kişilik özelliklerine uzanan kavramsal zincirin doğru sırası aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Erdem → Değer → Eylem",
+        "B": "Değer → Erdem → Eylem",
+        "C": "Eylem → Değer → Erdem",
+        "D": "Eylem → Erdem → Değer",
+        "E": "Değer → Eylem → Erdem"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "TYMM'de Eylem değerlerin yaşamdaki somut ve gözlenebilir yansımasıdır; Değer duygu, düşünce ve davranışları biçimlendiren ahlaki pusuladır; Erdem ise kazanılması hedeflenen güçlü kişilik özellikleridir. Bu nedenle zincir 'Eylem → Değer → Erdem' şeklinde ilerler; en sık karıştırılan 'Değer → Eylem → Erdem' (E) şıkkı gözlenebilir başlangıç ilkesini tersine çevirir.",
+      "ilgili_kavramlar": ["Eylem-Değer-Erdem Zinciri", "Ahlaki Pusula", "Güçlü Kişilik"]
+    },
+    {
+      "id": "m2-t11-s05",
+      "kazanim": "Sorumluluk kavramının TYMM'deki çift rolünü ve değer alanlarının dağılımını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nin Erdem-Değer-Eylem Çerçevesi'ne ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Çatı değerlerden biri olan 'Sorumluluk', aynı zamanda Beceriler Çerçevesi'nde E2 Sosyal Eğilimler arasında yer alarak çift yönlü işlev üstlenir.\nII. Değerler toplamda 3 çatı değer ve 3 yaşam alanına dağılan 17 değer olmak üzere 20 değerlik bütüncül bir sistem oluşturur.\nIII. Değerler, diğer derslerden tamamen yalıtılmış ayrı bir ders ve katı hiyerarşi halinde yalnızca sözel anlatımla öğretilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Sorumluluk hem 3 çatı değerden biridir hem de E2 Sosyal Eğilimler (E2.2) içinde yer alır (I doğru). Çerçeve 3 çatı + 17 alan değeri (6 kişisel, 7 sosyal, 4 fiziksel) olmak üzere toplam 20 değerden oluşur (II doğru). III. öncül yanlıştır çünkü değerler ayrı bir ders ya da katı hiyerarşi değil, tüm derslerde yaşantı temelli yatay-dikey bütünlük içinde işlenir.",
+      "ilgili_kavramlar": ["Sorumluluk", "20 Değerlik Sistem", "Yaşantı Temelli İşleyiş"]
+    },
+    {
+      "id": "m2-t11-s06",
+      "kazanim": "7 Aile ve Sosyal Çevre (Huzurlu Aile ve Toplum) değerini diğer alanlardan ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Erdem-Değer-Eylem Çerçevesi'nde 'Huzurlu Aile ve Toplum' (Aile ve Sosyal Çevre) alanına ait değerler incelendiğinde aşağıdakilerden hangileri bu grupta yer alır?\n\nI. Aile bütünlüğü, dostluk ve dürüstlük\nII. Özgürlük, sevgi, vatanseverlik ve yardımseverlik\nIII. Çalışkanlık, sabır, sağlıklı yaşam ve tasarruf",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Huzurlu Aile ve Toplum (Aile ve Sosyal Çevre) alanındaki 7 değer; Aile bütünlüğü, Dostluk, Dürüstlük, Özgürlük, Sevgi, Vatanseverlik ve Yardımseverlik'tir (I ve II doğru). III. öncüldeki çalışkanlık, sabır, sağlıklı yaşam ve tasarruf değerleri 'Huzurlu İnsan (Kişisel Hayat)' alanındadır; dolayısıyla 'I ve III' şıkkı yanlıştır.",
+      "ilgili_kavramlar": ["Huzurlu Aile ve Toplum", "7 Sosyal Çevre Değeri", "Kişisel Hayat Değerleri"]
+    },
+    {
+      "id": "m2-t11-s07",
+      "kazanim": "Çerçevedeki nihai hedefin iki temel bileşenini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Erdem-Değer-Eylem Çerçevesi'nin öğrencileri ulaştırmayı hedeflediği nihai ideal ve değerlerin uygulanma biçimiyle ilgili aşağıdakilerden hangileri doğrudur?\n\nI. Çerçevenin nihai hedefi 'Huzurlu Aile ve Toplum' ile 'Yaşanabilir Çevrede Huzurlu İnsan' idealine ulaşmaktır.\nII. Değerler millî-manevi köklere dayanırken evrensel boyutu da koruyarak ele alınır.\nIII. Erdem-Değer-Eylem Çerçevesi, programlar arası üç bileşenden biri olarak tüm öğretim programlarına nüfuz eder.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Erdem-Değer-Eylem Çerçevesi üç programlar arası bileşenden biridir (III doğru); millî-manevi kökleri evrensel boyutla birleştirerek işler (II doğru) ve nihai hedefi 'Huzurlu Aile ve Toplum' ile 'Yaşanabilir Çevrede Huzurlu İnsan'dır (I doğru). Tüm öncüller doğru olduğu için 'I ve II' veya 'II ve III' çeldiricileri eksiktir.",
+      "ilgili_kavramlar": ["Nihai Hedef", "Programlar Arası Bileşenler", "Millî-Manevi ve Evrensel Boyut"]
+    },
+    {
+      "id": "m2-t11-s08",
+      "kazanim": "Değer eşleştirmelerindeki alan hatalarını tespit etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Aşağıdaki 'değer — ait olduğu yaşam alanı' eşleştirmelerinden hangileri **yanlıştır**?\n\nI. Estetik — Yaşanabilir Çevre (Fiziksel Çevre)\nII. Tasarruf — Yaşanabilir Çevre (Fiziksel Çevre)\nIII. Mahremiyet — Huzurlu İnsan (Kişisel Hayat)",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Estetik, Yaşanabilir Çevre (DEMET) değeridir (I doğru); Mahremiyet ise bireyin iç dengesi ve öz disiplinini besleyen Huzurlu İnsan (kişisel) değeridir (III doğru). II. öncüldeki Tasarruf değeri, çevreyle ilişkilendirilmesine rağmen Ortak Metin'de Fiziksel Çevre'de değil 'Huzurlu İnsan (Kişisel Hayat)' alanındadır; bu nedenle yalnızca II yanlıştır.",
+      "ilgili_kavramlar": ["Tasarruf", "Estetik", "Mahremiyet"]
+    },
+    {
+      "id": "m2-t11-s09",
+      "kazanim": "Eylem, değer ve erdem kavramlarının tanımlarını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Erdem-Değer-Eylem Çerçevesi'nin temel kavramlarına ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Eylem; değerlerin günlük yaşamdaki somut, gözlenebilir ve uygulamalı yansımasıdır.\nII. Değer; bireyin duygu, düşünce ve davranışlarını biçimlendiren ahlaki pusula işlevi görür.\nIII. Erdem; yalnızca doğuştan getirilen ve eğitim-öğretim süreçleriyle geliştirilemeyen sabit bir özelliktir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Modelde eylem gözlenebilir somut davranıştır (I doğru), değer ise duygu-düşünce-davranışları yönlendiren ahlaki pusuladır (II doğru). III. öncül yanlıştır çünkü erdem eğitim-öğretim süreçleriyle kazandırılması hedeflenen ve geliştirilebilir güçlü kişilik özellikleridir; bu nedenle III'ü içeren 'I ve III' şıkkı hatalıdır.",
+      "ilgili_kavramlar": ["Eylem", "Değer", "Erdem"]
+    },
+    {
+      "id": "m2-t11-s10",
+      "kazanim": "3 çatı değerin yatay ve dikey bütünlük içindeki işlevini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Aşağıdaki değer gruplarından hangileri Türkiye Yüzyılı Maarif Modeli'nde '3 Çatı Değer' kapsamında yer almaktadır?\n\nI. Adalet\nII. Saygı\nIII. Sorumluluk",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Erdem-Değer-Eylem Çerçevesi'nde Adalet, Saygı ve Sorumluluk olmak üzere üç çatı değer tanımlanmıştır. Bu üç değer kişisel, sosyal ve fiziksel tüm yaşam alanlarının ortak taşıyıcı kolonu olduğundan üç öncül de doğrudur; iki öncülü içeren 'I ve II' veya 'II ve III' çeldiricileri eksik bilgi verir.",
+      "ilgili_kavramlar": ["Adalet", "Saygı", "Sorumluluk", "Çatı Değerler"]
+    },
+    {
+      "id": "m2-t11-s11",
+      "kazanim": "Okul bahçesi etkinliklerini doğru değer alanlarıyla eşleştirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul müdür yardımcısı, 'Değerler Haftası'nda yalnızca pano asmak yerine somut eylemler planlar: Öğrenciler bahçedeki kuşlar ve sokak kedileri için suluk yapıp çevreyi düzenler (1); sınıf elektrik ve kâğıt tüketimini izleyip tasarruf kumbarası oluşturur (2); nöbetçi ekipler oyun kurallarında kimseyi dışlamadan adil paylaşım yapar (3).\n\nBuna göre (1), (2) ve (3) numaralı etkinliklerin sırasıyla öncelikli olarak ilişkili olduğu değer alanları aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yaşanabilir Çevre — Huzurlu İnsan — Çatı Değer (Adalet)",
+        "B": "Huzurlu Aile ve Toplum — Yaşanabilir Çevre — Huzurlu İnsan",
+        "C": "Yaşanabilir Çevre — Huzurlu Aile ve Toplum — Huzurlu İnsan",
+        "D": "Huzurlu İnsan — Yaşanabilir Çevre — Huzurlu Aile ve Toplum",
+        "E": "Çatı Değer (Saygı) — Huzurlu İnsan — Yaşanabilir Çevre"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Hayvanlara suluk yapıp çevreyi düzenleme Merhamet, Duyarlılık, Estetik ve Temizlik ile 'Yaşanabilir Çevre' alanına (1); elektrik-kâğıt tüketimini izleyip kumbara oluşturma Tasarruf değeriyle 'Huzurlu İnsan (Kişisel Hayat)' alanına (2); oyunlarda adil paylaşım ise 'Adalet' çatı değerine (3) karşılık gelir. B şıkkı tasarrufu fiziksel çevreye yerleştirdiği için hatalıdır.",
+      "ilgili_kavramlar": ["Yaşanabilir Çevre", "Huzurlu İnsan", "Tasarruf", "Adalet"]
+    },
+    {
+      "id": "m2-t11-s12",
+      "kazanim": "Okul müdürünün kayıt ve kaynak yönetimi tutumunu çatı değerler açısından analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, sınıf içi nöbet ve laboratuvar kullanım saatlerini hiçbir zümreye ayrıcalık tanımadan şeffaf ölçütlere göre dağıtmakta; öğrencilerin görüş ve haklarına kulak vermekte; ayrıca okulun yıllık eylem planındaki her görevin zamanında ve eksiksiz tamamlanmasını bizzat takip etmektedir.\n\nOkul müdürünün bu yönetim anlayışı, Erdem-Değer-Eylem Çerçevesi'ndeki aşağıdaki hangi değer grubunu eksiksiz olarak yansıtmaktadır?",
+      "siklar": {
+        "A": "Fiziksel çevre alanındaki dört değerin tümünü (duyarlılık, estetik, merhamet, temizlik)",
+        "B": "Kişisel hayat alanındaki altı değerin tümünü (çalışkanlık, sabır, tasarruf ve diğerleri)",
+        "C": "Aile ve sosyal çevre alanındaki tüm değerleri (aile bütünlüğü, vatanseverlik, özgürlük)",
+        "D": "Erdem-Değer-Eylem Çerçevesi'nin üç çatı değerini (adalet, saygı ve sorumluluk)",
+        "E": "Yalnızca sosyal-duygusal öğrenme kapsamındaki benlik ve uyum becerilerini"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ayrıcalık tanımadan şeffaf ölçütlerle dağıtım yapma 'adalet'i, öğrencilerin görüş ve haklarını gözetme 'saygı'yı, planlanan görevlerin zamanında ve eksiksiz takibi ise 'sorumluluk'u ifade eder. Bu üçlü TYMM'nin üç çatı değeridir; B şıkkındaki kişisel hayat değerleri (sabır, tasarruf vb.) senaryodaki yönetsel eylemleri doğrudan karşılamaz.",
+      "ilgili_kavramlar": ["Adalet", "Saygı", "Sorumluluk", "Okul Yöneticisi Tutumu"]
+    },
+    {
+      "id": "m2-t11-s13",
+      "kazanim": "Dijital mahremiyet ihlalini değer alanları çerçevesinde çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda bazı öğrencilerin arkadaşlarının izni olmadan fotoğraf ve mesaj ekran görüntülerini sınıf grubunda paylaştığı tespit edilmiştir. Okul yönetimi, öğrencilere başkalarının özel alanına ve kişisel verilerine özen göstermeyi merkeze alan yaşantı temelli atölyeler düzenlemeye karar vermiştir.\n\nBu atölyelerin odaklandığı temel değer ve bu değerin Ortak Metin'deki yaşam alanı aşağıdakilerden hangisinde doğru verilmiştir?",
+      "siklar": {
+        "A": "Mahremiyet — Huzurlu İnsan (Kişisel Hayat)",
+        "B": "Mahremiyet — Huzurlu Aile ve Toplum (Sosyal Çevre)",
+        "C": "Merhamet — Yaşanabilir Çevre (Fiziksel Çevre)",
+        "D": "Estetik — Yaşanabilir Çevre (Fiziksel Çevre)",
+        "E": "Dürüstlük — Huzurlu İnsan (Kişisel Hayat)"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "İzinsiz fotoğraf ve mesaj paylaşımı doğrudan 'Mahremiyet' değerinin ihlalidir. TYMM Ortak Metni'nde Mahremiyet, bireyin kendi iç dengesi, sınır bilinci ve öz disiplinini koruyan 6 kişisel hayat değerinden (Huzurlu İnsan) biridir; bu nedenle en güçlü çeldirici olan B şıkkı (sosyal çevre) yanlıştır.",
+      "ilgili_kavramlar": ["Mahremiyet", "Huzurlu İnsan", "Dijital Etik"]
+    },
+    {
+      "id": "m2-t11-s14",
+      "kazanim": "Öğretmenlerin değerleri 'ayrı ders ve pano' düzeyinden 'eylem temelli' düzeye taşıma kararı",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede yapılan zümre toplantısında bazı öğretmenler, değerler eğitiminin yalnızca koridorlara özdeyiş asmak ve öğrencilere değer tanımlarını ezberletmekle yürütüldüğünü belirterek bu durumun davranış değişikliğine dönüşmediğini ifade etmiştir. Zümre başkanı, TYMM doğrultusunda değerlerin somut okul ve ders içi yaşantılarla kazanılmasını sağlayacak yeni bir plan önermiştir.\n\nZümre başkanının bu önerisi Erdem-Değer-Eylem Çerçevesi'nin hangi temel ilkesiyle en doğrudan örtüşmektedir?",
+      "siklar": {
+        "A": "Değerlerin yalnızca rehberlik saatlerinde bilişsel tanım ezberi yoluyla ölçülmesi",
+        "B": "Ayrı ve zorunlu bir değerler dersi açılarak diğer tüm branşların bu süreçten tamamen arındırılması",
+        "C": "Değerlerin katı bir hiyerarşik sırayla önce teorik sınavdan geçirilip sonra uygulanması",
+        "D": "Sosyal çevre değerlerinin yerel kültürden tamamen yalıtılarak işlenmesi gerekliliği",
+        "E": "Değerlerin tüm derslerde eylem ve yaşantı temelli olarak işlenmesi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "TYMM'de değerler ayrı bir ders ya da pano ezberi şeklinde değil, tüm derslerde somut eylem ve yaşantılar üzerinden yatay-dikey bütünlük içinde işlenir; böylece eylemden değere, değerden erdeme ulaşılır. B şıkkı ayrı bir ders önerdiği için modelin bütünleştirici yaklaşımıyla doğrudan çelişmektedir.",
+      "ilgili_kavramlar": ["Yaşantı Temelli Değer Öğretimi", "Yatay-Dikey Bütünlük", "Eylemden Erdeme"]
+    },
+    {
+      "id": "m2-t11-s15",
+      "kazanim": "Okul ikliminde mütevazılık ve merhamet gibi karışan değerleri yöneticinin doğru teşhis etmesi",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, yıl sonu değerlendirme raporunda iki farklı öğrenci projesini sınıflandırmaktadır: İlk projede öğrenciler başarılarıyla övünmeden akranlarına sessizce destek olmayı ve kibre kapılmamayı öğrenmişlerdir. İkinci projede ise okul bahçesindeki yaralı bir kuşu veteriner eşliğinde iyileştirip yaşam alanını korumuşlardır.\n\nBu iki projede ön plana çıkan değerler ve ait oldukları yaşam alanları aşağıdakilerden hangisinde doğru eşleştirilmiştir?",
+      "siklar": {
+        "A": "Mütevazılık (Aile ve Toplum) — Merhamet (Aile ve Toplum)",
+        "B": "Mütevazılık (Huzurlu İnsan) — Merhamet (Aile ve Toplum)",
+        "C": "Mütevazılık (Huzurlu İnsan) — Merhamet (Yaşanabilir Çevre)",
+        "D": "Yardımseverlik (Huzurlu İnsan) — Duyarlılık (Aile ve Toplum)",
+        "E": "Sabır (Yaşanabilir Çevre) — Estetik (Yaşanabilir Çevre)"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Övünmeden ve kibre kapılmadan dengeli davranmak 'Mütevazılık' (Huzurlu İnsan / Kişisel Hayat) değeridir; yaralı bir canlıyı koruyup iyileştirmek ise 'Merhamet' (Yaşanabilir Çevre / Fiziksel Çevre) değeridir. B şıkkı Merhamet'i sezgisel olarak sosyal çevreye (Aile ve Toplum) yerleştirdiği için TYMM'nin en sık kurulan sınav tuzağına düşmektedir.",
+      "ilgili_kavramlar": ["Mütevazılık", "Merhamet", "Huzurlu İnsan", "Yaşanabilir Çevre"]
+    }
+  ]
+}

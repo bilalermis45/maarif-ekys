@@ -1,0 +1,264 @@
+{
+  "ders_id": "tymm",
+  "modul_id": "modul_3_beceriler",
+  "modul_adi": "Beceriler Çerçevesi",
+  "test_no": 11,
+  "test_adi": "KB1-KB3, 21 Eğilim (E1.6 Seçicilik), 9 SDB, 9 Okuryazarlık (OB1-OB9) ve Alan Becerileri İleri Karma Testi",
+  "sorular": [
+    {
+      "id": "m3-t11-s01",
+      "kazanim": "KB3 Üst Düzey Düşünme Becerilerinin yalnızca üç beceriden oluştuğunu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Kavramsal Beceriler sınıflamasına göre, en az iki bütünleşik beceri içeren ve yalnızca üç beceriden oluşan Üst Düzey Düşünme Becerileri (KB3) arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Karar verme",
+        "B": "Problem çözme",
+        "C": "Muhakeme etme",
+        "D": "Eleştirel düşünme",
+        "E": "Üst düzey eleştirel düşünme"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "TYMM'de KB3 Üst Düzey Düşünme Becerileri yalnızca üç tanedir: Karar verme, Problem çözme ve Eleştirel düşünme (KEP). Muhakeme etme, sentezleme ve değerlendirme gibi beceriler Bloom taksonomisinden alışkanlıkla üst düzey sanılsa da TYMM'de 20 adet Bütünleşik Beceri (KB2) içinde tanımlanmıştır.",
+      "ilgili_kavramlar": ["KB3 Üst Düzey Düşünme", "KB2 Bütünleşik Beceriler", "Muhakeme"]
+    },
+    {
+      "id": "m3-t11-s02",
+      "kazanim": "E1.6 Seçicilik ve E1.1 Merak eğilimlerinin E1 Benlik Eğilimi olduğunu ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "TYMM'nin 21 eğilimlik yapısında sıklıkla entelektüel eğilimlerle karıştırılan ancak 'E1 Benlik Eğilimleri' (6 eğilim) arasında yer alan ikili aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Merak ve seçicilik",
+        "B": "Analitiklik ve sistematiklik",
+        "C": "Gerçeği arama ve şüphe duyma",
+        "D": "Odaklanma ve açık fikirlilik",
+        "E": "Empati ve girişkenlik"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "E1 Benlik Eğilimleri (6 adet); Merak, Bağımsızlık, Azim ve Kararlılık, Kendine İnanma (Öz Yeterlilik), Kendine Güvenme (Öz Güven) ve Seçicilik'tir (E1.6). En güçlü çeldirici olan B şıkkındaki analitiklik ve sistematiklik E3 Entelektüel Eğilimler (10 adet) arasında, E şıkkındaki empati ve girişkenlik ise E2 Sosyal Eğilimler (5 adet) arasındadır.",
+      "ilgili_kavramlar": ["E1 Benlik Eğilimleri", "Seçicilik", "Merak"]
+    },
+    {
+      "id": "m3-t11-s03",
+      "kazanim": "TYMM'nin özgün kesişim seti olan SDB3 Ortak/Birleşik Becerilerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nin 3×3'lük Sosyal-Duygusal Öğrenme Becerileri (SDB) yapısında, modelin özgün kavramsallaştırması olan 'SDB3 Ortak/Birleşik Beceriler' aşağıdakilerin hangisinde eksiksiz verilmiştir?",
+      "siklar": {
+        "A": "İletişim, iş birliği ve sosyal farkındalık",
+        "B": "Kendini tanıma, kendini düzenleme ve kendine uyarlama",
+        "C": "Empati, sorumluluk ve güven",
+        "D": "Uyum, esneklik ve sorumlu karar verme",
+        "E": "Merak, bağımsızlık ve azim"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "TYMM'de SDB3 Ortak/Birleşik Beceriler; Uyum, Esneklik ve Sorumlu Karar Verme'den oluşur. A şıkkı SDB2 Sosyal Yaşam Becerilerini, B şıkkı SDB1 Benlik Becerilerini, C şıkkındaki empati-sorumluluk-güven ise SDB değil E2 Sosyal Eğilimler grubunun üyelerini göstermektedir.",
+      "ilgili_kavramlar": ["SDB3 Ortak/Birleşik Beceriler", "Uyum", "Esneklik", "Sorumlu Karar Verme"]
+    },
+    {
+      "id": "m3-t11-s04",
+      "kazanim": "Sistem düşüncesiyle bütünleşmiş 9 okuryazarlığın 3 sarmal gelişim düzeyini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "TYMM'de yer alan 9 sistem okuryazarlığının (OB1–OB9) gelişim sürecindeki üç sarmal düzey sırasıyla aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İşlevsellik → Farkındalık → Eylemsellik",
+        "B": "Farkındalık → İşlevsellik → Eylemsellik",
+        "C": "Eylemsellik → İşlevsellik → Farkındalık",
+        "D": "Farkındalık → Eylemsellik → İşlevsellik",
+        "E": "Tanıma → Ezberleme → Standartlaştırma"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "9 Sistem Okuryazarlığı (Bilgi, Dijital, Finansal, Görsel, Kültür, Vatandaşlık, Veri, Sürdürülebilirlik ve Sanat) üç sarmal düzeyde gelişir: Farkındalık (tanıma) → İşlevsellik (ilişkilendirip kullanma) → Eylemsellik (yaşama aktarma). A ve D şıkları aşamaların sırasını değiştirdiği için yanlıştır.",
+      "ilgili_kavramlar": ["Sistem Okuryazarlığı", "Farkındalık", "İşlevsellik", "Eylemsellik"]
+    },
+    {
+      "id": "m3-t11-s05",
+      "kazanim": "KB1, KB2 ve KB3 beceri türlerinin özelliklerini öncüllü analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki Kavramsal Beceriler (KB1–KB3) yapısına ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. KB1 Temel Beceriler (saymak, okumak, seçmek vb.) karmaşık süreç gerektirmeyen doğrudan gözlenebilir eylemlerdir ve çıktı yazımında süreç bileşeni eklenmez.\nII. KB2 Bütünleşik Beceriler, gözlemleme, çözümleme, sınıflandırma, özetleme ve sentezleme gibi 20 adet süreç modelli beceriyi içerir.\nIII. KB1, KB2 ve KB3 arasında birbirinden bağımsız geçilemeyen katı bir 'önce-sonra' hiyerarşisi bulunur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "KB1 doğrudan gözlenebilir basit eylemler olup süreç bileşeni eklenmez (I doğru), KB2 ise 20 adet süreç modelli bütünleşik beceridir (II doğru). III. öncül yanlıştır çünkü modelde beceriler arasında katı bir 'önce-sonra' hiyerarşisi yoktur; örgüsel ve bütüncül olarak fiziksel becerilerle birlikte işlerler.",
+      "ilgili_kavramlar": ["KB1 Temel Beceriler", "KB2 Bütünleşik Beceriler", "Örgüsel Yapı"]
+    },
+    {
+      "id": "m3-t11-s06",
+      "kazanim": "21 eğilimin 6+5+10 dağılımını ve alt ögelerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM Beceriler Çerçevesi'nde tanımlanan 21 Eğilimle ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Eğilimler; sahip olunan becerilerin eyleme dönüşmesini tetikler, niteliğini zenginleştirir ve değerleri besler.\nII. E2 Sosyal Eğilimler (5 adet); empati, sorumluluk, girişkenlik, güven ve oyunseverlikten oluşur.\nIII. 'Seçicilik' eğilimi bilişsel eleme yaptığı gerekçesiyle E3 Entelektüel Eğilimler grubunda yer alır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Eğilimler becerileri eyleme dönüştüren kıvılcımlardır (I doğru) ve E2 Sosyal Eğilimler 5 ögeden oluşur: empati, sorumluluk, girişkenlik, güven, oyunseverlik (II doğru). III. öncül yanlıştır çünkü Seçicilik (E1.6) E3 Entelektüel değil E1 Benlik Eğilimleri arasındadır; dolayısıyla 'I ve III' şıkkı yanlıştır.",
+      "ilgili_kavramlar": ["21 Eğilim", "E2 Sosyal Eğilimler", "E1.6 Seçicilik"]
+    },
+    {
+      "id": "m3-t11-s07",
+      "kazanim": "10 alan becerisi ve öğrenme çıktısı formülünün kurallarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki 'Alan Becerileri' ve 'Öğrenme Çıktıları' yapısına ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Modelde Türkçe, Matematik, Fen Bilimleri, Sosyal Bilimler, Sanat, Beden Eğitimi-Oyun-Spor, Bilişim Teknolojileri ve Yazılım, Tasarım, Din Eğitimi ve Öğretimi ile Yabancı Dil olmak üzere 10 alan becerisi tanımlanmıştır.\nII. Öğrenme çıktıları, 'Bilgi Kümesi + Alan/Kavramsal Beceri' birleşimiyle oluşturulur.\nIII. Öğretmenler ders planı yaparken öğrenme çıktılarının süreç bileşenlerine keyfî ekleme ve çıkarma yapabilirler.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "TYMM'de 10 alan becerisi tanımlıdır (I doğru) ve öğrenme çıktısı 'Bilgi Kümesi + Alan/Kavramsal Beceri' formülüyle yazılır (II doğru). III. öncül yanlıştır çünkü program bütünlüğünü korumak adına öğrenme çıktılarının süreç bileşenlerine keyfî ekleme-çıkarma yapılmaz; 'I, II ve III' çeldiricisi bu nedenle elenir.",
+      "ilgili_kavramlar": ["10 Alan Becerisi", "Öğrenme Çıktısı Formülü", "Süreç Bileşenleri"]
+    },
+    {
+      "id": "m3-t11-s08",
+      "kazanim": "SDB ile E2 Sosyal Eğilimler arasındaki klasik karışıklığı çözme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Aşağıdakilerden hangileri doğrudan TYMM'nin 'Sosyal-Duygusal Öğrenme Becerileri (SDB1–SDB3)' listesinde yer **alır**?\n\nI. Kendine uyarlama (öz yansıtma) ve sosyal farkındalık\nII. Uyum, esneklik ve sorumlu karar verme\nIII. Empati ve oyunseverlik",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Kendine uyarlama (SDB1), sosyal farkındalık (SDB2) ile uyum, esneklik ve sorumlu karar verme (SDB3) doğrudan 9 SDB becerisi arasındadır (I ve II doğru). III. öncüldeki empati ve oyunseverlik ise SDB listesinde değil, E2 Sosyal Eğilimler (5 eğilim) içinde yer alır; bu nedenle 'I, II ve III' çeldiricisi yanlıştır.",
+      "ilgili_kavramlar": ["SDB1-SDB3", "Empati", "Oyunseverlik", "E2 Sosyal Eğilimler"]
+    },
+    {
+      "id": "m3-t11-s09",
+      "kazanim": "9 Sistem Okuryazarlığının (OB1–OB9) kapsamını ve sarmal doğasını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM'de yer alan 9 Sistem Okuryazarlığına (OB1–OB9) ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Bilgi, Dijital, Finansal, Görsel, Kültür, Vatandaşlık, Veri, Sürdürülebilirlik ve Sanat Okuryazarlığı bu grupta yer alır.\nII. Okuryazarlık gelişim süreci bazen eylemselliğe geçmeden işlevsellikte kalıp daha geniş bir farkındalığa dönüşebilir.\nIII. Okuryazarlık becerileri yalnızca ilkokul 4. sınıfa kadar kazanılıp tamamlanan tek seferlik doğrusal çıktılardır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "OB1–OB9 arası 9 okuryazarlık doğru sayılmıştır (I doğru) ve gelişim süreci sarmal olduğundan bazen eylemselliğe geçmeden işlevsellikte kalıp daha geniş bir farkındalığa dönüşebilir (II doğru). III. öncül yanlıştır çünkü okuryazarlıklar tek seferlik değil tüm kademelerde sarmal olarak derinleşen becerilerdir.",
+      "ilgili_kavramlar": ["OB1-OB9", "Sarmal Gelişim", "Sistem Düşüncesi"]
+    },
+    {
+      "id": "m3-t11-s10",
+      "kazanim": "E3 Entelektüel Eğilimler grubundaki kavramları doğru ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM'nin 10 adet 'E3 Entelektüel Eğilimleri' arasında aşağıdakilerden hangileri yer almaktadır?\n\nI. Muhakeme, odaklanma ve yaratıcılık\nII. Gerçeği arama, açık fikirlilik ve analitiklik\nIII. Sistematiklik, soru sorma, şüphe duyma ve eleştirel bakma",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "E3 Entelektüel Eğilimlerin 10 üyesi; muhakeme, odaklanma, yaratıcılık, gerçeği arama, açık fikirlilik, analitiklik, sistematiklik, soru sorma, şüphe duyma ve eleştirel bakmadır. Üç öncülün birleşimi 10 entelektüel eğilimin tamamını eksiksiz verdiğinden 'I ve II' veya 'II ve III' çeldiricileri eksiktir.",
+      "ilgili_kavramlar": ["E3 Entelektüel Eğilimler", "Analitiklik", "Eleştirel Bakma"]
+    },
+    {
+      "id": "m3-t11-s11",
+      "kazanim": "Bir okul projesinde KB2, KB3, E1, E3, SDB2 ve SDB3 ögelerini bir arada teşhis etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede öğrenciler kantindeki ambalaj atıklarını azaltmak için önce atık türlerini gözlemleyip sınıflandırmış (1), ardından en uygun çözüm modelini geliştirerek uygulamıştır (2). Ekip içinde fikir ayrılığı çıktığında üyeler birbirini etkin biçimde dinleyerek uzlaşmış (3), koşullara uyum sağlayıp sorumlu bir karar almışlardır (4).\n\nBuna göre (1), (2), (3) ve (4) numaralı süreçlerde baskın olarak kullanılan beceri kategorileri aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+      "siklar": {
+        "A": "KB2 — KB3 — SDB2 — SDB3",
+        "B": "KB1 — KB2 — SDB1 — SDB2",
+        "C": "KB2 — KB2 — SDB3 — SDB1",
+        "D": "KB3 — KB2 — E2 — SDB3",
+        "E": "KB1 — KB3 — E1 — SDB2"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Gözlemleyip sınıflandırma bütünleşik beceri (KB2), çözüm modeli geliştirip uygulama problem çözme üst düzey becerisi (KB3), etkin dinleyerek uzlaşma iletişim/iş birliği (SDB2), koşullara uyum sağlayıp sorumlu karar alma ise ortak/birleşik becerilerdir (SDB3). B ve D şıkları KB2-KB3 ve SDB2-E2 ayrımını karıştırdığı için hatalıdır.",
+      "ilgili_kavramlar": ["KB2", "KB3", "SDB2", "SDB3"]
+    },
+    {
+      "id": "m3-t11-s12",
+      "kazanim": "E1.6 Seçicilik eğiliminin gerçek sınıf içi göstergesini tanıma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul öğrencisi araştırma ödevi yaparken internette karşısına çıkan yüzlerce kaynak arasından yalnızca güvenilir, bilimsel ve araştırma sorusuyla doğrudan ilgili olan üç kaynağı ayırt edip diğerlerini elemiş; böylece zamanını ve dikkatini en nitelikli veriye yöneltmiştir.\n\nBu öğrencinin davranışı TYMM'deki hangi eğilime ve o eğilimin bağlı olduğu üst gruba örnek oluşturur?",
+      "siklar": {
+        "A": "Analitiklik — E3 Entelektüel Eğilimler",
+        "B": "Girişkenlik — E2 Sosyal Eğilimler",
+        "C": "Sorumluluk — E2 Sosyal Eğilimler",
+        "D": "Seçicilik — E1 Benlik Eğilimleri",
+        "E": "Seçicilik — E3 Entelektüel Eğilimler"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Çok sayıda uyarıcı ve kaynak içinden amaçla örtüşen, nitelikli olanı bilinçli olarak ayırt edip tercih etmek 'Seçicilik' eğilimidir. TYMM'nin en önemli sınıflama inceliklerinden biri, Seçicilik'in (E1.6) E3 Entelektüel değil 'E1 Benlik Eğilimleri' içinde yer almasıdır; bu nedenle en güçlü çeldirici olan E şıkkı yanlıştır.",
+      "ilgili_kavramlar": ["E1.6 Seçicilik", "E1 Benlik Eğilimleri", "Bilgi Okuryazarlığı"]
+    },
+    {
+      "id": "m3-t11-s13",
+      "kazanim": "Sürdürülebilirlik okuryazarlığında Farkındalık → İşlevsellik → Eylemsellik basamaklarını uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulda su tüketimini azaltmaya yönelik yürütülen çalışmada öğrenciler ilk hafta okul musluklarındaki su israfını ve bunun ekosistem üzerindeki etkilerini tanımışlardır. İkinci hafta günlük tüketim verilerini tablolayıp hangi saatlerde israfın arttığını çözümlemişlerdir. Son hafta ise okul genelinde sensörlü tasarruf başlıklarının kurulması için kampanya yürütüp tüketimi %25 düşürmüşlerdir.\n\nBu üç haftalık süreç, Sürdürülebilirlik Okuryazarlığı'nın hangi sarmal gelişim sırasını somutlaştırmaktadır?",
+      "siklar": {
+        "A": "İşlevsellik → Eylemsellik → Farkındalık",
+        "B": "Farkındalık → Eylemsellik → İşlevsellik",
+        "C": "Eylemsellik → İşlevsellik → Farkındalık",
+        "D": "Tanıma → Yansıtma → Standartlaştırma",
+        "E": "Farkındalık → İşlevsellik → Eylemsellik"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "İsrafı ve etkisini tanıma 'Farkındalık', tüketim verilerini tablolayıp ilişkileri çözümleme 'İşlevsellik', okul genelinde kampanya yürütüp tüketimi düşürme ise 'Eylemsellik' düzeyidir. B şıkkı işlevsellik ile eylemsellik basamaklarının sırasını ters verdiği için hatalıdır.",
+      "ilgili_kavramlar": ["Sürdürülebilirlik Okuryazarlığı", "Farkındalık", "İşlevsellik", "Eylemsellik"]
+    },
+    {
+      "id": "m3-t11-s14",
+      "kazanim": "Alan becerileri ve öğrenme çıktısı yazımında keyfî değişiklik yapılmaması ilkesini değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen bilimleri zümresi yıllık plan hazırlarken bazı öğrenme çıktılarındaki 'bilimsel gözlem yapma' alan becerisinin süreç bileşenlerinden ikisini zor buldukları gerekçesiyle planlarından çıkarmaya, yerine programda olmayan yeni bir alt adım eklemeye karar vermiştir.\n\nTYMM'nin program ve beceri örgüsü ilkeleri dikkate alındığında zümrenin bu kararına ilişkin en doğru değerlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğrenme çıktılarının süreç bileşenlerine keyfî ekleme veya çıkarma yapılması modelin bütünlüğüne aykırıdır.",
+        "B": "Zümreler, okulun fizikî koşullarına göre her alan becerisinin süreç bileşenlerini serbestçe yeniden yazabilir.",
+        "C": "Süreç bileşenleri yalnızca rehberlik öğretmenleri tarafından değiştirilebilen esnek öneri listelerinden ibarettir.",
+        "D": "KB1 temel becerilerde zorunlu olan süreç bileşenleri, alan becerilerinde yalnızca yazılı yoklama için kullanılır.",
+        "E": "Bilgi kümesi ile alan becerisi birleşimi yalnızca ortaöğretim düzeyinde geçerli olan bağlayıcı bir kuraldır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "TYMM'de öğrenme çıktıları 'Bilgi Kümesi + Alan/Kavramsal Beceri' formülüyle oluşturulur ve ölçme-öğretim bütünlüğünü korumak adına süreç bileşenlerine keyfî ekleme-çıkarma yapılmaz. B şıkkı yerel uyarlama (farklılaştırma/OTP) hakkını süreç bileşenlerini keyfî değiştirme hakkı gibi yorumladığı için yanlıştır.",
+      "ilgili_kavramlar": ["Alan Becerileri", "Öğrenme Çıktısı", "Süreç Bileşenleri Bütünlüğü"]
+    },
+    {
+      "id": "m3-t11-s15",
+      "kazanim": "Okul ikliminde SDB1 öz yansıtma ve KB3 eleştirel düşünme ayrımını senaryoda yapma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir edebiyat öğretmeni münazara sonrasında öğrencilerden iki ayrı değerlendirme yapmalarını istemiştir: İlk olarak karşı grubun argümanlarını kanıt gücü, tutarlılık ve mantık hataları bakımından sorgulayıp bir yargıya varmalarını (1); ikinci olarak ise kendi duygusal tepkilerini ve iletişim alışkanlıklarını gözden geçirip bir sonraki etkinlik için davranışlarını uyarlamalarını (2) beklemiştir.\n\nBu iki görev sırasıyla hangi TYMM becerilerine karşılık gelmektedir?",
+      "siklar": {
+        "A": "KB1 Temel Beceri — SDB2 Sosyal Farkındalık",
+        "B": "KB2 Özetleme — E2 Sorumluluk Eğilimi",
+        "C": "KB3 Eleştirel Düşünme — SDB1 Kendine Uyarlama",
+        "D": "KB3 Problem Çözme ve Analiz — SDB3 Uyum Becerisi",
+        "E": "KB2 Sınıflandırma ve Özetleme — SDB3 Esneklik Becerisi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Argümanları kanıt gücü ve mantık hataları yönünden sorgulayıp yargıya varma doğrudan 'KB3 Eleştirel Düşünme' becerisidir. Kendi duygusal tepkilerini ve alışkanlıklarını gözden geçirip sonraki etkinliğe göre davranışını düzenleme ise 'SDB1 Kendine Uyarlama (Öz Yansıtma)' becerisidir. D şıkkındaki problem çözme ve uyum ikilisi bu iki eylemi tam olarak karşılamaz.",
+      "ilgili_kavramlar": ["Eleştirel Düşünme", "Öz Yansıtma", "SDB1 Kendine Uyarlama"]
+    }
+  ]
+}

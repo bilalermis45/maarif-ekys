@@ -1,0 +1,264 @@
+{
+  "ders_id": "tymm",
+  "modul_id": "modul_5_farklilastirma",
+  "modul_adi": "Farklılaştırma ve Kapsayıcılık",
+  "test_no": 11,
+  "test_adi": "6 İlke, Zenginleştirme vs. UDL Destekleme, OTP (Zümre) ve KGRP Senaryo Karma Testi",
+  "sorular": [
+    {
+      "id": "m5-t11-s01",
+      "kazanim": "Farklılaştırılmış öğretimin dört uyarlama boyutunu doğru tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde farklılaştırılmış öğretim, öğrencilerin hazırbulunuşluk, ilgi ve öğrenme profillerine göre aşağıdaki dört boyuttan hangisinde uyarlanır?",
+      "siklar": {
+        "A": "Müfredat iptali, ayrı bina, tek sınav ve sabit oturma düzeni",
+        "B": "İçerik, süreç, ürün ve öğrenme ortamı",
+        "C": "Devamsızlık, disiplin cezası, sınav süresi ve karne notu",
+        "D": "Yalnızca ders saati, sınıf mevcudu, öğretmen maaşı ve okul bütçesi",
+        "E": "Ezberleme, tekrar, çoktan seçmeli test ve sonuç puanı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Farklılaştırılmış öğretim; her öğrenciye ayrı müfredat yazmak değil, içerik (ne öğretilecek), süreç (nasıl öğretilecek), ürün (öğrenilen nasıl gösterilecek) ve öğrenme ortamı boyutlarında esnek gruplama ile çeşitlendirilmiş öğrenme yolları sunmaktır. A ve D şıkları yönetsel veya ayrıştırıcı unsurlar içerdiğinden yanlıştır.",
+      "ilgili_kavramlar": ["Farklılaştırılmış Öğretim", "İçerik-Süreç-Ürün-Ortam", "Esnek Gruplama"]
+    },
+    {
+      "id": "m5-t11-s02",
+      "kazanim": "Zenginleştirme sürecindeki 'öğretim hızı' ilkesinin tekrardan kaçınmak olduğunu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "TYMM'de ileri düzey öğrenciler için uygulanan 'Zenginleştirme' sürecindeki 'Öğretim Hızı' ilkesi aşağıdakilerden hangisini doğrudan ifade eder?",
+      "siklar": {
+        "A": "Aynı temel konuyu en az beş kez farklı çalışma kâğıtlarıyla tekrar ettirmeyi",
+        "B": "Öğrencileri daha yavaş ilerleyen arkadaşlarını beklemeleri için pasif oturtmayı",
+        "C": "Bilginin aktarımı dışında yalnızca çoktan seçmeli deneme çözme sayısını sürekli artırmayı",
+        "D": "Anlatımı kısa tutmayı ve gereksiz tekrarlardan kaçınmayı",
+        "E": "İçeriği küçük parçalara bölüp sesli kitap ve kontrol listesiyle basamaklandırmayı"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Zenginleştirme sürecinde 'Öğretim Hızı' ilkesi, konuyu tekrar ettirmek değil tam tersine anlatımı kısa tutmak ve tekrarlardan kaçınmaktır; böylece öğrenciye derinleşme ve sentez ürün için alan açılır. En güçlü çeldirici olan E şıkkı Zenginleştirme'yi değil UDL temelli 'Destekleme' uygulamasını tarif etmektedir.",
+      "ilgili_kavramlar": ["Zenginleştirme", "Öğretim Hızı", "Tekrardan Kaçınma"]
+    },
+    {
+      "id": "m5-t11-s03",
+      "kazanim": "Okul Temelli Planlama (OTP) kararını veren yetkili kurulu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde araştırma-gözlem, proje, sosyal etkinlik ve yerel çalışmalar için ayrılan 'Okul Temelli Planlama (OTP)' süresine ilişkin karar aşağıdakilerden hangisi tarafından alınır ve nereye işlenir?",
+      "siklar": {
+        "A": "Okul müdürü tarafından tek başına alınır ve disiplin defterine işlenir.",
+        "B": "Okul aile birliği tarafından alınır ve yalnızca kermes takvimine işlenir.",
+        "C": "Zümre öğretmenler kurulu tarafından alınır ve yıllık planlara işlenir.",
+        "D": "İlçe millî eğitim müdürlüğü tarafından alınır ve ders dışı kulüp listesine işlenir.",
+        "E": "Öğrenci temsilcileri tarafından alınır ve yalnızca sınav takvimine işlenir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Okul Temelli Planlama (OTP), zümre öğretmenler kurulu tarafından ders kapsamında kararlaştırılan yerel çalışma, proje, gözlem ve okuma etkinlikleri için ayrılan esnek süredir ve mutlaka yıllık planlara dâhil edilir. A şıkkı karar yetkisini tek başına okul müdürüne vererek zümre özerkliğini göz ardı ettiği için yanlıştır.",
+      "ilgili_kavramlar": ["Okul Temelli Planlama", "Zümre Öğretmenler Kurulu", "Yıllık Plan"]
+    },
+    {
+      "id": "m5-t11-s04",
+      "kazanim": "OTP zümre döngüsünün dört aşamalı doğru sırasını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "TYMM'de Okul Temelli Planlama (OTP) etkinliklerinin 1739 sayılı Kanun ve program amaçları doğrultusunda yürütülme sistematiği sırasıyla aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İhtiyaç belirleme → Planlama → Uygulama → Etki değerlendirmesi",
+        "B": "Planlama → İhtiyaç belirleme → Etki değerlendirmesi → Uygulama",
+        "C": "Uygulama → Etki değerlendirmesi → İhtiyaç belirleme → Planlama",
+        "D": "Etki değerlendirmesi → Planlama → İhtiyaç belirleme → Uygulama",
+        "E": "Planlama → Uygulama → İhtiyaç belirleme → Etki değerlendirmesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "OTP zümre döngüsü 'İhtiyaç belirleme → Planlama → Uygulama → Etki değerlendirmesi' sırasıyla işler ve öğretmenlere yerel bağlamda özerklik kazandırır. B ve E şıkları ihtiyaç belirleme adımını planlamanın veya uygulamanın sonrasına aldığı için mantıksal ve mevzuatsal sıraya aykırıdır.",
+      "ilgili_kavramlar": ["OTP Döngüsü", "İhtiyaç Belirleme", "Etki Değerlendirmesi"]
+    },
+    {
+      "id": "m5-t11-s05",
+      "kazanim": "Zenginleştirmenin içerik, süreç ve ürün boyutlarındaki özgün göstergelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM'de 'Zenginleştirme' uygulamalarına ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. İçerik boyutunda soyutluk, karmaşıklık, çeşitlilik, organizasyon, seçkin kişiler/dehâlar ve araştırma yöntemleri esas alınır.\nII. Süreç boyutunda üst düzey düşünme, açık uçluluk, keşifçi öğrenme, seçimde özgürlük ve kısa anlatım öne çıkar.\nIII. Ürün boyutunda gerçek hayat problemleri, gerçek alıcı kitle, profesyonel kriterler ve özgün sentez ürünler hedeflenir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Zenginleştirmenin üç temel boyutuna ilişkin verilen tüm göstergeler Ortak Metin'le birebir örtüşmektedir: İçerikte soyutluk/seçkin kişiler (I), süreçte üst düzey düşünme/kısa anlatım (II), üründe gerçek alıcı kitle/profesyonel kriterler ve sentez ürün (III). İki öncülü içeren 'I ve II' veya 'II ve III' çeldiricileri eksiktir.",
+      "ilgili_kavramlar": ["Zenginleştirme Boyutları", "Gerçek Alıcı Kitle", "Seçkin Kişiler"]
+    },
+    {
+      "id": "m5-t11-s06",
+      "kazanim": "Desteklemenin etiketleme olmadığını ve UDL temelli özelliklerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM'de 'Destekleme' yaklaşımına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Desteklemeye ihtiyaç duymak öğrencinin yetersiz olduğu anlamına gelmez; derin düşünmede güçlü bir öğrenci de daha fazla zamana ihtiyaç duyabilir.\nII. Destekleme sürecinde SDB1 (öz farkındalık, öz düzenleme, öz yansıtma) becerilerinin geliştirilmesi ve dikkat dağıtıcıların azaltılması esastır.\nIII. Destekleme, öğrencilerin ayrı binalara veya yalıtılmış sınıflara alınıp farklı etiketlerle eğitilmesini zorunlu kılar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Destekleme kapsayıcıdır; öğrencinin yetersiz olduğu anlamına gelmez (I doğru) ve SDB1 benlik becerileri ile adım adım sunum/dikkat dağıtıcıların azaltılması esastır (II doğru). III. öncül yanlıştır çünkü destekleme etiketleme veya ayrı sınıf değil, aynı kapsayıcı ekosistem içinde Evrensel Tasarım uyarlamaları sunar.",
+      "ilgili_kavramlar": ["Destekleme", "Kapsayıcılık", "SDB1"]
+    },
+    {
+      "id": "m5-t11-s07",
+      "kazanim": "Öğrenme İçin Evrensel Tasarım (UDL) destekleme tablosunun 4 boyutunu analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Öğrenme İçin Evrensel Tasarım (UDL) ilkeleriyle yapılan destekleme uygulamalarında aşağıdaki eşleştirmelerden hangileri doğrudur?\n\nI. İçerik — Sesli kitap, alt yazılı video, küçük parçalara bölme ve görsel ipuçları\nII. Süreç — Kendi hızında ilerleme, oyunlaştırma, akran dönütü ve basamaklandırılmış kontrol listeleri\nIII. Ürün — Proje/sunum/sözlü seçenekleri, uzatılmış zaman ve ilerleme portfolyosu",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de UDL destekleme 4 boyutta verilir: İçerikte sesli kitap/alt yazı/küçük parça (I), süreçte kendi hızında ilerleme/kontrol listesi/akran dönütü (II), üründe çoklu sunum seçeneği/uzatılmış zaman/portfolyo (III) ve ortamda erişilebilir teknoloji ile sessiz çalışma alanı. Üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["UDL", "Evrensel Tasarım", "Portfolyo", "Kontrol Listesi"]
+    },
+    {
+      "id": "m5-t11-s08",
+      "kazanim": "Farklılaştırılmış öğretimin temel ilkelerini ve yanlış kabullerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Farklılaştırılmış öğretimin temel ilkeleri dikkate alındığında aşağıdaki ifadelerden hangileri **söylenebilir**?\n\nI. Esneklik, bireysel farklılıklara saygı, değişime açıklık ve her öğrencinin kendi hızında ilerlemesi temel ilkelerdendir.\nII. Farklılaştırılmış öğretim, sınıftaki 30 öğrenci için birbirinden tamamen kopuk 30 ayrı yıllık müfredat yazmak demektir.\nIII. Sürekli tanısal değerlendirme ve esnek gruplama, farklılaştırmanın dinamik işleyişini destekler.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Esneklik, bireysel farklılıklara saygı, değişime açıklık ve kendi hızında ilerleme (I) ile sürekli tanısal değerlendirme ve esnek gruplama (III) farklılaştırmanın temel ilkeleridir. II. öncül yanlıştır çünkü farklılaştırma her öğrenciye ayrı müfredat yazmak değil, ortak program çerçevesinde akıllı çeşitlilik sunmaktır.",
+      "ilgili_kavramlar": ["Farklılaştırma İlkeleri", "Esneklik", "Sürekli Tanısal Değerlendirme"]
+    },
+    {
+      "id": "m5-t11-s09",
+      "kazanim": "Okul Temelli Planlama (OTP) ile ders dışı kulüp ayrımını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki 'Okul Temelli Planlama (OTP)' uygulaması hakkında aşağıdakilerden hangileri doğrudur?\n\nI. Öğretim programlarının genel amaçlarından ve öğrenme çıktılarından bağımsız olarak yalnızca ders dışı kulüp saatlerinde uygulanır.\nII. Öğretmenlere öğretim programını yerel koşullara uyarlama konusunda özerklik ve esneklik kazandırır.\nIII. Süre tablolarında ayrılan esnek süre içinde yürütülür ve 1739 sayılı Kanun'un amaçlarını esas alır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "OTP öğretmenlere özerklik ve esneklik kazandırır (II doğru); 1739 sayılı Kanun ve program amaçları doğrultusunda derslerin süre tablolarında ayrılan zaman içinde yürütülür (III doğru). I. öncül yanlıştır çünkü OTP programdan bağımsız bir ders dışı kulüp çalışması değildir; bu nedenle 'I ve II' çeldiricisi hatalıdır.",
+      "ilgili_kavramlar": ["OTP", "Öğretmen Özerkliği", "1739 Sayılı Kanun"]
+    },
+    {
+      "id": "m5-t11-s10",
+      "kazanim": "KGRP'nin farklılaştırma ve kapsayıcılık içindeki destekleyici rolünü analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okulda yürütülen Kapsamlı Gelişimsel Rehberlik Programı (KGRP) ile farklılaştırma uygulamalarının kesişimi hakkında aşağıdakilerden hangileri doğrudur?\n\nI. KGRP, 10 öğrenci profilini esas alarak sosyal-duygusal, eğitsel ve mesleki gelişimi destekler.\nII. Bağımlılık, şiddet ve akran zorbalığına karşı önleyici çalışmalar KGRP kapsamındadır.\nIII. KGRP hizmetleri yalnızca sınıf öğretmenlerinin değil, okulun tüm rehberlik ve destek ekosisteminin ortak sorumluluğudur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "KGRP hem programlı hem program dışı etkinliklerde 10 öğrenci profilini esas alarak eğitsel, mesleki ve sosyal-duygusal rehberlik sunar (I); bağımlılık, şiddet ve zorbalığa karşı önleyici rol üstlenir (II); okulun bütüncül destek ekosisteminin parçasıdır (III). Bu nedenle üç öncülün tamamı doğrudur.",
+      "ilgili_kavramlar": ["KGRP", "Önleyici Rehberlik", "Kapsayıcı Okul Ekosistemi"]
+    },
+    {
+      "id": "m5-t11-s11",
+      "kazanim": "Aynı sınıfta Zenginleştirme, UDL Destekleme ve OTP uygulamalarını birbirinden ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir 6. sınıf Fen Bilimleri zümresi, ilçedeki güneş enerjisi santraline saha gözlemi yapılmasını yıllık plana eklemiştir (1). Ders sırasında konuyu hızla kavrayan öğrencilere anlatım kısa tutulup belediyeye sunulmak üzere özgün bir enerji tasarrufu modeli tasarlatılmıştır (2). Daha fazla zamana ihtiyaç duyan öğrencilere ise alt yazılı kısa videolar, adım adım kontrol listeleri ve sözlü sunum seçeneği verilmiştir (3).\n\nBuna göre (1), (2) ve (3) numaralı uygulamalar sırasıyla aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Okul Temelli Planlama — Zenginleştirme — UDL Destekleme",
+        "B": "Zenginleştirme — Okul Temelli Planlama — UDL Destekleme",
+        "C": "UDL Destekleme — Zenginleştirme — Okul Temelli Planlama",
+        "D": "Okul Temelli Planlama — UDL Destekleme — Zenginleştirme",
+        "E": "KGRP Kriz Müdahalesi — Zenginleştirme — Çoktan Seçmeli Ölçme"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Zümre kararıyla yıllık plana yerel saha gözlemi eklenmesi 'Okul Temelli Planlama (OTP)' (1), anlatımın kısa tutulup gerçek alıcı kitleye (belediye) özgün model tasarlatılması 'Zenginleştirme' (2), alt yazılı video, kontrol listesi ve sözlü sunum seçeneği ise 'UDL Destekleme'dir (3). D şıkkı zenginleştirme ile desteklemeyi yer değiştirdiği için yanlıştır.",
+      "ilgili_kavramlar": ["OTP", "Zenginleştirme", "UDL Destekleme"]
+    },
+    {
+      "id": "m5-t11-s12",
+      "kazanim": "Okul ortamı boyutunda UDL erişilebilir teknoloji ve yapılandırılmış rutin örneğini tanıma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, görme güçlüğü ve dikkat dağınıklığı yaşayan öğrencilerin derse eşit katılımını sağlamak için bilgisayar laboratuvarına ekran okuyucu yazılımı ile özel klavyeler kurdurmuş; ayrıca sınıfta sessiz çalışma köşesi oluşturarak günlük rutin çizelgelerini görünür hâle getirmiştir.\n\nBu uygulama, Öğrenme İçin Evrensel Tasarım (UDL) temelli desteklemenin öncelikle hangi boyutunu örneklemektedir?",
+      "siklar": {
+        "A": "Yalnızca zenginleştirme kapsamındaki soyut içerik ve seçkin kişiler boyutunu",
+        "B": "Dönem sonu norm referanslı merkezi sınav sıralama ve yerleştirme boyutunu",
+        "C": "Zümre öğretmenler kurulunun yerel saha gezilerini planladığı OTP boyutunu",
+        "D": "Öğrenme ortamı uyarlamasını ve erişilebilir teknoloji ile rutin desteğini",
+        "E": "Öğrencilerin birbirinden yalıtılmış ayrı binalara nakledildiği etiketleme boyutunu"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ekran okuyucu, özel klavye gibi erişilebilir teknolojiler, sessiz çalışma alanı ve yapılandırılmış günlük rutin doğrudan UDL desteklemenin 'Öğrenme Ortamı' boyutuna karşılık gelir. A şıkkı ileri düzey öğrencilere yönelik zenginleştirme içerik özelliklerini verdiği için bu kapsayıcı erişilebilirlik uygulamasını açıklamaz.",
+      "ilgili_kavramlar": ["UDL Öğrenme Ortamı", "Erişilebilir Teknoloji", "Yapılandırılmış Rutin"]
+    },
+    {
+      "id": "m5-t11-s13",
+      "kazanim": "Öğretmenin zenginleştirme yerine 'ekstra mekanik tekrar' hatasını teşhis etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir matematik öğretmeni, kesirler konusunu ilk derste kavrayan ve üst düzey çözüm üretebilen beş öğrenciye, diğer arkadaşları konuyu bitirene kadar otuz adet aynı türde rutin alıştırma sorusu daha çözdürmüştür. Okul müdürü ders gözlemi sonrasında bu uygulamanın zenginleştirme ilkeleriyle örtüşmediğini belirtmiştir.\n\nOkul müdürünün bu geri bildiriminin en güçlü gerekçesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Zenginleştirme, tekrardan kaçınılarak açık uçlu keşifçi ve sentez görevlerle derinleşmeyi gerektirir.",
+        "B": "İleri düzey öğrencilere sınıfta kesinlikle hiçbir ek çalışma verilmemesi ve pasif bekletilmesi gerekir.",
+        "C": "Zenginleştirme yalnızca aynı seviyedeki öğrencilerin farklı okullara nakledilmesiyle uygulanabilir.",
+        "D": "Rutin alıştırma sayısının en az altmışa çıkarılması durumunda programın ötesine geçilmiş olur.",
+        "E": "Kesirler konusu yalnızca destekleme kapsamına alındığı için zenginleştirme etkinlikleri yapılamaz."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Zenginleştirme 'aynı işten daha fazla vermek' (nicelik artışı ve tekrar) değildir; anlatımı kısa tutup tekrardan kaçınarak soyutluk, üst düzey düşünme, açık uçlu keşif ve gerçek alıcı kitleye yönelik özgün sentez ürünle derinleşmektir. B şıkkı öğrencilerin pasif bekletilmesini savunduğu için kapsayıcı farklılaştırma ruhuna aykırıdır.",
+      "ilgili_kavramlar": ["Zenginleştirme Yanılgıları", "Derinleşme", "Tekrardan Kaçınma"]
+    },
+    {
+      "id": "m5-t11-s14",
+      "kazanim": "Okul müdürünün tek başına OTP kararı alma hatasını mevzuat ve TYMM açısından çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü, öğretmenlere danışmadan ve yıllık planlarda herhangi bir düzenleme yapmadan tüm derslerin son haftasını yalnızca kendi belirlediği bir yarışma hazırlığına ayırdığını duyurmuş ve bunu 'Okul Temelli Planlama (OTP)' olarak adlandırmıştır.\n\nTYMM'ye göre müdürün bu uygulamasındaki temel hata aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "OTP kapsamında hiçbir koşulda yerel çalışma, gözlem veya proje etkinliği yapılamaması",
+        "B": "OTP süresinin yalnızca ilkokul kademesindeki serbest etkinlik dersleriyle sınırlı olması",
+        "C": "OTP kararlarının zümrelerce alınıp yıllık planlara işlenmesi ilkesinin yok sayılması",
+        "D": "OTP etkinliklerinin bütünüyle bakanlıkça her okul için gün ve saat bazında sabitlenip dayatılması",
+        "E": "OTP uygulamasının 1739 sayılı Millî Eğitim Temel Kanunu'nun amaçlarından tamamen bağımsız olması"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Okul Temelli Planlama kararını okul müdürü tek başına değil, ilgili dersin zümre öğretmenler kurulu alır ve bu süreler 'ihtiyaç belirleme → planlama → uygulama → etki değerlendirmesi' döngüsüyle yıllık planlara işlenir. D şıkkı yanlıştır çünkü OTP'nin temel amacı öğretmenlere ve zümrelere yerel özerklik ile esneklik kazandırmaktır.",
+      "ilgili_kavramlar": ["OTP Yetki Hatası", "Zümre Öğretmenler Kurulu", "Yıllık Plan"]
+    },
+    {
+      "id": "m5-t11-s15",
+      "kazanim": "Süreçte zorlanan ama derin düşünmede güçlü bir öğrenciyi destekleme bağlamında değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir 7. sınıf öğrencisi sınıf içi felsefi tartışmalarda son derece özgün ve derin çıkarımlar yapmasına rağmen, yazılı metinleri okuma ve yapılandırılmış görevleri tamamlama sürecinde akranlarına göre daha fazla zamana ihtiyaç duymaktadır. Türkçe öğretmeni öğrenciyi 'yetersiz' diye etiketlemek yerine sesli kitap seçeneği, basamaklandırılmış kontrol listesi ve uzatılmış zaman sunmuştur.\n\nÖğretmenin bu yaklaşımı TYMM'nin hangi anlayışıyla en doğru biçimde açıklanır?",
+      "siklar": {
+        "A": "Tüm öğrencileri tek bir standart hızda değerlendirip geride kalanları yarış dışı bırakan eleme modeli",
+        "B": "Desteklemeyi yalnızca düşük akademik puan alanlara yönelik ayrı sınıf uygulamasıyla sınırlayan yaklaşım",
+        "C": "Öğrenme çıktılarının süreç bileşenlerini öğrenciye göre keyfî biçimde tamamen silme ve iptal etme kararı",
+        "D": "Okul temelli planlama süresini yalnızca bireysel yazılı yoklama tekrarına dönüştürme stratejisi",
+        "E": "Desteklemenin yetersizlik anlamına gelmediğini gözeten UDL temelli kapsayıcı farklılaştırma anlayışı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin açıkça desteklemeye ihtiyaç duymanın öğrencinin yetersiz olduğu anlamına gelmediğini ve derin düşünmede güçlü bir öğrencinin de daha fazla zamana gereksinim duyabileceğini belirtir. Sesli kitap, kontrol listesi ve uzatılmış zaman sunmak UDL temelli kapsayıcı desteklemedir; B şıkkı desteklemeyi ayrı sınıfla daralttığı için yanlıştır.",
+      "ilgili_kavramlar": ["Destekleme", "UDL", "Kapsayıcı Farklılaştırma"]
+    }
+  ]
+}

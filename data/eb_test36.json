@@ -1,0 +1,325 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-yeterlilik",
+  "modul_adi": "Eğitim Yöneticilerinin Yeterlilik Alanları",
+  "test_no": 36,
+  "test_adi": "Okul Geliştirme, Eylem Araştırması, PLC ve Mentorluk — Seri 1",
+  "sorular": [
+    {
+      "id": "eb-t36-s01",
+      "kazanim": "Eylem araştırmasının temel amacını ve ayırt edici özelliğini tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Eğitimde uygulayıcıların (öğretmen veya okul yöneticilerinin) kendi sınıf ve okul ortamlarında karşılaştıkları somut sorunları sistemli veri toplayarak inceledikleri, çözüm eylemi geliştirip uyguladıkları ve sonuçlara göre süreci döngüsel olarak iyileştirdikleri araştırma türü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Tarihsel belgeleri yorumlayarak geçmiş olayları açıklayan arşiv araştırması",
+        "B": "Eylem araştırması",
+        "C": "İki değişken arasındaki sayısal ilişkiyi belirleyen korelasyonel tarama",
+        "D": "Geniş evrenden anketle betimsel veri toplayan genel tarama araştırması",
+        "E": "Kontrol ve deney gruplarıyla nedensellik sınayan gerçek deneysel model"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Eylem araştırması, uygulayıcıların kendi mesleki pratiklerinde karşılaştıkları sorunları doğrudan çözmek amacıyla planlama, eylem, gözlem ve yansıtma döngüsüyle yürüttükleri uygulamalı araştırma türüdür. En güçlü çeldirici olan gerçek deneysel model ise genellenebilir nedensel ilişkiler kurmayı ve yapay değişken kontrolünü esas alır; oysa eylem araştırmasında temel hedef yerel iyileştirmedir.",
+      "ilgili_kavramlar": [
+        "Eylem Araştırması",
+        "Döngüsel İyileştirme",
+        "Uygulayıcı Araştırması"
+      ]
+    },
+    {
+      "id": "eb-t36-s02",
+      "kazanim": "Mesleki öğrenme topluluklarının (PLC) temel odağını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir okuldaki öğretmen ve yöneticilerin ortak vizyon etrafında birleşerek öğrenci öğrenmesine ilişkin kanıtları birlikte analiz ettikleri, mesleki deneyimlerini paylaştıkları ve öğretim uygulamalarını sürekli geliştirdikleri iş birlikçi yapı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Bireysel performansa ve rekabete dayanan klasik bürokratik hiyerarşi",
+        "B": "Yalnızca mevzuat denetimi yapan merkezî müfettişler kurulu yapısı",
+        "C": "Dış uzmanların tek yönlü sunum yaptığı geleneksel seminer düzeni",
+        "D": "Mesleki öğrenme topluluğu",
+        "E": "İdari yazışmaları yürüten resmî evrak ve arşiv yönetim birimi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Mesleki öğrenme topluluğu (PLC), eğitimcilerin izole çalışmak yerine kolektif sorumlulukla bir araya gelerek öğrenci öğrenme çıktılarını incelediği ve öğretimi sürekli iyileştirdiği iş birlikçi okul yapısıdır. En güçlü çeldirici olan geleneksel seminer düzeni ise kısa süreli, tek yönlü bilgi aktarımına dayanır ve okul içi sürekli uygulama takibini içermez.",
+      "ilgili_kavramlar": [
+        "Mesleki Öğrenme Topluluğu",
+        "PLC",
+        "Kolektif Sorumluluk"
+      ]
+    },
+    {
+      "id": "eb-t36-s03",
+      "kazanim": "Mentorluk ile koçluk arasındaki temel farkı kavram düzeyinde belirleme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Deneyimli bir okul yöneticisi veya kıdemli bir öğretmenin, mesleğe yeni başlayan meslektaşına kendi bilgi birikimini, kurumsal kültür ipuçlarını ve kariyer tecrübelerini aktararak uzun vadeli rehberlik sunduğu ilişki aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Mentorluk",
+        "B": "Disiplin soruşturması kapsamında yürütülen idari inceleme süreci",
+        "C": "Standart testlerle personel seçmeyi amaçlayan işe alım değerlendirmesi",
+        "D": "Kısa vadeli ve belirli bir görev performansına odaklanan mekanik kontrol",
+        "E": "Dış kaynaklı finansal tabloları denetleyen bağımsız bütçe denetimi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Mentorluk; alanında tecrübeli bir uzmanın, daha az deneyimli meslektaşına uzun vadeli kariyer gelişimi, kurumsal uyum ve mesleki olgunluk açısından bilgi ve deneyim aktardığı güvene dayalı ilişkidir. En güçlü çeldirici olan mekanik kontrol ise geliştirici ve destekleyici bir rehberlik yerine yalnızca hatayı tespit etmeye odaklanır.",
+      "ilgili_kavramlar": [
+        "Mentorluk",
+        "Kariyer Rehberliği",
+        "Mesleki Gelişim"
+      ]
+    },
+    {
+      "id": "eb-t36-s04",
+      "kazanim": "Okul geliştirme sürecinde PUKÖ döngüsünün işlevini tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Toplam kalite ve okul geliştirme modellerinde sürekli iyileştirmeyi sağlamak için kullanılan; hedeflerin belirlendiği, uygulamaya geçildiği, sonuçların izlendiği ve aksaklıklar için düzeltici önlemlerin alındığı döngü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Personel atamalarını düzenleyen klasik norm kadro hesaplama çizelgesi",
+        "B": "Okul binalarının fiziksel güvenliğini ölçen statik dayanıklılık raporu",
+        "C": "Bireysel öğrenci notlarını sıralayan bağıl değerlendirme eğrisi",
+        "D": "Merkezî sınavlarda soru güçlüğünü gösteren madde ayırt edicilik indeksi",
+        "E": "PUKÖ (Planla–Uygula–Kontrol et–Önlem al) döngüsü"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "PUKÖ döngüsü (Deming döngüsü); Planla, Uygula, Kontrol et ve Önlem al basamaklarının kesintisiz tekrarlanmasıyla okul süreçlerinde sistematik ve veri temelli sürekli iyileştirme sağlamayı amaçlar. En güçlü çeldirici olan norm kadro çizelgesi ise kalite iyileştirme döngüsü değil, kurumdaki personel ihtiyacını belirleyen yönetsel bir hesaplama aracıdır.",
+      "ilgili_kavramlar": [
+        "PUKÖ Döngüsü",
+        "Sürekli İyileştirme",
+        "Okul Geliştirme"
+      ]
+    },
+    {
+      "id": "eb-t36-s05",
+      "kazanim": "Eylem araştırmasının aşamalarını ve ilkelerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitim kurumlarında yürütülen eylem araştırmalarıyla ilgili olarak;\n\nI. Süreç tek seferlik doğrusal bir çalışma değil, yansıtma ve yeniden planlamaya dayalı döngüsel bir yapı taşır.\nII. Amaç yalnızca kuramsal literatüre katkı yapmak değil, doğrudan mevcut sınıf veya okul uygulamasını iyileştirmektir.\nIII. Araştırmacı, uygulama ortamından tamamen yalıtılmış bağımsız bir dış gözlemci olmak zorundadır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Eylem araştırmasında uygulayıcılar planla-uygula-gözlemle-yansıt döngüsünü izler (I) ve temel odakları kendi mesleki ortamlarındaki sorunu çözerek uygulamayı geliştirmektir (II). Üçüncü öncül yanlıştır; çünkü eylem araştırmasında araştırmacı sürecin dışındaki yalıtılmış biri değil, çoğu zaman doğrudan uygulamanın içindeki öğretmen veya yöneticidir.",
+      "ilgili_kavramlar": [
+        "Eylem Araştırması",
+        "Yansıtıcı Uygulama",
+        "Araştırmacı Rolü"
+      ]
+    },
+    {
+      "id": "eb-t36-s06",
+      "kazanim": "Mesleki öğrenme topluluklarının temel boyutlarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Bir okulda mesleki öğrenme topluluğu (PLC) kültürünün etkili biçimde işlemesiyle ilgili olarak aşağıdakilerden hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Öğretmenlerin sınıf içi uygulamalarını kapalı kapılar ardında birbirinden gizlemesi esastır.",
+        "B": "Tüm ekip üyeleri öğrenci başarısını artırmaya dönük ortak değer ve vizyonu paylaşır.",
+        "C": "Öğretim kararları kişisel tahminler yerine ortak incelenen öğrenme verilerine dayandırılır.",
+        "D": "Okul yönetimi paylaşılan ve destekleyici bir liderlik anlayışıyla mesleki ekiplerin önünü açar.",
+        "E": "Meslektaşlar arası yapıcı geri bildirim ve ders gözlemleri öğrenme aracı olarak görülür."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Mesleki öğrenme topluluklarının en önemli boyutlarından biri 'uygulamaların paylaşılması ve görünür kılınması'dır (deprivatization of practice). Öğretmenlerin uygulamalarını gizlemesi PLC kültürüyle taban tabana zıttır. Diğer dört seçenek ise ortak vizyon, veri temelli karar, destekleyici liderlik ve mesleki iş birliği gibi PLC'nin temel yapı taşlarıdır.",
+      "ilgili_kavramlar": [
+        "PLC Kültür Özellikleri",
+        "Paylaşılan Uygulama",
+        "İş Birliği"
+      ]
+    },
+    {
+      "id": "eb-t36-s07",
+      "kazanim": "Mentorluk ve koçluk yaklaşımlarını karşılaştırmalı olarak analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul yönetiminde ve öğretmen gelişiminde kullanılan mentorluk ile koçluk yaklaşımlarıyla ilgili;\n\nI. Mentorluk genellikle daha deneyimli bir kişinin tecrübe aktarımına ve uzun vadeli kariyer rehberliğine odaklanır.\nII. Koçluk çoğunlukla güçlü sorular sorarak kişinin kendi çözümlerini üretmesine ve belirli bir beceriyi geliştirmesine dayanır.\nIII. Hem mentorluk hem de koçluk yalnızca cezalandırma ve yasal yaptırım yetkisiyle yürütülen denetim süreçleridir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Mentorlukta kıdemli uzmanın deneyim paylaşımı ve kariyer yönlendirmesi öne çıkarken (I), koçlukta ise yapılandırılmış sorular ve yansıtıcı geri bildirimle bireyin kendi potansiyelini açığa çıkarması hedeflenir (II). Üçüncü öncül yanlıştır; çünkü iki yaklaşım da güvene ve geliştirici desteğe dayanır, cezalandırıcı denetim aracı değildir.",
+      "ilgili_kavramlar": [
+        "Mentorluk",
+        "Koçluk",
+        "Geliştirici Rehberlik"
+      ]
+    },
+    {
+      "id": "eb-t36-s08",
+      "kazanim": "Okul geliştirme planının özelliklerini belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okullarda hazırlanan stratejik okul geliştirme planlarıyla ilgili olarak aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Mevcut durumu ortaya koymak için SWOT (GZFT) gibi veri temelli analizlerden yararlanılır.",
+        "B": "Plan hazırlanıp onaylandıktan sonra sonuçlarına bakılmaksızın değişmez biçimde rafa kaldırılır.",
+        "C": "Hedefler belirlenirken ölçülebilir performans göstergeleri ve gerçekçi takvimler tanımlanır.",
+        "D": "Öğretmen, öğrenci, veli ve yönetici gibi okul paydaşlarının görüşleri sürece dahil edilir.",
+        "E": "Elde edilen izleme verileri ışığında eylem adımları gerektiğinde düzenli olarak güncellenir ve uyarlanır."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Okul geliştirme planı dinamik, yaşayan ve sürekli izlenen bir yol haritasıdır; sonuçları düzenli aralıklarla değerlendirilir ve gerekli düzeltmeler yapılır. Onaylandıktan sonra rafa kaldırılması stratejik planlama mantığına tamamen aykırıdır. En güçlü çeldirici olan E seçeneği ise planın uyarlanabilir ve döngüsel doğasını doğru yansıtmaktadır.",
+      "ilgili_kavramlar": [
+        "Okul Geliştirme Planı",
+        "GZFT Analizi",
+        "Performans Göstergeleri"
+      ]
+    },
+    {
+      "id": "eb-t36-s09",
+      "kazanim": "Ders imecesi (Lesson Study) ve akran koçluğu ilkelerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Öğretmenlerin mesleki kapasitesini geliştiren 'ders imecesi' (Lesson Study) ve 'akran koçluğu' uygulamalarıyla ilgili;\n\nI. Ders imecesinde bir grup öğretmen aynı dersi birlikte planlar, içlerinden biri uygularken diğerleri öğrenci öğrenmesini gözlemler.\nII. Akran koçluğunda öğretmenler eşit statüde, yargılayıcı olmayan bir güven ortamında birbirlerine ders gözlemi ve dönüt sunar.\nIII. Bu uygulamalar öğretmenleri bireysel olarak notlayıp disiplin siciline kaydetmek amacıyla kullanılır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Japonya kökenli ders imecesinde odak noktası öğretmeni yargılamak değil, birlikte tasarlanan derste öğrencilerin nasıl öğrendiğini gözlemleyip dersi yeniden iyileştirmektir (I). Akran koçluğu da hiyerarşiden uzak, karşılıklı güvene dayalı meslektaş öğrenmesidir (II). Üçüncü öncül yanlıştır; çünkü bu süreçler sicil veya puanlama aracı değildir.",
+      "ilgili_kavramlar": [
+        "Ders İmecesi",
+        "Akran Koçluğu",
+        "Öğrenci Odaklı Gözlem"
+      ]
+    },
+    {
+      "id": "eb-t36-s10",
+      "kazanim": "Öğrenen örgüt disiplinlerinin okul geliştirmedeki rolünü analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Peter Senge'in öğrenen örgüt yaklaşımının okullara uyarlanmasıyla ilgili olarak aşağıdakilerden hangisi beş temel disiplinden biri **değildir**?",
+      "siklar": {
+        "A": "Çalışanların kendi yeterliklerini sürekli geliştirmesini ifade eden kişisel ustalık",
+        "B": "Ekiplerin ortak akıl ve diyalogla birlikte öğrenmesini sağlayan takım hâlinde öğrenme",
+        "C": "Tüm kararları tek merkezde toplayıp çalışan inisiyatifini sınırlayan katı hiyerarşi",
+        "D": "Parçaların birbiriyle ve bütünle ilişkisini görmeyi sağlayan sistem düşüncesi",
+        "E": "Bireylerin varsayımlarını ve dünyayı algılama biçimlerini sorgulayan zihni modeller"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Peter Senge'in öğrenen örgüt beş disiplini; kişisel ustalık, zihni modeller, paylaşılan vizyon, takım hâlinde öğrenme ve bütünleştirici disiplin olan sistem düşüncesidir. Katı hiyerarşi ve çalışan inisiyatifinin bastırılması ise öğrenmeyi ve örgütsel yenilenmeyi engelleyen bürokratik bir engeldir. En güçlü çeldirici olan sistem düşüncesi ise beşinci ve en kapsayıcı disiplindir.",
+      "ilgili_kavramlar": [
+        "Öğrenen Örgüt",
+        "Peter Senge",
+        "Sistem Düşüncesi"
+      ]
+    },
+    {
+      "id": "eb-t36-s11",
+      "kazanim": "Okul yöneticisinin eylem araştırması sürecini uygulamalı olarak tasarlaması",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda matematik dersi 7. sınıf öğrenci başarı ortalamasının iki dönemdir düştüğünü fark eden okul müdürü ve zümre öğretmenleri; önce öğrencilerin hangi kazanımlarda zorlandığını ve ev ödevi alışkanlıklarını incelemiş, ardından sekiz haftalık akran destekli problem çözme atölyesi başlatmıştır. Süreç sonunda ara sınav sonuçlarını ve öğrenci görüşlerini tekrar değerlendirip programı revize etmeye karar vermişlerdir. Bu ekibin izlediği yaklaşım aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Tarihsel belge ve eski arşiv kayıtlarına dayanan tarihsel araştırma",
+        "B": "Rastgele seçilen okullardan tek seferlik anket toplayan genel tarama",
+        "C": "Katılımcıların yaşam öykülerini anlatmasına dayanan anlatı araştırması",
+        "D": "Okul içi sorunu döngüsel olarak çözmeyi hedefleyen eylem araştırması",
+        "E": "Bireysel öğrencinin klinik tanısını koymaya yönelik tekil vaka çalışması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Okul içi gerçek bir öğrenme sorununu belirleme, veri toplama, müdahale eylemi geliştirip uygulama, sonuçları değerlendirme ve programı yeniden düzenleme döngüsü eylem araştırmasının tipik örneğidir. En güçlü çeldirici olan tekil vaka çalışması ise doğrudan bir müdahale eylemi geliştirip süreci iyileştirmekten ziyade, mevcut durumu derinlemesine betimlemeye odaklanır.",
+      "ilgili_kavramlar": [
+        "Eylem Araştırması",
+        "Veri Temelli Karar",
+        "Döngüsel İyileştirme"
+      ]
+    },
+    {
+      "id": "eb-t36-s12",
+      "kazanim": "Koçluk ve mentorluk uygulamalarını okul içi senaryoda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Deneyimli bir müdür yardımcısı, sınıf yönetiminde zaman zaman zorlanan ancak meslekte beşinci yılını dolduran bir öğretmene kendi yöntemlerini dikte etmek yerine 'Bu etkinlikte öğrencilerin dikkatinin hangi dakikada dağıldığını fark ettin?', 'Bir sonraki derste geçişleri hızlandırmak için hangi üç seçeneği deneyebilirsin?' gibi güçlü sorular sorarak öğretmenin kendi çözüm planını geliştirmesini sağlamaktadır. Müdür yardımcısının bu yaklaşımı aşağıdakilerden hangisine en uygun örnektir?",
+      "siklar": {
+        "A": "Koçluk",
+        "B": "Kıdemli uzmanın kendi çözümünü doğrudan aktardığı klasik mentorluk",
+        "C": "Yönetmelik ihlallerini belgeleyen resmî müfettişlik teftişi süreci",
+        "D": "Kurumdaki tüm öğretmenlere aynı anda verilen standart hizmet içi seminer",
+        "E": "Hizmet içi performans düşüklüğünü kayda geçiren disiplin değerlendirmesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Koçluk; hazır reçeteler veya doğrudan tavsiyeler vermek yerine, etkili sorular sorarak ve aktif dinleme yaparak muhatabın kendi farkındalığını artırmasını ve kendi çözüm stratejilerini üretmesini destekleyen süreçtir. En güçlü çeldirici olan klasik mentorlukta ise daha kıdemli uzman kendi tecrübelerini ve somut tavsiyelerini doğrudan aktarma eğilimindedir.",
+      "ilgili_kavramlar": [
+        "Koçluk",
+        "Güçlü Sorular",
+        "Farkındalık Geliştirme"
+      ]
+    },
+    {
+      "id": "eb-t36-s13",
+      "kazanim": "Mesleki öğrenme topluluğunun (PLC) sınıf içi öğrenmeye etkisini değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede görev yapan Türk dili ve edebiyatı öğretmenleri her çarşamba bir araya gelerek aynı sınıf düzeyinde uyguladıkları açık uçlu yazılı sorularını birlikte puanlamakta, öğrencilerin en çok hata yaptığı paragraf türlerini tablolaştırmakta ve bir sonraki hafta için ortak öğretim materyalleri tasarlamaktadır. Okulda kurumsallaşan bu yapı aşağıdakilerden hangisiyle en iyi açıklanır?",
+      "siklar": {
+        "A": "Yalnızca bireysel performans ödüllerini belirleyen rekabetçi değerlendirme",
+        "B": "Üst makamdan gelen talimatların sorgusuz uygulandığı bürokratik hiyerarşi",
+        "C": "Öğretmenlerin yıl sonunda birbirini puanladığı resmî sicil değerlendirmesi",
+        "D": "Sorun ortaya çıktıktan sonra geçici oluşturulan kriz müdahale komisyonu",
+        "E": "Mesleki öğrenme topluluğu (PLC) uygulaması"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak değerlendirme, öğrenci öğrenme verilerinin birlikte analizi ve bir sonraki öğretim adımının ekipçe tasarlanması mesleki öğrenme topluluğunun (PLC) çekirdek uygulamasıdır. En güçlü çeldirici olan kriz müdahale komisyonu ise sürekli ve planlı mesleki gelişim yerine, beklenmedik acil durumlara tepki vermek üzere kurulan geçici bir yapıdır.",
+      "ilgili_kavramlar": [
+        "PLC",
+        "Ortak Değerlendirme",
+        "Zümre İş Birliği"
+      ]
+    },
+    {
+      "id": "eb-t36-s14",
+      "kazanim": "Okul geliştirme sürecinde PUKÖ döngüsünün 'Önlem al' aşamasını belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulda devamsızlığı azaltmak amacıyla dönem başında eylem planı hazırlanmış ve iki ay boyunca veli ziyaretleri uygulanmıştır. Üçüncü ayın sonunda devamsızlık verileri kontrol edildiğinde 4. sınıflarda azalma olduğu, ancak 1. sınıflarda servis saatlerine bağlı devamsızlığın sürdüğü görülmüştür. Bunun üzerine müdür, 1. sınıflara yönelik ek servis düzenlemesini kalıcı okul rutinine eklemiştir. Müdürün verilerden hareketle yaptığı bu son işlem PUKÖ döngüsünün hangi aşamasıdır?",
+      "siklar": {
+        "A": "Planla aşaması",
+        "B": "Önlem al (iyileştir ve standartlaştır) aşaması",
+        "C": "İlk defa uygulama aşaması olan 'Uygula' basamağı",
+        "D": "Durum tespiti öncesi yapılan ilk paydaş tanışma toplantısı",
+        "E": "Yalnızca mevcut sorunu kayda geçiren 'Kontrol et' aşaması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "PUKÖ döngüsünde 'Kontrol et' aşaması verileri inceleyip sapmaları tespit etmeyi; 'Önlem al' (iyileştir/standartlaştır) aşaması ise elde edilen bulgular doğrultusunda düzeltici adımlar atıp başarılı çözümleri kalıcı standart hâline getirmeyi ifade eder. En güçlü çeldirici olan Kontrol et aşaması verilerin yalnızca analiz edildiği bir önceki basamaktır.",
+      "ilgili_kavramlar": [
+        "PUKÖ Döngüsü",
+        "Önlem Al Aşaması",
+        "Standartlaştırma"
+      ]
+    },
+    {
+      "id": "eb-t36-s15",
+      "kazanim": "Yeni atanan öğretmene mentorluk uygulamasının okul iklimine etkisini yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe millî eğitim müdürü, göreve yeni başlayan aday öğretmenlerin mesleğin ilk yılında yüksek kaygı yaşadığını ve kurum kültürünü öğrenmekte zorlandığını belirlemiştir. Bunun üzerine her aday öğretmeni aynı branştan deneyimli, gönüllü ve iletişim becerisi yüksek bir öğretmenle eşleştirerek yıl boyunca ders planlama, veli iletişimi ve kariyer gelişimi konularında düzenli görüşmeler yapılmasını sağlamıştır. Bu uygulamanın temel amacı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Aday öğretmenlerin ders saatlerini azaltarak sorumluluğu ve iş yükünü tümüyle devretmek",
+        "B": "Okuldaki kıdemli öğretmenlerin bireysel ödül puanlarını hızla yükseltmek",
+        "C": "Mentorluk yoluyla kurumsal uyumu, mesleki özgüveni ve kalıcılığı güçlendirmek",
+        "D": "Öğretmenler arasında rekabeti artırarak sınıfları birbirinden yalıtmak",
+        "E": "Yalnızca yıl sonu disiplin ve soruşturma süreçlerine yazılı kanıt toplamak"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Yapılandırılmış mentorluk programları, mesleğe yeni başlayan öğretmenlerin okul kültürüne uyum sağlamalarını hızlandırır, mesleki tükenmişlik ve mesleği bırakma riskini azaltır ve öğretmenlik öz yeterliğini güçlendirir. En güçlü çeldirici olan A seçeneği iş yükünün devrini öngörür; oysa mentorluk sorumluluğu devretmek değil, rehberlik ederek kapasite kazandırmaktır.",
+      "ilgili_kavramlar": [
+        "Mentorluk",
+        "Aday Öğretmenlik",
+        "Kurumsal Uyum"
+      ]
+    }
+  ]
+}

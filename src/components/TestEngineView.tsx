@@ -26,6 +26,7 @@ import {
   QuestionDrawCanvas,
   QuestionDrawToolbar,
 } from './QuestionDrawOverlay';
+import { ReportQuestionButton } from './ReportQuestionButton';
 import { requestAiTest, requestQuestionAudit } from '../api/aiClient';
 import { MODULE_MAP, SUBJECT_MAP, SUBJECTS } from '../data/dataLoader';
 import {
@@ -1886,19 +1887,25 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
             </p>
           </div>
 
-          <button
-            onClick={() => onToggleUnsure(currentQuestion.id)}
-            className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-semibold transition cursor-pointer ${
-              isUnsure
-                ? 'border-amber-400 bg-amber-50 text-amber-900 shadow-2xs'
-                : 'border-slate-200 bg-white text-slate-600 hover:border-amber-300 hover:bg-amber-50/50 hover:text-amber-900'
-            }`}
-          >
-            <Bookmark
-              className={`h-3.5 w-3.5 ${isUnsure ? 'fill-amber-500 text-amber-600' : ''}`}
+          <div className="flex items-center gap-1.5">
+            <ReportQuestionButton
+              questionId={currentQuestion.id}
+              subjectId={currentQuestion.ders_id}
             />
-            {isUnsure ? 'Emin Değilim İşaretlendi' : 'Emin Değilim / Tekrar Et'}
-          </button>
+            <button
+              onClick={() => onToggleUnsure(currentQuestion.id)}
+              className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-semibold transition cursor-pointer ${
+                isUnsure
+                  ? 'border-amber-400 bg-amber-50 text-amber-900 shadow-2xs'
+                  : 'border-slate-200 bg-white text-slate-600 hover:border-amber-300 hover:bg-amber-50/50 hover:text-amber-900'
+              }`}
+            >
+              <Bookmark
+                className={`h-3.5 w-3.5 ${isUnsure ? 'fill-amber-500 text-amber-600' : ''}`}
+              />
+              {isUnsure ? 'Emin Değilim İşaretlendi' : 'Emin Değilim / Tekrar Et'}
+            </button>
+          </div>
         </div>
 
         {/* Drawing surface wraps ONLY stem + options, never Next/Prev buttons! */}

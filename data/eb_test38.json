@@ -1,0 +1,325 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-insan-kaynaklari",
+  "modul_adi": "Eğitimde İnsan Kaynakları Yönetimi",
+  "test_no": 38,
+  "test_adi": "Okul-Aile İş Birliği, Zaman Yönetimi (Eisenhower), Stres ve Tükenmişlik — Seri 1",
+  "sorular": [
+    {
+      "id": "eb-t38-s01",
+      "kazanim": "Zaman yönetiminde Eisenhower Matrisinin temel mantığını tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Zaman yönetimi alanında görevleri 'aciliyet' ve 'önem' ölçütlerine göre dört ayrı kadrana ayırarak yöneticinin hangi işleri hemen yapacağına, planlayacağına, devredeceğine veya erteleyip eleyeceğine karar vermesini sağlayan araç aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Çalışanların kişilik özelliklerini sınıflandıran Beş Faktör modeli",
+        "B": "Örgütteki bilgi akış kanallarını gösteren klasik iletişim ağı şeması",
+        "C": "Öğrencilerin derse yönelik tutumlarını ölçen Likert tipi tutum ölçeği",
+        "D": "Eisenhower Matrisi",
+        "E": "Kurum içi bütçe kalemlerini yıllık kıyaslayan maliyet-fayda tablosu"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Eisenhower Matrisi; işleri acil/acil değil ve önemli/önemli değil eksenlerinde dört kadrana ayırır: acil ve önemli (hemen yap), önemli ama acil değil (planla), acil ama önemli değil (yetki devret), acil ve önemli değil (ele/azalt). En güçlü çeldirici olan maliyet-fayda tablosu ise zaman önceliklendirmesi değil finansal verimlilik hesabı yapar.",
+      "ilgili_kavramlar": [
+        "Eisenhower Matrisi",
+        "Zaman Yönetimi",
+        "Önceliklendirme"
+      ]
+    },
+    {
+      "id": "eb-t38-s02",
+      "kazanim": "Maslach tükenmişlik modelinin üç boyutunu tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Christina Maslach tarafından geliştirilen tükenmişlik modeline göre; bireyin işine bağlı olarak yaşadığı uzun süreli duygusal ve fiziksel enerji tükenişini, kendini bitkin ve yıpranmış hissetmesini ifade eden boyut aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Çalışanın diğer kişilere karşı katı ve ilgisiz tutum geliştirdiği duyarsızlaşma",
+        "B": "Duygusal tükenme",
+        "C": "Kişinin işteki yeterliğini olumsuz değerlendirdiği düşük kişisel başarı",
+        "D": "Yeni bir göreve başlarken duyulan geçici ve olumlu düzeyde uyum heyecanı",
+        "E": "Kurumun belirlediği mesai saatlerine düzenli uyma eğilimini anlatan dakiklik"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Maslach Tükenmişlik Modeli üç boyuttan oluşur: duygusal tükenme, duyarsızlaşma ve kişisel başarıda düşme hissi. Duygusal tükenme, yoğun iş baskısı ve stres sonucunda bireyin enerji kaynaklarının tükendiğini hissetmesidir. En güçlü çeldirici olan duyarsızlaşma ise bu yorgunluğun ardından insanlara ve öğrencilere karşı soğuk, mesafeli ve alaycı bir tutum gelişmesini ifade eder.",
+      "ilgili_kavramlar": [
+        "Maslach Tükenmişlik Modeli",
+        "Duygusal Tükenme",
+        "Mesleki Stres"
+      ]
+    },
+    {
+      "id": "eb-t38-s03",
+      "kazanim": "Örgütsel stres kavramı ile olumlu stresi (eustress) ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bireyin karşılaştığı iş taleplerini, sorumluluklarını veya değişimleri yönetilebilir bir meydan okuma olarak algılayıp motivasyonunun, odaklanmasının ve performansının arttığı olumlu stres türü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Uzun süreli çaresizlik ve bitkinlikle seyreden kronik tükenmişlik sendromu",
+        "B": "Görev beklentilerinin birbiriyle çelişmesinden doğan ağır rol çatışması",
+        "C": "Olumlu (yapıcı) stres (eustress)",
+        "D": "Performansı hızla düşüren ve kaygı üreten olumsuz stres (distress)",
+        "E": "Çalışanın örgütle bağını koparmasına yol açan derin örgütsel yabancılaşma"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Stres her zaman yıkıcı değildir; orta düzeyde ve bireyin başa çıkabileceğine inandığı yapıcı stres (eustress), dikkati toplar, enerji sağlar ve öğrenme ile performansı destekler. En güçlü çeldirici olan olumsuz stres (distress) ise bireyin kaynaklarını aşarak kaygıya, verim kaybına ve sağlık sorunlarına yol açan düzeydeki gerilimdir.",
+      "ilgili_kavramlar": [
+        "Olumlu Stres",
+        "Eustress",
+        "Distress"
+      ]
+    },
+    {
+      "id": "eb-t38-s04",
+      "kazanim": "Okul-aile-çevre iş birliğinde etkili iletişim kavramını tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Okul yönetimi, öğretmenler, veliler ve yerel çevre kurumlarının; öğrencinin akademik, sosyal ve duygusal gelişimini desteklemek amacıyla karşılıklı güven, şeffaflık ve ortak sorumluluk temelinde kurdukları çift yönlü ilişki ağı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Okul-aile-çevre iş birliği",
+        "B": "Okulun yalnızca resmî yazılarla emir tebliğ ettiği tek yönlü bildirim düzeni",
+        "C": "Eğitim süreçlerini çevre olanaklarından tamamen koparan kapalı sistem anlayışı",
+        "D": "Yalnızca yıllık aidat toplamaya odaklanan dar kapsamlı mali tahsilat işlemi",
+        "E": "Öğrencinin sınıf içi notlarını yalnızca dönem sonunda gösteren karne dağıtımı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Okul-aile-çevre iş birliği, okulu çevresinden kopuk kapalı bir kutu olmaktan çıkarıp açık bir toplumsal sistem olarak gören; aileleri ve yerel paydaşları öğrenme sürecinin aktif ortağı yapan çağdaş eğitim yönetimi anlayışıdır. En güçlü çeldirici olan tek yönlü bildirim düzeni ise ailelerin görüşlerini ve katkılarını dışarıda bıraktığı için iş birliği sayılmaz.",
+      "ilgili_kavramlar": [
+        "Okul-Aile-Çevre İş Birliği",
+        "Açık Sistem",
+        "Paydaş Katılımı"
+      ]
+    },
+    {
+      "id": "eb-t38-s05",
+      "kazanim": "Eisenhower Matrisindeki dört kadranın yönetim stratejilerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Zaman yönetiminde kullanılan Eisenhower Matrisiyle ilgili;\n\nI. 'Acil ve önemli' işler kriz veya kesin son tarih içerdiği için ertelemeden hemen yapılmalıdır.\nII. 'Önemli ama acil olmayan' işler (stratejik planlama, mesleki gelişim vb.) takvime bağlanarak önceden planlanmalıdır.\nIII. 'Ne acil ne de önemli' olan zaman tuzakları yöneticinin bizzat öncelik verip ilk sırada tamamlaması gereken görevlerdir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Eisenhower Matrisinde etkili yöneticiler enerjilerini krizleri azaltmak adına 'önemli ama acil olmayan' (II) kadranındaki planlama çalışmalarına yoğunlaştırır ve 'acil ve önemli' (I) işleri bizzat hemen çözer. Üçüncü öncül yanlıştır; çünkü acil ve önemli olmayan zaman tuzakları ilk sırada değil, elenmesi veya en aza indirilmesi gereken işlerdir.",
+      "ilgili_kavramlar": [
+        "Eisenhower Matrisi",
+        "Zaman Tuzakları",
+        "Stratejik Planlama"
+      ]
+    },
+    {
+      "id": "eb-t38-s06",
+      "kazanim": "Maslach tükenmişlik modelinin üç boyutunu karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Maslach'ın tükenmişlik boyutlarıyla ilgili olarak aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Duygusal tükenme, bireyin kendini duygusal kaynakları bitmiş ve aşırı yorgun hissetmesidir.",
+        "B": "Duyarsızlaşma, öğretmenin öğrencilere daha fazla empati ve sıcak ilgi göstermeye başlamasıdır.",
+        "C": "Kişisel başarıda düşme, bireyin işinde yetersiz ve başarısız olduğuna dair algı geliştirmesidir.",
+        "D": "Tükenmişlik özellikle insanlarla yoğun ve duygusal emek gerektiren mesleklerde sık görülür.",
+        "E": "Uzun süreli kontrol edilemeyen iş stresi, tükenmişliğin ortaya çıkmasını hızlandıran temel etkendir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Duyarsızlaşma, empati ve ilginin artması değil; aksine tükenmişlik yaşayan çalışanın öğrencilere, velilere veya hizmet verdiği kişilere karşı soğuk, mesafeli, katı ve mekanik tutum geliştirmesidir. Diğer dört seçenek Maslach modelinin boyutlarını ve tükenmişliğin doğasını doğru biçimde açıklamaktadır.",
+      "ilgili_kavramlar": [
+        "Duyarsızlaşma",
+        "Maslach Modeli",
+        "Tükenmişlik"
+      ]
+    },
+    {
+      "id": "eb-t38-s07",
+      "kazanim": "Okul yönetiminde stresle başa çıkma yöntemlerini örgütsel ve bireysel düzeyde ayırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitim kurumlarında iş stresini azaltmaya yönelik uygulamalarla ilgili;\n\nI. Görev tanımlarının ve yetki sınırlarının netleştirilmesi rol belirsizliğinden kaynaklı stresi azaltır.\nII. Öğretmenlerin karar süreçlerine katıldığı demokratik yönetim, örgütsel aidiyeti artırıp direnci ve stresi düşürür.\nIII. Çalışanlara hiçbir sosyal destek ve geri bildirim sunmamak uzun vadede iş doyumunu en üst düzeye çıkarır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Rollerin berraklaştırılması (I) ve katılımlı yönetim (II) örgütsel stresi azaltmada en etkili yönetsel stratejilerdendir. Üçüncü öncül yanlıştır; çünkü sosyal destek ve yapıcı geri bildirim eksikliği çalışanlarda yalıtılmışlık, kaygı ve tükenmişlik riskini artırarak iş doyumunu düşürür.",
+      "ilgili_kavramlar": [
+        "Rol Belirsizliği",
+        "Katılımlı Yönetim",
+        "Sosyal Destek"
+      ]
+    },
+    {
+      "id": "eb-t38-s08",
+      "kazanim": "Okul-aile iş birliğini engelleyen faktörleri analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul ile aile arasındaki sağlıklı iş birliğini zedeleyen etkenler arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Okulun velilerle yalnızca olumsuz davranış ve disiplin sorunu olduğunda iletişime geçmesi",
+        "B": "Toplantı saatlerinin çalışan velilerin uygunluk durumları gözetilmeden katı biçimde belirlenmesi",
+        "C": "Öğretmenlerin veli iletişiminde yargılayıcı, suçlayıcı veya aşırı teknik bir dil kullanması",
+        "D": "Öğrencinin olumlu gelişimlerinin de düzenli ve saygılı bir dille aileyle paylaşılması",
+        "E": "Sosyoekonomik farklılıklara bağlı olarak bazı ailelere karşı ön yargılı tutum sergilenmesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Öğrencinin olumlu yönlerinin ve gelişim aşamalarının aileyle düzenli paylaşılması güveni ve iş birliğini güçlendiren yapıcı bir uygulamadır. Diğer dört seçenek ise velilerde savunmacılık, çekingenlik ve okula karşı uzaklaşma yaratarak okul-aile ortaklığını ciddi biçimde zedeler.",
+      "ilgili_kavramlar": [
+        "Okul-Aile İletişimi",
+        "Veli Katılımı",
+        "Güven İlişkisi"
+      ]
+    },
+    {
+      "id": "eb-t38-s09",
+      "kazanim": "Zaman tuzaklarını ve etkili zaman yönetimi ilkelerini belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Bir okul yöneticisinin zamanını etkili kullanmasına engel olan temel 'zaman tuzaklarıyla' ilgili;\n\nI. Her işe kendisinin yetişmeye çalışarak uygun görevleri yardımcılarına yetki devretmemesi.\nII. Gündemi ve süre sınırı belirsiz, verimsiz toplantıların sık sık düzenlenmesi.\nIII. Günün en verimli saatlerini kritik ve planlama gerektiren öncelikli işlere ayırması.\n\nyargılarından hangileri zaman tuzağı olarak değerlendirilir?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Yetki devrinden kaçınma (I) ve gündemsiz/uzun toplantılar (II) yöneticilerin en sık karşılaştığı kurumsal zaman tuzaklarındandır. Üçüncü öncül ise zaman tuzağı değil, biyolojik enerji ritmine uygun olarak önemli işleri önceliklendirme stratejisini ifade eden etkili bir zaman yönetimi alışkanlığıdır.",
+      "ilgili_kavramlar": [
+        "Zaman Tuzakları",
+        "Yetki Devri",
+        "Toplantı Yönetimi"
+      ]
+    },
+    {
+      "id": "eb-t38-s10",
+      "kazanim": "Okulun çevreyle açık sistem ilişkisi ve Epstein katılım boyutlarını yorumlama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Epstein'in okul-aile-toplum iş birliği yaklaşımına göre aşağıdakilerden hangisi aile ve toplum katılımını güçlendiren uygulamalardan biri **değildir**?",
+      "siklar": {
+        "A": "Ebeveynlere çocuk gelişimi ve ev ortamında öğrenmeyi destekleme konusunda bilgi sunulması",
+        "B": "Evde öğrencinin ödev ve okuma alışkanlıklarını izleyebilecekleri pratik rehberler verilmesi",
+        "C": "Okul-aile birliği ve karar kurullarında veli temsiline aktif olarak yer verilmesi",
+        "D": "Yerel kütüphane, belediye ve sivil toplum kuruluşlarıyla ortak projeler geliştirilmesi",
+        "E": "Ailelerin okul etkinliklerine gönüllü katılımının yönetmelik dışı sayılması ve engellenmesi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Epstein'in altı boyutlu katılım modeli; ebeveynlik, iletişim, gönüllülük, evde öğrenme, karar alma ve toplumla iş birliğini kapsar. Gönüllü aile katılımının engellenmesi bu modelle tamamen çelişir. Diğer dört seçenek ise Epstein'in tanımladığı etkili okul-aile-toplum iş birliği boyutlarını doğrudan yansıtmaktadır.",
+      "ilgili_kavramlar": [
+        "Epstein Modeli",
+        "Veli Gönüllülüğü",
+        "Toplumla İş Birliği"
+      ]
+    },
+    {
+      "id": "eb-t38-s11",
+      "kazanim": "Eisenhower Matrisini okul müdürünün günlük iş akışında uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü pazartesi sabahı masasında şu iki işle karşılaşmıştır: (1) Okul bahçesindeki gevşeyen basketbol potası nedeniyle güvenlik riski oluşması, (2) Gelecek eğitim-öğretim yılı için mesleki gelişim ve zümre hedeflerini içeren okul stratejik planının taslağını hazırlamak. Eisenhower Matrisine göre müdürün bu iki işi sırasıyla hangi kadranlarda değerlendirmesi en doğrudur?",
+      "siklar": {
+        "A": "(1) Ele ve azalt, (2) Başkasına hemen devret ve takip etme",
+        "B": "(1) Gelecek aya planla, (2) İki saat içinde tek başına bitir",
+        "C": "(1) Acil ve önemli (hemen yap), (2) Önemli ama acil değil (planla)",
+        "D": "(1) Acil ama önemsiz (yok say), (2) Acil ve önemsiz (hemen yap)",
+        "E": "(1) Önemli ama acil değil (ertele), (2) Ne acil ne önemli (iptal et)"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Öğrenci güvenliğini doğrudan tehdit eden fiziksel bir risk 'acil ve önemli' (1. kadran) kategorisindedir ve derhâl müdahale gerektirir. Gelecek yılın stratejik planı ise kurumun geleceği için kritik olmasına rağmen anlık kriz niteliğinde olmadığı için 'önemli ama acil değil' (2. kadran) kategorisindedir ve planlı zaman ayrılarak yürütülmelidir.",
+      "ilgili_kavramlar": [
+        "Eisenhower Matrisi",
+        "Kriz Önceliği",
+        "Stratejik Zaman Planlaması"
+      ]
+    },
+    {
+      "id": "eb-t38-s12",
+      "kazanim": "Maslach tükenmişlik boyutlarını öğretmen davranışları üzerinden tanılama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "On yıldır aynı okulda yoğun iş yükü altında çalışan bir öğretmen, son aylarda öğrencilerine adıyla seslenmek yerine onları yalnızca 'arka sıradaki', 'notu düşük grup' diye anmaya başlamış ve veli görüşmelerinde oldukça soğuk, alaycı ve ilgisiz bir tavır sergilemiştir. Maslach tükenmişlik modeline göre bu öğretmende baskın olarak gözlenen boyut aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yüksek düzeyde görev bilinci ve mesleki bağlılık artışı",
+        "B": "Yapıcı stres kaynaklı kısa süreli odaklanma yükselmesi",
+        "C": "Kariyerinin başında görülen gerçekçi olmayan iyimserlik eğilimi",
+        "D": "Duyarsızlaşma",
+        "E": "Öğrenen örgüt kültürünün doğal sonucu olan açık iletişim"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Hizmet verdiği kişilere (öğrencilere ve velilere) karşı soğuk, mesafeli, mekanik, alaycı ve empatiden uzak bir tutum geliştirme Maslach modelinde 'duyarsızlaşma' (depersonalization) boyutunun en belirgin göstergesidir. En güçlü çeldirici olan duygusal tükenme ise bu davranışların öncesinde yaşanan içsel enerji ve yıpranma hissini ifade eder.",
+      "ilgili_kavramlar": [
+        "Duyarsızlaşma",
+        "Maslach Tükenmişlik Modeli",
+        "Öğretmen Tükenmişliği"
+      ]
+    },
+    {
+      "id": "eb-t38-s13",
+      "kazanim": "Okul-aile-çevre iş birliğinde yapıcı iletişim stratejisi seçme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul müdürü, öğrencilerin okuma alışkanlığını artırmak amacıyla yalnızca veli toplantısında 'evde kitap okutun' demekle yetinmemiş; mahalle halk kütüphanesiyle ücretsiz üyelik protokolü imzalamış, velilere akşamları uygulanabilecek 15 dakikalık okuma kılavuzları göndermiş ve çalışan velilerin katılabilmesi için etkinlik saatlerini esnetmiştir. Müdürün bu yaklaşımı aşağıdakilerden hangisine en uygun örnektir?",
+      "siklar": {
+        "A": "Etkili okul-aile-çevre iş birliği ve çok yönlü paydaş katılımı",
+        "B": "Eğitimsel sorumluluğun tek taraflı biçimde yalnızca aileye ve velilere yüklenmesi",
+        "C": "Okulun çevre olanaklarından kendini yalıtma politikası",
+        "D": "Katı bürokratik sınırlarla gönüllü katılımı daraltma tutumu",
+        "E": "Yalnızca akademik sınav sıralamasını duyurmaya dönük bildirim"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Yerel kaynakları (kütüphane) sürece entegre etmek, velilere evde öğrenme desteği için somut araçlar sunmak ve katılım engellerini (toplantı saati gibi) esnetmek çağdaş okul-aile-çevre iş birliğinin en güçlü örneğidir. En güçlü çeldirici olan B seçeneğinin aksine okul, sorumluluğu aileye yıkmak yerine birlikte paylaşmaktadır.",
+      "ilgili_kavramlar": [
+        "Okul-Aile-Çevre İş Birliği",
+        "Yerel Kaynaklar",
+        "Evde Öğrenme Desteği"
+      ]
+    },
+    {
+      "id": "eb-t38-s14",
+      "kazanim": "Örgütsel stres yönetiminde rol belirsizliğini giderici müdahale belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yeni atanan iki müdür yardımcısının, aynı gün içinde benzer nöbet ve devamsızlık takibi işlerini kimin yürüteceğini bilmedikleri için sık sık gerginlik yaşadıkları ve gün sonunda yüksek stres bildirdikleri görülmüştür. Okul müdürünün örgütsel stresi kalıcı olarak azaltmak için öncelikle aşağıdaki yöntemlerden hangisine başvurması en uygundur?",
+      "siklar": {
+        "A": "İki müdür yardımcısının birbirleriyle konuşmasını yasaklayarak iç rekabeti artırmak",
+        "B": "Görev dağılımını, yetki sınırlarını ve iş akışlarını yazılı biçimde netleştirmek",
+        "C": "Stresli oldukları için ikisinin de görevlerini geçici olarak geri almak",
+        "D": "Çatışmanın kendiliğinden çözülmesini bekleyerek hiçbir müdahalede bulunmamak",
+        "E": "Yalnızca dönem sonunda bireysel uyarı cezası verileceğini duyurmak"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Görev ve sorumlulukların çakışması veya belirsiz kalması 'rol belirsizliği' ve 'rol çatışması' yaratarak örgütsel stresin en yaygın kaynaklarından birini oluşturur. Bu nedenle görev tanımlarının ve yetki sınırlarının açık, yazılı ve adil biçimde netleştirilmesi stresi kaynağında çözer. En güçlü çeldirici olan D seçeneği ise sorunu büyüterek kurumsal verimliliği düşürür.",
+      "ilgili_kavramlar": [
+        "Rol Belirsizliği",
+        "Görev Dağılımı",
+        "Örgütsel Stres Yönetimi"
+      ]
+    },
+    {
+      "id": "eb-t38-s15",
+      "kazanim": "Zaman yönetiminde yetki devri ve önceliklendirme uygulamasını değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, gün içinde gelen her telefon aramasını yanıtlamaya, rutin fotokopi ve evrak tasniflerini bizzat kontrol etmeye çalıştığı için okulun eğitim liderliği hedeflerine ve öğretmen gözlemlerine hiç vakit ayıramamaktadır. Bu müdürün Eisenhower Matrisine göre zaman yönetimini iyileştirmek için yapması gereken en doğru düzenleme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Rutin evrak ve çağrı işlerine daha fazla mesai ayırarak planlı sınıf ziyaretlerini iptal etmek",
+        "B": "Tüm yazışmaları cevapsız bırakarak yalnızca kişisel kariyer dosyalarına odaklanmak",
+        "C": "Gündemsiz uzun toplantıların sayısını artırarak tüm ekibi salonda toplamak",
+        "D": "Öğretmen gözlemlerini 'ne acil ne önemli' sayıp yıl sonuna kadar tamamen ertelemek",
+        "E": "Rutin ama acil görünen işleri uygun görevlilere devredip önemli planlamalara zaman ayırmak"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Müdürün yaptığı rutin evrak ve çağrı işleri 'acil ama önemli olmayan' (3. kadran) kategorisindedir ve uygun personel ile memurlara devredilmelidir. Böylece açılan zaman, okulun gerçek başarısını belirleyen 'önemli ama acil olmayan' (2. kadran) eğitim liderliği ve öğretmen gelişimi çalışmalarına ayrılabilir. En güçlü çeldirici olan A seçeneği ise müdürü yönetsel kısır döngüde tutar.",
+      "ilgili_kavramlar": [
+        "Yetki Devri",
+        "Eisenhower Matrisi",
+        "Öğretimsel Liderlik"
+      ]
+    }
+  ]
+}

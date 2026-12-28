@@ -1,0 +1,264 @@
+{
+  "ders_id": "tymm",
+  "modul_id": "modul_6_olcme_degerlendirme",
+  "modul_adi": "Ölçme ve Değerlendirme",
+  "test_no": 11,
+  "test_adi": "Çoklu Kanıtlar, Sınıf İçi Performans Görevi, Rubrik ve Norm Referanslı Raporlama Karma Testi",
+  "sorular": [
+    {
+      "id": "m6-t11-s01",
+      "kazanim": "TYMM'de performans görevinin iki altın kuralını doğru bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli Ortak Metni'ne göre beceriye dayalı çıktıları ölçmek için verilen 'performans görevleri'yle ilgili iki temel esas aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yılda yalnızca bir kez verilmesi ve mutlaka aile desteğiyle evde hazırlanması",
+        "B": "Her ünite/temada en az bir kez ve sınıf ortamında uygulanması",
+        "C": "Yalnızca sayısal derslerde uygulanması ve dönem sonunda not verilmeden silinmesi",
+        "D": "Sadece ileri düzey öğrencilere verilip diğer öğrencilerin çoktan seçmeli test çözmesi",
+        "E": "Her hafta beşer adet ev ödevi olarak verilip kontrol edilmeden dosyalanması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Ortak Metin'e göre her ünitede/temada/öğrenme alanında en az bir performans görevinin verilmesi ve bu görevlerin gerçek hayatla ilişkili, esnek ve mümkün olduğunca sınıf ortamında yapılacak şekilde planlanması esastır. A şıkkı hem sıklık hem uygulama ortamı açısından modelin iki altın kuralıyla çelişmektedir.",
+      "ilgili_kavramlar": ["Performans Görevleri", "Sınıf Ortamı", "Her Ünitede En Az Bir"]
+    },
+    {
+      "id": "m6-t11-s02",
+      "kazanim": "TYMM'de öğretim tasarımının birinci önceliğini ve ölçmenin rolünü tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde ölçme ve değerlendirme 'Öğrenme Kanıtları' başlığı altında konumlandırılırken öğretim tasarımının birinci önceliği aşağıdakilerden hangisi olarak belirlenmiştir?",
+      "siklar": {
+        "A": "Öğrenciler arasında dönem sonu rekabetçi sıralama listeleri oluşturmak",
+        "B": "Merkezî sınavlarda test çözme hızını tek ölçüt olarak belirlemek",
+        "C": "Öğretmenlerin puanlama süresini kısaltmak için yalnızca doğru-yanlış testleri kullanmak",
+        "D": "Öğrenme sürecinde derinleşmeyi sağlamak",
+        "E": "Yıl sonunda yalnızca tek bir yazılı sınavla kesin karne notu üretmek"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "TYMM'de öğretim tasarımının birinci önceliği sonuçtan not üretmek değil, öğrenme sürecinde derinleşmedir. Ölçme araçları öğrenme çıktılarının süreç bileşenlerini yoklayacak şekilde aşamalı tasarlanır ve çift yönlü geri bildirimle öğrenme desteklenir; A ve E şıkları tek boyutlu sonuç odaklı yaklaşımı temsil eder.",
+      "ilgili_kavramlar": ["Öğrenme Kanıtları", "Öğrenmede Derinleşme", "Aşamalı Ölçme"]
+    },
+    {
+      "id": "m6-t11-s03",
+      "kazanim": "Norm Referanslı Raporlama Sistemi'nin çift yönlü objektif bilgi işlevini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde önerilen 'Norm Referanslı Raporlama Sistemi'nin paydaşlara sunduğu iki temel objektif bilgi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğrencinin ülke çapındaki durumu ve yıllara göre gelişimi",
+        "B": "Okul bütçesinin harcama dağılımı ve öğretmenlerin yıllık izin sayıları",
+        "C": "Yalnızca sınıf içi karne ortalaması ve haftalık devamsızlık çizelgesi",
+        "D": "Ev ödevlerini hazırlayan velilerin eğitim düzeyi ve meslek grupları",
+        "E": "Yalnızca özel kurslara devam eden öğrencilerin net sayısı sıralaması"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Norm Referanslı Raporlama Sistemi, öğrencinin durumunu yalnızca kendi sınıfında görme sınırlılığını aşarak hem ülke çapında diğer öğrencilere göre durumunu hem de kişisel olarak yıllara göre gelişimini tüm paydaşlara objektif biçimde sunar. C şıkkı sistemin aşmayı hedeflediği sınıf içi sınırlı bakış açısını tekrarladığı için yanlıştır.",
+      "ilgili_kavramlar": ["Norm Referanslı Raporlama", "Ülke Çapı Durum", "Yıllara Göre Gelişim"]
+    },
+    {
+      "id": "m6-t11-s04",
+      "kazanim": "Performans puanlama araçlarından kontrol listesi ile dereceli puanlama anahtarını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Özellikle ardışık ve çok sayıda işlem adımından oluşan bir performans görevinde, eksik adımları belirlemek amacıyla ölçütleri 'var–yok' veya 'gösterdi–göstermedi' şeklinde kategorik (1–0) olarak puanlayan araç aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Portfolyo (öğrenci ürün seçkisi)",
+        "B": "Yapılandırılmış grid",
+        "C": "Kontrol listesi",
+        "D": "Norm referanslı karne raporu",
+        "E": "Mezun anketi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Kontrol listesi, gözlenen performansın belirlenen ölçütlere uygunluğunu 'evet-hayır', 'var-yok', 'gösterdi-göstermedi' biçiminde kategorik (1-0) olarak puanlayan ve ardışık adımlardaki eksikleri saptamaya yarayan araçtır. Portfolyo (A) öğrencinin gelişim sürecini yansıtan ürün seçkisidir; adım adım 1-0 puanlama aracı değildir.",
+      "ilgili_kavramlar": ["Kontrol Listesi", "Dereceli Puanlama Anahtarı", "Performans Puanlama"]
+    },
+    {
+      "id": "m6-t11-s05",
+      "kazanim": "Çoklu öğrenme kanıtları ve 3 kullanım aşamasını öncüllü çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'ndeki 'Çoklu Öğrenme Kanıtları' anlayışına ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Portfolyo, performans görevi, proje, kontrol listesi, gözlem/görüşme formu, rol yapma ve öz/akran değerlendirme çoklu kanıt araçlarındandır.\nII. Öğrenme kanıtları yalnızca dönem sonunda not vermek için değil; öğretimin planlama, tasarım ve uygulama aşamalarının tamamında kullanılır.\nIII. Bilgi, beceri, eğilim ve değerlerdeki gelişimin izlenmesi tek bir yazılı yoklama puanıyla eksiksiz biçimde sağlanabilir.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "TYMM çoklu öğrenme kanıtlarını (portfolyo, performans görevi, gözlem, öz/akran değerlendirme vb.) öğretimin planlama, tasarım ve uygulama aşamalarının tamamında kullanır (I ve II doğru). III. öncül yanlıştır çünkü bilgi, beceri, eğilim ve değerlerdeki çok boyutlu gelişim tek bir yazılı sınavla izlenemez.",
+      "ilgili_kavramlar": ["Çoklu Öğrenme Kanıtları", "Planlama-Tasarım-Uygulama", "Bütüncül İzleme"]
+    },
+    {
+      "id": "m6-t11-s06",
+      "kazanim": "Çift yönlü geri bildirim ve öz değerlendirmenin ön koşulunu analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM'de geri bildirim ve öz/akran değerlendirme süreçleriyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Geri bildirim tek yönlü değil; öğrenciden öğretmene de dönüt akışıyla öğretim tasarımını güncelleyen çift yönlü bir mekanizmadır.\nII. Öğretmenin öğrenciye verdiği geri bildirim yargılayıcı olmamalı; motive edici ve gelişim yönünü gösteren nitelik taşımalıdır.\nIII. Öz değerlendirmenin gerçekleşmesi için öğrencilerin öğrenme çıktısının amacını ve başarı ölçütlerini kavraması gerekir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'de geri bildirimin çift yönlü olması (I), yargılayıcı değil motive edici ve gelişim odaklı olması (II) ile öz değerlendirme için öğrencinin öğrenme çıktısı amacını ve başarı ölçütlerini kavraması (III) açık ilkeler olarak yer alır. Üç öncülün tamamı doğru olduğu için diğer şıklar eksiktir.",
+      "ilgili_kavramlar": ["Çift Yönlü Geri Bildirim", "Öz Değerlendirme", "Başarı Ölçütleri"]
+    },
+    {
+      "id": "m6-t11-s07",
+      "kazanim": "Dijital ölçme teknolojilerinin performansa dayalı değerlendirmedeki işlevini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM'de dijital ölçme teknolojilerinin kullanımına ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Simülasyon, senaryo oluşturma, eğitsel oyun ve interaktif grafikler performansa dayalı değerlendirmeyi zenginleştirir.\nII. Çevrim içi platformlar ve mobil uygulamalar öğrencilerin öz düzenlemesini güçlendirir ve raporlara erişimi kolaylaştırır.\nIII. Dijital teknolojilerin kullanılması, öğretmenin nitelikli geri bildirim verme ve süreci izleme sorumluluğunu tamamen ortadan kaldırır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Dijital araçlar (simülasyon, senaryo, eğitsel oyun, çevrim içi platformlar) performansa dayalı değerlendirmeyi zenginleştirir, öz düzenlemeyi güçlendirir ve raporlara erişimi kolaylaştırır (I ve II doğru). III. öncül yanlıştır çünkü teknoloji öğretmenin rehberlik ve geri bildirim rolünü ikame etmez, destekler.",
+      "ilgili_kavramlar": ["Dijital Ölçme", "Simülasyon", "Öz Düzenleme"]
+    },
+    {
+      "id": "m6-t11-s08",
+      "kazanim": "Şeffaf ve gelişim odaklı raporlama ilkelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM Ortak Metni'ne göre paydaşlara sunulan öğrenci gelişim raporlarının özellikleri arasında aşağıdakilerden hangileri yer alır?\n\nI. Adil, açık, şeffaf ve karmaşık akademik terimlerden uzak bir dille hazırlanması\nII. Öğrencinin güçlü ve zayıf yönleriyle birlikte somut gelişim önerileri sunması\nIII. Yalnızca yıl sonunda tek bir sayısal karne notu verilerek ünite/tema bazlı paylaşımın yapılmaması",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Raporlar adil, açık, şeffaf ve karmaşık terimlerden uzak olmalı; güçlü-zayıf yönlerle somut gelişim önerileri içermelidir (I ve II doğru). III. öncül yanlıştır çünkü raporlar yalnızca yıl sonu tek sayısal nota indirgenmez; ünite/tema bazlı da paylaşılabilmelidir.",
+      "ilgili_kavramlar": ["Şeffaf Raporlama", "Gelişim Önerileri", "Ünite Bazlı Paylaşım"]
+    },
+    {
+      "id": "m6-t11-s09",
+      "kazanim": "Rubrik (dereceli puanlama anahtarı) ile kontrol listesinin kullanım farklarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Performans görevlerinin puanlanmasında kullanılan dereceli puanlama anahtarı (rubrik) ve kontrol listesine ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Dereceli puanlama anahtarı, belirlenen ölçütlere göre performansın niteliğini düzeyler hâlinde (puan veya başarı düzeyiyle) değerlendirmeye olanak tanır.\nII. Puanlama ölçütlerinin performans görevi öncesinde öğrencilerle paylaşılması, şeffaflığı ve öz değerlendirmeyi destekler.\nIII. Kontrol listesi yalnızca sözel derslerde, dereceli puanlama anahtarı ise yalnızca fen ve matematik derslerinde kullanılabilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Rubrik performansın niteliğini ölçütlere ve düzeylere göre puanlamayı sağlar (I doğru) ve ölçütlerin önceden öğrencilerle paylaşılması şeffaflık ile öz değerlendirmeyi güçlendirir (II doğru). III. öncül yanlıştır çünkü her iki araç da ilgili görevin doğasına göre tüm disiplinlerde kullanılabilir.",
+      "ilgili_kavramlar": ["Rubrik", "Kontrol Listesi", "Şeffaf Puanlama"]
+    },
+    {
+      "id": "m6-t11-s10",
+      "kazanim": "Ölçme ve değerlendirmenin eğitim sistemindeki üç noktasını (girdi, süreç, sonuç) çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Açık bir sistem olan eğitimde ölçme ve değerlendirme işlevlerine ilişkin aşağıdaki eşleştirmelerden hangileri doğrudur?\n\nI. Girdilerde (tanıma–yerleştirme) — Ön bilgi ve hazırbulunuşluk düzeyini belirleme\nII. Süreçte (izleme–biçimlendirme) — Öğrenme eksiklerini saptayıp ek çalışmalarla tamamlama\nIII. Sonuçta (değer biçme) — Hedefe ulaşma düzeyini belirleme ve düzey kararı verme",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ölçme ve değerlendirme eğitim sistemine üç noktada etki eder: girdilerde tanıma-yerleştirme (ön bilgi/hazırbulunuşluk), süreçte izleme-biçimlendirme (eksikleri tamamlama) ve sonuçta değer biçme (hedefe ulaşma düzeyi). Üç öncülün tamamı doğru eşleştirildiğinden diğer seçenekler eksiktir.",
+      "ilgili_kavramlar": ["Tanıma-Yerleştirme", "Biçimlendirici Ölçme", "Değer Biçme"]
+    },
+    {
+      "id": "m6-t11-s11",
+      "kazanim": "Velilerin yaptığı ev ödevlerinden sınıf içi performans kanıtlarına geçiş kararını analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, geçmiş yıllarda eve verilen performans ödevlerinin çoğu kez velilerce hazırlandığını ve öğrencinin gerçek beceri sürecini yansıtmadığını tespit etmiştir. Zümrelerle alınan karara göre; her ünitede en az bir performans görevi sınıf ortamında aşamalı kontrol listeleriyle uygulanacak, dijital simülasyon ve öz değerlendirme formlarıyla çoklu kanıt toplanacaktır.\n\nOkul müdürü ve zümrelerin bu kararı TYMM'nin aşağıdaki hangi ölçme yaklaşımıyla en doğrudan örtüşmektedir?",
+      "siklar": {
+        "A": "Evde aile desteğiyle yapılan sonuç ödevlerini artırarak veli memnuniyetini önceliklendirmek",
+        "B": "Performans görevlerini kaldırıp yalnızca dönem sonu merkezî çoktan seçmeli testlere geçmek",
+        "C": "Süreç odaklı, sınıf içi performans görevli ve çoklu kanıta dayalı geliştirici ölçme yaklaşımı",
+        "D": "Öz değerlendirme formlarını kaldırıp öğrencilerin ölçme sürecindeki tüm katılımını sonlandırmak",
+        "E": "Tüm sınıflarda bireysel ihtiyaçları yok sayarak tek tip zaman sınırlı kağıt-kalem testi uygulamak"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Her ünitede en az bir sınıf içi performans görevi, aşamalı kontrol listesi, dijital simülasyon ve öz değerlendirme ile çoklu kanıt toplanması doğrudan TYMM'nin süreç odaklı ve geliştirici (biçimlendirici) ölçme yaklaşımıdır. B ve E şıkları çoklu kanıt ve süreç bileşenlerini yok saydığı için modelle çelişmektedir.",
+      "ilgili_kavramlar": ["Sınıf İçi Performans Görevi", "Çoklu Kanıt", "Biçimlendirici Ölçme"]
+    },
+    {
+      "id": "m6-t11-s12",
+      "kazanim": "Dereceli puanlama anahtarı (rubrik) ölçütlerinin önceden paylaşılmasının işlevini yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir beden eğitimi ve spor öğretmeni, öğrencilerden tasarlamalarını istediği hareket koreografisinin hangi ölçütlerle (ön hazırlık 25, uyum ve düzen 25, içerik doğruluğu 25, zamanlama 25) puanlanacağını gösteren bir tabloyu görev başlamadan önce öğrencilerle paylaşmış ve sınıf panosuna asmıştır.\n\nÖğretmenin bu uygulaması TYMM ölçme-değerlendirme ilkeleri açısından öncelikle aşağıdakilerden hangisine hizmet etmektedir?",
+      "siklar": {
+        "A": "Şeffaf ölçüt paylaşımıyla öz değerlendirme ve adil puanlamaya",
+        "B": "Norm referanslı raporlama sisteminin yerine yalnızca sözel kanaat notunun geçirilmesine",
+        "C": "Süreç bileşenlerini gizleyerek öğrencilerin sınav kaygısını ve rekabetini yükseltmeye",
+        "D": "Öğrenme çıktılarının yalnızca ev ödevi olarak değerlendirilip sınıf ortamından çıkarılmasına",
+        "E": "Yıl sonunda yapılacak tek tip standart çoktan seçmeli testin kapsam geçerliğini artırmaya"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Dereceli puanlama anahtarındaki ölçütlerin görev öncesinde öğrencilerle paylaşılması hem puanlamanın adil ve şeffaf olmasını sağlar hem de öğrencilerin başarı ölçütlerini kavrayarak öz değerlendirme yapabilmeleri için zorunlu ön koşulu oluşturur. C şıkkı şeffaflık ilkesinin tam tersini savunduğu için yanlıştır.",
+      "ilgili_kavramlar": ["Rubrik", "Şeffaf Ölçüt", "Öz Değerlendirme"]
+    },
+    {
+      "id": "m6-t11-s13",
+      "kazanim": "Veliye karmaşık terimlerden uzak, güçlü-zayıf yön ve gelişim önerili raporlama senaryosu",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir 5. sınıf öğretmeni, ünite sonunda veli görüşmesinde yalnızca 'Öğrenciniz 62 aldı' demek yerine; karmaşık akademik terimlerden kaçınarak öğrencinin veri tablosu okumada güçlü olduğunu, ancak grafikten çıkarım yapma adımında zorlandığını belirtmiş ve evde/sınıfta uygulanabilecek iki somut gelişim önerisi paylaşmıştır.\n\nÖğretmenin bu tutumu TYMM'nin hangi raporlama ilkesine doğrudan örnek oluşturur?",
+      "siklar": {
+        "A": "Sadece sonuç puanına odaklanıp öğrenciyi sınıf içi sıralamayla etiketleme",
+        "B": "Raporları karmaşık psikometrik terimlerle yalnızca okul idaresiyle paylaşma",
+        "C": "Ünite bazlı raporlamayı yasaklayıp yıl sonu karne notunu bekleme",
+        "D": "Güçlü-zayıf yönleri ve gelişim önerilerini sunan şeffaf raporlama",
+        "E": "Norm referanslı raporlama yerine yalnızca akran değerlendirmesi puanını esas alma"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Ortak Metin'de raporların adil, açık, şeffaf, karmaşık terimlerden uzak olması; öğrencinin güçlü ve zayıf yönleriyle birlikte somut gelişim önerileri sunması ve ünite/tema bazlı paylaşılabilmesi vurgulanır. A şıkkı sıralama ve etiketlemeyi, B şıkkı ise anlaşılmaz jargon kullanımını savunduğu için yanlıştır.",
+      "ilgili_kavramlar": ["Şeffaf Raporlama", "Ünite Bazlı Rapor", "Gelişim Önerisi"]
+    },
+    {
+      "id": "m6-t11-s14",
+      "kazanim": "Çift yönlü geri bildirimle öğretim tasarımını güncelleyen öğretmen davranışını teşhis etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir kimya öğretmeni, çözeltiler ünitesinde uyguladığı çıkış kartı (kısa izleme formu) ve öğrenci yansıtma yazılarından, sınıfın büyük bölümünün 'çözünürlük grafiğini yorumlama' süreç bileşeninde kavram yanılgısına düştüğünü fark etmiştir. Bunun üzerine öğretmen, bir sonraki derste planını esnetip konuyu görsel simülasyonla yeniden işlemiş ve akran dönütü etkinliği eklemiştir.\n\nÖğretmenin bu uygulaması TYMM'nin hangi ölçme ilkesini en iyi örneklendirmektedir?",
+      "siklar": {
+        "A": "Ölçme sonuçlarının yalnızca dönem sonu geçme-kalma kararında kullanılması gereğini",
+        "B": "Öğretim tasarımının öğrenciden gelen dönütle güncellendiği çift yönlü geri bildirimi",
+        "C": "Yetenek farklılıkları gözetilmeksizin aynı ölçme aracının değiştirilmeden uygulanması kuralını",
+        "D": "Öğrencilerin yansıtma yazılarının yalnızca rehberlik dosyasında gizli tutulması ilkesini",
+        "E": "Norm referanslı raporlama sisteminin sadece yıl sonunda bir kez işletilmesi zorunluluğunu"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Öğretmen, öğrenciden topladığı süreç verileri ve yansıtma dönütleriyle kendi öğretim tasarımını güncellemiş ve esnetmiştir. Bu durum TYMM'deki çift yönlü geri bildirim ve öğretimin esnekliği ilkelerinin doğrudan karşılığıdır; C şıkkı ise değiştirilmeden tek tip uygulama önererek bu esneklik ilkesiyle çelişmektedir.",
+      "ilgili_kavramlar": ["Çift Yönlü Geri Bildirim", "Öğretim Tasarımında Esneklik", "Çıkış Kartı"]
+    },
+    {
+      "id": "m6-t11-s15",
+      "kazanim": "Norm referanslı raporlama sistemine ilişkin okul müdürünün yanlış algısını düzeltme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü toplantıda, 'TYMM'nin önerdiği Norm Referanslı Raporlama Sistemi, sınıf içi performans görevlerini iptal edip yalnızca ulusal sıralama sınavları üzerinden okulları yarıştırmak için kurulmuştur.' demiştir.\n\nOrtak Metin esas alındığında müdürün bu ifadesine verilebilecek en doğru düzeltme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sistem performans görevlerini iptal eder ancak sıralamayı yalnızca ilçe düzeyinde açıklar.",
+        "B": "Sistem yalnızca özel okullarda ve ortaöğretim kademesinde zorunlu olarak uygulanır.",
+        "C": "Sistem öğretmenlerin geri bildirim vermesini engelleyerek raporları yalnızca bakanlığa iletir.",
+        "D": "Sistem sınıf içi karneleri tamamen kaldırıp öğrencilerin tüm ders notlarını ortalamaya böler.",
+        "E": "Sistem öğrencinin ülke çapındaki durumunu ve yıllara göre gelişimini objektif sunar."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ortak Metin'e göre Norm Referanslı Raporlama Sistemi, okul yarıştırmak veya sınıf içi performans görevlerini kaldırmak için değil; öğretmen ve velilerin öğrenciyi yalnızca kendi sınıfında görme sınırlılığını aşarak hem ülke çapındaki durumunu hem de yıllara göre kişisel gelişimini objektif izlemesi için önerilmektedir. A şıkkı performans görevlerini iptal ettiğini öne sürdüğü için yanlıştır.",
+      "ilgili_kavramlar": ["Norm Referanslı Raporlama", "Objektif İzleme", "Yıllara Göre Kişisel Gelişim"]
+    }
+  ]
+}

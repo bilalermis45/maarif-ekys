@@ -1,0 +1,264 @@
+{
+  "ders_id": "tymm",
+  "modul_id": "modul_4_ogrenme_ogretme",
+  "modul_adi": "Öğrenme-Öğretme Yaşantıları",
+  "test_no": 11,
+  "test_adi": "4 Aşama (Temel Kabul–Ön Değ.–Köprü–Uygulama), 4 Bilgi Kümesi ve 5 Öğrenme Yaklaşımı Senaryo Karma Testi",
+  "sorular": [
+    {
+      "id": "m4-t11-s01",
+      "kazanim": "İçerik çerçevesindeki 4 bilgi kümesinden epistemik bilgiyi doğru tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nin içerik çerçevesinde yer alan ve 'bir disiplindeki uzmanların nasıl düşündüğünü, çalıştığını ve o alanda bilginin doğasını' kavramayı ifade eden bilgi kümesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Disipline özgü bilgi",
+        "B": "Disiplinler arası bilgi",
+        "C": "İşlemsel bilgi",
+        "D": "Epistemik bilgi",
+        "E": "Kategorik bilgi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "TYMM'nin 4 bilgi kümesi Disipline Özgü (anahtar kavram, ilke, sembol), Disiplinler Arası (transfer), Epistemik (alan uzmanlarının nasıl düşündüğü ve çalıştığı) ve İşlemsel ('nasıl yapılır?' adımları) bilgidir. En güçlü çeldirici olan C şıkkındaki İşlemsel bilgi, düşünme doğasını değil belirli bir işin uygulama basamaklarını ifade eder.",
+      "ilgili_kavramlar": ["Epistemik Bilgi", "İşlemsel Bilgi", "İçerik Çerçevesi"]
+    },
+    {
+      "id": "m4-t11-s02",
+      "kazanim": "Sınıf içi 4 öğrenme-öğretme yaşantısı aşamasının doğru sırasını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "TYMM'de ünite veya tema kapsamında yürütülen sınıf içi öğrenme-öğretme yaşantılarının dört yapısal aşaması sırasıyla aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Ön değerlendirme → Temel kabuller → Köprü kurma → Uygulama",
+        "B": "Temel kabuller → Ön değerlendirme → Köprü kurma → Uygulama",
+        "C": "Temel kabuller → Köprü kurma → Ön değerlendirme → Uygulama",
+        "D": "Köprü kurma → Temel kabuller → Ön değerlendirme → Uygulama",
+        "E": "Temel kabuller → Ön değerlendirme → Uygulama → Köprü kurma"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Sınıf içi öğrenme-öğretme yaşantıları; (1) Temel kabuller (varsayılan ön öğrenmeler), (2) Ön değerlendirme süreci (mevcut düzey, ilgi ve ihtiyaç belirleme), (3) Köprü kurma (ön bilgi ile yeni bilgi ve günlük hayat bağı) ve (4) Öğrenme-öğretme uygulamaları şeklinde ilerler. A şıkkı ön değerlendirmeyi temel kabullerin önüne aldığı için hatalıdır.",
+      "ilgili_kavramlar": ["Temel Kabuller", "Ön Değerlendirme", "Köprü Kurma", "Öğrenme-Öğretme Uygulamaları"]
+    },
+    {
+      "id": "m4-t11-s03",
+      "kazanim": "5 temel öğrenme yaklaşımı içinde yer almayan yaklaşımı ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde öğrenci özerkliğini ve öğretmenin rehber rolünü esas alan beş temel öğrenme yaklaşımı arasında aşağıdakilerden hangisi **bulunmaz**?",
+      "siklar": {
+        "A": "Yaşantı temelli öğrenme",
+        "B": "Bağlam temelli öğrenme",
+        "C": "Sorgulamaya dayalı öğrenme",
+        "D": "İş birlikli öğrenme",
+        "E": "Doğrudan ezberci öğrenme"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "TYMM'nin 5 temel öğrenme yaklaşımı Yaşantı Temelli, Bağlam Temelli, Proje Temelli, Sorgulamaya Dayalı ve İş Birlikli öğrenmedir. Doğrudan ezberci öğrenme öğrenci özerkliğini ve aktif katılımı dışladığı için bu beşli arasında yer almaz; en güçlü çeldirici olan Bağlam Temelli öğrenme gerçek yaşam senaryolarını kullanır.",
+      "ilgili_kavramlar": ["5 Öğrenme Yaklaşımı", "Yaşantı Temelli", "Bağlam Temelli", "Sorgulamaya Dayalı"]
+    },
+    {
+      "id": "m4-t11-s04",
+      "kazanim": "3 öğretim programı yapısından (SEÇ) Çerçeve Öğretim Programları'nın alanını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "TYMM'de tanımlanan üç öğretim programı yapısından (Süreç Detaylı, Esnek Tasarıma Dayalı ve Çerçeve Öğretim Programları) 'Çerçeve Öğretim Programları' özellikle hangi eğitim alanında uygulanır?",
+      "siklar": {
+        "A": "Mesleki ve teknik eğitimde",
+        "B": "Yalnızca okul öncesi kademesinde",
+        "C": "Yalnızca ilkokul birinci sınıflarda",
+        "D": "Yalnızca açık öğretim sınavlarında",
+        "E": "Yalnızca seçmeli sanat derslerinde"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Modelde 3 öğretim programı yapısı vardır: Süreç Detaylı (uygulama birliğinin kritik olduğu dersler), Esnek Tasarıma Dayalı (yaşantı ve ölçmede esneklik tanıyan ancak eğilim/programlar arası bileşenleri zorunlu tutan yapı) ve Çerçeve Öğretim Programları (mesleki ve teknik eğitimde sektör iş birliği ve ders bilgi formlarıyla yapılandırılan programlar).",
+      "ilgili_kavramlar": ["Çerçeve Öğretim Programları", "Mesleki ve Teknik Eğitim", "SEÇ"]
+    },
+    {
+      "id": "m4-t11-s05",
+      "kazanim": "İçerik çerçevesinin yatay-dikey örgüsünü ve 4 bilgi kümesini öncüllü analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM'nin 'İçerik Çerçevesi' ve 'Bilgi Kümeleri' anlayışına ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. İçerik çerçevesi bir bilgi kataloğu değil; dayanıklı, geçerli ve ön koşul ilişkisiyle örülmüş bir yapıdır.\nII. İçerik çerçevesinde yatay boyut konular arası ilişkiyi, dikey boyut ise sınıf düzeyine göre derinleşmeyi ifade eder.\nIII. İşlemsel bilgi bir alandaki uzmanların düşünme doğasını, epistemik bilgi ise 'nasıl yapılır?' uygulama adımlarını ifade eder.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "İçerik çerçevesi dayanıklı ve ön koşul ilişkili bir yapı olup yatay (konular arası) ve dikey (sınıf düzeyine göre derinlik) boyutlara sahiptir (I ve II doğru). III. öncül yanlıştır çünkü tanımlar ters verilmiştir: 'nasıl yapılır?' adımları işlemsel bilgiyi, uzmanların nasıl düşündüğü ise epistemik bilgiyi ifade eder.",
+      "ilgili_kavramlar": ["İçerik Çerçevesi", "Yatay-Dikey Boyut", "İşlemsel ve Epistemik Bilgi"]
+    },
+    {
+      "id": "m4-t11-s06",
+      "kazanim": "KGRP'nin hem programlı hem program dışı etkinliklerde yer almasını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM kapsamında yürütülen 'Kapsamlı Gelişimsel Rehberlik Programı (KGRP)' ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Hem programlı hem de program dışı etkinlikler kapsamında yürütülür.\nII. 10 öğrenci profilini esas alarak önleyici, problem çözücü ve sosyal-duygusal/eğitsel/mesleki geliştirici rehberlik sunar.\nIII. Yalnızca disiplin sorunu yaşayan öğrencilere yönelik olarak program dışı saatlerde uygulanan kriz müdahale çalışmasıdır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "KGRP yalnızca program dışı değil hem programlı hem program dışı etkinliklerde yürütülür (I doğru); 10 öğrenci profilini esas alarak bağımlılık, şiddet ve zorbalığa karşı önleyici, problem çözücü ve geliştirici rehberlik sunar (II doğru). III. öncül KGRP'yi daraltarak kriz müdahalesine indirgediği için yanlıştır.",
+      "ilgili_kavramlar": ["KGRP", "Önleyici Rehberlik", "Programlı ve Program Dışı"]
+    },
+    {
+      "id": "m4-t11-s07",
+      "kazanim": "Program dışı etkinliklerin iki boyutunu ve 5 öğrenme ortamı türünü çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM'de öğrenme ortamları ve program dışı etkinliklerle ilgili aşağıdaki yargılardan hangileri doğrudur?\n\nI. Öğrenme ortamları geleneksel fiziksel, çevrim içi, sosyal, açık alan/sınıf dışı ve VR/AR olmak üzere beş türde ele alınır.\nII. Program dışı etkinlikler; Sosyal Sorumluluk Programı ve Hayat Boyu Öğrenme olmak üzere iki temel boyutta yapılandırılır.\nIII. Hayat Boyu Öğrenme boyutu, öğrenen bireyden öğrenen topluma ve bilgi toplumuna uzanan bir gelişimi destekler.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Ortak Metin'de 5 öğrenme ortamı türü (geleneksel fiziksel, çevrim içi, sosyal, açık alan/sınıf dışı, VR/AR) yer alır (I doğru). Program dışı etkinlikler Sosyal Sorumluluk Programı ile Hayat Boyu Öğrenme (öğrenen birey → öğrenen toplum → bilgi toplumu) boyutlarından oluşur (II ve III doğru). Bu nedenle üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["5 Öğrenme Ortamı", "Sosyal Sorumluluk Programı", "Hayat Boyu Öğrenme"]
+    },
+    {
+      "id": "m4-t11-s08",
+      "kazanim": "Esnek tasarıma dayalı programda öğretmenin zorunlu tutulduğu ögeleri ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "TYMM'deki 'Esnek Tasarıma Dayalı Öğretim Programı' yapısına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Öğrenme yaşantıları ve ölçme uygulamalarında öğretmene geniş hareket alanı tanır.\nII. Eğilimleri ve programlar arası bileşenleri dikkate almak zorunlu **değildir**; öğretmen dilerse bunları tamamen dışlayabilir.\nIII. Modelin bilgi, beceri, eğilim ve değerlerden oluşan örüntülü yapısını korumak kaydıyla uygulanır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Esnek tasarıma dayalı program, yaşantı ve ölçmede öğretmene hareket alanı tanır (I doğru) ve modelin örüntülü yapısını korumak koşuluyla uygulanır (III doğru). II. öncül yanlıştır çünkü esnek tasarımda öğretmen yaşantıları özgün kurgulayabilir ancak eğilimleri ve programlar arası bileşenleri dikkate almak zorundadır.",
+      "ilgili_kavramlar": ["Esnek Tasarıma Dayalı Program", "Programlar Arası Bileşenler", "Eğilimler"]
+    },
+    {
+      "id": "m4-t11-s09",
+      "kazanim": "5 temel öğrenme yaklaşımının ayırt edici özelliklerini karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Aşağıdaki 'öğrenme yaklaşımı — temel özellik' eşleştirmelerinden hangileri doğrudur?\n\nI. Yaşantı temelli öğrenme — Deneyimlerin kavramsallaştırılıp dönüştürüldüğü döngüsel süreç\nII. Bağlam temelli öğrenme — Gerçek yaşam senaryoları ve örnek olaylardan yararlanma\nIII. İş birlikli öğrenme — Öğrencilerin rekabetçi biçimde birbirinden tamamen bağımsız bireysel çalışma yürütmesi",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Yaşantı temelli öğrenme deneyimin kavramsallaştırıldığı döngüsel süreçtir (I doğru); bağlam temelli öğrenme ise gerçek yaşam senaryoları ve örnek olayları merkeze alır (II doğru). III. öncül yanlıştır çünkü iş birlikli öğrenme bireysel rekabet değil, küçük takımlarda ortak amaçla karşılıklı öğrenmedir.",
+      "ilgili_kavramlar": ["Yaşantı Temelli", "Bağlam Temelli", "İş Birlikli Öğrenme"]
+    },
+    {
+      "id": "m4-t11-s10",
+      "kazanim": "Öğretmen yansıtmalarında kullanılabilecek kanıt ve araçları analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Türkiye Yüzyılı Maarif Modeli'nde 'Öğretmen Yansıtmaları' sürecinin verimli biçimde yürütülmesi için aşağıdakilerden hangileri kullanılabilir?\n\nI. Öğretmenin öz değerlendirmesi ve anekdot kayıtları\nII. Zümre ve Şube Öğretmenler Kurulu (ŞÖK) raporları\nIII. Mikro öğretim uygulamaları ve paydaş dönütleri",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Öğretmen yansıtmaları; öğretmenin hem kendi uygulamasını hem de öğretim programını geliştirmek için öz değerlendirme, anekdot kayıtları, zümre/ŞÖK raporları, mikro öğretim ve paydaş dönütleriyle yürütülür. Üç öncülün tamamı doğru araçları içerdiğinden 'I ve II' veya 'I ve III' şıkları eksiktir.",
+      "ilgili_kavramlar": ["Öğretmen Yansıtmaları", "Anekdot Kaydı", "Zümre ve ŞÖK", "Mikro Öğretim"]
+    },
+    {
+      "id": "m4-t11-s11",
+      "kazanim": "Sınıf içi 4 aşamalı yaşantı akışını gerçek bir ders senaryosunda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir sosyal bilgiler öğretmeni yeni üniteye başlamadan önce öğrencilerin önceki yıl edindiklerini varsaydığı temel kavramları listeler (1); ardından kısa bir tanılayıcı etkinlikle mevcut düzeylerini ve ilgilerini yoklar (2); sonra mahalledeki trafik levhalarıyla yeni konu arasında metafor ve örneklerle bağ kurar (3); son olarak da saha gözlemi ve grup sunumları yaptırır (4).\n\nÖğretmenin izlediği (1), (2), (3) ve (4) numaralı adımlar sırasıyla aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Temel kabuller — Ön değerlendirme — Köprü kurma — Öğrenme-öğretme uygulamaları",
+        "B": "Ön değerlendirme — Temel kabuller — Köprü kurma — Öğrenme-öğretme uygulamaları",
+        "C": "Temel kabuller — Köprü kurma — Ön değerlendirme — Öğrenme-öğretme uygulamaları",
+        "D": "Köprü kurma — Ön değerlendirme — Temel kabuller — Öğrenme-öğretme uygulamaları",
+        "E": "Temel kabuller — Ön değerlendirme — Öğrenme-öğretme uygulamaları — Köprü kurma"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Varsayılan ön öğrenmelerin listelenmesi 'Temel kabuller' (1), mevcut düzey ve ilginin yoklanması 'Ön değerlendirme' (2), mahalledeki trafik levhalarıyla günlük hayat bağı kurulması 'Köprü kurma' (3) ve aktif saha/grup çalışmaları 'Öğrenme-öğretme uygulamaları' (4) aşamasıdır. B şıkkı ilk iki aşamanın yerini değiştirdiği için yanlıştır.",
+      "ilgili_kavramlar": ["Temel Kabuller", "Ön Değerlendirme", "Köprü Kurma", "Uygulama"]
+    },
+    {
+      "id": "m4-t11-s12",
+      "kazanim": "Epistemik ve işlemsel bilgiyi tarih/fen ders senaryosunda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir tarih öğretmeni dersinde iki farklı etkinlik yürütür: İlkinde öğrencilere 'Bir tarihçi arşiv belgelerinin güvenilirliğini nasıl sorgular ve tarihî bir olayı hangi kanıt ölçütleriyle inşa eder?' sorusunu tartışır. İkincisinde ise bir kaynağa APA biçiminde dipnot ve kaynakça yazmanın adım adım sırasını uygulatır.\n\nBu iki etkinlikte ön plana çıkan bilgi kümeleri sırasıyla aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Disipline özgü bilgi — Disiplinler arası bilgi",
+        "B": "Disiplinler arası bilgi — Epistemik bilgi",
+        "C": "İşlemsel bilgi — Epistemik bilgi",
+        "D": "Epistemik bilgi — İşlemsel bilgi",
+        "E": "Disipline özgü bilgi — Epistemik bilgi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Tarihçinin belge sorgulama ve kanıt inşa etme biçimini (uzman düşünme doğası) kavramak 'Epistemik bilgi'dir; kaynakça ve dipnot yazmanın 'nasıl yapılır?' adımlarını uygulamak ise 'İşlemsel bilgi'dir. En güçlü çeldirici olan C şıkkı bu iki kavramı tam tersi sırada eşleştirdiği için yanlıştır.",
+      "ilgili_kavramlar": ["Epistemik Bilgi", "İşlemsel Bilgi", "Tarih Öğretimi"]
+    },
+    {
+      "id": "m4-t11-s13",
+      "kazanim": "Sorgulamaya dayalı, proje temelli ve sosyal sorumluluk boyutlarını bütünleştirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir fen bilimleri öğretmeni 'Okulumuzun ve mahallemizin güneş enerjisi potansiyelini nasıl değerlendirebiliriz?' sorusuyla dersi başlatır. Öğrenciler bilimsel araştırma basamaklarıyla veri toplayıp değerlendirir ve dönem sonunda belediyeye sunulmak üzere somut bir güneş panelli aydınlatma modeli üretirler.\n\nBu ders sürecinde aşağıdakilerden hangisi en doğrudan birlikte kullanılmıştır?",
+      "siklar": {
+        "A": "Yalnızca ezberci düz anlatım ve sonuç odaklı çoktan seçmeli sınav uygulaması",
+        "B": "Sorgulamaya dayalı öğrenme, proje temelli öğrenme ve sosyal sorumluluk boyutu",
+        "C": "Çerçeve öğretim programı, disiplinler arası yalıtım ve bireysel rekabet modeli",
+        "D": "Program dışı kulüp yasağı, sanal gerçeklik dışlaması ve tek yönlü öğretmen anlatımı",
+        "E": "Yalnızca temel kabulleri listeleme ve ön değerlendirmeden sonra dersi sonlandırma"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Açık uçlu bir araştırma sorusuyla başlayıp veri değerlendirmeye gitme 'Sorgulamaya dayalı öğrenme', bilimsel basamaklarla somut model üretme 'Proje temelli öğrenme', çıktıyı belediye ve mahalle yararına sunma ise 'Sosyal Sorumluluk Programı' boyutudur. A ve C şıkları modelin öğrenci merkezli yapısıyla çelişir.",
+      "ilgili_kavramlar": ["Sorgulamaya Dayalı", "Proje Temelli", "Sosyal Sorumluluk"]
+    },
+    {
+      "id": "m4-t11-s14",
+      "kazanim": "Okul müdürünün öğretmen yansıtmaları ve zümre geri bildirimi kararını yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, dönem sonunda öğretmenlere 'Programın hangi aşaması öğrencilerin günlük hayatıyla köprü kurmada zorlandı?' ve 'Kendi ders anlatımınızda hangi yöntem öğrenci özerkliğini artırdı?' sorularını yönelterek anekdot kayıtları ile ŞÖK raporlarının birlikte analiz edilmesini sağlamıştır.\n\nOkul müdürünün bu uygulaması TYMM'nin hangi bileşeniyle doğrudan örtüşmektedir?",
+      "siklar": {
+        "A": "Merkezî sınavlarda okul sıralamasını yükseltmeye dönük denetim mekanizmasıyla",
+        "B": "Esnek tasarımın programlar arası bileşenlerden bağımsız yürütülmesi ilkesiyle",
+        "C": "Öğretmen ve öğretim programını birlikte geliştiren öğretmen yansıtmalarıyla",
+        "D": "Sadece öğrencilerin devamsızlık kayıtlarını izleyen disiplin yönergesiyle",
+        "E": "Temel kabuller listesinin hiç değiştirilmeden on yıl sabit tutulması kararıyla"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Müdürün anekdot kayıtları ve ŞÖK raporları üzerinden hem programın hem de öğretmenin güçlü ve iyileştirilmesi gereken yönlerini sorgulatması doğrudan 'Öğretmen Yansıtmaları' bileşenidir. A şıkkı süreci cezalandırıcı veya sıralama odaklı bir denetime indirgediği için TYMM'nin geliştirici ruhuna aykırıdır.",
+      "ilgili_kavramlar": ["Öğretmen Yansıtmaları", "ŞÖK Raporları", "Süreç İyileştirme"]
+    },
+    {
+      "id": "m4-t11-s15",
+      "kazanim": "5 öğrenme ortamı türünden VR/AR ve açık alan/sınıf dışı ortamların entegrasyonunu değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir coğrafya öğretmeni doğal afetler ünitesini işlerken; öğrencileri önce okul dışındaki yerel jeoloji müzesine götürmüş, ardından sanal gerçeklik (VR) gözlüğüyle deprem simülasyonu deneyimletmiş ve son olarak çevrim içi bir forumda risk azaltma planlarını tartıştırmıştır.\n\nTYMM'ye göre öğretmenin bu ders tasarımında yararlandığı öğrenme ortamları aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yalnızca geleneksel fiziksel sınıf ortamı ve tek tip basılı ders kitabı",
+        "B": "Yalnızca sosyal medya grupları ve program dışı hafta sonu etütleri",
+        "C": "Yalnızca sanal gerçeklik ortamı ve bireysel ev ödevi kitapçıkları",
+        "D": "Sadece okul bahçesi ve okul aile birliği toplantı salonu ortamları",
+        "E": "Açık alan/sınıf dışı, VR/AR ve çevrim içi öğrenme ortamları"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "TYMM'de 5 öğrenme ortamı türü tanımlıdır: geleneksel fiziksel, çevrim içi, sosyal, açık alan/sınıf dışı ve VR/AR ortamları. Jeoloji müzesi açık alan/sınıf dışı, deprem simülasyonu VR/AR, forum tartışması ise çevrim içi ortama karşılık gelir. A ve C şıkları ortam çeşitliliğini tek boyuta indirgediği için yanlıştır.",
+      "ilgili_kavramlar": ["5 Öğrenme Ortamı", "VR/AR", "Açık Alan", "Çevrim İçi Ortam"]
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "ders_id": "inkilap-tarihi",
+  "ders_adi": "Atatürk İlkeleri ve İnkılap Tarihi",
+  "modul_id": "ink-inkilaplar-ilkeler",
+  "modul_adi": "Atatürk İnkılapları, İlkeleri ve Türk Dış Politikası",
+  "test_no": 33,
+  "test_adi": "1923–1938 Ekonomi Politikaları (İzmir İktisat, Bankalar, Kabotaj, Teşvik-i Sanayi ve BYSP)",
+  "sorular": [
+    {
+      "id": "ink-t33-s01",
+      "kazanim": "1923 İzmir İktisat Kongresi'nin başkanını, tarihini ve Misak-ı İktisadi kararlarını tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Lozan Barış Konferansı'na ara verildiği sırada 17 Şubat – 4 Mart 1923 tarihleri arasında toplanan, Kâzım Karabekir'in başkanlık yaptığı ve Misak-ı İktisadi kararlarının kabul edildiği kongre aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Türkiye'nin ilk ulusal eğitim şûrası olan Maarif Kongresi",
+        "B": "Savaş yıllarında toplanan bölgesel Pozantı Kongresi",
+        "C": "İzmir İktisat Kongresi",
+        "D": "Batı Cephesi'ni örgütleyen Balıkesir Kongresi",
+        "E": "Millî cemiyetlerin birleştiği Sivas Kongresi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "İzmir İktisat Kongresi, 17 Şubat – 4 Mart 1923'te çiftçi, tüccar, sanayici ve işçi temsilcilerinin katılımıyla Kâzım Karabekir başkanlığında toplanmış ve Misak-ı İktisadi kabul edilmiştir. En güçlü çeldirici olan Maarif Kongresi ise 1921'de Kütahya-Eskişehir Muharebeleri sürerken eğitim sorunlarını görüşmek için toplanmıştır.",
+      "ilgili_kavramlar": [
+        "İzmir İktisat Kongresi",
+        "Misak-ı İktisadi",
+        "Kâzım Karabekir"
+      ]
+    },
+    {
+      "id": "ink-t33-s02",
+      "kazanim": "1924'te kurulan Türkiye İş Bankası'nın kuruluş amacını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Cumhuriyet döneminde millî sermayeyi güçlendirmek ve özel teşebbüsü kredi yoluyla desteklemek amacıyla 1924 yılında kurulan ilk özel/millî ticaret bankası aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Türkiye İş Bankası",
+        "B": "Madencilik ve enerji yatırımlarına odaklanan Etibank",
+        "C": "Dokuma ve devlet fabrikalarını yöneten Sümerbank",
+        "D": "Türk parasının değerini koruyan Merkez Bankası",
+        "E": "Denizcilik işletmelerini destekleyen Denizbank"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Türkiye İş Bankası, 1924 yılında Atatürk'ün direktifiyle ve Celal Bayar'ın ilk genel müdürlüğünde millî sermayeyi büyütmek ve özel girişimcileri desteklemek amacıyla kurulmuştur. Sümerbank (1933) ve Etibank (1935) ise 1929 Dünya Ekonomik Bunalımı sonrası devletçi sanayileşme döneminde kurulmuştur.",
+      "ilgili_kavramlar": [
+        "Türkiye İş Bankası",
+        "Millî Sermaye",
+        "1924 Ekonomisi"
+      ]
+    },
+    {
+      "id": "ink-t33-s03",
+      "kazanim": "1 Temmuz 1926 Kabotaj Kanunu'nun ekonomik egemenlik açısından önemini kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Türk kara sularında ve limanları arasında yük ve yolcu taşıma hakkının yalnızca Türk gemilerine ve vatandaşlarına verilmesini sağlayarak denizlerde ekonomik bağımsızlığı kuran yasa aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Özel sanayiyi teşvik eden Teşvik-i Sanayi Kanunu",
+        "B": "Köylü üzerindeki ağır yükü kaldıran Aşar Kanunu",
+        "C": "Eğitimi tek çatıda birleştiren Tevhid-i Tedrisat Kanunu",
+        "D": "II. Dünya Savaşı döneminde çıkarılan Millî Koruma Kanunu",
+        "E": "Kabotaj Kanunu"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "19 Nisan 1926'da kabul edilip 1 Temmuz 1926'da yürürlüğe giren Kabotaj Kanunu, Türk denizlerinde yük ve yolcu taşıma tekelini Türk bayrağına vererek kapitülasyon kalıntılarını tasfiye etmiştir. En güçlü çeldirici olan Teşvik-i Sanayi Kanunu (1927) ise deniz taşımacılığına değil, özel sanayi yatırımlarına yönelik destek yasasıdır.",
+      "ilgili_kavramlar": [
+        "Kabotaj Kanunu",
+        "Ekonomik Bağımsızlık",
+        "Milliyetçilik"
+      ]
+    },
+    {
+      "id": "ink-t33-s04",
+      "kazanim": "Türkiye Cumhuriyet Merkez Bankası'nın kuruluş yılı ve temel işlevini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Para basma yetkisini yabancı sermayeli Osmanlı Bankası'ndan devralarak Türk parasının değerini korumak ve millî para politikasını yürütmek amacıyla 1930 yılında kurulan kurum aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Osmanlı döneminden kalan Düyun-ı Umumiye İdaresi",
+        "B": "Türkiye Cumhuriyet Merkez Bankası",
+        "C": "1925 yılında açılan Sanayi ve Maadin Bankası",
+        "D": "1926 yılında kurulan Emlak ve Eytam Bankası",
+        "E": "1938 yılında kurulan Halkbank Genel Müdürlüğü"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Türkiye Cumhuriyet Merkez Bankası, 1930 tarihli kanunla (1931'de faaliyete geçerek) Türk parasının değerini korumak ve emisyon yetkisini millîleştirmek amacıyla kurulmuştur. En güçlü çeldirici olan Sanayi ve Maadin Bankası (1925) ise devlete ait fabrikaları işletmek ve madenleri desteklemek için kurulmuştur.",
+      "ilgili_kavramlar": [
+        "Merkez Bankası",
+        "1930 Ekonomisi",
+        "Para Politikası"
+      ]
+    },
+    {
+      "id": "ink-t33-s05",
+      "kazanim": "1927 Teşvik-i Sanayi Kanunu'nun hedeflerini ve yetersiz kalma nedenlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "28 Mayıs 1927 tarihinde çıkarılan Teşvik-i Sanayi Kanunu ile ilgili olarak:\nI. Özel sektör girişimcilerine vergi muafiyeti, arsa tahsisi ve kredi desteği sağlanmıştır.\nII. Özel sermaye, yetişmiş teknik eleman yetersizliği ve 1929 Dünya Ekonomik Bunalımı nedeniyle beklenen sonuca ulaşılamamıştır.\nIII. Bu yasanın ardından devlet tüm özel fabrikaları kapatarak tam sosyalist ekonomiye geçmiştir.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I, II ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Teşvik-i Sanayi Kanunu özel teşebbüse arsa, vergi muafiyeti ve kredi destekleri sunmuş; ancak sermaye ve teknik iş gücü eksikliği ile 1929 bunalımı sonucu hedeflenen sıçramayı tek başına gerçekleştirememiştir. Üçüncü öncül yanlıştır; çünkü Türkiye tam sosyalizme geçmemiş, özel sektörü dışlamayan karma/devletçi ekonomi modelini benimsemiştir.",
+      "ilgili_kavramlar": [
+        "Teşvik-i Sanayi Kanunu",
+        "1929 Bunalımı",
+        "Devletçilik"
+      ]
+    },
+    {
+      "id": "ink-t33-s06",
+      "kazanim": "Atatürk döneminde kurulan bankaları kuruluş amaçları ve yıllarıyla ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Aşağıdakilerden hangisi 1923–1938 yılları arasında (Atatürk Dönemi) Türkiye'de kurulan bankalar arasında **yer almaz**?",
+      "siklar": {
+        "A": "1926'da konut ve yetim malları için kurulan Emlak ve Eytam Bankası",
+        "B": "Osmanlı döneminde Mithat Paşa'nın kurduğu Memleket Sandıkları",
+        "C": "1933'te devlet fabrikalarını kuran ve işleten Sümerbank",
+        "D": "1935'te madencilik ve enerji yatırımları için açılan Etibank",
+        "E": "1938'de denizcilik faaliyetlerini destekleyen Denizbank"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Memleket Sandıkları, Cumhuriyet öncesinde 1863'te Osmanlı döneminde Mithat Paşa tarafından çiftçiye kredi sağlamak amacıyla kurulmuştur (Ziraat Bankası'nın temelidir). Emlak ve Eytam Bankası (1926), Sümerbank (1933), Etibank (1935) ve Denizbank (1938) ise Atatürk döneminde kurulmuştur.",
+      "ilgili_kavramlar": [
+        "Sümerbank",
+        "Etibank",
+        "Memleket Sandıkları"
+      ]
+    },
+    {
+      "id": "ink-t33-s07",
+      "kazanim": "I. Beş Yıllık Sanayi Planı'nın kapsamını ve açılan tesisleri tanıma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1933 yılında hazırlanıp 1934'te uygulamaya konulan I. Beş Yıllık Sanayi Planı (BYSP) ile ilgili:\nI. Ham maddesi yurt içinde bulunan sanayi kollarının kurulmasına öncelik verilmiştir.\nII. Kayseri, Nazilli, Ereğli ve Bursa merinos dokuma fabrikaları bu plan kapsamında açılmıştır.\nIII. İzmit kâğıt, Paşabahçe cam ve Karabük demir-çelik fabrikaları planın önemli yatırımlarıdır.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "I. Beş Yıllık Sanayi Planı Türkiye'de planlı ekonomiye geçişin ilk adımıdır ve yerli ham maddeye dayalı temel tüketim ile ağır sanayi dallarını hedeflemiştir. Kayseri, Nazilli, Ereğli, Bursa merinos dokuma tesisleri; İzmit selüloz-kâğıt, Paşabahçe cam, Beykoz deri ve Karabük demir-çelik fabrikaları bu planın somut ürünleridir.",
+      "ilgili_kavramlar": [
+        "I. Beş Yıllık Sanayi Planı",
+        "Planlı Ekonomi",
+        "Karabük Demir-Çelik"
+      ]
+    },
+    {
+      "id": "ink-t33-s08",
+      "kazanim": "II. Beş Yıllık Sanayi Planı'nın neden uygulanamadığını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1938 yılında hazırlanan II. Beş Yıllık Sanayi Planı'nın başarıyla uygulanamamasının temel nedeni aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "1939'da II. Dünya Savaşı'nın çıkmasıyla kaynakların savunmaya ayrılması",
+        "B": "İzmir İktisat Kongresi'nin aldığı tüm kararların TBMM tarafından iptal edilmesi",
+        "C": "Lozan'da kapitülasyonların 1938 yılına kadar uzatılmış olması",
+        "D": "Balkan Antantı'nın Türkiye'nin sanayi kurmasını yasaklaması",
+        "E": "Aşar vergisinin yeniden yürürlüğe girmesiyle köylünün şehre göçü"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "I. Beş Yıllık Sanayi Planı'nın başarısı üzerine 1938'de II. Beş Yıllık Sanayi Planı hazırlanmış; ancak 1939'da II. Dünya Savaşı'nın başlaması nedeniyle Türkiye bütçe kaynaklarını millî savunma harcamalarına kaydırmak zorunda kalmış ve plan uygulanamamıştır. Diğer şıklar tarihsel gerçeklerle bağdaşmamaktadır.",
+      "ilgili_kavramlar": [
+        "II. Beş Yıllık Sanayi Planı",
+        "II. Dünya Savaşı",
+        "Savunma Bütçesi"
+      ]
+    },
+    {
+      "id": "ink-t33-s09",
+      "kazanim": "17 Şubat 1925 Aşar vergisinin kaldırılmasının toplumsal ve ekonomik sonuçlarını yorumlama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "17 Şubat 1925 tarihinde Aşar (Öşür) vergisinin kaldırılması ile ilgili olarak:\nI. Köylünün üzerindeki ağır vergi yükü hafifletilerek tarımsal üretim teşvik edilmiştir.\nII. Atatürk'ün Halkçılık ilkesinin en somut ekonomik uygulamalarından biridir.\nIII. Devlet bütçesinin gelirleri ilk etapta kısa süreli olarak düşmüştür.\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Osmanlı'da köylüden ürün üzerinden alınan en ağır vergi olan Aşar'ın 1925'te kaldırılması köylüyü rahatlatmış, üretimi özendirmiş ve Halkçılık ilkesini güçlendirmiştir. Aynı zamanda o dönemde bütçe gelirlerinin önemli bir bölümünü oluşturduğundan devlet gelirlerinde kısa süreli bir azalma yaşanmıştır.",
+      "ilgili_kavramlar": [
+        "Aşar Vergisi",
+        "Halkçılık",
+        "Tarım Politikası"
+      ]
+    },
+    {
+      "id": "ink-t33-s10",
+      "kazanim": "Ulaşım ve bayındırlık yatırımlarının kronolojik gelişimini kavrama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Cumhuriyet'in ilk döneminde ulaşım, bayındırlık ve ekonomi alanlarında yapılan aşağıdaki düzenlemelerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "1927'de Devlet Demir Yolları Genel Müdürlüğü kurulmuştur.",
+        "B": "1933'te Millî Hava Ulaştırma Teşkilatı faaliyete geçmiştir.",
+        "C": "1931'de uluslararası ağırlık ve uzunluk ölçüleri kabul edilmiştir.",
+        "D": "1929'da tüm yabancı demiryolları bedelsiz olarak kapatılmıştır.",
+        "E": "1935'te haftalık tatil günü cumadan pazar gününe alınmıştır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Cumhuriyet döneminde yabancı şirketlerin elindeki demiryolları bedelsiz kapatılmamış; aksine anlaşma ve satın alma (millîleştirme) yoluyla devlet işletmesine devredilmiştir. Ayrıca 1927'de Devlet Demir Yolları, 1933'te Millî Hava Ulaştırma Teşkilatı kurulmuş; 1931 ölçü ve 1935 hafta tatili düzenlemeleriyle Avrupa ile ticari uyum sağlanmıştır.",
+      "ilgili_kavramlar": [
+        "Demiryolları",
+        "Millîleştirme",
+        "Ölçü ve Tatil Reformu"
+      ]
+    },
+    {
+      "id": "ink-t33-s11",
+      "kazanim": "1923-1929 liberal eğilimli dönem ile 1930-1938 devletçi dönem ayrımını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise tarih zümresi, 'Cumhuriyet Ekonomisinin İki Aşaması' başlıklı ders materyalinde 1923–1929 yıllarını 'özel teşebbüsü destekleme dönemi', 1930–1938 yıllarını ise 'devletçi ve planlı ekonomi dönemi' olarak sınıflandırır. Öğretmenlerin 1930–1938 sütununa aşağıdaki gelişmelerden hangisini yerleştirmesi **uygun değildir**?",
+      "siklar": {
+        "A": "Türkiye Cumhuriyet Merkez Bankası'nın 1930'da kurulması",
+        "B": "1933'te Sümerbank'ın kurularak fabrikaları devralması",
+        "C": "1934'te I. Beş Yıllık Sanayi Planı'nın uygulanması",
+        "D": "1935'te maden işletmeciliği için Etibank'ın açılması",
+        "E": "1927'de Teşvik-i Sanayi Kanunu'nun yürürlüğe girmesi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Teşvik-i Sanayi Kanunu 28 Mayıs 1927 tarihinde, yani özel teşebbüsün özendirildiği 1923–1929 döneminde çıkarılmıştır. Merkez Bankası (1930), Sümerbank (1933), I. Beş Yıllık Sanayi Planı (1934) ve Etibank (1935) ise 1929 Dünya Ekonomik Bunalımı sonrası devletçi ve planlı ekonomi dönemine aittir.",
+      "ilgili_kavramlar": [
+        "Devletçilik",
+        "Teşvik-i Sanayi",
+        "Dönem Sınıflandırması"
+      ]
+    },
+    {
+      "id": "ink-t33-s12",
+      "kazanim": "Ölçü, takvim, rakam ve hafta tatili inkılaplarının ortak ekonomik hedefini yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürü, öğrencilerine '26 Aralık 1925'te miladi takvim ve uluslararası saat, 1928'de uluslararası rakamlar, 1931'de metre ve kilogram, 1935'te hafta tatilinin pazara alınması' gibi inkılapların neden yapıldığını sorar. Öğrencilerin bu düzenlemelerin ortak amacını aşağıdakilerden hangisiyle açıklaması en doğrudur?",
+      "siklar": {
+        "A": "Yabancı malların Türkiye'ye girişini gümrüksüz hâle getirip üretimi durdurmak",
+        "B": "Osmanlı dönemindeki lonca teşkilatını ve narh sistemini yeniden canlandırmak",
+        "C": "Avrupa ve dünya ile ticari, resmî ve mali ilişkileri kolaylaştırmak",
+        "D": "Ülkede yalnızca tarımsal üretimi sürdürerek sanayi yatırımlarını ertelemek",
+        "E": "İç ticarette her bölgenin farklı ölçü birimleri kullanmasını teşvik etmek"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Takvim, saat, rakam, ölçü-tartı birimleri ve hafta tatilindeki değişikliklerin tamamı çağdaşlaşma ve ikili uygulamalara son verme yanında Avrupa ve dünya ile ticari, diplomatik ve ekonomik ilişkileri kolaylaştırmayı amaçlamıştır. Aynı zamanda bu düzenlemeler İnkılapçılık ilkesinin dinamik yapısını yansıtır.",
+      "ilgili_kavramlar": [
+        "Miladi Takvim",
+        "Uluslararası Ölçüler",
+        "Ticari Uyum"
+      ]
+    },
+    {
+      "id": "ink-t33-s13",
+      "kazanim": "Yabancı şirketlerin millîleştirilmesi ve ekonomik bağımsızlık ilişkisini kurma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Sosyal bilgiler öğretmeni Murat Bey, 1933'te yaşanan Vagon-Li Olayı'nı anlattıktan sonra öğrencilerine 'Genç Cumhuriyet, ekonomide ve ulaşımda yabancı tekellerin ayrıcalıklı davranışlarına karşı nasıl bir politika izledi?' sorusunu yöneltir. Aşağıdaki yanıtlardan hangisi bu politikanın tarihsel karşılığını en iyi ifade eder?",
+      "siklar": {
+        "A": "Yabancı işletmelerin millîleştirilmesi ve Türkçe kullanımının savunulması",
+        "B": "Tüm yabancı okulların ve bankaların denetimsiz biçimde çoğaltılması",
+        "C": "Kapitülasyonların yeniden canlandırılarak limanların devredilmesi",
+        "D": "Düyun-ı Umumiye idaresine vergi toplama yetkisinin tekrar verilmesi",
+        "E": "Kabotaj Kanunu'nun iptal edilerek yabancı bayraklı gemilere tekel verilmesi"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1933 Vagon-Li Olayı'nda yabancı bir şirkette çalışan Naci Bey'in Türkçe konuştuğu için işten çıkarılması büyük tepki çekmiş ve 'Vatandaş Türkçe Konuş' kampanyası başlatılmıştır. Cumhuriyet yönetimi, demiryolu ve liman gibi stratejik yabancı işletmeleri millîleştirerek hem ekonomik bağımsızlığı hem de ulusal onuru korumuştur.",
+      "ilgili_kavramlar": [
+        "Vagon-Li Olayı",
+        "Millîleştirme",
+        "Vatandaş Türkçe Konuş"
+      ]
+    },
+    {
+      "id": "ink-t33-s14",
+      "kazanim": "1929 Dünya Ekonomik Bunalımı'nın dış borç ödemelerine etkisini değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ekonomi seminerinde konuşmacı, 'Lozan'da Osmanlı borçlarının bir kısmı ayrılan devletlere paylaştırıldı; kalanını Türkiye taksitle ve frank/lira cinsinden ödemeyi kabul etti. Ancak 1929'da küresel bir sarsıntı bu ödeme planını aksattı.' der. Konuşmacının sözünü ettiği gelişme sonrasında Türkiye hangi yolu izlemiştir?",
+      "siklar": {
+        "A": "Tüm dış borçları ödemeyi tek taraflı reddederek Fransa ile savaşa girmiştir.",
+        "B": "Borçları kapatmak için Boğazları uluslararası bir bankaya ipotek ettirmiştir.",
+        "C": "Osmanlı borçlarının kalan bakiyesini SSCB'den aldığı hibe ile aynı yıl bitirmiştir.",
+        "D": "Diplomatik görüşmelerle borçları yeniden taksitlendirip ödeme süresini uzatmıştır.",
+        "E": "Borçlar karşılığında İzmir ve Mersin limanlarını İtilaf Devletleri'ne devretmiştir."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1929 Dünya Ekonomik Bunalımı ihracat gelirlerini düşürdüğü için Türkiye dış borç taksitlerini ödemekte zorlanmış, ancak sorunu tek taraflı krizle değil diplomasiyle çözerek 1930 ve 1933 görüşmeleriyle borçları yeniden taksitlendirmiştir. Son borç taksiti 1954 yılında ödenmiştir.",
+      "ilgili_kavramlar": [
+        "Osmanlı Borçları",
+        "1929 Bunalımı",
+        "Diplomasi"
+      ]
+    },
+    {
+      "id": "ink-t33-s15",
+      "kazanim": "Devletçilik ilkesinin Atatürkçü düşüncedeki esnek ve pragmatik niteliğini analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Eğitim yönetimi toplantısında bir müdür yardımcısı, 'Atatürk'ün Devletçilik ilkesi özel sektörü tamamen yasaklayan katı bir sistem miydi?' sorusunu tartışmaya açar. Tarihsel verilere dayanan en doğru değerlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Evet; özel mülkiyet anayasadan çıkarılmış ve tüm ticaret devlet tekeline alınmıştır.",
+        "B": "Hayır; özel sektörün gücünün yetmediği büyük yatırımları devlet üstlenmiştir.",
+        "C": "Evet; 1924'te kurulan İş Bankası ertesi yıl kapatılarak kamulaştırılmıştır.",
+        "D": "Hayır; devlet hiç fabrika açmamış, yalnızca yabancı yatırımcılara toprak vermiştir.",
+        "E": "Evet; İzmir İktisat Kongresi özel teşebbüsün yasaklanması kararını kabul etmiştir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Atatürk'ün Devletçilik ilkesi dogmatik veya özel sektörü yasaklayan bir anlayış değil, pragmatik bir karma ekonomi modelidir. Özel teşebbüsün sermaye ve deneyim yetersizliği nedeniyle yapamadığı büyük sanayi, enerji ve altyapı yatırımlarını devlet üstlenmiş; İş Bankası gibi kanallarla özel girişim desteklenmeye devam etmiştir.",
+      "ilgili_kavramlar": [
+        "Devletçilik İlkesi",
+        "Karma Ekonomi",
+        "Özel Teşebbüs"
+      ]
+    }
+  ]
+}

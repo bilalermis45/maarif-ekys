@@ -23,6 +23,7 @@ import { getTodayKey } from '../state/useStudyStore';
 import type { EnrichedQuestion, LoadedTest, StudyState, SubjectId } from '../types';
 import { ConceptMapsModal } from './ConceptMapsModal';
 import { MevzuatQuickRefModal } from './MevzuatQuickRefModal';
+import { PdfLibraryModal } from './PdfLibraryModal';
 
 interface DashboardViewProps {
   state: StudyState;
@@ -81,6 +82,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
   const [showTymmModules, setShowTymmModules] = useState(false);
   const [showQuickRef, setShowQuickRef] = useState(false);
   const [showConceptMaps, setShowConceptMaps] = useState(false);
+  const [showPdfLibrary, setShowPdfLibrary] = useState(false);
 
   const mockExamHistory = useMemo(
     () =>
@@ -276,6 +278,13 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
             >
               <Brain className="h-4 w-4 text-[#F3DE9A]" />
               Canlı AI Rapor Al
+            </button>
+            <button
+              onClick={() => setShowPdfLibrary(true)}
+              className="inline-flex items-center gap-2 rounded-lg border border-[#F3DE9A]/45 bg-[#162C49]/80 px-4 py-2.5 text-sm font-semibold text-[#F3DE9A] transition hover:bg-[#162C49] cursor-pointer"
+            >
+              <BookOpen className="h-4 w-4" />
+              PDF Kütüphanesi (55)
             </button>
           </div>
         </div>
@@ -874,6 +883,11 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
           )}
         </div>
       </section>
+
+      <PdfLibraryModal
+        open={showPdfLibrary}
+        onClose={() => setShowPdfLibrary(false)}
+      />
 
       <MevzuatQuickRefModal open={showQuickRef} onClose={() => setShowQuickRef(false)} />
       <ConceptMapsModal open={showConceptMaps} onClose={() => setShowConceptMaps(false)} />

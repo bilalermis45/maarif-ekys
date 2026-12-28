@@ -1,0 +1,326 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-yonetim-denetim",
+  "modul_adi": "Eğitim Yönetimi ve Denetimi",
+  "test_no": 37,
+  "test_adi": "Etik İlkeler, Sosyal Adalet, Kapsayıcılık ve Hesap Verebilirlik — Seri 1",
+  "sorular": [
+    {
+      "id": "eb-t37-s01",
+      "kazanim": "Eğitim yönetiminde sosyal adalet liderliği kavramını tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Okulda sosyoekonomik düzey, cinsiyet, dil, etnik köken veya engel durumu gibi nedenlerle dezavantaj yaşayan öğrencilerin eğitim süreçlerinden dışlanmasını önlemeyi, kaynakları hakkaniyetle paylaştırmayı ve herkes için nitelikli öğrenme fırsatı yaratmayı merkeze alan liderlik yaklaşımı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yalnızca kısa vadeli yazılı kurallara uyulmasını isteyen bürokratik liderlik",
+        "B": "Ödül ve ceza dengesiyle görev performansını artıran etkileşimci liderlik",
+        "C": "Sosyal adalet liderliği",
+        "D": "Kararları tümüyle tek elde toplayarak hız kazanan otokratik liderlik",
+        "E": "Çalışanların kendi başına hareket etmesine izin veren serbest liderlik"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Sosyal adalet liderliği; eşitsizlikleri görünür kılıp sorgulayan, kaynakları ihtiyaç temelli ve hakkaniyetli biçimde dağıtan, her öğrencinin okula aidiyet duymasını ve yüksek akademik beklentilere erişmesini hedefleyen çağdaş liderlik yaklaşımıdır. En güçlü çeldirici olan etkileşimci liderlik ise kurulu düzeni korumaya ve görev-ödül alışverişine odaklanır.",
+      "ilgili_kavramlar": [
+        "Sosyal Adalet Liderliği",
+        "Hakkaniyet",
+        "Fırsat Eşitliği"
+      ]
+    },
+    {
+      "id": "eb-t37-s02",
+      "kazanim": "Kapsayıcı eğitim kavramının temel anlamını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bireysel farklılıkları ve öğrenme ihtiyaçlarını bir sorun olarak değil zenginlik olarak gören, özel gereksinimli veya dezavantajlı öğrenciler dahil tüm bireylerin genel eğitim ortamlarında birlikte ve etkin biçimde öğrenmesini hedefleyen yaklaşım aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kapsayıcı eğitim",
+        "B": "Öğrencileri başarı puanlarına göre ayrı binalara yerleştiren ayrıştırıcı eğitim",
+        "C": "Tüm farklılıkları yok sayarak tek tip içerik sunan homojenleştirici öğretim",
+        "D": "Yalnızca üstün yetenekli bireylere ayrılmış özel yetenek seçme programı",
+        "E": "Sınav sonuçlarına dayalı olarak düşük puanlıları sistem dışına çıkaran eleme modeli"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Kapsayıcı eğitim; her öğrencinin aynı çatı altında, ihtiyaçlarına uygun uyarlamalar ve erişilebilir öğrenme ortamlarıyla eğitime tam katılımını güvence altına alan insan hakları temelli yaklaşımdır. En güçlü çeldirici olan homojenleştirici öğretim ise farklılıkları zenginlik saymak yerine tüm öğrencilere aynı tek tip yöntemi dayatır.",
+      "ilgili_kavramlar": [
+        "Kapsayıcı Eğitim",
+        "Bireysel Farklılıklar",
+        "Eğitime Katılım"
+      ]
+    },
+    {
+      "id": "eb-t37-s03",
+      "kazanim": "Eğitim yönetiminde hesap verebilirlik kavramını tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir okul yöneticisinin veya kurumun; kullandığı kamu kaynakları, aldığı yönetsel kararlar, yürüttüğü eğitim-öğretim faaliyetleri ve ulaşılan öğrenci öğrenme sonuçları hakkında üst makamlara ve tüm paydaşlara açık, şeffaf ve kanıta dayalı bilgi sunma sorumluluğu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yetki ve sorumlulukların bütününü tek merkezde birleştiren aşırı merkeziyetçilik",
+        "B": "İç işleyiş bilgilerini paydaşlardan bilinçli olarak saklayan kurumsal kapalılık",
+        "C": "Yalnızca kişisel sezgi ve alışkanlıklara göre karar vermeyi anlatan keyfîlik",
+        "D": "Kısa vadeli krizleri erteleyip görmezden gelmeyi anlatan yönetsel kaçınma",
+        "E": "Hesap verebilirlik"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Hesap verebilirlik; eğitim kurumlarının kamu kaynaklarını ve yetkilerini nasıl kullandığını, hangi sonuçlara ulaştığını şeffaf ve doğrulanabilir biçimde üst yönetimlere, velilere ve topluma açıklayabilme yükümlülüğüdür. En güçlü çeldirici olan kurumsal kapalılık ise şeffaflığın ve demokratik yönetişimin tam zıttıdır.",
+      "ilgili_kavramlar": [
+        "Hesap Verebilirlik",
+        "Şeffaflık",
+        "Kamu Sorumluluğu"
+      ]
+    },
+    {
+      "id": "eb-t37-s04",
+      "kazanim": "Çok kültürlü eğitim yönetiminin temel amacını belirleme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Farklı dil, kültür ve yaşam deneyimlerine sahip öğrencilerin ve ailelerin bir arada bulunduğu okullarda; ön yargıları azaltmayı, kültürel farklılıklara saygı göstermeyi ve tüm grupların okul yaşamına eşit temsille katılmasını sağlayan yönetim anlayışı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Baskın kültür dışındaki tüm değerleri bastırmayı amaçlayan asimilasyon politikası",
+        "B": "Çok kültürlü yönetim",
+        "C": "Farklı kültürlerden gelen öğrencileri ayrı sınıflara kapatan kültürel ayrıştırma",
+        "D": "Tüm kültürel etkinlikleri okul takviminden kaldıran tek boyutlu standartlaşma",
+        "E": "Yalnızca yabancı dil derslerinin saatini artırmaya dayanan dar müfredat değişikliği"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Çok kültürlü yönetim; farklı kültürel geçmişlerden gelen öğrenci, veli ve çalışanların kimliklerine saygı göstererek okul ikliminde hoşgörü, empati ve eşit katılımı güçlendiren kapsayıcı yönetim anlayışıdır. En güçlü çeldirici olan asimilasyon politikası ise farklılıkları korumak yerine tek bir baskın kültür içinde eritmeyi hedefler.",
+      "ilgili_kavramlar": [
+        "Çok Kültürlü Yönetim",
+        "Kültürel Çeşitlilik",
+        "Ön Yargıyla Mücadele"
+      ]
+    },
+    {
+      "id": "eb-t37-s05",
+      "kazanim": "Eğitim yönetiminde etik ilkeleri ve sorumlulukları çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Kamu görevlileri ve eğitim yöneticilerinin uyması gereken etik ilkelerle ilgili;\n\nI. Tarafsızlık ve adalet ilkesi, okul içi görev dağılımı ve değerlendirmelerde kişisel yakınlık yerine nesnel ölçütleri esas almayı gerektirir.\nII. Dürüstlük ve saydamlık ilkesi, kaynak kullanımı ve karar süreçlerinin denetlenebilir ve anlaşılır biçimde yürütülmesini kapsar.\nIII. Çıkar çatışmasından kaçınma ilkesi, yöneticinin kendisine veya yakınlarına haksız avantaj sağlayacak durumlarda yer almasını serbest bırakır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Tarafsızlık ve adalet (I) ile dürüstlük ve saydamlık (II) kamu ve eğitim yöneticisi etiğinin temel sütunlarıdır. Üçüncü öncül yanlıştır; çünkü çıkar çatışmasından kaçınma ilkesi, yöneticinin kişisel veya yakınlarının çıkarının kamu görevini etkileyebileceği her türlü durumdan uzak durmasını zorunlu kılar.",
+      "ilgili_kavramlar": [
+        "Eğitim Etiği",
+        "Tarafsızlık",
+        "Çıkar Çatışması"
+      ]
+    },
+    {
+      "id": "eb-t37-s06",
+      "kazanim": "Kapsayıcı okul kültürünün göstergelerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Kapsayıcı bir okul ortamının özellikleri arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Fiziksel mekânlar, materyaller ve dijital içerikler herkes için erişilebilir düzenlenir.",
+        "B": "Öğretim yöntemleri öğrencilerin öğrenme hızlarına ve bireysel gereksinimlerine uyarlanır.",
+        "C": "Aileler okulun karar süreçlerine ve çocuğun gelişim takibine etkin biçimde dahil edilir.",
+        "D": "Akran zorbalığı ve ayrımcı dil karşısında açık, önleyici ve kararlı bir kurumsal tutum izlenir.",
+        "E": "Özel gereksinimli öğrenciler sosyal uyum sağlamasınlar diye etkinliklerin dışında tutulur."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kapsayıcı okulun temel amacı, hiçbir öğrenciyi etiketlemeden ve dışlamadan tüm akademik ve sosyal etkinliklere aktif katılımını sağlamaktır. Özel gereksinimli öğrencilerin etkinliklerden dışlanması ayrıştırma anlamına gelir ve kapsayıcı eğitimle bağdaşmaz. Diğer dört seçenek kapsayıcı okul kültürünün doğrudan göstergeleridir.",
+      "ilgili_kavramlar": [
+        "Kapsayıcı Okul",
+        "Erişilebilirlik",
+        "Farklılaştırılmış Öğretim"
+      ]
+    },
+    {
+      "id": "eb-t37-s07",
+      "kazanim": "Eşitlik ile hakkaniyet (adalet) arasındaki farkı analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Sosyal adalet liderliği bağlamında 'eşitlik' ve 'hakkaniyet (adalet)' kavramlarıyla ilgili;\n\nI. Eşitlik herkese aynı miktarda kaynak ve desteği koşulsuz vermeyi ifade eder.\nII. Hakkaniyet ise başlangıç koşulları ve ihtiyaçlar farklı olduğu için her öğrencinin benzer başarı şansına ulaşabilmesi adına ihtiyaca göre destek sunmayı vurgular.\nIII. Eğitimde tüm dezavantajlı öğrencilere birebir aynı desteği vermek her zaman en adil sonucu üretir.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Sosyal adalet literatüründe eşitlik (equality) aynılığı, hakkaniyet (equity) ise ihtiyaç temelli adaleti ifade eder (I ve II). Üçüncü öncül yanlıştır; çünkü sosyoekonomik veya öğrenme açısından farklı başlangıç noktalarında olan öğrencilere aynı kaynağı vermek var olan eşitsizlik farkını kapatmaya yetmeyebilir.",
+      "ilgili_kavramlar": [
+        "Eşitlik ve Hakkaniyet",
+        "Sosyal Adalet",
+        "İhtiyaç Temelli Destek"
+      ]
+    },
+    {
+      "id": "eb-t37-s08",
+      "kazanim": "Eğitimde hesap verebilirliğin boyutlarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okullarda hesap verebilirlik mekanizmalarıyla ilgili;\n\nI. Yönetsel hesap verebilirlik, okulun yasal mevzuata ve üst yönetim politikalarına uygun çalışmasını kapsar.\nII. Mali hesap verebilirlik, okul-aile birliği bütçesinin ve kamu kaynaklarının şeffaf ve amaçlarına uygun harcanmasını gerektirir.\nIII. Mesleki hesap verebilirlik, öğretmenlerin yalnızca kendi çıkarlarını gözeterek öğrenci başarısından tamamen bağımsız davranmasıdır.\n\nyargılarından hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Okul yönetiminde hesap verebilirlik; yasal ve hiyerarşik uyumu ifade eden yönetsel hesap verebilirlik (I), kamu ve birlik kaynaklarının doğru kullanımını kapsayan mali hesap verebilirlik (II) ile mesleki standartlara ve öğrenci öğrenmesine bağlılığı anlatan mesleki hesap verebilirliği içerir. Üçüncü öncül mesleki hesap verebilirliğin anlamını tersine çevirdiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Hesap Verebilirlik Türleri",
+        "Mali Şeffaflık",
+        "Mesleki Sorumluluk"
+      ]
+    },
+    {
+      "id": "eb-t37-s09",
+      "kazanim": "Etik karar verme yaklaşımlarından ödev etiği ve faydacı yaklaşımı ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitim yöneticilerinin etik ikilemler karşısında başvurduğu etik yaklaşımlarla ilgili olarak aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Adalet etiği, kuralları yalnızca güçlü ve avantajlı grupların yararına yorumlamayı öngörür.",
+        "B": "Ödev etiği (deontoloji), eylemin sonucundan bağımsız olarak evrensel ahlak kurallarına uymayı vurgular.",
+        "C": "Faydacı yaklaşım, bir kararın mümkün olan en fazla sayıda paydaşa en yüksek yararı sağlamasını hedefler.",
+        "D": "İlgi/özen etiği (ethic of care), empati, insan onuru ve şefkat temelli ilişkileri kararın merkezine alır.",
+        "E": "Profesyonel etik, eğitim mesleğinin standartlarını ve öğrencinin yüksek yararını birlikte gözetir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Adalet etiği (Rawls'un adalet anlayışında olduğu gibi) kuralların herkese eşit, tarafsız ve özellikle en dezavantajlı grupların haklarını koruyacak biçimde uygulanmasını gerektirir; güçlü gruplara ayrıcalık tanımayı kesinlikle reddeder. Diğer dört seçenek eğitim yönetimindeki temel etik yaklaşımları doğru tanımlamaktadır.",
+      "ilgili_kavramlar": [
+        "Adalet Etiği",
+        "Ödev Etiği",
+        "Faydacı Yaklaşım",
+        "Özen Etiği"
+      ]
+    },
+    {
+      "id": "eb-t37-s10",
+      "kazanim": "Çok kültürlü okul iklimini geliştirmeye yönelik liderlik adımlarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Çok kültürlü bir okulda kapsayıcı liderlik sergilemek isteyen bir müdürün aşağıdakilerden hangisini yapması **beklenmez**?",
+      "siklar": {
+        "A": "Okul içi iletişim materyallerini velilerin anlayabileceği yalın ve kapsayıcı bir dille hazırlaması",
+        "B": "Öğretmenlere kültürel duyarlılık ve kapsayıcı sınıf yönetimi konularında mesleki gelişim sunması",
+        "C": "Öğrenci konseyi ve kulüp temsilinde farklı geçmişlere sahip öğrencilerin yer almasını desteklemesi",
+        "D": "Göçmen veya farklı kültürden gelen öğrencilerin kendi kimliklerini okulda gizlemelerini zorunlu kılması",
+        "E": "Okul kütüphanesinde farklı kültürleri, dilleri ve bakış açılarını temsil eden nitelikli eserlere yer vermesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Çok kültürlü ve kapsayıcı liderlik, öğrencilerin kendi kültürel kimliklerinden utanmadan okula güvenle aidiyet geliştirmelerini hedefler. Kimliklerin gizlenmesini zorunlu kılmak dışlayıcı ve asimilasyoncu bir tutumdur. En güçlü çeldirici olan E seçeneği ise ders kaynaklarında ve kütüphanede çok sesliliği destekleyen doğru bir uygulamadır.",
+      "ilgili_kavramlar": [
+        "Çok Kültürlü Liderlik",
+        "Kültürel Duyarlılık",
+        "Aidiyet"
+      ]
+    },
+    {
+      "id": "eb-t37-s11",
+      "kazanim": "Etik ilkelerden çıkar çatışmasından kaçınma ve tarafsızlığı senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul müdürü, okul kantini ihalesinde teklif veren firmalardan birinin yakın akrabasına ait olduğunu fark etmiştir. Müdür, ihalenin mevzuata uygun ve en düşük fiyatlı teklif verene gideceğini bilmesine rağmen komisyon üyeliğinden çekilmiş ve durumu yazılı olarak üst makama bildirmiştir. Müdürün bu davranışı aşağıdaki etik ilkelerden hangisine en güçlü örnektir?",
+      "siklar": {
+        "A": "Görevle ilgili bilgileri üst makamlardan gizleme eğilimi",
+        "B": "Çıkar çatışmasından kaçınma ve tarafsızlık ilkesi",
+        "C": "Yalnızca kişisel sezgiye dayalı hızlı karar alma alışkanlığı",
+        "D": "Kurum içi kuralları esneterek yakınlara öncelik tanıma tutumu",
+        "E": "Sorumluluğu üstlenmemek için tüm yetkilerden kalıcı feragat etme"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Kamu yönetiminde gerçek bir haksızlık yaşanmamış olsa bile dışarıdan 'tarafsızlık gölgelendi' algısı yaratabilecek durumlardan (akraba ilişkisi gibi) çekilmek ve bunu resmî biçimde bildirmek çıkar çatışmasından kaçınma ilkesinin gereğidir. En güçlü çeldirici olan E seçeneği sorumluluktan kaçmayı anlatır; oysa müdür görevini değil yalnızca çatışma içeren komisyonu bırakmıştır.",
+      "ilgili_kavramlar": [
+        "Çıkar Çatışması",
+        "Tarafsızlık",
+        "Kamu Etiği"
+      ]
+    },
+    {
+      "id": "eb-t37-s12",
+      "kazanim": "Sosyal adalet liderliğini okul bütçesi ve kaynak paylaşımında uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "İlçedeki bir ilkokul müdürü, okul-aile birliğine gelen kısıtlı eğitim desteği bütçesini tüm şubelere kişi başı eşit dağıtmak yerine; evde çalışma ortamı, kitap ve teknolojik cihaz erişimi yetersiz öğrencilerin yoğunlaştığı şubelerdeki okuma köşeleri ve destekleme materyallerine öncelikli olarak ayırmıştır. Müdürün bu kararında esas aldığı ilke aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kaynakların büyük kısmını yalnızca başarı ortalaması en yüksek sınıfa ayırma",
+        "B": "Bütçe harcamalarını velilerden gizleyerek tek taraflı yönetme",
+        "C": "Bireysel ihtiyaçları yok sayan mekanik eşitlikçi dağıtım anlayışı",
+        "D": "Okul içi karar süreçlerinde dış baskılara göre rastgele kaynak aktarma",
+        "E": "Hakkaniyet (ihtiyaç temelli sosyal adalet) ilkesi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "İhtiyacı daha fazla olan ve dezavantaj yaşayan öğrencilerin öğrenme fırsatlarını dengelemek için kaynakların önceliklendirilmesi sosyal adalet liderliğinde 'hakkaniyet (equity)' ilkesidir. En güçlü çeldirici olan mekanik eşitlikçi dağıtım (C) ise başlangıç koşullarındaki eşitsizliği görmezden gelerek herkese aynı miktarı dağıtmayı ifade eder.",
+      "ilgili_kavramlar": [
+        "Hakkaniyet",
+        "Sosyal Adalet Liderliği",
+        "Kaynak Dağıtımı"
+      ]
+    },
+    {
+      "id": "eb-t37-s13",
+      "kazanim": "Kapsayıcı eğitim uygulamalarını okul yönetiminde hayata geçirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise yönetimi, bedensel engeli olan öğrencilerin üst kattaki fen laboratuvarına ulaşamadığını tespit etmiştir. Bunun üzerine rampa ve asansör bakımlarını tamamlamış, laboratuvar masalarından ikisini tekerlekli sandalye yüksekliğine uygun hâle getirmiş ve öğretmenlerle deney materyallerinin erişilebilirliği üzerine kısa bir çalışma toplantısı yapmıştır. Bu okulun sergilediği yaklaşım aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğrenciyi yetersiz olduğu gerekçesiyle açık liseye yönlendirme politikası",
+        "B": "Fiziksel engelleri gerekçe göstererek laboratuvar dersini tümüyle kaldırma",
+        "C": "Erişilebilirlik ve makul düzenlemelere dayalı kapsayıcı eğitim yönetimi",
+        "D": "Engelli öğrenciler için diğerlerinden kopuk ayrı bir bina inşa etme modeli",
+        "E": "Yalnızca yazılı sınav kâğıtlarında şekilsel biçim değişikliği yapma alışkanlığı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Öğrenme ortamındaki fiziksel ve pedagojik engelleri kaldırarak tüm öğrencilerin aynı derse aktif katılımını sağlamak kapsayıcı eğitimde 'makul düzenleme ve erişilebilirlik' sorumluluğudur. En güçlü çeldirici olan D seçeneği ise ayrıştırıcı/tecrit edici bir modeli yansıttığı için kapsayıcılık anlayışına aykırıdır.",
+      "ilgili_kavramlar": [
+        "Kapsayıcı Eğitim",
+        "Erişilebilirlik",
+        "Makul Düzenleme"
+      ]
+    },
+    {
+      "id": "eb-t37-s14",
+      "kazanim": "Mali ve yönetsel hesap verebilirliği okul-aile ilişkilerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda dönem sonunda okul-aile birliği gelir-gider kalemleri, fatura özetleri, yapılan bakım-onarım çalışmaları ve öğrenci akademik gelişim raporları hem okul panolarında hem de resmî internet sitesinde anlaşılır grafiklerle yayımlanmıştır. Ayrıca veli temsilcilerine sorularını yöneltebilecekleri açık bir bilgilendirme oturumu düzenlenmiştir. Okul yönetiminin bu uygulaması aşağıdakilerden hangisine en uygun örnektir?",
+      "siklar": {
+        "A": "Okul kaynaklarını yalnızca üst yönetimin denetimine kapatan gizlilik ilkesi",
+        "B": "Sınav sonuçlarına göre öğrencileri etiketleyerek sınıflandırma yaklaşımı",
+        "C": "Kararları yalnızca müdürün inisiyatifine bırakan otokratik yönetim tarzı",
+        "D": "Şeffaflık ve çok yönlü hesap verebilirlik uygulaması",
+        "E": "Veli beklentilerini bütünüyle görmezden gelen bürokratik mesafe tutumu"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Mali tabloların ve eğitimsel performans sonuçlarının açık, anlaşılır biçimde paylaşılması ve paydaşların soru sorabilmesine olanak tanınması şeffaflık ile hesap verebilirliğin somut uygulamasıdır. En güçlü çeldirici olan A seçeneği ise yalnızca denetim makamlarına sınırlı bilgi vermeyi ima eder; oysa modern hesap verebilirlik tüm paydaşlara açıklığı kapsar.",
+      "ilgili_kavramlar": [
+        "Hesap Verebilirlik",
+        "Şeffaflık",
+        "Okul-Aile Birliği"
+      ]
+    },
+    {
+      "id": "eb-t37-s15",
+      "kazanim": "Çok kültürlü okul ortamında etik ve kapsayıcı çözüm üretme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Farklı ülkelerden göç etmiş öğrencilerin oranının arttığı bir ilkokulda, bazı öğrencilerin dil bariyeri nedeniyle grup çalışmalarında dışlandığı ve velilerin okul toplantılarına katılmaktan çekindiği gözlemlenmiştir. Okul müdürünün çok kültürlü ve sosyal adalet temelli bir lider olarak aşağıdaki adımlardan hangisini öncelikli olarak atması en uygundur?",
+      "siklar": {
+        "A": "Dil destek çalışmaları, çok dilli duyurular ve akran kaynaşma etkinlikleri planlamak",
+        "B": "Göçmen öğrencileri tek bir sınıfta toplayarak diğer şubelerle tüm iletişimlerini kesmek",
+        "C": "Toplantılara katılamayan velilere doğrudan disiplin uyarısı ve yaptırım uygulamak",
+        "D": "Okul içi sosyal etkinlikleri azaltarak kültürel farklılıkların görünmesini önlemek",
+        "E": "Öğrencilerin okulda kendi kültürlerinden hiç söz etmemelerini kural hâline getirmek"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Dil bariyerini azaltmaya dönük destek programları, anlaşılır iletişim materyalleri ve akran kaynaşmasını güçlendiren sosyal etkinlikler çok kültürlü ve kapsayıcı liderliğin en etkili araçlarıdır. En güçlü çeldirici olan B seçeneği ise kısa vadede pratik gibi görünse de öğrencileri ayrıştırarak dışlanmayı ve ön yargıları derinleştirir.",
+      "ilgili_kavramlar": [
+        "Çok Kültürlü Yönetim",
+        "Dil Desteği",
+        "Sosyal Uyum"
+      ]
+    }
+  ]
+}
