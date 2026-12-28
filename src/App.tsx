@@ -12,8 +12,10 @@ import {
   Layers,
   LayoutDashboard,
   Loader2,
+  Network,
   RefreshCw,
   RotateCcw,
+  Timer,
   Upload,
   User,
   X,
@@ -26,10 +28,12 @@ import {
 import { AiAnalyticsView } from './components/AiAnalyticsView';
 import { AdminPanelModal } from './components/AdminPanelModal';
 import { AuthModal } from './components/AuthModal';
+import { ConceptMapsView } from './components/ConceptMapsView';
 import { DashboardView } from './components/DashboardView';
 import { ErrorNotebookView } from './components/ErrorNotebookView';
 import { FlashcardsView } from './components/FlashcardsView';
 import { LessonsView } from './components/LessonsView';
+import { PomodoroModal } from './components/PomodoroModal';
 import {
   type AiFactoryPrefill,
   type EngineSubTab,
@@ -46,12 +50,13 @@ import type {
   SubjectId,
 } from './types';
 
-type TabId = 'dashboard' | 'lessons' | 'tests' | 'errors' | 'flashcards' | 'ai-analysis';
+type TabId = 'dashboard' | 'lessons' | 'tests' | 'maps' | 'errors' | 'flashcards' | 'ai-analysis';
 
 export default function App() {
   const auth = useAuth();
   const [showAuthModal, setShowAuthModal] = useState<boolean>(false);
   const [showAdminModal, setShowAdminModal] = useState<boolean>(false);
+  const [showPomodoro, setShowPomodoro] = useState<boolean>(false);
 
   const {
     state,
@@ -265,6 +270,12 @@ export default function App() {
       icon: <BookOpenCheck className="h-4 w-4" />,
     },
     {
+      id: 'maps',
+      label: 'Haritalar',
+      mobileLabel: 'Harita',
+      icon: <Network className="h-4 w-4" />,
+    },
+    {
       id: 'errors',
       label: 'Hata Defteri',
       mobileLabel: 'Hata',
@@ -341,6 +352,19 @@ export default function App() {
           </nav>
 
           <div className="flex items-center gap-1.5 shrink-0">
+            <button
+              onClick={() => setShowPomodoro((v) => !v)}
+              className={`inline-flex items-center justify-center rounded-lg border p-2 text-xs font-semibold transition cursor-pointer ${
+                showPomodoro
+                  ? 'border-[#C9A227] bg-[#FBF6E6] text-[#7D610C]'
+                  : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50 hover:text-[#1E3A5F]'
+              }`}
+              title="Pomodoro Odak Sayacı (25/5 dk)"
+              aria-label="Pomodoro"
+            >
+              <Timer className="h-3.5 w-3.5" />
+            </button>
+
             {auth.isAdmin && (
               <button
                 onClick={() => setShowAdminModal(true)}
@@ -440,6 +464,8 @@ export default function App() {
           />
         )}
 
+        {activeTab === 'maps' && <ConceptMapsView />}
+
         {activeTab === 'errors' && (
           <ErrorNotebookView
             state={state}
@@ -484,7 +510,7 @@ export default function App() {
         aria-label="Mobil Gezinme"
         className="lg:hidden fixed bottom-0 inset-x-0 z-40 border-t border-slate-200 bg-white/96 backdrop-blur-md pb-safe shadow-[0_-4px_18px_rgba(15,23,42,0.06)]"
       >
-        <div className="grid grid-cols-6 gap-0.5 px-1.5 pt-1.5">
+        <div className="grid grid-cols-7 gap-0.5 px-1 pt-1.5">
           {navItems.map((item) => {
             const isActive = activeTab === item.id;
             return (
@@ -512,6 +538,8 @@ export default function App() {
           })}
         </div>
       </nav>
+
+      <PomodoroModal open={showPomodoro} onClose={() => setShowPomodoro(false)} />
 
       <AdminPanelModal
         open={showAdminModal}

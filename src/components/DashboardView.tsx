@@ -83,6 +83,37 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
   const [showQuickRef, setShowQuickRef] = useState(false);
   const [showConceptMaps, setShowConceptMaps] = useState(false);
   const [showPdfLibrary, setShowPdfLibrary] = useState(false);
+  const [dailyGoal, setDailyGoal] = useState<number>(() => {
+    try {
+      const saved = Number(window.localStorage.getItem('ekys_daily_goal'));
+      return saved >= 10 && saved <= 300 ? saved : 40;
+    } catch {
+      return 40;
+    }
+  });
+
+  // Compute consecutive study streak (days in a row with >= 1 solved question)
+  const streakDays = useMemo(() => {
+    let streak = 0;
+    const now = new Date();
+    for (let i = 0; i < 365; i++) {
+      const d = new Date(now);
+      d.setDate(now.getDate() - i);
+      const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+      if ((state.dailyLog[key]?.solved ?? 0) > 0) streak++;
+      else if (i > 0) break;
+    }
+    return streak;
+  }, [state.dailyLog]);
+
+  // Estimated 2027 MEB-EKYS countdown (March 14, 2027)
+  const daysToExam = useMemo(() => {
+    const target = new Date('2027-03-14T10:00:00+03:00').getTime();
+    const diff = Math.ceil((target - Date.now()) / (1000 * 60 * 60 * 24));
+    return Math.max(0, diff);
+  }, []);
+
+  const lastSession = state.sessions[0] ?? null;
 
   const mockExamHistory = useMemo(
     () =>
@@ -100,6 +131,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
     wrong: 0,
     studySeconds: 0,
   };
+  const dailyPct = Math.min(100, Math.round((todayStats.solved / dailyGoal) * 100));
 
   const overallStats = useMemo(() => {
     let uniqueSolved = 0;
@@ -287,6 +319,92 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               PDF Kütüphanesi (55)
             </button>
           </div>
+        </div>
+      </section>
+
+      {/* Daily Goal • Streak • Exam Countdown • Quick Resume Strip */}
+      <section className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="rounded-xl border border-[#E8D595] bg-[#FBF6E6]/60 p-4 flex flex-col justify-between gap-2.5">
+          <div className="flex items-center justify-between gap-2">
+            <span className="text-[11px] font-bold uppercase tracking-wider text-[#7D610C]">
+              Günlük Hedef &amp; Seri
+            </span>
+            <span className="rounded-full bg-[#1E3A5F] px-2.5 py-0.5 text-[10px] font-bold text-[#F3DE9A]">
+              {streakDays} Gün Seri
+            </span>
+          </div>
+          <div className="flex items-baseline justify-between gap-2">
+            <div className="text-lg font-extrabold text-[#1E3A5F] tabular-nums">
+              {todayStats.solved} / {dailyGoal} <span className="text-xs font-semibold text-slate-500">soru</span>
+            </div>
+            <div className="flex items-center gap-1 text-[10px]">
+              {[20, 40, 60, 80].map((g) => (
+                <button
+                  key={g}
+                  onClick={() => {
+                    setDailyGoal(g);
+                    try {
+                      window.localStorage.setItem('ekys_daily_goal', String(g));
+                    } catch {
+                      // ignore
+                    }
+                  }}
+                  className={`rounded px-1.5 py-0.5 font-bold cursor-pointer ${
+                    dailyGoal === g
+                      ? 'bg-[#1E3A5F] text-white'
+                      : 'bg-white text-slate-600 border border-slate-200 hover:bg-slate-50'
+                  }`}
+                >
+                  {g}
+                </button>
+              ))}
+            </div>
+          </div>
+          <div className="h-2 w-full overflow-hidden rounded-full bg-white/80 border border-[#E8D595]">
+            <div
+              className={`h-full rounded-full transition-all ${
+                dailyPct >= 100 ? 'bg-emerald-600' : 'bg-[#C9A227]'
+              }`}
+              style={{ width: `${dailyPct}%` }}
+            />
+          </div>
+        </div>
+
+        <div className="rounded-xl border border-slate-200 bg-white p-4 flex flex-col justify-between gap-1.5">
+          <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500">
+            2027 MEB-EKYS Geri Sayım
+          </span>
+          <div className="flex items-baseline gap-2">
+            <span className="text-2xl font-black text-[#1E3A5F] tabular-nums">
+              {daysToExam}
+            </span>
+            <span className="text-xs font-bold text-slate-600">gün kaldı</span>
+          </div>
+          <p className="text-[11px] text-slate-400">
+            Tahmini sınav tarihi: Mart 2027 • 80 Soru / 150 dk
+          </p>
+        </div>
+
+        <div className="sm:col-span-2 lg:col-span-1 rounded-xl border border-[#1E3A5F]/20 bg-[#EEF2F7]/50 p-4 flex flex-col justify-between gap-2">
+          <span className="text-[11px] font-bold uppercase tracking-wider text-[#1E3A5F]">
+            Kaldığın Yerden Devam Et
+          </span>
+          <div className="text-xs font-semibold text-slate-700 truncate">
+            {lastSession
+              ? `${lastSession.title} • %${lastSession.accuracy} başarı`
+              : 'Henüz oturum yok — ilk testine hemen başla!'}
+          </div>
+          <button
+            onClick={() =>
+              lastSession && lastSession.dersId !== 'all'
+                ? onStartSubjectTest(lastSession.dersId, lastSession.modulId !== 'all' ? lastSession.modulId : undefined)
+                : onStartSubjectTest('tymm')
+            }
+            className="self-start inline-flex items-center gap-1.5 rounded-lg bg-[#1E3A5F] px-3 py-1.5 text-[11px] font-bold text-white hover:bg-[#162C49] cursor-pointer"
+          >
+            <Play className="h-3 w-3 fill-current" />
+            {lastSession ? 'Tekrar Devam Et' : 'TYMM ile Başla'}
+          </button>
         </div>
       </section>
 
