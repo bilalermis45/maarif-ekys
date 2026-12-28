@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react';
-import { Network, Search, X } from 'lucide-react';
-import { portalData, SUBJECTS } from '../data/dataLoader';
-import { CUSTOM_CONCEPT_MAPS, getConceptMapsForLesson } from '../data/lessonConceptMaps';
+import { ArrowDownAZ, Network, Search, X } from 'lucide-react';
+import { portalData, SUBJECT_MAP, SUBJECTS } from '../data/dataLoader';
+import { CUSTOM_CONCEPT_MAPS, getConceptMapsForLesson, type VisualConceptMap } from '../data/lessonConceptMaps';
 import type { SubjectId } from '../types';
 import { LessonConceptMap } from './LessonConceptMap';
 
@@ -9,6 +9,16 @@ interface ConceptMapsModalProps {
   open: boolean;
   onClose: () => void;
   initialSubject?: SubjectId | 'all';
+}
+
+interface OrderedMapEntry {
+  map: VisualConceptMap;
+  orderNo: number;
+  subjectIndex: number;
+  unitIndex: number;
+  unitTitle: string;
+  lessonTitle: string;
+  isCustom: boolean;
 }
 
 export const ConceptMapsModal: React.FC<ConceptMapsModalProps> = ({
@@ -19,29 +29,96 @@ export const ConceptMapsModal: React.FC<ConceptMapsModalProps> = ({
   const [subjectFilter, setSubjectFilter] = useState<SubjectId | 'all'>(initialSubject);
   const [query, setQuery] = useState('');
 
-  const allMaps = useMemo(() => {
-    const mapList = [...CUSTOM_CONCEPT_MAPS];
+  // Strictly ordered by curriculum: Subject order → Unit/Module/Law order → Lesson order → Main map then sub-maps
+  const orderedMaps = useMemo<OrderedMapEntry[]>(() => {
+    const lessonMeta = new Map<
+      string,
+      { subjectIndex: number; unitIndex: number; lessonIndex: number; unitTitle: string; lessonTitle: string }
+    >();
+
+    portalData.lessons.forEach((lesson, lIdx) => {
+      const sIdx = SUBJECTS.findIndex((s) => s.id === lesson.ders_id);
+      const subj = SUBJECT_MAP[lesson.ders_id];
+      const uIdx = subj ? subj.units.findIndex((u) => u.id === lesson.unit_id) : -1;
+      const uTitle = uIdx >= 0 && subj ? subj.units[uIdx].title : lesson.baslik;
+      lessonMeta.set(lesson.id, {
+        subjectIndex: sIdx >= 0 ? sIdx : 99,
+        unitIndex: uIdx >= 0 ? uIdx : 99,
+        lessonIndex: lIdx,
+        unitTitle: uTitle,
+        lessonTitle: lesson.baslik,
+      });
+    });
+
+    const entries: OrderedMapEntry[] = [];
+    const seenIds = new Set<string>();
+
+    // Collect lesson main maps & custom sub-maps
+    const pushMap = (map: VisualConceptMap, isCustom: boolean) => {
+      if (seenIds.has(map.id)) return;
+      seenIds.add(map.id);
+      const meta = lessonMeta.get(map.lessonId);
+      const fallbackSIdx = SUBJECTS.findIndex((s) => s.id === map.subjectId);
+      entries.push({
+        map,
+        orderNo: 0,
+        subjectIndex: meta?.subjectIndex ?? (fallbackSIdx >= 0 ? fallbackSIdx : 99),
+        unitIndex: meta?.unitIndex ?? 99,
+        unitTitle: meta?.unitTitle ?? (SUBJECT_MAP[map.subjectId]?.name ?? ''),
+        lessonTitle: meta?.lessonTitle ?? map.rootTitle,
+        isCustom,
+      });
+    };
+
     for (const lesson of portalData.lessons) {
       const lessonMaps = getConceptMapsForLesson(lesson);
       const autoMap = lessonMaps.find((m) => m.id.startsWith('auto-'));
-      if (autoMap) mapList.push(autoMap);
+      if (autoMap) pushMap(autoMap, false);
     }
-    return mapList;
+    for (const custom of CUSTOM_CONCEPT_MAPS) {
+      pushMap(custom, true);
+    }
+
+    // Sort in strict topic order (subject → unit → lesson → main map first, then detailed sub-maps)
+    entries.sort((a, b) => {
+      if (a.subjectIndex !== b.subjectIndex) return a.subjectIndex - b.subjectIndex;
+      if (a.unitIndex !== b.unitIndex) return a.unitIndex - b.unitIndex;
+      if (a.lessonTitle !== b.lessonTitle) return a.lessonTitle.localeCompare(b.lessonTitle, 'tr');
+      if (a.isCustom !== b.isCustom) return a.isCustom ? 1 : -1;
+      return 0;
+    });
+
+    return entries.map((e, idx) => ({ ...e, orderNo: idx + 1 }));
   }, []);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLocaleLowerCase('tr-TR');
-    return allMaps.filter((m) => {
+    return orderedMaps.filter((entry) => {
+      const m = entry.map;
       if (subjectFilter !== 'all' && m.subjectId !== subjectFilter) return false;
       if (!q) return true;
       const flat = m.branches
         .map((b) => `${b.title} ${b.leaves.map((l) => `${l.label} ${l.detail || ''}`).join(' ')}`)
         .join(' ');
-      return `${m.rootTitle} ${m.rootSubtitle} ${m.tabLabel} ${m.mnemonic || ''} ${flat}`
+      return `${entry.unitTitle} ${entry.lessonTitle} ${m.rootTitle} ${m.rootSubtitle} ${m.tabLabel} ${m.mnemonic || ''} ${flat}`
         .toLocaleLowerCase('tr-TR')
         .includes(q);
     });
-  }, [allMaps, subjectFilter, query]);
+  }, [orderedMaps, subjectFilter, query]);
+
+  // Group filtered maps by subject while preserving topic order
+  const grouped = useMemo(() => {
+    const map = new Map<SubjectId, OrderedMapEntry[]>();
+    for (const entry of filtered) {
+      const list = map.get(entry.map.subjectId) ?? [];
+      list.push(entry);
+      map.set(entry.map.subjectId, list);
+    }
+    return SUBJECTS.filter((s) => map.has(s.id)).map((s) => ({
+      subject: s,
+      items: map.get(s.id)!,
+    }));
+  }, [filtered]);
 
   if (!open) return null;
 
@@ -56,10 +133,11 @@ export const ConceptMapsModal: React.FC<ConceptMapsModalProps> = ({
             </div>
             <div>
               <h2 className="font-academic text-lg font-bold leading-tight">
-                Görsel Kavram Haritaları Kütüphanesi ({allMaps.length} Harita)
+                Görsel Kavram Haritaları ({orderedMaps.length} Harita)
               </h2>
-              <p className="text-xs text-slate-200">
-                Danıştay, Sayıştay, Yargıtay, AYM, 657, TYMM ve tüm 32 konunun görsel kavram haritası
+              <p className="text-xs text-slate-200 inline-flex items-center gap-1.5">
+                <ArrowDownAZ className="h-3.5 w-3.5 text-[#F3DE9A]" />
+                Konu ve müfredat sırasına göre düzenlenmiş tam arşiv
               </p>
             </div>
           </div>
@@ -93,10 +171,10 @@ export const ConceptMapsModal: React.FC<ConceptMapsModalProps> = ({
                   : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-100'
               }`}
             >
-              Tümü ({allMaps.length})
+              Tümü ({orderedMaps.length})
             </button>
             {SUBJECTS.map((s) => {
-              const cnt = allMaps.filter((m) => m.subjectId === s.id).length;
+              const cnt = orderedMaps.filter((e) => e.map.subjectId === s.id).length;
               return (
                 <button
                   key={s.id}
@@ -114,10 +192,43 @@ export const ConceptMapsModal: React.FC<ConceptMapsModalProps> = ({
           </div>
         </div>
 
-        {/* Visual Maps List */}
-        <div className="flex-1 overflow-y-auto p-4 sm:p-5 space-y-6 bg-slate-50/40">
-          {filtered.map((m) => (
-            <LessonConceptMap key={m.id} maps={[m]} />
+        {/* Ordered & Grouped Visual Maps */}
+        <div className="flex-1 overflow-y-auto p-4 sm:p-5 space-y-8 bg-slate-50/40">
+          {grouped.map(({ subject, items }) => (
+            <section key={subject.id} className="space-y-4">
+              <div className="sticky top-0 z-10 flex items-center justify-between rounded-xl border border-[#1E3A5F]/15 bg-white/95 px-4 py-2.5 shadow-2xs backdrop-blur-xs">
+                <div className="flex items-center gap-2.5">
+                  <span className="rounded-lg bg-[#1E3A5F] px-2 py-0.5 text-[11px] font-extrabold text-[#F3DE9A]">
+                    {subject.code}
+                  </span>
+                  <h3 className="text-sm font-bold text-[#1E3A5F]">{subject.name}</h3>
+                </div>
+                <span className="text-[11px] font-semibold text-slate-500">
+                  {items.length} harita • Konu sırasıyla
+                </span>
+              </div>
+
+              <div className="space-y-5">
+                {items.map((entry, idx) => (
+                  <div key={entry.map.id} className="space-y-1.5">
+                    <div className="flex flex-wrap items-center gap-2 px-1">
+                      <span className="inline-flex h-5 min-w-[24px] items-center justify-center rounded-md bg-[#C9A227] px-1.5 text-[10px] font-extrabold text-slate-950">
+                        {idx + 1}
+                      </span>
+                      <span className="text-xs font-bold text-[#1E3A5F]">
+                        {entry.unitTitle}
+                      </span>
+                      {entry.isCustom && (
+                        <span className="rounded-full border border-[#E8D595] bg-[#FBF6E6] px-2 py-0.5 text-[10px] font-bold text-[#7D610C]">
+                          Detay Harita • {entry.map.tabLabel}
+                        </span>
+                      )}
+                    </div>
+                    <LessonConceptMap maps={[entry.map]} />
+                  </div>
+                ))}
+              </div>
+            </section>
           ))}
 
           {filtered.length === 0 && (
