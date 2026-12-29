@@ -307,50 +307,44 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#F7F8FA] text-slate-900 flex flex-col">
-      <header className="sticky top-0 z-30 border-b border-slate-200/80 bg-white/96 backdrop-blur-xs pt-safe">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 sm:gap-3 px-3 sm:px-6 py-2.5">
+      <header className="sticky top-0 z-30 border-b border-[#E6E2DA] bg-[#F8F7F4]/92 backdrop-blur-md pt-safe">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 sm:gap-3 px-4 sm:px-6 py-2.5">
           <button
             onClick={() => setActiveTab('dashboard')}
-            className="flex items-center gap-2 sm:gap-2.5 text-left min-w-0 cursor-pointer"
+            className="flex items-center gap-2.5 text-left min-w-0 cursor-pointer"
           >
             <img
               src="./ekys-logo.png"
               alt="EKYS"
-              className="h-8 w-8 sm:h-9 sm:w-9 shrink-0 rounded-lg object-cover border border-slate-200"
+              className="h-8 w-8 sm:h-9 sm:w-9 shrink-0 rounded-lg object-cover border border-[#E6E2DA]"
             />
             <div className="min-w-0">
               <div className="font-academic text-sm sm:text-base font-bold leading-tight text-[#1E3A5F] truncate">
                 MEB EKYS
               </div>
-              <div className="hidden sm:block text-[10px] font-medium text-slate-500 whitespace-nowrap">
+              <div className="hidden sm:block text-[11px] font-medium text-[#686C74] whitespace-nowrap">
                 2027 Sınav Hazırlığı
               </div>
             </div>
           </button>
 
-          <nav className="hidden lg:flex items-center gap-1 rounded-xl border border-slate-200 bg-slate-50/80 p-1 shrink-0">
+          <nav className="hidden lg:flex items-center gap-0.5 shrink-0">
             {navItems.map((item) => {
               const isActive = activeTab === item.id;
               return (
                 <button
                   key={item.id}
                   onClick={() => setActiveTab(item.id)}
-                  className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-1.5 text-xs font-semibold transition cursor-pointer ${
+                  className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-1.5 text-xs transition cursor-pointer ${
                     isActive
-                      ? 'bg-[#1E3A5F] text-white shadow-2xs'
-                      : 'text-slate-600 hover:bg-white hover:text-[#1E3A5F]'
+                      ? 'bg-[#EDF1F6] text-[#1E3A5F] font-semibold'
+                      : 'text-[#52555A] font-medium hover:bg-[#F2EFE9] hover:text-[#1A1D21]'
                   }`}
                 >
                   {item.icon}
                   <span>{item.label}</span>
                   {item.badge !== undefined && (
-                    <span
-                      className={`rounded-full px-1.5 py-0.2 text-[10px] font-bold ${
-                        isActive
-                          ? 'bg-[#C9A227] text-slate-950'
-                          : 'bg-amber-100 text-amber-800'
-                      }`}
-                    >
+                    <span className="rounded-full bg-[#F6F1E3] border border-[#E2D5B5] px-1.5 text-[11px] font-semibold text-[#7A5C1B] tabular-nums">
                       {item.badge}
                     </span>
                   )}
@@ -363,10 +357,10 @@ export default function App() {
             <div className="relative lg:hidden">
               <button
                 onClick={() => setShowMoreMenu((v) => !v)}
-                className={`inline-flex items-center justify-center rounded-lg border p-2 text-xs font-semibold transition cursor-pointer ${
+                className={`inline-flex items-center justify-center rounded-lg border p-2 text-xs font-medium transition cursor-pointer ${
                   showMoreMenu || activeTab === 'flashcards' || activeTab === 'ai-analysis'
-                    ? 'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F]'
-                    : 'border-slate-200 bg-white text-slate-600'
+                    ? 'border-[#1E3A5F] bg-[#EDF1F6] text-[#1E3A5F]'
+                    : 'border-[#E6E2DA] bg-white text-[#52555A] hover:border-[#D5CFC4]'
                 }`}
                 title="Diğer Araçlar (Kartlar, AI Analiz)"
                 aria-label="Diğer Araçlar"
@@ -374,7 +368,7 @@ export default function App() {
                 <MoreHorizontal className="h-4 w-4" />
               </button>
               {showMoreMenu && (
-                <div className="absolute left-0 top-11 z-50 w-44 rounded-xl border border-slate-200 bg-white p-1.5 shadow-lg space-y-1">
+                <div className="absolute right-0 top-11 z-50 w-44 rounded-xl border border-[#E6E2DA] bg-white p-1.5 shadow-[0_8px_24px_rgba(24,24,27,0.08)] space-y-1">
                   <button
                     onClick={() => {
                       setActiveTab('flashcards');
@@ -383,8 +377,8 @@ export default function App() {
                     }}
                     className={`flex w-full items-center gap-2 rounded-lg px-3 py-2 text-xs font-semibold cursor-pointer ${
                       activeTab === 'flashcards'
-                        ? 'bg-[#EEF2F7] text-[#1E3A5F]'
-                        : 'text-slate-700 hover:bg-slate-50'
+                        ? 'bg-[#EDF1F6] text-[#1E3A5F]'
+                        : 'text-[#1A1D21] hover:bg-[#F2EFE9]'
                     }`}
                   >
                     <Layers className="h-4 w-4" />
@@ -398,8 +392,8 @@ export default function App() {
                     }}
                     className={`flex w-full items-center gap-2 rounded-lg px-3 py-2 text-xs font-semibold cursor-pointer ${
                       activeTab === 'ai-analysis'
-                        ? 'bg-[#EEF2F7] text-[#1E3A5F]'
-                        : 'text-slate-700 hover:bg-slate-50'
+                        ? 'bg-[#EDF1F6] text-[#1E3A5F]'
+                        : 'text-[#1A1D21] hover:bg-[#F2EFE9]'
                     }`}
                   >
                     <Brain className="h-4 w-4" />
@@ -411,10 +405,10 @@ export default function App() {
 
             <button
               onClick={() => setShowPomodoro((v) => !v)}
-              className={`inline-flex items-center justify-center rounded-lg border p-2 text-xs font-semibold transition cursor-pointer ${
+              className={`inline-flex items-center justify-center rounded-lg border p-2 text-xs font-medium transition cursor-pointer ${
                 showPomodoro
-                  ? 'border-[#C9A227] bg-[#FBF6E6] text-[#7D610C]'
-                  : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50 hover:text-[#1E3A5F]'
+                  ? 'border-[#E2D5B5] bg-[#F6F1E3] text-[#7A5C1B]'
+                  : 'border-[#E6E2DA] bg-white text-[#52555A] hover:border-[#D5CFC4] hover:text-[#1E3A5F]'
               }`}
               title="Pomodoro Odak Sayacı (25/5 dk)"
               aria-label="Pomodoro"
@@ -425,7 +419,7 @@ export default function App() {
             {auth.isAdmin && (
               <button
                 onClick={() => setShowAdminModal(true)}
-                className="inline-flex items-center gap-1 whitespace-nowrap shrink-0 rounded-lg border border-[#C9A227] bg-[#1E3A5F] px-2.5 py-2 text-xs font-bold text-[#F3DE9A] hover:bg-[#162C49] cursor-pointer"
+                className="inline-flex items-center gap-1 whitespace-nowrap shrink-0 rounded-lg border border-[#E2D5B5] bg-[#F6F1E3] px-2.5 py-2 text-xs font-semibold text-[#7A5C1B] hover:border-[#9E7B2F] transition cursor-pointer"
                 title="Yönetici Paneli"
               >
                 <Crown className="h-3.5 w-3.5" />
@@ -437,8 +431,8 @@ export default function App() {
               onClick={() => setShowAuthModal(true)}
               className={`inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 rounded-lg border px-2.5 sm:px-3 py-2 text-xs font-semibold transition cursor-pointer ${
                 auth.user
-                  ? 'border-[#1E3A5F]/25 bg-[#EEF2F7] text-[#1E3A5F]'
-                  : 'border-[#E8D595] bg-[#FBF6E6] text-[#7D610C] hover:bg-[#F3DE9A]/50'
+                  ? 'border-[#E6E2DA] bg-[#EDF1F6] text-[#1E3A5F]'
+                  : 'border-[#E6E2DA] bg-white text-[#1A1D21] hover:border-[#D5CFC4]'
               }`}
               title={auth.user ? `Hesabım: ${auth.displayName}` : 'Giriş Yap / Kayıt Ol'}
             >
@@ -454,14 +448,14 @@ export default function App() {
                 refreshHealth();
                 setShowDataModal(true);
               }}
-              className="inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 rounded-lg border border-slate-200 px-2.5 sm:px-3 py-2 text-xs font-semibold text-slate-700 hover:border-[#1E3A5F]/40 hover:text-[#1E3A5F] cursor-pointer"
+              className="inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 rounded-lg border border-[#E6E2DA] bg-white px-2.5 sm:px-3 py-2 text-xs font-semibold text-[#1A1D21] hover:border-[#D5CFC4] transition cursor-pointer"
             >
               <span
-                className={`h-2 w-2 rounded-full ${
-                  aiHealth?.aiConfigured ? 'bg-emerald-500' : 'bg-amber-500'
+                className={`h-1.5 w-1.5 rounded-full ${
+                  aiHealth?.aiConfigured ? 'bg-[#1E6B45]' : 'bg-[#9E7B2F]'
                 }`}
               />
-              <Database className="h-3.5 w-3.5 text-[#C9A227]" />
+              <Database className="h-3.5 w-3.5 text-[#52555A]" />
               <span className="hidden sm:inline">
                 {aiHealth?.aiConfigured ? 'Sistem' : 'Ayarlar'}
               </span>
@@ -548,16 +542,14 @@ export default function App() {
         )}
       </main>
 
-      <footer className="hidden lg:block border-t border-slate-100 bg-slate-50/40 py-4 text-center text-xs text-slate-500">
-        <div className="mx-auto max-w-7xl px-4 flex flex-col sm:flex-row items-center justify-between gap-2">
-          <span>
-            MEB EKYS Yapay Zekâ Destekli Tam Kapsamlı Hazırlık Platformu (5 Ana Ders)
-          </span>
-          <span>
-            Yüklü: <strong>{allTests.length}</strong> test,{' '}
-            <strong>{allQuestions.length}</strong> soru,{' '}
-            <strong>{portalData.lessons.length}</strong> etkileşimli konu,{' '}
-            <strong>{portalData.flashcards.length}</strong> kavram kartı
+      <footer className="hidden lg:block border-t border-[#E6E2DA] bg-[#F2EFE9]/50 py-4 text-center text-xs text-[#686C74]">
+        <div className="mx-auto max-w-7xl px-6 flex flex-col sm:flex-row items-center justify-between gap-2">
+          <span>2027 MEB-EKYS Hazırlık Portalı • 5 Ana Ders</span>
+          <span className="tabular-nums">
+            <strong className="text-[#1A1D21]">{allTests.length}</strong> test ·{' '}
+            <strong className="text-[#1A1D21]">{allQuestions.length}</strong> soru ·{' '}
+            <strong className="text-[#1A1D21]">{portalData.lessons.length}</strong> konu ·{' '}
+            <strong className="text-[#1A1D21]">{portalData.flashcards.length}</strong> kart
           </span>
         </div>
       </footer>
@@ -565,9 +557,9 @@ export default function App() {
       {/* Native-Style Fixed Bottom Tab Bar for Mobile & Tablet (5 Clean Primary Tabs) */}
       <nav
         aria-label="Mobil Gezinme"
-        className="lg:hidden fixed bottom-0 inset-x-0 z-40 border-t border-slate-200 bg-white/96 backdrop-blur-md pb-safe shadow-[0_-4px_18px_rgba(15,23,42,0.06)]"
+        className="lg:hidden fixed bottom-0 inset-x-0 z-40 border-t border-[#E6E2DA] bg-white/95 backdrop-blur-md pb-safe"
       >
-        <div className="grid grid-cols-5 gap-1 px-1.5 pt-1.5">
+        <div className="grid grid-cols-5 px-1">
           {navItems
             .filter((item) =>
               ['dashboard', 'lessons', 'tests', 'maps', 'errors'].includes(item.id)
@@ -582,16 +574,19 @@ export default function App() {
                     setActiveTab(item.id);
                     window.scrollTo({ top: 0, behavior: 'smooth' });
                   }}
-                  className={`relative flex flex-col items-center justify-center gap-0.5 rounded-xl py-1.5 min-h-[50px] text-[11px] font-semibold transition cursor-pointer ${
+                  className={`relative flex flex-col items-center justify-center gap-0.5 py-2 min-h-[52px] text-[11px] transition cursor-pointer ${
                     isActive
-                      ? 'bg-[#EEF2F7] text-[#1E3A5F] font-bold'
-                      : 'text-slate-500 active:bg-slate-100'
+                      ? 'text-[#1E3A5F] font-semibold'
+                      : 'text-[#686C74] font-medium active:bg-[#F2EFE9]/60'
                   }`}
                 >
+                  {isActive && (
+                    <span className="absolute top-0 inset-x-4 h-[2px] rounded-b-full bg-[#1E3A5F]" />
+                  )}
                   <div className="relative flex items-center justify-center">
                     {item.icon}
                     {item.badge !== undefined && (
-                      <span className="absolute -top-1.5 -right-3 min-w-[16px] rounded-full bg-[#C9A227] px-1 text-center text-[10px] font-bold text-slate-950 leading-4">
+                      <span className="absolute -top-1.5 -right-3 min-w-[16px] rounded-full bg-[#9E2A2B] px-1 text-center text-[11px] font-semibold text-white leading-4 tabular-nums">
                         {item.badge > 99 ? '99+' : item.badge}
                       </span>
                     )}
@@ -623,25 +618,34 @@ export default function App() {
 
       {/* AI Configuration, PDF Knowledge Base & Backup Modal */}
       {showDataModal && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/45 p-4 backdrop-blur-2xs">
-          <div className="w-full max-w-xl max-h-[90vh] overflow-y-auto rounded-2xl border border-slate-200 bg-white p-6 shadow-xl space-y-5">
-            <div className="flex items-center justify-between border-b border-slate-100 pb-3">
+        <div
+          onClick={() => setShowDataModal(false)}
+          className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-950/40 p-0 sm:p-4 backdrop-blur-[2px]"
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="w-full max-w-xl max-h-[88vh] flex flex-col overflow-hidden rounded-t-2xl sm:rounded-2xl border border-[#E6E2DA] bg-white shadow-[0_8px_24px_rgba(24,24,27,0.08)]"
+          >
+            <div className="flex items-center justify-between gap-3 border-b border-[#E6E2DA] bg-white px-5 py-4 shrink-0">
               <div>
-                <h2 className="font-academic text-lg font-bold text-[#1E3A5F]">
-                  Canlı Gemini AI, PDF Hafızası ve Yedekleme
+                <h2 className="font-academic text-base sm:text-lg font-bold text-[#1E3A5F]">
+                  Sistem, Gemini AI ve Yedekleme
                 </h2>
-                <p className="text-xs text-slate-500">
-                  API anahtarınız yalnızca bu bilgisayardaki yerel <code>.env</code>{' '}
+                <p className="text-xs text-[#686C74] mt-0.5">
+                  API anahtarı tarayıcıda veya yerel{' '}
+                  <code className="rounded bg-[#F2EFE9] px-1 py-0.5 text-[11px] text-[#1A1D21]">.env</code>{' '}
                   dosyasında saklanır.
                 </p>
               </div>
               <button
                 onClick={() => setShowDataModal(false)}
-                className="rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 hover:text-slate-700 cursor-pointer"
+                aria-label="Kapat"
+                className="inline-flex h-8 w-8 items-center justify-center rounded-lg text-[#686C74] hover:bg-[#F2EFE9] hover:text-[#1A1D21] cursor-pointer"
               >
                 <X className="h-4 w-4" />
               </button>
             </div>
+            <div className="flex-1 overflow-y-auto p-5 space-y-5">
 
             {modalFeedback && (
               <div
@@ -807,6 +811,7 @@ export default function App() {
                 <RotateCcw className="h-3.5 w-3.5" />
                 Sıfırla
               </button>
+            </div>
             </div>
           </div>
         </div>

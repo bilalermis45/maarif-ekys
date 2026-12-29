@@ -14,6 +14,7 @@ import {
   Loader2,
   Maximize2,
   Minimize2,
+  PenTool,
   Play,
   RotateCcw,
   Sparkles,
@@ -90,7 +91,7 @@ const OPTION_KEYS: OptionKey[] = ['A', 'B', 'C', 'D', 'E'];
 const DIFFICULTY_META: Record<number, { label: string; badge: string }> = {
   1: { label: 'Seviye 1 • Kavrama', badge: 'bg-sky-50 text-sky-800 border-sky-200' },
   2: { label: 'Seviye 2 • Analiz', badge: 'bg-[#EEF2F7] text-[#1E3A5F] border-[#1E3A5F]/20' },
-  3: { label: 'Seviye 3 • Senaryo', badge: 'bg-[#FBF6E6] text-[#8E6F10] border-[#E8D595]' },
+  3: { label: 'Seviye 3 • Senaryo', badge: 'bg-[#F6F1E3] text-[#7A5C1B] border-[#E2D5B5]' },
   4: { label: 'Seviye 4 • Sentez', badge: 'bg-purple-50 text-purple-800 border-purple-200' },
 };
 
@@ -168,9 +169,11 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
 
   // Per-question drawing pen + Fullscreen Landscape mode
   const [drawTool, setDrawTool] = useState<DrawTool>('off');
+  const [showDrawToolbar, setShowDrawToolbar] = useState<boolean>(false);
   const [drawColor, setDrawColor] = useState<string>('#1E3A5F');
   const [drawingsByQ, setDrawingsByQ] = useState<Record<string, DrawStroke[]>>({});
   const [showPalette, setShowPalette] = useState<boolean>(false);
+  const [reviewFilter, setReviewFilter] = useState<'wrong' | 'blank' | 'all'>('all');
   const [isFullscreenQuiz, setIsFullscreenQuiz] = useState<boolean>(false);
   const quizContainerRef = useRef<HTMLDivElement>(null);
 
@@ -383,8 +386,11 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
     setAnswers({});
     setOutcomes({});
     setShowPalette(false);
+    setShowDrawToolbar(false);
+    setDrawTool('off');
     setElapsedSeconds(0);
     setIsFinished(false);
+    setReviewFilter('all');
     recordedExamRef.current = false;
   }
 
@@ -557,6 +563,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
     } catch {
       // ignore
     }
+    setReviewFilter(wrong > 0 ? 'wrong' : 'all');
     setIsFinished(true);
   };
 
@@ -596,14 +603,14 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
     return (
       <div className="space-y-6">
         {/* Sub-tab Switcher */}
-        <div className="flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between rounded-xl border border-slate-200 bg-white p-3.5 sm:p-4">
-          <div className="flex flex-nowrap overflow-x-auto no-scrollbar gap-1.5 pb-0.5 sm:flex-wrap sm:pb-0">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between rounded-2xl border border-[#E6E2DA] bg-white p-3.5 sm:p-4">
+          <div className="inline-flex flex-nowrap overflow-x-auto no-scrollbar rounded-xl bg-[#F2EFE9] p-1 gap-1">
             <button
               onClick={() => setSubTab('bank')}
-              className={`shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-bold transition cursor-pointer ${
+              className={`shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-semibold transition cursor-pointer tabular-nums ${
                 subTab === 'bank'
-                  ? 'bg-[#1E3A5F] text-white'
-                  : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+                  ? 'bg-white text-[#1E3A5F]'
+                  : 'text-[#525866] hover:text-[#1E2430]'
               }`}
             >
               <FileText className="h-4 w-4" />
@@ -611,40 +618,40 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
             </button>
             <button
               onClick={() => setSubTab('ai-factory')}
-              className={`shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-bold transition cursor-pointer ${
+              className={`shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-semibold transition cursor-pointer ${
                 subTab === 'ai-factory'
-                  ? 'bg-[#C9A227] text-slate-950'
-                  : 'bg-[#FBF6E6] text-[#8E6F10] border border-[#E8D595] hover:bg-[#F3DE9A]/50'
+                  ? 'bg-white text-[#1E3A5F]'
+                  : 'text-[#525866] hover:text-[#1E2430]'
               }`}
             >
-              <Sparkles className="h-4 w-4" />
+              <Sparkles className="h-4 w-4 text-[#9E7B2F]" />
               AI Soru Fabrikası
             </button>
             <button
               onClick={() => setSubTab('mock-exam')}
-              className={`shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-bold transition cursor-pointer ${
+              className={`shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-semibold transition cursor-pointer ${
                 subTab === 'mock-exam'
-                  ? 'bg-[#1E3A5F] text-white'
-                  : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+                  ? 'bg-white text-[#1E3A5F]'
+                  : 'text-[#525866] hover:text-[#1E2430]'
               }`}
             >
               <Award className="h-4 w-4" />
               EKYS Deneme
             </button>
           </div>
-          <span className="text-xs font-semibold text-slate-500">
+          <span className="text-xs font-medium text-[#686C74] tabular-nums">
             Banka: <strong className="text-[#1E3A5F]">{allQuestions.length}</strong>{' '}
             özgün ÖSYM sorusu
           </span>
         </div>
 
         {savedSnapshot && (
-          <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#1E3A5F]/20 bg-[#EEF2F7]/65 px-4 py-3">
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#E6E2DA] border-l-4 border-l-[#1E3A5F] bg-[#FCFBF8] px-4 py-3">
             <div className="min-w-0">
               <div className="text-xs font-bold text-[#1E3A5F]">
                 Yarım Kalan Testin Var: {savedSnapshot.quiz.title}
               </div>
-              <div className="text-[11px] text-slate-600">
+              <div className="text-[11px] text-[#525866] tabular-nums">
                 Soru {savedSnapshot.currentIndex + 1}/{savedSnapshot.quiz.questions.length} •{' '}
                 {Object.keys(savedSnapshot.answers).length} yanıtlandı
               </div>
@@ -660,7 +667,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                   }
                   setSavedSnapshot(null);
                 }}
-                className="rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-[11px] font-semibold text-slate-600 hover:bg-slate-50 cursor-pointer"
+                className="rounded-lg border border-[#E6E2DA] bg-white px-2.5 py-1.5 text-[11px] font-semibold text-[#525866] hover:bg-[#F8F7F4] cursor-pointer"
               >
                 Sil
               </button>
@@ -674,10 +681,12 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                   setAnswers(savedSnapshot.answers);
                   setElapsedSeconds(savedSnapshot.elapsedSeconds);
                   setIsFinished(false);
+                  setShowDrawToolbar(false);
+                  setDrawTool('off');
                   setOutcomes({});
                   recordedExamRef.current = false;
                 }}
-                className="inline-flex items-center gap-1 rounded-lg bg-[#1E3A5F] px-3 py-1.5 text-[11px] font-bold text-white hover:bg-[#162C49] cursor-pointer"
+                className="inline-flex items-center gap-1 rounded-lg bg-[#1E3A5F] px-3 py-1.5 text-[11px] font-semibold text-white hover:bg-[#162C49] cursor-pointer"
               >
                 <Play className="h-3 w-3" />
                 Devam Et
@@ -720,12 +729,12 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
           return (
             <div className="space-y-5">
               {/* STEP 1: 5 VISUAL SUBJECT CARDS */}
-              <div className="rounded-2xl border border-slate-200 bg-white p-4 sm:p-5">
+              <div className="rounded-2xl border border-[#E6E2DA] bg-white p-4 sm:p-5">
                 <div className="flex items-center justify-between mb-3">
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500">
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-[#686C74]">
                     1. Ders Alanı Seçimi
                   </span>
-                  <span className="text-[11px] font-semibold text-slate-400">
+                  <span className="text-[11px] font-medium text-[#686C74] tabular-nums">
                     5 Ders • {allTests.length} Test • {allQuestions.length} Soru
                   </span>
                 </div>
@@ -746,23 +755,23 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                         }}
                         className={`group flex flex-col justify-between rounded-xl border p-3 text-left transition cursor-pointer ${
                           active
-                            ? 'border-[#1E3A5F] bg-[#1E3A5F] text-white shadow-sm'
-                            : 'border-slate-200 bg-slate-50/60 text-slate-800 hover:border-[#1E3A5F]/40 hover:bg-white'
+                            ? 'border-[#1E3A5F] bg-[#1E3A5F] text-white'
+                            : 'border-[#E6E2DA] bg-[#FCFBF8] text-[#1E2430] hover:border-[#1E3A5F]/40 hover:bg-white'
                         }`}
                       >
                         <div className="flex items-center justify-between gap-1.5">
                           <span
-                            className={`rounded-md px-1.5 py-0.5 text-[10px] font-extrabold tracking-wide ${
+                            className={`rounded-md px-1.5 py-0.5 text-[11px] font-bold tracking-wide ${
                               active
-                                ? 'bg-[#C9A227] text-slate-950'
+                                ? 'bg-[#9E7B2F] text-white'
                                 : 'bg-[#EEF2F7] text-[#1E3A5F]'
                             }`}
                           >
                             {s.code}
                           </span>
                           <span
-                            className={`text-[10px] font-bold tabular-nums ${
-                              active ? 'text-[#F3DE9A]' : 'text-slate-400'
+                            className={`text-[11px] font-semibold tabular-nums ${
+                              active ? 'text-[#F6F1E3]' : 'text-[#686C74]'
                             }`}
                           >
                             %{s.examWeightPercent}
@@ -774,7 +783,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                           </div>
                           <div
                             className={`mt-0.5 text-[11px] tabular-nums ${
-                              active ? 'text-slate-200' : 'text-slate-500'
+                              active ? 'text-slate-200' : 'text-[#686C74]'
                             }`}
                           >
                             {sTests.length} test • {sQs.length} soru
@@ -783,7 +792,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                         <div className="mt-2.5 h-1.5 w-full overflow-hidden rounded-full bg-black/10">
                           <div
                             className={`h-full rounded-full transition-all ${
-                              active ? 'bg-[#C9A227]' : 'bg-[#1E3A5F]'
+                              active ? 'bg-[#E2D5B5]' : 'bg-[#1E3A5F]'
                             }`}
                             style={{ width: `${sPct}%` }}
                           />
@@ -842,27 +851,27 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                       { id: 'weak', title: 'Eksiklerim Paketi', desc: 'Çözülmemiş + yanlış yaptıklarım', mods: null, n: 20, min: 25, tone: 'rose', weak: true },
                     ];
                     return (
-                      <div className="rounded-xl border border-slate-200/90 border-t-2 border-t-[#1E3A5F] bg-white p-4 sm:p-5 space-y-3">
+                      <div className="rounded-2xl border border-[#E6E2DA] border-t-2 border-t-[#1E3A5F] bg-white p-4 sm:p-5 space-y-3">
                         <div className="flex items-center justify-between gap-2">
-                          <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-500">
+                          <span className="text-[11px] font-semibold uppercase tracking-wider text-[#686C74]">
                             Karışık Mevzuat Paketleri
                           </span>
-                          <span className="text-[10px] font-medium text-slate-400">Her açılışta yeni karışım</span>
+                          <span className="text-[11px] font-medium text-[#686C74]">Her açılışta yeni karışım</span>
                         </div>
                         <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
                           {packs.map((p) => {
                             const toneCls =
                               p.tone === 'navy'
-                                ? 'border-[#1E3A5F]/25 hover:border-[#1E3A5F]'
+                                ? 'border-[#E6E2DA] hover:border-[#1E3A5F]'
                                 : p.tone === 'rose'
                                 ? 'border-rose-200 hover:border-rose-500'
-                                : 'border-[#E8D595] hover:border-[#C9A227]';
+                                : 'border-[#E2D5B5] hover:border-[#9E7B2F]';
                             const badgeCls =
                               p.tone === 'navy'
                                 ? 'bg-[#1E3A5F] text-white'
                                 : p.tone === 'rose'
                                 ? 'bg-rose-600 text-white'
-                                : 'bg-[#C9A227] text-slate-950';
+                                : 'bg-[#F6F1E3] text-[#7A5C1B] border border-[#E2D5B5]';
                             return (
                               <button
                                 key={p.id}
@@ -881,15 +890,15 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                                     questions: qs,
                                   });
                                 }}
-                                className={`flex flex-col gap-1 rounded-xl border bg-white px-3.5 py-2.5 text-left transition cursor-pointer ${toneCls}`}
+                                className={`flex flex-col gap-1 rounded-xl border bg-[#FCFBF8] px-3.5 py-2.5 text-left transition cursor-pointer ${toneCls}`}
                               >
                                 <div className="flex items-center justify-between gap-2">
-                                  <span className="text-xs font-extrabold text-[#1E3A5F]">{p.title}</span>
-                                  <span className={`shrink-0 rounded-md px-1.5 py-0.5 text-[10px] font-bold ${badgeCls}`}>
+                                  <span className="text-xs font-bold text-[#1E3A5F]">{p.title}</span>
+                                  <span className={`shrink-0 rounded-md px-1.5 py-0.5 text-[11px] font-semibold tabular-nums ${badgeCls}`}>
                                     {p.n} soru
                                   </span>
                                 </div>
-                                <span className="text-[11px] text-slate-500">{p.desc}</span>
+                                <span className="text-[11px] text-[#686C74]">{p.desc}</span>
                               </button>
                             );
                           })}
@@ -900,9 +909,9 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
 
                   {/* STEP 2: VISUAL UNIT / LAW CARDS */}
                   {unitsWithStats.length > 0 && (
-                    <div className="rounded-2xl border border-slate-200 bg-white p-4 sm:p-5 space-y-3">
+                    <div className="rounded-2xl border border-[#E6E2DA] bg-white p-4 sm:p-5 space-y-3">
                       <div className="flex items-center justify-between gap-2">
-                        <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500">
+                        <span className="text-[11px] font-bold uppercase tracking-wider text-[#686C74] tabular-nums">
                           2. {selectedSubject === 'mevzuat' ? 'Kanun / Mevzuat Seçimi' : 'Konu / Modül Seçimi'} ({unitsWithStats.length})
                         </span>
                         {selectedUnit !== 'all' && (
@@ -932,7 +941,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                               className={`flex flex-col justify-between rounded-xl border px-3.5 py-2.5 text-left transition cursor-pointer ${
                                 active
                                   ? 'border-[#1E3A5F] bg-[#EEF2F7] ring-1 ring-[#1E3A5F]'
-                                  : 'border-slate-200 bg-slate-50/40 hover:border-[#1E3A5F]/40 hover:bg-white'
+                                  : 'border-[#E6E2DA] bg-[#FCFBF8] hover:border-[#1E3A5F]/40 hover:bg-white'
                               }`}
                             >
                               <div className="flex items-start justify-between gap-2">
@@ -940,23 +949,23 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                                   {unit.title}
                                 </span>
                                 <span
-                                  className={`shrink-0 rounded-md px-1.5 py-0.5 text-[10px] font-bold tabular-nums ${
+                                  className={`shrink-0 rounded-md px-1.5 py-0.5 text-[11px] font-semibold tabular-nums ${
                                     active
                                       ? 'bg-[#1E3A5F] text-white'
-                                      : 'bg-white text-slate-600 border border-slate-200'
+                                      : 'bg-white text-[#525866] border border-[#E6E2DA]'
                                   }`}
                                 >
                                   {tests} test
                                 </span>
                               </div>
                               <div className="mt-2 flex items-center justify-between gap-2">
-                                <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-slate-200/80">
+                                <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-[#E6E2DA]/70">
                                   <div
-                                    className="h-full rounded-full bg-[#C9A227] transition-all"
+                                    className="h-full rounded-full bg-[#9E7B2F] transition-all"
                                     style={{ width: `${pct}%` }}
                                   />
                                 </div>
-                                <span className="text-[10px] font-semibold text-slate-500 tabular-nums shrink-0">
+                                <span className="text-[11px] font-medium text-[#686C74] tabular-nums shrink-0">
                                   {questions} soru {solved > 0 ? `• %${pct}` : ''}
                                 </span>
                               </div>
@@ -968,10 +977,10 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                   )}
 
                   {/* STEP 3: CLEAN NUMBERED TEST GRID */}
-                  <div className="rounded-2xl border border-slate-200 bg-white p-4 sm:p-5 space-y-3">
+                  <div className="rounded-2xl border border-[#E6E2DA] bg-white p-4 sm:p-5 space-y-3">
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <div>
-                        <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500">
+                        <span className="text-[11px] font-bold uppercase tracking-wider text-[#686C74]">
                           3. Test Seçimi
                         </span>
                         <p className="text-xs font-bold text-[#1E3A5F] mt-0.5">
@@ -980,10 +989,10 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                       </div>
                       <button
                         onClick={() => setSelectedTestKey('all')}
-                        className={`rounded-lg px-3 py-1.5 text-[11px] font-bold transition cursor-pointer ${
+                        className={`rounded-lg px-3 py-1.5 text-[11px] font-semibold transition cursor-pointer tabular-nums ${
                           selectedTestKey === 'all'
                             ? 'bg-[#1E3A5F] text-white'
-                            : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+                            : 'bg-[#F2EFE9] text-[#525866] hover:bg-[#E6E2DA]'
                         }`}
                       >
                         Tümünü Karma Çöz ({availableTests.reduce((a, t) => a + t.sorular.length, 0)} soru)
@@ -992,13 +1001,13 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
 
                     {selectedUnit === 'all' && unitsWithStats.length > 1 ? (
                       /* Grouped cleanly by unit when "All" is shown */
-                      <div className="space-y-4 max-h-[420px] overflow-y-auto pr-1">
+                      <div className="space-y-4">
                         {unitsWithStats.map(({ unit }) => {
                           const groupTests = standardTests.filter((t) => t.modul_id === unit.id);
                           if (groupTests.length === 0) return null;
                           return (
                             <div key={unit.id} className="space-y-2">
-                              <div className="flex items-center justify-between border-b border-slate-100 pb-1">
+                              <div className="flex items-center justify-between border-b border-[#E6E2DA] pb-1">
                                 <button
                                   onClick={() => {
                                     setSelectedUnit(unit.id);
@@ -1008,7 +1017,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                                 >
                                   {unit.title}
                                 </button>
-                                <span className="text-[10px] font-semibold text-slate-400">
+                                <span className="text-[11px] font-medium text-[#686C74] tabular-nums">
                                   {groupTests.length} test
                                 </span>
                               </div>
@@ -1023,18 +1032,18 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                                       className={`flex flex-col gap-1 rounded-xl border px-3 py-2 text-left transition cursor-pointer ${
                                         active
                                           ? 'border-[#1E3A5F] bg-[#EEF2F7] ring-1 ring-[#1E3A5F]'
-                                          : 'border-slate-200 bg-white hover:border-[#1E3A5F]/40 hover:bg-slate-50/70'
+                                          : 'border-[#E6E2DA] bg-white hover:border-[#1E3A5F]/40 hover:bg-[#FCFBF8]'
                                       }`}
                                     >
                                       <div className="flex items-center justify-between gap-1">
-                                        <span className="text-xs font-extrabold text-[#1E3A5F]">
+                                        <span className="text-xs font-bold text-[#1E3A5F] tabular-nums">
                                           Test {idx + 1}
                                         </span>
-                                        <span className="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-bold text-slate-600 tabular-nums">
+                                        <span className="rounded bg-[#F2EFE9] px-1.5 py-0.5 text-[11px] font-semibold text-[#525866] tabular-nums">
                                           {t.sorular.length}s
                                         </span>
                                       </div>
-                                      <div className="flex items-center justify-between text-[10px] text-slate-400">
+                                      <div className="flex items-center justify-between text-[11px] text-[#686C74] tabular-nums">
                                         <span className="truncate">{prog.solved > 0 ? `${prog.correct}/${prog.total} doğru` : 'Çözülmedi'}</span>
                                         {prog.solved === prog.total && prog.total > 0 && (
                                           <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600 shrink-0" />
@@ -1050,7 +1059,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                       </div>
                     ) : (
                       /* Single selected unit: ultra-clean numbered test tiles */
-                      <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 md:grid-cols-4 max-h-[420px] overflow-y-auto pr-1">
+                      <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 md:grid-cols-4">
                         {standardTests.map((t, idx) => {
                           const active = selectedTestKey === t.fileKey;
                           const prog = getTestProgress(t);
@@ -1061,24 +1070,24 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                               className={`flex flex-col gap-1 rounded-xl border px-3 py-2.5 text-left transition cursor-pointer ${
                                 active
                                   ? 'border-[#1E3A5F] bg-[#EEF2F7] ring-1 ring-[#1E3A5F]'
-                                  : 'border-slate-200 bg-white hover:border-[#1E3A5F]/40 hover:bg-slate-50/70'
+                                  : 'border-[#E6E2DA] bg-white hover:border-[#1E3A5F]/40 hover:bg-[#FCFBF8]'
                               }`}
                             >
                               <div className="flex items-center justify-between gap-1">
-                                <span className="text-xs font-extrabold text-[#1E3A5F]">
+                                <span className="text-xs font-bold text-[#1E3A5F] tabular-nums">
                                   Test {idx + 1}
                                 </span>
-                                <span className="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-bold text-slate-600 tabular-nums">
+                                <span className="rounded bg-[#F2EFE9] px-1.5 py-0.5 text-[11px] font-semibold text-[#525866] tabular-nums">
                                   {t.sorular.length} soru
                                 </span>
                               </div>
-                              <div className="h-1 w-full overflow-hidden rounded-full bg-slate-100">
+                              <div className="h-1 w-full overflow-hidden rounded-full bg-[#F2EFE9]">
                                 <div
                                   className="h-full rounded-full bg-emerald-500"
                                   style={{ width: `${prog.pct}%` }}
                                 />
                               </div>
-                              <div className="flex items-center justify-between text-[10px] text-slate-500">
+                              <div className="flex items-center justify-between text-[11px] text-[#686C74] tabular-nums">
                                 <span>{prog.solved > 0 ? `${prog.correct}/${prog.total} doğru` : 'Hazır'}</span>
                                 {prog.solved === prog.total && prog.total > 0 && (
                                   <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600 shrink-0" />
@@ -1091,8 +1100,8 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                     )}
 
                     {aiTests.length > 0 && (
-                      <div className="space-y-2 pt-3 border-t border-slate-100">
-                        <div className="text-[10px] font-bold uppercase tracking-wider text-[#8E6F10]">
+                      <div className="space-y-2 pt-3 border-t border-[#E6E2DA]">
+                        <div className="text-[11px] font-bold uppercase tracking-wider text-[#7A5C1B] tabular-nums">
                           Yapay Zekâ ile Üretilen Testler ({aiTests.length})
                         </div>
                         <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
@@ -1104,19 +1113,19 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                                 onClick={() => setSelectedTestKey(t.fileKey)}
                                 className={`flex flex-col gap-0.5 rounded-xl border px-3.5 py-2.5 text-left transition cursor-pointer ${
                                   active
-                                    ? 'border-[#C9A227] bg-[#FBF6E6] ring-1 ring-[#C9A227]'
-                                    : 'border-[#E8D595] bg-[#FBF6E6]/35 hover:bg-[#FBF6E6]/70'
+                                    ? 'border-[#9E7B2F] bg-[#F6F1E3] ring-1 ring-[#9E7B2F]'
+                                    : 'border-[#E2D5B5] bg-[#F6F1E3]/40 hover:bg-[#F6F1E3]/80'
                                 }`}
                               >
                                 <div className="flex items-center justify-between gap-2">
-                                  <span className="text-xs font-bold text-[#7D610C] truncate">
+                                  <span className="text-xs font-bold text-[#7A5C1B] truncate">
                                     {t.test_adi || t.modul_adi}
                                   </span>
-                                  <span className="shrink-0 rounded-md bg-[#C9A227]/20 px-1.5 py-0.5 text-[10px] font-bold text-[#7D610C]">
+                                  <span className="shrink-0 rounded-md bg-[#E2D5B5]/60 px-1.5 py-0.5 text-[11px] font-semibold text-[#7A5C1B] tabular-nums">
                                     AI • {t.sorular.length}
                                   </span>
                                 </div>
-                                <span className="text-[11px] text-slate-500 truncate">
+                                <span className="text-[11px] text-[#686C74] truncate">
                                   {t.modul_adi}
                                 </span>
                               </button>
@@ -1129,35 +1138,35 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                 </div>
 
                 {/* RIGHT COLUMN: Compact Sticky Launch Card (Zero Empty Gap) */}
-                <div className="lg:col-span-4 lg:sticky lg:top-20 rounded-2xl border border-slate-200 bg-white p-4 sm:p-5 space-y-4 shadow-xs">
+                <div className="lg:col-span-4 lg:sticky lg:top-20 rounded-2xl border border-[#E6E2DA] bg-white p-4 sm:p-5 space-y-4">
                   {/* Compact Mode Segmented Control */}
                   <div className="space-y-1.5">
-                    <div className="text-[11px] font-bold uppercase tracking-wider text-slate-500">
+                    <div className="text-[11px] font-bold uppercase tracking-wider text-[#686C74]">
                       Uygulama Modu
                     </div>
-                    <div className="grid grid-cols-2 gap-1.5 rounded-xl bg-slate-200/70 p-1">
+                    <div className="grid grid-cols-2 gap-1 rounded-xl bg-[#F2EFE9] p-1">
                       <button
                         onClick={() => setMode('study')}
-                        className={`rounded-lg py-2 text-xs font-bold transition cursor-pointer ${
+                        className={`rounded-lg py-2 text-xs font-semibold transition cursor-pointer ${
                           mode === 'study'
-                            ? 'bg-white text-[#1E3A5F] shadow-xs'
-                            : 'text-slate-600 hover:text-slate-900'
+                            ? 'bg-white text-[#1E3A5F]'
+                            : 'text-[#525866] hover:text-[#1E2430]'
                         }`}
                       >
                         Çalışma Modu
                       </button>
                       <button
                         onClick={() => setMode('exam')}
-                        className={`rounded-lg py-2 text-xs font-bold transition cursor-pointer ${
+                        className={`rounded-lg py-2 text-xs font-semibold transition cursor-pointer ${
                           mode === 'exam'
-                            ? 'bg-white text-[#1E3A5F] shadow-xs'
-                            : 'text-slate-600 hover:text-slate-900'
+                            ? 'bg-white text-[#1E3A5F]'
+                            : 'text-[#525866] hover:text-[#1E2430]'
                         }`}
                       >
                         Sınav Modu
                       </button>
                     </div>
-                    <p className="text-[11px] text-slate-500 leading-relaxed">
+                    <p className="text-[11px] text-[#686C74] leading-relaxed">
                       {mode === 'study'
                         ? 'Her soruda anında doğru/yanlış ve kaynak gerekçeli açıklama açılır.'
                         : 'Süre tutulur; tüm çözümler sınav bitiminde topluca gösterilir.'}
@@ -1166,7 +1175,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
 
                   {/* Compact Difficulty Dropdown */}
                   <div className="space-y-1.5">
-                    <label className="flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider text-slate-500">
+                    <label className="flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider text-[#686C74]">
                       <Filter className="h-3 w-3" /> Zorluk Seviyesi
                     </label>
                     <select
@@ -1175,7 +1184,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                         const v = e.target.value;
                         setDifficulty(v === 'mixed' ? 'mixed' : (Number(v) as DifficultyFilter));
                       }}
-                      className="w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-800 focus:border-[#1E3A5F] focus:outline-none cursor-pointer"
+                      className="w-full rounded-xl border border-[#E6E2DA] bg-white px-3 py-2 text-xs font-semibold text-[#1E2430] focus:border-[#1E3A5F] focus:outline-none cursor-pointer"
                     >
                       <option value="mixed">Karışık (ÖSYM %30 / %40 / %30)</option>
                       <option value="1">Seviye 1 — Kavrama</option>
@@ -1185,8 +1194,8 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                   </div>
 
                   {/* Selection Summary */}
-                  <div className="rounded-xl border border-slate-200 bg-white p-3.5 space-y-1.5 text-xs">
-                    <div className="flex items-center justify-between text-slate-500">
+                  <div className="rounded-xl border border-[#E6E2DA] bg-[#FCFBF8] p-3.5 space-y-1.5 text-xs">
+                    <div className="flex items-center justify-between text-[#686C74]">
                       <span>Seçili Kapsam</span>
                       <span className="font-bold text-[#1E3A5F] truncate max-w-[170px]">
                         {selectedTestObj
@@ -1198,8 +1207,8 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                               : 'Tüm Dersler'}
                       </span>
                     </div>
-                    <div className="flex items-center justify-between border-t border-slate-100 pt-1.5">
-                      <span className="text-slate-500">Hazırlanan Soru</span>
+                    <div className="flex items-center justify-between border-t border-[#E6E2DA] pt-1.5">
+                      <span className="text-[#686C74]">Hazırlanan Soru</span>
                       <span className="rounded-md bg-[#EEF2F7] px-2 py-0.5 font-bold text-[#1E3A5F] tabular-nums">
                         {previewQuestions.length} soru
                       </span>
@@ -1209,7 +1218,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                   <button
                     onClick={handleStartSelectedTest}
                     disabled={previewQuestions.length === 0}
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#1E3A5F] px-5 py-3 text-sm font-bold text-white shadow-xs transition hover:bg-[#162C49] disabled:opacity-45 cursor-pointer"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#1E3A5F] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#162C49] disabled:opacity-45 cursor-pointer"
                   >
                     <Play className="h-4 w-4 fill-current" />
                     {mode === 'exam' ? 'Sınavı Başlat' : 'Çalışmaya Başla'}
@@ -1222,17 +1231,17 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
 
         {/* SUB-TAB B: UNLIMITED AI ÖSYM QUESTION FACTORY */}
         {subTab === 'ai-factory' && (
-          <div className="rounded-xl border border-[#E8D595] bg-white p-6 space-y-6">
-            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between border-b border-slate-100 pb-4">
+          <div className="rounded-2xl border border-[#E6E2DA] bg-white p-6 space-y-6">
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between border-b border-[#E6E2DA] pb-4">
               <div>
-                <div className="inline-flex items-center gap-1.5 rounded-full bg-[#FBF6E6] border border-[#E8D595] px-3 py-0.5 text-[11px] font-bold text-[#8E6F10]">
+                <div className="inline-flex items-center gap-1.5 rounded-full bg-[#F6F1E3] border border-[#E2D5B5] px-3 py-0.5 text-[11px] font-semibold text-[#7A5C1B]">
                   <Sparkles className="h-3.5 w-3.5" />
                   PDF HAFIZASINDAN CANLI ÖSYM SORU ÜRETİCİ
                 </div>
                 <h2 className="mt-1.5 font-academic text-2xl font-bold text-[#1E3A5F]">
                   Yapay Zekâ Test Fabrikası
                 </h2>
-                <p className="text-sm text-slate-600">
+                <p className="text-sm text-[#525866]">
                   İstediğin ders, ünite, kanun veya özel kazanımdan resmî PDF hafızasına
                   %100 sadık, 5 şıklı özgün ÖSYM testini saniyeler içinde üret.
                 </p>
@@ -1240,23 +1249,23 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
               {!aiHealth?.aiConfigured && (
                 <button
                   onClick={onOpenAiConfig}
-                  className="shrink-0 inline-flex items-center gap-1.5 rounded-lg bg-[#1E3A5F] px-4 py-2 text-xs font-bold text-white hover:bg-[#162C49] cursor-pointer"
+                  className="shrink-0 inline-flex items-center gap-1.5 rounded-xl bg-[#1E3A5F] px-4 py-2 text-xs font-semibold text-white hover:bg-[#162C49] cursor-pointer"
                 >
-                  <KeyRound className="h-4 w-4 text-[#F3DE9A]" />
+                  <KeyRound className="h-4 w-4 text-[#E2D5B5]" />
                   Gemini API Anahtarı Gir
                 </button>
               )}
             </div>
 
             {aiError && (
-              <div className="rounded-lg border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-semibold text-rose-800">
+              <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-semibold text-rose-800">
                 {aiError}
               </div>
             )}
 
             <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
               <div className="space-y-1.5">
-                <label className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                <label className="text-xs font-bold uppercase tracking-wider text-[#686C74]">
                   1. Ders
                 </label>
                 <select
@@ -1265,7 +1274,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                     setAiSubject(e.target.value as SubjectId);
                     setAiUnit('all');
                   }}
-                  className="w-full rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 text-sm font-medium text-slate-800 focus:border-[#1E3A5F] focus:outline-none"
+                  className="w-full rounded-xl border border-[#E6E2DA] bg-white px-3.5 py-2.5 text-sm font-medium text-[#1E2430] focus:border-[#1E3A5F] focus:outline-none"
                 >
                   {SUBJECTS.map((s) => (
                     <option key={s.id} value={s.id}>
@@ -1276,13 +1285,13 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
               </div>
 
               <div className="space-y-1.5">
-                <label className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                <label className="text-xs font-bold uppercase tracking-wider text-[#686C74]">
                   2. Ünite / Kanun / Modül
                 </label>
                 <select
                   value={aiUnit}
                   onChange={(e) => setAiUnit(e.target.value)}
-                  className="w-full rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 text-sm font-medium text-slate-800 focus:border-[#1E3A5F] focus:outline-none"
+                  className="w-full rounded-xl border border-[#E6E2DA] bg-white px-3.5 py-2.5 text-sm font-medium text-[#1E2430] focus:border-[#1E3A5F] focus:outline-none"
                 >
                   <option value="all">Tüm Üniteler (Karma)</option>
                   {aiSubjectObj.units.map((u) => (
@@ -1294,7 +1303,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
               </div>
 
               <div className="space-y-1.5 md:col-span-2">
-                <label className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                <label className="text-xs font-bold uppercase tracking-wider text-[#686C74]">
                   3. Özel Konu / Kazanım Odağı (İsteğe Bağlı)
                 </label>
                 <input
@@ -1302,12 +1311,12 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                   value={aiFocus}
                   onChange={(e) => setAiFocus(e.target.value)}
                   placeholder="Örn: 657 DMK disiplin cezaları ve zamanaşımı süreleri, 4483 ön inceleme süresi, Lozan Antlaşması..."
-                  className="w-full rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-800 placeholder:text-slate-400 focus:border-[#1E3A5F] focus:outline-none"
+                  className="w-full rounded-xl border border-[#E6E2DA] bg-white px-3.5 py-2.5 text-sm text-[#1E2430] placeholder:text-slate-400 focus:border-[#1E3A5F] focus:outline-none"
                 />
               </div>
 
               <div className="space-y-1.5">
-                <label className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                <label className="text-xs font-bold uppercase tracking-wider text-[#686C74]">
                   4. Soru Sayısı
                 </label>
                 <div className="flex gap-2">
@@ -1315,10 +1324,10 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                     <button
                       key={n}
                       onClick={() => setAiCount(n)}
-                      className={`flex-1 rounded-lg border py-2 text-xs font-bold cursor-pointer ${
+                      className={`flex-1 rounded-xl border py-2 text-xs font-semibold cursor-pointer tabular-nums ${
                         aiCount === n
                           ? 'border-[#1E3A5F] bg-[#1E3A5F] text-white'
-                          : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
+                          : 'border-[#E6E2DA] bg-white text-[#525866] hover:bg-[#F8F7F4]'
                       }`}
                     >
                       {n} Soru
@@ -1328,7 +1337,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
               </div>
 
               <div className="space-y-1.5">
-                <label className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                <label className="text-xs font-bold uppercase tracking-wider text-[#686C74]">
                   5. Zorluk & Soru Türü
                 </label>
                 <div className="grid grid-cols-2 gap-2">
@@ -1341,7 +1350,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                           : (Number(e.target.value) as 1 | 2 | 3)
                       )
                     }
-                    className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-800"
+                    className="rounded-xl border border-[#E6E2DA] bg-white px-3 py-2 text-xs font-semibold text-[#1E2430]"
                   >
                     <option value="mixed">Karışık (%30/%40/%30)</option>
                     <option value="1">Seviye 1 — Kavrama</option>
@@ -1355,7 +1364,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                         e.target.value as 'karma' | 'kavram' | 'oncul' | 'senaryo'
                       )
                     }
-                    className="rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-800"
+                    className="rounded-xl border border-[#E6E2DA] bg-white px-3 py-2 text-xs font-semibold text-[#1E2430]"
                   >
                     <option value="karma">Karma Tür</option>
                     <option value="kavram">Kavram Odaklı</option>
@@ -1366,30 +1375,30 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
               </div>
             </div>
 
-            <div className="flex flex-wrap items-center justify-between gap-4 border-t border-slate-100 pt-4">
+            <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[#E6E2DA] pt-4">
               <div className="flex flex-wrap items-center gap-4 text-xs">
-                <label className="inline-flex items-center gap-2 font-semibold text-slate-700 cursor-pointer">
+                <label className="inline-flex items-center gap-2 font-semibold text-[#525866] cursor-pointer">
                   <input
                     type="checkbox"
                     checked={aiSaveDisk}
                     onChange={(e) => setAiSaveDisk(e.target.checked)}
-                    className="rounded border-slate-300 text-[#1E3A5F]"
+                    className="rounded border-[#E6E2DA] text-[#1E3A5F]"
                   />
                   Üretilen testi kalıcı soru bankasına da kaydet (`data/ai_tests/`)
                 </label>
-                <div className="inline-flex rounded-lg border border-slate-200 bg-slate-50 p-0.5 font-semibold">
+                <div className="inline-flex rounded-xl bg-[#F2EFE9] p-1 font-semibold">
                   <button
                     onClick={() => setAiMode('study')}
-                    className={`rounded px-2.5 py-1 cursor-pointer ${
-                      aiMode === 'study' ? 'bg-[#1E3A5F] text-white' : 'text-slate-600'
+                    className={`rounded-lg px-2.5 py-1 cursor-pointer ${
+                      aiMode === 'study' ? 'bg-white text-[#1E3A5F]' : 'text-[#525866]'
                     }`}
                   >
                     Çalışma Modu
                   </button>
                   <button
                     onClick={() => setAiMode('exam')}
-                    className={`rounded px-2.5 py-1 cursor-pointer ${
-                      aiMode === 'exam' ? 'bg-[#1E3A5F] text-white' : 'text-slate-600'
+                    className={`rounded-lg px-2.5 py-1 cursor-pointer ${
+                      aiMode === 'exam' ? 'bg-white text-[#1E3A5F]' : 'text-[#525866]'
                     }`}
                   >
                     Sınav Modu
@@ -1400,7 +1409,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
               <button
                 onClick={handleGenerateAiTest}
                 disabled={aiGenerating}
-                className="inline-flex items-center gap-2 rounded-xl bg-[#C9A227] px-6 py-3 text-sm font-bold text-slate-950 transition hover:bg-[#D8B238] disabled:opacity-50 cursor-pointer"
+                className="inline-flex items-center gap-2 rounded-xl bg-[#1E3A5F] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#162C49] disabled:opacity-50 cursor-pointer tabular-nums"
               >
                 {aiGenerating ? (
                   <>
@@ -1409,7 +1418,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                   </>
                 ) : (
                   <>
-                    <Wand2 className="h-4 w-4" />
+                    <Wand2 className="h-4 w-4 text-[#E2D5B5]" />
                     AI ile {aiCount} Soruluk Test Üret ve Başlat
                   </>
                 )}
@@ -1420,12 +1429,12 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
 
         {/* SUB-TAB C: FULL EKYS GENERAL MOCK EXAM */}
         {subTab === 'mock-exam' && (
-          <div className="rounded-xl border border-slate-200 bg-white p-6 space-y-6">
-            <div className="space-y-1.5 border-b border-slate-100 pb-4">
+          <div className="rounded-2xl border border-[#E6E2DA] bg-white p-6 space-y-6">
+            <div className="space-y-1.5 border-b border-[#E6E2DA] pb-4">
               <h2 className="font-academic text-2xl font-bold text-[#1E3A5F]">
                 2027 MEB-EKYS Deneme Sınavları
               </h2>
-              <p className="text-sm text-slate-600">
+              <p className="text-sm text-[#525866] tabular-nums">
                 Tüm denemeler 2027 EKYS dağılımına göre üretilir: {EKYS_2027_BLUEPRINT.totalQuestions} soru •{' '}
                 {EKYS_2027_BLUEPRINT.durationMinutes} dakika • yanlış doğruyu götürmez. Her dersin
                 kotası üniteler arasında dengeli, zorlukta %30 / %40 / %30 olarak ve öncelikle henüz
@@ -1434,44 +1443,44 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
             </div>
 
             <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-              <div className="rounded-xl border-2 border-[#1E3A5F]/20 bg-[#EEF2F7]/35 p-6 flex flex-col justify-between space-y-4">
+              <div className="rounded-2xl border border-[#E6E2DA] border-l-4 border-l-[#1E3A5F] bg-white p-6 flex flex-col justify-between space-y-4">
                 <div className="space-y-2">
-                  <span className="rounded-full bg-[#1E3A5F] px-3 py-1 text-xs font-bold text-[#F3DE9A]">
+                  <span className="inline-block rounded-full bg-[#EEF2F7] px-3 py-1 text-[11px] font-semibold text-[#1E3A5F] tabular-nums">
                     2027 RESMÎ FORMAT • 150 DAKİKA
                   </span>
                   <h3 className="font-academic text-xl font-bold text-[#1E3A5F]">
                     Tam EKYS Genel Denemesi (80 Soru)
                   </h3>
-                  <p className="text-xs leading-relaxed text-slate-700">
+                  <p className="text-xs leading-relaxed text-[#525866] tabular-nums">
                     24 TYMM • 16 Genel Kültür • 16 Mevzuat • 12 İnkılap • 12 Eğitim Bilimleri.
                     Yanlışlarınız otomatik olarak Hata Defteri&apos;ne aktarılır.
                   </p>
                 </div>
                 <button
                   onClick={() => handleStartMockExam({ kind: 'full' })}
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#1E3A5F] px-5 py-3 text-sm font-bold text-white hover:bg-[#162C49] cursor-pointer"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#1E3A5F] px-5 py-3 text-sm font-semibold text-white hover:bg-[#162C49] cursor-pointer"
                 >
                   <Play className="h-4 w-4 fill-current" />
                   80 Soruluk Tam Denemeyi Başlat
                 </button>
               </div>
 
-              <div className="rounded-xl border border-[#E8D595] bg-[#FBF6E6]/40 p-6 flex flex-col justify-between space-y-4">
+              <div className="rounded-2xl border border-[#E6E2DA] border-l-4 border-l-[#9E7B2F] bg-white p-6 flex flex-col justify-between space-y-4">
                 <div className="space-y-2">
-                  <span className="rounded-full bg-[#C9A227] px-3 py-1 text-xs font-bold text-slate-950">
+                  <span className="inline-block rounded-full bg-[#F6F1E3] border border-[#E2D5B5] px-3 py-1 text-[11px] font-semibold text-[#7A5C1B] tabular-nums">
                     YARIM DENEME • 75 DAKİKA
                   </span>
                   <h3 className="font-academic text-xl font-bold text-[#1E3A5F]">
                     Yarım EKYS Denemesi (40 Soru)
                   </h3>
-                  <p className="text-xs leading-relaxed text-slate-700">
+                  <p className="text-xs leading-relaxed text-[#525866] tabular-nums">
                     Aynı 2027 oranlarıyla: 12 TYMM • 8 Genel Kültür • 8 Mevzuat • 6 İnkılap • 6
                     Eğitim Bilimleri.
                   </p>
                 </div>
                 <button
                   onClick={() => handleStartMockExam({ kind: 'half' })}
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#C9A227] px-5 py-3 text-sm font-bold text-slate-950 hover:bg-[#D8B238] cursor-pointer"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-[#E2D5B5] bg-[#F6F1E3] px-5 py-3 text-sm font-semibold text-[#7A5C1B] hover:bg-[#EFE6CE] cursor-pointer"
                 >
                   <Play className="h-4 w-4 fill-current" />
                   40 Soruluk Yarım Denemeyi Başlat
@@ -1479,11 +1488,11 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
               </div>
             </div>
 
-            <div className="rounded-xl border border-slate-200 bg-slate-50/60 p-4 space-y-3">
-              <div className="text-xs font-bold uppercase tracking-wider text-slate-500">
+            <div className="rounded-2xl border border-[#E6E2DA] bg-[#FCFBF8] p-4 space-y-3">
+              <div className="text-xs font-bold uppercase tracking-wider text-[#686C74]">
                 2027 Ders Dağılımı • Branş Denemeleri
               </div>
-              <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-5 text-xs">
+              <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-5 text-xs">
                 {EKYS_2027_BLUEPRINT.distribution.map((d) => {
                   const s = SUBJECT_MAP[d.subjectId];
                   const bankCount = allQuestions.filter((q) => q.ders_id === d.subjectId).length;
@@ -1494,20 +1503,20 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                   return (
                     <div
                       key={d.subjectId}
-                      className="rounded-lg border border-slate-200 bg-white p-3 flex flex-col gap-2"
+                      className="rounded-xl border border-[#E6E2DA] border-l-4 border-l-[#1E3A5F]/70 bg-white p-3 flex flex-col gap-2"
                     >
                       <div>
                         <div className="font-bold text-[#1E3A5F] truncate">{s.shortName}</div>
-                        <div className="text-slate-600 mt-0.5">
+                        <div className="text-[#525866] mt-0.5 tabular-nums">
                           %{d.percent} • <strong>{d.questions} soru</strong> • {minutes} dk
                         </div>
-                        <div className="text-[11px] text-slate-400">Bankada {bankCount} soru</div>
+                        <div className="text-[11px] text-[#686C74] tabular-nums">Bankada {bankCount} soru</div>
                       </div>
                       <button
                         onClick={() =>
                           handleStartMockExam({ kind: 'subject', subjectId: d.subjectId })
                         }
-                        className="mt-auto inline-flex items-center justify-center gap-1 rounded-md border border-[#1E3A5F]/25 px-2 py-1.5 text-[11px] font-bold text-[#1E3A5F] hover:bg-[#EEF2F7] cursor-pointer"
+                        className="mt-auto inline-flex items-center justify-center gap-1 rounded-lg border border-[#E6E2DA] px-2 py-1.5 text-[11px] font-semibold text-[#1E3A5F] hover:bg-[#F8F7F4] cursor-pointer"
                       >
                         <Play className="h-3 w-3 fill-current" />
                         Branş Denemesi
@@ -1567,10 +1576,19 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
       };
     }).filter((x): x is NonNullable<typeof x> => x !== null);
 
+    const filteredReviewItems = activeQuiz.questions
+      .map((q, idx) => ({ q, idx }))
+      .filter(({ q }) => {
+        const chosen = answers[q.id];
+        if (reviewFilter === 'wrong') return Boolean(chosen) && chosen !== q.dogru_cevap;
+        if (reviewFilter === 'blank') return !chosen;
+        return true;
+      });
+
     return (
       <div className="space-y-6">
-        <div className="rounded-xl border border-slate-200 bg-white p-6 space-y-5">
-          <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between border-b border-slate-100 pb-5">
+        <div className="rounded-2xl border border-[#E6E2DA] bg-white p-6 space-y-5">
+          <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between border-b border-[#E6E2DA] pb-5">
             <div>
               <span className="inline-flex items-center gap-1.5 rounded-full bg-[#EEF2F7] px-3 py-1 text-xs font-semibold text-[#1E3A5F]">
                 {activeQuiz.isMockExam
@@ -1583,7 +1601,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
               <h1 className="mt-2 font-academic text-2xl font-bold text-[#1E3A5F]">
                 Oturum Değerlendirme Raporu
               </h1>
-              <p className="text-sm text-slate-600">{activeQuiz.subtitle}</p>
+              <p className="text-sm text-[#525866]">{activeQuiz.subtitle}</p>
             </div>
 
             <div className="flex flex-wrap gap-2.5">
@@ -1604,7 +1622,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                       questions: wrongQs,
                     });
                   }}
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-rose-200 bg-rose-50 px-4 py-2 text-xs font-bold text-rose-800 hover:bg-rose-100 cursor-pointer"
+                  className="inline-flex items-center gap-1.5 rounded-xl border border-rose-200 bg-rose-50 px-4 py-2 text-xs font-semibold text-rose-800 hover:bg-rose-100 cursor-pointer tabular-nums"
                 >
                   <RotateCcw className="h-3.5 w-3.5" />
                   Yanlışlarımdan Tekrar ({wrong})
@@ -1613,25 +1631,25 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
               <button
                 onClick={handleRunQualityAudit}
                 disabled={auditing}
-                className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-slate-600 hover:bg-slate-50 disabled:opacity-60 cursor-pointer"
+                className="inline-flex items-center gap-1.5 rounded-xl border border-[#E6E2DA] bg-white px-3.5 py-2 text-xs font-semibold text-[#525866] hover:bg-[#F8F7F4] disabled:opacity-60 cursor-pointer"
               >
                 {auditing ? (
                   <Loader2 className="h-3.5 w-3.5 animate-spin" />
                 ) : (
-                  <Sparkles className="h-3.5 w-3.5" />
+                  <Sparkles className="h-3.5 w-3.5 text-[#9E7B2F]" />
                 )}
                 AI Denetle
               </button>
               <button
                 onClick={() => startQuizConfig(activeQuiz)}
-                className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer"
+                className="inline-flex items-center gap-1.5 rounded-xl border border-[#E6E2DA] px-4 py-2 text-xs font-semibold text-[#1E2430] hover:bg-[#F8F7F4] cursor-pointer"
               >
                 <RotateCcw className="h-3.5 w-3.5" />
                 Tekrar Çöz
               </button>
               <button
                 onClick={() => setActiveQuiz(null)}
-                className="inline-flex items-center gap-1.5 rounded-lg bg-[#1E3A5F] px-4 py-2 text-xs font-semibold text-white hover:bg-[#162C49] cursor-pointer"
+                className="inline-flex items-center gap-1.5 rounded-xl bg-[#1E3A5F] px-4 py-2 text-xs font-semibold text-white hover:bg-[#162C49] cursor-pointer"
               >
                 Test Merkezine Dön
               </button>
@@ -1645,14 +1663,14 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
           )}
 
           {auditReport && (
-            <div className="rounded-xl border border-[#E8D595] bg-[#FBF6E6]/45 p-4 space-y-2.5 text-xs">
+            <div className="rounded-xl border border-[#E2D5B5] bg-[#F6F1E3]/60 p-4 space-y-2.5 text-xs">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex items-center gap-2 font-bold text-[#1E3A5F]">
-                  <Sparkles className="h-4 w-4 text-[#C9A227]" />
+                  <Sparkles className="h-4 w-4 text-[#9E7B2F]" />
                   AI ÖSYM Kalite Kontrol Raporu
                 </div>
-                <div className="flex items-center gap-2">
-                  <span className="rounded-full bg-[#1E3A5F] px-2.5 py-0.5 font-bold text-[#F3DE9A]">
+                <div className="flex items-center gap-2 tabular-nums">
+                  <span className="rounded-full bg-[#1E3A5F] px-2.5 py-0.5 font-bold text-[#F6F1E3]">
                     {auditReport.overallScore}/100
                   </span>
                   <span className="rounded-full bg-emerald-100 px-2 py-0.5 font-semibold text-emerald-800">
@@ -1670,13 +1688,13 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                   )}
                 </div>
               </div>
-              <p className="text-slate-700 leading-relaxed">{auditReport.summary}</p>
+              <p className="text-[#1E2430] leading-relaxed">{auditReport.summary}</p>
             </div>
           )}
 
-          <div className="grid grid-cols-2 gap-4 sm:grid-cols-5">
-            <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-4 text-center">
-              <div className="text-xs font-semibold text-slate-500">Başarı</div>
+          <div className="grid grid-cols-2 gap-3.5 sm:grid-cols-5 tabular-nums">
+            <div className="rounded-xl border border-[#E6E2DA] bg-[#FCFBF8] p-4 text-center">
+              <div className="text-xs font-semibold text-[#686C74]">Başarı</div>
               <div
                 className={`mt-1 text-2xl font-bold ${
                   hitTarget ? 'text-emerald-700' : 'text-[#1E3A5F]'
@@ -1684,7 +1702,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
               >
                 %{accuracy}
               </div>
-              <div className="text-[11px] text-slate-500">
+              <div className="text-[11px] text-[#686C74]">
                 {hitTarget ? '✓ %85 Hedef Geçildi' : 'Hedef: %85'}
               </div>
             </div>
@@ -1696,12 +1714,12 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
               <div className="text-xs font-semibold text-rose-700">Yanlış</div>
               <div className="mt-1 text-2xl font-bold text-rose-800">{wrong}</div>
             </div>
-            <div className="rounded-xl border border-slate-200 bg-white p-4 text-center">
-              <div className="text-xs font-semibold text-slate-500">Boş</div>
-              <div className="mt-1 text-2xl font-bold text-slate-700">{blank}</div>
+            <div className="rounded-xl border border-[#E6E2DA] bg-white p-4 text-center">
+              <div className="text-xs font-semibold text-[#686C74]">Boş</div>
+              <div className="mt-1 text-2xl font-bold text-[#1E2430]">{blank}</div>
             </div>
-            <div className="rounded-xl border border-slate-200 bg-white p-4 text-center col-span-2 sm:col-span-1">
-              <div className="text-xs font-semibold text-slate-500">Süre</div>
+            <div className="rounded-xl border border-[#E6E2DA] bg-white p-4 text-center col-span-2 sm:col-span-1">
+              <div className="text-xs font-semibold text-[#686C74]">Süre</div>
               <div className="mt-1 text-2xl font-bold text-[#1E3A5F]">
                 {formatClock(elapsedSeconds)}
               </div>
@@ -1710,10 +1728,10 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
 
           {activeQuiz.isMockExam && (
             <div
-              className={`flex flex-col gap-1 rounded-xl border px-4 py-3 sm:flex-row sm:items-center sm:justify-between ${
+              className={`flex flex-col gap-1 rounded-xl border px-4 py-3 sm:flex-row sm:items-center sm:justify-between tabular-nums ${
                 passedEkys
                   ? 'border-emerald-200 bg-emerald-50 text-emerald-900'
-                  : 'border-amber-200 bg-amber-50 text-amber-900'
+                  : 'border-[#E2D5B5] bg-[#F6F1E3] text-[#7A5C1B]'
               }`}
             >
               <div className="text-sm font-bold">
@@ -1732,7 +1750,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
           )}
 
           {subjectBreakdown.length > 1 && (
-            <div className="rounded-xl border border-slate-200 bg-slate-50/60 p-4 space-y-2.5">
+            <div className="rounded-xl border border-[#E6E2DA] bg-[#FCFBF8] p-4 space-y-2.5">
               <div className="text-xs font-bold uppercase tracking-wider text-[#1E3A5F]">
                 Ders Bazlı Performans Karnesi
               </div>
@@ -1740,18 +1758,18 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                 {subjectBreakdown.map((item) => (
                   <div
                     key={item.subj.id}
-                    className="rounded-lg border border-slate-200 bg-white p-3 text-xs"
+                    className="rounded-xl border border-[#E6E2DA] bg-white p-3 text-xs tabular-nums"
                   >
                     <div className="font-bold text-[#1E3A5F] truncate">
                       {item.subj.shortName}
                     </div>
                     <div className="mt-1 flex items-baseline justify-between">
-                      <span className="text-slate-600">
+                      <span className="text-[#525866]">
                         {item.correct}/{item.total} D
                       </span>
                       <span
                         className={`font-bold ${
-                          item.acc >= 85 ? 'text-emerald-700' : 'text-amber-700'
+                          item.acc >= 85 ? 'text-emerald-700' : 'text-[#7A5C1B]'
                         }`}
                       >
                         %{item.acc}
@@ -1765,7 +1783,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
 
           {clearedNow > 0 && (
             <div className="flex items-center justify-between rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-900">
-              <div className="flex items-center gap-2 font-semibold">
+              <div className="flex items-center gap-2 font-semibold tabular-nums">
                 <Sparkles className="h-4 w-4 text-emerald-700" />
                 Tebrikler! {clearedNow} soru 2/2 seri ile Pekiştirme Havuzu&apos;ndan
                 temizlendi.
@@ -1781,104 +1799,154 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
         </div>
 
         <div className="space-y-4">
-          <h2 className="font-academic text-xl font-bold text-[#1E3A5F]">
-            Soru Bazlı Çözüm İncelemesi
-          </h2>
-          {activeQuiz.questions.map((q, idx) => {
-            const chosen = answers[q.id];
-            const isCorrect = chosen === q.dogru_cevap;
-            const isUnsure = Boolean(state.errorPool[q.id]?.reasons.includes('unsure'));
-
-            return (
-              <div
-                key={q.id}
-                className={`rounded-xl border bg-white p-5 space-y-3 ${
-                  !chosen
-                    ? 'border-slate-200'
-                    : isCorrect
-                      ? 'border-emerald-200'
-                      : 'border-rose-200'
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <h2 className="font-academic text-xl font-bold text-[#1E3A5F]">
+              Soru Bazlı Çözüm İncelemesi
+            </h2>
+            <div className="inline-flex rounded-xl bg-[#F2EFE9] p-1 gap-1 text-xs font-semibold tabular-nums self-start sm:self-auto">
+              <button
+                type="button"
+                onClick={() => setReviewFilter('wrong')}
+                className={`rounded-lg px-3 py-1.5 transition cursor-pointer ${
+                  reviewFilter === 'wrong'
+                    ? 'bg-white text-[#1E3A5F]'
+                    : 'text-[#525866] hover:text-[#1E2430]'
                 }`}
               >
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <div className="flex flex-wrap items-center gap-2">
-                    <span className="inline-flex h-6 w-6 items-center justify-center rounded-md bg-[#1E3A5F] text-xs font-bold text-white">
-                      {idx + 1}
-                    </span>
-                    <span className="rounded bg-[#EEF2F7] px-2 py-0.5 text-[11px] font-bold text-[#1E3A5F]">
-                      {SUBJECT_MAP[q.ders_id]?.code}
-                    </span>
-                    <span
-                      className={`rounded border px-2 py-0.5 text-[11px] font-semibold ${
-                        DIFFICULTY_META[q.zorluk]?.badge ?? ''
-                      }`}
-                    >
-                      {DIFFICULTY_META[q.zorluk]?.label}
-                    </span>
-                    {chosen ? (
-                      isCorrect ? (
-                        <span className="inline-flex items-center gap-1 text-xs font-bold text-emerald-700">
-                          <CheckCircle2 className="h-4 w-4" /> Doğru ({chosen})
-                        </span>
-                      ) : (
-                        <span className="inline-flex items-center gap-1 text-xs font-bold text-rose-700">
-                          <XCircle className="h-4 w-4" /> Yanlış (Seçiminiz: {chosen} •
-                          Doğru: {q.dogru_cevap})
-                        </span>
-                      )
-                    ) : (
-                      <span className="text-xs font-semibold text-slate-500">
-                        Boş Bırakıldı (Doğru: {q.dogru_cevap})
+                Yanlışlar ({wrong})
+              </button>
+              <button
+                type="button"
+                onClick={() => setReviewFilter('blank')}
+                className={`rounded-lg px-3 py-1.5 transition cursor-pointer ${
+                  reviewFilter === 'blank'
+                    ? 'bg-white text-[#1E3A5F]'
+                    : 'text-[#525866] hover:text-[#1E2430]'
+                }`}
+              >
+                Boşlar ({blank})
+              </button>
+              <button
+                type="button"
+                onClick={() => setReviewFilter('all')}
+                className={`rounded-lg px-3 py-1.5 transition cursor-pointer ${
+                  reviewFilter === 'all'
+                    ? 'bg-white text-[#1E3A5F]'
+                    : 'text-[#525866] hover:text-[#1E2430]'
+                }`}
+              >
+                Tümü ({total})
+              </button>
+            </div>
+          </div>
+
+          {filteredReviewItems.length === 0 ? (
+            <div className="rounded-2xl border border-dashed border-[#E6E2DA] bg-[#FCFBF8] py-10 px-6 text-center text-sm text-[#686C74]">
+              {reviewFilter === 'wrong'
+                ? 'Bu oturumda yanlış yanıtladığınız soru bulunmuyor.'
+                : reviewFilter === 'blank'
+                  ? 'Bu oturumda boş bıraktığınız soru bulunmuyor.'
+                  : 'İncelenecek soru bulunmuyor.'}
+            </div>
+          ) : (
+            filteredReviewItems.map(({ q, idx }) => {
+              const chosen = answers[q.id];
+              const isCorrect = chosen === q.dogru_cevap;
+              const isUnsure = Boolean(state.errorPool[q.id]?.reasons.includes('unsure'));
+
+              return (
+                <div
+                  key={q.id}
+                  className="rounded-2xl border border-[#E6E2DA] bg-white p-5 space-y-3"
+                >
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span className="inline-flex h-6 w-6 items-center justify-center rounded-md bg-[#1E3A5F] text-xs font-bold text-white tabular-nums">
+                        {idx + 1}
                       </span>
-                    )}
-                  </div>
-
-                  <button
-                    onClick={() => onToggleUnsure(q.id)}
-                    className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 text-xs font-semibold transition cursor-pointer ${
-                      isUnsure
-                        ? 'border-amber-300 bg-amber-50 text-amber-800'
-                        : 'border-slate-200 text-slate-600 hover:bg-slate-50'
-                    }`}
-                  >
-                    <Bookmark className="h-3.5 w-3.5" />
-                    {isUnsure ? 'Tekrar Listesinde' : 'Tekrar Et İşaretle'}
-                  </button>
-                </div>
-
-                <div className="text-sm font-medium text-slate-900">
-                  <RichStem text={q.soru_metni} />
-                </div>
-
-                <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-2">
-                  {OPTION_KEYS.map((k) => {
-                    const isRight = k === q.dogru_cevap;
-                    const isWrongChosen = chosen === k && !isRight;
-                    return (
-                      <div
-                        key={k}
-                        className={`rounded-lg border px-3 py-2 text-xs ${
-                          isRight
-                            ? 'border-emerald-300 bg-emerald-50 font-semibold text-emerald-900'
-                            : isWrongChosen
-                              ? 'border-rose-300 bg-rose-50 font-semibold text-rose-900'
-                              : 'border-slate-200 bg-slate-50/40 text-slate-700'
+                      <span className="rounded-md bg-[#EEF2F7] px-2 py-0.5 text-[11px] font-bold text-[#1E3A5F]">
+                        {SUBJECT_MAP[q.ders_id]?.code}
+                      </span>
+                      <span
+                        className={`rounded-md border px-2 py-0.5 text-[11px] font-semibold ${
+                          DIFFICULTY_META[q.zorluk]?.badge ?? ''
                         }`}
                       >
-                        <span className="font-bold mr-1.5">{k})</span>
-                        {q.siklar[k]}
-                      </div>
-                    );
-                  })}
-                </div>
+                        {DIFFICULTY_META[q.zorluk]?.label}
+                      </span>
+                      {chosen ? (
+                        isCorrect ? (
+                          <span className="inline-flex items-center gap-1 text-xs font-bold text-emerald-700">
+                            <CheckCircle2 className="h-4 w-4" /> Doğru ({chosen})
+                          </span>
+                        ) : (
+                          <span className="inline-flex items-center gap-1 text-xs font-bold text-rose-700">
+                            <XCircle className="h-4 w-4" /> Yanlış (Seçiminiz: {chosen} •
+                            Doğru: {q.dogru_cevap})
+                          </span>
+                        )
+                      ) : (
+                        <span className="text-xs font-semibold text-[#686C74]">
+                          Boş Bırakıldı (Doğru: {q.dogru_cevap})
+                        </span>
+                      )}
+                    </div>
 
-                <div className="rounded-lg border border-[#1E3A5F]/15 bg-[#EEF2F7]/50 p-3.5 text-xs leading-relaxed text-slate-800">
-                  <span className="font-bold text-[#1E3A5F]">Kaynak Gerekçeli Çözüm: </span>
-                  {q.aciklama}
+                    <button
+                      onClick={() => onToggleUnsure(q.id)}
+                      className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 text-xs font-semibold transition cursor-pointer ${
+                        isUnsure
+                          ? 'border-[#E2D5B5] bg-[#F6F1E3] text-[#7A5C1B]'
+                          : 'border-[#E6E2DA] text-[#525866] hover:bg-[#F8F7F4]'
+                      }`}
+                    >
+                      <Bookmark className="h-3.5 w-3.5" />
+                      {isUnsure ? 'Tekrar Listesinde' : 'Tekrar Et İşaretle'}
+                    </button>
+                  </div>
+
+                  <div className="text-sm font-medium text-[#1E2430]">
+                    <RichStem text={q.soru_metni} />
+                  </div>
+
+                  <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-2">
+                    {OPTION_KEYS.map((k) => {
+                      const isRight = k === q.dogru_cevap;
+                      const isWrongChosen = chosen === k && !isRight;
+                      return (
+                        <div
+                          key={k}
+                          className={`rounded-xl border px-3 py-2 text-xs ${
+                            isRight
+                              ? 'border-emerald-300 bg-emerald-50 font-semibold text-emerald-900'
+                              : isWrongChosen
+                                ? 'border-rose-300 bg-rose-50 font-semibold text-rose-900'
+                                : 'border-[#E6E2DA] bg-[#FCFBF8] text-[#525866]'
+                          }`}
+                        >
+                          <span className="font-bold mr-1.5">{k})</span>
+                          {q.siklar[k]}
+                        </div>
+                      );
+                    })}
+                  </div>
+
+                  <div
+                    className={`rounded-xl border border-[#E6E2DA] border-l-4 bg-[#F8F7F3] p-3.5 text-xs leading-relaxed text-[#1E2430] ${
+                      !chosen
+                        ? 'border-l-[#1E3A5F]'
+                        : isCorrect
+                          ? 'border-l-emerald-600'
+                          : 'border-l-rose-600'
+                    }`}
+                  >
+                    <span className="font-bold text-[#1E3A5F]">Kaynak Gerekçeli Çözüm: </span>
+                    {q.aciklama}
+                  </div>
                 </div>
-              </div>
-            );
-          })}
+              );
+            })
+          )}
         </div>
       </div>
     );
@@ -1898,420 +1966,431 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
   const remainingSec = activeQuiz.timeLimitSeconds
     ? Math.max(0, activeQuiz.timeLimitSeconds - elapsedSeconds)
     : null;
+  const progressPct = Math.round(
+    ((currentIndex + 1) / Math.max(1, activeQuiz.questions.length)) * 100
+  );
 
   const currentStrokes = drawingsByQ[currentQuestion.id] ?? [];
+  const drawToolbarOpen = showDrawToolbar || drawTool !== 'off';
 
   return (
     <div
       ref={quizContainerRef}
       className={
         isFullscreenQuiz
-          ? 'fixed inset-0 z-50 overflow-y-auto bg-slate-50 p-3 sm:p-5 space-y-3'
-          : 'space-y-4'
+          ? 'fixed inset-0 z-50 overflow-y-auto bg-[#F8F7F4] p-3 sm:p-5'
+          : ''
       }
     >
-      <div className="rounded-xl border border-slate-200 bg-white px-3.5 sm:px-5 py-3 flex flex-wrap items-center justify-between gap-2.5">
-        <div className="flex items-center gap-2.5">
-          <button
-            onClick={() => {
-              if (isFullscreenQuiz) exitFullscreenLandscape();
-              setDrawTool('off');
-              setActiveQuiz(null);
-            }}
-            className="inline-flex items-center gap-1 rounded-lg border border-slate-200 px-2.5 py-1.5 text-xs font-semibold text-slate-600 hover:bg-slate-50 cursor-pointer"
-          >
-            <ArrowLeft className="h-3.5 w-3.5" />
-            Çık
-          </button>
-          <div>
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="text-xs sm:text-sm font-bold text-[#1E3A5F] truncate max-w-[180px] sm:max-w-none">
+      <div className={isFullscreenQuiz ? 'max-w-4xl mx-auto space-y-3' : 'max-w-[740px] mx-auto space-y-4'}>
+        {/* Single calm top bar + thin h-1 progress bar */}
+        <div className="rounded-2xl border border-[#E6E2DA] bg-white overflow-hidden">
+          <div className="px-3.5 sm:px-5 py-2.5 flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-2.5 min-w-0">
+              <button
+                onClick={() => {
+                  if (isFullscreenQuiz) exitFullscreenLandscape();
+                  setDrawTool('off');
+                  setShowDrawToolbar(false);
+                  setActiveQuiz(null);
+                }}
+                className="inline-flex items-center gap-1 rounded-lg border border-[#E6E2DA] px-2.5 py-1.5 text-xs font-semibold text-[#525866] hover:bg-[#F8F7F4] cursor-pointer shrink-0"
+              >
+                <ArrowLeft className="h-3.5 w-3.5" />
+                Çık
+              </button>
+              <span className="text-xs sm:text-sm font-bold text-[#1E3A5F] truncate max-w-[160px] sm:max-w-[260px]">
                 {activeQuiz.title}
               </span>
-              <span className="hidden sm:inline rounded bg-[#FBF6E6] border border-[#E8D595] px-2 py-0.5 text-[11px] font-semibold text-[#8E6F10]">
-                {activeQuiz.mode === 'exam' ? 'Sınav Modu' : 'Çalışma Modu'}
-              </span>
             </div>
-            <p className="text-[11px] sm:text-xs text-slate-500">
-              Soru {currentIndex + 1} / {activeQuiz.questions.length} •{' '}
-              {answeredCount} yanıtlandı
-            </p>
+
+            <div className="flex items-center gap-1.5 sm:gap-2">
+              <button
+                type="button"
+                onClick={() => setShowPalette((v) => !v)}
+                className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-[11px] font-semibold transition cursor-pointer tabular-nums ${
+                  showPalette
+                    ? 'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F]'
+                    : 'border-[#E6E2DA] bg-white text-[#1E2430] hover:bg-[#F8F7F4]'
+                }`}
+                title="Soru gezinti paletini aç/kapat"
+              >
+                <span>
+                  Soru {currentIndex + 1}/{activeQuiz.questions.length}
+                </span>
+                <span className="text-[#CFCAC0]">•</span>
+                <span className="text-[#686C74]">
+                  Boş: {Math.max(0, activeQuiz.questions.length - answeredCount)}
+                </span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => {
+                  if (drawToolbarOpen) {
+                    setShowDrawToolbar(false);
+                    setDrawTool('off');
+                  } else {
+                    setShowDrawToolbar(true);
+                  }
+                }}
+                className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1.5 text-[11px] font-semibold transition cursor-pointer ${
+                  drawToolbarOpen
+                    ? 'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F]'
+                    : 'border-[#E6E2DA] bg-white text-[#525866] hover:bg-[#F8F7F4]'
+                }`}
+                title="Kalem ve vurgulama araçları"
+                aria-label="Kalem araç çubuğunu aç/kapat"
+              >
+                <PenTool className="h-3.5 w-3.5" />
+              </button>
+
+              <div className="inline-flex items-center gap-1.5 rounded-lg border border-[#E6E2DA] bg-[#FCFBF8] px-2.5 py-1.5 text-[11px] sm:text-xs font-semibold text-[#1E3A5F] tabular-nums">
+                <Clock className="h-3.5 w-3.5 text-[#9E7B2F]" />
+                {remainingSec !== null
+                  ? formatClock(remainingSec)
+                  : formatClock(elapsedSeconds)}
+              </div>
+
+              <button
+                type="button"
+                onClick={toggleFullscreenLandscape}
+                className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1.5 text-[11px] font-semibold transition cursor-pointer ${
+                  isFullscreenQuiz
+                    ? 'border-[#E2D5B5] bg-[#F6F1E3] text-[#7A5C1B]'
+                    : 'border-[#E6E2DA] bg-white text-[#525866] hover:bg-[#F8F7F4]'
+                }`}
+                title={isFullscreenQuiz ? 'Tam Ekrandan Çık' : 'Tam Ekran Yatay Mod'}
+              >
+                {isFullscreenQuiz ? (
+                  <Minimize2 className="h-3.5 w-3.5" />
+                ) : (
+                  <Maximize2 className="h-3.5 w-3.5" />
+                )}
+              </button>
+
+              <button
+                onClick={() => {
+                  const blanks = Math.max(0, activeQuiz.questions.length - answeredCount);
+                  const msg =
+                    blanks > 0
+                      ? `${blanks} boş sorun var. Testi bitirmek istediğine emin misin?`
+                      : 'Testi bitirip sonucu görmek istiyor musun?';
+                  if (!window.confirm(msg)) return;
+                  if (isFullscreenQuiz) exitFullscreenLandscape();
+                  setDrawTool('off');
+                  setShowDrawToolbar(false);
+                  handleFinishQuiz();
+                }}
+                className="inline-flex items-center gap-1 rounded-lg bg-[#1E3A5F] px-2.5 sm:px-3 py-1.5 text-[11px] sm:text-xs font-semibold text-white hover:bg-[#162C49] cursor-pointer"
+              >
+                <Flag className="h-3.5 w-3.5" />
+                <span>Bitir</span>
+              </button>
+            </div>
+          </div>
+          <div className="h-1 w-full bg-[#F2EFE9]">
+            <div
+              className="h-full bg-[#1E3A5F] transition-all duration-300"
+              style={{ width: `${progressPct}%` }}
+            />
           </div>
         </div>
 
-        <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={() => setShowPalette((v) => !v)}
-            className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1.5 text-[11px] font-bold transition cursor-pointer ${
-              showPalette
-                ? 'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F]'
-                : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
-            }`}
-            title="Soru gezinti paletini aç/kapat"
-          >
-            Boş: {Math.max(0, activeQuiz.questions.length - answeredCount)}
-          </button>
-          <div className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-[11px] sm:text-xs font-bold text-[#1E3A5F] tabular-nums">
-            <Clock className="h-3.5 w-3.5 text-[#C9A227]" />
-            {remainingSec !== null
-              ? `${formatClock(remainingSec)}`
-              : formatClock(elapsedSeconds)}
+        {showPalette && (
+          <div className="rounded-2xl border border-[#E6E2DA] bg-white p-3.5">
+            <div className="mb-2 flex items-center justify-between text-[11px] font-semibold text-[#686C74] tabular-nums">
+              <span>Hızlı Soru Gezintisi ({activeQuiz.questions.length} soru)</span>
+              <button
+                type="button"
+                onClick={() => setShowPalette(false)}
+                className="text-[#1E3A5F] hover:underline cursor-pointer"
+              >
+                Kapat
+              </button>
+            </div>
+            <div className="flex flex-wrap gap-1.5 max-h-44 overflow-y-auto">
+              {activeQuiz.questions.map((q, idx) => {
+                const ans = answers[q.id];
+                const isCur = idx === currentIndex;
+                const isUns = Boolean(state.errorPool[q.id]?.reasons.includes('unsure'));
+                let pillCls = 'border-[#E6E2DA] bg-[#FCFBF8] text-[#525866] hover:bg-[#F2EFE9]';
+                if (isCur) {
+                  pillCls = 'border-[#1E3A5F] bg-[#1E3A5F] text-white';
+                } else if (ans) {
+                  if (activeQuiz.mode === 'study') {
+                    pillCls =
+                      ans === q.dogru_cevap
+                        ? 'border-emerald-300 bg-emerald-50 text-emerald-800'
+                        : 'border-rose-300 bg-rose-50 text-rose-800';
+                  } else {
+                    pillCls = 'border-[#1E3A5F]/40 bg-[#EEF2F7] text-[#1E3A5F]';
+                  }
+                } else if (isUns) {
+                  pillCls = 'border-[#E2D5B5] bg-[#F6F1E3] text-[#7A5C1B]';
+                }
+                return (
+                  <button
+                    key={q.id}
+                    type="button"
+                    onClick={() => {
+                      setCurrentIndex(idx);
+                      setShowPalette(false);
+                    }}
+                    className={`relative h-8 w-8 rounded-lg border text-xs font-semibold transition cursor-pointer tabular-nums ${pillCls}`}
+                  >
+                    {idx + 1}
+                    {isUns && !isCur && (
+                      <span className="absolute -top-1 -right-1 h-2 w-2 rounded-full bg-[#9E7B2F] border border-white" />
+                    )}
+                  </button>
+                );
+              })}
+            </div>
           </div>
-          <button
-            type="button"
-            onClick={toggleFullscreenLandscape}
-            className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1.5 text-[11px] sm:text-xs font-bold transition cursor-pointer ${
-              isFullscreenQuiz
-                ? 'border-[#C9A227] bg-[#FBF6E6] text-[#7D610C]'
-                : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50'
-            }`}
-            title={isFullscreenQuiz ? 'Tam Ekrandan Çık' : 'Tam Ekran Yatay Mod'}
-          >
-            {isFullscreenQuiz ? (
-              <Minimize2 className="h-3.5 w-3.5" />
-            ) : (
-              <Maximize2 className="h-3.5 w-3.5" />
-            )}
-            <span className="hidden sm:inline">
-              {isFullscreenQuiz ? 'Normal' : 'Tam Ekran'}
-            </span>
-          </button>
-          <button
-            onClick={() => {
-              const blanks = Math.max(0, activeQuiz.questions.length - answeredCount);
-              const msg =
-                blanks > 0
-                  ? `${blanks} boş sorun var. Testi bitirmek istediğine emin misin?`
-                  : 'Testi bitirip sonucu görmek istiyor musun?';
-              if (!window.confirm(msg)) return;
-              if (isFullscreenQuiz) exitFullscreenLandscape();
-              setDrawTool('off');
-              handleFinishQuiz();
-            }}
-            className="inline-flex items-center gap-1 rounded-lg bg-[#1E3A5F] px-2.5 sm:px-3 py-1.5 text-[11px] sm:text-xs font-bold text-white hover:bg-[#162C49] cursor-pointer"
-          >
-            <Flag className="h-3.5 w-3.5" />
-            <span>Bitir</span>
-          </button>
-        </div>
-      </div>
+        )}
 
-      {showPalette && (
-        <div className="rounded-xl border border-slate-200 bg-white p-3 shadow-2xs">
-          <div className="mb-2 flex items-center justify-between text-[11px] font-semibold text-slate-500">
-            <span>Hızlı Soru Gezintisi ({activeQuiz.questions.length} soru)</span>
-            <button
-              type="button"
-              onClick={() => setShowPalette(false)}
-              className="text-[#1E3A5F] hover:underline cursor-pointer"
-            >
-              Kapat
-            </button>
-          </div>
-          <div className="flex flex-wrap gap-1.5 max-h-40 overflow-y-auto">
-            {activeQuiz.questions.map((q, idx) => {
-              const ans = answers[q.id];
-              const isCur = idx === currentIndex;
-              const isUns = Boolean(state.errorPool[q.id]?.reasons.includes('unsure'));
-              return (
-                <button
-                  key={q.id}
-                  type="button"
-                  onClick={() => {
-                    setCurrentIndex(idx);
-                    setShowPalette(false);
-                  }}
-                  className={`h-8 w-8 rounded-lg border text-xs font-bold transition cursor-pointer ${
-                    isCur
-                      ? 'border-[#1E3A5F] bg-[#1E3A5F] text-white'
-                      : ans
-                      ? 'border-emerald-300 bg-emerald-50 text-emerald-800'
-                      : isUns
-                      ? 'border-amber-300 bg-amber-50 text-amber-800'
-                      : 'border-slate-200 bg-slate-50 text-slate-600'
-                  }`}
-                >
-                  {idx + 1}
-                </button>
-              );
-            })}
-          </div>
-        </div>
-      )}
+        {/* Draw Pen Toolbar — hidden by default, opens via top-bar PenTool button or while active */}
+        {drawToolbarOpen && (
+          <QuestionDrawToolbar
+            tool={drawTool}
+            color={drawColor}
+            strokeCount={currentStrokes.length}
+            onChangeTool={setDrawTool}
+            onChangeColor={setDrawColor}
+            onUndo={() =>
+              setDrawingsByQ((prev) => ({
+                ...prev,
+                [currentQuestion.id]: (prev[currentQuestion.id] ?? []).slice(0, -1),
+              }))
+            }
+            onClear={() =>
+              setDrawingsByQ((prev) => {
+                const next = { ...prev };
+                delete next[currentQuestion.id];
+                return next;
+              })
+            }
+          />
+        )}
 
-      {/* Draw Pen Toolbar (OUTSIDE the canvas so buttons always work!) */}
-      <QuestionDrawToolbar
-        tool={drawTool}
-        color={drawColor}
-        strokeCount={currentStrokes.length}
-        onChangeTool={setDrawTool}
-        onChangeColor={setDrawColor}
-        onUndo={() =>
-          setDrawingsByQ((prev) => ({
-            ...prev,
-            [currentQuestion.id]: (prev[currentQuestion.id] ?? []).slice(0, -1),
-          }))
-        }
-        onClear={() =>
-          setDrawingsByQ((prev) => {
-            const next = { ...prev };
-            delete next[currentQuestion.id];
-            return next;
-          })
-        }
-      />
-
-      <div className="rounded-xl border border-slate-200 bg-white p-4 sm:p-6 space-y-5 shadow-2xs">
-        <div className="flex flex-wrap items-start justify-between gap-3 border-b border-slate-100 pb-4">
-          <div className="space-y-1.5">
+        {/* Warm Paper Question Card */}
+        <div className="rounded-2xl border border-[#E6E2DA] bg-[#FCFBF8] p-5 sm:p-7 space-y-5">
+          <div className="flex flex-wrap items-center justify-between gap-2.5 border-b border-[#E6E2DA] pb-3.5">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="rounded bg-[#1E3A5F] px-2.5 py-0.5 text-xs font-bold text-white">
+              <span className="rounded-md bg-[#1E3A5F] px-2.5 py-0.5 text-[11px] font-semibold text-white">
                 {SUBJECT_MAP[currentQuestion.ders_id]?.shortName}
               </span>
               <span
-                className={`rounded border px-2.5 py-0.5 text-xs font-semibold ${
+                className={`rounded-md border px-2.5 py-0.5 text-[11px] font-semibold ${
                   DIFFICULTY_META[currentQuestion.zorluk]?.badge ?? ''
                 }`}
               >
                 {DIFFICULTY_META[currentQuestion.zorluk]?.label}
               </span>
-              <span className="rounded bg-slate-100 px-2.5 py-0.5 text-xs font-medium text-slate-700">
+              <span className="rounded-md bg-[#F2EFE9] px-2.5 py-0.5 text-[11px] font-medium text-[#525866]">
                 {TYPE_LABELS[currentQuestion.tur] ?? currentQuestion.tur}
               </span>
               {poolEntry && (
-                <span className="rounded bg-amber-50 border border-amber-200 px-2.5 py-0.5 text-xs font-semibold text-amber-800">
+                <span className="rounded-md bg-[#F6F1E3] border border-[#E2D5B5] px-2.5 py-0.5 text-[11px] font-semibold text-[#7A5C1B] tabular-nums">
                   Havuz Serisi: {poolEntry.streak}/2
                 </span>
               )}
             </div>
-            <p className="text-xs text-slate-500">
-              <strong>Kazanım:</strong> {currentQuestion.kazanim}
-            </p>
+
+            <div className="flex items-center gap-1.5">
+              <ReportQuestionButton
+                questionId={currentQuestion.id}
+                subjectId={currentQuestion.ders_id}
+              />
+              <button
+                onClick={() => onToggleUnsure(currentQuestion.id)}
+                className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-[11px] font-semibold transition cursor-pointer ${
+                  isUnsure
+                    ? 'border-[#E2D5B5] bg-[#F6F1E3] text-[#7A5C1B]'
+                    : 'border-[#E6E2DA] bg-white text-[#525866] hover:border-[#E2D5B5] hover:bg-[#F6F1E3]/60 hover:text-[#7A5C1B]'
+                }`}
+              >
+                <Bookmark
+                  className={`h-3.5 w-3.5 ${isUnsure ? 'fill-[#9E7B2F] text-[#9E7B2F]' : ''}`}
+                />
+                {isUnsure ? 'Emin Değilim' : 'Tekrar Et'}
+              </button>
+            </div>
           </div>
 
-          <div className="flex items-center gap-1.5">
-            <ReportQuestionButton
-              questionId={currentQuestion.id}
-              subjectId={currentQuestion.ders_id}
+          {/* Drawing surface wraps ONLY stem + options, never Next/Prev buttons! */}
+          <div className="relative rounded-xl space-y-5">
+            <QuestionDrawCanvas
+              tool={drawTool}
+              color={drawColor}
+              strokes={currentStrokes}
+              onAddStroke={(stroke) =>
+                setDrawingsByQ((prev) => ({
+                  ...prev,
+                  [currentQuestion.id]: [...(prev[currentQuestion.id] ?? []), stroke],
+                }))
+              }
             />
-            <button
-              onClick={() => onToggleUnsure(currentQuestion.id)}
-              className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-2 text-xs font-semibold transition cursor-pointer ${
-                isUnsure
-                  ? 'border-amber-400 bg-amber-50 text-amber-900 shadow-2xs'
-                  : 'border-slate-200 bg-white text-slate-600 hover:border-amber-300 hover:bg-amber-50/50 hover:text-amber-900'
+
+            <div className="text-base sm:text-[17px] font-medium text-[#1E2430]">
+              <RichStem text={currentQuestion.soru_metni} />
+            </div>
+
+            <div className={isFullscreenQuiz ? 'grid grid-cols-1 md:grid-cols-2 gap-2.5' : 'space-y-2.5'}>
+              {OPTION_KEYS.map((key) => {
+                const isSelected = selectedOpt === key;
+                const isCorrectOpt = key === currentQuestion.dogru_cevap;
+                const isPassiveAfterReveal = isRevealed && !isCorrectOpt && !isSelected;
+
+                let styleClass =
+                  'border-[#E6E2DA] bg-white hover:border-[#1E3A5F]/50 hover:bg-[#F8F7F4] text-[#1E2430]';
+                let badgeClass = 'bg-[#F8F7F4] text-[#525866] border-[#CFCAC0]';
+
+                if (isRevealed) {
+                  if (isCorrectOpt) {
+                    styleClass =
+                      'border-emerald-500 bg-emerald-50/80 text-emerald-950 font-medium';
+                    badgeClass = 'bg-emerald-600 text-white border-emerald-600';
+                  } else if (isSelected && !isCorrectOpt) {
+                    styleClass = 'border-rose-400 bg-rose-50/80 text-rose-950';
+                    badgeClass = 'bg-rose-600 text-white border-rose-600';
+                  } else {
+                    styleClass = 'border-[#E6E2DA] bg-white text-[#525866] opacity-55';
+                    badgeClass = 'bg-[#F2EFE9] text-[#686C74] border-[#E6E2DA]';
+                  }
+                } else if (isSelected) {
+                  styleClass =
+                    'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F] font-semibold ring-1 ring-[#1E3A5F]';
+                  badgeClass = 'bg-[#1E3A5F] text-white border-[#1E3A5F]';
+                }
+
+                return (
+                  <button
+                    key={key}
+                    onClick={() => handleSelectOption(key)}
+                    disabled={isRevealed}
+                    className={`flex w-full items-start gap-3 sm:gap-3.5 rounded-xl border p-3.5 sm:p-4 min-h-[54px] text-left text-sm sm:text-[15px] leading-snug transition active:scale-[0.99] ${styleClass} ${
+                      isRevealed ? 'cursor-default' : 'cursor-pointer'
+                    } ${isPassiveAfterReveal ? 'opacity-55' : ''}`}
+                  >
+                    <span
+                      className={`mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full border text-xs font-bold ${badgeClass}`}
+                    >
+                      {key}
+                    </span>
+                    <span className="flex-1 pt-0.5">{currentQuestion.siklar[key]}</span>
+                    {isRevealed && isCorrectOpt && (
+                      <CheckCircle2 className="h-5 w-5 shrink-0 text-emerald-600 mt-0.5" />
+                    )}
+                    {isRevealed && isSelected && !isCorrectOpt && (
+                      <XCircle className="h-5 w-5 shrink-0 text-rose-600 mt-0.5" />
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          {isRevealed && (
+            <div
+              className={`rounded-xl border border-[#E6E2DA] border-l-4 bg-[#F8F7F3] p-5 space-y-3 ${
+                selectedOpt === currentQuestion.dogru_cevap
+                  ? 'border-l-emerald-600'
+                  : 'border-l-rose-600'
               }`}
             >
-              <Bookmark
-                className={`h-3.5 w-3.5 ${isUnsure ? 'fill-amber-500 text-amber-600' : ''}`}
-              />
-              {isUnsure ? 'Emin Değilim İşaretlendi' : 'Emin Değilim / Tekrar Et'}
-            </button>
-          </div>
-        </div>
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center gap-2 text-sm font-bold">
+                  {selectedOpt === currentQuestion.dogru_cevap ? (
+                    <>
+                      <CheckCircle2 className="h-5 w-5 text-emerald-700" />
+                      <span className="text-emerald-900">Doğru Yanıt!</span>
+                    </>
+                  ) : (
+                    <>
+                      <AlertCircle className="h-5 w-5 text-rose-700" />
+                      <span className="text-rose-900">
+                        Yanlış Yanıt — Doğru Cevap: {currentQuestion.dogru_cevap} (Hata
+                        Defteri&apos;ne eklendi)
+                      </span>
+                    </>
+                  )}
+                </div>
 
-        {/* Drawing surface wraps ONLY stem + options, never Next/Prev buttons! */}
-        <div className="relative rounded-xl space-y-5">
-          <QuestionDrawCanvas
-            tool={drawTool}
-            color={drawColor}
-            strokes={currentStrokes}
-            onAddStroke={(stroke) =>
-              setDrawingsByQ((prev) => ({
-                ...prev,
-                [currentQuestion.id]: [...(prev[currentQuestion.id] ?? []), stroke],
-              }))
-            }
-          />
-
-          <div className="text-base sm:text-[17px] font-medium text-slate-900">
-            <RichStem text={currentQuestion.soru_metni} />
-          </div>
-
-          <div className={isFullscreenQuiz ? 'grid grid-cols-1 md:grid-cols-2 gap-2.5' : 'space-y-2.5'}>
-          {OPTION_KEYS.map((key) => {
-            const isSelected = selectedOpt === key;
-            const isCorrectOpt = key === currentQuestion.dogru_cevap;
-
-            let styleClass =
-              'border-slate-200 bg-white hover:border-[#1E3A5F]/50 hover:bg-[#EEF2F7]/35 text-slate-800';
-            let badgeClass = 'bg-slate-100 text-slate-700 border-slate-200';
-
-            if (isRevealed) {
-              if (isCorrectOpt) {
-                styleClass =
-                  'border-emerald-500 bg-emerald-50/80 text-emerald-950 font-medium';
-                badgeClass = 'bg-emerald-600 text-white border-emerald-600';
-              } else if (isSelected && !isCorrectOpt) {
-                styleClass = 'border-rose-400 bg-rose-50/80 text-rose-950';
-                badgeClass = 'bg-rose-600 text-white border-rose-600';
-              } else {
-                styleClass = 'border-slate-200 bg-slate-50/40 text-slate-500';
-              }
-            } else if (isSelected) {
-              styleClass =
-                'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F] font-semibold ring-1 ring-[#1E3A5F]';
-              badgeClass = 'bg-[#1E3A5F] text-white border-[#1E3A5F]';
-            }
-
-            return (
-              <button
-                key={key}
-                onClick={() => handleSelectOption(key)}
-                disabled={isRevealed}
-                className={`flex w-full items-start gap-3 sm:gap-3.5 rounded-xl border p-3.5 sm:p-4 min-h-[54px] text-left text-sm sm:text-[15px] leading-snug transition active:scale-[0.99] ${styleClass} ${
-                  isRevealed ? 'cursor-default' : 'cursor-pointer'
-                }`}
-              >
-                <span
-                  className={`mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border text-xs font-bold ${badgeClass}`}
-                >
-                  {key}
-                </span>
-                <span className="flex-1 pt-0.5">{currentQuestion.siklar[key]}</span>
-                {isRevealed && isCorrectOpt && (
-                  <CheckCircle2 className="h-5 w-5 shrink-0 text-emerald-600 mt-0.5" />
-                )}
-                {isRevealed && isSelected && !isCorrectOpt && (
-                  <XCircle className="h-5 w-5 shrink-0 text-rose-600 mt-0.5" />
-                )}
-              </button>
-            );
-          })}
-          </div>
-        </div>
-
-        {isRevealed && (
-          <div
-            className={`rounded-xl border p-5 space-y-3 ${
-              selectedOpt === currentQuestion.dogru_cevap
-                ? 'border-emerald-200 bg-emerald-50/60'
-                : 'border-rose-200 bg-rose-50/60'
-            }`}
-          >
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <div className="flex items-center gap-2 text-sm font-bold">
-                {selectedOpt === currentQuestion.dogru_cevap ? (
-                  <>
-                    <CheckCircle2 className="h-5 w-5 text-emerald-700" />
-                    <span className="text-emerald-900">Doğru Yanıt!</span>
-                  </>
-                ) : (
-                  <>
-                    <AlertCircle className="h-5 w-5 text-rose-700" />
-                    <span className="text-rose-900">
-                      Yanlış Yanıt — Doğru Cevap: {currentQuestion.dogru_cevap} (Hata
-                      Defteri&apos;ne eklendi)
-                    </span>
-                  </>
-                )}
-              </div>
-
-              {currentOutcome?.clearedFromPool && (
-                <span className="inline-flex items-center gap-1 rounded-full bg-emerald-700 px-3 py-1 text-xs font-bold text-white">
-                  <Sparkles className="h-3.5 w-3.5" />
-                  2/2 Seri — Havuzdan Temizlendi!
-                </span>
-              )}
-              {currentOutcome &&
-                !currentOutcome.clearedFromPool &&
-                currentOutcome.wasInPool &&
-                currentOutcome.newStreak === 1 && (
-                  <span className="rounded-full bg-[#FBF6E6] border border-[#E8D595] px-3 py-1 text-xs font-bold text-[#8E6F10]">
-                    Pekiştirme Serisi: 1/2 (1 doğru daha temizler)
+                {currentOutcome?.clearedFromPool && (
+                  <span className="inline-flex items-center gap-1 rounded-full bg-emerald-700 px-3 py-1 text-xs font-semibold text-white tabular-nums">
+                    <Sparkles className="h-3.5 w-3.5" />
+                    2/2 Seri — Havuzdan Temizlendi!
                   </span>
                 )}
+                {currentOutcome &&
+                  !currentOutcome.clearedFromPool &&
+                  currentOutcome.wasInPool &&
+                  currentOutcome.newStreak === 1 && (
+                    <span className="rounded-full bg-[#F6F1E3] border border-[#E2D5B5] px-3 py-1 text-xs font-semibold text-[#7A5C1B] tabular-nums">
+                      Pekiştirme Serisi: 1/2 (1 doğru daha temizler)
+                    </span>
+                  )}
+              </div>
+
+              <p className="text-sm leading-relaxed text-[#1E2430]">
+                <strong className="text-[#1E3A5F]">Kaynak Çözümü: </strong>
+                {currentQuestion.aciklama}
+              </p>
+
+              <div className="flex flex-wrap gap-1.5 pt-1">
+                {currentQuestion.ilgili_kavramlar.map((tag) => (
+                  <span
+                    key={tag}
+                    className="rounded-full border border-[#E6E2DA] bg-white px-2.5 py-0.5 text-[11px] font-medium text-[#1E3A5F]"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+
+              <p className="border-t border-[#E6E2DA] pt-2.5 text-[11px] text-[#686C74]">
+                <strong className="font-semibold text-[#525866]">Kazanım:</strong>{' '}
+                {currentQuestion.kazanim}
+              </p>
             </div>
-
-            <p className="text-sm leading-relaxed text-slate-800">
-              <strong className="text-[#1E3A5F]">Kaynak Çözümü: </strong>
-              {currentQuestion.aciklama}
-            </p>
-
-            <div className="flex flex-wrap gap-1.5 pt-1">
-              {currentQuestion.ilgili_kavramlar.map((tag) => (
-                <span
-                  key={tag}
-                  className="rounded-full border border-[#1E3A5F]/15 bg-white px-2.5 py-0.5 text-xs font-medium text-[#1E3A5F]"
-                >
-                  {tag}
-                </span>
-              ))}
-            </div>
-          </div>
-        )}
-
-        <div className="flex items-center justify-between border-t border-slate-100 pt-4">
-          <button
-            onClick={() => setCurrentIndex((i) => Math.max(0, i - 1))}
-            disabled={currentIndex === 0}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-40 cursor-pointer"
-          >
-            <ArrowLeft className="h-4 w-4" />
-            Önceki Soru
-          </button>
-
-          <span className="hidden sm:inline text-xs text-slate-400">
-            Kısayollar: A–E şık seçimi • ← / → gezinme
-          </span>
-
-          {currentIndex < activeQuiz.questions.length - 1 ? (
-            <button
-              onClick={() =>
-                setCurrentIndex((i) => Math.min(activeQuiz.questions.length - 1, i + 1))
-              }
-              className="inline-flex items-center gap-1.5 rounded-lg bg-[#1E3A5F] px-4 py-2 text-xs font-semibold text-white hover:bg-[#162C49] cursor-pointer"
-            >
-              Sonraki Soru
-              <ArrowRight className="h-4 w-4" />
-            </button>
-          ) : (
-            <button
-              onClick={handleFinishQuiz}
-              className="inline-flex items-center gap-1.5 rounded-lg bg-[#C9A227] px-5 py-2 text-xs font-bold text-slate-950 hover:bg-[#D8B238] cursor-pointer"
-            >
-              Sonuçları Gör
-              <CheckCircle2 className="h-4 w-4" />
-            </button>
           )}
-        </div>
-      </div>
 
-      <div className="rounded-xl border border-slate-200 bg-white p-4">
-        <div className="flex flex-wrap items-center gap-1.5">
-          {activeQuiz.questions.map((q, idx) => {
-            const ans = answers[q.id];
-            const flagged = Boolean(state.errorPool[q.id]?.reasons.includes('unsure'));
-            const isCurrent = idx === currentIndex;
+          <div className="flex items-center justify-between border-t border-[#E6E2DA] pt-4">
+            <button
+              onClick={() => setCurrentIndex((i) => Math.max(0, i - 1))}
+              disabled={currentIndex === 0}
+              className="inline-flex items-center gap-1.5 rounded-xl border border-[#E6E2DA] bg-white px-4 py-2 text-xs font-semibold text-[#1E2430] hover:bg-[#F8F7F4] disabled:opacity-40 cursor-pointer"
+            >
+              <ArrowLeft className="h-4 w-4" />
+              Önceki Soru
+            </button>
 
-            let pillClass = 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50';
-            if (ans) {
-              if (activeQuiz.mode === 'study') {
-                pillClass =
-                  ans === q.dogru_cevap
-                    ? 'border-emerald-300 bg-emerald-50 text-emerald-800 font-bold'
-                    : 'border-rose-300 bg-rose-50 text-rose-800 font-bold';
-              } else {
-                pillClass = 'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F] font-bold';
-              }
-            }
+            <span className="hidden sm:inline text-[11px] text-[#686C74]">
+              Kısayollar: A–E şık seçimi • ← / → gezinme
+            </span>
 
-            return (
+            {currentIndex < activeQuiz.questions.length - 1 ? (
               <button
-                key={q.id}
-                onClick={() => setCurrentIndex(idx)}
-                className={`relative inline-flex h-8 w-8 items-center justify-center rounded-lg border text-xs transition cursor-pointer ${pillClass} ${
-                  isCurrent ? 'ring-2 ring-[#C9A227] ring-offset-1' : ''
-                }`}
+                onClick={() =>
+                  setCurrentIndex((i) => Math.min(activeQuiz.questions.length - 1, i + 1))
+                }
+                className="inline-flex items-center gap-1.5 rounded-xl bg-[#1E3A5F] px-4 py-2 text-xs font-semibold text-white hover:bg-[#162C49] cursor-pointer"
               >
-                {idx + 1}
-                {flagged && (
-                  <span className="absolute -top-1 -right-1 h-2.5 w-2.5 rounded-full bg-amber-500 border border-white" />
-                )}
+                Sonraki Soru
+                <ArrowRight className="h-4 w-4" />
               </button>
-            );
-          })}
+            ) : (
+              <button
+                onClick={handleFinishQuiz}
+                className="inline-flex items-center gap-1.5 rounded-xl bg-[#9E7B2F] px-5 py-2 text-xs font-semibold text-white hover:bg-[#7A5C1B] cursor-pointer"
+              >
+                Sonuçları Gör
+                <CheckCircle2 className="h-4 w-4" />
+              </button>
+            )}
+          </div>
         </div>
       </div>
     </div>

@@ -254,20 +254,20 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
             <h1 className="font-academic text-xl sm:text-2xl font-bold text-[#1E3A5F]">
               Konu Anlatımı
             </h1>
-            <span className="text-xs font-medium text-slate-500 tabular-nums">
+            <span className="text-xs font-medium text-[#686C74] tabular-nums">
               {completedCount}/{portalData.lessons.length} tamamlandı
             </span>
           </div>
 
           <div className="flex items-center gap-2">
-            <div className="inline-flex rounded-lg border border-slate-200 bg-white p-0.5 text-xs font-semibold">
+            <div className="inline-flex rounded-lg border border-[#E6E2DA] bg-white p-0.5 text-xs font-semibold">
               <button
                 type="button"
                 onClick={() => setViewMode('lessons')}
                 className={`inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 transition cursor-pointer ${
                   viewMode === 'lessons'
                     ? 'bg-[#1E3A5F] text-white'
-                    : 'text-slate-600 hover:text-slate-900'
+                    : 'text-[#52555A] hover:text-[#1A1D21]'
                 }`}
               >
                 <BookOpen className="h-3.5 w-3.5" />
@@ -279,7 +279,7 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                 className={`inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 transition cursor-pointer ${
                   viewMode === 'codes'
                     ? 'bg-[#1E3A5F] text-white'
-                    : 'text-slate-600 hover:text-slate-900'
+                    : 'text-[#52555A] hover:text-[#1A1D21]'
                 }`}
               >
                 <KeyRound className="h-3.5 w-3.5" />
@@ -298,7 +298,7 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
               className={`shrink-0 whitespace-nowrap rounded-full px-3 py-1.5 text-xs font-semibold transition cursor-pointer ${
                 selectedSubject === 'all'
                   ? 'bg-[#1E3A5F] text-white'
-                  : 'border border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                  : 'border border-[#E6E2DA] bg-white text-[#52555A] hover:bg-[#F8F7F4]'
               }`}
             >
               Tümü
@@ -311,7 +311,7 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                 className={`shrink-0 whitespace-nowrap rounded-full px-3 py-1.5 text-xs font-semibold transition cursor-pointer ${
                   selectedSubject === s.id
                     ? 'bg-[#1E3A5F] text-white'
-                    : 'border border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                    : 'border border-[#E6E2DA] bg-white text-[#52555A] hover:bg-[#F8F7F4]'
                 }`}
               >
                 {s.shortName}
@@ -323,12 +323,12 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                 onClick={() => setOnlyBookmarked((v) => !v)}
                 className={`shrink-0 whitespace-nowrap inline-flex items-center gap-1 rounded-full border px-3 py-1.5 text-xs font-semibold transition cursor-pointer ${
                   onlyBookmarked
-                    ? 'border-amber-300 bg-amber-50 text-amber-900'
-                    : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                    ? 'border-[#E2D5B5] bg-[#F6F1E3] text-[#7A5C1B]'
+                    : 'border-[#E6E2DA] bg-white text-[#52555A] hover:bg-[#F8F7F4]'
                 }`}
               >
                 <Star
-                  className={`h-3 w-3 ${onlyBookmarked ? 'fill-amber-500 text-amber-500' : ''}`}
+                  className={`h-3 w-3 ${onlyBookmarked ? 'fill-[#9E7B2F] text-[#9E7B2F]' : ''}`}
                 />
                 Yer İmli ({bookmarkCount})
               </button>
@@ -336,19 +336,19 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
           </div>
 
           <div className="relative w-full sm:w-60 shrink-0">
-            <Search className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-slate-400" />
+            <Search className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[#686C74]" />
             <input
               type="text"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Konu veya şifre ara..."
-              className="w-full rounded-lg border border-slate-200 bg-white py-1.5 pl-8 pr-7 text-xs text-slate-800 placeholder:text-slate-400 focus:border-[#1E3A5F] focus:outline-none"
+              className="w-full rounded-lg border border-[#E6E2DA] bg-white py-1.5 pl-8 pr-7 text-xs text-[#1A1D21] placeholder:text-[#686C74] focus:border-[#1E3A5F] focus:outline-none"
             />
             {search && (
               <button
                 type="button"
                 onClick={() => setSearch('')}
-                className="absolute right-2 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 cursor-pointer"
+                className="absolute right-2 top-1/2 -translate-y-1/2 text-[#686C74] hover:text-[#1A1D21] cursor-pointer"
                 aria-label="Aramayı temizle"
               >
                 <X className="h-3.5 w-3.5" />
@@ -361,8 +361,8 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
       {/* VIEW MODE 2: ACTIVE-RECALL MNEMONIC CODES DIRECTORY */}
       {viewMode === 'codes' ? (
         <div className="space-y-4">
-          <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-200 bg-white px-4 py-3">
-            <span className="text-xs font-medium text-slate-600">
+          <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[#E6E2DA] bg-white px-4 py-3">
+            <span className="text-xs font-medium text-[#52555A]">
               Açılımları gizleyip şifreye dokunarak kendini hızlıca test edebilirsin.
             </span>
             <button
@@ -374,7 +374,7 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
               className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 text-xs font-semibold transition cursor-pointer ${
                 hideCodeAnswers
                   ? 'border-[#1E3A5F] bg-[#1E3A5F] text-white'
-                  : 'border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100'
+                  : 'border-[#E6E2DA] bg-[#F8F7F4] text-[#52555A] hover:bg-[#F2EFE9]'
               }`}
             >
               {hideCodeAnswers ? (
@@ -401,7 +401,7 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
             return (
               <section
                 key={subj.id}
-                className="rounded-xl border border-slate-200 bg-white overflow-hidden"
+                className="rounded-xl border border-[#E6E2DA] bg-white overflow-hidden"
               >
                 <button
                   type="button"
@@ -411,7 +411,7 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                       [subj.id]: !prev[subj.id],
                     }))
                   }
-                  className="flex w-full items-center justify-between gap-2 px-4 py-3 text-left hover:bg-slate-50/70 transition cursor-pointer"
+                  className="flex w-full items-center justify-between gap-2 px-4 py-3 text-left hover:bg-[#F8F7F4] transition cursor-pointer"
                 >
                   <div className="flex items-center gap-2">
                     <span className="rounded bg-[#1E3A5F] px-2 py-0.5 text-[11px] font-bold text-white">
@@ -420,19 +420,19 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                     <h2 className="font-academic text-base font-bold text-[#1E3A5F]">
                       {subj.name}
                     </h2>
-                    <span className="text-xs text-slate-500">
+                    <span className="text-xs text-[#686C74]">
                       ({subjLessons.length} konu)
                     </span>
                   </div>
                   {isCollapsed ? (
-                    <ChevronDown className="h-4 w-4 text-slate-400" />
+                    <ChevronDown className="h-4 w-4 text-[#686C74]" />
                   ) : (
-                    <ChevronUp className="h-4 w-4 text-slate-400" />
+                    <ChevronUp className="h-4 w-4 text-[#686C74]" />
                   )}
                 </button>
 
                 {!isCollapsed && (
-                  <div className="border-t border-slate-100 divide-y divide-slate-100">
+                  <div className="border-t border-[#E6E2DA] divide-y divide-[#E6E2DA]/70">
                     {subjLessons.map((lesson) => {
                       const inlineItems = lesson.kilit_maddeler.filter((m) =>
                         Boolean(m.kodlama)
@@ -443,7 +443,7 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                       return (
                         <div key={lesson.id} className="p-4 space-y-2.5">
                           <div className="flex items-center justify-between gap-2">
-                            <h3 className="text-sm font-bold text-slate-900">
+                            <h3 className="text-sm font-bold text-[#1A1D21]">
                               {lesson.baslik}
                             </h3>
                             <button
@@ -466,19 +466,19 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                                 [mainKey]: !p[mainKey],
                               }))
                             }
-                            className={`border-l-2 border-[#C9A227] pl-3 py-1 space-y-1 ${
-                              hideCodeAnswers ? 'cursor-pointer hover:bg-amber-50/40 rounded-r' : ''
+                            className={`border-l-[3px] border-[#9E7B2F] pl-3 py-1 space-y-1 ${
+                              hideCodeAnswers ? 'cursor-pointer hover:bg-[#F6F1E3]/45 rounded-r' : ''
                             }`}
                           >
                             <div className="text-xs font-bold text-[#1E3A5F]">
                               {lesson.hafiza_sifresi.kod}
                             </div>
                             {mainHidden ? (
-                              <p className="text-xs italic text-slate-400">
+                              <span className="inline-block rounded bg-[#F2EFE9] px-2.5 py-1 text-xs text-[#686C74]">
                                 Açılımı görmek için dokun...
-                              </p>
+                              </span>
                             ) : (
-                              <p className="text-xs sm:text-sm leading-relaxed text-slate-700">
+                              <p className="text-xs sm:text-sm leading-relaxed text-[#52555A]">
                                 {lesson.hafiza_sifresi.acilim}
                               </p>
                             )}
@@ -500,24 +500,24 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                                         [subKey]: !p[subKey],
                                       }))
                                     }
-                                    className={`rounded-lg border border-slate-100 bg-slate-50/60 px-3 py-2 space-y-0.5 ${
+                                    className={`rounded-lg border border-[#E6E2DA] bg-[#F8F7F4] px-3 py-2 space-y-0.5 ${
                                       hideCodeAnswers
-                                        ? 'cursor-pointer hover:border-[#C9A227]/60'
+                                        ? 'cursor-pointer hover:border-[#9E7B2F]/60'
                                         : ''
                                     }`}
                                   >
                                     <div className="text-xs font-bold text-[#1E3A5F]">
                                       {m.kodlama!.kod}
                                     </div>
-                                    <div className="text-[11px] font-medium text-slate-500">
+                                    <div className="text-[11px] font-medium text-[#686C74]">
                                       {m.baslik}
                                     </div>
                                     {subHidden ? (
-                                      <p className="text-xs italic text-slate-400">
+                                      <span className="inline-block rounded bg-[#F2EFE9] px-2.5 py-1 text-xs text-[#686C74]">
                                         Dokun ve kontrol et...
-                                      </p>
+                                      </span>
                                     ) : (
-                                      <p className="text-xs leading-relaxed text-slate-700">
+                                      <p className="text-xs leading-relaxed text-[#52555A]">
                                         {m.kodlama!.acilim}
                                       </p>
                                     )}
@@ -542,16 +542,16 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
             <button
               type="button"
               onClick={() => setMobileListOpen((v) => !v)}
-              className="flex w-full items-center justify-between gap-2 rounded-xl border border-slate-200 bg-white px-4 py-3 text-left text-xs font-bold text-[#1E3A5F] cursor-pointer"
+              className="flex w-full items-center justify-between gap-2 rounded-xl border border-[#E6E2DA] bg-white px-4 py-3 text-left text-xs font-bold text-[#1E3A5F] cursor-pointer"
             >
               <span className="truncate">
                 Konu Listesi ({filteredLessons.length}) —{' '}
                 {activeLesson?.baslik ?? 'Konu Seç'}
               </span>
               {mobileListOpen ? (
-                <ChevronUp className="h-4 w-4 shrink-0 text-slate-400" />
+                <ChevronUp className="h-4 w-4 shrink-0 text-[#686C74]" />
               ) : (
-                <ChevronDown className="h-4 w-4 shrink-0 text-slate-400" />
+                <ChevronDown className="h-4 w-4 shrink-0 text-[#686C74]" />
               )}
             </button>
           </div>
@@ -561,10 +561,10 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
             <aside
               className={`${
                 mobileListOpen ? 'block' : 'hidden'
-              } lg:block lg:col-span-3 lg:sticky lg:top-20 rounded-xl border border-slate-200 bg-white p-2 max-h-[65vh] lg:max-h-[calc(100vh-110px)] overflow-y-auto space-y-0.5`}
+              } lg:block lg:col-span-3 lg:sticky lg:top-20 rounded-xl border border-[#E6E2DA] bg-white p-2 max-h-[65vh] lg:max-h-[calc(100vh-110px)] overflow-y-auto space-y-0.5`}
             >
               {filteredLessons.length === 0 ? (
-                <div className="p-5 text-center text-xs text-slate-500">
+                <div className="p-5 text-center text-xs text-[#686C74]">
                   {onlyBookmarked
                     ? 'Henüz yer imli konu yok.'
                     : 'Aramanıza uygun konu bulunamadı.'}
@@ -583,17 +583,17 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                       onClick={() => handleSelectLesson(lesson)}
                       className={`flex w-full items-start justify-between gap-2 rounded-lg px-3 py-2.5 text-left transition cursor-pointer ${
                         isSelected
-                          ? 'bg-[#EEF2F7] text-[#1E3A5F]'
-                          : 'text-slate-700 hover:bg-slate-50'
+                          ? 'border-l-2 border-[#1E3A5F] bg-[#EDF1F6] text-[#1E3A5F]'
+                          : 'border-l-2 border-transparent text-[#52555A] hover:bg-[#F8F7F4]'
                       }`}
                     >
                       <div className="min-w-0 space-y-0.5">
-                        <div className="text-[11px] font-semibold text-slate-500">
+                        <div className="text-[11px] font-semibold text-[#686C74]">
                           {subj?.code}
                         </div>
                         <div
                           className={`text-xs leading-snug ${
-                            isSelected ? 'font-bold text-[#1E3A5F]' : 'font-medium'
+                            isSelected ? 'font-bold text-[#1E3A5F]' : 'font-medium text-[#1A1D21]'
                           }`}
                         >
                           {lesson.baslik}
@@ -601,7 +601,7 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                       </div>
                       <div className="flex items-center gap-1 shrink-0 pt-0.5">
                         {isMarked && (
-                          <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-500" />
+                          <Star className="h-3.5 w-3.5 fill-[#9E7B2F] text-[#9E7B2F]" />
                         )}
                         {isDone && <Check className="h-3.5 w-3.5 text-emerald-600" />}
                       </div>
@@ -614,15 +614,15 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
             {/* Right Calm Textbook Reading Pane */}
             <div className="lg:col-span-9">
               {!activeLesson ? (
-                <div className="rounded-xl border border-slate-200 bg-white p-10 text-center text-sm text-slate-500">
+                <div className="rounded-xl border border-[#E6E2DA] bg-white p-10 text-center text-sm text-[#686C74]">
                   Okumak için listeden bir konu seçin.
                 </div>
               ) : (
-                <article className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-8 space-y-7">
+                <article className="rounded-2xl border border-[#E6E2DA] bg-white p-5 sm:p-8 space-y-7">
                   {/* Lesson Header */}
-                  <header className="space-y-4 border-b border-slate-100 pb-5">
+                  <header className="space-y-4 border-b border-[#E6E2DA] pb-5">
                     <div className="flex flex-wrap items-center justify-between gap-2">
-                      <div className="flex items-center gap-2 text-xs text-slate-500">
+                      <div className="flex items-center gap-2 text-xs text-[#686C74]">
                         <span className="font-bold text-[#1E3A5F]">
                           {SUBJECT_MAP[activeLesson.ders_id]?.name}
                         </span>
@@ -637,10 +637,11 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                         <button
                           type="button"
                           onClick={() => handleAskNotUnderstood('simple')}
-                          className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition cursor-pointer ${
+                          aria-label="Basit anlatımı aç"
+                          className={`inline-flex min-h-[36px] items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition cursor-pointer ${
                             showSimplePanel
-                              ? 'border-[#C9A227] bg-[#FBF6E6] text-[#7D610C]'
-                              : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                              ? 'border-[#E2D5B5] bg-[#F6F1E3] text-[#7A5C1B]'
+                              : 'border-[#E6E2DA] bg-white text-[#52555A] hover:bg-[#F8F7F4]'
                           }`}
                         >
                           <HelpCircle className="h-3.5 w-3.5" />
@@ -649,32 +650,33 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                         <button
                           type="button"
                           onClick={() => setShowNoteBox((v) => !v)}
-                          className={`relative inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition cursor-pointer ${
+                          aria-label="Kişisel notumu aç veya kapat"
+                          className={`relative inline-flex min-h-[36px] items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition cursor-pointer ${
                             showNoteBox || hasNoteForActive
-                              ? 'border-[#1E3A5F]/30 bg-[#EEF2F7] text-[#1E3A5F]'
-                              : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                              ? 'border-[#1E3A5F]/30 bg-[#EDF1F6] text-[#1E3A5F]'
+                              : 'border-[#E6E2DA] bg-white text-[#52555A] hover:bg-[#F8F7F4]'
                           }`}
                         >
                           <NotebookPen className="h-3.5 w-3.5" />
                           Notum
                           {hasNoteForActive && (
-                            <span className="h-1.5 w-1.5 rounded-full bg-[#C9A227]" />
+                            <span className="h-1.5 w-1.5 rounded-full bg-[#9E7B2F]" />
                           )}
                         </button>
                         <button
                           type="button"
                           onClick={() => toggleBookmark(activeLesson.id)}
                           aria-label="Yer imi ekle veya kaldır"
-                          className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition cursor-pointer ${
+                          className={`inline-flex min-h-[36px] items-center justify-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition cursor-pointer ${
                             bookmarks[activeLesson.id]
-                              ? 'border-amber-300 bg-amber-50 text-amber-800'
-                              : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                              ? 'border-[#E2D5B5] bg-[#F6F1E3] text-[#7A5C1B]'
+                              : 'border-[#E6E2DA] bg-white text-[#52555A] hover:bg-[#F8F7F4]'
                           }`}
                         >
                           <Star
                             className={`h-3.5 w-3.5 ${
                               bookmarks[activeLesson.id]
-                                ? 'fill-amber-400 text-amber-500'
+                                ? 'fill-[#9E7B2F] text-[#9E7B2F]'
                                 : ''
                             }`}
                           />
@@ -682,10 +684,15 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                         <button
                           type="button"
                           onClick={() => onToggleCompleted(activeLesson.id)}
-                          className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition cursor-pointer ${
+                          aria-label={
+                            state.completedLessons[activeLesson.id]
+                              ? 'Tamamlandı işaretini kaldır'
+                              : 'Konuyu tamamlandı olarak işaretle'
+                          }
+                          className={`inline-flex min-h-[36px] items-center justify-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition cursor-pointer ${
                             state.completedLessons[activeLesson.id]
                               ? 'border-emerald-300 bg-emerald-50 text-emerald-800'
-                              : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                              : 'border-[#E6E2DA] bg-white text-[#52555A] hover:bg-[#F8F7F4]'
                           }`}
                         >
                           <CheckCircle2 className="h-3.5 w-3.5" />
@@ -702,7 +709,7 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                       <h2 className="font-academic text-2xl sm:text-[26px] font-bold leading-snug text-[#1E3A5F]">
                         {activeLesson.baslik}
                       </h2>
-                      <p className="text-sm text-slate-500">
+                      <p className="text-sm text-[#686C74]">
                         {activeLesson.alt_baslik}
                       </p>
                     </div>
@@ -710,15 +717,15 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
 
                   {/* Collapsible Personal Note (hidden by default so reading starts immediately) */}
                   {showNoteBox && (
-                    <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-3.5 space-y-1.5">
+                    <div className="rounded-xl border border-[#E6E2DA] bg-[#F8F7F4] p-3.5 space-y-1.5">
                       <div className="flex items-center justify-between">
-                        <label className="text-xs font-semibold text-slate-600">
+                        <label className="text-xs font-semibold text-[#52555A]">
                           Kişisel Notum (bu cihazda saklanır)
                         </label>
                         <button
                           type="button"
                           onClick={() => setShowNoteBox(false)}
-                          className="text-xs text-slate-500 hover:text-slate-800 cursor-pointer"
+                          className="text-xs text-[#686C74] hover:text-[#1A1D21] cursor-pointer"
                         >
                           Kapat
                         </button>
@@ -728,17 +735,17 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                         value={notes[activeLesson.id] ?? ''}
                         onChange={(e) => updateNote(activeLesson.id, e.target.value)}
                         placeholder="Bu konuyla ilgili kendi hatırlatmanı veya şifreni yaz..."
-                        className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-800 placeholder:text-slate-400 focus:border-[#1E3A5F] focus:outline-none"
+                        className="w-full rounded-lg border border-[#E6E2DA] bg-white px-3 py-2 text-sm text-[#1A1D21] placeholder:text-[#686C74] focus:border-[#1E3A5F] focus:outline-none"
                       />
                     </div>
                   )}
 
                   {/* "Basit Anlat" Drawer (calm single-border, zero dead inputs when AI is off) */}
                   {showSimplePanel && (
-                    <div className="rounded-xl border border-[#E8D595] bg-[#FBF6E6]/40 p-4 sm:p-5 space-y-4">
+                    <div className="rounded-xl border border-[#E2D5B5] bg-[#F6F1E3]/55 p-4 sm:p-5 space-y-4">
                       <div className="flex items-center justify-between gap-2">
                         <div className="flex items-center gap-2">
-                          <Sparkles className="h-4 w-4 text-[#8E6F10]" />
+                          <Sparkles className="h-4 w-4 text-[#7A5C1B]" />
                           <h3 className="text-sm font-bold text-[#1E3A5F]">
                             Sadeleştirilmiş Anlatım
                           </h3>
@@ -746,7 +753,7 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                         <button
                           type="button"
                           onClick={() => setShowSimplePanel(false)}
-                          className="text-xs font-semibold text-slate-500 hover:text-slate-800 cursor-pointer"
+                          className="text-xs font-semibold text-[#686C74] hover:text-[#1A1D21] cursor-pointer"
                         >
                           Kapat
                         </button>
@@ -760,7 +767,7 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                               value={confusionInput}
                               onChange={(e) => setConfusionInput(e.target.value)}
                               placeholder="Takıldığın noktayı yaz (isteğe bağlı)..."
-                              className="flex-1 rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs text-slate-800 focus:border-[#1E3A5F] focus:outline-none"
+                              className="flex-1 rounded-lg border border-[#E6E2DA] bg-white px-3 py-2 text-xs text-[#1A1D21] placeholder:text-[#686C74] focus:border-[#1E3A5F] focus:outline-none"
                             />
                             <div className="flex flex-wrap gap-1.5">
                               <button
@@ -780,7 +787,7 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                                 type="button"
                                 onClick={() => handleAskNotUnderstood('deeper_visual')}
                                 disabled={aiLoading}
-                                className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-[#1E3A5F] hover:bg-slate-50 disabled:opacity-60 cursor-pointer"
+                                className="inline-flex items-center gap-1 rounded-lg border border-[#E6E2DA] bg-white px-3 py-2 text-xs font-semibold text-[#1E3A5F] hover:bg-[#F8F7F4] disabled:opacity-60 cursor-pointer"
                               >
                                 <Eye className="h-3.5 w-3.5" />
                                 Şema Çiz
@@ -789,7 +796,7 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                                 type="button"
                                 onClick={() => handleAskNotUnderstood('another_example')}
                                 disabled={aiLoading}
-                                className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-[#1E3A5F] hover:bg-slate-50 disabled:opacity-60 cursor-pointer"
+                                className="inline-flex items-center gap-1 rounded-lg border border-[#E6E2DA] bg-white px-3 py-2 text-xs font-semibold text-[#1E3A5F] hover:bg-[#F8F7F4] disabled:opacity-60 cursor-pointer"
                               >
                                 <RefreshCw className="h-3.5 w-3.5" />
                                 Başka Örnek
@@ -805,21 +812,21 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
 
                           {aiLoading && (
                             <div className="flex items-center gap-2 py-2 text-xs font-medium text-[#1E3A5F]">
-                              <Loader2 className="h-4 w-4 animate-spin text-[#C9A227]" />
+                              <Loader2 className="h-4 w-4 animate-spin text-[#9E7B2F]" />
                               Konu içeriğinden sade anlatım hazırlanıyor...
                             </div>
                           )}
 
                           {liveExplainForThisLesson && (
-                            <div className="space-y-3 rounded-xl border border-slate-200 bg-white p-4">
+                            <div className="space-y-3 rounded-xl border border-[#E6E2DA] bg-white p-4">
                               <div className="text-sm font-bold text-[#1E3A5F]">
                                 {liveExplainForThisLesson.data.headline}
                               </div>
-                              <p className="text-sm leading-relaxed text-slate-800">
+                              <p className="text-sm leading-relaxed text-[#1A1D21]">
                                 {liveExplainForThisLesson.data.simpleExplanation}
                               </p>
                               {liveExplainForThisLesson.data.keyTakeaways.length > 0 && (
-                                <ol className="list-decimal pl-5 space-y-1 text-sm text-slate-700">
+                                <ol className="list-decimal pl-5 space-y-1 text-sm text-[#52555A]">
                                   {liveExplainForThisLesson.data.keyTakeaways.map((ad, idx) => (
                                     <li key={idx}>{ad}</li>
                                   ))}
@@ -827,15 +834,15 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                               )}
                               {liveExplainForThisLesson.data.svgDiagram && (
                                 <div
-                                  className="overflow-x-auto rounded-lg border border-slate-100 bg-slate-50/60 p-3"
+                                  className="overflow-x-auto rounded-lg border border-[#E6E2DA] bg-[#F8F7F4] p-3"
                                   dangerouslySetInnerHTML={{
                                     __html: liveExplainForThisLesson.data.svgDiagram,
                                   }}
                                 />
                               )}
                               {liveExplainForThisLesson.data.mnemonic?.code && (
-                                <div className="border-l-2 border-[#C9A227] pl-3 text-xs text-slate-700">
-                                  <strong className="text-[#8E6F10]">
+                                <div className="border-l-[3px] border-[#9E7B2F] pl-3 text-xs text-[#52555A]">
+                                  <strong className="text-[#7A5C1B]">
                                     {liveExplainForThisLesson.data.mnemonic.code}:{' '}
                                   </strong>
                                   {liveExplainForThisLesson.data.mnemonic.breakdown}
@@ -845,7 +852,7 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                           )}
                         </>
                       ) : (
-                        <div className="flex items-center justify-between gap-2 text-xs text-slate-600">
+                        <div className="flex items-center justify-between gap-2 text-xs text-[#52555A]">
                           <span>Yerleşik 3 adımlı özet gösteriliyor.</span>
                           <button
                             type="button"
@@ -859,11 +866,11 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
 
                       {/* Built-in Instant Summary */}
                       {!liveExplainForThisLesson && (
-                        <div className="space-y-2.5 rounded-xl border border-slate-200 bg-white p-4">
-                          <p className="text-sm leading-relaxed text-slate-800">
+                        <div className="space-y-2.5 rounded-xl border border-[#E6E2DA] bg-white p-4">
+                          <p className="text-sm leading-relaxed text-[#1A1D21]">
                             {activeLesson.basit_anlatim.ozet}
                           </p>
-                          <ol className="list-decimal pl-5 space-y-1 text-sm leading-relaxed text-slate-700">
+                          <ol className="list-decimal pl-5 space-y-1 text-sm leading-relaxed text-[#52555A]">
                             {activeLesson.basit_anlatim.adimlar.map((step, idx) => (
                               <li key={idx}>{step}</li>
                             ))}
@@ -877,44 +884,44 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                   <div className="max-w-3xl space-y-7">
                     {/* Summary */}
                     <section className="space-y-2">
-                      <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                      <h3 className="text-xs font-bold uppercase tracking-wider text-[#686C74]">
                         Konu Özeti
                       </h3>
-                      <p className="text-[15px] sm:text-base leading-7 text-slate-800">
+                      <p className="text-[15px] sm:text-base leading-7 text-[#1A1D21]">
                         {activeLesson.ozet}
                       </p>
                     </section>
 
-                    {/* Memory Code Callout (clean left-border, no heavy box) */}
-                    <section className="border-l-4 border-[#C9A227] bg-[#FBF6E6]/45 rounded-r-xl px-4 py-3.5 space-y-1.5">
-                      <div className="flex items-center gap-2 text-xs font-bold text-[#8E6F10]">
+                    {/* Memory Code Callout (clean left-border, calm surface) */}
+                    <section className="border-l-[3px] border-[#9E7B2F] bg-[#F6F1E3]/50 rounded-r-xl px-4 py-3.5 space-y-1.5">
+                      <div className="flex items-center gap-2 text-xs font-bold text-[#7A5C1B]">
                         <span>Hafıza Şifresi</span>
-                        <span className="rounded bg-[#1E3A5F] px-2 py-0.5 text-xs font-bold text-[#F3DE9A]">
+                        <span className="rounded bg-[#1E3A5F] px-2 py-0.5 text-xs font-bold text-[#F6F1E3]">
                           {activeLesson.hafiza_sifresi.kod}
                         </span>
                       </div>
-                      <p className="text-sm leading-relaxed text-slate-800">
+                      <p className="text-sm leading-relaxed text-[#1A1D21]">
                         {activeLesson.hafiza_sifresi.acilim}
                       </p>
                     </section>
 
                     {/* Key Points (numbered clean textbook blocks, no 2-column gray boxes) */}
                     <section className="space-y-4">
-                      <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                      <h3 className="text-xs font-bold uppercase tracking-wider text-[#686C74]">
                         Kilit Noktalar
                       </h3>
-                      <div className="divide-y divide-slate-100">
+                      <div className="divide-y divide-[#E6E2DA]/70">
                         {activeLesson.kilit_maddeler.map((item, idx) => (
-                          <div key={idx} className="py-4 first:pt-0 last:pb-0 space-y-2">
+                          <div key={idx} className="py-5 first:pt-0 last:pb-0 space-y-2">
                             <h4 className="text-[15px] font-bold text-[#1E3A5F]">
                               {idx + 1}. {item.baslik}
                             </h4>
-                            <p className="text-[15px] leading-7 text-slate-700">
+                            <p className="text-[15px] leading-[1.75] text-[#52555A]">
                               {item.icerik}
                             </p>
                             {item.kodlama && (
-                              <div className="border-l-2 border-[#C9A227] pl-3 py-0.5 text-xs text-slate-700">
-                                <span className="font-bold text-[#8E6F10]">
+                              <div className="border-l-[3px] border-[#9E7B2F] pl-3 py-0.5 text-xs text-[#52555A]">
+                                <span className="font-bold text-[#7A5C1B]">
                                   Kodlama ({item.kodlama.kod}):{' '}
                                 </span>
                                 {item.kodlama.acilim}
@@ -930,17 +937,17 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
 
                     {/* Daily Life Example & Exam Trap (clean left-border callouts) */}
                     <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-                      <div className="border-l-4 border-[#1E3A5F] bg-[#EEF2F7]/45 rounded-r-xl px-4 py-3.5 space-y-1.5">
+                      <div className="border-l-[3px] border-[#1E3A5F] bg-[#EDF1F6]/50 rounded-r-xl px-4 py-3.5 space-y-1.5">
                         <div className="flex items-center gap-1.5 text-xs font-bold text-[#1E3A5F]">
-                          <Lightbulb className="h-3.5 w-3.5 text-[#C9A227]" />
+                          <Lightbulb className="h-3.5 w-3.5 text-[#9E7B2F]" />
                           {activeLesson.gunluk_hayat_ornegi.baslik}
                         </div>
-                        <p className="text-sm leading-relaxed text-slate-800">
+                        <p className="text-sm leading-relaxed text-[#1A1D21]">
                           {activeLesson.gunluk_hayat_ornegi.senaryo}
                         </p>
                       </div>
 
-                      <div className="border-l-4 border-rose-500 bg-rose-50/45 rounded-r-xl px-4 py-3.5 space-y-1.5">
+                      <div className="border-l-[3px] border-rose-500 bg-rose-50/35 rounded-r-xl px-4 py-3.5 space-y-1.5">
                         <div className="flex items-center gap-1.5 text-xs font-bold text-rose-800">
                           <AlertTriangle className="h-3.5 w-3.5" />
                           ÖSYM Sınav Tuzağı
@@ -952,11 +959,11 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                     </div>
 
                     {/* Interactive Mini Check */}
-                    <section className="rounded-xl border border-slate-200 bg-slate-50/40 p-4 sm:p-5 space-y-3">
+                    <section className="rounded-xl border border-[#E6E2DA] bg-[#F8F7F4] p-4 sm:p-5 space-y-3">
                       <div className="text-xs font-bold uppercase tracking-wider text-[#1E3A5F]">
                         Hızlı Kavrama Kontrolü
                       </div>
-                      <div className="text-sm sm:text-[15px] font-semibold text-slate-900 leading-relaxed">
+                      <div className="text-sm sm:text-[15px] font-semibold text-[#1A1D21] leading-relaxed">
                         <RichStem text={activeLesson.mini_kontrol.soru} />
                       </div>
                       <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
@@ -965,14 +972,14 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                           const isPicked = picked === idx;
                           const isRight = idx === activeLesson.mini_kontrol.dogru_index;
                           let cls =
-                            'border-slate-200 bg-white text-slate-800 hover:border-[#1E3A5F]/40';
+                            'border-[#E6E2DA] bg-white text-[#1A1D21] hover:border-[#1E3A5F]/40';
                           if (picked !== undefined) {
                             if (isRight)
                               cls =
                                 'border-emerald-400 bg-emerald-50 font-semibold text-emerald-900';
                             else if (isPicked)
                               cls = 'border-rose-400 bg-rose-50 font-semibold text-rose-900';
-                            else cls = 'border-slate-200 bg-white text-slate-400';
+                            else cls = 'border-[#E6E2DA] bg-white text-[#686C74]';
                           }
                           return (
                             <button
@@ -995,7 +1002,7 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                         })}
                       </div>
                       {miniSelected[activeLesson.id] !== undefined && (
-                        <div className="rounded-lg bg-[#EEF2F7]/70 px-3.5 py-2.5 text-xs sm:text-sm text-slate-800 leading-relaxed">
+                        <div className="rounded-lg bg-[#EDF1F6] px-3.5 py-2.5 text-xs sm:text-sm text-[#1A1D21] leading-relaxed">
                           <strong className="text-[#1E3A5F]">Açıklama: </strong>
                           {activeLesson.mini_kontrol.aciklama}
                         </div>
@@ -1004,12 +1011,12 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                   </div>
 
                   {/* Bottom Navigation Bar: Prev / AI Quiz / Next */}
-                  <footer className="flex flex-wrap items-center justify-between gap-2.5 border-t border-slate-100 pt-5">
+                  <footer className="flex flex-wrap items-center justify-between gap-2.5 border-t border-[#E6E2DA] pt-5">
                     <button
                       type="button"
                       disabled={!prevLesson}
                       onClick={() => prevLesson && handleSelectLesson(prevLesson)}
-                      className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-[#E6E2DA] bg-white px-3.5 py-2 text-xs font-semibold text-[#52555A] hover:bg-[#F8F7F4] disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
                     >
                       <ArrowLeft className="h-3.5 w-3.5" />
                       Önceki Konu
@@ -1025,10 +1032,10 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                           activeLesson.baslik
                         )
                       }
-                      className={`inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-semibold transition cursor-pointer ${
+                      className={`order-first sm:order-none w-full sm:w-auto justify-center inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-xs font-semibold transition cursor-pointer ${
                         aiHealth?.aiConfigured
                           ? 'bg-[#1E3A5F] text-white hover:bg-[#162C49]'
-                          : 'border border-slate-200 bg-slate-50 text-slate-600 hover:bg-slate-100'
+                          : 'border border-[#E6E2DA] bg-[#F8F7F4] text-[#52555A] hover:bg-[#F2EFE9]'
                       }`}
                     >
                       <Sparkles className="h-3.5 w-3.5" />
@@ -1039,7 +1046,7 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                       type="button"
                       disabled={!nextLesson}
                       onClick={() => nextLesson && handleSelectLesson(nextLesson)}
-                      className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-[#E6E2DA] bg-white px-3.5 py-2 text-xs font-semibold text-[#52555A] hover:bg-[#F8F7F4] disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
                     >
                       Sonraki Konu
                       <ArrowRight className="h-3.5 w-3.5" />

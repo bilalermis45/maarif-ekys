@@ -51,14 +51,14 @@ export const QuestionDrawToolbar: React.FC<DrawToolbarProps> = ({
   const palette = tool === 'highlighter' ? HIGHLIGHT_COLORS : PEN_COLORS;
 
   return (
-    <div className="flex flex-nowrap items-center gap-1.5 overflow-x-auto no-scrollbar rounded-xl border border-slate-200 bg-slate-50/90 px-2 py-1.5">
+    <div className="flex flex-nowrap items-center gap-1.5 overflow-x-auto no-scrollbar rounded-xl border border-[#E6E2DA] bg-[#F2EFE9]/80 px-2 py-1.5">
       <button
         type="button"
         onClick={() => onChangeTool('off')}
-        className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1.5 text-[11px] font-bold transition cursor-pointer ${
+        className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1.5 text-[11px] font-semibold transition cursor-pointer ${
           tool === 'off'
-            ? 'bg-[#1E3A5F] text-white shadow-2xs'
-            : 'text-slate-600 hover:bg-white'
+            ? 'bg-[#1E3A5F] text-white'
+            : 'text-[#525866] hover:bg-white'
         }`}
         title="Seçim modu (şıklara tıkla)"
       >
@@ -74,10 +74,10 @@ export const QuestionDrawToolbar: React.FC<DrawToolbarProps> = ({
             onChangeColor(PEN_COLORS[0].hex);
           }
         }}
-        className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1.5 text-[11px] font-bold transition cursor-pointer ${
+        className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1.5 text-[11px] font-semibold transition cursor-pointer ${
           tool === 'pen'
-            ? 'bg-[#1E3A5F] text-white shadow-2xs'
-            : 'text-slate-600 hover:bg-white'
+            ? 'bg-[#1E3A5F] text-white'
+            : 'text-[#525866] hover:bg-white'
         }`}
         title="Altını çiz (Kalem)"
       >
@@ -93,10 +93,10 @@ export const QuestionDrawToolbar: React.FC<DrawToolbarProps> = ({
             onChangeColor(HIGHLIGHT_COLORS[0].hex);
           }
         }}
-        className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1.5 text-[11px] font-bold transition cursor-pointer ${
+        className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1.5 text-[11px] font-semibold transition cursor-pointer ${
           tool === 'highlighter'
-            ? 'bg-[#C9A227] text-slate-950 shadow-2xs'
-            : 'text-slate-600 hover:bg-white'
+            ? 'bg-[#9E7B2F] text-white'
+            : 'text-[#525866] hover:bg-white'
         }`}
         title="Fosforlu kalemle vurgula"
       >
@@ -107,10 +107,10 @@ export const QuestionDrawToolbar: React.FC<DrawToolbarProps> = ({
       <button
         type="button"
         onClick={() => onChangeTool(tool === 'eraser' ? 'off' : 'eraser')}
-        className={`inline-flex items-center gap-1 rounded-lg px-2 py-1.5 text-[11px] font-bold transition cursor-pointer ${
+        className={`inline-flex items-center gap-1 rounded-lg px-2 py-1.5 text-[11px] font-semibold transition cursor-pointer ${
           tool === 'eraser'
-            ? 'bg-slate-800 text-white shadow-2xs'
-            : 'text-slate-600 hover:bg-white'
+            ? 'bg-[#1E2430] text-white'
+            : 'text-[#525866] hover:bg-white'
         }`}
         title="Silgi"
       >
@@ -118,7 +118,7 @@ export const QuestionDrawToolbar: React.FC<DrawToolbarProps> = ({
       </button>
 
       {(tool === 'pen' || tool === 'highlighter') && (
-        <div className="flex items-center gap-1 border-l border-slate-200 pl-2">
+        <div className="flex items-center gap-1 border-l border-[#E6E2DA] pl-2">
           {palette.map((c) => (
             <button
               key={c.hex}
@@ -127,7 +127,7 @@ export const QuestionDrawToolbar: React.FC<DrawToolbarProps> = ({
               aria-label={c.label}
               title={c.label}
               className={`h-5 w-5 rounded-full border-2 transition cursor-pointer ${
-                color === c.hex ? 'border-slate-900 scale-110' : 'border-white shadow-xs'
+                color === c.hex ? 'border-[#1E2430] scale-110' : 'border-white'
               }`}
               style={{ backgroundColor: c.hex }}
             />
@@ -136,11 +136,11 @@ export const QuestionDrawToolbar: React.FC<DrawToolbarProps> = ({
       )}
 
       {strokeCount > 0 && (
-        <div className="flex items-center gap-1 border-l border-slate-200 pl-2">
+        <div className="flex items-center gap-1 border-l border-[#E6E2DA] pl-2">
           <button
             type="button"
             onClick={onUndo}
-            className="rounded-lg p-1.5 text-slate-600 hover:bg-white hover:text-[#1E3A5F] cursor-pointer"
+            className="rounded-lg p-1.5 text-[#525866] hover:bg-white hover:text-[#1E3A5F] cursor-pointer"
             title="Son çizgiyi geri al"
           >
             <Undo2 className="h-3.5 w-3.5" />
@@ -157,7 +157,7 @@ export const QuestionDrawToolbar: React.FC<DrawToolbarProps> = ({
       )}
 
       {tool !== 'off' && (
-        <span className="ml-auto shrink-0 whitespace-nowrap text-[11px] font-medium text-amber-800 bg-amber-50 border border-amber-200 rounded-md px-2 py-0.5">
+        <span className="ml-auto shrink-0 whitespace-nowrap px-1.5 text-[11px] text-[#686C74]">
           2 parmak: kaydır
         </span>
       )}

@@ -13,7 +13,7 @@ function renderInlineBold(line: string, lineIdx: number): React.ReactNode {
       return (
         <strong
           key={`${lineIdx}-${idx}`}
-          className="font-bold text-[#1E3A5F] underline decoration-[#C9A227] decoration-2 underline-offset-3"
+          className="font-semibold text-[#1A1D21] underline decoration-slate-400 underline-offset-4"
         >
           {inner}
         </strong>
@@ -27,20 +27,26 @@ export const RichStem: React.FC<RichStemProps> = ({ text, className = '' }) => {
   const lines = text.split('\n');
 
   return (
-    <div className={`space-y-2 leading-relaxed ${className}`}>
+    <div className={`space-y-2.5 leading-[1.72] text-[#1E2430] ${className}`}>
       {lines.map((line, idx) => {
         const trimmed = line.trim();
         if (!trimmed) return <div key={idx} className="h-1" />;
-        const isPremise = /^(I{1,3}|IV|V)\.\s/.test(trimmed);
+        const premiseMatch = trimmed.match(/^((?:I{1,3}|IV|V)\.)\s+(.*)$/);
+        if (premiseMatch) {
+          return (
+            <div
+              key={idx}
+              className="flex items-start border-l-2 border-[#E6E2DA] pl-3.5 text-[#1E2430]"
+            >
+              <span className="w-7 shrink-0 font-semibold text-[#1E3A5F] tabular-nums">
+                {premiseMatch[1]}
+              </span>
+              <span className="flex-1">{renderInlineBold(premiseMatch[2], idx)}</span>
+            </div>
+          );
+        }
         return (
-          <p
-            key={idx}
-            className={
-              isPremise
-                ? 'pl-4 border-l-2 border-[#C9A227]/70 text-slate-800 bg-[#FBF6E6]/40 py-1 pr-3 rounded-r'
-                : 'text-slate-900'
-            }
-          >
+          <p key={idx} className="text-[#1E2430]">
             {renderInlineBold(line, idx)}
           </p>
         );

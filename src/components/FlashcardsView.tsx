@@ -97,6 +97,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
+      if (e.defaultPrevented) return;
       const tag = (e.target as HTMLElement | null)?.tagName;
       if (tag === 'INPUT' || tag === 'TEXTAREA') return;
       if (e.code === 'Space') {
@@ -125,6 +126,12 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
   ).length;
 
   const handleShuffle = () => {
+    if (shuffledOrder) {
+      setShuffledOrder(null);
+      setCardIndex(0);
+      setIsFlipped(false);
+      return;
+    }
     const ids = portalData.flashcards.map((c) => c.id);
     for (let i = ids.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
@@ -172,7 +179,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
           <h1 className="font-academic text-xl sm:text-2xl font-bold text-[#1E3A5F] truncate">
             Kavram Kartları
           </h1>
-          <span className="text-xs font-medium text-slate-500 tabular-nums shrink-0">
+          <span className="text-xs font-medium text-[#686C74] tabular-nums shrink-0">
             {learnedCount}/{portalData.flashcards.length} öğrenildi
           </span>
         </div>
@@ -186,8 +193,8 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
             }}
             className={`inline-flex h-9 w-9 items-center justify-center rounded-lg border transition cursor-pointer ${
               showSearch || query
-                ? 'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F]'
-                : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                ? 'border-[#1E3A5F] bg-[#EDF1F6] text-[#1E3A5F]'
+                : 'border-[#E6E2DA] bg-white text-[#52555A] hover:bg-[#F8F7F4]'
             }`}
             title="Kartlarda ara"
             aria-label="Kartlarda ara"
@@ -197,9 +204,14 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
           <button
             type="button"
             onClick={handleShuffle}
-            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 hover:text-[#1E3A5F] transition cursor-pointer"
-            title="Kartları karıştır"
-            aria-label="Kartları karıştır"
+            aria-pressed={Boolean(shuffledOrder)}
+            className={`inline-flex h-9 w-9 items-center justify-center rounded-lg border transition cursor-pointer ${
+              shuffledOrder
+                ? 'border-[#1E3A5F] bg-[#EDF1F6] text-[#1E3A5F]'
+                : 'border-[#E6E2DA] bg-white text-[#52555A] hover:bg-[#F8F7F4] hover:text-[#1E3A5F]'
+            }`}
+            title={shuffledOrder ? 'Normal sıraya dön' : 'Kartları karıştır'}
+            aria-label={shuffledOrder ? 'Normal sıraya dön' : 'Kartları karıştır'}
           >
             <Shuffle className="h-4 w-4" />
           </button>
@@ -208,8 +220,8 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
             onClick={() => setShowDirectory((v) => !v)}
             className={`inline-flex h-9 w-9 items-center justify-center rounded-lg border transition cursor-pointer ${
               showDirectory
-                ? 'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F]'
-                : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                ? 'border-[#1E3A5F] bg-[#EDF1F6] text-[#1E3A5F]'
+                : 'border-[#E6E2DA] bg-white text-[#52555A] hover:bg-[#F8F7F4]'
             }`}
             title="Kart dizinini aç/kapat"
             aria-label="Kart dizinini aç/kapat"
@@ -222,20 +234,20 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
       {/* Optional Inline Search (hidden by default) */}
       {showSearch && (
         <div className="relative">
-          <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
+          <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#686C74]" />
           <input
             type="text"
             autoFocus
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Kavram, kanun veya anahtar kelime ara..."
-            className="w-full rounded-xl border border-slate-200 bg-white py-2.5 pl-9 pr-9 text-sm text-slate-800 placeholder:text-slate-400 focus:border-[#1E3A5F] focus:outline-none"
+            className="w-full rounded-xl border border-[#E6E2DA] bg-white py-2.5 pl-9 pr-9 text-sm text-[#1A1D21] placeholder:text-[#686C74] focus:border-[#1E3A5F] focus:outline-none"
           />
           {query && (
             <button
               type="button"
               onClick={() => setQuery('')}
-              className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded p-1 text-slate-400 hover:text-slate-600 cursor-pointer"
+              className="absolute right-2.5 top-1/2 -translate-y-1/2 rounded p-1 text-[#686C74] hover:text-[#1A1D21] cursor-pointer"
               aria-label="Aramayı temizle"
             >
               <X className="h-4 w-4" />
@@ -256,7 +268,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
             className={`shrink-0 whitespace-nowrap rounded-full px-3 py-1.5 text-xs font-semibold transition cursor-pointer ${
               selectedSubject === 'all'
                 ? 'bg-[#1E3A5F] text-white'
-                : 'bg-white border border-slate-200 text-slate-600 hover:bg-slate-50'
+                : 'bg-white border border-[#E6E2DA] text-[#52555A] hover:bg-[#F8F7F4]'
             }`}
           >
             Tümü
@@ -272,7 +284,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
               className={`shrink-0 whitespace-nowrap rounded-full px-3 py-1.5 text-xs font-semibold transition cursor-pointer ${
                 selectedSubject === s.id
                   ? 'bg-[#1E3A5F] text-white'
-                  : 'bg-white border border-slate-200 text-slate-600 hover:bg-slate-50'
+                  : 'bg-white border border-[#E6E2DA] text-[#52555A] hover:bg-[#F8F7F4]'
               }`}
             >
               {s.shortName}
@@ -280,7 +292,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
           ))}
         </div>
 
-        <div className="inline-flex self-start sm:self-auto shrink-0 rounded-lg border border-slate-200 bg-white p-0.5 text-xs font-semibold">
+        <div className="inline-flex self-start sm:self-auto shrink-0 rounded-lg border border-[#E6E2DA] bg-white p-0.5 text-xs font-semibold">
           {(
             [
               ['review', 'Tekrar'],
@@ -295,7 +307,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
               className={`rounded-md px-2.5 py-1 transition cursor-pointer ${
                 statusFilter === val
                   ? 'bg-[#1E3A5F] text-white'
-                  : 'text-slate-600 hover:text-slate-900'
+                  : 'text-[#52555A] hover:text-[#1A1D21]'
               }`}
             >
               {lbl}
@@ -310,10 +322,10 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
           <button
             type="button"
             onClick={() => setSelectedUnit('all')}
-            className={`shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1 text-[11px] font-semibold transition cursor-pointer ${
+            className={`shrink-0 whitespace-nowrap rounded-full px-3 py-1 text-[11px] font-semibold transition cursor-pointer ${
               selectedUnit === 'all'
-                ? 'bg-[#EEF2F7] text-[#1E3A5F]'
-                : 'text-slate-500 hover:bg-slate-100'
+                ? 'bg-[#EDF1F6] text-[#1E3A5F]'
+                : 'text-[#686C74] hover:bg-[#F2EFE9]'
             }`}
           >
             Tüm Üniteler
@@ -323,10 +335,10 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
               key={u.id}
               type="button"
               onClick={() => setSelectedUnit(u.id)}
-              className={`shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1 text-[11px] font-semibold transition cursor-pointer ${
+              className={`shrink-0 whitespace-nowrap rounded-full px-3 py-1 text-[11px] font-semibold transition cursor-pointer ${
                 selectedUnit === u.id
-                  ? 'bg-[#EEF2F7] text-[#1E3A5F]'
-                  : 'text-slate-500 hover:bg-slate-100'
+                  ? 'bg-[#EDF1F6] text-[#1E3A5F]'
+                  : 'text-[#686C74] hover:bg-[#F2EFE9]'
               }`}
             >
               {u.title.length > 26 ? `${u.title.slice(0, 24)}…` : u.title}
@@ -337,9 +349,9 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
 
       {/* Main Card Stage */}
       {!currentCard ? (
-        <div className="rounded-2xl border border-slate-200 bg-white py-14 px-6 text-center space-y-2">
+        <div className="rounded-2xl border border-[#E6E2DA] bg-white py-14 px-6 text-center space-y-2">
           <CheckCircle2 className="mx-auto h-9 w-9 text-emerald-600" />
-          <p className="text-sm font-semibold text-slate-800">
+          <p className="text-sm font-semibold text-[#1A1D21]">
             {statusFilter === 'review' && !query
               ? 'Bu filtredeki tüm kartları öğrendin!'
               : 'Seçili filtreye uygun kart bulunamadı.'}
@@ -348,7 +360,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
             <button
               type="button"
               onClick={() => setStatusFilter('all')}
-              className="mt-1 inline-flex items-center rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-semibold text-[#1E3A5F] hover:bg-slate-50 cursor-pointer"
+              className="mt-1 inline-flex items-center rounded-lg border border-[#E6E2DA] px-3 py-1.5 text-xs font-semibold text-[#1E3A5F] hover:bg-[#F8F7F4] cursor-pointer"
             >
               Tüm Kartları Göster
             </button>
@@ -358,16 +370,17 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
         <div className="space-y-4">
           {/* Thin progress bar + single counter */}
           <div className="space-y-1.5">
-            <div className="flex items-center justify-between text-xs text-slate-500">
-              <span className="font-semibold text-slate-700 tabular-nums">
+            <div className="flex items-center justify-between text-xs text-[#686C74]">
+              <span className="font-semibold text-[#1A1D21] tabular-nums">
                 {safeIndex + 1} / {filteredCards.length}
               </span>
-              <span className="truncate max-w-[70%] text-right">
-                {SUBJECT_MAP[currentCard.ders_id]?.shortName} •{' '}
-                {getUnitShortLabel(currentCard.ders_id, currentCard.modul_id)}
-              </span>
+              {shuffledOrder && (
+                <span className="rounded-full bg-[#EDF1F6] px-2 py-0.5 text-[11px] font-semibold text-[#1E3A5F]">
+                  Karışık
+                </span>
+              )}
             </div>
-            <div className="h-1 w-full overflow-hidden rounded-full bg-slate-200/80">
+            <div className="h-1 w-full overflow-hidden rounded-full bg-[#E6E2DA]">
               <div
                 className="h-full rounded-full bg-[#1E3A5F] transition-all duration-300"
                 style={{ width: `${progressPct}%` }}
@@ -378,6 +391,12 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
           {/* Clean Calm Card (no nested boxes, no loud gradients) */}
           <div
             onClick={() => setIsFlipped((f) => !f)}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                setIsFlipped((f) => !f);
+              }
+            }}
             onTouchStart={(e) => setTouchStartX(e.touches[0]?.clientX ?? null)}
             onTouchEnd={(e) => {
               if (touchStartX === null) return;
@@ -392,16 +411,16 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
             role="button"
             tabIndex={0}
             aria-label={isFlipped ? 'Kartın ön yüzünü göster' : 'Kartın arka yüzünü göster'}
-            className={`relative rounded-2xl border bg-white p-6 sm:p-9 min-h-[310px] sm:min-h-[340px] flex flex-col justify-between shadow-2xs transition cursor-pointer select-none ${
+            className={`relative rounded-2xl border bg-white p-6 sm:p-9 min-h-[310px] sm:min-h-[340px] flex flex-col justify-between shadow-2xs transition cursor-pointer select-none focus:outline-none focus:ring-2 focus:ring-[#1E3A5F]/25 ${
               isFlipped
-                ? 'border-slate-200 border-t-[3px] border-t-[#C9A227]'
-                : 'border-slate-200 hover:border-slate-300'
+                ? 'border-[#E6E2DA] border-t-[3px] border-t-[#9E7B2F]'
+                : 'border-[#E6E2DA] hover:border-[#1E3A5F]/35'
             }`}
           >
             {!isFlipped ? (
               /* FRONT: Only 3 clean elements */
               <>
-                <div className="flex items-center justify-between text-xs text-slate-500">
+                <div className="flex items-center justify-between text-xs text-[#686C74]">
                   <span className="font-medium">
                     {SUBJECT_MAP[currentCard.ders_id]?.code} •{' '}
                     {getUnitShortLabel(currentCard.ders_id, currentCard.modul_id)}
@@ -421,37 +440,37 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                     {currentCard.kavram}
                   </h2>
                   {currentCard.karistirilan_kavram && (
-                    <p className="text-sm text-slate-500 leading-snug">
+                    <p className="text-sm text-[#686C74] leading-snug">
                       Karıştırılan:{' '}
-                      <span className="font-medium text-slate-700">
+                      <span className="font-medium text-[#1A1D21]">
                         {currentCard.karistirilan_kavram}
                       </span>
                     </p>
                   )}
                 </div>
 
-                <div className="flex justify-end text-slate-300">
+                <div className="flex justify-end text-[#686C74]/50">
                   <RotateCw className="h-4 w-4" />
                 </div>
               </>
             ) : (
               /* BACK: Only 2 clean blocks (Definition + Left-bordered Difference) */
               <div className="flex flex-1 flex-col justify-between gap-5">
-                <div className="space-y-2.5">
-                  <div className="text-xs font-semibold text-slate-500">
+                <div className="space-y-3">
+                  <div className="font-academic text-base font-bold text-[#1E3A5F] border-b border-[#E6E2DA] pb-2.5">
                     {currentCard.kavram}
                   </div>
-                  <p className="text-[15px] sm:text-base leading-relaxed text-slate-800">
+                  <p className="text-[15px] sm:text-base leading-relaxed text-[#1A1D21]">
                     {currentCard.tanim}
                   </p>
                 </div>
 
                 {currentCard.farki && (
-                  <div className="border-l-2 border-[#C9A227] pl-3.5 space-y-1">
-                    <div className="text-xs font-semibold text-[#8E6F10]">
+                  <div className="border-l-[3px] border-[#9E7B2F] pl-3.5 space-y-1">
+                    <div className="text-xs font-semibold text-[#7A5C1B]">
                       Farkı — {currentCard.karistirilan_kavram}
                     </div>
-                    <p className="text-sm leading-relaxed text-slate-700">
+                    <p className="text-sm leading-relaxed text-[#52555A]">
                       {currentCard.farki}
                     </p>
                   </div>
@@ -466,7 +485,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
               type="button"
               onClick={goPrev}
               aria-label="Önceki kart"
-              className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 hover:text-[#1E3A5F] active:scale-95 transition cursor-pointer"
+              className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#E6E2DA] bg-white text-[#52555A] hover:bg-[#F8F7F4] hover:text-[#1E3A5F] active:scale-95 transition cursor-pointer"
             >
               <ArrowLeft className="h-5 w-5" />
             </button>
@@ -484,15 +503,17 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                 <button
                   type="button"
                   onClick={() => markCard('review')}
-                  className="h-12 rounded-xl border border-amber-300 bg-amber-50/80 text-sm font-semibold text-amber-900 hover:bg-amber-100 active:scale-[0.99] transition cursor-pointer"
+                  className="inline-flex items-center justify-center gap-1.5 h-12 rounded-xl border border-[#E2D5B5] bg-[#F6F1E3] text-sm font-semibold text-[#7A5C1B] hover:bg-[#EFE6CE] active:scale-[0.99] transition cursor-pointer"
                 >
+                  <RotateCw className="h-4 w-4" />
                   Tekrar Et
                 </button>
                 <button
                   type="button"
                   onClick={() => markCard('learned')}
-                  className="h-12 rounded-xl bg-emerald-600 text-sm font-semibold text-white hover:bg-emerald-700 active:scale-[0.99] transition cursor-pointer"
+                  className="inline-flex items-center justify-center gap-1.5 h-12 rounded-xl bg-emerald-600 text-sm font-semibold text-white hover:bg-emerald-700 active:scale-[0.99] transition cursor-pointer"
                 >
+                  <Check className="h-4 w-4" />
                   Öğrendim
                 </button>
               </div>
@@ -502,7 +523,7 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
               type="button"
               onClick={goNext}
               aria-label="Sonraki kart"
-              className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 hover:text-[#1E3A5F] active:scale-95 transition cursor-pointer"
+              className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#E6E2DA] bg-white text-[#52555A] hover:bg-[#F8F7F4] hover:text-[#1E3A5F] active:scale-95 transition cursor-pointer"
             >
               <ArrowRight className="h-5 w-5" />
             </button>
@@ -512,15 +533,15 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
 
       {/* Hidden-by-default Card Directory (opens only when user taps List icon) */}
       {showDirectory && filteredCards.length > 0 && (
-        <div className="rounded-2xl border border-slate-200 bg-white p-4 space-y-3">
+        <div className="rounded-2xl border border-[#E6E2DA] bg-white p-4 space-y-3">
           <div className="flex items-center justify-between">
-            <h3 className="text-xs font-bold text-slate-700">
+            <h3 className="text-xs font-bold text-[#1A1D21]">
               Kart Dizini ({filteredCards.length})
             </h3>
             <button
               type="button"
               onClick={() => setShowDirectory(false)}
-              className="text-xs font-semibold text-slate-500 hover:text-[#1E3A5F] cursor-pointer"
+              className="text-xs font-semibold text-[#686C74] hover:text-[#1E3A5F] cursor-pointer"
             >
               Kapat
             </button>
@@ -540,8 +561,8 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
                   }}
                   className={`flex items-center justify-between gap-2 rounded-lg px-3 py-2 text-left text-xs transition cursor-pointer ${
                     active
-                      ? 'bg-[#EEF2F7] font-bold text-[#1E3A5F]'
-                      : 'text-slate-700 hover:bg-slate-50'
+                      ? 'bg-[#EDF1F6] font-bold text-[#1E3A5F]'
+                      : 'text-[#52555A] hover:bg-[#F8F7F4]'
                   }`}
                 >
                   <span className="truncate">{c.kavram}</span>
