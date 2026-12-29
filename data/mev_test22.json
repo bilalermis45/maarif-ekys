@@ -1,0 +1,265 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-karma",
+  "modul_adi": "Karışık Mevzuat Denemeleri (15'li)",
+  "test_no": 22,
+  "test_adi": "Karışık Mevzuat Denemesi 8 (Tüm Kanunlar + 7528 ÖMK)",
+  "sorular": [
+    {
+      "id": "mev-karma-t08-s01",
+      "kazanim": "1982 Anayasası'na göre Anayasa Mahkemesinin üye sayısını ve görev süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'nın 146 ve 147. maddelerine göre Anayasa Mahkemesi kaç üyeden oluşur ve bir üyenin görev süresi kaç yıldır?",
+      "siklar": {
+        "A": "11 üyeden oluşur; görev süresi 10 yıl olup yenilenebilir.",
+        "B": "13 üyeden oluşur; görev süresi 9 yıl olup yenilenemez.",
+        "C": "17 üyeden oluşur; görev süresi 12 yıl olup yenilenebilir.",
+        "D": "15 üyeden oluşur; görev süresi 12 yıldır.",
+        "E": "19 üyeden oluşur; görev süresi 8 yıl olup yenilenemez."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1982 Anayasası m.146'ya göre Anayasa Mahkemesi 15 üyeden kurulur (3 üye TBMM, 12 üye Cumhurbaşkanı tarafından seçilir). m.147'ye göre Anayasa Mahkemesi üyeleri 12 yıl için seçilirler ve bir kimse iki defa üye seçilemez; ayrıca 65 yaşını doldurunca emekliye ayrılırlar. 11 üye/10 yıl (A), 13 üye/9 yıl (B), 17 üye/12 yıl (C) ve 19 üye/8 yıl (E) bilgileri Anayasa'ya aykırıdır.",
+      "ilgili_kavramlar": ["1982 Anayasası", "Anayasa Mahkemesi", "15 Üye", "12 Yıl"]
+    },
+    {
+      "id": "mev-karma-t08-s02",
+      "kazanim": "657 sayılı DMK'da memurların mazeret ve süt izinlerinin sürelerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 104. maddesine göre kadın memura çocuğunu emzirmesi için doğum sonrası analık izni süresinin bitim tarihinden itibaren ilk altı ayda günde kaç saat süt izni verilir?",
+      "siklar": {
+        "A": "İlk altı ayda günde 3 saat süt izni",
+        "B": "İlk altı ayda günde 1,5 saat süt izni",
+        "C": "İlk altı ayda günde 2 saat süt izni",
+        "D": "İlk altı ayda günde 4 saat süt izni",
+        "E": "İlk altı ayda günde 2,5 saat süt izni"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "657 sayılı DMK m.104/D'ye göre kadın memura, çocuğunu emzirmesi için doğum sonrası analık izni süresinin bitim tarihinden itibaren ilk altı ayda günde 3 saat, ikinci altı ayda günde 1,5 saat süt izni verilir. Süt izninin hangi saatler arasında ve günde kaç kez kullanılacağı hususunda kadın memurun tercihi esastır. B şıkkındaki 1,5 saat ikinci altı aya aittir; C, D ve E şıkları Kanun'da yer almaz.",
+      "ilgili_kavramlar": ["657 Sayılı DMK", "m.104", "Süt İzni", "İlk Altı Ay"]
+    },
+    {
+      "id": "mev-karma-t08-s03",
+      "kazanim": "5442 sayılı İl İdaresi Kanunu'na göre ilçe idare kurulunun başkanını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre İlçe İdare Kurulu aşağıdakilerden hangisinin başkanlığında toplanır?",
+      "siklar": {
+        "A": "İlçe belediye başkanının başkanlığında",
+        "B": "İlçe Cumhuriyet başsavcısı başkanlığında",
+        "C": "Kaymakam başkanlığında",
+        "D": "İlçe millî eğitim müdürünün başkanlığında",
+        "E": "İlçe yazı işleri müdürünün başkanlığında"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu m.58'e göre İlçe İdare Kurulu, kaymakamın başkanlığı altında yazı işleri müdürü, malmüdürü, ilçe sağlık grup başkanı (hükümet hekimi), millî eğitim müdürü ve tarım müdüründen teşekkül eder. Belediye başkanı (A) ve Cumhuriyet başsavcısı (B) kurul üyesi değildir. Millî eğitim müdürü (D) ve yazı işleri müdürü (E) ise kurulun üyesi olmakla birlikte başkanı değildir.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "İlçe İdare Kurulu", "Kaymakam", "m.58"]
+    },
+    {
+      "id": "mev-karma-t08-s04",
+      "kazanim": "1 Sayılı CBK'ya göre MEB'de yaygın eğitim ve açık öğretim görevini yürüten birimi bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre halk eğitimi merkezleri ile açık öğretim ortaokulu ve açık öğretim liselerine ilişkin iş ve işlemleri yürütmek hangi MEB hizmet biriminin görevidir?",
+      "siklar": {
+        "A": "Temel Eğitim Genel Müdürlüğünün görevidir",
+        "B": "Hayat Boyu Öğrenme Genel Müdürlüğü",
+        "C": "Ortaöğretim Genel Müdürlüğünün görevidir",
+        "D": "Meslekî ve Teknik Eğitim Genel Müdürlüğü",
+        "E": "Özel Öğretim Kurumları Genel Müdürlüğü"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1 Sayılı CBK m.310'a göre zorunlu eğitim dışında eğitim ve öğretimi hayat boyu devam edecek şekilde yaygınlaştırmak, açık öğretim hizmetlerini yürütmek ve halk eğitimi merkezlerinin iş ve işlemlerini düzenlemek Hayat Boyu Öğrenme Genel Müdürlüğünün görevidir. Temel Eğitim GM (A), Ortaöğretim GM (C), Meslekî ve Teknik Eğitim GM (D) ve Özel Öğretim Kurumları GM (E) bu görevlerden sorumlu değildir.",
+      "ilgili_kavramlar": ["1 Sayılı CBK", "Hayat Boyu Öğrenme GM", "Açık Öğretim", "Yaygın Eğitim"]
+    },
+    {
+      "id": "mev-karma-t08-s05",
+      "kazanim": "7528 sayılı ÖMK'da sözleşmeli öğretmenlik ve kadroya geçiş süresini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre sözleşmeli öğretmenlik ve kadroya geçiş sürecine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Sözleşmeli öğretmenler, üç yıllık çalışma süresini tamamladıkları takdirde talepleri hâlinde görev yaptıkları yerde öğretmen kadrolarına atanırlar.\nII. Öğretmen kadrolarına atananlar, aynı yerde en az bir yıl daha görev yapmakla yükümlüdürler.\nIII. Sözleşmeli öğretmenler hazırlık eğitimini tamamladıktan hemen sonra isteğe bağlı il dışı yer değiştirme hakkı kazanırlar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "7528 sayılı Öğretmenlik Mesleği Kanunu m.16'ya göre sözleşmeli öğretmen olarak 3 yıllık çalışma süresini tamamlayanlar talepleri hâlinde görev yaptıkları yerde öğretmen kadrolarına atanırlar (I doğru) ve kadroya atandıktan sonra aynı yerde en az 1 yıl daha görev yaparlar (II doğru, kamuoyunda 3+1 kuralı). III. öncül yanlıştır çünkü sözleşmeli öğretmenler bu 3+1 yıllık süre dolmadan (can güvenliği ve sağlık mazeretleri hariç) yer değiştiremezler. Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK", "Sözleşmeli Öğretmen", "3+1 Kuralı", "Kadroya Geçiş"]
+    },
+    {
+      "id": "mev-karma-t08-s06",
+      "kazanim": "222 sayılı Kanun'da ilköğretim kurumlarının gelir kaynakları ve harcama esaslarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 76 ve 78. maddelerine göre ilköğretim gelirleri ve ödeneklerinin sarf yerlerine ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Her yıl Devlet gelirlerinin yüzde üçünden az olmamak üzere Devlet bütçesinden yapılacak yardımlar ilköğretim gelir kaynakları arasındadır.\nII. Ödeneklerin en az yüzde 70'i münhasıran köy ve şehir ilköğretim okullarının yapım, bakım, onarım ve donatım işlerine ayrılır.\nIII. Ödeneklerin en çok yüzde 30'u ise arsa satın alınması, öğretmen lojmanı yapımı veya diğer zorunlu giderlere harcanabilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I, II ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı Kanun m.76/a'ya göre her yıl Devlet gelirlerinin %3'ünden az olmamak üzere Devlet bütçesinden yapılacak yardımlar ilköğretimin temel gelirlerindendir (I doğru). m.78'e göre gelirlerin %70'i münhasıran köy, kasaba ve şehir ilköğretim okulları ile öğretmen lojmanlarının yapım, tadil, esaslı onarım ve donatım işlerine (II doğru), %30'u ise arsa, uygulama bahçesi, küçük onarım, araç-gereç ve diğer zorunlu ihtiyaçlara tahsis edilir (III doğru). Doğru cevap I, II ve III'tür.",
+      "ilgili_kavramlar": ["222 Sayılı Kanun", "m.76-78", "%70/%30 Kuralı", "İlköğretim Gelirleri"]
+    },
+    {
+      "id": "mev-karma-t08-s07",
+      "kazanim": "1739 sayılı METK'da örgün ve yaygın eğitim ayrımını ve ilköğretimin amacını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'na göre örgün eğitim sisteminin kademelerine ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Okul öncesi eğitim, zorunlu ilköğretim çağına gelmemiş çocukların eğitimini kapsar ve isteğe bağlıdır.\nII. İlköğretim görmek her Türk vatandaşı için zorunludur ve Devlet okullarında parasızdır.\nIII. Ortaöğretim, ilköğretime dayalı dört yıllık zorunlu örgün veya yaygın öğrenim veren genel, mesleki ve teknik öğretim kurumlarının tümünü kapsar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I, II ve III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1739 sayılı Kanun m.19'a göre okul öncesi eğitim isteğe bağlıdır ve zorunlu ilköğretim çağına gelmemiş çocukları kapsar (I doğru). m.22 uyarınca ilköğretim her Türk vatandaşı için zorunlu olup Devlet okullarında parasızdır (II doğru). m.26'ya göre ortaöğretim, ilköğretime dayalı dört yıllık zorunlu örgün veya yaygın öğrenim veren genel, mesleki ve teknik öğretim kurumlarının tümünü kapsar (III doğru). Üç öncül de eksiksiz doğrudur.",
+      "ilgili_kavramlar": ["1739 Sayılı METK", "Okul Öncesi", "İlköğretim", "Ortaöğretim"]
+    },
+    {
+      "id": "mev-karma-t08-s08",
+      "kazanim": "3071 sayılı Dilekçe Hakkı Kanunu'nda TBMM'ye gönderilen dilekçelerin şartlarını ve sonucunu çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre dilekçede bulunması zorunlu şartlar ve inceleme usulüyle ilgili aşağıdakilerden hangileri doğrudur?\n\nI. Dilekçede dilekçe sahibinin adı-soyadı, imzası ile iş veya ikametgâh adresinin bulunması gerekir.\nII. Türkiye Büyük Millet Meclisine gönderilen dilekçelerin Dilekçe Komisyonunca incelenmesi ve karara bağlanması 60 gün içinde sonuçlandırılır.\nIII. Türkiye'de ikamet eden yabancılar karşılıklılık esası gözetilmek ve Türkçe yazılmak kaydıyla dilekçe hakkından yararlanabilirler.",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "Yalnız I",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "3071 sayılı Kanun m.4'e göre dilekçede dilekçe sahibinin adı-soyadı, imzası ile iş veya ikametgâh adresinin bulunması zorunludur (I doğru). m.8'e göre TBMM'ye gönderilen dilekçelerin Dilekçe Komisyonunca incelenmesi ve karara bağlanması 60 gün içinde sonuçlandırılır (II doğru). m.3'e göre Türkiye'de ikamet eden yabancılar karşılıklılık esası gözetilmek ve dilekçelerinin Türkçe yazılması kaydıyla bu haktan yararlanabilirler (III doğru). Doğru cevap I, II ve III'tür.",
+      "ilgili_kavramlar": ["3071 Sayılı Kanun", "Dilekçe Şartları", "60 Gün", "Karşılıklılık"]
+    },
+    {
+      "id": "mev-karma-t08-s09",
+      "kazanim": "4483 sayılı Kanun'da ön incelemeci görevlendirme ve hazırlık soruşturması esaslarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'a göre ön inceleme aşamasına ilişkin aşağıdakilerden hangileri doğrudur?\n\nI. Ön inceleme, izin vermeye yetkili merci tarafından bizzat yapılabileceği gibi, görevlendireceği bir veya birkaç denetim elemanı ya da hakkında inceleme yapılanın üstü konumundaki memurlardan biri veya birkaçı eliyle de yaptırılabilir.\nII. Yargı mensupları ile yargı kuruluşlarında çalışanlar ve askerler, başka mercilerin ön incelemelerinde görevlendirilemez.\nIII. Ön inceleme sırasında hakkında inceleme yapılan memurun ifadesinin alınması zorunlu **değildir**.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun m.5'e göre yetkili merci ön incelemeyi bizzat yapabilir veya denetim elemanları ile memurun üstü konumundaki memurlara yaptırabilir (I doğru). Aynı maddeye göre yargı mensupları, yargı kuruluşlarında çalışanlar ve askerler başka mercilerin ön incelemelerinde görevlendirilemezler (II doğru). m.6'ya göre ise ön inceleme yapanlar hakkında inceleme yapılan memurun ifadesini alırlar (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["4483 Sayılı Kanun", "m.5-6", "Ön İncelemeci", "Yargı Mensupları"]
+    },
+    {
+      "id": "mev-karma-t08-s10",
+      "kazanim": "4688 sayılı Kanun'da sendika şube kurulumu ve işyeri temsilcisi belirleme esaslarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre sendika şubeleri ve işyeri sendika temsilcileriyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Bir sendikanın şube açabilmesi için en az 400 üyesinin bulunması gerekir.\nII. İşyerinde kamu görevlileri arasında en çok üye kaydetmiş sendika, işyeri sendika temsilcisi seçmeye yetkilidir.\nIII. Birden fazla kamu görevlisi sendikasına aynı anda üye olunabilir; ancak aidat yalnızca en yüksek üye sayısı olan sendikaya ödenir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun m.18'e göre sendika şubesi açılabilmesi için en az 400 üye şarttır (I doğru). m.23'e göre işyerlerinde kamu görevlileri arasında en çok üye kaydetmiş sendika, işyeri sendika temsilcisi seçmeye yetkilidir (II doğru). III. öncül yanlıştır çünkü 4688 sayılı Kanun m.14'e göre kamu görevlileri birden çok sendikaya üye olamazlar; birden çok sendikaya üyelik hâlinde sonraki üyelikler geçersizdir. Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["4688 Sayılı Kanun", "400 Üye", "İşyeri Temsilcisi", "Tek Sendika"]
+    },
+    {
+      "id": "mev-karma-t08-s11",
+      "kazanim": "5018 sayılı Kanun'da iç kontrol, kamu zararı ve muhasebe yetkilisi sorumluluğunu vaka üzerinde değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir kamu idaresinde yapılan mal alımında, gerçekleştirme görevlisinin düzenlediği belgelerde açıkça miktar fazlası ödeme hesaplandığı ve imzanın eksik olduğu görülmüştür. Buna rağmen muhasebe yetkilisi ödeme emrini kontrol etmeden parayı yükleniciye aktarmıştır. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 61 ve 71. maddelerine göre bu durumda ortaya çıkan hukuki sonuç aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Muhasebe yetkilisi hiçbir şekilde sorumlu tutulamaz; yalnızca harcama yetkilisi tek başına sorumlu tutulur.",
+        "B": "Kamu zararı yalnızca yükleniciden tahsil edilir; ilgili kamu görevlilerine hiçbir şartta rücu edilemez.",
+        "C": "İmza ve belgelerin tamamlığını kontrolle yükümlü muhasebe yetkilisi de sorumludur.",
+        "D": "Muhasebe yetkilisi belgelerin eksikliğini yalnızca yıl sonunda Sayıştaya bildirirse ödeme hukuka uygun hâle gelir.",
+        "E": "Kamu zararı tespit edildiğinde idari ve mali sorumluluk doğrudan üst yönetici tarafından tamamen silinebilir."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun m.61'e göre muhasebe yetkilileri ödeme aşamasında, ödeme emri belgesi ve eki belgeler üzerinde yetkililerin imzalarını, ödemeye ilişkin belgelerin tamam olmasını, maddi hata bulunup bulunmadığını ve hak sahibinin kimliğine ilişkin bilgileri kontrol etmekle yükümlüdür. Bu kontrol görevini ihmal ederek kamu zararına yol açan muhasebe yetkilisi sorumludur (m.71). A, B, D ve E şıkları Kanun'un malî sorumluluk ilkelerine aykırıdır.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "m.61", "Muhasebe Yetkilisi", "Kamu Zararı"]
+    },
+    {
+      "id": "mev-karma-t08-s12",
+      "kazanim": "657 sayılı DMK'da memurların ticaret yapma ve mal bildiriminde bulunma yükümlülüğünü vaka üzerinde çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulda görev yapan kadrolu sınıf öğretmeni Mert Bey, eşinin bir limited şirket ortağı olduğunu ve ayrıca kendisinin yaz tatilinde bir özel dershanede ücretli olarak çalışmayı planladığını okul müdürüne bildirmiştir. 657 sayılı Devlet Memurları Kanunu'nun 28 ve 14. maddeleri kapsamında Mert Bey'in durumuyla ilgili aşağıdaki yargılardan hangisi doğrudur?",
+      "siklar": {
+        "A": "Eşi bir ticari şirkette çalıştığı için Mert Bey hakkında doğrudan memurluktan çıkarma cezası uygulanır.",
+        "B": "Mert Bey yaz tatillerinde hiçbir izne gerek kalmadan özel dershanede sigortalı çalışabilir ve ek ücret alabilir.",
+        "C": "Mert Bey eşinin ticari kazançlarını hiçbir kuruma bildirmekle yükümlü değildir; 657 sayılı Kanun bunu düzenlemez.",
+        "D": "Devlet memuru olan Mert Bey ticari faaliyette bulunabilir ancak eşinin şirket ortaklığı kesin olarak yasaktır.",
+        "E": "Eşi ticari faaliyette bulunan memur, durumu 15 gün içinde bağlı olduğu kuruma bildirmekle yükümlüdür."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı DMK m.28'e göre devlet memurları Türk Ticaret Kanununa göre tacir veya esnaf sayılmalarını gerektirecek bir faaliyette bulunamazlar. Memurların eşleri, reşit olmayan veya mahcur olan çocukları yasaklanan faaliyetlerde bulundukları takdirde, memur bu durumu 15 gün içinde bağlı olduğu kuruma bildirmekle yükümlüdür (E doğru). Memurluktan çıkarma (A), izinsiz özel dershanede çalışma (B), bildirim yükümlülüğünün olmaması (C) ve eşin ortaklığının kesin yasak olması (D) m.28'e aykırıdır.",
+      "ilgili_kavramlar": ["657 Sayılı DMK", "m.28", "Ticaret Yasağı", "15 Gün Bildirim"]
+    },
+    {
+      "id": "mev-karma-t08-s13",
+      "kazanim": "5442 sayılı İl İdaresi Kanunu'nda valinin kolluk ve olağanüstü güvenlik yetkilerini vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde şiddet olaylarının kamu düzenini ciddi şekilde bozduğu bir dönemde vali, ildeki belirli cadde ve meydanlara giriş-çıkışları geçici olarak sınırlandırmak istemektedir. 5442 sayılı İl İdaresi Kanunu'nun 11. maddesine göre valinin alabileceği bu tedbirin süresi ve kapsamıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Vali giriş-çıkışları en fazla 6 ay süreyle sınırlandırabilir ve kararını TBMM onayına sunar.",
+        "B": "Vali, kamu düzeninin ciddi bozulması hâlinde belirli yerlere girişi en çok 15 gün sınırlayabilir.",
+        "C": "Vali hiçbir hâlde vatandaşların belirli bölgelere girişini sınırlayamaz; bu yetki yalnızca kaymakama aittir.",
+        "D": "Vali bu sınırlama kararını alabilmek için öncelikle il idare kurulundan oy birliğiyle karar almak zorundadır.",
+        "E": "Sınırlama kararı süresiz olarak uygulanır ve yalnızca İçişleri Bakanının yazılı emriyle sona erdirilebilir."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu m.11/C'ye göre vali, kamu düzeni veya güvenliğinin olağan hayatı durduracak veya kesintiye uğratacak şekilde bozulduğu ya da bozulacağına ilişkin ciddi belirtilerin bulunduğu hâllerde, 15 günü geçmemek üzere ildeki belirli yerlere girişi ve çıkışı kamu düzeni ya da kamu güvenliğini bozabileceği şüphesi bulunan kişiler için sınırlayabilir. 6 ay (A), yalnızca kaymakam yetkisi (C), il idare kurulu oy birliği (D) ve süresiz uygulama (E) m.11/C'ye aykırıdır.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "m.11/C", "Vali", "15 Gün Sınırlama"]
+    },
+    {
+      "id": "mev-karma-t08-s14",
+      "kazanim": "1982 Anayasası'nda kanunların yayımlanması ve Cumhurbaşkanı tarafından geri gönderilmesi sürecini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Türkiye Büyük Millet Meclisi tarafından kabul edilen bir eğitim kanunu Cumhurbaşkanına gönderilmiştir. Cumhurbaşkanı bu kanunu kısmen uygun bulmayarak TBMM'ye geri göndermiştir. 1982 T.C. Anayasası'nın 89. maddesine göre TBMM'nin bu kanunu aynen kabul edebilmesi için gerekli yeter sayı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Toplantıya katılan milletvekillerinin salt çoğunluğu (en az 151)",
+        "B": "TBMM üye tamsayısının üçte biri (200 milletvekili)",
+        "C": "TBMM üye tamsayısının beşte üçü (360 milletvekili)",
+        "D": "TBMM üye tamsayısının salt çoğunluğu (301 milletvekili)",
+        "E": "TBMM üye tamsayısının üçte ikisi (400 milletvekili)"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1982 Anayasası m.89'a göre Cumhurbaşkanı, TBMM'ce kabul edilen kanunları 15 gün içinde yayımlar veya kısmen uygun bulmadığı takdirde yeniden görüşülmek üzere geri gönderir. TBMM, geri gönderilen kanunu üye tamsayısının salt çoğunluğu (301 milletvekili) ile aynen kabul ederse kanun Cumhurbaşkanınca yayımlanır. Bütçe kanunları geri gönderilemez. Katılanların salt çoğunluğu (A), 200 (B), 360 (C) ve 400 (E) sayıları m.89 için doğru yeter sayı değildir.",
+      "ilgili_kavramlar": ["1982 Anayasası", "m.89", "Kanunların Geri Gönderilmesi", "301 Salt Çoğunluk"]
+    },
+    {
+      "id": "mev-karma-t08-s15",
+      "kazanim": "1 Sayılı CBK'da öğretmenlerin olağan emeklilik ayları dışındaki emeklilik koşulunu vaka üzerinde değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda görev yapan 30 yıllık sosyal bilgiler öğretmeni Nalan Hanım, herhangi bir zorunlu sağlık veya kadro fazlası durumu bulunmadığı hâlde aralık ayında emekli olmak için dilekçe vermiştir. 1 Sayılı Cumhurbaşkanlığı Kararnamesi'nin Millî Eğitim Bakanlığı hükümlerine göre bu talebin değerlendirilme esası aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Emeklilik işlemleri kural olarak haziran ve temmuzda yapılır; istisna yoksa aralıkta yapılamaz.",
+        "B": "Öğretmenler istedikleri herhangi bir ayda koşulsuz olarak emeklilik talebinde bulunabilirler; idare reddedemez.",
+        "C": "Öğretmenlerin emeklilik işlemleri yalnızca ocak ve şubat aylarında yürütülür; aralık ayında talep alınmaz.",
+        "D": "Okul müdürünün yazılı onayı alındığında aralık ayında emeklilik işlemi Bakanlık onayı gerekmeden tamamlanır.",
+        "E": "Öğretmenlerin emeklilik ayları il millî eğitim müdürlüğünün yıllık kararına göre her ilde farklı belirlenir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1 Sayılı CBK'nın MEB bölümünde yer alan öğretmenlerin emekliliği hükmüne göre öğretmenlerin emeklilik işlemleri Haziran ve Temmuz ayları içinde yapılır. Bu aylar dışında emeklilik işlemi yapılabilmesi ancak görev yapılan ilde ilgili sınıf ve branşta öğretmen fazlası bulunması ve Bakanlıkça uygun görülmesine bağlıdır. B, C, D ve E şıkları bu yasal kurala aykırıdır.",
+      "ilgili_kavramlar": ["1 Sayılı CBK", "Öğretmen Emekliliği", "Haziran ve Temmuz", "İstisna"]
+    }
+  ]
+}

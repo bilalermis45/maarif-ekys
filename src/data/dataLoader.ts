@@ -66,6 +66,7 @@ const SUBJECTS_RAW: SubjectDefinition[] = [
       { id: 'mev-5018', title: '5018 Sayılı Kamu Malî Yönetimi Kanunu' },
       { id: 'mev-5442', title: '5442 Sayılı İl İdaresi Kanunu' },
       { id: 'mev-cbk1', title: '1 Sayılı Cumhurbaşkanlığı Kararnamesi (MEB)' },
+      { id: 'mev-karma', title: "Karışık Mevzuat Denemeleri (15'li)" },
     ],
   },
   {

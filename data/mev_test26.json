@@ -1,0 +1,265 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-karma",
+  "modul_adi": "Karışık Mevzuat Denemeleri (15'li)",
+  "test_no": 26,
+  "test_adi": "Karışık Mevzuat Denemesi 12 (Tüm Kanunlar + 7528 ÖMK)",
+  "sorular": [
+    {
+      "id": "mev-karma-t12-s01",
+      "kazanim": "1982 Anayasası'nın temel ilkelerini ve yargı denetimine ilişkin esasları bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 Anayasası'nın 125. maddesine göre idarenin her türlü eylem ve işlemlerine karşı yargı yolunun açık olması kuralıyla ilgili dava açma süresi ne zaman başlar?",
+      "siklar": {
+        "A": "İdari işlemin resmî gazetede taslak olarak yayımlanmasıyla",
+        "B": "İdari işleme ilişkin yazılı bildirimin yapıldığı tarihten",
+        "C": "İdari işlemin ilgili birim amirince sözlü iletilmesiyle",
+        "D": "İdarenin bütçe yılının sona erdiği tarihi izleyen günle",
+        "E": "İlgili kişinin dilekçesini kuruma ilk sunduğu tarihten"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Anayasa'nın 125. maddesinin üçüncü fıkrasına göre idari işlemlere karşı açılacak davalarda süre, yazılı bildirim tarihinden başlar. Taslak yayım (A), sözlü iletim (C), bütçe yılı sonu (D) veya ilk dilekçe tarihi (E) dava açma süresinin başlangıç anı olarak Anayasa'da düzenlenmemiştir.",
+      "ilgili_kavramlar": ["1982 Anayasası", "Madde 125", "Yazılı Bildirim"]
+    },
+    {
+      "id": "mev-karma-t12-s02",
+      "kazanim": "5018 sayılı Kanun'da ön ödeme (avans ve kredi) mahsup sürelerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre mutemetlere verilen ön ödemelerde avansın ve kredinin mahsup süreleri sırasıyla en çok kaç aydır?",
+      "siklar": {
+        "A": "Avans için 2 ay, kredi için 6 ay",
+        "B": "Avans için 3 ay, kredi için 1 ay",
+        "C": "Avans için 1 ay, kredi için 2 ay",
+        "D": "Avans için 1 ay, kredi için 3 ay",
+        "E": "Avans için 6 ay, kredi için 12 ay"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun m.35 uyarınca harcama mutemetlerine verilen avansların mahsup süresi en çok 1 ay, kredilerin mahsup süresi ise en çok 3 aydır. Bu süreler içinde mahsup edilmeyen tutarlar geri alınır ve gecikme zammı uygulanır. A, B, C ve E şıklarında verilen süre eşleşmeleri yanlıştır.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Avans ve Kredi", "Mahsup Süresi"]
+    },
+    {
+      "id": "mev-karma-t12-s03",
+      "kazanim": "1739 sayılı Kanun'da okul öncesi eğitimin temel amaçlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'na göre aşağıdakilerden hangisi okul öncesi eğitimin amaç ve görevleri arasında **yer almaz**?",
+      "siklar": {
+        "A": "Öğrencileri bir meslek alanına yönlendirmek",
+        "B": "Çocukların beden, zihin ve duygu gelişimini sağlamak",
+        "C": "Çocuklara iyi alışkanlıklar kazandırmak",
+        "D": "Çocukları ilkokula hazırlamak",
+        "E": "Türkçeyi doğru ve güzel konuşmalarını sağlamak"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1739 sayılı Kanun m.20'ye göre okul öncesi eğitimin amaçları; çocukların beden, zihin ve duygu gelişimini ve iyi alışkanlıklar kazanmasını sağlamak (B, C), onları ilkokula hazırlamak (D), şartları elverişsiz çevrelerden gelen çocuklar için ortak bir yetişme ortamı yaratmak ve çocukların Türkçeyi doğru ve güzel konuşmalarını sağlamaktır (E). Öğrencileri bir meslek alanına yönlendirmek ortaöğretimin görevidir; dolayısıyla A yanlıştır.",
+      "ilgili_kavramlar": ["1739 Sayılı Kanun", "Okul Öncesi Eğitim", "Madde 20"]
+    },
+    {
+      "id": "mev-karma-t12-s04",
+      "kazanim": "4688 sayılı Kanun'da sendika kurma ve üye olma yasağı bulunanları bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre aşağıdakilerden hangisi sendikalara üye **olamaz**?",
+      "siklar": {
+        "A": "Devlet okullarında görev yapan kadrolu öğretmenler",
+        "B": "İlçe millî eğitim müdürlüklerinde çalışan memurlar",
+        "C": "Okullarda görev yapan rehber öğretmen ve psikolojik danışmanlar",
+        "D": "Bakanlık merkez teşkilatındaki şube müdürleri ve uzmanlar",
+        "E": "Millî Savunma Bakanlığı bünyesindeki subay ve astsubaylar"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun m.15'e göre Türk Silahlı Kuvvetleri mensupları (subay, astsubay vb.), emniyet hizmetleri sınıfı, yargı mensupları ve üst düzey bazı yöneticiler sendika kuramaz ve sendikalara üye olamazlar. Öğretmenler (A), ilçe MEB memurları (B), rehber öğretmenler (C) ve şube müdürü/uzmanlar (D) eğitim-öğretim veya büro hizmet kollarında sendika üyesi olabilirler.",
+      "ilgili_kavramlar": ["4688 Sayılı Kanun", "Madde 15", "Üyelik Yasağı"]
+    },
+    {
+      "id": "mev-karma-t12-s05",
+      "kazanim": "3071 sayılı Kanun'da incelenmeyecek dilekçe şartlarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre idareye sunulan dilekçelerden;\nI. Belli bir konuyu ihtiva etmeyenler\nII. Yargı mercilerinin görevine giren konularla ilgili olanlar\nIII. Ad-soyad ve imza taşıdığı hâlde T.C. kimlik numarası yazılmayanlar\nhangileri incelemeye **alınmaz**?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "3071 sayılı Kanun m.4 ve m.6'ya göre dilekçede bulunması zorunlu şartlar ad-soyad, imza ve iş veya ikametgâh adresidir. Belli bir konuyu ihtiva etmeyenler (I) ile yargı mercilerinin görevine giren konularla ilgili dilekçeler (II) incelenmez. T.C. kimlik numarası veya telefon numarası 3071 sayılı Kanun'da zorunlu şart sayılmadığından bu eksiklik tek başına incelememe sebebi değildir (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["3071 Sayılı Kanun", "Madde 6", "Dilekçe Şartları"]
+    },
+    {
+      "id": "mev-karma-t12-s06",
+      "kazanim": "657 sayılı DMK'ya göre memurlukta adaylık süresi ve asli memurluğa geçiş esaslarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre aday memurlukla ilgili;\nI. Adaylık süresi 1 yıldan az, 2 yıldan çok **olamaz**.\nII. Adaylık süresi içinde başka kurumlara nakil yapılamaz.\nIII. Adaylıkta başarısız olup ilişiği kesilenler 1 yıl geçmeden yeniden devlet memurluğuna alınabilir.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı Kanun m.54 uyarınca adaylık süresi 1 yıldan az ve 2 yıldan çok olamaz (I doğru) ve bu süre içinde aday memurun başka kurumlara nakli yapılamaz (II doğru). m.57'ye göre adaylıkta başarısız olup ilişiği kesilenler sağlık nedenleri hariç 3 yıl süreyle devlet memurluğuna alınamazlar; 1 yıl bilgisi yanlıştır (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["657 Sayılı DMK", "Aday Memurluk", "Nakil Yasağı"]
+    },
+    {
+      "id": "mev-karma-t12-s07",
+      "kazanim": "222 sayılı İlköğretim ve Eğitim Kanunu'nda idari para cezası ve okul arsası hükümlerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre;\nI. Çocuğunu okula göndermeyen veliye, okul idaresince bildirilen süre sonunda idari para cezası verilebilir.\nII. Meyhane, kahvehane, kıraathane ve benzeri umuma açık yerlerin okul binalarından kapıdan kapıya en az 100 metre uzaklıkta bulunması gerekir.\nIII. Okul arsa ve arazileri hiçbir koşulda kamulaştırma yoluyla temin edilemez.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı Kanun m.56'ya göre çocuğunu okula göndermeyen veliye idari para cezası yaptırımı uygulanır (I doğru). m.61 uyarınca meyhane, kahvehane, kıraathane ve benzeri yerler okul binalarından kapıdan kapıya en az 100 metre uzakta olmalıdır (II doğru). Kanun m.63 ve devamında ilköğretim kurumlarının arsa ve arazilerinin kamulaştırılması açıkça düzenlenmiştir (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["222 Sayılı Kanun", "100 Metre Kuralı", "Devamsızlık Cezası"]
+    },
+    {
+      "id": "mev-karma-t12-s08",
+      "kazanim": "5442 sayılı İl İdaresi Kanunu'nda vali ve kaymakamın temsil ve yetki sınırlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre;\nI. Vali ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtasıdır.\nII. Kaymakam ilçede Cumhurbaşkanının idari yürütme vasıtasıdır ancak adlî ve askerî makamlar üzerinde emir yetkisi yoktur.\nIII. Vali ildeki tüm adlî mahkemelerin verdiği kararları idari denetimden geçirerek değiştirebilir.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı Kanun m.9'a göre vali ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtasıdır (I doğru). m.27'ye göre kaymakam ilçede Cumhurbaşkanının idari yürütme vasıtasıdır; adlî ve askerî teşkilatlar mülkî idare amirlerinin genel gözetim ve emir alanı dışındadır (II doğru). Yargı bağımsızlığı gereği valinin mahkeme kararlarını denetleme veya değiştirme yetkisi yoktur (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "Vali", "Kaymakam"]
+    },
+    {
+      "id": "mev-karma-t12-s09",
+      "kazanim": "4483 sayılı Kanun kapsamında ön inceleme süresi ve görevlendirilecek kişileri analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'a göre;\nI. Ön inceleme sonucunda karar verme süresi suçun öğrenilmesinden itibaren 30 gündür.\nII. Zorunlu hâllerde bu süre 15 günü geçmemek üzere bir defa uzatılabilir.\nIII. Ön inceleme görevi yalnızca Cumhuriyet savcıları tarafından yürütülebilir.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun m.7'ye göre yetkili merci, soruşturma izni konusundaki kararını suçun öğrenilmesinden itibaren ön inceleme dâhil en geç 30 gün içinde verir (I doğru); bu süre zorunlu hâllerde 15 günü geçmemek üzere bir defa uzatılabilir (II doğru). Ön inceleme görevi Cumhuriyet savcıları tarafından değil, izin vermeye yetkili merci tarafından görevlendirilen denetim elemanları veya memurun üstü konumundaki kamu görevlilerince yapılır (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["4483 Sayılı Kanun", "Ön İnceleme", "30+15 Gün"]
+    },
+    {
+      "id": "mev-karma-t12-s10",
+      "kazanim": "7528 sayılı ÖMK kapsamında Millî Eğitim Akademisi ve kariyer basamakları şartlarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre;\nI. Öğretmen adayları mesleğe başlamadan önce Millî Eğitim Akademisinde hazırlık eğitimine alınır.\nII. İlk defa okul yöneticisi olarak görevlendirilecek adayların yönetici yetiştirme programını başarıyla tamamlamaları gerekir.\nIII. Uzman öğretmenlik unvanı için kınama cezası almamış olma şartı aranır.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "7528 sayılı Kanun uyarınca öğretmen adayları mesleğe atanmadan önce Millî Eğitim Akademisinde hazırlık eğitimi alırlar (I doğru). İlk defa yönetici olarak görevlendirileceklerin de Akademinin yönetici yetiştirme programını tamamlaması şarttır (II doğru). Uzman ve başöğretmenliğe başvuruda engel oluşturan disiplin cezası uyarma veya kınama değil, yalnızca kademe ilerlemesinin durdurulması cezasıdır (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK", "Millî Eğitim Akademisi", "Kariyer Basamakları"]
+    },
+    {
+      "id": "mev-karma-t12-s11",
+      "kazanim": "657 sayılı DMK'ya göre disiplin cezalarında itiraz süresi ve mercilerini vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okul müdürüne görevini aksattığı gerekçesiyle ilçe millî eğitim müdürlüğünce kınama cezası verilmiş ve karar cuma günü tebliğ edilmiştir. 657 sayılı Devlet Memurları Kanunu'na göre okul müdürünün bu cezaya karşı itiraz süresi ve itirazı inceleyecek merci aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "10 gün içinde Yüksek Disiplin Kuruluna itiraz edilir",
+        "B": "15 gün içinde Bölge İdare Mahkemesine itiraz edilir",
+        "C": "30 gün içinde Cumhurbaşkanlığı İdari İşler Başkanlığına",
+        "D": "7 gün içinde disiplin kuruluna itiraz edilebilir",
+        "E": "60 gün içinde doğrudan MEB Teftiş Kuruluna"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "657 sayılı Kanun m.135 uyarınca disiplin amirleri tarafından verilen uyarma, kınama ve aylıktan kesme cezalarına karşı, kararın ilgiliye tebliğ tarihinden itibaren 7 gün içinde disiplin kuruluna itiraz edilebilir. Yüksek Disiplin Kurulu kademe ilerlemesinin durdurulması cezasına yapılan itirazları inceler (A yanlış). İdari yargı yolu açıktır ancak idari itiraz mercii Bölge İdare Mahkemesi değildir (B yanlış). Süre 30 veya 60 gün değil 7 gündür (C ve E yanlış).",
+      "ilgili_kavramlar": ["657 Sayılı DMK", "Madde 135", "Disiplin İtirazı"]
+    },
+    {
+      "id": "mev-karma-t12-s12",
+      "kazanim": "5018 sayılı Kanun kapsamında muhasebe yetkilisinin kontrol sınırını vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulun gerçekleştirdiği kırtasiye alımına ait ödeme emri belgesi malmüdürlüğüne gönderilmiştir. Muhasebe yetkilisi, alınan kalemlerin daha ucuza başka bir ilçeden bulunabileceğini ileri sürerek ödemeyi reddetmiştir. 5018 sayılı Kanun'a göre muhasebe yetkilisinin bu tutumu hakkında doğru yargı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yerindelik denetimi yapma yetkisi vardır, ret kararı hukuka uygundur",
+        "B": "Yalnızca bakanlık bütçe dairesi onay verirse ödeme yapılabilir",
+        "C": "Söz konusu alım için Sayıştay'ın ön vizesini beklemesi zorunludur",
+        "D": "Piyasa fiyat araştırması yaparak harcama yetkilisinin yerine doğrudan alım yapabilir",
+        "E": "Yetkisini aşmıştır; imza, belge, maddi hata ve kimlik kontrolü yapar"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun m.61'e göre muhasebe yetkilisi ödeme aşamasında yalnızca yetkililerin imzası, ödemeye ilişkin ilgili mevzuatında sayılan belgelerin tamam olması, maddi hata bulunmaması ve hak sahibinin kimliğine ilişkin bilgileri kontrol eder. İşlemin yerindeliğini veya piyasa fiyatının uygunluğunu denetleme yetkisi yoktur; dolayısıyla yetkisini aşmıştır. A, B, C ve D seçenekleri kanunun görev sınırlarına aykırıdır.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Muhasebe Yetkilisi", "4 Kontrol Kuralı"]
+    },
+    {
+      "id": "mev-karma-t12-s13",
+      "kazanim": "3071 sayılı Kanun'da yanlış makama verilen dilekçenin akıbetini vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir veli, aslında ilçe millî eğitim müdürlüğünün yetkisinde olan öğrenci nakil itirazını okul müdürlüğüne adı-soyadı, imzası ve ikametgâh adresi tam olan bir dilekçeyle sunmuştur. Okul müdürü dilekçeyi iade edip veliye yeniden yazmasını söylemiştir. 3071 sayılı Kanun'a göre okul müdürünün yapması gereken doğru işlem nedir?",
+      "siklar": {
+        "A": "Dilekçeyi saklayıp 60 gün sonunda veliye ret cevabı vermek",
+        "B": "Yetkili makama gönderip ayrıca dilekçe sahibine bilgi vermek",
+        "C": "Dilekçeyi TBMM Dilekçe Komisyonuna üst yazıyla havale etmek",
+        "D": "Dilekçeyi işleme almadan noter onaylı yeni dilekçe istemek",
+        "E": "Yalnızca velinin sözlü rızası olursa ilçe müdürlüğüne iletmek"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "3071 sayılı Kanun m.5'e göre konusuyla ilgili olmayan bir idari makama verilen dilekçe reddedilip iade edilmez; başvuruyu alan makam tarafından yetkili idari makama gönderilir ve ayrıca dilekçe sahibine de bilgi verilir. Okul müdürünün dilekçeyi iade etmesi kanuna aykırıdır. A (60 gün saklama), C (TBMM'ye havale), D (noter onayı) ve E (sözlü rıza şartı) mevzuatta yer almayan hatalı işlemlerdir.",
+      "ilgili_kavramlar": ["3071 Sayılı Kanun", "Madde 5", "Yetkili Makama Gönderme"]
+    },
+    {
+      "id": "mev-karma-t12-s14",
+      "kazanim": "1 Sayılı CBK kapsamında öğretmenlerin emeklilik ayları ve istisnasını vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda görev yapan matematik öğretmeni, kasım ayında emeklilik dilekçesi vererek hemen görevinden ayrılmak istemektedir. 1 Sayılı Cumhurbaşkanlığı Kararnamesi'nin MEB hükümlerine göre öğretmenin talebinin karşılanabilmesi için aşağıdakilerden hangisi gereklidir?",
+      "siklar": {
+        "A": "İlçe kaymakamının ve okul müdürünün ortak olur vermesi yeterlidir",
+        "B": "Okul aile birliğinin yıl sonu toplantısında karar alması gerekir",
+        "C": "İlde branşında öğretmen fazlası olup Bakanlığın uygun görmesi",
+        "D": "Yalnızca 25 hizmet yılını doldurmuş olması ayrılma için yeterlidir",
+        "E": "Hiçbir koşulda haziran ve temmuz ayları dışında emeklilik verilemez"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1 Sayılı CBK'nın MEB'e ilişkin öğretmenlerin emekliliği maddesine göre öğretmenlerin emeklilik işlemleri kural olarak Haziran ve Temmuz ayları içinde yapılır. Bu aylar dışında emeklilik işlemi yapılabilmesi ancak görev yapılan ilde ilgili sınıf ve branşta öğretmen fazlası bulunması ve Bakanlıkça uygun görülmesi hâlinde mümkündür. A, B, D ve E şıkları bu istisnayı yanlış aktarmaktadır.",
+      "ilgili_kavramlar": ["1 Sayılı CBK", "Öğretmen Emekliliği", "Haziran-Temmuz"]
+    },
+    {
+      "id": "mev-karma-t12-s15",
+      "kazanim": "7528 sayılı ÖMK m.25 ve m.33 kapsamında hukuki sonuçları vaka üzerinde değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulda görevli öğretmen, dersten çıktığı sırada bir velinin hakaret ve kasten yaralama saldırısına uğramıştır. Saldırgan hakkında ceza davası açılırken okul yönetimi de öğretmene hukuki destek sağlamak istemektedir. 7528 sayılı ÖMK'ya göre aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Cezalar yarı oranında artırılır ve hapis cezası ertelenmez",
+        "B": "Saldırgan hakkında yalnızca okul disiplin kurulunca ceza verilir",
+        "C": "Mağduriyet hâlinde şikâyetten vazgeçilirse kamu davası açılmaz",
+        "D": "Cezanın infazında üçte bir oranında indirim uygulanır",
+        "E": "Kasten yaralama fiili yalnızca idari para cezasına dönüştürülür"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "7528 sayılı Öğretmenlik Mesleği Kanunu m.33 uyarınca eğitim ve öğretim hizmetleri kapsamında görev yapan personele görevleri sebebiyle işlenen kasten yaralama, tehdit, hakaret ve görevi yaptırmamak için direnme suçlarında cezalar yarı oranında artırılır ve hapis cezasının ertelenmesi hükümleri uygulanmaz. B (okul disiplin kurulu), C (kamu davası engeli), D (indirim) ve E (para cezası) şıkları kanun metnine açıkça aykırıdır.",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK", "Madde 33", "Eğitimde Şiddet"]
+    }
+  ]
+}

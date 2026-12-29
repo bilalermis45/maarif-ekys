@@ -1,0 +1,265 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-karma",
+  "modul_adi": "Karışık Mevzuat Denemeleri (15'li)",
+  "test_no": 27,
+  "test_adi": "Karışık Mevzuat Denemesi 13 (Tüm Kanunlar + 7528 ÖMK)",
+  "sorular": [
+    {
+      "id": "mev-karma-t13-s01",
+      "kazanim": "1739 sayılı Kanun'da temel eğitim ve ortaöğretim yapısını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'na göre ilköğretim kurumları hangi okul türlerini kapsar?",
+      "siklar": {
+        "A": "Dört yıllık okul öncesi ve dört yıllık ilkokul",
+        "B": "Altı yıllık ilkokul ve iki yıllık ortaokul",
+        "C": "Dört yıllık ilkokul ve dört yıllık ortaokul",
+        "D": "Üç yıllık ilkokul ve beş yıllık ortaokul",
+        "E": "Dört yıllık ortaokul ve dört yıllık lise"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu m.24'e göre ilköğretim kurumları; dört yıllık ve zorunlu ilkokullar ile dört yıllık ve zorunlu, farklı programlar arasında tercihe imkân veren ortaokullar ve imam-hatip ortaokullarından oluşur (4+4). Okul öncesi ilköğretim kapsamında değildir (A yanlış); 6+2 veya 3+5 yapısı yoktur (B ve D yanlış); lise ortaöğretim kademesidir (E yanlış).",
+      "ilgili_kavramlar": ["1739 Sayılı Kanun", "İlköğretim", "4+4 Yapısı"]
+    },
+    {
+      "id": "mev-karma-t13-s02",
+      "kazanim": "657 sayılı DMK'ya göre memurların yıllık izin sürelerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre hizmeti 10 yılı doldurmuş bir devlet memurunun yıllık izin süresi kaç gündür?",
+      "siklar": {
+        "A": "Yirmi iş günü olarak kullanılır",
+        "B": "Yirmi beş gün olarak kullanılır",
+        "C": "Kırk beş gün olarak kullanılır",
+        "D": "Yirmi gün olarak kullanılır",
+        "E": "Otuz gün olarak kullanılır"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu m.102'ye göre devlet memurlarının yıllık izin süresi hizmeti 1 yıldan 10 yıla kadar (10 yıl dâhil) olanlar için 20 gün, hizmeti 10 yıldan fazla olanlar için 30 gündür. Kanundaki yıllık izinler iş günü değil takvim günüdür (A yanlış). B (25 gün), C (45 gün) ve D (20 gün) 10 yılı aşmış memur için hatalıdır.",
+      "ilgili_kavramlar": ["657 Sayılı DMK", "Yıllık İzin", "Madde 102"]
+    },
+    {
+      "id": "mev-karma-t13-s03",
+      "kazanim": "5018 sayılı Kanun'da bütçe cetvellerinin sınıflandırılmasını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre Millî Eğitim Bakanlığı aşağıdaki cetvellerden hangisinde yer alır?",
+      "siklar": {
+        "A": "II Sayılı Özel Bütçeli İdareler",
+        "B": "I Sayılı Genel Bütçeli İdareler",
+        "C": "III Sayılı Düzenleyici ve Denetleyici Kurumlar",
+        "D": "IV Sayılı Sosyal Güvenlik Kurumları",
+        "E": "Mahallî İdareler Bütçe Cetveli"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'a ekli cetvellerde Millî Eğitim Bakanlığı, devlet tüzel kişiliğine dâhil olduğundan I Sayılı Cetvelde (Genel Bütçe kapsamındaki kamu idareleri) yer alır. II Sayılı Cetvelde üniversiteler ve YÖK gibi özel bütçeli idareler (A), III Sayılı Cetvelde RTÜK ve KİK gibi düzenleyici kurumlar (C), IV Sayılı Cetvelde SGK ve İŞKUR (D) bulunur; mahallî idareler ayrı bir bütçe grubudur (E).",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "I Sayılı Cetvel", "Genel Bütçe"]
+    },
+    {
+      "id": "mev-karma-t13-s04",
+      "kazanim": "222 sayılı Kanun'da ilköğretim okullarının açılış ve kapanışına ilişkin temel yetkiyi bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre mecburi ilköğretim çağında olup da öğrenimini tamamlayamamış çocukların en çok hangi yaşına kadar öğretim görmelerine imkân sağlanır?",
+      "siklar": {
+        "A": "On dört yaşını bitirdiği ders yılı sonuna",
+        "B": "On sekiz yaşını bitirdiği ders yılı sonuna",
+        "C": "On altı yaşını bitirdiği ders yılı sonuna",
+        "D": "On beş yaşını bitirdiği ders yılı sonuna",
+        "E": "Yirmi yaşını bitirdiği ders yılı sonuna"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu m.3 uyarınca mecburi ilköğretim çağı 6-14 yaş grubunu kapsar; ancak okul çağını aşmış olsa bile ilköğretimini bitiremeyen çocukların en çok 15 yaşını bitirdiği ders yılı sonuna kadar öğretimlerine devam etmelerine imkân tanınır. On dört yaş normal çağ bitimidir; on altı, on sekiz veya yirmi yaş sınırları 222 sayılı Kanun'da bu amaçla yer almaz.",
+      "ilgili_kavramlar": ["222 Sayılı Kanun", "Madde 3", "15 Yaş Sınırı"]
+    },
+    {
+      "id": "mev-karma-t13-s05",
+      "kazanim": "1982 Anayasası'nın 129. maddesindeki memur güvence ve disiplin esaslarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 Anayasası'nın 129. maddesine göre memurlar ve diğer kamu görevlileri hakkında;\nI. Savunma hakkı tanınmadıkça disiplin cezası verilemez.\nII. Disiplin kararları yargı denetimi dışında bırakılamaz.\nIII. Yetkilerini kullanırken işledikleri kusurlardan doğan tazminat davaları doğrudan memurun şahsına açılır.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Anayasa m.129'a göre memurlara savunma hakkı tanınmadıkça disiplin cezası verilemez (I doğru) ve disiplin kararları yargı denetimi dışında bırakılamaz (II doğru). Ayrıca memurların yetkilerini kullanırken işledikleri kusurlardan doğan tazminat davaları, kendilerine rücu edilmek kaydıyla ve kanunun gösterdiği şekil ve şartlara uygun olarak ancak idare aleyhine açılabilir (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["1982 Anayasası", "Madde 129", "Rücu Şartı"]
+    },
+    {
+      "id": "mev-karma-t13-s06",
+      "kazanim": "3071 sayılı Kanun'da yabancıların dilekçe hakkından yararlanma koşullarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre Türkiye'de ikamet eden yabancıların dilekçe hakkını kullanabilmesi için;\nI. Karşılıklılık esasının gözetilmesi\nII. Dilekçelerin Türkçe yazılması\nIII. Dilekçenin mutlaka noter tarafından onaylanması\nşartlarından hangileri aranır?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "3071 sayılı Kanun m.3'e göre Türkiye'de ikamet eden yabancılar karşılıklılık esası gözetilmek (I doğru) ve dilekçelerinin Türkçe yazılması (II doğru) kaydıyla dilekçe hakkından yararlanabilirler. Kanun'da yabancıların dilekçeleri için noter onayı şartı öngörülmemiştir (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["3071 Sayılı Kanun", "Yabancıların Dilekçe Hakkı", "Karşılıklılık"]
+    },
+    {
+      "id": "mev-karma-t13-s07",
+      "kazanim": "4688 sayılı Kanun'da toplu sözleşme süreci ve uzlaşamama durumunu analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre;\nI. Toplu sözleşme görüşmeleri her iki yılda bir ağustos ayında yapılır.\nII. Taraflar anlaşamadığında Kamu Görevlileri Hakem Kuruluna başvurulabilir.\nIII. Kamu Görevlileri Hakem Kurulu kararlarına karşı idari yargıda iptal davası açılabilir.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun ve Anayasa m.53 uyarınca toplu sözleşme görüşmeleri son rakamı tek olan yıllarda (iki yılda bir) ağustos ayında yapılır (I doğru). Anlaşma sağlanamazsa Kamu Görevlileri Hakem Kuruluna başvurulur (II doğru). Hakem Kurulu kararları kesindir ve toplu sözleşme hükmündedir; bu kararlara karşı yargı yolu kapalıdır (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["4688 Sayılı Kanun", "Toplu Sözleşme", "Hakem Kurulu"]
+    },
+    {
+      "id": "mev-karma-t13-s08",
+      "kazanim": "5442 sayılı Kanun kapsamında ilçe idare kurulu ve il idaresi şube başkanlarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre;\nI. İlçelerin kurulması, kaldırılması ve adlarının değiştirilmesi kanunla olur.\nII. Vali, ilde kamu düzeni ve güvenliğinin sağlanması için gerekli genel emirleri çıkarabilir.\nIII. İlçe idare şube başkanları işleri hakkında doğrudan ilgili bakanla yazışıp kaymakamı bilgilendirmeyebilir.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı Kanun m.2 uyarınca il ve ilçe kurulması, kaldırılması, merkezlerinin belirtilmesi ve adlarının değiştirilmesi kanunla olur (I doğru). m.11 uyarınca vali ilde kamu düzenini ve güvenliğini korumak için genel emirler çıkarabilir (II doğru). Ancak ilçe idare şube başkanları görevleriyle ilgili olarak kaymakama karşı sorumludur; kaymakamı devre dışı bırakarak bakanlıkla doğrudan yazışamazlar (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "İl ve İlçe Kurulması", "Genel Emir"]
+    },
+    {
+      "id": "mev-karma-t13-s09",
+      "kazanim": "1 Sayılı CBK kapsamında MEB hizmet birimlerini görev alanlarıyla eşleştirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Millî Eğitim Bakanlığı hizmet birimleriyle ilgili;\nI. Yaygın eğitim ve açık öğretim hizmetleri Hayat Boyu Öğrenme Genel Müdürlüğünce yürütülür.\nII. Özel eğitim ve rehberlik hizmetleri Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğünce yürütülür.\nIII. Bakanlığın iç denetim faaliyetleri Destek Hizmetleri Genel Müdürlüğünce yürütülür.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1 Sayılı CBK'da yaygın eğitim ve açık öğretim hizmetlerini yürütmek Hayat Boyu Öğrenme Genel Müdürlüğünün (I doğru), özel eğitime ihtiyacı olan bireyler ve rehberlik hizmetlerini yürütmek Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğünün görevidir (II doğru). İç denetim faaliyetleri ise Destek Hizmetleri GM değil İç Denetim Birimi Başkanlığınca yürütülür (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["1 Sayılı CBK", "Hayat Boyu Öğrenme", "İç Denetim Birimi"]
+    },
+    {
+      "id": "mev-karma-t13-s10",
+      "kazanim": "4483 sayılı Kanun'da soruşturma izni vermeye yetkili mercileri analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 3. maddesine göre soruşturma izni vermeye yetkili mercilerle ilgili;\nI. İlçede görevli memurlar hakkında izin vermeye yetkili merci kaymakamdır.\nII. İlde ve merkez ilçede görevli memurlar hakkında izin vermeye yetkili merci validir.\nIII. Bölge düzeyinde teşkilatlanan kurum ve kuruluşlarda görev yapan memurlar hakkında yetkili merci belediye başkanıdır.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun m.3'e göre ilçede görevli memurlar hakkında kaymakam (I doğru), ilde ve merkez ilçede görevli memurlar hakkında vali (II doğru) soruşturma izni vermeye yetkilidir. Bölge düzeyinde teşkilatlanan kurumlarda görev yapan memurlar için yetkili merci belediye başkanı değil, görev yaptıkları ilin valisidir (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["4483 Sayılı Kanun", "Madde 3", "Yetkili Merci"]
+    },
+    {
+      "id": "mev-karma-t13-s11",
+      "kazanim": "7528 sayılı ÖMK m.24 ve 657 DMK disiplin hükümlerini vaka üzerinden karşılaştırma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokul öğretmeni hakkında görev ve sorumluluklarıyla bağdaşmayan bir fiil sebebiyle disiplin soruşturması başlatılmıştır. Öğretmenin 657 sayılı DMK ile 7528 sayılı ÖMK m.24 kapsamındaki disiplin rejimine ilişkin doğru değerlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğretmenler yalnızca 7528 sayılı Kanuna tabi olup DMK asla uygulanmaz",
+        "B": "Disiplin cezaları okul aile birliği kararıyla doğrudan kesinleşebilir",
+        "C": "Kınama cezası alan öğretmen 10 yıl boyunca aday memur sayılır",
+        "D": "7528 sayılı Kanun kapsamında hiçbir savunma hakkı tanınmayabilir",
+        "E": "7528 m.24 özel hâlleri, genel hükümler ise DMK'yı esas alır"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "7528 sayılı Öğretmenlik Mesleği Kanunu m.24 öğretmenlere yönelik özel disiplin hükümlerini düzenler; ancak bu Kanun'da hüküm bulunmayan genel disiplin usulü ve cezalarında 657 sayılı Devlet Memurları Kanunu hükümleri uygulanır. Öğretmenler DMK'dan tamamen çıkarılmamıştır (A yanlış); okul aile birliğinin disiplin yetkisi yoktur (B yanlış); kınama cezası adaylık doğurmaz (C yanlış); savunma hakkı anayasal güvencedir (D yanlış).",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK", "Madde 24", "657 Sayılı DMK"]
+    },
+    {
+      "id": "mev-karma-t13-s12",
+      "kazanim": "5018 sayılı Kanun'da ödenek üstü harcama yasağı ve yaptırımını vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir kurumda harcama yetkilisi, tahsis edilen bütçe ödeneğini aşarak acil ihtiyaç gerekçesiyle harcama talimatı vermiştir. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre bu harcama yetkilisine verilecek idari para cezası ve tahsil usulü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yıllık brüt maaşının yarısı kadar, peşin tahsil",
+        "B": "Aylık brüt ödemesinin üç katı kadar, yarısı kesilerek",
+        "C": "Bir aylık net ödemenin iki katına kadar, 1/4 kesinti",
+        "D": "İki aylık net ödemesinin dört katı, tek seferde kesilerek",
+        "E": "Para cezası verilmez, yalnızca yazılı uyarma uygulanır"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun m.70'e göre ödenek üstü harcama talimatı veren harcama yetkililerine, her türlü aylık, ödenek, zam ve tazminat dâhil yapılan bir aylık net ödemeler toplamının iki katına kadar para cezası verilir. Bu ceza üst yönetici tarafından uygulanır ve ilgilinin aylık net ödemelerinin dörtte biri kesilerek tahsil edilir. A, B, D ve E şıkları tutar veya tahsil oranlarını yanlış vermektedir.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Ödenek Üstü Harcama", "Madde 70"]
+    },
+    {
+      "id": "mev-karma-t13-s13",
+      "kazanim": "657 sayılı DMK'ya göre memurluktan çekilme (istifa) ve geri dönüş sürelerini vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokul öğretmeni usulüne uygun dilekçe vererek ancak yerine atanan kişi gelmeden ve bekleme süresine uymadan görevinden ayrılmıştır. 657 sayılı DMK m.97'ye göre bu öğretmen en erken ne kadar süre sonra yeniden devlet memurluğuna atanabilir?",
+      "siklar": {
+        "A": "Bir yıl geçmeden yeniden devlet memurluğuna alınamaz",
+        "B": "Altı ay geçmeden yeniden devlet memurluğuna alınamaz",
+        "C": "Üç yıl geçmeden yeniden devlet memurluğuna alınamaz",
+        "D": "Devlet memurluğuna bir daha hiçbir surette alınamaz",
+        "E": "Üç ay geçmeden yeniden devlet memurluğuna alınamaz"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu m.97'ye göre; usulüne uygun çekilenler 6 ay geçmeden (B), yerine atanan gelmeden veya bekleme süresine uymadan (devir-teslim yükümlülüğü hariç) ayrılanlar 1 yıl geçmeden (A), devir-teslim ile yükümlü olup bu görevi yerine getirmeden ayrılanlar 3 yıl geçmeden (C) ve olağanüstü hâllerde çekilenler hiçbir surette (D) memurluğa alınamazlar. Sorudaki vaka 1 yıllık bekleme süresine girer.",
+      "ilgili_kavramlar": ["657 Sayılı DMK", "Madde 97", "İstifa Sonrası Dönüş"]
+    },
+    {
+      "id": "mev-karma-t13-s14",
+      "kazanim": "4688 sayılı Kanun kapsamında yetkili sendikanın belirlenmesi ve temsilci sayısını vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir eğitim kampüsündeki tek işyerinde 250 kamu görevlisi çalışmaktadır. İşyerindeki A sendikasının 110, B sendikasının 70 ve C sendikasının 30 üyesi bulunmaktadır. 4688 sayılı Kanun'a göre 'işyeri sendika temsilcisi' seçme yetkisi ve en fazla temsilci sayısı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "B sendikası — en fazla iki işyeri temsilcisi",
+        "B": "A ve B sendikaları ortak — toplam dört temsilci",
+        "C": "Üç sendika birlikte — her birine bir temsilci",
+        "D": "A sendikası — en fazla iki işyeri temsilcisi",
+        "E": "Okul müdürü tarafından kura ile seçilen tek temsilci"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun m.23'e göre işyerinde kamu görevlilerinden en çok üye kaydetmiş sendika (A sendikası) işyeri sendika temsilcisini seçer. Temsilci sayısı işyerindeki kamu görevlisi sayısına göre belirlenir: 200'e kadar 1, 201-600 arası en çok 2, 601-1000 arası en çok 3 temsilcidir. Dolayısıyla 250 çalışanlı işyerinde A sendikası en fazla 2 işyeri sendika temsilcisi seçebilir. A, B, C ve E şıkları yetki veya sayı bakımından yanlıştır.",
+      "ilgili_kavramlar": ["4688 Sayılı Kanun", "Madde 23", "Temsilci Sayısı"]
+    },
+    {
+      "id": "mev-karma-t13-s15",
+      "kazanim": "4483 sayılı Kanun kapsamında suçun öğrenilmesi ve hazırlık soruşturması sınırını vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilköğretim okulu müdürü hakkında görevinden kaynaklanan bir zimmet iddiası Cumhuriyet başsavcılığına intikal etmiştir. 4483 sayılı Kanun'a göre Cumhuriyet savcısının izin alınmadan yapabileceği tek işlem grubu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Doğrudan iddianame hazırlayıp ceza davasını açmak",
+        "B": "Kaybolma tehlikesi bulunan delilleri toplayıp tespit etmek",
+        "C": "Okul müdürünü görevden uzaklaştırmak ve disiplin cezası vermek",
+        "D": "Ön inceleme raporu düzenleyip kendi kendine izin vermek",
+        "E": "Müdürün maaşından kamu zararını re'sen kesinti yaparak tahsil etmek"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun m.5'e göre Cumhuriyet başsavcısı, görevden doğan suç ihbarını aldığında yalnızca ivedilikle toplanması gereken ve kaybolma ihtimali bulunan delilleri toplar; başka hiçbir işlem yapmaksızın evrakın bir örneğini ilgili makama göndererek soruşturma izni ister. İddianame düzenleyemez (A yanlış), disiplin cezası veremez (C yanlış), kendine izin veremez (D yanlış) ve maaştan kesinti yapamaz (E yanlış).",
+      "ilgili_kavramlar": ["4483 Sayılı Kanun", "Madde 5", "Delil Tespiti"]
+    }
+  ]
+}

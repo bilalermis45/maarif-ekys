@@ -1,0 +1,265 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-karma",
+  "modul_adi": "Karışık Mevzuat Denemeleri (15'li)",
+  "test_no": 19,
+  "test_adi": "Karışık Mevzuat Denemesi 5 (Tüm Kanunlar + 7528 ÖMK)",
+  "sorular": [
+    {
+      "id": "mev-karma-t05-s01",
+      "kazanim": "1982 Anayasası'na göre Türkiye Cumhuriyeti'nin temel niteliklerini ve değiştirilemez hükümlerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 Anayasası'nın 4. maddesine göre, aşağıdakilerden hangisi değiştirilemeyecek ve değiştirilmesi teklif dahi edilemeyecek hükümler arasında **yer almaz**?",
+      "siklar": {
+        "A": "Devletin şeklinin Cumhuriyet olması",
+        "B": "Türkiye Devletinin ülkesi ve milletiyle bölünmez bütünlüğü",
+        "C": "Devletin dilinin Türkçe ve bayrağının şekli",
+        "D": "Seçimlerin beş yılda bir yapılma kuralı",
+        "E": "Başkentin Ankara ve millî marşın İstiklal Marşı olması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1982 Anayasası'nın 4. maddesine göre Anayasanın 1. maddesindeki Devletin şeklinin Cumhuriyet olduğu hakkındaki hüküm (A) ile 2. maddedeki Cumhuriyetin nitelikleri ve 3. maddedeki Devletin bütünlüğü (B), dili, bayrağı (C), millî marşı ve başkenti (E) hakkındaki hükümler değiştirilemez ve değiştirilmesi teklif edilemez. Seçimlerin süresi (D) ise 77. maddede düzenlenmiş olup değiştirilemez maddeler arasında değildir.",
+      "ilgili_kavramlar": ["1982 Anayasası m.4", "Değiştirilemez Hükümler", "Cumhuriyetin Nitelikleri"]
+    },
+    {
+      "id": "mev-karma-t05-s02",
+      "kazanim": "1739 sayılı Millî Eğitim Temel Kanunu'na göre öğretmenlik mesleğinin tanımını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 43. maddesine göre, Devletin eğitim, öğretim ve bununla ilgili yönetim görevlerini üzerine alan özel ihtisas mesleği aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğretmenlik mesleği",
+        "B": "Rehberlik uzmanlığı",
+        "C": "Müfettişlik görevi",
+        "D": "Okul yöneticiliği",
+        "E": "Eğitim koordinatörlüğü"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 43. maddesine göre öğretmenlik, Devletin eğitim, öğretim ve bununla ilgili yönetim görevlerini üzerine alan özel bir ihtisas mesleğidir. Öğretmenler bu görevlerini Türk Millî Eğitiminin amaçlarına ve temel ilkelerine uygun olarak ifa etmekle yükümlüdürler. B, C, D ve E şıkları 43. maddedeki bu temel tanımı karşılamaz.",
+      "ilgili_kavramlar": ["1739 Sayılı Kanun m.43", "Özel İhtisas Mesleği", "Öğretmenlik"]
+    },
+    {
+      "id": "mev-karma-t05-s03",
+      "kazanim": "657 sayılı DMK'da memurlukta ilerleme ve yükselme türlerinden derece yükselmesini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 64. maddesine göre, kademe ilerlemesinin yapılabilmesi için memurun bulunduğu kademede en az kaç yıl çalışmış olması ve o yıl içinde yeni bir kademe ilerlemesine hak kazanmış bulunması gerekir?",
+      "siklar": {
+        "A": "En az altı ay",
+        "B": "En az dokuz ay",
+        "C": "En az bir yıl",
+        "D": "En az iki yıl",
+        "E": "En az üç yıl"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı DMK'nın 64. maddesine göre kademe ilerlemesi için memurun bulunduğu kademede en az bir yıl çalışmış olması ve bulunduğu derecede ilerleyebileceği bir kademenin bulunması şarttır. Ayrıca son sekiz yıl içinde herhangi bir disiplin cezası almayan memurlara aylık derecelerinin yükseltilmesinde dikkate alınmak üzere bir kademe ilerlemesi uygulanır. A, B, D ve E şıkları yanlıştır.",
+      "ilgili_kavramlar": ["657 Sayılı Kanun m.64", "Kademe İlerlemesi", "Bir Yıl"]
+    },
+    {
+      "id": "mev-karma-t05-s04",
+      "kazanim": "4483 sayılı Kanun'da itiraza bakmaya yetkili yargı merciini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'un 9. maddesine göre, kaymakam veya vali tarafından verilen soruşturma izni kararlarına karşı yapılan itirazlar aşağıdakilerden hangisi tarafından karara bağlanır?",
+      "siklar": {
+        "A": "Yargıtay Ceza Genel Kurulu",
+        "B": "Anayasa Mahkemesi",
+        "C": "İl İdare Mahkemesi",
+        "D": "Cumhuriyet Başsavcılığı",
+        "E": "Bölge İdare Mahkemesi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun'un 9. maddesine göre vali ve kaymakamlar tarafından verilen soruşturma izni verilmesi veya verilmemesi kararlarına karşı itirazlar, yargı çevresinde bulunulan Bölge İdare Mahkemesi tarafından incelenerek karara bağlanır. İtiraz süresi kararın tebliğinden itibaren 10 gündür ve verilen karar kesindir. Yargıtay (A), AYM (B), İl İdare Mahkemesi (C) ve Başsavcılık (D) itiraz mercii değildir.",
+      "ilgili_kavramlar": ["4483 Sayılı Kanun m.9", "Bölge İdare Mahkemesi", "İtiraz Mercii"]
+    },
+    {
+      "id": "mev-karma-t05-s05",
+      "kazanim": "222 sayılı Kanun'da ilköğretim öğrencilerinin ders dışı çalıştırılma yasağını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 59. maddesine göre ilköğretim çağındaki çocukların çalıştırılmasıyla ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. İlköğretim çağında olup da mecburi ilköğretim kurumlarına devam etmeyenler, hiçbir resmî veya özel işyerinde çalıştırılamazlar.\nII. İlköğretim kurumlarına devam ettiklerini belgeleyenler, okul zamanı dışında çocukların çalıştırılmasına ilişkin kanun hükümlerine göre çalıştırılabilirler.\nIII. Aile işletmelerinde çalışan ilköğretim çağındaki çocuklar için okula devam zorunluluğu aranmaz.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı Kanun'un 59. maddesine göre ilköğretim çağında olup da mecburi ilköğretim kurumlarına devam etmeyenler hiçbir resmî veya özel işyerinde ya da her ne suretle olursa olsun çalışmayı gerektiren başka yerlerde ücretli veya ücretsiz çalıştırılamazlar (I doğru). Okula devam ettiğini belgeleyenler ise okul zamanı dışında ilgili kanunlara göre çalıştırılabilir (II doğru). III. öncül yanlıştır çünkü aile işletmesi istisnası yoktur.",
+      "ilgili_kavramlar": ["222 Sayılı Kanun m.59", "Çocuk İşçiliği Yasağı", "Zorunlu Devam"]
+    },
+    {
+      "id": "mev-karma-t05-s06",
+      "kazanim": "5018 sayılı Kanun'da merkezî yönetim bütçe kapsamındaki cetvelleri ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre merkezî yönetim bütçesi kapsamındaki cetvellerle ilgili aşağıdaki eşleştirmelerden hangileri doğrudur?\n\nI. I Sayılı Cetvel: Genel bütçe kapsamındaki kamu idareleri (Millî Eğitim Bakanlığı vb.).\nII. II Sayılı Cetvel: Özel bütçeli idareler (Üniversiteler vb.).\nIII. III Sayılı Cetvel: Düzenleyici ve denetleyici kurumlar (RTÜK, SPK vb.).",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'a ekli cetvellerde merkezî yönetim bütçesi üçe ayrılmıştır: I Sayılı Cetvel genel bütçe kapsamındaki kamu idarelerini (MEB, bakanlıklar vb.), II Sayılı Cetvel özel bütçeli idareleri (üniversiteler, YÖK vb.), III Sayılı Cetvel ise düzenleyici ve denetleyici kurumları (RTÜK, SPK, BDDK vb.) içerir. Dolayısıyla her üç öncülde verilen eşleştirmeler tamamen doğrudur.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "I-II-III Sayılı Cetveller", "Genel Bütçe"]
+    },
+    {
+      "id": "mev-karma-t05-s07",
+      "kazanim": "7528 sayılı ÖMK'da aday öğretmenlikten kaldırılma ve kadroya atanma esaslarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre Millî Eğitim Akademisi ve öğretmenlik kariyer süreciyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Millî Eğitim Akademisi, öğretmen adaylarının mesleğe hazırlanması ve görevdeki öğretmenlerin mesleki gelişimi için kurulmuştur.\nII. Uzman öğretmenlik için 10 yıl hizmet şartı aranırken yazılı sınav şartı kaldırılmıştır.\nIII. Kınama cezası alan bir öğretmen, cezası özlük dosyasından silinmeden uzman öğretmenliğe başvuramaz.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "7528 sayılı ÖMK uyarınca Millî Eğitim Akademisi öğretmen adaylarının hazırlık eğitimini ve öğretmenlerin mesleki gelişimini yürütmek üzere kurulmuştur (I doğru). Kariyer basamaklarında yazılı sınav şartı kaldırılmış, 10 yıl hizmet ve eğitim şartı getirilmiştir (II doğru). III. öncül yanlıştır çünkü başvuruya engel tek ceza 'kademe ilerlemesinin durdurulması'dır; kınama cezası engel değildir.",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK", "Millî Eğitim Akademisi", "Kariyer Basamakları"]
+    },
+    {
+      "id": "mev-karma-t05-s08",
+      "kazanim": "3071 sayılı Kanun'da idari makamların dilekçeyi inceleme ve yönlendirme usullerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre, görev alanı dışındaki bir makama gönderilen dilekçe hakkında aşağıdaki işlemlerden hangileri yapılır?\n\nI. Dilekçe, konusu ile ilgili olmayan bir idari makama verilmişse bu makam tarafından yetkili idari makama gönderilir.\nII. Dilekçenin yetkili makama gönderildiği ayrıca dilekçe sahibine de bildirilir.\nIII. Görev dışı dilekçe sahibi haberdar edilmeden doğrudan arşivde imha edilir.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "3071 sayılı Kanun'un 5. maddesine göre dilekçe, konusu ile ilgili olmayan bir idari makama verilmesi durumunda, bu makam tarafından yetkili idari makama gönderilir (I doğru) ve ayrıca dilekçe sahibine de bilgi verilir (II doğru). III. öncül yanlıştır çünkü dilekçe sahibine bilgi verilmeden imha edilmesi kanuna açıkça aykırıdır.",
+      "ilgili_kavramlar": ["3071 Sayılı Kanun m.5", "Yetkili Makama Gönderme", "Bilgilendirme"]
+    },
+    {
+      "id": "mev-karma-t05-s09",
+      "kazanim": "4688 sayılı Kanun'da kamu görevlileri sendikalarının üye olabilecekleri hizmet kollarını bilme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre sendikaların kurulabileceği hizmet kollarıyla ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Sendikalar ancak Kanunda belirtilen hizmet kolları esasına göre kurulabilir.\nII. Eğitim, öğretim ve bilim hizmetleri ayrı bir hizmet kolu olarak düzenlenmiştir.\nIII. Bir işyerinde birden fazla hizmet kolunda faaliyet gösteren sendika kurulabilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun'un 5. maddesine göre kamu görevlileri sendikaları, işyeri veya meslek esasına göre değil hizmet kolu esasına göre Türkiye çapında faaliyette bulunmak amacıyla kurulurlar (I doğru). Eğitim, öğretim ve bilim hizmetleri 11 hizmet kolundan biridir (II doğru). III. öncül yanlıştır çünkü sendikalar meslek veya işyeri esasına göre kurulamazlar.",
+      "ilgili_kavramlar": ["4688 Sayılı Kanun m.5", "Hizmet Kolu Esası", "Eğitim Hizmet Kolu"]
+    },
+    {
+      "id": "mev-karma-t05-s10",
+      "kazanim": "5442 sayılı İl İdaresi Kanunu'nda il genel idare teşkilatındaki şube müdürlüklerini ve hiyerarşiyi değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre ilçe yönetimiyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. İlçe genel idaresinin başı ve mercii kaymakamdır.\nII. Kaymakam, kanunların ve Cumhurbaşkanlığı kararnamelerinin ilçede uygulanmasını sağlar.\nIII. Kaymakam, ilçede görev yapan tüm devlet memurlarına doğrudan uyarma ve kınama cezası verme yetkisini haizdir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 27. ve 28. maddelerine göre ilçe genel idaresinin başı ve mercii kaymakamdır (I doğru) ve kanun, CBK ile üst emirlerin ilçede uygulanmasını sağlar (II doğru). III. öncül yanlıştır çünkü adli ve askerî teşkilat personeline kaymakam disiplin cezası veremez; istisnasız 'tüm devlet memurları' ifadesi hatalıdır.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun m.27", "İlçe İdaresi", "Kaymakam"]
+    },
+    {
+      "id": "mev-karma-t05-s11",
+      "kazanim": "1 Sayılı CBK'da MEB Teftiş Kurulu Başkanlığının görev ve yetki alanını vaka üzerinden çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ildeki özel öğretim kurumları ile Bakanlığa bağlı okullarda yürütülen eğitim hizmetlerinin mevzuata uygunluğunu denetlemek, ayrıca ciddi bir idari yolsuzluk iddiasını araştırıp soruşturmak üzere merkezden maarif müfettişleri görevlendirilmiştir. 1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre bu denetim ve soruşturma görevini yürüten MEB birimi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Hukuk Hizmetleri Genel Müdürlüğü",
+        "B": "Strateji Geliştirme Başkanlığı",
+        "C": "Teftiş Kurulu Başkanlığı",
+        "D": "İç Denetim Birimi Başkanlığı",
+        "E": "Personel Genel Müdürlüğü"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1 Sayılı CBK'ya göre Bakanlığın görev alanına giren konularda inceleme, araştırma, rehberlik, teftiş ve soruşturma görevlerini Bakanın emri ve onayı üzerine yerine getiren birim Teftiş Kurulu Başkanlığıdır. Hukuk Hizmetleri GM (A) dava ve hukuki mütalaa, Strateji Geliştirme (B) bütçe ve planlama, İç Denetim (D) sistem güvencesi, Personel GM (E) ise atama ve özlük işlemlerini yürütür.",
+      "ilgili_kavramlar": ["1 Sayılı CBK", "Teftiş Kurulu Başkanlığı", "Denetim ve Soruşturma"]
+    },
+    {
+      "id": "mev-karma-t05-s12",
+      "kazanim": "657 sayılı DMK'da memurun disiplin cezalarının özlük dosyasından silinme sürelerini vaka üzerinden uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Aylıktan kesme cezası alan bir öğretmen, bu cezanın uygulanmasından sonra mesleki hayatını sorunsuz sürdürmüş ve başka hiçbir disiplin cezası almamıştır. 657 sayılı Devlet Memurları Kanunu'nun 133. maddesine göre, öğretmenin aylıktan kesme cezasının özlük dosyasından silinmesini talep edebileceği en erken süre aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Cezanın verilmesinden itibaren bir yıl sonra",
+        "B": "Cezanın uygulanmasından itibaren iki yıl sonra",
+        "C": "Cezanın uygulanmasından itibaren üç yıl sonra",
+        "D": "Cezanın uygulanmasından itibaren beş yıl sonra",
+        "E": "Cezanın uygulanmasından itibaren on yıl sonra"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 133. maddesine göre disiplin cezaları memurun özlük dosyasına işlenir. Uyarma ve kınama cezalarının uygulanmasından itibaren 5 yıl, aylıktan kesme ve kademe ilerlemesinin durdurulması cezalarının uygulanmasından itibaren 10 yıl sonra atamaya yetkili amire başvurularak cezanın özlük dosyasından silinmesi istenebilir. (Bu nedenle D şıkkındaki 5 yıl uyarma/kınama içindir, doğru cevap E'dir.)",
+      "ilgili_kavramlar": ["657 Sayılı Kanun m.133", "Özlük Dosyası", "On Yıl Silinme"]
+    },
+    {
+      "id": "mev-karma-t05-s13",
+      "kazanim": "7528 sayılı ÖMK'da kademe ilerlemesinin durdurulması cezası alan öğretmenin kariyer hakkını çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Öğretmenlikte 14 yıl hizmeti bulunan Serdar Öğretmen, 2 yıl önce kademe ilerlemesinin durdurulması cezası almıştır. Bu ceza hâlen özlük dosyasında yer almaktadır. 7528 sayılı Öğretmenlik Mesleği Kanunu'nun 20. maddesine göre Serdar Öğretmenin uzman öğretmenlik başvurusu hakkında aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Cezası özlük dosyasından silinmedikçe uzman öğretmenliğe başvuramaz",
+        "B": "Cezanın üzerinden bir yıl geçtiğinden doğrudan eğitim alıp başvurabilir",
+        "C": "Akademide yazılı sınava girip barajı aşarsa ceza dikkate alınmaz",
+        "D": "Sadece il millî eğitim müdürünün yazılı muvafakatiyle başvurabilir",
+        "E": "Kademe ilerlemesi cezası hiçbir şartta kariyer basamağını engellemez"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "7528 sayılı ÖMK'nın 20. maddesine göre uzman öğretmen veya başöğretmen unvanına başvurabilmek için kademe ilerlemesinin durdurulması cezasının bulunmaması şarttır. Bu cezayı alanlar, cezaları özlük dosyasından silinmedikçe (10 yıl geçmeden) uzman veya başöğretmen unvanı için başvuruda bulunamazlar. B, C, D ve E şıkları bu açık yasal engele aykırıdır.",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK m.20", "Engel Ceza", "Kademe İlerlemesinin Durdurulması"]
+    },
+    {
+      "id": "mev-karma-t05-s14",
+      "kazanim": "1739 sayılı Kanun'da temel ilkelerden 'planlılık' ve 'bilimsellik' ayrımını vaka üzerinden yapma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilde yeni açılacak mesleki ve teknik Anadolu liselerinin bölüm kontenjanları belirlenirken bölgedeki sanayi ihtiyacı, istihdam projeksiyonları ve ekonomik kalkınma hedefleri esas alınmıştır. 1739 sayılı Millî Eğitim Temel Kanunu'na göre bu uygulama öncelikle aşağıdaki temel ilkelerden hangisiyle doğrudan ilgilidir?",
+      "siklar": {
+        "A": "Demokrasi eğitimi ilkesi",
+        "B": "Eğitim hakkı ilkesi",
+        "C": "Atatürk inkılap ve ilkeleri",
+        "D": "Planlılık ilkesi",
+        "E": "Karma eğitim ilkesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 14. maddesinde düzenlenen 'Planlılık' ilkesine göre millî eğitimin gelişmesi iktisadi, sosyal ve kültürel kalkınma hedeflerine uygun olarak eğitim-insangücü-istihdam ilişkileri dikkate alınmak suretiyle, sanayileşme ve tarımda modernleşmede gerekli teknolojik gelişmeyi sağlayacak meslekî ve teknik eğitime ağırlık verecek biçimde planlanır ve gerçekleştirilir. A, B, C ve E şıkları bu ilişkiyi doğrudan ifade etmez.",
+      "ilgili_kavramlar": ["1739 Sayılı Kanun m.14", "Planlılık İlkesi", "İstihdam İlişkisi"]
+    },
+    {
+      "id": "mev-karma-t05-s15",
+      "kazanim": "5018 sayılı Kanun'da taşınır ve taşınmaz mal yönetimi sorumluluğunu vaka üzerinden çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisenin laboratuvarına alınan yüksek maliyetli deney cihazlarının kayıt altına alınması, muhafazası ve kullanılmaya hazır tutulması aşamasında okul müdürü sorumluluk dağılımını incelemektedir. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 45. maddesine göre, kamu idarelerinin edindiği her türlü taşınmazı tapuya kaydettirme yükümlülüğü kime aittir?",
+      "siklar": {
+        "A": "Okul aile birliği başkanına",
+        "B": "İlgili kamu idaresine aittir",
+        "C": "İlçe millî eğitim şube müdürüne",
+        "D": "Doğrudan Sayıştay denetçisine",
+        "E": "Bağımsız iç denetçi uzmanına"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'un 45. maddesine göre genel bütçe kapsamındaki kamu idarelerinin edindiği taşınır ve taşınmazlardan Hazine adına, diğer kamu idarelerine ait olanların ise tüzel kişilikleri adına tapu siciline tescil edilmesi ve ilgili kamu idaresince yönetilmesi esastır. Okul aile birliği (A), şube müdürü (C), Sayıştay denetçisi (D) ve iç denetçi (E) bu tescil ve yönetim yükümlülüğünün yasal sahibi değildir.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun m.45", "Taşınmaz Tescili", "Mal Yönetimi"]
+    }
+  ]
+}

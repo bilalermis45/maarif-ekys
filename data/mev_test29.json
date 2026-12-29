@@ -1,0 +1,265 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-karma",
+  "modul_adi": "Karışık Mevzuat Denemeleri (15'li)",
+  "test_no": 29,
+  "test_adi": "Karışık Mevzuat Denemesi 15 (Tüm Kanunlar + 7528 ÖMK)",
+  "sorular": [
+    {
+      "id": "mev-karma-t15-s01",
+      "kazanim": "1982 Anayasası'nda kanun önünde eşitlik ilkesini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 Anayasası'nın 10. maddesine göre Devlet organları ve idare makamları, bütün işlemlerinde hangi temel ilkeye uygun olarak hareket etmek zorundadır?",
+      "siklar": {
+        "A": "Yalnızca yerel gelenek ve teamüllere uygunluk",
+        "B": "Sadece üst makamların sözlü talimatına bağlılık",
+        "C": "Hizmetten yararlananların gelir düzeyine öncelik",
+        "D": "Yalnızca belirli meslek gruplarına ayrıcalık tanıma",
+        "E": "Kanun önünde eşitlik ilkesine uygun hareket etme"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1982 Anayasası m.10 uyarınca herkes dil, ırk, renk, cinsiyet, siyasî düşünce, felsefî inanç, din, mezhep ve benzeri sebeplerle ayırım gözetilmeksizin kanun önünde eşittir; Devlet organları ve idare makamları bütün işlemlerinde kanun önünde eşitlik ilkesine uygun olarak hareket etmek zorundadır. A, B, C ve D şıkları anayasal eşitlik ilkesiyle açıkça çelişir.",
+      "ilgili_kavramlar": ["1982 Anayasası", "Madde 10", "Eşitlik İlkesi"]
+    },
+    {
+      "id": "mev-karma-t15-s02",
+      "kazanim": "1739 sayılı Kanun'da yükseköğretimin temel niteliğini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'na göre yükseköğretim kurumları hangi eğitim kademesine dayalı olarak öğrenim verir?",
+      "siklar": {
+        "A": "Yalnızca okul öncesi eğitime dayalı olarak",
+        "B": "Ortaöğretime dayalı en az iki yıllık öğrenim",
+        "C": "İlköğretime dayalı en az bir yıllık kurs programı",
+        "D": "Çıraklık eğitimi dışındaki kısa süreli seminerler",
+        "E": "Zorunlu eğitim sonrası yalnızca uzaktan sertifika"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu m.34'e göre yükseköğretim, ortaöğretime dayalı, en az iki yıllık yüksek öğrenim veren eğitim kurumlarının tümünü kapsar. A (okul öncesi), C (ilköğretime dayalı kurs), D (kısa seminer) ve E (yalnızca uzaktan sertifika) şıkları yükseköğretimin kanuni tanımını karşılamaz.",
+      "ilgili_kavramlar": ["1739 Sayılı Kanun", "Yükseköğretim", "Madde 34"]
+    },
+    {
+      "id": "mev-karma-t15-s03",
+      "kazanim": "657 sayılı DMK'ya göre memurlara uygulanan disiplin cezası türlerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 125. maddesinde sayılan disiplin cezaları arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Uyarma cezası",
+        "B": "Kınama cezası",
+        "C": "Aylıktan kesme cezası",
+        "D": "Meslekten geçici men cezası",
+        "E": "Devlet memurluğundan çıkarma cezası"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "657 sayılı DMK m.125'te devlet memurlarına verilecek disiplin cezaları beş türdür: uyarma (A), kınama (B), aylıktan kesme (C), kademe ilerlemesinin durdurulması ve devlet memurluğundan çıkarma (E). 'Meslekten geçici men' (D) cezası 657 sayılı Kanun'un disiplin cezaları listesinde yer almaz; görevden uzaklaştırma da bir disiplin cezası değil ihtiyati tedbirdir.",
+      "ilgili_kavramlar": ["657 Sayılı DMK", "Madde 125", "Disiplin Cezaları"]
+    },
+    {
+      "id": "mev-karma-t15-s04",
+      "kazanim": "5442 sayılı İl İdaresi Kanunu'nda il idaresinin dayandığı anayasal ve idari ilkeyi bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Anayasa'nın 126. maddesi ile 5442 sayılı İl İdaresi Kanunu'na göre illerin idaresi hangi temel esas üzerine kuruludur?",
+      "siklar": {
+        "A": "Yetki genişliği esası",
+        "B": "Tam yerel özerklik esası",
+        "C": "Federatif bölüşüm esası",
+        "D": "Kısmi yasama yetkisi esası",
+        "E": "Bağımsız yargı vesayeti esası"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1982 Anayasası m.126'ya göre Türkiye merkezî idare kuruluşu bakımından coğrafya durumuna, ekonomik şartlara ve kamu hizmetlerinin gereklerine göre illere, iller de diğer kademeli bölümlere ayrılır ve illerin idaresi 'yetki genişliği' esasına dayanır. Bu yetki taşrada yalnızca valiye tanınmıştır. B, C, D ve E şıkları üniter idare yapısına ve Anayasa'ya aykırıdır.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "Anayasa m.126", "Yetki Genişliği"]
+    },
+    {
+      "id": "mev-karma-t15-s05",
+      "kazanim": "222 sayılı Kanun kapsamında ilköğretim kurumlarının çeşitlerini ve görevlerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre ilköğretim kurumları arasında;\nI. Gündüzlü, pansiyonlu, yatılı ilköğretim okulları ve gezici okullar\nII. Yetiştirici ve tamamlayıcı sınıflar ve kurslar\nIII. Yalnızca lisansüstü araştırma yürüten enstitüler\nhangileri yer alır?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı Kanun m.6 ve m.7'ye göre ilköğretim kurumları mecburi ve isteğe bağlı olmak üzere gündüzlü, pansiyonlu, yatılı okullar ile gezici okullar (I doğru), yetiştirici ve tamamlayıcı sınıflar ve kurslar (II doğru) ile özel eğitime muhtaç çocuklar için kurulan okullardan oluşur. Lisansüstü enstitüler yükseköğretim kurumudur (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["222 Sayılı Kanun", "İlköğretim Kurumları", "Gezici Okul"]
+    },
+    {
+      "id": "mev-karma-t15-s06",
+      "kazanim": "3071 sayılı Kanun'da dilekçelerde bulunması zorunlu şartları analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre TBMM'ye veya yetkili idari makamlara verilen dilekçelerde;\nI. Dilekçe sahibinin adı ve soyadı\nII. Dilekçe sahibinin imzası ve iş veya ikametgâh adresi\nIII. Dilekçe sahibinin telefon numarası ve e-posta adresi\nunsurlarından hangilerinin bulunması **zorunludur**?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "3071 sayılı Kanun m.4 uyarınca dilekçede dilekçe sahibinin adı-soyadı (I), imzası ile iş veya ikametgâh adresinin (II) bulunması zorunludur. Telefon numarası, e-posta adresi veya T.C. kimlik numarası Kanun'da zorunlu unsur olarak sayılmamıştır (III yanlış). Bu nedenle doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["3071 Sayılı Kanun", "Madde 4", "Zorunlu Unsurlar"]
+    },
+    {
+      "id": "mev-karma-t15-s07",
+      "kazanim": "4483 sayılı Kanun kapsamında suçların ihbarı ve zaman aşımı ilişkisini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'a göre;\nI. Cumhuriyet başsavcısı, görevden doğan suçlarda yalnızca kaybolabilecek delilleri toplayarak yetkili merciden izin ister.\nII. İhbar ve şikâyetlerin soyut ve genel nitelikte olmaması gerekir.\nIII. İşleme konulmayan ihbar ve şikâyetler hakkında itiraz yolu tamamen kapalıdır ve kayıt tutulmaz.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun m.5'e göre savcılık kaybolabilecek delilleri toplayıp yetkili merciden izin ister (I doğru). m.4 uyarınca ihbar ve şikâyetler soyut ve genel nitelikte olmamalı, kişi ve/veya olay belirtmelidir (II doğru). İşleme konulmama kararı ihbar/şikâyette bulunana bildirilir ve özel bir kayda alınır; ayrıca kayıt tutulmaması söz konusu değildir (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["4483 Sayılı Kanun", "Madde 4", "Soyut İhbar"]
+    },
+    {
+      "id": "mev-karma-t15-s08",
+      "kazanim": "5018 sayılı Kanun kapsamında bütçe ilkelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre bütçe ilkeleri kapsamında;\nI. Bütçede belirli gelirlerin belirli giderlere tahsis edilmemesi esastır (ademi tahsis).\nII. Bütçe yılı, takvim yılıdır (1 Ocak – 31 Aralık).\nIII. Kamu idareleri bütçede öngörülen ödenekleri aşarak serbestçe harcama yapabilir.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun m.13 uyarınca bütçelerde belirli gelirlerin belirli giderlere tahsis edilmemesi (I doğru) ve bütçelerin gelir-gider denkliğinin sağlanması esastır. Bütçe yılı 1 Ocak-31 Aralık arasındaki takvim yılıdır (II doğru). Ödenek üstü harcama kesinlikle yasaktır ve idari para cezasına tabidir (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Bütçe İlkeleri", "Ademi Tahsis"]
+    },
+    {
+      "id": "mev-karma-t15-s09",
+      "kazanim": "4688 sayılı Kanun kapsamında üyelik aidatı ve mali hakları değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre;\nI. Sendika üyelik ödentisi, kamu görevlisinin kadro veya pozisyonuna bağlı damga vergisine tabi aylık brüt gelirleri toplamının binde dördünden az, otuzda birinden fazla **olamaz**.\nII. Sendika üyeleri ödenti tutarlarını her ay elden okul müdürüne nakit olarak öder.\nIII. Kamu görevlileri sendikaları, siyasi partilerden malî yardım kabul edemez.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kanun m.25'e göre aylık üyelik ödentisi binde dörtten az, otuzda birden fazla olamaz (I doğru) ve kamu görevlisinin maaşından kaynakta kesilerek sendikanın banka hesabına aktarılır; okul müdürüne nakit ödenmez (II yanlış). m.20 ve Anayasa gereği sendikalar siyasi partilerden malî yardım ve bağış kabul edemez (III doğru). Doğru cevap I ve III'tür.",
+      "ilgili_kavramlar": ["4688 Sayılı Kanun", "Üyelik Ödentisi", "Siyasi Yasak"]
+    },
+    {
+      "id": "mev-karma-t15-s10",
+      "kazanim": "7528 sayılı ÖMK kapsamında hazırlık eğitimi ve sözleşmeli öğretmenlik esaslarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre;\nI. Hazırlık eğitiminde başarılı olan öğretmen adayları sözleşmeli öğretmen olarak istihdam edilir.\nII. Sözleşmeli öğretmen olarak görev yapanlar belirli süre ve şartları sağladıktan sonra kadrolu öğretmenliğe atanabilir.\nIII. Okul yöneticisi olacak adayların Millî Eğitim Akademisindeki yönetici yetiştirme programını tamamlaması **gerekmez**.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "7528 sayılı Kanun'a göre Millî Eğitim Akademisindeki hazırlık eğitimini başarıyla tamamlayanlar sözleşmeli öğretmen olarak atanır (I doğru) ve gerekli süreyi doldurduklarında kadrolu öğretmenliğe geçerler (II doğru). İlk defa yönetici olarak görevlendirilecek adayların ise Akademinin yönetici yetiştirme programını başarıyla tamamlamaları zorunludur (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK", "Sözleşmeli Öğretmenlik", "Yönetici Yetiştirme"]
+    },
+    {
+      "id": "mev-karma-t15-s11",
+      "kazanim": "657 sayılı DMK'ya göre görevden uzaklaştırma tedbirinin süre ve koşullarını vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede görev yapan memur hakkında yürütülen disiplin soruşturması nedeniyle kamu hizmetinin gerektirdiği hâllerde görevden uzaklaştırma tedbiri uygulanmıştır. 657 sayılı DMK m.145'e göre disiplin soruşturması nedeniyle görevden uzaklaştırma en fazla kaç ay devam edebilir ve bu sürede memurun aylığının ne kadarı ödenir?",
+      "siklar": {
+        "A": "En fazla altı ay — aylığının yarısı ödenir",
+        "B": "En fazla üç ay — aylığının üçte ikisi ödenir",
+        "C": "En fazla bir yıl — aylığının dörtte biri ödenir",
+        "D": "Süre sınırı yoktur — aylığı tamamen kesilir",
+        "E": "En fazla iki ay — aylığı bütünüyle kesilir"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "657 sayılı DMK m.145'e göre görevden uzaklaştırma bir disiplin kovuşturması icabından olduğu takdirde en çok 3 ay devam edebilir; bu süre sonunda karar verilmezse memur görevine başlatılır. m.141 uyarınca görevden uzaklaştırılan memurlara bu süre içinde aylıklarının üçte ikisi ödenir ve her türlü sosyal hak ve yardımlardan yararlanmaya devam ederler. A, C, D ve E şıkları süre veya oran açısından yanlıştır.",
+      "ilgili_kavramlar": ["657 Sayılı DMK", "Görevden Uzaklaştırma", "Madde 141 ve 145"]
+    },
+    {
+      "id": "mev-karma-t15-s12",
+      "kazanim": "1 Sayılı CBK ve 1739 sayılı Kanun kapsamında MEB'in okul açma ve denetim yetkisini vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir özel vakıf, il merkezinde Millî Eğitim Bakanlığından izin almadan ve hiçbir denetime tabi olmaksızın örgün ortaöğretim programı açmak istemektedir. 1982 Anayasası m.42, 1739 sayılı Kanun ve 1 Sayılı CBK birlikte değerlendirildiğinde aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Vakıflar Bakanlık izni olmadan serbestçe lise açıp diploma verebilir",
+        "B": "Bu okulun denetimi yalnızca belediye zabıta müdürlüğüne aittir",
+        "C": "Sadece velilerin imzalı dilekçesi alınırsa Bakanlık onayı aranmaz",
+        "D": "Okul açılış izni yalnızca ilçe emniyet müdürlüğünce verilebilir",
+        "E": "Eğitim-öğretim devletin gözetim ve denetiminde olup MEB izni şarttır"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1982 Anayasası m.42'ye göre eğitim ve öğretim devletin gözetim ve denetimi altında yapılır; bu esaslara aykırı eğitim ve öğretim yerleri açılamaz. 1739 sayılı Kanun ve 1 Sayılı CBK uyarınca Türkiye'de her türlü örgün ve yaygın özel öğretim kurumunun açılışı, program onayı ve denetimi Millî Eğitim Bakanlığının iznine ve denetimine tabidir. A, B, C ve D şıkları anayasal ve yasal esasa aykırıdır.",
+      "ilgili_kavramlar": ["Anayasa m.42", "1739 Sayılı Kanun", "MEB Denetimi"]
+    },
+    {
+      "id": "mev-karma-t15-s13",
+      "kazanim": "5018 sayılı Kanun kapsamında MEB'in taşımalı eğitim ve yemek ihalelerindeki ertesi yıla geçen yüklenme istisnasını uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğü, öğrencilerin taşımalı eğitim ve öğle yemeği hizmetleri için bütçedeki %50 sınırını aşacak biçimde ertesi yıla geçen yüklenmeye girişmek istemektedir. 5018 sayılı Kanun m.27 ve m.28 hükümlerine göre bu işlem hakkında aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Bütçe kanununda ayrıca belirtilse bile asla %50 sınırı aşılamaz",
+        "B": "Yalnızca üniversiteler bu istisnadan yararlanabilir, MEB yararlanamaz",
+        "C": "Bu ihaleler için okul aile birliğinin peşin teminat yatırması şarttır",
+        "D": "MEB'in taşımalı eğitim ve yemek ihalelerinde %50 sınırı aranmaz",
+        "E": "Ertesi yıla geçen yüklenmeler sadece üç ayla sınırlı yapılabilir"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun m.27 uyarınca ertesi yıla geçen yüklenmelerde genel kural olarak yılı bütçesindeki ödeneğin %50'sini geçmeme sınırı vardır; ancak Millî Eğitim Bakanlığının taşımalı eğitim ve yemek hizmetleri gibi kanunda açıkça sayılan ihtiyaçlarında bu %50 sınırı aranmaz. A (asla aşılamaz), B (yalnızca üniversiteler), C (OAB teminatı) ve E (3 ay sınırı) şıkları yanlıştır.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Ertesi Yıla Geçen Yüklenme", "%50 İstisnası"]
+    },
+    {
+      "id": "mev-karma-t15-s14",
+      "kazanim": "657 sayılı DMK ve 5442 sayılı Kanun kapsamında valinin memurlara doğrudan verebileceği disiplin cezalarını uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğünde görev yapan memur hakkında yürütülen disiplin soruşturması sonucunda, il disiplin kurulu 'kademe ilerlemesinin durdurulması' yönünde karar almıştır. 657 sayılı DMK m.126'ya göre bu cezayı verecek makam aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İl disiplin kurulu kararı üzerine vali tarafından verilir",
+        "B": "Okul müdürünün tek başına imzalamasıyla doğrudan kesinleşir",
+        "C": "İlçe kaymakamının onayını alarak ilçe müdürü verir",
+        "D": "Yüksek Disiplin Kurulunun doğrudan kararıyla Bakan verir",
+        "E": "İdari işlem yerine doğrudan Sulh Ceza Hâkimliğince verilir"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "657 sayılı DMK m.126'ya göre kademe ilerlemesinin durdurulması cezası, memurun bağlı olduğu kurumdaki disiplin kurulunun kararı alındıktan sonra atamaya yetkili amirler, il disiplin kurullarının kararlarına dayanan hâllerde ise valiler tarafından verilir. Devlet memurluğundan çıkarma cezası Yüksek Disiplin Kurulu kararıyla verilir (D yanlış). B, C ve E şıkları yetki kurallarına aykırıdır.",
+      "ilgili_kavramlar": ["657 Sayılı DMK", "Madde 126", "İl Disiplin Kurulu"]
+    },
+    {
+      "id": "mev-karma-t15-s15",
+      "kazanim": "3071 sayılı Dilekçe Hakkı Kanunu ile 4982 sayılı Bilgi Edinme Kanunu kapsam ayrımını vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir vatandaş, adli makamlarda görülmekte olan bir okul ihalesi davasının esasına ilişkin olarak il millî eğitim müdürlüğüne hem iptal talepli dilekçe vermiş hem de davanın hakimin görüşünü içeren belgeyi istemiştir. 3071 ve 4982 sayılı kanunlara göre idarenin tutumu aşağıdakilerden hangisi olmalıdır?",
+      "siklar": {
+        "A": "İdare yargı sürecine müdahale ederek ihale işlemini re'sen iptal eder",
+        "B": "Dilekçeyi 30 günde karara bağlayıp hakim görüşünü de paylaşır",
+        "C": "Yargı yetkisindeki dilekçe incelenmez; gizlilik korunur",
+        "D": "Vatandaşın dilekçesini TBMM Başkanına havale ederek karar bekler",
+        "E": "Hakim görüşünü üçüncü kişilerle paylaşarak şeffaflık sağlar"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "3071 sayılı Kanun m.6'ya göre yargı mercilerinin görevine giren konularla ilgili dilekçeler incelenemez. 4982 sayılı Kanun m.15'e göre ise adlî soruşturma ve kovuşturma ile yargı görevine ilişkin olup yargılamayı etkileyecek veya gizlilik kapsamındaki iç/yargısal bilgi ve belgeler bilgi edinme hakkı dışındadır. A (yargıya müdahale), B ve E (hakim görüşü paylaşımı) ile D (TBMM'ye havale) hukuka aykırıdır.",
+      "ilgili_kavramlar": ["3071 Sayılı Kanun", "4982 Sayılı Kanun", "Yargı İstisnası"]
+    }
+  ]
+}

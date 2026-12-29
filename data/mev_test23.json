@@ -1,0 +1,265 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-karma",
+  "modul_adi": "Karışık Mevzuat Denemeleri (15'li)",
+  "test_no": 23,
+  "test_adi": "Karışık Mevzuat Denemesi 9 (Tüm Kanunlar + 7528 ÖMK)",
+  "sorular": [
+    {
+      "id": "mev-karma-t09-s01",
+      "kazanim": "1739 sayılı METK'da öğretmenlik mesleğine ilişkin hazırlık ve genel esasları bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 43. maddesine göre öğretmenlik mesleğine hazırlık hangi temel alanlar üzerinden sağlanır?",
+      "siklar": {
+        "A": "Yabancı dil, spor ve güzel sanatlar eğitimi verilerek",
+        "B": "Hukuk, işletme ve kamu yönetimi bilgisi kazandırılarak",
+        "C": "İktisat, maliye ve eğitim teknolojisi bilgisi verilerek",
+        "D": "Sadece uygulamalı okul stajı ve yönetim bilgisi ile",
+        "E": "Genel kültür, özel alan ve pedagojik formasyon"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu m.43'e göre öğretmenlik, Devletin eğitim, öğretim ve bununla ilgili yönetim görevlerini üzerine alan özel bir ihtisas mesleğidir. Öğretmenlik mesleğine hazırlık genel kültür, özel alan eğitimi ve pedagojik formasyon ile sağlanır. Diğer şıklardaki (A, B, C, D) alanlar m.43'te sayılan üç temel hazırlık alanını karşılamamaktadır.",
+      "ilgili_kavramlar": ["1739 Sayılı METK", "m.43", "Genel Kültür", "Pedagojik Formasyon"]
+    },
+    {
+      "id": "mev-karma-t09-s02",
+      "kazanim": "5018 sayılı Kanun'a göre merkezî yönetim kapsamındaki kamu idarelerinin bütçe dışı kaynak kullanımını ve muhasebe birimini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre kamu idarelerinin gelirlerinin tahsili, giderlerin hak sahiplerine ödenmesi ve para ile parayla ifade edilebilen değerlerin emanet olarak alınması işlemlerini yürüten birim aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İç denetim birimi ve teftiş kurulu",
+        "B": "Harcama birimi ve satın alma komisyonu",
+        "C": "Muhasebe birimi",
+        "D": "Strateji geliştirme ve bütçe dairesi",
+        "E": "Dış denetim ve Sayıştay koordinasyon birimi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun m.61'e göre gelirlerin ve alacakların tahsili, giderlerin ve borçların hak sahiplerine ödenmesi, para ve parayla ifade edilebilen değerler ile emanetlerin alınması, saklanması, ilgililere verilmesi, gönderilmesi ve diğer tüm malî işlemlerin kayıtlarının yapılması ve raporlanması muhasebe hizmetidir ve muhasebe birimlerince yürütülür. A, B, D ve E şıkları bu görev tanımına uymaz.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Muhasebe Birimi", "Muhasebe Yetkilisi", "m.61"]
+    },
+    {
+      "id": "mev-karma-t09-s03",
+      "kazanim": "4483 sayılı Kanun'da itiraz merciini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'a göre, vali tarafından verilen soruşturma izni verilmesi veya verilmemesi kararlarına karşı yapılacak itirazları hangi merci inceler?",
+      "siklar": {
+        "A": "Yargı çevresindeki bölge idare mahkemesi",
+        "B": "İlgili ilin ağır ceza mahkemesi heyeti",
+        "C": "İl idare kurulu veya il disiplin kurulu",
+        "D": "Danıştayın ilgili dairesi",
+        "E": "Cumhuriyet başsavcılığı üst inceleme kurulu"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun m.9'a göre Cumhurbaşkanı veya bakanlar, büyükşehir belediye başkanları, il valileri gibi üst düzey mercilerin verdiği kararlara karşı itirazlar Danıştayın ilgili dairesince incelenir. Kaymakamın verdiği kararlara karşı itirazlar ise yargı çevresindeki bölge idare mahkemesince (A) karara bağlanır. Ağır ceza mahkemesi (B), il idare kurulu (C) ve başsavcılık (E) itiraz mercii değildir.",
+      "ilgili_kavramlar": ["4483 Sayılı Kanun", "m.9", "Danıştay", "İtiraz Merci"]
+    },
+    {
+      "id": "mev-karma-t09-s04",
+      "kazanim": "7528 sayılı ÖMK'da uzman ve başöğretmenlere ödenen tazminat niteliğindeki ek ödemeyi bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre eğitim ve öğretim tazminatında uzman öğretmen ve başöğretmen unvanını alanlara yapılan ilave ödeme ne şekilde düzenlenir?",
+      "siklar": {
+        "A": "Yalnızca ek ders ücreti katsayısı üzerinden artış yapılır.",
+        "B": "Eğitim ve öğretim tazminatında oran artışı yapılır.",
+        "C": "Her eğitim öğretim yılı sonunda tek seferlik prim verilir.",
+        "D": "Yalnızca okul müdürlerine yönelik makam tazminatı ödenir.",
+        "E": "Aylık yerine haftalık mesai ücreti olarak hesaplanır."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre (657 sayılı DMK m.152/II'deki düzenlemeyle paralel olarak) uzman öğretmen ve başöğretmen unvanını kazananlara eğitim ve öğretim tazminatı oranlarında ilave artış yapılır (derecesine göre uzman öğretmen ve başöğretmenler için belirlenen yüzdelerle). Ek ders artışı (A), yıllık prim (C), sadece müdür makam tazminatı (D) ve haftalık mesai ücreti (E) ifadeleri yanlıştır.",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK", "Eğitim ve Öğretim Tazminatı", "Uzman Öğretmen", "Başöğretmen"]
+    },
+    {
+      "id": "mev-karma-t09-s05",
+      "kazanim": "1982 Anayasası'nda temel hak ve hürriyetlerin sınırlanması ilkelerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 13. maddesine göre temel hak ve hürriyetlerin sınırlanmasına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Temel hak ve hürriyetler, özlerine dokunulmaksızın yalnızca Anayasa'nın ilgili maddelerinde belirtilen sebeplere bağlı olarak sınırlanabilir.\nII. Sınırlamalar ancak kanunla yapılabilir.\nIII. Sınırlamalar, Anayasa'nın sözüne ve ruhuna, demokratik toplum düzeninin ve lâik Cumhuriyetin gereklerine ve ölçülülük ilkesine aykırı olamaz.",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "Yalnız I",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1982 Anayasası m.13 (2001 değişikliği sonrası) uyarınca temel hak ve hürriyetler özlerine dokunulmaksızın yalnızca Anayasa'nın ilgili maddelerinde belirtilen sebeplere bağlı olarak (I), ancak kanunla (II) sınırlanabilir. Bu sınırlamalar Anayasa'nın sözüne ve ruhuna, demokratik toplum düzeninin ve lâik Cumhuriyetin gereklerine ve ölçülülük ilkesine aykırı olamaz (III). Üç öncülün tamamı doğrudur.",
+      "ilgili_kavramlar": ["1982 Anayasası", "m.13", "Sınırlama İlkeleri", "Ölçülülük"]
+    },
+    {
+      "id": "mev-karma-t09-s06",
+      "kazanim": "222 sayılı Kanun'da okul öncesi, özel eğitim ve yetiştirici sınıflar ile okul tatillerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre ilköğretim kurumları ve işleyişine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Mecburi öğrenim çağında olup da özel eğitime muhtaç çocukların eğitimi ve öğretimi sağlanır.\nII. İlköğretim okullarının yaz tatili, sınavların bitimi tarihinden yeni öğretim yılının başına kadar sürer.\nIII. Mecburi ilköğretim çağındaki çocukların ilköğretim okuluna kaydı yapılmadan özel kurslarda öğrenim görmesi serbesttir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı Kanun m.12'ye göre mecburi öğrenim çağında olup özel eğitime muhtaç çocukların eğitimi sağlanır (I doğru). m.43'e göre ilköğretim okullarının yaz tatili sınavların bitimi tarihinden yeni öğretim yılının başına kadar sürer (II doğru). III. öncül yanlıştır çünkü m.49 uyarınca mecburi ilköğretim çağında bulunan çocuklar, kanunda belirtilen özel istisnalar dışında özel veya resmî ilköğretim kurumlarına devam etmek zorundadırlar; kayıt dışı özel kurslarla yükümlülük yerine getirilemez. Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["222 Sayılı Kanun", "Özel Eğitim", "Yaz Tatili", "m.12 ve m.43"]
+    },
+    {
+      "id": "mev-karma-t09-s07",
+      "kazanim": "657 sayılı DMK'da memurların disiplin cezası zamanaşımı sürelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 127. maddesine göre disiplin soruşturması ve ceza verme zamanaşımı süreleriyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Uyarma, kınama, aylıktan kesme ve kademe ilerlemesinin durdurulması cezalarında fiilin öğrenildiği tarihten itibaren 1 ay içinde disiplin soruşturmasına başlanmazsa ceza verme yetkisi zamanaşımına uğrar.\nII. Memurluktan çıkarma cezasında fiilin öğrenildiği tarihten itibaren 6 ay içinde disiplin kovuşturmasına başlanmadığı takdirde ceza verme yetkisi zamanaşımına uğrar.\nIII. Disiplin cezasını gerektiren fiil ve hâllerin işlendiği tarihten itibaren nihayet 2 yıl içinde disiplin cezası verilmediği takdirde ceza verme yetkisi zamanaşımına uğrar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "I ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı DMK m.127'de iki tür zamanaşımı düzenlenmiştir: soruşturmaya başlama zamanaşımı uyarma, kınama, aylıktan kesme ve kademe ilerlemesinin durdurulması cezalarında 1 ay (I doğru), memurluktan çıkarma cezasında 6 ay (II doğru); ceza verme zamanaşımı ise her hâlükârda fiilin işlendiği tarihten itibaren 2 yıldır (III doğru). Üç öncülün tamamı Kanun metniyle birebir uyumludur.",
+      "ilgili_kavramlar": ["657 Sayılı DMK", "m.127", "Zamanaşımı", "1 Ay / 6 Ay / 2 Yıl"]
+    },
+    {
+      "id": "mev-karma-t09-s08",
+      "kazanim": "3071 sayılı Dilekçe Hakkı Kanunu'nu 4982 sayılı Bilgi Edinme Hakkı Kanunu ile karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre vatandaşların hak kullanımına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Vatandaşlar kendileriyle veya kamu ile ilgili dilek ve şikâyetleri hakkında yetkili makamlara yazı ile başvurma hakkına sahiptir.\nII. Belli bir konuyu ihtiva eden, adı-soyadı, imzası ve adresi bulunan dilekçeler yetkili makamlarca incelenir.\nIII. Yanlış makama gönderilen dilekçeler kesinlikle incelenmeden dilekçe sahibine iade edilir ve ilgili makama iletilemez.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "3071 sayılı Kanun m.3'e göre vatandaşlar kendileriyle veya kamu ile ilgili dilek ve şikâyetleri hakkında TBMM ve yetkili makamlara yazı ile başvurma hakkına sahiptir (I doğru). m.4 şartlarını taşıyan dilekçeler incelenir (II doğru). m.5'e göre ise dilekçe konusuyla ilgili olmayan bir idari makama verilmesi durumunda, bu makam tarafından yetkili idari makama gönderilir ve ayrıca dilekçe sahibine de bilgi verilir (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["3071 Sayılı Kanun", "m.3-5", "Yetkili Makama Gönderme", "Dilekçe"]
+    },
+    {
+      "id": "mev-karma-t09-s09",
+      "kazanim": "4688 sayılı Kanun'da Kamu Görevlileri Hakem Kurulunun yapısını ve kararının niteliğini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre Kamu Görevlileri Hakem Kurulu ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Toplu sözleşme görüşmelerinde uzlaşma sağlanamadığında Kurula başvurulabilir.\nII. Kurulun verdiği kararlar kesindir ve toplu sözleşme hükmündedir.\nIII. Kurul kararlarına karşı Danıştayda iptal davası açılabilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun m.33 ve m.34'e göre toplu sözleşme görüşmelerinde anlaşma sağlanamadığı takdirde Kamu Görevlileri Hakem Kuruluna başvurulur (I doğru). Kurulun kararları kesindir ve toplu sözleşme hükmündedir (II doğru). Kesin olan bu kararlara karşı idari yargıda (Danıştayda) iptal davası açılamaz (III yanlış). Bu nedenle doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["4688 Sayılı Kanun", "Hakem Kurulu", "Kesin Karar", "Toplu Sözleşme"]
+    },
+    {
+      "id": "mev-karma-t09-s10",
+      "kazanim": "5442 sayılı İl İdaresi Kanunu'nda kaymakamın teftiş, izin ve disiplin yetkilerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre kaymakamların ilçe yönetimi içindeki yetkilerine ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Kaymakam, ilçedeki genel ve özel kolluk kuvvetlerinin amiridir.\nII. Kaymakam, ilçe idare şube başkanları ile ilçedeki diğer memurların çalışmalarını denetler ve adli ve askeri teşkilatlar dışındaki daireleri teftiş eder.\nIII. Kaymakam, ilçe adliyesindeki hâkim ve savcıların görevini denetleme yetkisine sahiptir.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu m.32'ye göre kaymakam ilçe sınırları içinde bulunan genel ve özel kolluk kuvvet ve teşkilatının amiridir (I doğru). m.31'e göre adli ve askeri teşkilatlar dışındaki bütün devlet daire ve müesseselerini, işletmelerini ve özel işyerlerini denetler ve teftiş eder (II doğru). Yargı bağımsızlığı gereği hâkim ve savcıların yargısal görevlerini denetleme yetkisi yoktur (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "m.31-32", "Kaymakam", "Teftiş Yetkisi"]
+    },
+    {
+      "id": "mev-karma-t09-s11",
+      "kazanim": "1 Sayılı CBK'da MEB'e bağlı denetim ve rehberlik hizmetlerini yürüten birimi vaka üzerinde belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Millî Eğitim Bakanlığında yürütülen bir teftiş sürecinde; (1) merkez teşkilatı ile taşra teşkilatındaki kurumların işleyişine yönelik inceleme ve soruşturma yapılması, (2) Bakanlığa ait binaların kamulaştırma ve taşınmaz bağışı işlemlerinin koordine edilmesi, (3) sınav sorularının hazırlanması ve merkezî sınavların uygulanması görevleri gündeme gelmiştir. 1 Sayılı CBK'ya göre bu üç görevden sorumlu birimler sırasıyla aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Hukuk Hizmetleri GM — Destek Hizmetleri GM — Talim ve Terbiye Kurulu",
+        "B": "Teftiş Kurulu Başkanlığı — Destek Hizmetleri GM — Yenilik ve Eğitim Teknolojileri GM",
+        "C": "Personel GM — İnşaat ve Emlak GM — Özel Öğretim Kurumları GM",
+        "D": "Teftiş Kurulu Başkanlığı — İnşaat ve Emlak GM — ÖDSGM",
+        "E": "Strateji Geliştirme Başkanlığı — İnşaat ve Emlak GM — Ortaöğretim GM"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1 Sayılı CBK'nın MEB hizmet birimleri maddelerine göre (1) teftiş, inceleme ve soruşturma görevleri Teftiş Kurulu Başkanlığının, (2) arsa, kamulaştırma, taşınmaz ve yapım işleri İnşaat ve Emlak Genel Müdürlüğünün, (3) merkezî sınavların planlanması, yürütülmesi ve ölçme-değerlendirme hizmetleri Ölçme, Değerlendirme ve Sınav Hizmetleri Genel Müdürlüğünün (ÖDSGM) görevidir. Diğer şıklardaki (A, B, C, E) eşleştirmeler hatalıdır.",
+      "ilgili_kavramlar": ["1 Sayılı CBK", "Teftiş Kurulu", "İnşaat ve Emlak GM", "ÖDSGM"]
+    },
+    {
+      "id": "mev-karma-t09-s12",
+      "kazanim": "7528 sayılı ÖMK'da Millî Eğitim Akademisinin kuruluş amacını ve eğitim süreçlerini vaka üzerinde değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Eğitim fakültesinden yeni mezun olan Zeynep, öğretmen olarak göreve başlamak için başvuruda bulunmuştur. 7528 sayılı Öğretmenlik Mesleği Kanunu'na göre Zeynep'in mesleğe kabul edilmesi ve yöneticilik/mesleki gelişim süreçlerine katılmasıyla ilgili aşağıdaki yargılardan hangisi doğrudur?",
+      "siklar": {
+        "A": "Hazırlık eğitimi ile mesleki gelişim ve yönetici yetiştirme Millî Eğitim Akademisince yürütülür.",
+        "B": "Millî Eğitim Akademisi yalnızca üniversite öğretim üyelerine yönelik doktora eğitimi verir.",
+        "C": "Öğretmen adayları hazırlık eğitimini tamamlayıp başarısız olsalar dahi otomatik olarak kadroya alınırlar.",
+        "D": "Akademi yalnızca özel öğretim kurumlarında çalışacak öğretmenleri eğitmekle görevlidir.",
+        "E": "7528 sayılı Kanun ile öğretmen adaylarının mesleki eğitimi tamamen özel dershanelere devredilmiştir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "7528 sayılı Öğretmenlik Mesleği Kanunu'nun temel yeniliği, Millî Eğitim Bakanlığına bağlı olarak Millî Eğitim Akademisinin kurulmasıdır. Akademi; öğretmenlik mesleğine hazırlık eğitiminin verilmesi, öğretmen ve yöneticilerin mesleki gelişimlerinin sağlanması ve yönetici yetiştirme programlarının yürütülmesinden sorumludur. B, C, D ve E şıkları Kanun'daki Akademi görev tanımına ve başarı şartlarına aykırıdır.",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK", "Millî Eğitim Akademisi", "Hazırlık Eğitimi", "Yönetici Yetiştirme"]
+    },
+    {
+      "id": "mev-karma-t09-s13",
+      "kazanim": "657 sayılı DMK'da memurların görev yerini terk etme ve devamsızlık sonucu çekilmiş sayılma kuralını uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede görev yapan memur H., amirine bilgi vermeden ve herhangi bir geçerli mazeret göstermeden kesintisiz 10 gün boyunca görevine gelmemiştir. 657 sayılı Devlet Memurları Kanunu'nun 94. maddesine göre memur H. hakkında uygulanacak hukuki işlem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yalnızca uyarma cezası verilir ve 10 günlük ücreti kesilmeden görevine devam eder.",
+        "B": "Kınama cezası verilerek aynı ilçede başka bir okula nakledilir.",
+        "C": "Yazılı müracaat şartı aranmaksızın çekilme (müstafi) isteğinde bulunmuş sayılır.",
+        "D": "Doğrudan Yüksek Disiplin Kurulunca aylıktan kesme cezası verilir.",
+        "E": "Memurun görevden çekilmiş sayılması için en az 30 gün kesintisiz devamsızlık şarttır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı DMK m.94'e göre mezuniyetsiz veya kurumlarınca kabul edilen mazereti olmaksızın görevin terk edilmesi ve bu terkin kesintisiz 10 gün devam etmesi hâlinde, yazılı müracaat şartı aranmaksızın çekilme (müstafi) isteğinde bulunulmuş sayılır. A, B ve D şıkları bu hükme uymaz; E şıkkındaki 30 gün ifadesi yanlıştır (yasal süre kesintisiz 10 gündür).",
+      "ilgili_kavramlar": ["657 Sayılı DMK", "m.94", "Müstafi", "Kesintisiz 10 Gün"]
+    },
+    {
+      "id": "mev-karma-t09-s14",
+      "kazanim": "5018 sayılı Kanun kapsamında stratejik planlama ve performans esaslı bütçeleme sürecini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir kamu idaresi, orta ve uzun vadeli amaçlarını, temel ilke ve politikalarını, hedef ve önceliklerini, performans ölçütlerini ve bu hedeflere ulaşmak için izlenecek yöntemler ile kaynak dağılımlarını içeren bir belge hazırlamıştır. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre bu belge aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yıllık kesin hesap raporu",
+        "B": "Stratejik plan",
+        "C": "Aylık mizan ve muhasebe cetveli",
+        "D": "Ödeme emri ve tahakkuk belgesi",
+        "E": "Yatırım programı değişiklik önergesi"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun m.3/n ve m.9'a göre stratejik plan; kamu idarelerinin orta ve uzun vadeli amaçlarını, temel ilke ve politikalarını, hedef ve önceliklerini, performans ölçütlerini, bunlara ulaşmak için izlenecek yöntemler ile kaynak dağılımlarını içeren plandır. Kesin hesap raporu (A) yıl sonu sonuçlarını gösterir; aylık mizan (C), ödeme emri (D) ve yatırım önergesi (E) bu tanımı karşılamaz.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Stratejik Plan", "m.9", "Performans Esaslı Bütçe"]
+    },
+    {
+      "id": "mev-karma-t09-s15",
+      "kazanim": "4483 sayılı Kanun'da suçüstü hâli ve ağır cezayı gerektiren durumlarda uygulanacak istisnayı vaka üzerinde çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir kamu görevlisi görevi sırasında ağır cezayı gerektiren bir suçüstü hâlinde kolluk kuvvetlerince yakalanmıştır. 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'un 2. maddesine göre bu durumda uygulanacak soruşturma usulü aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Önce kaymakamın veya valinin 30 gün içinde soruşturma izni vermesi beklenir.",
+        "B": "Konu mutlaka TBMM Dilekçe Komisyonuna gönderilerek izin alınır.",
+        "C": "Bölge idare mahkemesinin 10 günlük itiraz süresini doldurması beklenir.",
+        "D": "Suçüstü hâli olsa dahi yalnızca disiplin soruşturması yürütülür; adli yargılama yapılmaz.",
+        "E": "4483 sayılı Kanun hükümleri uygulanmaz; genel hükümlere göre işlem yapılır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4483 sayılı Kanun m.2/2'ye göre ağır cezayı gerektiren suçüstü hâli genel hükümlere tabidir; bu durumda yetkili merciden soruşturma izni alınması gerekmez. Cumhuriyet savcılığı genel ceza muhakemesi hükümlerine göre doğrudan soruşturma yürütür. A, B, C ve D şıkları m.2'deki açık istisna hükmüne aykırıdır.",
+      "ilgili_kavramlar": ["4483 Sayılı Kanun", "m.2", "Ağır Cezayı Gerektiren Suçüstü", "Genel Hükümler"]
+    }
+  ]
+}

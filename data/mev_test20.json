@@ -1,0 +1,265 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-karma",
+  "modul_adi": "Karışık Mevzuat Denemeleri (15'li)",
+  "test_no": 20,
+  "test_adi": "Karışık Mevzuat Denemesi 6 (Tüm Kanunlar + 7528 ÖMK)",
+  "sorular": [
+    {
+      "id": "mev-karma-t06-s01",
+      "kazanim": "1982 Anayasası'na göre Türkiye Büyük Millet Meclisinin toplantı ve karar yeter sayılarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'nın 96. maddesine göre Türkiye Büyük Millet Meclisi yapacağı seçimler dahil bütün işlerinde en az kaç milletvekiliyle toplanır?",
+      "siklar": {
+        "A": "151 milletvekili ile (üye tamsayısının dörtte biri)",
+        "B": "200 milletvekili ile (üye tamsayısının üçte biri)",
+        "C": "301 milletvekili ile (üye tamsayısının salt çoğunluğu)",
+        "D": "360 milletvekili ile (üye tamsayısının beşte üçü)",
+        "E": "400 milletvekili ile (üye tamsayısının üçte ikisi)"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1982 Anayasası m.96'ya göre TBMM, yapacağı seçimler dahil bütün işlerinde üye tamsayısının (600) üçte biri olan 200 milletvekiliyle toplanır. Karar yeter sayısı ise Anayasa'da başkaca bir hüküm yoksa toplantıya katılanların salt çoğunluğudur; ancak bu sayı hiçbir şekilde üye tamsayısının dörtte birinin bir fazlası olan 151'den az olamaz (A). 301 salt çoğunluk (C), 360 beşte üç (D) ve 400 üçte iki (E) ise nitelikli karar yeter sayılarıdır.",
+      "ilgili_kavramlar": ["1982 Anayasası", "TBMM", "Toplantı Yeter Sayısı", "m.96"]
+    },
+    {
+      "id": "mev-karma-t06-s02",
+      "kazanim": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre hazırlık eğitimine ilişkin temel süreyi bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre Millî Eğitim Akademisinde öğretmen adaylarına uygulanan hazırlık eğitiminin süresi olağan hâlde kaç dönemdir?",
+      "siklar": {
+        "A": "Altı ay süreli olarak uygulanan toplam iki dönem",
+        "B": "En az beş eğitim öğretim dönemi süren program",
+        "C": "Üç yarıyıl süren zorunlu uygulama staj süreci",
+        "D": "Dört dönem (ilgili mezunlara üç dönem)",
+        "E": "Bir takvim yılı süreli tek dönemli program"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "7528 sayılı ÖMK m.10'a göre Millî Eğitim Akademisinde verilen hazırlık eğitiminin süresi olağan hâlde dört dönemdir; ancak ilgili öğretmenlik alanına kaynaklık eden lisans programlarından mezun olanlar veya belirli şartları taşıyanlar için bu süre üç dönem olarak uygulanabilir. İki dönem (A), beş dönem (B), üç yarıyıl zorunlu staj (C) ve tek dönem (E) ifadeleri Kanun'da yer alan resmi hazırlık eğitimi süresini yansıtmamaktadır.",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK", "Millî Eğitim Akademisi", "Hazırlık Eğitimi", "m.10"]
+    },
+    {
+      "id": "mev-karma-t06-s03",
+      "kazanim": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun m.11'de kanunun gözetim ve denetimini yapan mercileri bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 11. maddesine göre bu Kanun'un uygulanmasına ilişkin gözetim ve tedbir alma yetkisi aşağıdakilerden hangilerine aittir?",
+      "siklar": {
+        "A": "TBMM Başkanı ile Cumhurbaşkanı",
+        "B": "Adalet Bakanı ile İçişleri Bakanı",
+        "C": "TBMM Başkanı ile Kamu Başdenetçisi",
+        "D": "Cumhurbaşkanı ile Danıştay Başkanı",
+        "E": "İçişleri Bakanı ile TBMM Başkanvekili"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "3071 sayılı Kanun'un 703 sayılı KHK ile değiştirilen 11. maddesine göre bu Kanun hükümlerini Türkiye Büyük Millet Meclisi Başkanı ile Cumhurbaşkanı yürütür (m.11 yürütme hükmü). Eski metindeki Bakanlar Kurulu ifadesi kaldırılmıştır. Adalet ve İçişleri Bakanları (B), Kamu Başdenetçisi (C), Danıştay Başkanı (D) ve TBMM Başkanvekili (E) 3071 sayılı Kanun m.11 kapsamında yürütme makamları arasında sayılmamıştır.",
+      "ilgili_kavramlar": ["3071 Sayılı Kanun", "m.11", "TBMM Başkanı", "Cumhurbaşkanı"]
+    },
+    {
+      "id": "mev-karma-t06-s04",
+      "kazanim": "5018 sayılı Kanun m.11 uyarınca bakanlıklarda üst yöneticiyi ve kaldırılan MSB istisnasını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 11. maddesine göre bakanlıklarda üst yönetici aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Strateji geliştirme başkanı ve harcama yetkilisi",
+        "B": "Destek hizmetleri genel müdürü veya daire başkanı",
+        "C": "Hazine ve Maliye Bakanlığının atadığı muhasebe yetkilisi",
+        "D": "Cumhurbaşkanı tarafından doğrudan görevlendirilen müsteşar",
+        "E": "Bakan (diğer kamu idarelerinde en üst yönetici)"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun m.11'de 703 sayılı KHK ile yapılan değişiklik sonrasında bakanlıklarda üst yönetici bakandır; Millî Savunma Bakanlığına ilişkin eski istisna (Müsteşar) kaldırılmıştır. Diğer kamu idarelerinde en üst yönetici, il özel idarelerinde vali ve belediyelerde belediye başkanı üst yöneticidir. Strateji geliştirme başkanı (A), destek hizmetleri genel müdürü (B), muhasebe yetkilisi (C) ve müsteşar (D) m.11 anlamında üst yönetici değildir.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "m.11", "Üst Yönetici", "Bakan"]
+    },
+    {
+      "id": "mev-karma-t06-s05",
+      "kazanim": "222 sayılı Kanun m.3 ve ilgili Yönetmelik m.11 uyarınca ilkokula başlama yaşını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 3. maddesi ve MEB Okul Öncesi Eğitim ve İlköğretim Kurumları Yönetmeliği'nin 11. maddesi birlikte değerlendirildiğinde aşağıdakilerden hangileri doğrudur?\n\nI. 222 sayılı Kanun'a göre mecburi ilköğretim çağı 6-14 yaş grubundaki çocukları kapsar.\nII. 222 sayılı Kanun m.3'e göre bu çağ, çocuğun 5 yaşını bitirdiği yılın eylül ayı sonunda başlar.\nIII. Yönetmelik m.11'e göre kayıtların yapıldığı yılın eylül ayı sonu itibarıyla 69 ayını dolduran çocukların ilkokula kaydı yapılır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "222 sayılı Kanun m.3'e göre mecburi ilköğretim çağı 6-14 yaş grubundaki çocukları kapsar (I doğru) ve bu çağ, 31 Aralık tarihinde 72 ayını dolduran çocukların kayıtlarının yapıldığı yılın eylül ayı sonunda başlar. Dolayısıyla II. öncüldeki '5 yaşını bitirdiği yılın eylül ayı sonunda' ifadesi 222 sayılı Kanun'un eski metnine ait olup yanlıştır. Yönetmelik m.11 ise eylül sonu itibarıyla 69 ayını dolduran çocukların ilkokula kaydının yapılacağını düzenler (III doğru). Doğru cevap I ve III'tür.",
+      "ilgili_kavramlar": ["222 Sayılı Kanun", "m.3", "İlkokula Başlama Yaşı", "72 Ay / 69 Ay"]
+    },
+    {
+      "id": "mev-karma-t06-s06",
+      "kazanim": "657 sayılı DMK'da yıllık, mazeret ve hastalık izinlerine ilişkin esasları ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre memurların izin haklarına ilişkin aşağıdaki yargılardan hangileri doğrudur?\n\nI. Hizmeti 10 yıl olan (10 yıl dahil) memurların yıllık izin süresi 20 gündür.\nII. Memura eşinin doğum yapması hâlinde isteği üzerine 10 gün babalık izni verilir.\nIII. Bir yıllık izin süresi içinde kullanılamayan yıllık izinler en fazla üç yıl sonrasına devredilebilir.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "657 sayılı DMK m.102'ye göre hizmeti 1 yıldan 10 yıla kadar (10 yıl dahil) olan memurların yıllık izin süresi 20 gün, 10 yıldan fazla olanların 30 gündür (I doğru). DMK m.104/B uyarınca memura eşinin doğum yapması hâlinde isteği üzerine 10 gün babalık izni verilir (II doğru). DMK m.103'e göre ise cari yıl ile bir önceki yıl hariç, önceki yıllara ait kullanılmayan izin hakları düşer; üç yıl devir söz konusu değildir (III yanlış). Bu nedenle doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["657 Sayılı DMK", "Yıllık İzin", "Babalık İzni", "m.102-104"]
+    },
+    {
+      "id": "mev-karma-t06-s07",
+      "kazanim": "1739 sayılı Millî Eğitim Temel Kanunu'ndaki temel ilkelerin kapsamını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'na göre Türk millî eğitiminin temel ilkelerine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Eğitim kurumları dil, ırk, cinsiyet, engellilik ve din ayrımı gözetilmeksizin herkese açıktır.\nII. Okullarda karma eğitim yapılması esastır; ancak eğitimin türüne, imkân ve zorunluluklara göre bazı okullar yalnız kız veya yalnız erkek öğrencilere ayrılabilir.\nIII. Eğitimde kadın ve erkeklere fırsat ve imkân eşitliği sağlanır; maddi imkânlardan yoksun başarılı öğrencilerin en yüksek eğitim kademelerine kadar öğrenim görmelerini sağlamak amacıyla parasız yatılılık, burs ve kredi gibi yardımlar yapılır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1739 sayılı Kanun'da I. öncül Genellik ve Eşitlik ilkesini (m.4), II. öncül Karma Eğitim ilkesini (m.15), III. öncül ise Fırsat ve İmkân Eşitliği ilkesini (m.8) doğrudan ve eksiksiz olarak ifade etmektedir. Üç öncülün tamamı Kanun metniyle birebir uyumludur; dolayısıyla yalnız bir veya iki öncülü içeren A, B, C ve D şıkları eksiktir. Doğru cevap I, II ve III'tür.",
+      "ilgili_kavramlar": ["1739 Sayılı METK", "Genellik ve Eşitlik", "Karma Eğitim", "Fırsat ve İmkân Eşitliği"]
+    },
+    {
+      "id": "mev-karma-t06-s08",
+      "kazanim": "4483 sayılı Kanun'da ön inceleme süresi ve itiraz mercilerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'a göre ön inceleme ve karar sürecine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Yetkili merci, soruşturma izni konusundaki kararını suçun öğrenilmesinden itibaren ön inceleme dahil en geç 30 gün içinde verir; bu süre zorunlu hâllerde 15 günü geçmemek üzere bir defa uzatılabilir.\nII. Soruşturma izni verilmesi veya verilmemesi kararlarına karşı tebliğden itibaren 10 gün içinde itiraz edilebilir.\nIII. Kaymakam tarafından verilen soruşturma izni kararlarına karşı yapılacak itirazları Danıştayın ilgili dairesi inceler.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun m.7'ye göre soruşturma izni kararı ön inceleme dahil en geç 30 gün içinde verilir ve zorunlu hâllerde 15 günü geçmemek üzere bir defa uzatılabilir (I doğru). m.9'a göre itiraz süresi tebliğden itibaren 10 gündür (II doğru). Ancak III. öncül yanlıştır çünkü kaymakamın verdiği kararlara karşı itirazları Danıştay değil, yargı çevresindeki bölge idare mahkemesi inceler; Danıştayın ilgili dairesi vali ve üst düzey görevlilerle ilgili itirazlara bakar. Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["4483 Sayılı Kanun", "30+15 Gün", "10 Gün İtiraz", "Bölge İdare Mahkemesi"]
+    },
+    {
+      "id": "mev-karma-t06-s09",
+      "kazanim": "4688 sayılı Kanun'da sendika üyelik yasaklarını ve temsilci belirleme esaslarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre aşağıdakilerden hangileri sendika kurabilir ve sendikalara üye olabilir?\n\nI. İlkokul ve ortaokullarda görev yapan kadrolu öğretmenler\nII. Yüz veya daha fazla kamu görevlisinin çalıştığı kamu kurumlarının en üst amirleri\nIII. Eğitim hizmet kolundaki bir kamu kurumunda görev yapan şef ve memurlar",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun m.14'e göre öğretmenler (I) ile şef ve memurlar (III) bulundukları eğitim, öğretim ve bilim hizmetleri kolundaki sendikalara üye olabilirler. Ancak Kanun m.15/c uyarınca 100 veya daha fazla kamu görevlisinin çalıştığı işyerlerinin en üst amirleri ile yardımcıları sendika kuramaz ve sendikalara üye olamazlar (II yanlış). Bu nedenle doğru cevap I ve III'tür.",
+      "ilgili_kavramlar": ["4688 Sayılı Kanun", "Sendika Üyeliği", "m.15 Yasaklar", "Eğitim Hizmet Kolu"]
+    },
+    {
+      "id": "mev-karma-t06-s10",
+      "kazanim": "5442 sayılı İl İdaresi Kanunu'nda vali ve kaymakamın yetki farklarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre vali ile kaymakamın görev ve yetkileri karşılaştırıldığında aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Vali, il sınırları içinde genel emir çıkarabilir; kaymakamın genel emir çıkarma yetkisi bulunmamaktadır.\nII. Vali, Cumhurbaşkanının temsilcisi ve idari yürütme vasıtasıdır; kaymakam ise ilçede Cumhurbaşkanının idari yürütme vasıtasıdır.\nIII. Kaymakam, ilçe idare şube başkanlarına doğrudan aylıktan kesme disiplin cezası verebilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı Kanun m.9 ve m.11 uyarınca vali ilde genel emir çıkarabilirken kaymakamın böyle bir yetkisi yoktur (I doğru). m.9'a göre vali ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtası, m.27'ye göre kaymakam ise ilçede Cumhurbaşkanının idari yürütme vasıtasıdır (II doğru). III. öncül yanlıştır çünkü kaymakamlar ilçe memurlarına uyarma, kınama ve (gerekli hallerde) mevzuat çerçevesinde belirli sınırlarla sınırlı disiplin cezaları verebilir; ancak idare şube başkanlarına doğrudan aylıktan kesme cezası vermesi genel 657/5442 ayrımı açısından istisnai ve yetki sınırını aşan bir durumdur. Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "Vali", "Kaymakam", "Genel Emir"]
+    },
+    {
+      "id": "mev-karma-t06-s11",
+      "kazanim": "1 Sayılı CBK'da Millî Eğitim Bakanlığı hizmet birimlerinin görev dağılımını senaryoya uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğünde eş zamanlı olarak şu üç iş gündeme gelmiştir: (1) Okul öncesi ve ilkokul düzeyindeki öğrencilerin barınma ve maddî destek işlerinin planlanması, (2) Kaynaştırma/bütünleştirme eğitimi ve Rehberlik ve Araştırma Merkezlerinin (RAM) hizmet standartlarının belirlenmesi, (3) Açık öğretim ortaokulu ve halk eğitimi merkezleri için kurs programlarının hazırlanması. 1 Sayılı CBK'ya göre bu üç işten sorumlu MEB hizmet birimleri sırasıyla aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Temel Eğitim GM — Özel Eğitim ve Rehberlik Hizmetleri GM — Hayat Boyu Öğrenme GM",
+        "B": "Ortaöğretim GM — Temel Eğitim GM — Destek Hizmetleri GM",
+        "C": "Temel Eğitim GM — Talim ve Terbiye Kurulu Başkanlığı — Meslekî ve Teknik Eğitim GM",
+        "D": "Hayat Boyu Öğrenme GM — Özel Eğitim ve Rehberlik Hizmetleri GM — Temel Eğitim GM",
+        "E": "Özel Öğretim Kurumları GM — Yenilik ve Eğitim Teknolojileri GM — Hayat Boyu Öğrenme GM"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1 Sayılı CBK'nın MEB hizmet birimleri maddelerine göre (1) okul öncesi ve ilköğretim öğrencilerinin eğitim, öğretim, barınma ve destek işlemleri Temel Eğitim Genel Müdürlüğünün, (2) özel eğitim, kaynaştırma ve rehberlik/RAM hizmetleri Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğünün, (3) yaygın eğitim, halk eğitimi ve açık öğretim hizmetleri ise Hayat Boyu Öğrenme Genel Müdürlüğünün görevidir. Diğer şıklarda (B, C, D, E) görev-birim eşleştirmeleri yanlış sıralanmıştır.",
+      "ilgili_kavramlar": ["1 Sayılı CBK", "Temel Eğitim GM", "Özel Eğitim GM", "Hayat Boyu Öğrenme GM"]
+    },
+    {
+      "id": "mev-karma-t06-s12",
+      "kazanim": "7528 sayılı ÖMK m.33 uyarınca eğitim çalışanlarına karşı şiddet hâlinde uygulanan cezai yaptırımları değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda görev yapan Türkçe öğretmeni Selin Hanım, ders çıkışı koridorda bir öğrencinin velisi tarafından görevi sebebiyle kasten yaralanmıştır. 7528 sayılı Öğretmenlik Mesleği Kanunu'nun 33. maddesi kapsamında görülen ceza davasında uygulanacak hükümle ilgili aşağıdaki yargılardan hangisi doğrudur?",
+      "siklar": {
+        "A": "Taksirle yaralama hükümleri uygulanır ve ceza üçte bir oranında artırılarak verilir.",
+        "B": "Yalnızca idari para cezasına hükmolunur; bu fiillerde hapis cezası hiçbir şekilde uygulanmaz.",
+        "C": "TCK'ya göre tayin edilen cezalar yarı oranında artırılır ve hapis cezası ertelenmez.",
+        "D": "Cezada herhangi bir artırım yapılmaz ancak fail hakkında yalnızca idari disiplin soruşturması açılır.",
+        "E": "Fail hakkında verilen hapis cezası adli para cezasına çevrilir ve hükmün açıklanması geri bırakılır."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "7528 sayılı Öğretmenlik Mesleği Kanunu m.33'e göre Bakanlığa bağlı resmî eğitim kurumları ile özel öğretim kurumlarında görev yapan yönetici, öğretmen, usta öğretici, yabancı uyruklu öğrencilerin eğitimine yönelik çalışan öğreticiler ve diğer personele karşı görevleri sebebiyle işlenen kasten yaralama, tehdit, hakaret ve görevi yaptırmamak için direnme suçlarında tayin edilecek cezalar yarı oranında artırılır ve bu suçlarda hapis cezasının ertelenmesi hükümleri uygulanmaz. A, B, D ve E şıkları m.33'teki artırım ve erteleme yasağına aykırıdır.",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK", "m.33", "Eğitim Çalışanlarına Şiddet", "Yarı Oranında Artırım"]
+    },
+    {
+      "id": "mev-karma-t06-s13",
+      "kazanim": "657 sayılı DMK'da görevden uzaklaştırma tedbiri ve süre sınırını senaryoda uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede görev yapan memur K., yürütülen disiplin soruşturmasının selameti gerekçe gösterilerek görevden uzaklaştırılmıştır. Disiplin soruşturması kapsamında açılan inceleme uzamış ve görevden uzaklaştırma kararı 3 ay sonunda hâlâ kaldırılmamıştır. 657 sayılı Devlet Memurları Kanunu'nun 145. maddesine göre bu durumda uygulanması gereken hukuki esas aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Disiplin soruşturması nedeniyle görevden uzaklaştırma süresi sınırsızdır; soruşturma bitene kadar her hâlükârda devam eder.",
+        "B": "Görevden uzaklaştırma süresi en fazla 6 aydır; her ay bakanlık oluru alınarak yeniden uzatılabilmektedir.",
+        "C": "Üç aylık sürenin sonunda memurun aylık ödemesi kesilir ve memuriyetten çıkarılmış sayılarak kaydı silinir.",
+        "D": "Görevden uzaklaştırma tedbiri sadece ceza mahkemesi kararıyla verilebildiği için idari karar baştan hükümsüzdür.",
+        "E": "Disiplin soruşturması nedeniyle en çok 3 ay devam edebilir; süre sonunda karar yoksa görevine başlatılır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı DMK m.145'e göre görevden uzaklaştırma, bir disiplin kovuşturması icabından olduğu takdirde en çok 3 ay devam edebilir. Bu süre sonunda hakkında bir karar verilmediği takdirde memur görevine başlatılır. Ceza kovuşturması icabından olduğunda ise ilgili amir memurun durumunu her 2 ayda bir inceler. Sınırsız süre (A), 6 ay (B), aylığın tamamının kesilmesi (C) ve sadece mahkeme kararıyla verilmesi (D) Kanun hükümlerine aykırıdır.",
+      "ilgili_kavramlar": ["657 Sayılı DMK", "Görevden Uzaklaştırma", "m.145", "3 Ay Süre"]
+    },
+    {
+      "id": "mev-karma-t06-s14",
+      "kazanim": "5018 sayılı Kanun kapsamında harcama yetkilisi ve gerçekleştirme görevlisinin görev ayrılığını vaka üzerinde çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe millî eğitim müdürlüğü bünyesindeki bütçe ödenekli okulda, müdür Bey hem harcama talimatını imzalayıp hem de ihale muayene-kabul ve ödeme emri belgesini tek başına düzenleyerek muhasebe birimine göndermiştir. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre bu işlemdeki temel aykırılık aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Muhasebe yetkilisinin harcama talimatını okul müdüründen önce imzalamamış olması",
+        "B": "İç kontrol gereği görevler ayrılığı ilkesine aykırı davranılmış olması",
+        "C": "Gerçekleştirme görevlisinin bütçe kanun teklifini TBMM'ye sunmamış olması",
+        "D": "Üst yöneticinin her okul alımına bizzat imza atma zorunluluğunun ihlal edilmesi",
+        "E": "Sayıştay Başkanlığından alım öncesinde yazılı uygun görüş alınmamış olması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun'un temel iç kontrol ilkelerinden biri görevler ayrılığıdır; harcama yetkilisi (m.31) ile gerçekleştirme görevlisi (m.33) ve muhasebe yetkilisi (m.61) görevleri birbirinden ayrılır. Özellikle m.60/son gereği harcama yetkilisi ile muhasebe yetkilisi görevi aynı kişide birleşemez. Bir okul müdürünün hem harcama talimatını verip hem de tüm gerçekleştirme/ödeme emri sürecini tek başına yürütmesi iç kontrol ve görevler ayrılığı esasına aykırıdır. A, C, D ve E şıkları Kanun'da yer almayan yanlış gerekçelerdir.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Harcama Yetkilisi", "Gerçekleştirme Görevlisi", "Görevler Ayrılığı"]
+    },
+    {
+      "id": "mev-karma-t06-s15",
+      "kazanim": "7528 sayılı ÖMK m.25 uyarınca öğretmenlik görevinin sona ermesi hâllerini ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir devlet okulunda görev yapan öğretmen Hakkı Bey hakkında yürütülen adli yargılama sonucunda, Türk Ceza Kanunu kapsamındaki bazı suçlardan kesinleşmiş mahkûmiyet kararı verilmiştir. 7528 sayılı Öğretmenlik Mesleği Kanunu'nun 25. maddesi kapsamında aşağıdakilerden hangisi öğretmenliğin sona ermesine yol açan suç veya durumlardan biri **değildir**?",
+      "siklar": {
+        "A": "Uyuşturucu veya uyarıcı madde imal ve ticareti suçundan kesinleşmiş mahkûmiyet",
+        "B": "Çocukların cinsel istismarı veya cinsel saldırı suçlarından mahkûmiyet kararı",
+        "C": "Fuhuş suçundan verilmiş ve kesinleşmiş mahkûmiyet kararının bulunması",
+        "D": "Kişisel bir trafik kazası nedeniyle verilen idari para cezası",
+        "E": "Devlet memurluğundan çıkarma disiplin cezasının verilmiş olması"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "7528 sayılı Öğretmenlik Mesleği Kanunu m.25'e göre öğretmenlik; uyuşturucu veya uyarıcı madde imal ve ticareti (A), kullanmak için uyuşturucu veya uyarıcı madde satın almak/kabul etmek/bulundurmak, hayâsızca hareketler, müstehcenlik ve fuhuş (C) ile cinsel dokunulmazlığa karşı suçlardan (B) mahkûmiyet veya 657 sayılı Kanun uyarınca devlet memurluğundan çıkarılma (E) hâllerinde sona erer. Kişisel bir trafik kazası nedeniyle verilen idari para cezası (D) öğretmenliğin sona ermesi nedenlerinden biri değildir.",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK", "m.25", "Öğretmenliğin Sona Ermesi", "İdari Para Cezası"]
+    }
+  ]
+}

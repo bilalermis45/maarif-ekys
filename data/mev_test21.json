@@ -1,0 +1,265 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-karma",
+  "modul_adi": "Karışık Mevzuat Denemeleri (15'li)",
+  "test_no": 21,
+  "test_adi": "Karışık Mevzuat Denemesi 7 (Tüm Kanunlar + 7528 ÖMK)",
+  "sorular": [
+    {
+      "id": "mev-karma-t07-s01",
+      "kazanim": "1739 sayılı Millî Eğitim Temel Kanunu'na göre yükseköğretim kapsamındaki en az öğrenim süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'nun 34. maddesine göre yükseköğretim kurumlarının tamamı, ortaöğretime dayalı olarak en az kaç yıllık öğrenim verir?",
+      "siklar": {
+        "A": "En az bir yıllık mesleki sertifika programı",
+        "B": "Dört yıllık lisans veya daha uzun doktora",
+        "C": "En az iki yıllık yüksek öğrenim",
+        "D": "Üç yıllık ön lisans veya uygulamalı eğitim",
+        "E": "En az beş yıllık bütünleşik lisansüstü eğitim"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu m.34'e göre yükseköğretim, ortaöğretime dayalı, en az iki yıllık yüksek öğrenim veren eğitim kurumlarının tümünü kapsar. Ön lisans programları 2 yıllık yükseköğretim kapsamındadır; bu nedenle en az 1 yıl (A), en az 4 yıl (B), 3 yıl (D) ve en az 5 yıl (E) ifadeleri Kanun'un yükseköğretim tanımıyla örtüşmez.",
+      "ilgili_kavramlar": ["1739 Sayılı METK", "Yükseköğretim", "m.34", "En Az İki Yıl"]
+    },
+    {
+      "id": "mev-karma-t07-s02",
+      "kazanim": "222 sayılı Kanun'a göre okul arsalarının etrafında yasaklanan iş yerlerinin mesafe kuralını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 61. maddesine göre meyhane, kahvehane, kıraathane, bar, elektronik oyun merkezleri gibi umuma açık yerler ile açık alkollü içki satılan yerler, okul binalarından kapıdan kapıya en az kaç metre uzaklıkta bulunmak zorundadır?",
+      "siklar": {
+        "A": "En az 50 metre mesafe uzaklıkta",
+        "B": "En az 150 metre mesafe uzaklıkta",
+        "C": "En az 200 metre mesafe uzaklıkta",
+        "D": "En az 250 metre mesafe uzaklıkta",
+        "E": "En az 100 metre uzaklıkta"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu m.61'e göre söz konusu umuma açık yerler ve açık alkollü içki satılan yerler, okul binalarından kapıdan kapıya en az 100 metre uzaklıkta bulunmak zorundadır. Turizmin yoğun olduğu yörelerdeki okulların tatil olduğu dönemlerde 100 metre şartı aranmayabilir. 50 m (A), 150 m (B), 200 m (C) ve 250 m (D) mesafeleri m.61'de yer almaz.",
+      "ilgili_kavramlar": ["222 Sayılı Kanun", "m.61", "100 Metre Kuralı", "Okul Çevresi"]
+    },
+    {
+      "id": "mev-karma-t07-s03",
+      "kazanim": "4483 sayılı Kanun'a göre ilçe merkezindeki bir memur hakkında soruşturma izni vermeye yetkili merciyi bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'a göre ilçede görevli memurlar ve diğer kamu görevlileri hakkında soruşturma izni vermeye yetkili merci aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "İlgili ilin bölge idare mahkemesi başkanı",
+        "B": "Kaymakam (yokluğunda vali)",
+        "C": "Cumhurbaşkanlığı Devlet Denetleme Kurulu",
+        "D": "İlçe Cumhuriyet başsavcısı",
+        "E": "Millî Eğitim Bakanlığı Teftiş Kurulu Başkanı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4483 sayılı Kanun m.3/a'ya göre ilçede görevli memurlar ve diğer kamu görevlileri hakkında soruşturma izni vermeye kaymakam, yokluğunda vali yetkilidir. İl merkezindeki memurlar için vali, bakanlık merkez teşkilatındakiler için bakan veya en üst idari amir yetkilidir. Bölge idare mahkemesi (A) itiraz merciidir. DDK (C), başsavcı (D) ve Teftiş Kurulu Başkanı (E) ilçedeki memurlar için izin mercii değildir.",
+      "ilgili_kavramlar": ["4483 Sayılı Kanun", "m.3", "Kaymakam", "Soruşturma İzni"]
+    },
+    {
+      "id": "mev-karma-t07-s04",
+      "kazanim": "4688 sayılı Kanun'a göre toplu sözleşme görüşmelerinin yapıldığı ayı ve periyodunu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre kamu görevlilerine yönelik toplu sözleşme görüşmeleri kaç yılda bir ve hangi ayda başlar?",
+      "siklar": {
+        "A": "Tek yıllarda ağustos ayında",
+        "B": "Her yıl temmuz ayının ilk iş gününde",
+        "C": "Son rakamı çift olan yıllarda mayıs ayında",
+        "D": "Üç yılda bir eylül ayının son haftasında",
+        "E": "Dört yılda bir kasım ayının ilk gününde"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4688 sayılı Kanun m.31'e göre toplu sözleşme görüşmelerine son rakamı tek olan yıllarda ağustos ayının ilk iş gününde başlanır ve en geç ağustos ayının son iş gününe kadar tamamlanır. Anlaşma sağlanamazsa Kamu Görevlileri Hakem Kuruluna başvurulabilir. Her yıl temmuz (B), çift yıllarda mayıs (C), üç yılda bir eylül (D) ve dört yılda bir kasım (E) ifadeleri Kanun'la uyuşmamaktadır.",
+      "ilgili_kavramlar": ["4688 Sayılı Kanun", "Toplu Sözleşme", "Ağustos Ayı", "Tek Yıllar"]
+    },
+    {
+      "id": "mev-karma-t07-s05",
+      "kazanim": "1982 Anayasası'na göre yönetmelik çıkarma yetkisini ve yargısal denetimini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1982 T.C. Anayasası'nın 124. maddesine göre yönetmeliklere ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Cumhurbaşkanı, bakanlıklar ve kamu tüzelkişileri, kendi görev alanlarını ilgilendiren kanunların ve Cumhurbaşkanlığı kararnamelerinin uygulanmasını sağlamak üzere yönetmelik çıkarabilirler.\nII. Hangi yönetmeliklerin Resmî Gazete'de yayımlanacağı kanunda belirtilir.\nIII. Bir bakanlığın çıkardığı yönetmeliğin Anayasa'ya aykırılığı gerekçesiyle doğrudan Anayasa Mahkemesinde iptal davası açılabilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1982 Anayasası m.124'e göre Cumhurbaşkanı, bakanlıklar ve kamu tüzelkişileri kendi görev alanlarını ilgilendiren kanunların ve CBK'ların uygulanmasını sağlamak üzere yönetmelik çıkarabilirler (I doğru) ve hangi yönetmeliklerin Resmî Gazete'de yayımlanacağı kanunda belirtilir (II doğru). III. öncül yanlıştır çünkü yönetmeliklerin yargısal denetimi Anayasa Mahkemesi tarafından değil, idari yargı mercilerince (ülke çapında uygulananlar Danıştay, yerel olanlar idare mahkemeleri) yapılır. Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["1982 Anayasası", "m.124", "Yönetmelik", "İdari Yargı"]
+    },
+    {
+      "id": "mev-karma-t07-s06",
+      "kazanim": "657 sayılı DMK'da memurların disiplin cezalarına ilişkin temel esasları ve itiraz sürelerini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre disiplin soruşturması ve cezalarına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Devlet memuru hakkında savunması alınmadan disiplin cezası verilemez; savunma için verilen süre 7 günden az olamaz.\nII. Disiplin amirleri tarafından verilen uyarma, kınama ve aylıktan kesme cezalarına karşı tebliğden itibaren 7 gün içinde disiplin kuruluna itiraz edilebilir.\nIII. Kademe ilerlemesinin durdurulması cezasına karşı itiraz, cezanın tebliğinden itibaren 30 gün içinde Yüksek Disiplin Kuruluna yapılır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "657 sayılı DMK m.130 uyarınca memura savunma hakkı tanınmadan disiplin cezası verilemez ve savunma süresi 7 günden az olamaz (I doğru). DMK m.135'e göre disiplin amirlerince verilen uyarma, kınama ve aylıktan kesme cezalarına karşı 7 gün içinde disiplin kuruluna itiraz edilebilir (II doğru). Kademe ilerlemesinin durdurulması cezasına itiraz süresi de 30 gün değil, tebliğden itibaren 7 gündür ve Yüksek Disiplin Kuruluna yapılır (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["657 Sayılı DMK", "Savunma Hakkı", "7 Gün İtiraz", "Disiplin Cezaları"]
+    },
+    {
+      "id": "mev-karma-t07-s07",
+      "kazanim": "3071 sayılı Kanun'a göre dilekçelerin incelenemeyeceği hâlleri ve cevap sürelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre aşağıdakilerden hangileri doğrudur?\n\nI. Belli bir konuyu ihtiva etmeyen dilekçeler yetkili makamlarca incelenmez.\nII. Yargı mercilerinin görevine giren konularla ilgili dilekçeler incelenemez.\nIII. Türk vatandaşlarının ve Türkiye'de ikamet eden yabancıların yetkili idari makamlara verdikleri dilekçelerin sonucu en geç 60 gün içinde gerekçeli olarak bildirilir.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "3071 sayılı Kanun m.6'ya göre belli bir konuyu ihtiva etmeyen (I) ve yargı mercilerinin görevine giren konularla ilgili (II) dilekçeler incelenemez. III. öncül yanlıştır çünkü yetkili idari makamlara verilen dilekçelerin sonucu en geç 60 gün değil, en geç 30 gün içinde gerekçeli olarak bildirilir. 60 günlük süre, Türkiye Büyük Millet Meclisine gönderilen dilekçelerin Dilekçe Komisyonunca incelenip karara bağlanma süresidir (m.8). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["3071 Sayılı Kanun", "m.6", "30 Gün / 60 Gün", "İncelenemeyen Dilekçeler"]
+    },
+    {
+      "id": "mev-karma-t07-s08",
+      "kazanim": "5018 sayılı Kanun'a göre bütçe ilkelerini ve kesin hesap kanunu sürecini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre bütçe ilkeleri ve hazırlanma sürecine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Bütçelerde, bütçeyi oluşturan gelir ve giderler arasında denklik sağlanması esastır.\nII. Belirli gelirlerin belirli giderlere tahsis edilmemesi esastır.\nIII. Merkezî yönetim bütçe kanun teklifi malî yılbaşından en az 75 gün önce Cumhurbaşkanı tarafından TBMM'ye sunulur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5018 sayılı Kanun m.13'te sayılan bütçe ilkelerine göre bütçelerde gelir ve giderler arasında denklik sağlanması (I) ve belirli gelirlerin belirli giderlere tahsis edilmemesi (adem-i tahsis) esastır (II). Ayrıca m.18 ve Anayasa m.161 uyarınca merkezî yönetim bütçe kanun teklifi malî yılbaşından en az 75 gün önce Cumhurbaşkanı tarafından TBMM'ye sunulur (III). Üç öncül de doğrudur; bu nedenle doğru cevap I, II ve III'tür.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Bütçe İlkeleri", "75 Gün", "Adem-i Tahsis"]
+    },
+    {
+      "id": "mev-karma-t07-s09",
+      "kazanim": "5442 sayılı İl İdaresi Kanunu'nda mülki idare bölümlerinin kurulma ve değiştirilme usulünü çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre mülki idare bölümlerinin kurulması, kaldırılması ve sınırlarının değiştirilmesine ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. İl ve ilçe kurulması, kaldırılması, merkezlerinin belirtilmesi, adlarının değiştirilmesi kanun ile olur.\nII. Bir köyün bağlı olduğu ilçeden ayrılıp aynı ildeki başka bir ilçeye bağlanması Cumhurbaşkanı kararıyla yapılır.\nIII. İlin sınırlarının değiştirilmesi İçişleri Bakanının onayıyla gerçekleştirilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı Kanun m.2'ye göre il ve ilçe kurulması, kaldırılması, merkezlerinin belirtilmesi ve adlarının değiştirilmesi kanun ile yapılır (I doğru). Aynı maddeye göre ilçenin başka bir ile bağlanması veya bir köy/mahallenin bağlılığının değiştirilmesi gibi belirli idari değişiklikler Cumhurbaşkanı onayı/kararıyla gerçekleştirilir (II doğru). III. öncül yanlıştır çünkü il sınırlarının değiştirilmesi İçişleri Bakanının onayıyla değil, kanun ile yapılır. Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "m.2", "İl ve İlçe Kurulması", "Kanun"]
+    },
+    {
+      "id": "mev-karma-t07-s10",
+      "kazanim": "1 Sayılı CBK'da Talim ve Terbiye Kurulu Başkanlığının görevlerini ve denetim sınırlarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Talim ve Terbiye Kurulu Başkanlığının görev ve yetkileri arasında aşağıdakilerden hangileri yer alır?\n\nI. Millî Eğitim Bakanlığının bilimsel danışma ve inceleme organı olarak eğitim sisteminin temel stratejileri hakkında görüş bildirmek.\nII. Bakanlık birimlerince hazırlanan eğitim ve öğretim programları ile ders kitaplarını incelemek, inceletmek ve sonucunu Bakana sunmak.\nIII. Merkez ve taşra teşkilatındaki tüm personelin disiplin soruşturmalarını bizzat yürüterek karara bağlamak.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1 Sayılı CBK m.320'ye göre Talim ve Terbiye Kurulu Başkanlığı, Bakanlığın bilimsel danışma ve inceleme organıdır (I doğru); eğitim ve öğretim programları, ders kitapları, yardımcı kitaplar ile öğretmen kılavuz kitaplarını inceleyip sonucunu Bakana sunar (II doğru). III. öncülde belirtilen teftiş, inceleme ve disiplin soruşturması görevleri Talim ve Terbiye Kurulu Başkanlığının değil, Teftiş Kurulu Başkanlığının ve ilgili disiplin amirlerinin yetki alanındadır. Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["1 Sayılı CBK", "Talim ve Terbiye Kurulu", "Program İnceleme", "Teftiş Kurulu"]
+    },
+    {
+      "id": "mev-karma-t07-s11",
+      "kazanim": "7528 sayılı ÖMK'da uzman öğretmenlik ve başöğretmenlik için gerekli hizmet sürelerini vaka üzerinde hesaplama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lisede görev yapan matematik öğretmeni Ayşe Hanım'ın toplam 12 yıllık öğretmenlik hizmeti bulunmaktadır ve henüz uzman öğretmen unvanı almamıştır. Aynı okulda görev yapan fizik öğretmeni Murat Bey ise 10 yıldır uzman öğretmen olarak çalışmaktadır (toplam 21 yıllık hizmeti vardır). 7528 sayılı Öğretmenlik Mesleği Kanunu'na göre Ayşe Hanım ve Murat Bey'in kariyer basamaklarına başvuru durumlarıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Her iki öğretmen de doğrudan başöğretmenlik unvanına başvurabilir.",
+        "B": "Ayşe Hanım uzman öğretmenliğe, Murat Bey ise başöğretmenliğe başvurabilir.",
+        "C": "Ayşe Hanım uzman öğretmenliğe başvurabilir; Murat Bey'in başöğretmenlik için 5 yıl daha beklemesi gerekir.",
+        "D": "Her iki öğretmen de yalnızca mesleki gelişim eğitimi tamamlayarak unvanlarını otomatik alır.",
+        "E": "Murat Bey uzman öğretmenlikte 10 yılını tamamladığı hâlde yüksek lisans yapmadığı için başöğretmen olamaz."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "7528 sayılı Öğretmenlik Mesleği Kanunu'nun 20. maddesine göre öğretmenlikte en az 10 yıl hizmeti olanlar uzman öğretmenliğe (Ayşe Hanım 12 yıl ile şartı sağlar), uzman öğretmenlikte en az 10 yıl hizmeti olanlar ise başöğretmenliğe başvurabilirler (Murat Bey 10 yıllık uzmanlık süresiyle şartı sağlar). Ayrıca kademe ilerlemesinin durdurulması cezasının bulunmaması ve belirlenen eğitim programının tamamlanması gerekir. 7528 sayılı ÖMK ile başöğretmenlik için yüksek lisans şartı aranmamaktadır (E yanlış). A, C ve D şıkları Kanun'a aykırıdır.",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK", "Uzman Öğretmen", "Başöğretmen", "10 Yıl Hizmet"]
+    },
+    {
+      "id": "mev-karma-t07-s12",
+      "kazanim": "657 sayılı DMK'da çekilme (istifa) ve yeniden atanma bekleme sürelerini vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir kamu kurumunda çalışan memur B., devir-teslim yapması gereken görevini yerine getirmeden ve kurum amirinin kabulünü beklemeden görevini terk ederek ayrılmıştır. 657 sayılı Devlet Memurları Kanunu'nun 97. maddesine göre memur B.'nin yeniden devlet memurluğuna atanabilmesi için beklemesi gereken en az süre aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "6 ay bekleme süresi uygulanır.",
+        "B": "1 yıl bekleme süresi uygulanır.",
+        "C": "2 yıl bekleme süresi uygulanır.",
+        "D": "3 yıl bekleme süresi uygulanır.",
+        "E": "Bir daha hiçbir şekilde devlet memurluğuna alınamaz."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "657 sayılı DMK m.97'ye göre: usulüne uygun çekilenler 6 ay (A), çekilme şartlarına uymayanlar (m.94'e aykırı çekilenler) 1 yıl (B), devir ve teslimle yükümlü olup bu sorumluluğu yerine getirmeden ayrılanlar (m.95) 3 yıl (D), olağanüstü hâl/seferberlik/genel hayata müessir afet hâllerinde yerine atanacaklar gelip işe başlamadıkça görevini bırakanlar ise hiçbir suretle devlet memurluğuna alınamazlar (E). Bu senaryoda devir-teslim yükümlülüğü ihlal edildiği için bekleme süresi 3 yıldır.",
+      "ilgili_kavramlar": ["657 Sayılı DMK", "m.97", "Çekilme", "Devir-Teslim"]
+    },
+    {
+      "id": "mev-karma-t07-s13",
+      "kazanim": "1739 sayılı METK'da uzman ve usta öğreticilerin görevlendirilme esaslarını vaka üzerinde çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir mesleki ve teknik Anadolu lisesinde yeni açılan bir atölye dersi için kadrolu öğretmen ihtiyacı karşılanamamıştır. Okul müdürü, alanında deneyimli bir sektör uzmanını ders ve uygulama yapmak üzere geçici olarak görevlendirmek istemektedir. 1739 sayılı Millî Eğitim Temel Kanunu'nun 47. maddesine göre bu görevlendirmeye ilişkin aşağıdaki yargılardan hangisi doğrudur?",
+      "siklar": {
+        "A": "İhtiyaç hâlinde uzman ve usta öğreticiler geçici veya sürekli görevlendirilebilir.",
+        "B": "Uzman ve usta öğreticiler yalnızca halk eğitimi merkezlerinde çalışabilir; örgün eğitim kurumlarında görevlendirilemez.",
+        "C": "Sektör uzmanının görevlendirilebilmesi için öncelikle TBMM'den özel izin kararı çıkarılması zorunludur.",
+        "D": "Görevlendirilen uzman öğreticiler kadrolu öğretmenlerin sahip olduğu tüm kariyer basamaklarına doğrudan atanır.",
+        "E": "1739 sayılı Kanun, mesleki ve teknik eğitim kurumlarında uzman ve usta öğretici çalıştırılmasını tamamen yasaklamıştır."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu m.47'ye göre örgün ve yaygın eğitim kurumlarında ve hizmet içi yetiştirme kurs, seminer ve konferanslarında uzman ve usta öğreticiler de geçici veya sürekli olarak görevlendirilebilir. Öğretim türlerine göre uzman ve usta öğreticilerin seçimlerinde aranacak şartlar, görev ve yetkileri yönetmelikle tespit edilir. B, C, D ve E şıkları m.47'ye açıkça aykırıdır.",
+      "ilgili_kavramlar": ["1739 Sayılı METK", "m.47", "Uzman ve Usta Öğretici", "Görevlendirme"]
+    },
+    {
+      "id": "mev-karma-t07-s14",
+      "kazanim": "222 sayılı Kanun'da velinin çocuğunu okula göndermemesi durumunda uygulanacak idari yaptırımları vaka üzerinde değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulda öğrenim gören öğrencinin velisi, mazeretsiz olarak çocuğunu 20 gün boyunca okula göndermemiştir. Okul müdürü ve muhtarın uyarılarına rağmen durum devam etmiştir. 222 sayılı İlköğretim ve Eğitim Kanunu'nun 56. maddesine göre bu süreçte uygulanacak yaptırım ve yetki düzeni hakkında aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Okul müdürü doğrudan veli hakkında hapis cezası kararı verir ve kolluk kuvvetlerine bildirir.",
+        "B": "İlçe millî eğitim müdürü velinin maaşına doğrudan el koyma kararını resen uygulayabilir.",
+        "C": "İdari para cezasını verme yetkisi doğrudan Cumhuriyet savcılığı makamına verilmiştir.",
+        "D": "Velinin çocuğunu okula göndermemesi hâlinde yalnızca okul-aile birliği tarafından sözlü uyarı yapılır.",
+        "E": "Tebliğe rağmen göndermeyen veliye, mahalli mülki amir idari para cezası verir."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu m.56'ya göre okul idareleri ve muhtarlıkça yapılan tebliğe rağmen çocuğunu okula göndermeyen veli veya vasiye, okul idaresince tespit edilen çocuğun okula devam etmediği beher gün için mahalli mülki amir (ilçede kaymakam, ilde vali) tarafından idari para cezası verilir. Bu para cezasına rağmen çocuğunu okula göndermeyen veya göndermeme sebeplerini okul idaresine bildirmeyen veli veya vasiye ise daha yüksek tutarda idari para cezası uygulanır. Hapis cezası (A), maaşa el koyma (B), savcılık yetkisi (C) ve yalnızca sözlü uyarı (D) yanlıştır.",
+      "ilgili_kavramlar": ["222 Sayılı Kanun", "m.56", "İdari Para Cezası", "Mahalli Mülki Amir"]
+    },
+    {
+      "id": "mev-karma-t07-s15",
+      "kazanim": "7528 sayılı ÖMK m.24 uyarınca öğretmenler için disiplin cezasını gerektiren fiil ve halleri değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda görev yapan öğretmen Deniz Bey, okulun resmî sosyal medya hesabında öğrencilerin izni olmadan görüntülerini paylaşmış ve okulda yapılan bir yazılı sınavın sorularını önceden bir öğrenciye ulaştırmıştır. 7528 sayılı Öğretmenlik Mesleği Kanunu'nun 24. maddesi kapsamında bu iki fiil için uygulanacak disiplin yaklaşımıyla ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Öğretmenlere uygulanacak disiplin cezalarında 657 sayılı Kanun hükümlerinin yanı sıra 7528 sayılı Kanun m.24'teki özel hükümler esas alınır.",
+        "B": "Sınav sorularının önceden sızdırılması gibi görevin kötüye kullanılmasına yönelik fiiller ağır disiplin yaptırımları kapsamında değerlendirilir.",
+        "C": "Öğrencilerin ses ve görüntülerini mevzuata aykırı paylaşana doğrudan memurluktan çıkarma uygulanır.",
+        "D": "Disiplin soruşturması sürecinde 657 sayılı Kanun'un savunma hakkı ve itiraz sürelerine ilişkin güvenceleri korunur.",
+        "E": "Kınama cezası gerektiren özel bir fiil işlendiğinde disiplin amiri usulüne uygun soruşturma sonucuna göre işlem tesis eder."
+      },
+      "dogru_cevap": "C",
+      "aciklama": "7528 sayılı Öğretmenlik Mesleği Kanunu m.24'te öğretmenlik mesleğine özgü disiplin hükümleri (kınama ve aylıktan kesme gibi fiillerin eklenmesi) 657 sayılı DMK'nın disiplin sistemine ek olarak düzenlenmiştir. Örneğin öğrencilerin ve eğitim süreçlerinin ses ve görüntülerini mevzuata aykırı paylaşmak gibi fiiller doğrudan memurluktan çıkarma değil, kınama veya aylıktan kesme gibi kademeli disiplin cezalarını gerektirir; dolayısıyla C şıkkındaki 'yalnızca doğrudan memurluktan çıkarma uygulanır' ifadesi yanlıştır. A, B, D ve E şıkları doğrudur.",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK", "m.24", "Disiplin Hükümleri", "657 DMK İlişkisi"]
+    }
+  ]
+}

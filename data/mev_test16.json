@@ -1,0 +1,265 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-karma",
+  "modul_adi": "Karışık Mevzuat Denemeleri (15'li)",
+  "test_no": 16,
+  "test_adi": "Karışık Mevzuat Denemesi 2 (Tüm Kanunlar + 7528 ÖMK)",
+  "sorular": [
+    {
+      "id": "mev-karma-t02-s01",
+      "kazanim": "1982 Anayasası'na göre kamu hizmetine girme hakkının temel esasını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 Anayasası'nın 70. maddesine göre, kamu hizmetlerine alınmada görevin gerektirdiği niteliklerden başka hiçbir ayrım gözetilememesi aşağıdakilerden hangisinin doğrudan gereğidir?",
+      "siklar": {
+        "A": "Türklerin kamu hizmetine girme hakkının",
+        "B": "Devletin çalışanlarını zorla çalıştırma yasağının",
+        "C": "İdarenin her türlü işlemine karşı yargı yolunun",
+        "D": "Siyasi partilerin demokratik yaşamda bulunmasının",
+        "E": "Vergi yükünün adaletli ve dengeli dağılımının"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1982 Anayasası'nın 70. maddesi 'Kamu hizmetlerine girme hakkı' başlığını taşır ve 'Her Türk, kamu hizmetlerine girme hakkına sahiptir. Hizmete alınmada, görevin gerektirdiği niteliklerden başka hiçbir ayırım gözetilemez' hükmünü içerir. B şıkkı m.18 (zorla çalıştırma yasağı), C şıkkı m.125 (yargı yolu), D şıkkı m.68 (siyasi partiler) ve E şıkkı m.73 (vergi ödevi) ile ilgilidir.",
+      "ilgili_kavramlar": ["1982 Anayasası m.70", "Kamu Hizmetine Girme", "Liyakat İlkesi"]
+    },
+    {
+      "id": "mev-karma-t02-s02",
+      "kazanim": "222 sayılı Kanun'da ders yılının başlama ve bitiş tarihleri arasındaki tatil süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 42. maddesine göre, ilköğretim kurumlarında bir ders yılı kural olarak ne kadar süreyle düzenlenir?",
+      "siklar": {
+        "A": "Derslerin başladığı günden kesildiği güne kadar en az 180 iş günü",
+        "B": "Okulların açıldığı tarihten itibaren kesintisiz toplam 200 iş günü",
+        "C": "Birinci dönemin başlangıcından sonuna kadar en az 150 iş günü",
+        "D": "Eylül ayının ilk haftasından Haziran sonuna kadar 220 iş günü",
+        "E": "Yönetmelikle her yıl yeniden belirlenen toplam 160 iş günü"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 42. maddesine göre ilköğretim okullarında öğretim yılı, derslerin başlamasından bir hafta önceki tarihten son sınıf sınavlarının bittiği güne kadarki süredir; bir ders yılında en az 180 iş günü eğitim yapılır. B, C, D ve E şıklarındaki iş günü sayıları (200, 150, 220, 160) mevzuatla belirlenen 180 iş günü standardıyla uyuşmamaktadır.",
+      "ilgili_kavramlar": ["222 Sayılı Kanun m.42", "Ders Yılı", "180 İş Günü"]
+    },
+    {
+      "id": "mev-karma-t02-s03",
+      "kazanim": "3071 sayılı Kanun'da yetkili makamların dilekçeye cevap verme süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 7. maddesine göre, Türk vatandaşlarının ve karşılıklılık esası gözetilmek kaydıyla Türkiye'de ikamet eden yabancıların dilekçelerine gerekçeli olarak en geç kaç gün içinde cevap verilir?",
+      "siklar": {
+        "A": "On beş gün içinde",
+        "B": "Otuz gün içinde",
+        "C": "Kırk beş gün içinde",
+        "D": "Altmış gün içinde",
+        "E": "Yirmi gün içinde"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "3071 sayılı Kanun'un 7. maddesine göre yetkili makamlara verilen veya gönderilen dilekçelerin sonucu veya yapılmakta olan işlemin safahatı hakkında dilekçe sahiplerine en geç otuz gün içinde gerekçeli olarak cevap verilir. İşlem safahatının duyurulması hâlinde alınan sonuç ayrıca bildirilir. A (15), C (45), D (60) ve E (20) gün ifadeleri kanunda yer alan süreye aykırıdır.",
+      "ilgili_kavramlar": ["3071 Sayılı Kanun m.7", "Cevap Verme Süresi", "Otuz Gün"]
+    },
+    {
+      "id": "mev-karma-t02-s04",
+      "kazanim": "5018 sayılı Kanun'da genel yönetim kapsamındaki kamu idarelerinin bütçe türlerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre, genel yönetim kapsamındaki kamu idareleri arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Merkezî yönetim kapsamındaki idareler",
+        "B": "Sosyal güvenlik kurumları",
+        "C": "Mahallî idareler",
+        "D": "Kamu iktisadi teşebbüsleri",
+        "E": "Düzenleyici ve denetleyici kurumlar"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'un 3. maddesine göre genel yönetim kapsamındaki kamu idareleri; merkezî yönetim kapsamındaki kamu idareleri (A), sosyal güvenlik kurumları (B) ve mahallî idarelerdir (C). Düzenleyici ve denetleyici kurumlar (E) da merkezî yönetim bütçesi içinde (III sayılı cetvel) yer alır. Kamu iktisadi teşebbüsleri (D) ise genel yönetim kapsamındaki kamu idareleri arasında yer almaz.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun m.3", "Genel Yönetim", "KİT Ayrımı"]
+    },
+    {
+      "id": "mev-karma-t02-s05",
+      "kazanim": "7528 sayılı ÖMK'da Millî Eğitim Akademisi hazırlık eğitimi süresini ve esaslarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre Millî Eğitim Akademisi tarafından yürütülen hazırlık eğitimi hakkında aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Hazırlık eğitiminin süresi dört dönemdir; ancak ilgili lisans programlarına göre bu süre üç dönem olarak uygulanabilir.\nII. Hazırlık eğitimi süresince öğretmen adaylarına hiçbir ad altında aylık ödeme veya harçlık yapılmaz.\nIII. Hazırlık eğitimi teorik ve uygulamalı derslerden oluşur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "7528 sayılı ÖMK'nın 9. maddesine göre hazırlık eğitiminin süresi dört dönem olup mezun olunan lisans programına göre üç dönem olarak uygulanabilir (I doğru). Hazırlık eğitimi teorik ve uygulamalı derslerden oluşur (III doğru). II. öncül yanlıştır çünkü hazırlık eğitimine alınan öğretmen adaylarına eğitim süresince her ay ödeme (gösterge rakamının memur aylık katsayısıyla çarpımı tutarında) yapılır.",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK m.9", "Millî Eğitim Akademisi", "Hazırlık Eğitimi"]
+    },
+    {
+      "id": "mev-karma-t02-s06",
+      "kazanim": "657 sayılı DMK'da memurun mazeret izni haklarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 104. maddesine göre memurlara verilen mazeret izinleriyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Memura, eşinin doğum yapması hâlinde isteği üzerine on gün babalık izni verilir.\nII. Memura, kendisinin veya çocuğunun evlenmesi hâlinde yedi gün izin verilir.\nIII. Memura, eşinin veya çocuğunun vefatı hâlinde yedi gün ölüm izni verilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı DMK'nın 104. maddesine göre memura eşinin doğum yapması hâlinde isteği üzerine on (10) gün babalık izni verilir (I doğru). Memura kendisinin veya çocuğunun evlenmesi (II doğru) ya da eşinin, çocuğunun, kendisinin veya eşinin ana, baba ve kardeşinin ölümü (III doğru) hâllerinde yedi (7) gün mazeret izni verilir. Dolayısıyla üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["657 Sayılı Kanun m.104", "Mazeret İzni", "Babalık İzni", "Ölüm İzni"]
+    },
+    {
+      "id": "mev-karma-t02-s07",
+      "kazanim": "1739 sayılı Kanun'da Türk Millî Eğitim Sisteminin genel yapısını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'na göre Türk millî eğitim sistemiyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Türk millî eğitim sistemi, örgün eğitim ve yaygın eğitim olmak üzere iki ana bölümden kurulur.\nII. Okul öncesi eğitim, zorunlu ilköğretim çağına gelmemiş çocukların eğitimini kapsar ve isteğe bağlıdır.\nIII. Ortaöğretim, ilköğretime dayalı iki yıllık genel ve meslekî öğretim kurumlarının tümünü kapsar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1739 sayılı Kanun'un 18. maddesine göre Türk millî eğitim sistemi örgün ve yaygın eğitim olmak üzere iki ana bölümden oluşur (I doğru). 19. maddeye göre okul öncesi eğitim, mecburi ilköğretim çağına gelmemiş çocukların eğitimini kapsar ve isteğe bağlıdır (II doğru). III. öncül yanlıştır çünkü 26. maddeye göre ortaöğretim, ilköğretime dayalı dört yıllık zorunlu örgün veya yaygın öğrenim veren genel, meslekî ve teknik öğretim kurumlarını kapsar.",
+      "ilgili_kavramlar": ["1739 Sayılı Kanun", "Örgün ve Yaygın Eğitim", "Okul Öncesi", "Ortaöğretim"]
+    },
+    {
+      "id": "mev-karma-t02-s08",
+      "kazanim": "4688 sayılı Kanun'da toplu sözleşme hükümlerini ve dönemini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre toplu sözleşme görüşmeleriyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Toplu sözleşme görüşmeleri son rakamı tek olan yıllarda yapılır.\nII. Toplu sözleşme görüşmeleri Ağustos ayının ilk iş günü başlar.\nIII. Uzlaşma sağlanamaması hâlinde Kamu Görevlileri Hakem Kurulu kararı kesin olup yargı yolu açıktır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun'un 31. maddesine göre toplu sözleşme görüşmeleri son rakamı tek olan yıllarda (iki yılda bir), takip eden iki mali yıl için uygulanmak üzere Ağustos ayının ilk iş günü başlar (I ve II doğru). III. öncül yanlıştır çünkü Kamu Görevlileri Hakem Kurulu kararları kesindir ve toplu sözleşme hükmündedir; bu kararlara karşı yargı yoluna başvurulamaz.",
+      "ilgili_kavramlar": ["4688 Sayılı Kanun m.31", "Toplu Sözleşme", "Kamu Görevlileri Hakem Kurulu"]
+    },
+    {
+      "id": "mev-karma-t02-s09",
+      "kazanim": "4483 sayılı Kanun'da ön inceleme görevinin kimlere verilebileceğini bilme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Kanun'un 5. maddesine göre, soruşturma izni vermeye yetkili merci ön incelemeyi aşağıdakilerden hangilerine yaptırabilir?\n\nI. Bizzat kendisi yapabilir.\nII. Denetim elemanlarına yaptırabilir.\nIII. Hakkında inceleme yapılanın astı olan memurlara yaptırabilir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Kanun'un 5. maddesine göre izin vermeye yetkili merci, bu Kanun kapsamına giren bir suç işlendiğini öğrendiğinde ön incelemeyi bizzat kendisi yapabileceği gibi (I doğru), denetim elemanlarına veya hakkında inceleme yapılanın üstü konumundaki memurlardan birine ya da birkaçına yaptırabilir (II doğru). III. öncül yanlıştır çünkü ön inceleme, hakkında inceleme yapılanın astına yaptırılamaz.",
+      "ilgili_kavramlar": ["4483 Sayılı Kanun m.5", "Ön İnceleme", "Denetim Elemanı"]
+    },
+    {
+      "id": "mev-karma-t02-s10",
+      "kazanim": "1 Sayılı CBK'da MEB merkez teşkilatı ile ilgili bakanlık birimlerinin görevlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Millî Eğitim Bakanlığının hizmet birimleri ve görevleriyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü, rehberlik ve psikolojik danışma hizmetlerini yürütür.\nII. Talim ve Terbiye Kurulu Başkanlığı, Bakanlığın bilimsel danışma ve inceleme organıdır.\nIII. Hukuk Hizmetleri Genel Müdürlüğü, Bakanlığın hukuk danışmanlığını ve dava takip işlerini yürütür.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1 Sayılı CBK'ya göre Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü rehberlik, psikolojik danışma ve özel eğitim hizmetlerini yürütür (I doğru). Talim ve Terbiye Kurulu Başkanlığı ise Bakanlığın bilimsel danışma ve inceleme organıdır (II doğru). Hukuk Hizmetleri Genel Müdürlüğü de Bakanlığın hukuk danışmanlığı ve adli/idari uyuşmazlıkların takibi görevini yürütür (III doğru). Dolayısıyla üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["1 Sayılı CBK", "Özel Eğitim ve Rehberlik GM", "Talim ve Terbiye Kurulu"]
+    },
+    {
+      "id": "mev-karma-t02-s11",
+      "kazanim": "5442 sayılı İl İdaresi Kanunu'nda il ve ilçe kurulması yetkisini vaka üzerinden çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Nüfus artışı ve ulaşım koşulları nedeniyle büyük bir beldenin ilçe statüsüne kavuşturulması ve il sınırlarının değiştirilmesi talep edilmiştir. 5442 sayılı İl İdaresi Kanunu'nun 2. maddesine göre il ve ilçe kurulması, kaldırılması, merkezlerinin belirtilmesi, adlarının değiştirilmesi ve bir ilçenin başka bir ile bağlanması aşağıdakilerden hangisiyle yapılır?",
+      "siklar": {
+        "A": "Cumhurbaşkanlığı kararnamesi ile",
+        "B": "İçişleri Bakanının onayı ile",
+        "C": "İlgili ilin valiliğinin genelgesi ile",
+        "D": "TBMM tarafından çıkarılan kanun ile",
+        "E": "İl genel meclisinin aldığı karar ile"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 2. maddesine göre il ve ilçe kurulması, kaldırılması, merkezlerinin belirtilmesi, adlarının değiştirilmesi ve bir ilçenin başka bir ile bağlanması ancak kanun ile (TBMM tarafından) yapılır. Sınır anlaşmazlıkları veya köy/bucak adlarının değiştirilmesi gibi işlemler ise daha farklı usullere tabidir. Cumhurbaşkanlığı kararnamesi, bakan onayı, valilik genelgesi veya il genel meclisi kararıyla il veya ilçe kurulamaz.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun m.2", "İl ve İlçe Kurulması", "Kanun Şartı"]
+    },
+    {
+      "id": "mev-karma-t02-s12",
+      "kazanim": "7528 sayılı ÖMK'da geçici madde 3 kapsamındaki başöğretmenlik geçiş hakkını vaka üzerinden uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Kanunun yürürlüğe girdiği tarihte öğretmenlikte 22 yıllık hizmet süresini tamamlamış ancak henüz uzman öğretmen unvanı almamış olan Ahmet Öğretmen, doğrudan başöğretmenlik unvanına başvurmak istemektedir. 7528 sayılı Öğretmenlik Mesleği Kanunu'nun geçici 3. maddesine göre Ahmet Öğretmen hakkında aşağıdaki ifadelerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Önce uzman öğretmen olmalı ve bu unvanda en az 10 yıl daha çalışmalıdır",
+        "B": "20 yıllık hizmet şartını sağladığından doğrudan başöğretmenliğe başvurur",
+        "C": "Kariyer basamaklarında yalnızca doktora mezunlarına bu geçiş hakkı tanınır",
+        "D": "Geçici maddeye göre yalnızca yazılı sınavda 80 puan alarak unvanı kazanır",
+        "E": "20 yılı aşan öğretmenlerin başöğretmenliğe başvuruları kanunen durduruldu"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "7528 sayılı ÖMK'nın geçici 3. maddesine göre kanunun yürürlüğe girdiği tarihte görevde bulunan öğretmen ve uzman öğretmenlerden, öğretmenlikte ve/veya uzman öğretmenlikte en az 20 yıllık çalışma süresini tamamlayanlar, Akademi tarafından verilen eğitimi tamamlamaları ve kademe ilerlemesinin durdurulması cezası bulunmaması şartıyla başöğretmen unvanına doğrudan başvurabilirler. A şıkkı genel kuraldır (geçici m.3 istisna getirir). C, D ve E şıkları yanlıştır.",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK Geçici m.3", "Başöğretmenlik", "20 Yıl Hizmet"]
+    },
+    {
+      "id": "mev-karma-t02-s13",
+      "kazanim": "3071 sayılı Kanun'da m.11 uyarınca kanunun yürütme yetkisini ve TBMM dilekçe komisyonunu uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir vatandaş, ilkokullardaki taşımalı eğitim uygulamasına ilişkin yasal düzenleme değişikliği talebiyle TBMM Dilekçe Komisyonuna dilekçe vermiş ve ayrıca bu kanunun kimler tarafından yürütüldüğünü araştırmıştır. 3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 8. ve 11. maddelerine göre aşağıdaki ifadelerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Komisyon 90 günde karar verir; yürütme yalnızca Bakanlığa aittir",
+        "B": "Komisyon 60 günde karar verir; yürütme TBMM Başkanı ve Bakanlar Kurulundadır",
+        "C": "Komisyon 30 günde karar verir; yürütme yalnızca Danıştaya ve Sayıştaya aittir",
+        "D": "Komisyon 45 günde karar verir; yürütme Cumhurbaşkanı ve il valilerindedir",
+        "E": "Komisyon 15 günde karar verir; yürütme Yargıtay ve Anayasa Mahkemesindedir"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "3071 sayılı Kanun'un 8. maddesine göre TBMM'ye gönderilen dilekçelerin Dilekçe Komisyonunda incelenmesi ve karara bağlanması altmış (60) gün içinde sonuçlandırılır. Aynı Kanun'un 11. maddesinde ise 'Bu Kanun hükümlerini Türkiye Büyük Millet Meclisi Başkanı ile Bakanlar Kurulu yürütür' hükmü yer alır (güncel sistemde Bakanlar Kurulu yetkisi Cumhurbaşkanı tarafından kullanılmaktadır). Diğer şıklardaki süre ve organ eşleştirmeleri kanun metnine aykırıdır.",
+      "ilgili_kavramlar": ["3071 Sayılı Kanun m.8", "3071 Sayılı Kanun m.11", "TBMM Dilekçe Komisyonu"]
+    },
+    {
+      "id": "mev-karma-t02-s14",
+      "kazanim": "657 sayılı DMK'da memurluktan çekilmiş sayılma (müstafi) süresini vaka üzerinden uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda görev yapan kadrolu öğretmen, amirine herhangi bir mazeret bildirmeden ve izin almaksızın 1 Mayıs tarihinden itibaren göreve gelmemiş, hafta sonu ve resmî tatil günleri dahil aralıksız devamsızlığını sürdürmüştür. 657 sayılı Devlet Memurları Kanunu'nun 94. maddesine göre öğretmenin çekilmiş (müstafi) sayılması için gerekli kesintisiz devamsızlık süresi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Beş iş günü kesintisiz devamsızlık",
+        "B": "Yedi iş günü kesintisiz devamsızlık",
+        "C": "Yirmi iş günü kesintisiz devamsızlık",
+        "D": "On beş gün kesintisiz devamsızlık",
+        "E": "On gün kesintisiz devamsızlık"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı DMK'nın 94. maddesine göre mezuniyetsiz veya kurumlarınca kabul edilen mazereti olmaksızın görevin terk edilmesi ve bu terkin kesintisiz on (10) gün devam etmesi hâlinde, yazılı müracaat şartı aranmaksızın çekilme isteğinde bulunulmuş (müstafi) sayılır (E doğru). Kanundaki ifade 'iş günü' değil, hafta sonu ve tatiller dahil 'kesintisiz 10 gün'dür. A, B, C ve D şıkları bu kurala aykırıdır.",
+      "ilgili_kavramlar": ["657 Sayılı Kanun m.94", "Müstafi Sayılma", "Kesintisiz 10 Gün"]
+    },
+    {
+      "id": "mev-karma-t02-s15",
+      "kazanim": "222 sayılı Kanun'da ilköğretim kurumlarında öğrenci devamsızlığına uygulanacak idari yaptırım sürecini çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Mecburi ilköğretim çağındaki çocuğunu özürsüz olarak okula göndermeyen bir veliye, okul idaresi ve mülki amirlikçe gerekli tebligatlar yapılmış ancak çocuk okula yine gönderilmemiştir. 222 sayılı İlköğretim ve Eğitim Kanunu'nun 56. maddesine göre uygulanacak idari para cezası aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Her bir devamsızlık günü için veliye on beş Türk Lirası idari para cezası verilir",
+        "B": "Bir aylık devamsızlık için tek seferlik yüz Türk Lirası disiplin cezası uygulanır",
+        "C": "Devamsızlık hâlinde doğrudan cumhuriyet savcılığınca hapis cezasına hükmedilir",
+        "D": "Okul idaresince veliye yalnızca sözlü uyarı verilip başka yaptırım uygulanmaz",
+        "E": "Veli hakkında kamu görevlilerince doğrudan tazminat davası açılması zorunludur"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 56. maddesine göre muhtarlıkça veya mülki amirce yapılan tebliğe rağmen çocuğunu okula göndermeyen veli veya vasiye, çocuğun okula devam etmediği her gün için on beş Türk Lirası idari para cezası verilir. Bu para cezasına rağmen çocuğunu okula göndermeyenlere ise ayrıca idari para cezası uygulanır. B, C, D ve E şıkları 56. maddedeki günlük idari para cezası düzenlemesine aykırıdır.",
+      "ilgili_kavramlar": ["222 Sayılı Kanun m.56", "Okula Devamsızlık", "İdari Para Cezası"]
+    }
+  ]
+}

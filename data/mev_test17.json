@@ -1,0 +1,265 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-karma",
+  "modul_adi": "Karışık Mevzuat Denemeleri (15'li)",
+  "test_no": 17,
+  "test_adi": "Karışık Mevzuat Denemesi 3 (Tüm Kanunlar + 7528 ÖMK)",
+  "sorular": [
+    {
+      "id": "mev-karma-t03-s01",
+      "kazanim": "1982 Anayasası'na göre memurların disiplin kovuşturmalarında savunma hakkını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 Anayasası'nın 129. maddesine göre, memurlar ve diğer kamu görevlileri ile kamu kurumu niteliğindeki meslek kuruluşları ve bunların üst kuruluşları mensuplarına aşağıdakilerden hangisi tanınmadıkça disiplin cezası verilemez?",
+      "siklar": {
+        "A": "Görev yerinin il içinde değiştirilmesi",
+        "B": "Savunma hakkının önceden tanınması",
+        "C": "İki yıl boyunca kademe dondurulması",
+        "D": "Doğrudan yüksek yargıya başvurulması",
+        "E": "Sendika temsilcisinin onayının alınması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1982 Anayasası'nın 129. maddesinin 2. fıkrasına göre memurlar ve diğer kamu görevlileri ile kamu kurumu niteliğindeki meslek kuruluşları ve bunların üst kuruluşları mensuplarına savunma hakkı tanınmadıkça disiplin cezası verilemez. Ayrıca disiplin kararları yargı denetimi dışında bırakılamaz. A, C, D ve E şıkları anayasal bir ön şart olarak öngörülmemiştir.",
+      "ilgili_kavramlar": ["1982 Anayasası m.129", "Savunma Hakkı", "Disiplin Cezası"]
+    },
+    {
+      "id": "mev-karma-t03-s02",
+      "kazanim": "1739 sayılı Millî Eğitim Temel Kanunu'na göre yükseköğretim kurumlarının temel niteliklerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'na göre yükseköğretim, ortaöğretime dayalı en az kaç yıllık yüksek öğrenim veren eğitim kurumlarının tümünü kapsar?",
+      "siklar": {
+        "A": "En az bir yıllık öğrenim",
+        "B": "En az üç yıllık öğrenim",
+        "C": "En az dört yıllık öğrenim",
+        "D": "En az iki yıllık öğrenim",
+        "E": "En az beş yıllık öğrenim"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 34. maddesine göre yükseköğretim, ortaöğretime dayalı en az iki yıllık yüksek öğrenim veren eğitim kurumlarının tümünü kapsar. Ön lisans programları iki yıl, lisans programları ise dört yıl veya daha fazladır. A (1), B (3), C (4) ve E (5) şıkları kanundaki 'en az iki yıl' tanımıyla örtüşmemektedir.",
+      "ilgili_kavramlar": ["1739 Sayılı Kanun m.34", "Yükseköğretim", "En Az İki Yıl"]
+    },
+    {
+      "id": "mev-karma-t03-s03",
+      "kazanim": "5018 sayılı Kanun'da harcama yetkilisinin tanımını ve görevini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 31. maddesine göre, bütçeyle ödenek tahsis edilen her bir harcama biriminin en üst yöneticisi aşağıdaki unvanlardan hangisini taşır?",
+      "siklar": {
+        "A": "Harcama yetkilisi",
+        "B": "Muhasebe yetkilisi",
+        "C": "Gerçekleştirme görevlisi",
+        "D": "İç denetçi uzmanı",
+        "E": "Strateji başkanı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun'un 31. maddesine göre bütçeyle ödenek tahsis edilen her bir harcama biriminin en üst yöneticisi 'harcama yetkilisi'dir. Muhasebe yetkilisi (B) ödeme ve kayıt işlemlerinden sorumludur; gerçekleştirme görevlisi (C) işin yaptırılması ve belgelendirilmesi aşamasında görev alır; iç denetçi (D) bağımsız güvence ve danışmanlık sağlar; strateji başkanı (E) malî hizmetler biriminin yöneticisidir.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun m.31", "Harcama Yetkilisi", "Bütçe Ödeneği"]
+    },
+    {
+      "id": "mev-karma-t03-s04",
+      "kazanim": "5442 sayılı İl İdaresi Kanunu'nda il genel idare kurulunun görevini ve oluşumunu bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre ilde valinin başkanlığında toplanan il idare kurulu üyeleri arasında aşağıdakilerden hangisi **yer almaz**?",
+      "siklar": {
+        "A": "Hukuk işleri müdürü",
+        "B": "Defterdar veya temsilcisi",
+        "C": "İl millî eğitim müdürü",
+        "D": "İl sağlık müdürü",
+        "E": "İl jandarma komutanı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 57. maddesine göre il idare kurulu, valinin başkanlığında hukuk işleri müdürü (A), defterdar (B), millî eğitim (C), bayındırlık (çevre-şehircilik), sağlık (D), tarım ve veteriner müdürlerinden teşekkül eder. İl jandarma komutanı (E) il idare kurulunun daimi üyeleri arasında yer almaz.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun m.57", "İl İdare Kurulu", "Vali"]
+    },
+    {
+      "id": "mev-karma-t03-s05",
+      "kazanim": "657 sayılı DMK'da memurların ödev, sorumluluk ve yasaklarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre Devlet memurlarının ödevleri ve yasaklarıyla ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Devlet memurları, resmî sıfatlarının gerektirdiği itibar ve güvene layık olduklarını hizmet içindeki ve dışındaki davranışlarıyla göstermek zorundadırlar.\nII. Devlet memurları, görevlerini yerine getirirken hiyerarşik amirlerinden aldıkları kanunsuz emirleri her şartta itirazsız yerine getirmekle yükümlüdürler.\nIII. Devlet memurlarının toplu eylem ve hareketlerde bulunmaları ve greve katılmaları yasaktır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı DMK'nın 8. maddesi uyarınca memurlar itibar ve güvene layık olduklarını hizmet içi ve dışı davranışlarıyla göstermek zorundadırlar (I doğru). 26. ve 27. maddelere göre toplu eylem ve grev yasaktır (III doğru). II. öncül yanlıştır çünkü 11. maddeye göre konusu suç teşkil eden emir hiçbir suretle yerine getirilmez; mevzuata aykırı emirde de memur aykırılığı amirine bildirir.",
+      "ilgili_kavramlar": ["657 Sayılı Kanun", "Kanunsuz Emir", "Grev Yasağı"]
+    },
+    {
+      "id": "mev-karma-t03-s06",
+      "kazanim": "7528 sayılı ÖMK'da öğretmenliğin sona ermesi hâllerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'nun 25. maddesine göre öğretmenlik mesleği aşağıdakilerden hangilerinin gerçekleşmesi hâlinde sona erer?\n\nI. Öğretmenlik mesleğinden çıkarılma veya Devlet memurluğundan çıkarma cezasının verilmesi.\nII. Kanunun 8. maddesinde belirtilen öğretmenliğe atanma şartlarından herhangi birinin kaybedilmesi.\nIII. Görev yapılan okulun öğrenci sayısının norm kadro sınırının altına düşmesi.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "7528 sayılı ÖMK'nın 25. maddesine göre öğretmenliğe atanma şartlarından herhangi birinin kaybedilmesi veya Devlet memurluğundan çıkarma ya da öğretmenlikten çıkarılma gibi hallerin varlığı hâlinde öğretmenlik sona erer (I ve II doğru). III. öncül yanlıştır çünkü norm kadro fazlası olma durumu öğretmenlik mesleğini sona erdirmez; il içi/dışı yer değiştirme veya norm kadro fazlası atama süreçleri işletilir.",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK m.25", "Öğretmenliğin Sona Ermesi", "Atanma Şartları"]
+    },
+    {
+      "id": "mev-karma-t03-s07",
+      "kazanim": "222 sayılı Kanun'da okul arsa ve arazileri ile bütçe kaynaklarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre ilköğretim kurumlarının arsa, arazi ve gelirleriyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. İlköğretim okulları için ayrılan arsalar ve araziler hiçbir şekilde özel amaçla kullanılamaz.\nII. İl özel idareleri ve büyükşehir/il belediyelerinin bütçe kaynaklarından ilköğretime belirli oranlarda pay ayrılır.\nIII. Meyhane, kahvehane, kıraathane ve bar gibi umuma açık yerlerin okul binalarından kapıdan kapıya en az 50 metre uzaklıkta bulunması yeterlidir.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "222 sayılı Kanun'un 65. maddesine göre ilköğretim okulları için ayrılan yerler ve arsalar hiçbir şekilde başka bir maksatla kullanılamaz (I doğru). 76. maddeye göre il özel idaresi ve ilgili bütçe gelirlerinden ilköğretim hizmetlerine pay ayrılır (II doğru). III. öncül yanlıştır çünkü 61. maddeye göre umuma açık içkili yerlerin okul binalarından kapıdan kapıya en az 100 metre uzaklıkta bulunması zorunludur.",
+      "ilgili_kavramlar": ["222 Sayılı Kanun", "Okul Arsaları", "100 Metre Kuralı"]
+    },
+    {
+      "id": "mev-karma-t03-s08",
+      "kazanim": "4483 sayılı Kanun'da kapsam dışı bırakılan suç ve soruşturma türlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'a göre, aşağıdakilerden hangileri bu Kanun kapsamında izin usulüne tabi **değildir**?\n\nI. Ağır cezayı gerektiren suçüstü hâlleri.\nII. Görevleri ve sıfatları sebebiyle özel soruşturma ve kovuşturma usulüne tabi olanlara ilişkin suçlar.\nIII. Öğretmenlerin görevleri sırasında işledikleri iddia edilen basit görevi ihmal suçları.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4483 sayılı Kanun'un 2. maddesine göre görevleri ve sıfatları sebebiyle özel soruşturma ve kovuşturma usullerine tabi olanlara ilişkin suçlar (II) ile ağır cezayı gerektiren suçüstü hâlleri (I) bu Kanun kapsamı dışında tutulmuştur. III. öncül ise yanlıştır çünkü öğretmenlerin görevleri sırasında işledikleri görevi ihmal iddiaları kural olarak 4483 sayılı Kanun'un soruşturma izni usulüne tabidir.",
+      "ilgili_kavramlar": ["4483 Sayılı Kanun m.2", "Suçüstü Hâli", "Kapsam Dışı Suçlar"]
+    },
+    {
+      "id": "mev-karma-t03-s09",
+      "kazanim": "4688 sayılı Kanun'da sendika üyeliğinden çekilme ve üyelik aidatı esaslarını bilme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre sendika üyeliği ve çekilme usulüyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Kamu görevlileri aynı hizmet kolundaki birden fazla sendikaya eş zamanlı olarak üye olabilirler.\nII. Üyelikten çekilme, çekilmek isteyen kamu görevlisi tarafından üç nüsha olarak doldurulup imzalanan üyelikten çekilme bildiriminin kurumuna verilmesiyle gerçekleşir.\nIII. Çekilme, kamu işverenine başvurma tarihinden başlayarak otuz gün sonra geçerli olur.",
+      "siklar": {
+        "A": "Yalnız II",
+        "B": "II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'un 16. maddesine göre üyelikten çekilme, üç nüsha çekilme bildiriminin kurumuna verilmesiyle gerçekleşir (II doğru) ve çekilme kamu işverenine başvurma tarihinden başlayarak otuz gün sonra geçerli olur (III doğru). I. öncül yanlıştır çünkü 14. maddeye göre kamu görevlileri aynı anda birden fazla sendikaya üye olamazlar.",
+      "ilgili_kavramlar": ["4688 Sayılı Kanun m.16", "Üyelikten Çekilme", "Otuz Gün"]
+    },
+    {
+      "id": "mev-karma-t03-s10",
+      "kazanim": "3071 sayılı Kanun'da yabancıların dilekçe hakkı ve dil şartını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 3. maddesine göre yabancıların dilekçe hakkını kullanabilmesiyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Yalnızca Türkiye'de ikamet eden yabancılar dilekçe hakkından yararlanabilirler.\nII. Yabancıların dilekçe hakkı, karşılıklılık esası gözetilmek kaydıyla tanınmıştır.\nIII. Yabancıların vereceği dilekçelerin Türkçe yazılması şartı aranır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I, II ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "3071 sayılı Kanun'un 3. maddesine göre Türk vatandaşları kendileriyle veya kamu ile ilgili dilek ve şikâyetleri hakkında yetkili makamlara yazı ile başvurma hakkına sahiptirler. Türkiye'de ikamet eden yabancılar (I) da karşılıklılık esası gözetilmek (II) ve dilekçelerinin Türkçe yazılması (III) kaydıyla bu haktan yararlanabilirler. Dolayısıyla üç öncül de doğrudur.",
+      "ilgili_kavramlar": ["3071 Sayılı Kanun m.3", "Karşılıklılık Esası", "Türkçe Dilekçe"]
+    },
+    {
+      "id": "mev-karma-t03-s11",
+      "kazanim": "1 Sayılı CBK'da MEB öğretmenlerinin emeklilik zamanlarını vaka üzerinden uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilköğretim okulunda sınıf öğretmeni olarak görev yapan Mehmet Öğretmen, Kasım ayı içinde yaş haddi dışındaki isteğe bağlı emeklilik dilekçesini okul idaresine sunmuştur. 1 Sayılı Cumhurbaşkanlığı Kararnamesi'nin Millî Eğitim Bakanlığı hükümlerine göre bu dilekçenin Kasım ayında işleme konulabilmesi hangi şarta bağlıdır?",
+      "siklar": {
+        "A": "Okul aile birliğinin oy çokluğuyla muvafakat vermesi şartına",
+        "B": "Öğretmenin kendi isteğiyle görevinden feragat etmesi şartına",
+        "C": "Valiliğin yazılı izin ve uygunluk değerlendirmesi şartına",
+        "D": "İlçe millî eğitim müdürlüğünün kadro tahsisi onayına",
+        "E": "İlde branşta öğretmen fazlası bulunması ve Bakanlık onayına"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1 Sayılı CBK'ya göre öğretmenlerin olağan emeklilik işlemleri Haziran ve Temmuz ayları içinde yapılır. Bu aylar dışında emeklilik işlemi yapılabilmesi ancak görev yapılan ilde ilgili sınıf ve branşta öğretmen fazlası bulunması ve Bakanlıkça uygun görülmesi hâlinde mümkündür. Okul aile birliği (A), tek taraflı feragat (B), valilik (C) veya ilçe müdürlüğü (D) bu istisnayı karşılamaz.",
+      "ilgili_kavramlar": ["1 Sayılı CBK", "Haziran ve Temmuz", "Öğretmen Emekliliği"]
+    },
+    {
+      "id": "mev-karma-t03-s12",
+      "kazanim": "7528 sayılı ÖMK'da sözleşmeli öğretmenlerin kadroya geçiş süresini vaka üzerinden çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Millî Eğitim Akademisi hazırlık eğitimini başarıyla tamamlayarak 1 Eylül 2025 tarihinde sözleşmeli öğretmen olarak göreve başlayan Elif Öğretmen, hangi koşulu sağladığında öğretmen kadrosuna atanabilecektir?",
+      "siklar": {
+        "A": "Üç yıllık çalışma süresini tamamladığında talebi hâlinde atanır",
+        "B": "Beş yıllık hizmet süresini doldurduğunda doğrudan kadroya geçer",
+        "C": "Dört yıl sonunda yeniden hazırlık eğitimi sınavını başarmalıdır",
+        "D": "İki yılın sonunda valilik teklifi ve Bakan onayıyla atanabilir",
+        "E": "Sözleşmeli öğretmenlikten kadroya geçiş yolu tamamen kaldırılmıştır"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre hazırlık eğitimini tamamlayanlar sözleşmeli öğretmen olarak istihdam edilir. Sözleşmeli öğretmenler, 657 sayılı DMK'nın 4/B maddesi ve ilgili hüküm uyarınca üç yıllık çalışma süresini tamamlamaları hâlinde talepleri üzerine görev yaptıkları yerde öğretmen kadrosuna atanırlar (ayrıca 1 yıl daha yer değiştirme kısıtlaması uygulanır). B, C, D ve E şıkları yanlıştır.",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK", "Sözleşmeli Öğretmen", "Üç Yıl Kadroya Geçiş"]
+    },
+    {
+      "id": "mev-karma-t03-s13",
+      "kazanim": "5018 sayılı Kanun'da kesin hesap kanun teklifi ve Sayıştay denetim sürecini vaka üzerinden uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Merkezî yönetim kapsamındaki bir kamu idaresinin 2025 mali yılı bütçe uygulama sonuçları raporlanmış ve kesin hesap kanun teklifi hazırlanma aşamasına gelmiştir. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre, genel uygunluk bildirimi hangi kurum tarafından TBMM'ye sunulur?",
+      "siklar": {
+        "A": "Hazine ve Maliye Bakanlığı",
+        "B": "Cumhurbaşkanlığı Strateji Başkanlığı",
+        "C": "Kamu İhale Kurumu",
+        "D": "Sayıştay Başkanlığı",
+        "E": "İç Denetim Koordinasyon Kurulu"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'un 43. maddesine göre dış denetim organı olan Sayıştay, merkezî yönetim kapsamındaki kamu idareleri için 'Genel Uygunluk Bildirimi'ni kesin hesap kanun teklifinin verilmesinden başlayarak en geç yetmiş beş gün içinde TBMM'ye sunar. Hazine ve Maliye Bakanlığı (A), CB Strateji Başkanlığı (B), Kamu İhale Kurumu (C) ve İç Denetim Koordinasyon Kurulu (E) bu yetkiye sahip değildir.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun m.43", "Genel Uygunluk Bildirimi", "Sayıştay"]
+    },
+    {
+      "id": "mev-karma-t03-s14",
+      "kazanim": "1739 sayılı Kanun'da eğitim kurumlarının amaçlarını ve öğretmenliğin yasal konumunu çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim şube müdürü, yeni atanan yöneticilere yönelik seminerde 'Türk Millî Eğitim Sisteminde eğitim hakkının sürekliliği ve okul açma yetkisi' konusunu anlatmaktadır. 1739 sayılı Millî Eğitim Temel Kanunu'nun 58. maddesine göre Türkiye'de ilköğretim, ortaöğretim ve dengi okullar aşağıdakilerden hangisinin izni olmadan açılamaz?",
+      "siklar": {
+        "A": "İlgili il valiliğinin",
+        "B": "Millî Eğitim Bakanlığının",
+        "C": "İl özel idaresi encümeninin",
+        "D": "Bölge idare mahkemesinin",
+        "E": "Yerel belediye başkanlığının"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 58. maddesine göre Türkiye'de ilköğretim, ortaöğretim ve dengi okullar, Millî Eğitim Bakanlığının izni olmaksızın açılamaz. Diğer bakanlıkların bu kapsamdaki okul açma yetkisi ve denetimi de Millî Eğitim Bakanlığının gözetim ve esaslarına tabidir. Valilik (A), il özel idaresi (C), mahkeme (D) ve belediye (E) tek başına okul açma izni veremez.",
+      "ilgili_kavramlar": ["1739 Sayılı Kanun m.58", "Okul Açma İzni", "MEB Yetkisi"]
+    },
+    {
+      "id": "mev-karma-t03-s15",
+      "kazanim": "5442 sayılı İl İdaresi Kanunu'nda kaymakamın ilçedeki olağanüstü yetki sınırlarını vaka üzerinden belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede meydana gelen ani sel felaketi nedeniyle ilçede görevli kamu kurumlarının araçlarına ve personeline acil ihtiyaç doğmuştur. 5442 sayılı İl İdaresi Kanunu'na göre, kaymakamın ilçede askerî birliklere ve adli makamlara ilişkin yetkisi hakkında aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Kaymakam adli hâkimlere doğrudan idari emir ve talimat verebilir",
+        "B": "Kaymakam askerî birliklere doğrudan operasyon emri de verebilir",
+        "C": "Kaymakam adli ve askerî teşkilat hariç daireleri denetleyebilir",
+        "D": "Kaymakam ilçedeki tüm savcılara disiplin cezası da uygulayabilir",
+        "E": "Kaymakam ilçede Bakanlar Kurulunun özel temsilcisi sıfatındadır"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 31. maddesine göre kaymakam, adli ve askerî teşkilat hariç olmak üzere ilçedeki bütün Devlet daire, müessese ve işyerlerini denetler; işlerin yürütülmesini sağlar. Adli yargı mensuplarına (A ve D) ve askerî birliklere doğrudan emir veremez (B). Kaymakam ilçede Cumhurbaşkanının idari yürütme vasıtasıdır (E yanlış).",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun m.31", "Kaymakamın Yetkileri", "Adli ve Askerî İstisna"]
+    }
+  ]
+}

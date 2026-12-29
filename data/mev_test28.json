@@ -1,0 +1,265 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-karma",
+  "modul_adi": "Karışık Mevzuat Denemeleri (15'li)",
+  "test_no": 28,
+  "test_adi": "Karışık Mevzuat Denemesi 14 (Tüm Kanunlar + 7528 ÖMK)",
+  "sorular": [
+    {
+      "id": "mev-karma-t14-s01",
+      "kazanim": "1982 Anayasası'nda memuriyete girişte aranan temel şartı bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 Anayasası'nın 70. maddesine göre kamu hizmetlerine girme hakkının kullanılmasında aşağıdakilerden hangisi **dikkate alınamaz**?",
+      "siklar": {
+        "A": "Görevin gerektirdiği nitelik ve yeterlilikler",
+        "B": "Liyakat ve başarı esaslarının gözetilmesi",
+        "C": "İlgili kadro için aranan öğrenim düzeyi",
+        "D": "Adayın siyasi görüşü ve parti üyeliği",
+        "E": "Kamu hizmetine özgü mesleki sınav sonucu"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1982 Anayasası m.70'e göre her Türk kamu hizmetlerine girme hakkına sahiptir ve hizmete alınmada görevin gerektirdiği niteliklerden başka hiçbir ayırım gözetilemez. Dolayısıyla görevin gerektirdiği nitelikler (A), liyakat (B), öğrenim düzeyi (C) ve mesleki sınav (E) gözetilebilir; ancak adayın siyasi görüşü veya parti üyeliği (D) hiçbir şekilde dikkate alınamaz.",
+      "ilgili_kavramlar": ["1982 Anayasası", "Madde 70", "Liyakat İlkesi"]
+    },
+    {
+      "id": "mev-karma-t14-s02",
+      "kazanim": "1739 sayılı Kanun'da öğretmenlik mesleğine ilişkin temel tanımlamayı bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'na göre öğretmenlik nasıl bir meslek olarak tanımlanmıştır?",
+      "siklar": {
+        "A": "Eğitim, öğretim ve ilgili yönetim görevlerini üstlenen ihtisas mesleği",
+        "B": "Yalnızca özel öğretim kurumlarında yürütülen serbest meslek faaliyeti",
+        "C": "Sadece ilköğretim kademesinde geçici sözleşmeyle yürütülen idari görev",
+        "D": "Yükseköğretim mezunlarının isteğe bağlı yaptığı gönüllü kamu hizmeti",
+        "E": "Mahallî idarelerin belediye meclisi kararıyla yürüttüğü teknik danışmanlık"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu m.43'e göre öğretmenlik, Devletin eğitim, öğretim ve bununla ilgili yönetim görevlerini üzerine alan özel bir ihtisas mesleğidir. Serbest meslek (B), geçici sözleşmeli idari görev (C), gönüllü hizmet (D) veya belediye teknik danışmanlığı (E) şeklindeki ifadeler kanundaki tanıma aykırıdır.",
+      "ilgili_kavramlar": ["1739 Sayılı Kanun", "Madde 43", "İhtisas Mesleği"]
+    },
+    {
+      "id": "mev-karma-t14-s03",
+      "kazanim": "4483 sayılı Kanun'da görevden doğan suçlarda uygulanan özel yargılama sisteminin amacını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4483 sayılı Kanun uyarınca memurlar ve diğer kamu görevlileri hakkında görevleri sebebiyle işledikleri suçlardan dolayı doğrudan ceza soruşturması yerine hangi işlem aranır?",
+      "siklar": {
+        "A": "Danıştay Genel Kurulunun kesin yargı kararı",
+        "B": "TBMM Genel Kurulunun salt çoğunluk onayı",
+        "C": "Yetkili merciden alınacak soruşturma izni",
+        "D": "Sayıştay Başkanlığının malî denetim raporu",
+        "E": "Okul aile birliğinin yazılı muvafakat belgesi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'a göre memurlar ve diğer kamu görevlilerinin görevleri sebebiyle işledikleri suçlardan dolayı yargılanabilmeleri için yetkili merciden 'soruşturma izni' alınması gerekir. Danıştay Genel Kurulu (A), TBMM onayı (B), Sayıştay raporu (D) veya okul aile birliği muvafakati (E) bu usulün şartı değildir.",
+      "ilgili_kavramlar": ["4483 Sayılı Kanun", "Soruşturma İzni", "Yetkili Merci"]
+    },
+    {
+      "id": "mev-karma-t14-s04",
+      "kazanim": "3071 sayılı Kanun'da TBMM Dilekçe Komisyonunun inceleme ve cevaplama süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'a göre TBMM'ye gönderilen dilekçeler, Dilekçe Komisyonunca en geç kaç gün içinde incelenip karara bağlanır?",
+      "siklar": {
+        "A": "On beş iş günü içinde",
+        "B": "Otuz takvim günü içinde",
+        "C": "Kırk beş gün içinde",
+        "D": "Doksan takvim günü içinde",
+        "E": "Altmış gün içinde"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "3071 sayılı Kanun m.8'e göre Türkiye Büyük Millet Meclisine gönderilen dilekçelerin, Dilekçe Komisyonunda incelenmesi ve karara bağlanması 60 gün içinde sonuçlandırılır. Komisyonun kamu kurumlarına gönderdiği dilekçeler ise ilgili kurumlarca 30 gün içinde cevaplanır (B). 15 iş günü (A) 4982 sayılı Kanun'daki bilgi edinme süresidir; 45 (C) ve 90 gün (D) 3071'de yoktur.",
+      "ilgili_kavramlar": ["3071 Sayılı Kanun", "TBMM Dilekçe Komisyonu", "60 Gün"]
+    },
+    {
+      "id": "mev-karma-t14-s05",
+      "kazanim": "5018 sayılı Kanun'da iç denetim ve dış denetim esaslarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre denetim süreçleriyle ilgili;\nI. Dış denetim, TBMM adına Sayıştay tarafından yapılır.\nII. İç denetçiler raporlarını doğrudan üst yöneticiye sunar.\nIII. Üst yönetici iç denetim raporlarını en geç 6 ay içinde İç Denetim Koordinasyon Kuruluna gönderir.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun m.68'e göre dış denetim TBMM adına Sayıştay tarafından gerçekleştirilir (I doğru). m.64'e göre iç denetçiler bağımsız olarak görev yapar ve raporlarını doğrudan üst yöneticiye sunar (II doğru). Üst yönetici bu raporları en geç 6 ay değil, 2 ay içinde İç Denetim Koordinasyon Kuruluna (İDKK) gönderir (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Sayıştay", "İç Denetim"]
+    },
+    {
+      "id": "mev-karma-t14-s06",
+      "kazanim": "657 sayılı DMK'ya göre mazeret izni hâllerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 104. maddesine göre memura isteği üzerine;\nI. Eşinin doğum yapması hâlinde 10 gün babalık izni verilir.\nII. Kendisinin veya çocuğunun evlenmesi hâlinde 7 gün izin verilir.\nIII. Eşinin, çocuğunun veya kendisinin/eşinin ana-baba ve kardeşinin ölümü hâlinde 5 gün izin verilir.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "II ve III",
+        "D": "I, II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı DMK m.104 uyarınca memura eşinin doğum yapması hâlinde 10 gün babalık izni (I doğru), kendisinin veya çocuğunun evlenmesi hâlinde 7 gün izin (II doğru) verilir. Ölüm izni ise 5 gün değil 7 gündür (III yanlış). Bu nedenle doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["657 Sayılı DMK", "Mazeret İzni", "Madde 104"]
+    },
+    {
+      "id": "mev-karma-t14-s07",
+      "kazanim": "222 sayılı Kanun kapsamında ilköğretim gelirleri ve eğitim yardımlarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre ilköğretim gelir ve kaynakları kapsamında;\nI. Okul giderleri ve yapımları yalnızca velilerin zorunlu bağışlarıyla karşılanır.\nII. Her yıl devlet gelirlerinin en az %3'ü ilköğretim hizmetlerine ayrılır.\nIII. İl özel idareleri bütçelerinin en az %20'si ilköğretime tahsis edilir.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "II ve III",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı Kanun m.76'ya göre her yıl devlet gelirlerinin en az %3'ü (II doğru) ve il özel idareleri yıllık bütçelerinin en az %20'si (III doğru) ilköğretime ayrılır. İlköğretim devlet okullarında parasız olup giderlerin yalnızca veli bağışlarıyla karşılanması anayasal ilkelere de 222 sayılı Kanun'a da aykırıdır (I yanlış). Doğru cevap II ve III'tür.",
+      "ilgili_kavramlar": ["222 Sayılı Kanun", "İlköğretim Gelirleri", "%3 ve %20"]
+    },
+    {
+      "id": "mev-karma-t14-s08",
+      "kazanim": "4688 sayılı Kanun kapsamında kamu görevlileri sendikalarının organlarını değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre;\nI. Genel kurul, sendika ve konfederasyonların en yüksek karar organıdır.\nII. Yönetim, denetleme ve disiplin kurulları zorunlu organlardandır.\nIII. Sendika üyeliğinden çekilme başvurusu ancak yönetim kurulu başkanının yazılı onayıyla geçerli olur.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "4688 sayılı Kanun m.9 ve m.10'a göre genel kurul sendika ve konfederasyonların en yüksek organı olup yönetim, denetleme ve disiplin kurulları zorunlu organlardandır (I ve II doğru). m.16'ya göre üyelikten çekilme, çekilmek isteyen kamu görevlisinin üç nüsha çekilme bildirimi formunu doldurup kurumuna vermesiyle gerçekleşir; sendika başkanının onayı şart değildir (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["4688 Sayılı Kanun", "Zorunlu Organlar", "Üyelikten Çekilme"]
+    },
+    {
+      "id": "mev-karma-t14-s09",
+      "kazanim": "7528 sayılı ÖMK m.25 uyarınca öğretmenliğin sona ermesi hâllerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre;\nI. 7528 sayılı Kanun m.25, öğretmenlik mesleğinin sona ermesi hâllerini düzenler.\nII. Öğretmenlerin görevden ayrılma ve emeklilik işlemleri ilgili mevzuatla birlikte değerlendirilir.\nIII. 7528 sayılı Kanun yürürlüğe girdiği hâlde 7354 sayılı eski ÖMK de eşzamanlı yürürlükte kalmıştır.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "7528 sayılı Öğretmenlik Mesleği Kanunu m.25'te öğretmenliğin sona ermesine ilişkin esaslar düzenlenmiştir (I doğru) ve emeklilik/görevden ayrılma süreçleri genel mevzuatla birlikte uygulanır (II doğru). 7528 sayılı Kanun'un yürürlüğe girmesiyle 7354 sayılı eski Öğretmenlik Meslek Kanunu yürürlükten kaldırılmıştır; ikisi eşzamanlı yürürlükte değildir (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK", "Madde 25", "7354 Sayılı Kanun"]
+    },
+    {
+      "id": "mev-karma-t14-s10",
+      "kazanim": "1 Sayılı CBK'da MEB merkez teşkilatı hizmet birimlerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre MEB merkez teşkilatı kapsamında;\nI. Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü eğitimde bilişim ve yapay zekâ projelerini yürütür.\nII. Personel Genel Müdürlüğü Bakanlığın insan kaynakları ve atama işlerini yürütür.\nIII. Talim ve Terbiye Kurulu Başkanlığının çalışma usul ve esasları yalnızca okul müdürleri kurulunca belirlenir.\nifadelerinden hangileri doğrudur?",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız III",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1 Sayılı CBK'da YEĞİTEK eğitimde bilişim, teknoloji ve dijital dönüşüm çalışmalarını yürütür (I doğru); Personel Genel Müdürlüğü Bakanlığın atama, yer değiştirme ve insan kaynakları işlerini yürütür (II doğru). Talim ve Terbiye Kurulu Başkanlığının oluşumu ve çalışma usul ve esasları ise Cumhurbaşkanı tarafından çıkarılan yönetmelikle düzenlenir (III yanlış). Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["1 Sayılı CBK", "YEĞİTEK", "Personel GM"]
+    },
+    {
+      "id": "mev-karma-t14-s11",
+      "kazanim": "5442 sayılı İl İdaresi Kanunu kapsamında ilçe idare şube başkanları ile kaymakam ilişkisini vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçede bulunan ilçe millî eğitim müdürü, kaymakama bilgi vermeden doğrudan İl Millî Eğitim Müdürlüğüne yazı yazmış ve ilçedeki okul tatil kararını da kendi başına duyurmuştur. 5442 sayılı İl İdaresi Kanunu'na göre aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "İlçe millî eğitim müdürü yalnızca okul müdürlerine karşı sorumludur",
+        "B": "İlçede tatil kararı alma yetkisi her hâlükârda belediye başkanına aittir",
+        "C": "Kaymakam ilçedeki bakanlık teşkilatları üzerinde denetim yetkisine sahip değildir",
+        "D": "İlçe şube başkanları kaymakamın emri altında olup onun aracılığıyla yazışır",
+        "E": "İlçe millî eğitim müdürü bu yetkisini doğrudan TBMM Başkanından alır"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu m.27 ve m.31'e göre ilçede genel idarenin başı ve Cumhurbaşkanının idari yürütme vasıtası kaymakamdır. İlçe idare şube başkanları (ilçe millî eğitim müdürü dâhil) görevleri açısından kaymakamın emri ve denetimi altındadır; olağan yazışmalar ve kamu düzeni/eğitim tatili kararları mülkî idare amiri (kaymakam) aracılığıyla ve onayıyla yürütülür. A, B, C ve E şıkları bu hiyerarşiye aykırıdır.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "Kaymakam", "İlçe İdare Şube Başkanı"]
+    },
+    {
+      "id": "mev-karma-t14-s12",
+      "kazanim": "4982 sayılı Bilgi Edinme Hakkı Kanunu istisnalarını ve 3071 ile farkını vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir gazeteci il millî eğitim müdürlüğüne başvurarak hem devlet sırrı niteliğindeki bir güvenlik yazışmasının örneğini hem de okul kantin kira ihalesi sonucunun belgesini istemiştir. 4982 sayılı Bilgi Edinme Hakkı Kanunu'na göre idarenin tutumu nasıl olmalıdır?",
+      "siklar": {
+        "A": "Devlet sırrı belgeyi reddeder, ihale sonucunu erişime açar",
+        "B": "Her iki talebi de 3071 sayılı Kanun'a göre 60 gün içinde yanıtlar",
+        "C": "Başvuruyu bütünüyle reddeder ve gerekçe bildirmek zorunda kalmaz",
+        "D": "İhale sonucunu gizler, devlet sırrı niteliğindeki belgeyi yayımlar",
+        "E": "Her iki belgeyi de ancak TBMM Dilekçe Komisyonu izniyle paylaşır"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4982 sayılı Kanun m.16'ya göre açıklanması devletin güvenliğine açıkça zarar verecek nitelikteki devlet sırrı belgeler bilgi edinme hakkı kapsamı dışındadır ve reddedilir. Ancak kamu kaynağına ve ihale şeffaflığına ilişkin kesinleşmiş ihale sonuç belgesi istisna kapsamında olmadığından 15 iş günü içinde erişime açılır. B (60 gün/3071), C (gerekçesiz ret), D (ters işlem) ve E (TBMM izni) şıkları yanlıştır.",
+      "ilgili_kavramlar": ["4982 Sayılı Kanun", "Devlet Sırrı", "Bilgi Edinme İstisnaları"]
+    },
+    {
+      "id": "mev-karma-t14-s13",
+      "kazanim": "657 sayılı DMK'ya göre memurların mal bildirim yükümlülüğü sürelerini vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Devlet memuru olarak görev yapan bir öğretmen 2024 yılında görevine devam ederken mal varlığında önemli bir artış meydana gelmiş, ayrıca 2025 yılında genel mal bildirimi yılı gelmiştir. 657 sayılı DMK ve 3628 sayılı Kanun kapsamında mal bildirim dönemleri için aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Genel mal bildirimi her üç yılda bir ocak ayında yenilenir",
+        "B": "Mal varlığı artışında bildirim ancak emeklilik döneminde verilir",
+        "C": "Genel mal bildirimi her yılın aralık ayı içinde yeniden verilir",
+        "D": "Öğretmenler yalnızca göreve başlarken tek seferlik bildirim verir",
+        "E": "Sonu 0 ve 5 ile biten yıllarda şubat sonuna kadar yenilenir"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "3628 sayılı Mal Bildiriminde Bulunulması Kanunu m.7 ve 657 sayılı DMK m.14 uyarınca genel mal bildirimi sonu (0) ve (5) ile biten yılların en geç şubat ayı sonuna kadar yenilenir. Ayrıca mal varlığında önemli artış olduğunda (beş katını aşan artış) değişikliği izleyen 1 ay içinde ek bildirim verilmelidir. A, B, C ve D şıkları bu süre ve yükümlülükleri yanlış ifade etmektedir.",
+      "ilgili_kavramlar": ["657 Sayılı DMK", "Mal Bildirimi", "0 ve 5 ile Biten Yıllar"]
+    },
+    {
+      "id": "mev-karma-t14-s14",
+      "kazanim": "5018 sayılı Kanun kapsamında kamu zararı zamanaşımı ve emanet alacak zamanaşımını vaka üzerinde karşılaştırma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğünde yapılan denetimde iki ayrı konu tespit edilmiştir: ilki 6 yıl önce bütçe emanetine alınıp talep edilmemiş bir alacak, ikincisi ise 7 yıl önce gerçekleştiği belirlenen bir kamu zararıdır. 5018 sayılı Kanun'a göre zamanaşımı açısından doğru değerlendirme aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Her iki kalem de üç yıllık zamanaşımı dolduğu için düşmüştür",
+        "B": "Emanet alacak düşmüş, kamu zararı takip edilebilir",
+        "C": "Kamu zararı zamanaşımına uğramış, emanetteki alacak hâlâ ödenebilir",
+        "D": "Her iki kalem için de zamanaşımı süresi yirmi yıl olarak uygulanır",
+        "E": "Emanet alacak ve kamu zararı zamanaşımına tabi değildir"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5018 sayılı Kanun m.34'e göre emanet hesaplara alınan tutarlar ve genel bütçe kapsamındaki kamu idarelerinden olan alacaklar 5 yıl sonunda zamanaşımına uğrar; dolayısıyla 6 yıl önceki emanet alacak zamanaşımına uğramıştır. m.71 ve m.74 uyarınca kamu zararları ile para cezalarında zamanaşımı 10 yıl olduğundan 7 yıl önceki kamu zararı hâlen takip ve tahsil edilebilir. A, C, D ve E şıkları yanlıştır.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "Kamu Zararı", "Zamanaşımı"]
+    },
+    {
+      "id": "mev-karma-t14-s15",
+      "kazanim": "7528 sayılı ÖMK kapsamında kariyer basamakları şartlarını vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "21 yıl öğretmenlik hizmeti bulunan ancak daha önce uzman öğretmenlik unvanı almamış ve hakkında kademe ilerlemesinin durdurulması cezası bulunmayan bir sınıf öğretmeni başöğretmenliğe başvurmak istemektedir. 7528 sayılı Öğretmenlik Mesleği Kanunu'na göre aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Önce on yıl uzman öğretmenlik yapmadan hiçbir şekilde başvuramaz",
+        "B": "Başöğretmenlik için yazılı sınavdan en az yetmiş puan almalıdır",
+        "C": "Yirmi yıl hizmeti tamamladığından Akademi eğitimiyle başvurabilir",
+        "D": "Sınıf öğretmenleri kariyer basamakları kapsamı dışında bırakılmıştır",
+        "E": "Kınama cezası alıp almadığına bakılmaksızın başvuru reddedilir"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "7528 sayılı Öğretmenlik Mesleği Kanunu'nun geçici düzenlemesine göre 20 yıllık çalışma süresini tamamlayan ve kademe ilerlemesinin durdurulması cezası bulunmayan öğretmenler, uzman öğretmenlik şartı aranmaksızın Millî Eğitim Akademisince düzenlenen eğitimi tamamlayarak doğrudan başöğretmen unvanını alabilirler. Yazılı sınav şartı kaldırılmıştır (B yanlış); sınıf öğretmenleri kapsama dâhildir (D yanlış); kınama cezası engel değildir (E yanlış); 20 yıllık geçici hüküm A'yı geçersiz kılar.",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK", "Başöğretmenlik", "20 Yıl Hizmet"]
+    }
+  ]
+}

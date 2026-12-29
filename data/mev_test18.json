@@ -1,0 +1,265 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-karma",
+  "modul_adi": "Karışık Mevzuat Denemeleri (15'li)",
+  "test_no": 18,
+  "test_adi": "Karışık Mevzuat Denemesi 4 (Tüm Kanunlar + 7528 ÖMK)",
+  "sorular": [
+    {
+      "id": "mev-karma-t04-s01",
+      "kazanim": "1982 Anayasası'na göre Türkiye'de temel hak ve hürriyetlerin sınırlanma ölçütünü bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 Anayasası'nın 13. maddesine göre temel hak ve hürriyetler, özlerine dokunulmaksızın yalnızca Anayasanın ilgili maddelerinde belirtilen sebeplere bağlı olarak ve aşağıdakilerden hangisiyle sınırlanabilir?",
+      "siklar": {
+        "A": "Bakanlıkların yayımladığı iç genelgelerle",
+        "B": "Cumhurbaşkanı tarafından çıkarılan yönetmelikle",
+        "C": "TBMM tarafından çıkarılan kanunla",
+        "D": "Valiliklerce ilan edilen il özel emirleriyle",
+        "E": "Yüksek yargı organlarının içtihat kararlarıyla"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1982 Anayasası'nın 13. maddesine göre temel hak ve hürriyetler, özlerine dokunulmaksızın yalnızca Anayasanın ilgili maddelerinde belirtilen sebeplere bağlı olarak ve ancak kanunla sınırlanabilir. Bu sınırlamalar Anayasanın sözüne ve ruhuna, demokratik toplum düzeninin ve lâik Cumhuriyetin gereklerine ve ölçülülük ilkesine aykırı olamaz. Genelge (A), yönetmelik (B), valilik emri (D) ve yargı içtihadı (E) ile temel haklar sınırlanamaz.",
+      "ilgili_kavramlar": ["1982 Anayasası m.13", "Kanunla Sınırlama", "Ölçülülük İlkesi"]
+    },
+    {
+      "id": "mev-karma-t04-s02",
+      "kazanim": "657 sayılı DMK'da memurluk sınıflarından eğitim ve öğretim hizmetleri sınıfının kapsamını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'nun 36. maddesine göre, Devlet memurları arasında yer alan 'Eğitim ve Öğretim Hizmetleri Sınıfı' aşağıdakilerden hangisini kapsar?",
+      "siklar": {
+        "A": "Yalnızca üniversitelerde çalışan öğretim üyelerini",
+        "B": "Okullarda görev yapan teknik servis ve destek personelini",
+        "C": "Bakanlık merkez teşkilatındaki hukuk müşavirlerini",
+        "D": "İlçe millî eğitim müdürlüklerindeki mutemet ve memurları",
+        "E": "Eğitim ve öğretimle görevlendirilen öğretmenleri"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "657 sayılı DMK'nın 36. maddesine göre Eğitim ve Öğretim Hizmetleri Sınıfı, bu Kanun kapsamına giren kurumlarda eğitim ve öğretim vazifesiyle görevlendirilen öğretmenleri kapsar. Üniversite öğretim üyeleri (A) 2914 sayılı Kanuna tabidir. Teknik/destek personeli (B) Yardımcı Hizmetler veya Teknik Hizmetler, hukuk müşavirleri (C) Avukatlık Hizmetleri, mutemetler (D) Genel İdare Hizmetleri sınıfındadır.",
+      "ilgili_kavramlar": ["657 Sayılı Kanun m.36", "Hizmet Sınıfları", "Eğitim ve Öğretim Sınıfı"]
+    },
+    {
+      "id": "mev-karma-t04-s03",
+      "kazanim": "4688 sayılı Kanun'da sendikaların kuruluş aşamasını ve tüzel kişilik kazanma anını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 6. maddesine göre sendika ve konfederasyonlar, kuruluş belgelerini ve tüzüklerini ilgili valiliğe veya İçişleri Bakanlığına verdikleri anda aşağıdakilerden hangisini kazanırlar?",
+      "siklar": {
+        "A": "Doğrudan kamu kurumu statüsü",
+        "B": "Bağımsız bir tüzel kişilik",
+        "C": "Toplu sözleşme yapma tekeli",
+        "D": "Zorunlu grev uygulama yetkisi",
+        "E": "Vergi muafiyeti ayrıcalığı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "4688 sayılı Kanun'un 6. maddesine göre sendikalar, önceden izin almaksızın serbestçe kurulurlar; kuruluş bildirgesi ve tüzüklerinin ilgili valiliğe (konfederasyonlarda İçişleri Bakanlığına) verilmesiyle tüzel kişilik kazanırlar. Kamu kurumu statüsü (A), toplu sözleşme tekeli (C), grev yetkisi (D) veya doğrudan vergi muafiyeti (E) kazanılmaz.",
+      "ilgili_kavramlar": ["4688 Sayılı Kanun m.6", "Tüzel Kişilik", "Serbest Kuruluş"]
+    },
+    {
+      "id": "mev-karma-t04-s04",
+      "kazanim": "1 Sayılı CBK'da Millî Eğitim Bakanlığı teşkilatında doğrudan Bakana bağlı birimi bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Millî Eğitim Bakanlığının görevlerinden biri olan yükseköğretim dışındaki eğitim ve öğretim kurumlarının ders programlarını ve kitaplarını inceleyen bilimsel danışma organı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Talim ve Terbiye Kurulu Başkanlığı",
+        "B": "Strateji Geliştirme Başkanlığı",
+        "C": "Teftiş Kurulu Başkanlığı",
+        "D": "İç Denetim Birimi Başkanlığı",
+        "E": "Basın ve Halkla İlişkiler Müşavirliği"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1 Sayılı CBK'ya göre Talim ve Terbiye Kurulu Başkanlığı, Millî Eğitim Bakanlığının bilimsel danışma ve inceleme organıdır; eğitim ve öğretim programları ile ders kitaplarını inceleyip Bakana sunar. Strateji Geliştirme (B) bütçe ve planlama, Teftiş Kurulu (C) denetim ve soruşturma, İç Denetim (D) bağımsız güvence, Basın ve Halkla İlişkiler (E) ise iletişim ve 4982 bilgi edinme görevlerini yürütür.",
+      "ilgili_kavramlar": ["1 Sayılı CBK", "Talim ve Terbiye Kurulu", "Bilimsel Danışma Organı"]
+    },
+    {
+      "id": "mev-karma-t04-s05",
+      "kazanim": "5018 sayılı Kanun'da malî kontrol ve iç denetim ilkelerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre kamu kaynaklarının kullanılması ve iç denetimle ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Kamu kaynaklarının etkili, ekonomik ve verimli kullanılması esastır.\nII. İç denetim, idarenin çalışmalarına değer katmak ve geliştirmek için kaynakların ekonomiklik, etkililik ve verimlilik esaslarına göre yönetilip yönetilmediğini değerlendirir.\nIII. İç denetçiler, görevlerini yürütürken harcama yetkilisine bağlı olarak ödeme emri belgesi düzenlemekle görevlidirler.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5018 sayılı Kanun'un 5. ve 8. maddeleri uyarınca kamu kaynaklarının etkili, ekonomik ve verimli kullanılması temel ilkedir (I doğru). 63. maddeye göre iç denetim nesnel güvence ve danışmanlık faaliyetidir (II doğru). III. öncül yanlıştır çünkü iç denetçiler bağımsızdır ve doğrudan üst yöneticiye bağlıdır; ödeme emri belgesi düzenlemek gerçekleştirme görevlilerinin ve harcama yetkililerinin işidir.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "İç Denetim", "Ekonomiklik ve Verimlilik"]
+    },
+    {
+      "id": "mev-karma-t04-s06",
+      "kazanim": "222 sayılı Kanun'da köy ve mahallelerde okul binaları ile öğretmen lojmanlarının yapım ve bakım esaslarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre ilköğretim kurumlarının çeşitleri ve yapılanmasıyla ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Mecburi ilköğretim kurumları; gündüzlü, pansiyonlu, yatılı ilköğretim okulları ile gezici okulları kapsar.\nII. İsteğe bağlı okul öncesi eğitim kurumları ve yetiştirici okullar da ilköğretim kurumları arasında sayılmıştır.\nIII. Birleştirilmiş sınıflı köy okullarının açılması Kanunla kesin olarak yasaklanmıştır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı Kanun'un 6. ve 7. maddelerine göre ilköğretim kurumları mecburi olanlar (gündüzlü, pansiyonlu, yatılı, gezici okullar) ve isteğe bağlı olanlar (okul öncesi, tamamlayıcı sınıf ve kurslar vb.) olarak düzenlenmiştir (I ve II doğru). III. öncül yanlıştır çünkü nüfusu az olan yerleşim yerlerinde birleştirilmiş sınıflı okullar açılabilmektedir; yasak söz konusu değildir.",
+      "ilgili_kavramlar": ["222 Sayılı Kanun m.6", "İlköğretim Kurumları", "Gezici Okullar"]
+    },
+    {
+      "id": "mev-karma-t04-s07",
+      "kazanim": "7528 sayılı ÖMK'da öğretmenlik mesleği disiplin cezalarından kınama ve aylıktan kesme fiillerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'nun 24. maddesine göre aşağıdakilerden hangileri öğretmenlere uygulanabilecek disiplin düzenlemeleri kapsamında doğrudur?\n\nI. Öğrencilere ait ses ve görüntüleri mevzuata aykırı şekilde izinsiz paylaşmak kınama cezasını gerektirir.\nII. Öğrencilere ayrımcılık yapmak veya onları hedef göstermek aylıktan kesme cezasını gerektirir.\nIII. Disiplin soruşturmasında savunma alınmadan ceza verilebilmesi mümkündür.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "7528 sayılı ÖMK'nın 24. maddesine göre öğrencilere ve eğitim süreçlerine ait ses/görüntüleri izinsiz paylaşmak kınama (I doğru); öğrencilere yönelik ayrımcılık, hedef gösterme, özel ders verme veya menfaat sağlama gibi ağırlaştırılmış mesleki ihlaller ise aylıktan kesme cezasını gerektirir (II doğru). III. öncül yanlıştır çünkü Anayasa m.129 ve 657 sayılı DMK m.130 gereği savunma alınmadan disiplin cezası verilemez.",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK m.24", "Kınama", "Aylıktan Kesme"]
+    },
+    {
+      "id": "mev-karma-t04-s08",
+      "kazanim": "3071 sayılı Kanun'da dilekçelerde bulunması zorunlu unsurları bilme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 4. maddesine göre, Türkiye Büyük Millet Meclisine veya yetkili makamlara verilen dilekçelerde aşağıdakilerden hangilerinin bulunması zorunludur?\n\nI. Dilekçe sahibinin adı ve soyadı.\nII. Dilekçe sahibinin ıslak imzası.\nIII. Dilekçe sahibinin iş veya ikametgâh adresi.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "Yalnız III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "3071 sayılı Kanun'un 4. maddesine göre TBMM'ye veya yetkili makamlara verilen veya gönderilen dilekçelerde, dilekçe sahibinin adı soyadı (I), imzası (II) ile iş veya ikametgâh adresinin (III) bulunması zorunludur. Bu unsurlardan herhangi birini taşımayan dilekçeler 6. madde uyarınca incelenemez. Dolayısıyla üç öncül de zorunludur.",
+      "ilgili_kavramlar": ["3071 Sayılı Kanun m.4", "Dilekçe Unsurları", "Zorunlu Bilgiler"]
+    },
+    {
+      "id": "mev-karma-t04-s09",
+      "kazanim": "4483 sayılı Kanun'da soruşturma izni vermeye yetkili mercileri hiyerarşik olarak ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'un 3. maddesine göre yetkili mercilerle ilgili aşağıdaki eşleştirmelerden hangileri doğrudur?\n\nI. İlde ve merkez ilçede görevli memurlar için: Vali.\nII. İlçede görevli memurlar için: Kaymakam.\nIII. Cumhurbaşkanı kararıyla atanan memurlar ve diğer kamu görevlileri için: İlçe millî eğitim müdürü.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun'un 3. maddesine göre ilçede görevli memurlar hakkında kaymakam (II doğru), ilde ve merkez ilçede görevli memurlar hakkında vali (I doğru) soruşturma izni vermeye yetkilidir. III. öncül yanlıştır çünkü Cumhurbaşkanı kararıyla atanan memurlar ve diğer kamu görevlileri hakkında soruşturma izni vermeye yetkili merci Cumhurbaşkanı veya ilgili bakandır; ilçe millî eğitim müdürü asla yetkili değildir.",
+      "ilgili_kavramlar": ["4483 Sayılı Kanun m.3", "Vali", "Kaymakam", "Cumhurbaşkanı"]
+    },
+    {
+      "id": "mev-karma-t04-s10",
+      "kazanim": "5442 sayılı İl İdaresi Kanunu'nda bucak ve ilçe yönetimi ile bağlılık esaslarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre il yönetimi ve idari vesayetle ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Vali, ilde devletin ve Cumhurbaşkanının temsilcisidir.\nII. İl genel idaresinin başı ve mercii validir.\nIII. Vali, ilin genel idaresinden dolayı doğrudan il belediye başkanına karşı sorumludur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve II",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "5442 sayılı İl İdaresi Kanunu'nun 9. maddesine göre vali, ilde Cumhurbaşkanının temsilcisi ve idari yürütme vasıtasıdır (I doğru) ve il genel idaresinin başı ve merciidir (II doğru). III. öncül yanlıştır çünkü vali, ilin genel idaresinden dolayı belediye başkanına değil, Cumhurbaşkanına ve ilgili bakanlara karşı sorumludur.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun m.9", "Vali", "İl Genel İdaresi"]
+    },
+    {
+      "id": "mev-karma-t04-s11",
+      "kazanim": "1739 sayılı Kanun'da kariyer ve adaylık düzenlemelerinin 7528 ÖMK'ya aktarıldığını vaka üzerinden çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir il millî eğitim müdürlüğünde düzenlenen mevzuat eğitiminde, 1739 sayılı Millî Eğitim Temel Kanunu'nun öğretmenlik mesleğine ilişkin hükümleri ile güncel hukuki durum karşılaştırılmıştır. 7528 sayılı Öğretmenlik Mesleği Kanunu'nun yürürlüğe girmesiyle birlikte öğretmenlerin adaylık, hazırlık eğitimi ve kariyer basamaklarına ilişkin temel düzenleme hakkında aşağıdaki yargılardan hangisi doğrudur?",
+      "siklar": {
+        "A": "Adaylık ve kariyer basamakları artık 7528 sayılı ÖMK kapsamındadır",
+        "B": "Kariyer basamakları yalnızca 222 sayılı İlköğretim Kanunu'na alınmıştır",
+        "C": "Uzman öğretmenlik sınavları 1739 sayılı Kanunla yeniden zorunlu olmuştur",
+        "D": "Adaylık süreci doğrudan 4483 sayılı Yargılama Kanunu'na devredilmiştir",
+        "E": "Başöğretmenlik unvanı 5018 sayılı Malî Yönetim Kanunu'nda düzenlenir"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "7528 sayılı Öğretmenlik Mesleği Kanunu'nun yürürlüğe girmesiyle öğretmenlerin seçilmesi, yetiştirilmesi (Millî Eğitim Akademisi hazırlık eğitimi), adaylık, atanması, hak ve yükümlülükleri, kariyer basamakları (uzman/başöğretmenlik) ve disiplin hükümleri artık münhasıran 7528 sayılı ÖMK kapsamında düzenlenmektedir. B, C, D ve E şıkları mevzuat sistematiğine tamamen aykırıdır.",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK", "1739 Sayılı Kanun", "Kariyer Basamakları"]
+    },
+    {
+      "id": "mev-karma-t04-s12",
+      "kazanim": "657 sayılı DMK'da yıllık izin haklarını hizmet süresine göre vaka üzerinden hesaplama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Devlet memurluğunda 11 yıl 6 ay hizmet süresini dolduran bir eğitim uzmanı, 2026 yılı içinde kullanacağı yıllık izin süresini öğrenmek istemektedir. 657 sayılı Devlet Memurları Kanunu'nun 102. maddesine göre bu memurun yıllık izin hakkı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yirmi gün yıllık izin hakkına sahiptir",
+        "B": "Yirmi beş gün yıllık izin hakkına sahiptir",
+        "C": "Otuz gün yıllık izin hakkına sahiptir",
+        "D": "Kırk gün yıllık izin hakkına sahiptir",
+        "E": "On beş gün yıllık izin hakkına sahiptir"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "657 sayılı Devlet Memurları Kanunu'nun 102. maddesine göre Devlet memurlarının yıllık izin süresi, hizmeti bir yıldan on yıla kadar (on yıl dahil) olanlar için yirmi (20) gün, hizmeti on yıldan fazla olanlar için otuz (30) gündür. Zorunlu hâllerde bu sürelere gidiş ve dönüş için en çok ikişer gün eklenebilir. Memur 11 yıl 6 ay hizmetle 10 yılı aştığı için 30 gün yıllık izin hakkına sahiptir.",
+      "ilgili_kavramlar": ["657 Sayılı Kanun m.102", "Yıllık İzin", "Otuz Gün"]
+    },
+    {
+      "id": "mev-karma-t04-s13",
+      "kazanim": "4688 sayılı Kanun'da işyeri sendika temsilcisinin görev ve güvencelerini vaka üzerinden uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "250 kamu görevlisinin çalıştığı bir Anadolu lisesinde, kurumda en çok üyeye sahip yetkili sendika, okulda bir işyeri sendika temsilcisi belirlemek istemektedir. 4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 23. maddesine göre 250 çalışanın bulunduğu bu işyerinde en çok kaç işyeri sendika temsilcisi seçilebilir?",
+      "siklar": {
+        "A": "En çok bir temsilci seçilebilir",
+        "B": "En çok beş temsilci seçilebilir",
+        "C": "En çok üç temsilci seçilebilir",
+        "D": "En çok dört temsilci seçilebilir",
+        "E": "En çok iki temsilci seçilebilir"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'nun 23. maddesine göre işyerlerindeki kamu görevlisi sayısı 200'e kadar ise 1, 201 ile 600 arasında ise en çok 2, 601 ile 1000 arasında ise en çok 3, 1001 ile 2000 arasında ise en çok 4, 2000'den fazla ise en çok 5 işyeri sendika temsilcisi seçilebilir. 250 çalışan 201-600 aralığında bulunduğundan en çok iki temsilci seçilebilir (A, B, C ve D şıkları bu aralığa uymaz).",
+      "ilgili_kavramlar": ["4688 Sayılı Kanun m.23", "İşyeri Sendika Temsilcisi", "Temsilci Sayısı"]
+    },
+    {
+      "id": "mev-karma-t04-s14",
+      "kazanim": "1982 Anayasası'na göre yönetmelik çıkarma yetkisi ve yargısal denetimini vaka üzerinden çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Millî Eğitim Bakanlığı tarafından yayımlanan bir yönetmeliğin ülke çapında uygulanacak genel nitelikte olduğu ve hukuka aykırı hükümler içerdiği ileri sürülmektedir. 1982 Anayasası'nın 124. ve 155. maddelerine göre, ülke çapında uygulanan bu Bakanlık yönetmeliğine karşı açılacak iptal davasına bakmaya yetkili ilk derece mahkemesi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Anayasa Mahkemesi",
+        "B": "Bölge idare mahkemesi",
+        "C": "Asliye hukuk mahkemesi",
+        "D": "Danıştay Başkanlığı",
+        "E": "İl idare mahkemesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1982 Anayasası'nın 124. maddesine göre Cumhurbaşkanı, bakanlıklar ve kamu tüzel kişileri kendi görev alanlarını ilgilendiren kanunların uygulanmasını sağlamak üzere yönetmelikler çıkarabilirler. Ülke çapında uygulanan bakanlık yönetmeliklerinin iptal davalarında ilk derece mahkemesi olarak Danıştay görevlidir. Anayasa Mahkemesi (A) yönetmelik değil kanun/CBK denetler. Diğer şıklar (B, C, E) yetkili değildir.",
+      "ilgili_kavramlar": ["1982 Anayasası m.124", "Yönetmelik Denetimi", "Danıştay"]
+    },
+    {
+      "id": "mev-karma-t04-s15",
+      "kazanim": "7528 sayılı ÖMK'da uzman ve başöğretmenlik için gereken sürelerin hesabını vaka üzerinden yapma",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Uzman öğretmen olarak görev yapan ve bu unvanda 9 yılını tamamlayan Ayşe Öğretmen, aylıksız izin kullandığı 1 yıllık süreyi de hesaba katarak başöğretmenlik eğitimine başvurmak istemektedir. 7528 sayılı Öğretmenlik Mesleği Kanunu'nun 20. maddesine göre Ayşe Öğretmenin başvurusu hakkında aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Aylıksız izin süreleri hesaplamaya dahil edilir ve hemen başvurabilir",
+        "B": "Başöğretmenlik için uzmanlıkta fiilen 10 yıl hizmet şartı dolmalıdır",
+        "C": "Uzman öğretmenlikte 8 yıl görev yapmak başvuru için yeterlidir",
+        "D": "Sözleşmeli olarak çalışılan süreler başöğretmenlikte asla sayılmaz",
+        "E": "Doktora eğitimi alanlar uzmanlık süresi dolmadan da başvuramazlar"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "7528 sayılı ÖMK'nın 20. maddesine göre başöğretmen unvanına başvurabilmek için uzman öğretmenlikte en az on (10) yıl hizmeti bulunmak, kademe ilerlemesinin durdurulması cezası almamış olmak ve Akademi tarafından verilen eğitimi tamamlamak şarttır. Aylıksız izin süreleri bu 10 yıllık çalışma süresinin hesabına dahil edilmez (A yanlış). 8 yıl şartı yanlıştır (C). Sözleşmeli süreler hizmet hesabına dahil edilir (D yanlış). E şıkkındaki ifade kanunda bu şekilde düzenlenmemiştir.",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK m.20", "Başöğretmenlik", "10 Yıl Uzmanlık"]
+    }
+  ]
+}

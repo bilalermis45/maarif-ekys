@@ -1,0 +1,265 @@
+{
+  "ders_id": "mevzuat",
+  "ders_adi": "Mevzuat",
+  "modul_id": "mev-karma",
+  "modul_adi": "Karışık Mevzuat Denemeleri (15'li)",
+  "test_no": 24,
+  "test_adi": "Karışık Mevzuat Denemesi 10 (Tüm Kanunlar + 7528 ÖMK)",
+  "sorular": [
+    {
+      "id": "mev-karma-t10-s01",
+      "kazanim": "1982 Anayasası'na göre Cumhurbaşkanının görev süresini ve seçim şartlarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "1982 T.C. Anayasası'nın 101. maddesine göre Cumhurbaşkanının görev süresi kaç yıldır ve bir kimse en fazla kaç defa Cumhurbaşkanı seçilebilir?",
+      "siklar": {
+        "A": "Görev süresi 5 yıldır; en fazla iki defa seçilebilir.",
+        "B": "Görev süresi 7 yıldır; en fazla bir defa seçilebilir.",
+        "C": "Görev süresi 4 yıldır; en fazla üç defa seçilebilir.",
+        "D": "Görev süresi 6 yıldır; en fazla iki defa seçilebilir.",
+        "E": "Görev süresi 5 yıldır; sınırsız kez seçilebilir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "1982 Anayasası m.101'e göre Cumhurbaşkanı, kırk yaşını doldurmuş, yükseköğrenim yapmış, milletvekili seçilme yeterliliğine sahip Türk vatandaşları arasından halk tarafından seçilir. Cumhurbaşkanının görev süresi 5 yıldır ve bir kimse en fazla iki defa Cumhurbaşkanı seçilebilir (TBMM ikinci dönemde seçimleri yenilemeye karar verirse bir defa daha aday olabilir). B, C, D ve E şıkları yanlıştır.",
+      "ilgili_kavramlar": ["1982 Anayasası", "m.101", "Cumhurbaşkanı", "5 Yıl / İki Defa"]
+    },
+    {
+      "id": "mev-karma-t10-s02",
+      "kazanim": "222 sayılı Kanun'a göre ilköğretim okullarının açılması ve kapatılması yetkisini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre ilköğretim kurumlarının açılma, kapatılma ve öğretime ara verme esaslarını belirleyen yetki aşağıdakilerden hangisine aittir?",
+      "siklar": {
+        "A": "Köy ihtiyar heyetinin doğrudan alacağı karar",
+        "B": "Millî Eğitim Bakanlığınca tespit edilir",
+        "C": "Belediye meclisinin salt çoğunluk oylaması",
+        "D": "Okul aile birliği genel kurulunun oylaması",
+        "E": "Yalnızca il encümeninin bütçe onayı kararı"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu m.14 ve m.15'e göre mecburi ilköğretim kurumları ile isteğe bağlı kurumların nerelerde ve hangi esaslara göre açılacağı, kapatılacağı ve öğretime ara verileceği Millî Eğitim Bakanlığınca tespit edilir (taşıma/birleştirme ve kapatma işlemleri mevzuat çerçevesinde yürütülür). Diğer şıklardaki yerel veya sivil organların tek başına okul açma-kapatma yetkisi yoktur.",
+      "ilgili_kavramlar": ["222 Sayılı Kanun", "Okul Açma/Kapatma", "MEB Yetkisi", "m.14-15"]
+    },
+    {
+      "id": "mev-karma-t10-s03",
+      "kazanim": "3071 sayılı Dilekçe Hakkı Kanunu'nda TBMM Dilekçe Komisyonunun karar süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun'un 8. maddesine göre Türkiye Büyük Millet Meclisine gönderilen dilekçelerin Dilekçe Komisyonunda incelenmesi ve karara bağlanması kaç gün içinde sonuçlandırılır?",
+      "siklar": {
+        "A": "En geç 15 iş günü içerisinde",
+        "B": "En geç 30 takvim günü içerisinde",
+        "C": "En geç 45 takvim günü içerisinde",
+        "D": "En geç 90 takvim günü içerisinde",
+        "E": "En geç 60 gün içinde"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "3071 sayılı Kanun m.8'e göre Türkiye Büyük Millet Meclisine gönderilen dilekçelerin, Dilekçe Komisyonunda incelenmesi ve karara bağlanması 60 gün içinde sonuçlandırılır. Yetkili idari makamlara verilen dilekçelere ise en geç 30 gün içinde gerekçeli cevap verilir (m.7). 15 iş günü (A) 4982 sayılı Bilgi Edinme Hakkı Kanunu süresidir; 45 gün (C) ve 90 gün (D) bu kanunla ilgili değildir.",
+      "ilgili_kavramlar": ["3071 Sayılı Kanun", "m.8", "TBMM Dilekçe Komisyonu", "60 Gün"]
+    },
+    {
+      "id": "mev-karma-t10-s04",
+      "kazanim": "5018 sayılı Kanun'da kamu idarelerinin iç denetiminden sorumlu olanların unvanını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'na göre kamu idaresinin çalışmalarına değer katmak ve geliştirmek için kaynakların ekonomiklik, etkililik ve verimlilik esaslarına göre yönetilip yönetilmediğini değerlendiren bağımsız ve nesnel güvence faaliyeti aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Sayıştay tarafından yürütülen dış denetim",
+        "B": "Muhasebe yetkilisince yapılan ödeme kontrolü",
+        "C": "İç denetim",
+        "D": "Harcama yetkilisince yapılan ön malî kontrol",
+        "E": "TBMM Plan ve Bütçe Komisyonu incelemesi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5018 sayılı Kanun m.63'e göre iç denetim, kamu idaresinin çalışmalarına değer katmak ve geliştirmek için kaynakların ekonomiklik, etkililik ve verimlilik esaslarına göre yönetilip yönetilmediğini değerlendirmek ve rehberlik yapmak amacıyla yapılan bağımsız, nesnel güvence sağlama ve danışmanlık faaliyetidir; iç denetçiler tarafından yürütülür. Dış denetim (A) Sayıştaya aittir; B, D ve E şıkları iç denetim tanımını karşılamaz.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "İç Denetim", "m.63", "İç Denetçi"]
+    },
+    {
+      "id": "mev-karma-t10-s05",
+      "kazanim": "657 sayılı DMK'da memurların ödev, sorumluluk ve yasaklarını çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "657 sayılı Devlet Memurları Kanunu'na göre memurların ödev ve yasaklarıyla ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Devlet memurları siyasi partiye üye olamazlar ve herhangi bir siyasi parti veya kişinin yararını ya da zararını hedef tutan davranışta bulunamazlar.\nII. Devlet memurlarının kamu hizmetlerini aksatacak şekilde iş bırakmaları veya grev yapmaları yasaktır.\nIII. Devlet memuru, amirinden aldığı emri Anayasa, kanun, Cumhurbaşkanlığı kararnamesi ve yönetmelik hükümlerine aykırı görürse emri yerine getirmez; ancak amir yazılı olarak ısrar ederse konusu suç teşkil etmeyen emri yerine getirir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "657 sayılı DMK m.7 tarafsızlık ve devlete bağlılık ödevini (siyasi partiye üye olamama - I doğru), m.27 grev yasağını (II doğru), m.11 ise konusu suç teşkil etmeyen kanunsuz emirde yazılı ısrar hâlinde emrin yerine getirileceğini ve sorumluluğun emri verene ait olacağını (III doğru) düzenler. Üç öncülün tamamı Kanun hükümleriyle tam uyumludur.",
+      "ilgili_kavramlar": ["657 Sayılı DMK", "Tarafsızlık", "Grev Yasağı", "Kanunsuz Emir"]
+    },
+    {
+      "id": "mev-karma-t10-s06",
+      "kazanim": "1739 sayılı METK'da Türk millî eğitiminin genel amaçlarını ve 14 temel ilkesini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1739 sayılı Millî Eğitim Temel Kanunu'na göre aşağıdakilerden hangileri Türk millî eğitiminin temel ilkeleri arasında yer alır?\n\nI. Süreklilik\nII. Bilimsellik\nIII. Okul ile ailenin işbirliği",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "1739 sayılı Millî Eğitim Temel Kanunu'nun 4 ila 17. maddeleri arasında 14 temel ilke sıralanmıştır: Genellik ve eşitlik, Ferdin ve toplumun ihtiyaçları, Yöneltme, Eğitim hakkı, Fırsat ve imkân eşitliği, Süreklilik (m.9 - I), Atatürk inkılap ve ilkeleri ve Atatürk milliyetçiliği, Demokrasi eğitimi, Laiklik, Bilimsellik (m.13 - II), Planlılık, Karma eğitim, Okul ile ailenin işbirliği (m.16 - III), Her yerde eğitim. Üç öncül de 14 temel ilke içindedir.",
+      "ilgili_kavramlar": ["1739 Sayılı METK", "14 Temel İlke", "Süreklilik", "Bilimsellik"]
+    },
+    {
+      "id": "mev-karma-t10-s07",
+      "kazanim": "4483 sayılı Kanun'un kapsamını ve memurların disiplin soruşturması ile ilişkisini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun'a göre aşağıdakilerden hangileri doğrudur?\n\nI. Bu Kanun, memurlar ve diğer kamu görevlilerinin görevleri sebebiyle işledikleri suçlardan dolayı yargılanabilmeleri için izin vermeye yetkili mercileri belirler.\nII. Soruşturma izni verilmemesi kararı, aynı fiilden dolayı disiplin soruşturması açılmasına engel teşkil etmez.\nIII. 4483 sayılı Kanun'a göre verilen soruşturma izni, yalnızca memurun görevinden kaynaklanmayan kişisel trafik cezaları için aranır.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "4483 sayılı Kanun m.1 ve m.2'ye göre bu Kanun memurlar ve diğer kamu görevlilerinin görevleri sebebiyle işledikleri suçlarda izin usulünü belirler (I doğru). Ceza soruşturması izni ile disiplin soruşturması birbirinden bağımsızdır; soruşturma izni verilmemesi disiplin soruşturmasına engel olmaz (II doğru). III. öncül yanlıştır çünkü kişisel suçlar ve görev dışı fiiller 4483 kapsamına girmez, genel hükümlere tabidir. Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["4483 Sayılı Kanun", "Görev Suçu", "Disiplin Soruşturması", "Kişisel Suç"]
+    },
+    {
+      "id": "mev-karma-t10-s08",
+      "kazanim": "4688 sayılı Kanun'da sendika üyeliğinden çekilme ve genel kurul toplantı periyodunu çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu'na göre aşağıdakilerden hangileri doğrudur?\n\nI. Sendika üyeliğinden çekilme, çekilmek isteyen kamu görevlisi tarafından üç nüsha olarak doldurulup imzalanan çekilme bildiriminin kuruma verilmesi ile gerçekleşir.\nII. Çekilme, kamu işverenine başvurma tarihinden itibaren 30 gün sonra geçerli olur.\nIII. Sendika veya konfederasyonların olağan genel kurulları en fazla dört yılda bir toplanır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I, II ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "4688 sayılı Kanun m.16'ya göre üyelikten çekilme, üç nüsha çekilme bildiriminin kuruma verilmesiyle yapılır (I doğru) ve kamu işverenine başvurma tarihinden itibaren 30 gün sonra geçerli olur (II doğru). m.10'a göre ise sendika ve konfederasyonların olağan genel kurulları tüzüklerinde belirtilen sürelerde ve en geç dört yılda bir toplanır (III doğru). Üç öncülün tamamı doğrudur.",
+      "ilgili_kavramlar": ["4688 Sayılı Kanun", "Üyelikten Çekilme", "30 Gün", "Olağan Genel Kurul"]
+    },
+    {
+      "id": "mev-karma-t10-s09",
+      "kazanim": "5442 sayılı İl İdaresi Kanunu'nda il ve ilçe yönetiminin temel ilkesini ve vali yardımcılarının görevini çözümleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5442 sayılı İl İdaresi Kanunu'na göre illerin idaresi ve teşkilatına ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. İllerin idaresi yetki genişliği esasına dayanır.\nII. İl genel idaresinin başı ve mercii validir; bakanlıkların il teşkilatı valinin emri altındadır.\nIII. İlçelerin idaresi de Anayasa ve 5442 sayılı Kanun uyarınca yetki genişliği esasına dayanır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "1982 Anayasası m.126 ve 5442 sayılı İl İdaresi Kanunu m.1 ve m.9 uyarınca illerin idaresi yetki genişliği esasına dayanır (I doğru) ve vali il genel idaresinin başı ve merciidir (II doğru). III. öncül yanlıştır çünkü yetki genişliği yalnızca illere (valilere) tanınmış bir anayasal ilkedir; ilçeler (kaymakamlar) yetki genişliğine sahip değildir. Doğru cevap I ve II'dir.",
+      "ilgili_kavramlar": ["5442 Sayılı Kanun", "Yetki Genişliği", "Vali", "İlçe"]
+    },
+    {
+      "id": "mev-karma-t10-s10",
+      "kazanim": "1 Sayılı CBK'da MEB'in yurt dışı ve yabancı dil eğitimine yönelik birimlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "1 Sayılı Cumhurbaşkanlığı Kararnamesi'ne göre Millî Eğitim Bakanlığının hizmet birimlerine ilişkin aşağıdaki eşleştirmelerden hangileri doğrudur?\n\nI. Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü — Yurt dışında bulunan vatandaşların eğitim ve öğretim hizmetlerini yürütmek ve 1416 sayılı Kanun kapsamında burslu öğrenci işlemleri\nII. Bilgi İşlem Genel Müdürlüğü — Bakanlığın bilişim altyapısını kurmak ve e-devlet hizmetlerinin sunulmasını sağlamak\nIII. Basın ve Halkla İlişkiler Müşavirliği — 4982 sayılı Bilgi Edinme Hakkı Kanunu başvurularının etkin ve süratli sonuçlandırılması için tedbir almak",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I, II ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "1 Sayılı CBK'nın MEB bölümüne göre Yükseköğretim ve Yurt Dışı Eğitim GM yurt dışı eğitim ve 1416 sayılı Kanun burslu öğrencilerini (I doğru), Bilgi İşlem GM Bakanlığın bilişim altyapısını ve e-devlet hizmetlerini (II doğru), Basın ve Halkla İlişkiler Müşavirliği ise 4982 sayılı Bilgi Edinme Hakkı Kanunu başvurularına ilişkin tedbirleri yürütür (III doğru). Üç eşleştirme de eksiksiz doğrudur.",
+      "ilgili_kavramlar": ["1 Sayılı CBK", "1416 Sayılı Kanun", "Bilgi İşlem GM", "4982 Sayılı Kanun"]
+    },
+    {
+      "id": "mev-karma-t10-s11",
+      "kazanim": "7528 sayılı ÖMK'da aday öğretmenlikten kadroya/mesleğe geçiş veya hazırlık eğitimi ilişkisini senaryoda çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre Millî Eğitim Akademisinde hazırlık eğitimine alınan bir öğretmen adayı, hazırlık eğitimi süresince disiplin kurallarına aykırı davranmış ve bir sınavda kopya çektiği tespit edilmiştir. Bu durumda Kanun kapsamında öğretmen adayı hakkında uygulanacak işlemle ilgili aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Aday hakkında yalnızca okul müdürü sözlü uyarı verir; Akademiyle ilişiği hiçbir şekilde kesilemez.",
+        "B": "Aday 6 ay ücretli öğretmen olarak çalıştırılır ve ardından doğrudan sözleşmesiz kadroya atanır.",
+        "C": "Adayın hazırlık eğitimi süresi otomatik olarak iki katına çıkarılır ancak disipline sevk edilmez.",
+        "D": "Kopya eylemi yalnızca ceza mahkemesi kararıyla soruşturulabilir; Akademi bu konuda işlem yapamaz.",
+        "E": "Kınama, ödeme kesintisi veya Akademiden ilişik kesme uygulanır."
+      },
+      "dogru_cevap": "E",
+      "aciklama": "7528 sayılı Öğretmenlik Mesleği Kanunu'nun hazırlık eğitiminde disiplin ve ilişik kesme maddelerine göre (m.13-14) öğretmen adayları hakkında hazırlık eğitimi sürecinde uyarma, kınama, ödeme kesintisi ve Akademiden ilişik kesme gibi disiplin cezaları uygulanabilir; sınavda kopya çekmek veya ciddi disiplin ihlalleri ilişkinin kesilmesi dahil yaptırımlara yol açar. A, B, C ve D şıkları Kanun'un disiplin ve başarı esaslarına aykırıdır.",
+      "ilgili_kavramlar": ["7528 Sayılı ÖMK", "Millî Eğitim Akademisi", "İlişik Kesme", "Disiplin"]
+    },
+    {
+      "id": "mev-karma-t10-s12",
+      "kazanim": "657 sayılı DMK'da memurların kademe ilerlemesi şartlarını vaka üzerinde değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ortaokulda görev yapan memur T., bulunduğu kademede bir yılını doldurmuş ve bulunduğu derecede ilerleyebileceği bir kademe vardır. Ancak hakkında aylıktan kesme cezası uygulanması nedeniyle derece yükselmesi ve kademe ilerlemesi sürecinde tereddüt yaşanmıştır. 657 sayılı Devlet Memurları Kanunu'nun 64 ve 132. maddelerine göre aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Aylıktan kesme cezası alan memur, kademe ilerlemesi için ayrıca 5 yıl daha beklemek zorundadır.",
+        "B": "Şartları taşıyan memur, aylıktan kesme cezası alsa da kademe ilerler.",
+        "C": "Aylıktan kesme cezası, memurun kademe ilerlemesini otomatik olarak 3 yıl süreyle durdurur.",
+        "D": "Kademe ilerlemesi için en az 3 yıl aynı kademede çalışmış olma şartı aranır.",
+        "E": "Aylıktan kesme cezası verilen memur doğrudan bir alt dereceye düşürülür."
+      },
+      "dogru_cevap": "B",
+      "aciklama": "657 sayılı DMK m.64'e göre kademe ilerlemesi için bulunduğu kademede en az bir yıl çalışmış olması ve bulunduğu derecede ilerleyebileceği bir kademenin bulunması gerekir (ayrıca 8 yıl boyunca disiplin cezası almayan memurlara bir kademe verilir). Aylıktan kesme cezası (m.125/C) kademe ilerlemesini durduran bir ceza değildir; kademe ilerlemesini durduran ceza m.125/D'deki kademe ilerlemesinin durdurulması cezasıdır (ayrıca m.132 gereği aylıktan kesme cezası alanlar 5 yıl belirli üst görevlere atanamaz). B, C, D ve E şıkları yanlıştır.",
+      "ilgili_kavramlar": ["657 Sayılı DMK", "m.64", "Kademe İlerlemesi", "Aylıktan Kesme"]
+    },
+    {
+      "id": "mev-karma-t10-s13",
+      "kazanim": "222 sayılı Kanun'da öğretim yılının süresi ve okulda ders dışı faaliyetlerin düzenlenmesini vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilköğretim kurumunun müdürü, olağanüstü bir durum olmaksızın öğretim yılının 150 iş günüyle sınırlandırılmasını ve okul bahçesindeki uygulama alanında köy çocuklarının tarımsal eğitim yapmasının durdurulmasını önermiştir. 222 sayılı İlköğretim ve Eğitim Kanunu'na göre aşağıdakilerden hangisi doğrudur?",
+      "siklar": {
+        "A": "Okul müdürü ilköğretimde öğretim yılını kendi yetkisiyle 150 güne indirebilir.",
+        "B": "Köy okullarına uygulama bahçesi tahsis edilmesi 222 sayılı Kanun'la yasaklanmıştır.",
+        "C": "Öğretim yılı süresi yalnızca ilçe millî eğitim müdürlüğünün kararıyla 120 gün olarak belirlenir.",
+        "D": "Öğretim yılı ve uygulama bahçesi esasları MEB'ce belirlenir; müdür kısaltamaz.",
+        "E": "İlköğretim okulları yalnızca yaz aylarında açık tutulmak zorundadır."
+      },
+      "dogru_cevap": "D",
+      "aciklama": "222 sayılı İlköğretim ve Eğitim Kanunu m.43'e göre ilköğretim okullarının yaz tatili, sınavların bitimi tarihinden yeni öğretim yılının başına kadar sürer ve çalışma takvimi ile ders yılı süresi MEB tarafından düzenlenir (genellikle 180 iş günü). Ayrıca m.60-65 uyarınca her köy okuluna bitişik uygulama bahçesi bulunur. Okul müdürünün veya ilçe müdürünün keyfi olarak öğretim yılını 150/120 güne indirme yetkisi yoktur. A, B, C ve E şıkları yanlıştır.",
+      "ilgili_kavramlar": ["222 Sayılı Kanun", "Öğretim Yılı", "Uygulama Bahçesi", "m.43"]
+    },
+    {
+      "id": "mev-karma-t10-s14",
+      "kazanim": "1982 Anayasası'nda TBMM tarafından kurulan Kamu Denetçiliği Kurumuna başvuru hakkını senaryoda değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir vatandaş, ilçe millî eğitim müdürlüğünün kendisine yönelik bir idari işleminden dolayı mağdur olduğunu belirterek TBMM Başkanlığına bağlı olarak idarenin işleyişiyle ilgili şikâyetleri inceleyen anayasal kuruma başvurmak istemektedir. 1982 T.C. Anayasası'nın 74. maddesine göre bu kurum ve başındaki görevlinin seçilme süresi aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Devlet Denetleme Kurulu — 5 yıl görev süresi",
+        "B": "Anayasa Mahkemesi — 12 yıl görev süresi",
+        "C": "Kamu Denetçiliği Kurumu — 4 yıl",
+        "D": "Danıştay Başkanlığı — 6 yıl görev süresi",
+        "E": "Sayıştay Başkanlığı — 5 yıl görev süresi"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "1982 Anayasası m.74'e göre (2010 değişikliği) herkes bilgi edinme ve kamu denetçisine başvurma hakkına sahiptir. TBMM Başkanlığına bağlı olarak kurulan Kamu Denetçiliği Kurumu idarenin işleyişiyle ilgili şikâyetleri inceler; Kamu Başdenetçisi TBMM tarafından gizli oyla 4 yıl için seçilir. DDK (A) Cumhurbaşkanına bağlıdır. Anayasa Mahkemesi (B), Danıştay (D) ve Sayıştay (E) m.74 kapsamında TBMM'ye bağlı şikâyet kurumu değildir.",
+      "ilgili_kavramlar": ["1982 Anayasası", "m.74", "Kamu Denetçiliği Kurumu", "4 Yıl"]
+    },
+    {
+      "id": "mev-karma-t10-s15",
+      "kazanim": "5018 sayılı Kanun'da kesin hesap kanun teklifinin TBMM'ye sunulma süresini ve dış denetimi vaka üzerinde uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir malî yılın tamamlanmasının ardından merkezî yönetim kapsamındaki kamu idarelerinin bütçe uygulama sonuçlarını gösteren kesin hesap kanun teklifi hazırlanmaktadır. 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu'nun 42. maddesine göre bu teklif TBMM'ye en geç hangi süre içinde sunulur ve Sayıştay genel uygunluk bildirimini ne zaman verir?",
+      "siklar": {
+        "A": "Teklif haziran sonuna dek sunulur; Sayıştay 75 günde bildirir.",
+        "B": "Teklif malî yıl bitiminden itibaren 30 gün içinde sunulur; Sayıştay 15 gün içinde raporlar.",
+        "C": "Teklif izleyen yılın eylül ayı sonunda sunulur; Sayıştay yıl sonuna kadar raporlar.",
+        "D": "Teklif iki yılda bir sunulur; Sayıştay yerine İçişleri Bakanlığı uygunluk bildirimi verir.",
+        "E": "Teklif TBMM'ye değil doğrudan Anayasa Mahkemesine sunulur ve orada kesinleştirilir."
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5018 sayılı Kanun m.42 (ve Anayasa m.164) uyarınca kesin hesap kanun teklifi, ilgili olduğu malî yılın sonundan başlayarak en geç 6 ay sonra (haziran ayı sonuna kadar) Cumhurbaşkanı tarafından TBMM'ye sunulur. Sayıştay ise genel uygunluk bildirimini, ilişkin olduğu kesin hesap kanun teklifinin verilmesinden başlayarak en geç 75 gün içinde TBMM'ye sunar. B, C, D ve E şıkları Anayasa ve 5018 sayılı Kanun sürelerine aykırıdır.",
+      "ilgili_kavramlar": ["5018 Sayılı Kanun", "m.42", "Kesin Hesap", "75 Gün Sayıştay"]
+    }
+  ]
+}
