@@ -359,53 +359,55 @@ export default function App() {
             })}
           </nav>
 
-          <div className="relative flex items-center gap-1.5 shrink-0">
-            <button
-              onClick={() => setShowMoreMenu((v) => !v)}
-              className={`lg:hidden inline-flex items-center justify-center rounded-lg border p-2 text-xs font-semibold transition cursor-pointer ${
-                showMoreMenu || activeTab === 'flashcards' || activeTab === 'ai-analysis'
-                  ? 'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F]'
-                  : 'border-slate-200 bg-white text-slate-600'
-              }`}
-              title="Diğer Araçlar (Kartlar, AI Analiz)"
-              aria-label="Diğer Araçlar"
-            >
-              <MoreHorizontal className="h-4 w-4" />
-            </button>
-            {showMoreMenu && (
-              <div className="lg:hidden absolute right-0 top-11 z-50 w-44 rounded-xl border border-slate-200 bg-white p-1.5 shadow-lg space-y-1">
-                <button
-                  onClick={() => {
-                    setActiveTab('flashcards');
-                    setShowMoreMenu(false);
-                    window.scrollTo({ top: 0, behavior: 'smooth' });
-                  }}
-                  className={`flex w-full items-center gap-2 rounded-lg px-3 py-2 text-xs font-semibold cursor-pointer ${
-                    activeTab === 'flashcards'
-                      ? 'bg-[#EEF2F7] text-[#1E3A5F]'
-                      : 'text-slate-700 hover:bg-slate-50'
-                  }`}
-                >
-                  <Layers className="h-4 w-4" />
-                  Kartlar
-                </button>
-                <button
-                  onClick={() => {
-                    setActiveTab('ai-analysis');
-                    setShowMoreMenu(false);
-                    window.scrollTo({ top: 0, behavior: 'smooth' });
-                  }}
-                  className={`flex w-full items-center gap-2 rounded-lg px-3 py-2 text-xs font-semibold cursor-pointer ${
-                    activeTab === 'ai-analysis'
-                      ? 'bg-[#EEF2F7] text-[#1E3A5F]'
-                      : 'text-slate-700 hover:bg-slate-50'
-                  }`}
-                >
-                  <Brain className="h-4 w-4" />
-                  AI Analiz
-                </button>
-              </div>
-            )}
+          <div className="flex items-center gap-1.5 shrink-0">
+            <div className="relative lg:hidden">
+              <button
+                onClick={() => setShowMoreMenu((v) => !v)}
+                className={`inline-flex items-center justify-center rounded-lg border p-2 text-xs font-semibold transition cursor-pointer ${
+                  showMoreMenu || activeTab === 'flashcards' || activeTab === 'ai-analysis'
+                    ? 'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F]'
+                    : 'border-slate-200 bg-white text-slate-600'
+                }`}
+                title="Diğer Araçlar (Kartlar, AI Analiz)"
+                aria-label="Diğer Araçlar"
+              >
+                <MoreHorizontal className="h-4 w-4" />
+              </button>
+              {showMoreMenu && (
+                <div className="absolute left-0 top-11 z-50 w-44 rounded-xl border border-slate-200 bg-white p-1.5 shadow-lg space-y-1">
+                  <button
+                    onClick={() => {
+                      setActiveTab('flashcards');
+                      setShowMoreMenu(false);
+                      window.scrollTo({ top: 0, behavior: 'smooth' });
+                    }}
+                    className={`flex w-full items-center gap-2 rounded-lg px-3 py-2 text-xs font-semibold cursor-pointer ${
+                      activeTab === 'flashcards'
+                        ? 'bg-[#EEF2F7] text-[#1E3A5F]'
+                        : 'text-slate-700 hover:bg-slate-50'
+                    }`}
+                  >
+                    <Layers className="h-4 w-4" />
+                    Kartlar
+                  </button>
+                  <button
+                    onClick={() => {
+                      setActiveTab('ai-analysis');
+                      setShowMoreMenu(false);
+                      window.scrollTo({ top: 0, behavior: 'smooth' });
+                    }}
+                    className={`flex w-full items-center gap-2 rounded-lg px-3 py-2 text-xs font-semibold cursor-pointer ${
+                      activeTab === 'ai-analysis'
+                        ? 'bg-[#EEF2F7] text-[#1E3A5F]'
+                        : 'text-slate-700 hover:bg-slate-50'
+                    }`}
+                  >
+                    <Brain className="h-4 w-4" />
+                    AI Analiz
+                  </button>
+                </div>
+              )}
+            </div>
 
             <button
               onClick={() => setShowPomodoro((v) => !v)}

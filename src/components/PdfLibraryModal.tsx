@@ -8,6 +8,16 @@ interface PdfLibraryModalProps {
 
 const PDF_BOOKS = [
   {
+    id: 'cep-ozeti',
+    code: 'CEP ÖZETİ',
+    title: '2027 MEB-EKYS Son Hafta Altın Özet Kitapçığı',
+    subtitle: 'Tüm 5 dersin en çok çıkan süre, oran, yeter sayı, 7528 ÖMK, TYMM, EB kuramları, İnkılap kronoloji ve 22 UNESCO özeti.',
+    pages: '12 Sayfa • A4 Dikey',
+    size: '747 KB',
+    url: './pdf/ekys-2027-cep-ozeti.pdf',
+    badgeClass: 'bg-rose-700 text-white',
+  },
+  {
     id: 'tymm',
     code: '16 HARİTA',
     title: 'Türkiye Yüzyılı Maarif Modeli (TYMM)',
@@ -55,7 +65,7 @@ export const PdfLibraryModal: React.FC<PdfLibraryModalProps> = ({ open, onClose 
                 Görsel Kavram Haritası PDF Kütüphanesi
               </h2>
               <p className="text-[11px] text-slate-200">
-                55/55 Harita • 3 Kitapçık • 61 Sayfa (Baskıya ve Telefona Hazır)
+                55/55 Harita + Son Hafta Cep Özeti • 4 Kitapçık • 73 Sayfa
               </p>
             </div>
           </div>
