@@ -35,6 +35,7 @@ function createInitialState(): StudyState {
     aiReports: [],
     customAiTests: [],
     clearedCount: 0,
+    favoriteQuestions: {},
   };
 }
 
@@ -51,6 +52,7 @@ function normalizeState(parsed: Partial<StudyState> | null | undefined): StudySt
     aiReports: Array.isArray(parsed.aiReports) ? parsed.aiReports : [],
     customAiTests: Array.isArray(parsed.customAiTests) ? parsed.customAiTests : [],
     clearedCount: typeof parsed.clearedCount === 'number' ? parsed.clearedCount : 0,
+    favoriteQuestions: parsed.favoriteQuestions ?? {},
   };
 }
 
@@ -432,6 +434,15 @@ export function useStudyStore(userId: string | null = null) {
     });
   }, []);
 
+  const toggleFavorite = useCallback((questionId: string) => {
+    setState((prev) => {
+      const nextFav = { ...(prev.favoriteQuestions ?? {}) };
+      if (nextFav[questionId]) delete nextFav[questionId];
+      else nextFav[questionId] = new Date().toISOString();
+      return { ...prev, favoriteQuestions: nextFav };
+    });
+  }, []);
+
   const resetProgress = useCallback(() => {
     setState(createInitialState());
   }, []);
@@ -455,6 +466,7 @@ export function useStudyStore(userId: string | null = null) {
         aiReports: Array.isArray(parsed.aiReports) ? parsed.aiReports : [],
         customAiTests: Array.isArray(parsed.customAiTests) ? parsed.customAiTests : [],
         clearedCount: typeof parsed.clearedCount === 'number' ? parsed.clearedCount : 0,
+        favoriteQuestions: parsed.favoriteQuestions ?? {},
       });
       return true;
     } catch {
@@ -475,6 +487,7 @@ export function useStudyStore(userId: string | null = null) {
     saveAiReport,
     addCustomAiTest,
     removeFromErrorPool,
+    toggleFavorite,
     resetProgress,
     exportProgress,
     importProgress,

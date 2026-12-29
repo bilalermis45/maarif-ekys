@@ -19,6 +19,19 @@
     --ink-muted: #686C74;
   }
 
+  html {
+    font-size: 16px;
+  }
+  html[data-font-scale='sm'] {
+    font-size: 14.5px;
+  }
+  html[data-font-scale='md'] {
+    font-size: 16px;
+  }
+  html[data-font-scale='lg'] {
+    font-size: 18px;
+  }
+
   html,
   body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -26,11 +39,116 @@
     color: #1A1D21;
     overflow-x: hidden;
     -webkit-tap-highlight-color: transparent;
+    transition: background-color 0.2s ease, color 0.2s ease;
   }
 
   .font-academic {
     font-family: 'Source Serif 4', Georgia, Cambria, serif;
   }
+}
+
+/* Calm Night Reading Mode (Dark Theme) */
+html.dark,
+html.dark body {
+  background-color: #12161E !important;
+  color: #E6EAF0 !important;
+  color-scheme: dark;
+}
+
+html.dark header,
+html.dark nav[aria-label='Mobil Gezinme'] {
+  background-color: rgba(20, 25, 35, 0.94) !important;
+  border-color: #283042 !important;
+}
+
+html.dark footer {
+  background-color: #161B26 !important;
+  border-color: #283042 !important;
+  color: #9BA5B7 !important;
+}
+
+html.dark .bg-white,
+html.dark .bg-\[\#FCFBF8\],
+html.dark .bg-\[\#F8F7F4\],
+html.dark .bg-\[\#F8F7F3\] {
+  background-color: #1A202D !important;
+}
+
+html.dark .bg-\[\#F2EFE9\],
+html.dark .bg-\[\#F2EFE9\]\/80,
+html.dark .bg-\[\#F2EFE9\]\/50,
+html.dark .bg-slate-50,
+html.dark .bg-slate-50\/60,
+html.dark .bg-slate-50\/70,
+html.dark .bg-slate-50\/50,
+html.dark .bg-slate-50\/40,
+html.dark .bg-slate-100 {
+  background-color: #222938 !important;
+}
+
+html.dark .bg-\[\#EDF1F6\],
+html.dark .bg-\[\#EEF2F7\],
+html.dark .bg-\[\#EEF2F7\]\/65,
+html.dark .bg-\[\#EEF2F7\]\/45,
+html.dark .bg-\[\#EEF2F7\]\/70 {
+  background-color: #243248 !important;
+}
+
+html.dark .bg-\[\#F6F1E3\],
+html.dark .bg-\[\#FBF6E6\],
+html.dark .bg-\[\#FBF6E6\]\/45,
+html.dark .bg-\[\#FBF6E6\]\/40 {
+  background-color: #2C261B !important;
+}
+
+html.dark .border-\[\#E6E2DA\],
+html.dark .border-\[\#D5CFC4\],
+html.dark .border-slate-200,
+html.dark .border-slate-100,
+html.dark .divide-\[\#E6E2DA\] > :not(:last-child),
+html.dark .divide-slate-100 > :not(:last-child) {
+  border-color: #2A3346 !important;
+}
+
+html.dark .text-\[\#1A1D21\],
+html.dark .text-\[\#1E2430\],
+html.dark .text-slate-900,
+html.dark .text-slate-800 {
+  color: #EAEFF5 !important;
+}
+
+html.dark .text-\[\#1E3A5F\] {
+  color: #9EC2EC !important;
+}
+
+html.dark .text-\[\#52555A\],
+html.dark .text-slate-700,
+html.dark .text-slate-600 {
+  color: #C3CBD8 !important;
+}
+
+html.dark .text-\[\#686C74\],
+html.dark .text-slate-500,
+html.dark .text-slate-400 {
+  color: #93A0B4 !important;
+}
+
+html.dark .text-\[\#7A5C1B\],
+html.dark .text-\[\#8E6F10\] {
+  color: #E6C775 !important;
+}
+
+html.dark .bg-\[\#1E3A5F\] {
+  background-color: #2B5282 !important;
+  color: #FFFFFF !important;
+}
+
+html.dark input,
+html.dark textarea,
+html.dark select {
+  background-color: #141923 !important;
+  color: #EAEFF5 !important;
+  border-color: #2E384D !important;
 }
 
 /* Mobile safe-area insets for iPhone notch / Android gesture bar & Capacitor app */

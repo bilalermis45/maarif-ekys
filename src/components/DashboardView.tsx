@@ -2,21 +2,28 @@ import React, { useMemo, useState } from 'react';
 import {
   ArrowRight,
   BookOpen,
+  CalendarCheck2,
+  Check,
   CheckCircle2,
   ChevronDown,
+  ChevronLeft,
+  ChevronRight,
   ChevronUp,
   Clock,
   Network,
   Play,
   Scale,
   TrendingUp,
+  Zap,
 } from 'lucide-react';
 import { MODULES, portalData, SUBJECT_MAP, SUBJECTS } from '../data/dataLoader';
+import { getPlanDayForDate, STUDY_PLAN_54 } from '../data/studyPlan54';
 import { getTodayKey } from '../state/useStudyStore';
 import type { EnrichedQuestion, LoadedTest, StudyState, SubjectId } from '../types';
 import { ConceptMapsModal } from './ConceptMapsModal';
 import { MevzuatQuickRefModal } from './MevzuatQuickRefModal';
 import { PdfLibraryModal } from './PdfLibraryModal';
+import { QuickReflexModal } from './QuickReflexModal';
 
 interface DashboardViewProps {
   state: StudyState;
@@ -264,6 +271,35 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
     5,
     ...last7Days.map((d) => state.dailyLog[d.key]?.solved ?? 0)
   );
+
+  // 2-minute Quick Reflex Modal + 54-Day Study Plan state
+  const [showQuickReflex, setShowQuickReflex] = useState(false);
+  const todayPlan = useMemo(() => getPlanDayForDate(todayKey), [todayKey]);
+  const [planDayNum, setPlanDayNum] = useState<number>(todayPlan.day);
+  const activePlan =
+    STUDY_PLAN_54.find((d) => d.day === planDayNum) ?? todayPlan;
+  const [planDone, setPlanDone] = useState<Record<string, boolean>>(() => {
+    try {
+      return JSON.parse(window.localStorage.getItem('ekys_plan_done_v1') || '{}');
+    } catch {
+      return {};
+    }
+  });
+  const togglePlanTask = (key: string) => {
+    setPlanDone((prev) => {
+      const next = { ...prev, [key]: !prev[key] };
+      if (!next[key]) delete next[key];
+      try {
+        window.localStorage.setItem('ekys_plan_done_v1', JSON.stringify(next));
+      } catch {
+        // ignore
+      }
+      return next;
+    });
+  };
+  const doneForActiveDay = activePlan.tasks.filter(
+    (_, idx) => planDone[`d${activePlan.day}-${idx}`]
+  ).length;
 
   return (
     <div className="space-y-5">
@@ -594,6 +630,92 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
         )}
       </section>
 
+      {/* 4.5. 54 Günlük EKYS Programı — Bugünün Görevi */}
+      <section className="rounded-2xl border border-[#E6E2DA] bg-white p-5 shadow-none space-y-3.5">
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#E6E2DA] pb-3">
+          <div className="flex items-center gap-2.5 min-w-0">
+            <CalendarCheck2 className="h-4 w-4 text-[#1E3A5F] shrink-0" />
+            <div className="min-w-0">
+              <div className="flex flex-wrap items-center gap-2">
+                <h2 className="font-academic text-base font-bold text-[#1A1D21]">
+                  {activePlan.day === todayPlan.day
+                    ? `Bugünün Görevi — Gün ${activePlan.day}/54`
+                    : `54 Günlük Plan — Gün ${activePlan.day}/54`}
+                </h2>
+                <span className="rounded-full bg-[#EDF1F6] px-2 py-0.5 text-[11px] font-semibold text-[#1E3A5F]">
+                  {activePlan.phase}
+                </span>
+              </div>
+              <p className="text-xs text-[#686C74] truncate">
+                {activePlan.focus} • Hedef: {activePlan.targetQuestions} soru
+              </p>
+            </div>
+          </div>
+
+          <div className="flex items-center gap-1.5 shrink-0">
+            <span className="text-xs font-semibold text-[#52555A] tabular-nums mr-1">
+              {doneForActiveDay}/{activePlan.tasks.length}
+            </span>
+            <button
+              type="button"
+              disabled={planDayNum <= 1}
+              onClick={() => setPlanDayNum((d) => Math.max(1, d - 1))}
+              aria-label="Önceki gün"
+              className="inline-flex h-7 w-7 items-center justify-center rounded-lg border border-[#E6E2DA] bg-white text-[#52555A] hover:bg-[#F2EFE9] disabled:opacity-40 cursor-pointer"
+            >
+              <ChevronLeft className="h-4 w-4" />
+            </button>
+            <button
+              type="button"
+              disabled={planDayNum >= 54}
+              onClick={() => setPlanDayNum((d) => Math.min(54, d + 1))}
+              aria-label="Sonraki gün"
+              className="inline-flex h-7 w-7 items-center justify-center rounded-lg border border-[#E6E2DA] bg-white text-[#52555A] hover:bg-[#F2EFE9] disabled:opacity-40 cursor-pointer"
+            >
+              <ChevronRight className="h-4 w-4" />
+            </button>
+          </div>
+        </div>
+
+        {activePlan.reminder && (
+          <div className="rounded-lg border border-[#E2D5B5] bg-[#F6F1E3] px-3 py-2 text-xs font-medium text-[#7A5C1B]">
+            {activePlan.reminder}
+          </div>
+        )}
+
+        <div className="divide-y divide-[#E6E2DA]">
+          {activePlan.tasks.map((task, idx) => {
+            const key = `d${activePlan.day}-${idx}`;
+            const checked = Boolean(planDone[key]);
+            return (
+              <button
+                key={key}
+                type="button"
+                onClick={() => togglePlanTask(key)}
+                className="flex w-full items-start gap-3 py-2.5 text-left transition hover:bg-[#F8F7F4] cursor-pointer"
+              >
+                <span
+                  className={`mt-0.5 inline-flex h-4.5 w-4.5 shrink-0 items-center justify-center rounded border transition ${
+                    checked
+                      ? 'border-[#1E6B45] bg-[#1E6B45] text-white'
+                      : 'border-[#D5CFC4] bg-white'
+                  }`}
+                >
+                  {checked && <Check className="h-3 w-3" />}
+                </span>
+                <span
+                  className={`text-xs sm:text-sm leading-snug ${
+                    checked ? 'line-through text-[#686C74]' : 'text-[#1A1D21]'
+                  }`}
+                >
+                  {task}
+                </span>
+              </button>
+            );
+          })}
+        </div>
+      </section>
+
       {/* 5. Zayıf Kazanımlar + Son 7 Günlük Tempo + Son Oturumlar */}
       <section className="grid grid-cols-1 gap-4 lg:grid-cols-12">
         <div className="lg:col-span-7 rounded-2xl border border-[#E6E2DA] bg-white p-5 shadow-none">
@@ -772,6 +894,25 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
           <div className="divide-y divide-[#E6E2DA] flex-1">
             <button
               type="button"
+              onClick={() => setShowQuickReflex(true)}
+              className="group flex w-full items-center justify-between gap-3 px-5 py-3.5 text-left transition hover:bg-[#F8F7F4] cursor-pointer"
+            >
+              <div className="flex items-start gap-3 min-w-0">
+                <Zap className="h-4 w-4 text-[#9E7B2F] mt-0.5 shrink-0" />
+                <div className="min-w-0">
+                  <div className="text-sm font-semibold text-[#1A1D21]">
+                    2 Dakikalık Hızlı Refleks
+                  </div>
+                  <p className="text-xs text-[#686C74] truncate">
+                    Süre, oran, yetki ve kronoloji seri hafıza antrenmanı
+                  </p>
+                </div>
+              </div>
+              <ArrowRight className="h-4 w-4 shrink-0 text-[#686C74] transition group-hover:translate-x-0.5 group-hover:text-[#1E3A5F]" />
+            </button>
+
+            <button
+              type="button"
               onClick={() => setShowQuickRef(true)}
               className="group flex w-full items-center justify-between gap-3 px-5 py-3.5 text-left transition hover:bg-[#F8F7F4] cursor-pointer"
             >
@@ -947,6 +1088,11 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
       <PdfLibraryModal
         open={showPdfLibrary}
         onClose={() => setShowPdfLibrary(false)}
+      />
+
+      <QuickReflexModal
+        open={showQuickReflex}
+        onClose={() => setShowQuickReflex(false)}
       />
 
       <MevzuatQuickRefModal open={showQuickRef} onClose={() => setShowQuickRef(false)} />

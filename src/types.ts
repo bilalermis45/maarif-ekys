@@ -231,6 +231,7 @@ export interface StudyState {
   aiReports: SavedAiReport[];
   customAiTests: LoadedTest[];
   clearedCount: number;
+  favoriteQuestions?: Record<string, string>;
 }
 
 export interface ActiveQuizConfig {

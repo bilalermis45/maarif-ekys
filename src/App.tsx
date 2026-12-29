@@ -12,10 +12,12 @@ import {
   Layers,
   LayoutDashboard,
   Loader2,
+  Moon,
   MoreHorizontal,
   Network,
   RefreshCw,
   RotateCcw,
+  Sun,
   Timer,
   Upload,
   User,
@@ -60,6 +62,41 @@ export default function App() {
   const [showPomodoro, setShowPomodoro] = useState<boolean>(false);
   const [showMoreMenu, setShowMoreMenu] = useState<boolean>(false);
 
+  const [darkMode, setDarkMode] = useState<boolean>(() => {
+    try {
+      return window.localStorage.getItem('ekys_theme_v1') === 'dark';
+    } catch {
+      return false;
+    }
+  });
+  const [fontScale, setFontScale] = useState<'sm' | 'md' | 'lg'>(() => {
+    try {
+      const v = window.localStorage.getItem('ekys_font_scale_v1');
+      if (v === 'sm' || v === 'md' || v === 'lg') return v;
+    } catch {
+      // ignore
+    }
+    return 'md';
+  });
+
+  useEffect(() => {
+    document.documentElement.classList.toggle('dark', darkMode);
+    try {
+      window.localStorage.setItem('ekys_theme_v1', darkMode ? 'dark' : 'light');
+    } catch {
+      // ignore
+    }
+  }, [darkMode]);
+
+  useEffect(() => {
+    document.documentElement.dataset.fontScale = fontScale;
+    try {
+      window.localStorage.setItem('ekys_font_scale_v1', fontScale);
+    } catch {
+      // ignore
+    }
+  }, [fontScale]);
+
   const {
     state,
     syncStatus,
@@ -73,6 +110,7 @@ export default function App() {
     saveAiReport,
     addCustomAiTest,
     removeFromErrorPool,
+    toggleFavorite,
     resetProgress,
     exportProgress,
     importProgress,
@@ -399,9 +437,58 @@ export default function App() {
                     <Brain className="h-4 w-4" />
                     AI Analiz
                   </button>
+                  <div className="border-t border-[#E6E2DA] pt-1.5 mt-1 px-2 flex items-center justify-between gap-1">
+                    <span className="text-[11px] font-medium text-[#686C74]">Yazı</span>
+                    <div className="inline-flex rounded-md border border-[#E6E2DA] bg-[#F2EFE9] p-0.5 text-[11px] font-semibold">
+                      {(['sm', 'md', 'lg'] as const).map((sz) => (
+                        <button
+                          key={sz}
+                          type="button"
+                          onClick={() => setFontScale(sz)}
+                          className={`rounded px-2 py-0.5 cursor-pointer ${
+                            fontScale === sz
+                              ? 'bg-white text-[#1E3A5F]'
+                              : 'text-[#686C74]'
+                          }`}
+                        >
+                          {sz === 'sm' ? 'A-' : sz === 'md' ? 'A' : 'A+'}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
                 </div>
               )}
             </div>
+
+            <div
+              className="hidden sm:inline-flex items-center rounded-lg border border-[#E6E2DA] bg-white p-0.5 text-[11px] font-semibold"
+              title="Yazı Boyutu"
+            >
+              {(['sm', 'md', 'lg'] as const).map((sz) => (
+                <button
+                  key={sz}
+                  type="button"
+                  onClick={() => setFontScale(sz)}
+                  className={`rounded-md px-1.5 py-1 transition cursor-pointer ${
+                    fontScale === sz
+                      ? 'bg-[#EDF1F6] text-[#1E3A5F]'
+                      : 'text-[#686C74] hover:text-[#1A1D21]'
+                  }`}
+                >
+                  {sz === 'sm' ? 'A-' : sz === 'md' ? 'A' : 'A+'}
+                </button>
+              ))}
+            </div>
+
+            <button
+              type="button"
+              onClick={() => setDarkMode((v) => !v)}
+              className="inline-flex items-center justify-center rounded-lg border border-[#E6E2DA] bg-white p-2 text-[#52555A] hover:border-[#D5CFC4] hover:text-[#1E3A5F] transition cursor-pointer"
+              title={darkMode ? 'Gündüz Moduna Geç' : 'Gece Okuma Modu'}
+              aria-label={darkMode ? 'Gündüz Modu' : 'Gece Modu'}
+            >
+              {darkMode ? <Sun className="h-3.5 w-3.5" /> : <Moon className="h-3.5 w-3.5" />}
+            </button>
 
             <button
               onClick={() => setShowPomodoro((v) => !v)}
@@ -508,6 +595,7 @@ export default function App() {
             onClearExternalQuiz={() => setExternalQuiz(null)}
             onRecordAnswer={recordAnswer}
             onToggleUnsure={toggleUnsure}
+            onToggleFavorite={toggleFavorite}
             onRecordSession={recordSession}
             onSaveCustomAiTest={addCustomAiTest}
             onGoToErrorPool={() => setActiveTab('errors')}
@@ -523,6 +611,7 @@ export default function App() {
             questionById={questionById}
             onStartReinforcementQuiz={handleStartReinforcementQuiz}
             onRemoveFromPool={removeFromErrorPool}
+            onToggleFavorite={toggleFavorite}
           />
         )}
 

@@ -18,6 +18,7 @@ import {
   Play,
   RotateCcw,
   Sparkles,
+  Star,
   Wand2,
   XCircle,
 } from 'lucide-react';
@@ -80,6 +81,7 @@ interface TestEngineViewProps {
     durationDeltaSec?: number
   ) => AnswerOutcome;
   onToggleUnsure: (questionId: string) => void;
+  onToggleFavorite?: (questionId: string) => void;
   onRecordSession: (session: TestSessionRecord, addStudySeconds?: number) => void;
   onSaveCustomAiTest: (test: LoadedTest) => void;
   onGoToErrorPool: () => void;
@@ -127,6 +129,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
   onClearExternalQuiz,
   onRecordAnswer,
   onToggleUnsure,
+  onToggleFavorite,
   onRecordSession,
   onSaveCustomAiTest,
   onGoToErrorPool,
@@ -1960,6 +1963,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
   const selectedOpt = answers[currentQuestion.id];
   const isRevealed = activeQuiz.mode === 'study' && Boolean(selectedOpt);
   const isUnsure = Boolean(state.errorPool[currentQuestion.id]?.reasons.includes('unsure'));
+  const isFavorite = Boolean(state.favoriteQuestions?.[currentQuestion.id]);
   const poolEntry = state.errorPool[currentQuestion.id];
   const currentOutcome = outcomes[currentQuestion.id];
   const answeredCount = Object.keys(answers).length;
@@ -2215,6 +2219,23 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                   className={`h-3.5 w-3.5 ${isUnsure ? 'fill-[#9E7B2F] text-[#9E7B2F]' : ''}`}
                 />
                 {isUnsure ? 'Emin Değilim' : 'Tekrar Et'}
+              </button>
+              <button
+                type="button"
+                onClick={() => onToggleFavorite?.(currentQuestion.id)}
+                title={isFavorite ? 'Favorilerden çıkar' : 'Favorilere ekle'}
+                aria-label={isFavorite ? 'Favorilerden çıkar' : 'Favorilere ekle'}
+                aria-pressed={isFavorite}
+                className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-[11px] font-semibold transition cursor-pointer ${
+                  isFavorite
+                    ? 'border-[#E2D5B5] bg-[#F6F1E3] text-[#7A5C1B]'
+                    : 'border-[#E6E2DA] bg-white text-[#52555A] hover:border-[#E2D5B5] hover:bg-[#F6F1E3]/60 hover:text-[#7A5C1B]'
+                }`}
+              >
+                <Star
+                  className={`h-3.5 w-3.5 ${isFavorite ? 'fill-[#9E7B2F] text-[#9E7B2F]' : ''}`}
+                />
+                <span className="hidden sm:inline">Favori</span>
               </button>
             </div>
           </div>
