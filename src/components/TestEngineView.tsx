@@ -170,7 +170,6 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
   const [drawTool, setDrawTool] = useState<DrawTool>('off');
   const [drawColor, setDrawColor] = useState<string>('#1E3A5F');
   const [drawingsByQ, setDrawingsByQ] = useState<Record<string, DrawStroke[]>>({});
-  const [eliminatedByQ, setEliminatedByQ] = useState<Record<string, OptionKey[]>>({});
   const [showPalette, setShowPalette] = useState<boolean>(false);
   const [isFullscreenQuiz, setIsFullscreenQuiz] = useState<boolean>(false);
   const quizContainerRef = useRef<HTMLDivElement>(null);
@@ -180,7 +179,6 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
     quiz: ActiveQuizConfig;
     currentIndex: number;
     answers: Record<string, OptionKey>;
-    eliminatedByQ?: Record<string, OptionKey[]>;
     elapsedSeconds: number;
     savedAt: string;
   } | null>(() => {
@@ -196,8 +194,6 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
   });
   const elapsedRef = useRef<number>(0);
   elapsedRef.current = elapsedSeconds;
-  const eliminatedRef = useRef<Record<string, OptionKey[]>>({});
-  eliminatedRef.current = eliminatedByQ;
 
   const exitFullscreenLandscape = async () => {
     try {
@@ -304,7 +300,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
     return () => window.clearInterval(interval);
   }, [activeQuiz, isFinished]);
 
-  // Autosave active quiz progress on navigation/answer/elimination changes (NOT every second!)
+  // Autosave active quiz progress on navigation/answer changes (NOT every second!)
   useEffect(() => {
     if (!activeQuiz || isFinished) return;
     try {
@@ -312,7 +308,6 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
         quiz: activeQuiz,
         currentIndex,
         answers,
-        eliminatedByQ,
         elapsedSeconds: elapsedRef.current,
         savedAt: new Date().toISOString(),
       };
@@ -320,7 +315,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
     } catch {
       // ignore storage quota errors
     }
-  }, [activeQuiz, isFinished, currentIndex, answers, eliminatedByQ]);
+  }, [activeQuiz, isFinished, currentIndex, answers]);
 
   // Throttle elapsedSeconds persistence to every 15 seconds to avoid 1 Hz JSON serialization lag
   useEffect(() => {
@@ -330,7 +325,6 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
         quiz: activeQuiz,
         currentIndex,
         answers,
-        eliminatedByQ: eliminatedRef.current,
         elapsedSeconds,
         savedAt: new Date().toISOString(),
       };
@@ -388,21 +382,11 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
     setCurrentIndex(0);
     setAnswers({});
     setOutcomes({});
-    setEliminatedByQ({});
     setShowPalette(false);
     setElapsedSeconds(0);
     setIsFinished(false);
     recordedExamRef.current = false;
   }
-
-  const handleToggleEliminate = (qId: string, opt: OptionKey, e: React.MouseEvent) => {
-    e.stopPropagation();
-    setEliminatedByQ((prev) => {
-      const list = prev[qId] ?? [];
-      const next = list.includes(opt) ? list.filter((x) => x !== opt) : [...list, opt];
-      return { ...prev, [qId]: next };
-    });
-  };
 
   const handleStartSelectedTest = () => {
     if (previewQuestions.length === 0) return;
@@ -688,7 +672,6 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                     Math.min(savedSnapshot.currentIndex, savedSnapshot.quiz.questions.length - 1)
                   );
                   setAnswers(savedSnapshot.answers);
-                  setEliminatedByQ(savedSnapshot.eliminatedByQ ?? {});
                   setElapsedSeconds(savedSnapshot.elapsedSeconds);
                   setIsFinished(false);
                   setOutcomes({});
@@ -2150,7 +2133,6 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
           {OPTION_KEYS.map((key) => {
             const isSelected = selectedOpt === key;
             const isCorrectOpt = key === currentQuestion.dogru_cevap;
-            const isEliminated = (eliminatedByQ[currentQuestion.id] ?? []).includes(key);
 
             let styleClass =
               'border-slate-200 bg-white hover:border-[#1E3A5F]/50 hover:bg-[#EEF2F7]/35 text-slate-800';
@@ -2171,17 +2153,14 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
               styleClass =
                 'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F] font-semibold ring-1 ring-[#1E3A5F]';
               badgeClass = 'bg-[#1E3A5F] text-white border-[#1E3A5F]';
-            } else if (isEliminated) {
-              styleClass =
-                'border-slate-200 bg-slate-50/60 text-slate-400 line-through opacity-70';
             }
 
             return (
-              <div key={key} className="flex items-stretch gap-2">
               <button
+                key={key}
                 onClick={() => handleSelectOption(key)}
                 disabled={isRevealed}
-                className={`flex flex-1 items-start gap-3 sm:gap-3.5 rounded-xl border p-3.5 sm:p-4 min-h-[54px] text-left text-sm sm:text-[15px] leading-snug transition active:scale-[0.99] ${styleClass} ${
+                className={`flex w-full items-start gap-3 sm:gap-3.5 rounded-xl border p-3.5 sm:p-4 min-h-[54px] text-left text-sm sm:text-[15px] leading-snug transition active:scale-[0.99] ${styleClass} ${
                   isRevealed ? 'cursor-default' : 'cursor-pointer'
                 }`}
               >
@@ -2198,22 +2177,6 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                   <XCircle className="h-5 w-5 shrink-0 text-rose-600 mt-0.5" />
                 )}
               </button>
-              {!isRevealed && (
-                <button
-                  type="button"
-                  onClick={(e) => handleToggleEliminate(currentQuestion.id, key, e)}
-                  title={isEliminated ? 'Elemeyi kaldır' : 'Şıkkı ele'}
-                  aria-label={`${key} şıkkını ${isEliminated ? 'geri al' : 'ele'}`}
-                  className={`shrink-0 w-11 rounded-xl border text-sm font-bold transition cursor-pointer ${
-                    isEliminated
-                      ? 'border-slate-300 bg-slate-200 text-slate-700'
-                      : 'border-slate-200 bg-white text-slate-400 hover:bg-rose-50 hover:text-rose-600 hover:border-rose-200'
-                  }`}
-                >
-                  ×
-                </button>
-              )}
-              </div>
             );
           })}
           </div>
