@@ -349,38 +349,39 @@ export default function App() {
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 sm:gap-3 px-4 sm:px-6 py-2.5">
           <button
             onClick={() => setActiveTab('dashboard')}
-            className="flex items-center gap-2.5 text-left min-w-0 cursor-pointer"
+            className="flex items-center gap-2.5 text-left shrink-0 cursor-pointer"
           >
             <img
               src="./ekys-logo.png"
               alt="EKYS"
               className="h-8 w-8 sm:h-9 sm:w-9 shrink-0 rounded-lg object-cover border border-[#E6E2DA]"
             />
-            <div className="min-w-0">
-              <div className="font-academic text-sm sm:text-base font-bold leading-tight text-[#1E3A5F] truncate">
+            <div className="shrink-0">
+              <div className="font-academic text-sm sm:text-base font-bold leading-tight text-[#1E3A5F] whitespace-nowrap">
                 MEB EKYS
               </div>
-              <div className="hidden sm:block text-[11px] font-medium text-[#686C74] whitespace-nowrap">
+              <div className="hidden xl:block text-[11px] font-medium text-[#686C74] whitespace-nowrap">
                 2027 Sınav Hazırlığı
               </div>
             </div>
           </button>
 
-          <nav className="hidden lg:flex items-center gap-0.5 shrink-0">
+          <nav className="hidden lg:flex items-center gap-0.5 min-w-0 overflow-x-auto no-scrollbar">
             {navItems.map((item) => {
               const isActive = activeTab === item.id;
               return (
                 <button
                   key={item.id}
                   onClick={() => setActiveTab(item.id)}
-                  className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg px-3 py-1.5 text-xs transition cursor-pointer ${
+                  className={`inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 rounded-lg px-2 xl:px-2.5 py-1.5 text-xs transition cursor-pointer ${
                     isActive
                       ? 'bg-[#EDF1F6] text-[#1E3A5F] font-semibold'
                       : 'text-[#52555A] font-medium hover:bg-[#F2EFE9] hover:text-[#1A1D21]'
                   }`}
                 >
                   {item.icon}
-                  <span>{item.label}</span>
+                  <span className="xl:hidden">{item.mobileLabel}</span>
+                  <span className="hidden xl:inline">{item.label}</span>
                   {item.badge !== undefined && (
                     <span className="rounded-full bg-[#F6F1E3] border border-[#E2D5B5] px-1.5 text-[11px] font-semibold text-[#7A5C1B] tabular-nums">
                       {item.badge}
@@ -510,7 +511,7 @@ export default function App() {
                 title="Yönetici Paneli"
               >
                 <Crown className="h-3.5 w-3.5" />
-                <span className="hidden sm:inline">Admin</span>
+                <span className="hidden xl:inline">Admin</span>
               </button>
             )}
 
@@ -543,7 +544,7 @@ export default function App() {
                 }`}
               />
               <Database className="h-3.5 w-3.5 text-[#52555A]" />
-              <span className="hidden sm:inline">
+              <span className="hidden xl:inline">
                 {aiHealth?.aiConfigured ? 'Sistem' : 'Ayarlar'}
               </span>
             </button>
