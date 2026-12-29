@@ -70,8 +70,56 @@ html.dark footer {
 html.dark .bg-white,
 html.dark .bg-\[\#FCFBF8\],
 html.dark .bg-\[\#F8F7F4\],
+html.dark .bg-\[\#F7F8FA\],
 html.dark .bg-\[\#F8F7F3\] {
   background-color: #1A202D !important;
+}
+
+html.dark .min-h-screen {
+  background-color: #12161E !important;
+}
+
+html.dark .bg-rose-50,
+html.dark .bg-rose-50\/30,
+html.dark .bg-rose-50\/45,
+html.dark .bg-rose-50\/55,
+html.dark .bg-rose-50\/60,
+html.dark .bg-rose-50\/80 {
+  background-color: #2E1D23 !important;
+}
+
+html.dark .text-rose-700,
+html.dark .text-rose-800,
+html.dark .text-rose-900,
+html.dark .text-rose-950,
+html.dark .text-rose-950\/90 {
+  color: #F4A5AE !important;
+}
+
+html.dark .bg-emerald-50,
+html.dark .bg-emerald-50\/55,
+html.dark .bg-emerald-50\/80 {
+  background-color: #162B24 !important;
+}
+
+html.dark .text-emerald-700,
+html.dark .text-emerald-800,
+html.dark .text-emerald-900,
+html.dark .text-emerald-950 {
+  color: #86DFB2 !important;
+}
+
+html.dark .bg-amber-50,
+html.dark .bg-amber-50\/50,
+html.dark .bg-amber-50\/80,
+html.dark .bg-amber-100 {
+  background-color: #2C261B !important;
+}
+
+html.dark .text-amber-700,
+html.dark .text-amber-800,
+html.dark .text-amber-900 {
+  color: #F2D27E !important;
 }
 
 html.dark .bg-\[\#F2EFE9\],

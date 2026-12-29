@@ -1,0 +1,325 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-insan-kaynaklari",
+  "modul_adi": "Okulda İnsan Kaynakları Yönetimi",
+  "test_no": 41,
+  "test_adi": "Motivasyon Kuramları ve Örgütsel Bağlılık (Test 41)",
+  "sorular": [
+    {
+      "id": "eb-t41-s01",
+      "kazanim": "Maslow'un İhtiyaçlar Hiyerarşisi basamaklarını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Abraham Maslow'un İhtiyaçlar Hiyerarşisine göre bireyin fizyolojik ve güvenlik ihtiyaçlarını karşıladıktan sonra yöneldiği, bir gruba ait olma, sevilme ve kabul görme gereksinimini ifade eden basamak aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Potansiyelini en üst düzeyde gerçekleştirmeyi anlatan kendini gerçekleştirme",
+        "B": "Mesleki statü, saygı görme ve takdir edilmeyi içeren değer ihtiyacı",
+        "C": "Sosyal (ait olma ve sevgi) ihtiyaçlar",
+        "D": "Barınma, uyku ve beslenme gibi yaşamı sürdüren fizyolojik ihtiyaçlar",
+        "E": "Tehlikeden uzak olma ve iş güvencesi arama temelli güvenlik ihtiyacı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Maslow'un piramidinde sıralama aşağıdan yukarıya fizyolojik, güvenlik, sosyal (sevgi ve ait olma), saygınlık (değer) ve kendini gerçekleştirme şeklindedir. Bir gruba ait olma ve sevilme sosyal ihtiyaçlar basamağını ifade eder. A en üst basamağı, B dördüncü basamağı, D birinciyi, E ise ikinci basamağı anlatır.",
+      "ilgili_kavramlar": [
+        "Maslow",
+        "İhtiyaçlar Hiyerarşisi",
+        "Ait Olma"
+      ]
+    },
+    {
+      "id": "eb-t41-s02",
+      "kazanim": "Herzberg'in Çift Etmen Kuramında hijyen faktörlerini ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Frederick Herzberg'in Çift Etmen Kuramına göre, eksikliğinde iş doyumsuzluğu yaratan ancak varlığında çalışanı tek başına üst düzeyde güdülemeyen ücret, fiziki çalışma koşulları ve kurum politikaları gibi unsurlara ne ad verilir?",
+      "siklar": {
+        "A": "İşin kendisi ve başarma hazzına dayanan içsel güdüleyici etmenler",
+        "B": "Örgüt içindeki gönüllü ekstra rol davranışlarını anlatan vatandaşlık",
+        "C": "Çalışanın gelecekteki performans ödülünü tarttığı araçsallık düzeyi",
+        "D": "Kurumdan ayrılma maliyetine dayalı devam bağlılığı unsurları",
+        "E": "Hijyen (koruyucu) faktörleri"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Herzberg'e göre ücret, fiziki şartlar, iş güvencesi ve kurum politikaları hijyen (koruyucu) faktörleridir; yoklukları doyumsuzluğa yol açar fakat varlıkları doğrudan yüksek motivasyon sağlamaz. A takdir ve sorumluluk gibi güdüleyicileri, B vatandaşlığı, C Vroom'un kavramını, D ise bağlılık türünü ifade eder.",
+      "ilgili_kavramlar": [
+        "Herzberg",
+        "Çift Etmen Kuramı",
+        "Hijyen Faktörleri"
+      ]
+    },
+    {
+      "id": "eb-t41-s03",
+      "kazanim": "Vroom'un Beklenti Kuramı bileşenlerini tanıma",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Victor Vroom'un Beklenti Kuramında motivasyon düzeyini belirleyen formülün 'Beklenti × Araçsallık × Değerlik' şeklinde çarpım esasına dayanması nedeniyle, bu üç değişkenden herhangi birinin sıfır olması durumunda motivasyon düzeyine ne olur?",
+      "siklar": {
+        "A": "Diğer iki değişken yüksekse motivasyon ortalama düzeyde kalır",
+        "B": "Motivasyon sıfır olur",
+        "C": "Önceki dönemlerdeki başarı hatıralarıyla motivasyon hızla yükselir",
+        "D": "Yalnızca değerlik yüksek olduğunda motivasyon kesintisiz sürer",
+        "E": "Çalışanın beklenti algısı kendiliğinden en yüksek seviyeye ulaşır"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Vroom'un Beklenti Kuramında Beklenti, Araçsallık ve Değerlik (Valens) arasında toplamsal değil çarpımsal bir ilişki vardır. Bu nedenle üç bileşenden herhangi biri sıfır olduğunda çarpım sonucu gereği motivasyon da sıfırlanır. A, C, D ve E çarpımsal mantıkla çeliştiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Vroom",
+        "Beklenti Kuramı",
+        "Valens"
+      ]
+    },
+    {
+      "id": "eb-t41-s04",
+      "kazanim": "Meyer-Allen duygusal bağlılık türünü tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Meyer ve Allen'ın örgütsel bağlılık modelinde; çalışanın kurumun amaç ve değerlerini içselleştirmesi, kendini örgüte ait hissetmesi ve 'istediği için' okulda kalmaya devam etmesi aşağıdaki bağlılık türlerinden hangisiyle ifade edilir?",
+      "siklar": {
+        "A": "Duygusal bağlılık",
+        "B": "Ayrılmanın getireceği ekonomik maliyete dayanan devam bağlılığı",
+        "C": "Ahlaki yükümlülük ve vefa duygusuna dayanan normatif bağlılık",
+        "D": "Dışsal denetim ve ceza korkusuyla oluşan yüzeysel uyum davranışı",
+        "E": "Çalışanın iş dışı seçeneklerini gözetmeyen zorunlu görev alışkanlığı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Duygusal bağlılık, çalışanın örgütle özdeşleşerek gönülden ve istediği için kurumda kalmasını ifade eden en değerli bağlılık türüdür. B seçeneğindeki devam bağlılığı mecburiyet ve maliyeti, C'deki normatif bağlılık vefa ve ahlaki görevi esas alır. D ve E ise örgütsel bağlılık modeli içinde yer almaz.",
+      "ilgili_kavramlar": [
+        "Meyer ve Allen",
+        "Duygusal Bağlılık",
+        "Örgütsel Bağlılık"
+      ]
+    },
+    {
+      "id": "eb-t41-s05",
+      "kazanim": "Herzberg'in güdüleyici ve hijyen faktörlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Herzberg'in Çift Etmen Kuramına göre, bir okulda öğretmenleri doğrudan motive eden 'güdüleyici (motive edici)' faktörler arasında aşağıdakilerden hangileri yer alır?\nI. Başarı ve yapılan işten duyulan tatmin\nII. Takdir edilme ve tanınma\nIII. Sorumluluk alma ve mesleki gelişim fırsatı\nIV. Aylık ücret ve okul binasının ısınma koşulları",
+      "siklar": {
+        "A": "I ve II",
+        "B": "II ve IV",
+        "C": "I, III ve IV",
+        "D": "I, II ve III",
+        "E": "III ve IV"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Herzberg'in kuramında başarı (I), takdir edilme/tanınma (II) ve sorumluluk alma ile gelişim fırsatı (III) doğrudan güdüleyici faktörlerdir. Ücret ve fiziki ısınma koşulları (IV) ise doyumsuzluğu gideren hijyen faktörleridir. Dolayısıyla IV'ü içeren B, C, E ve eksik kalan A seçeneği yanlıştır.",
+      "ilgili_kavramlar": [
+        "Herzberg",
+        "Güdüleyici Faktörler",
+        "Hijyen Faktörleri"
+      ]
+    },
+    {
+      "id": "eb-t41-s06",
+      "kazanim": "McClelland'ın Başarma İhtiyacı Kuramı boyutlarını kavrama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "David McClelland'ın sonradan öğrenildiğini savunduğu Başarma İhtiyacı Kuramında yer alan üç temel ihtiyaç aşağıdakilerden hangileridir?\nI. Başarma ihtiyacı\nII. Güç kazanma ihtiyacı\nIII. İlişki kurma (bağlanma) ihtiyacı",
+      "siklar": {
+        "A": "I ve II",
+        "B": "I ve III",
+        "C": "I, II ve III",
+        "D": "II ve III",
+        "E": "Yalnız I"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "McClelland'ın kuramına göre bireylerin iş yaşamındaki motivasyonunu şekillendiren üç temel öğrenilmiş ihtiyaç; başarma ihtiyacı (I), güç kazanma/etkileme ihtiyacı (II) ve ilişki kurma/bağlanma ihtiyacıdır (III). Bu nedenle üç öncülden herhangi birini dışarıda bırakan A, B, D ve E seçenekleri eksiktir.",
+      "ilgili_kavramlar": [
+        "McClelland",
+        "Başarma İhtiyacı",
+        "Güç ve İlişki"
+      ]
+    },
+    {
+      "id": "eb-t41-s07",
+      "kazanim": "Adams'ın Eşitlik Kuramı tepkilerini analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "J. Stacy Adams'ın Eşitlik Kuramına göre, kendi girdi-çıktı oranını aynı okuldaki başka bir öğretmenle kıyaslayıp kendisinin daha az ödüllendirildiğini düşünen bir öğretmende aşağıdakilerden hangilerinin görülmesi beklenir?\nI. Gösterdiği çabayı ve iş verimini düşürmesi\nII. Ödüllerin veya ücretin artırılmasını talep etmesi\nIII. Kıyaslama yaptığı referans kişiyi değiştirmesi",
+      "siklar": {
+        "A": "I, II ve III",
+        "B": "I ve II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "Yalnız I"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Adams'a göre eşitsizlik algılayan çalışan bu gerilimi azaltmak için girdisini/çabasını düşürebilir (I), çıktının artırılmasını talep edebilir (II), referans aldığı kişiyi değiştirebilir (III) veya kurumdan ayrılabilir. Verilen üç tepkinin tamamı kuramla uyumlu olduğu için diğer seçenekler eksiktir.",
+      "ilgili_kavramlar": [
+        "Adams",
+        "Eşitlik Kuramı",
+        "Girdi-Çıktı Oranı"
+      ]
+    },
+    {
+      "id": "eb-t41-s08",
+      "kazanim": "Örgütsel vatandaşlık davranışının özelliklerini belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Bir okulda sergilenen 'örgütsel vatandaşlık davranışı' ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Resmî görev tanımının ötesinde gönüllü ekstra rol davranışlarıdır.\nII. Doğrudan resmî ödül veya ceza sistemine bağlanması zorunludur.\nIII. Okulun etkililiğine ve iş birliği iklimine olumlu katkı sağlar.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "II ve III",
+        "D": "I ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Örgütsel vatandaşlık, gönüllü ve resmî görev tanımının ötesindeki ekstra rol davranışlarıdır (I) ve okulun iş birliği iklimini güçlendirir (III). Ancak bu davranışlar doğrudan resmî ödül veya ceza sisteminin zorunlu parçası değildir; gönüllülük esastır (II yanlıştır). Bu yüzden B, C, E ve eksik A yanlıştır.",
+      "ilgili_kavramlar": [
+        "Örgütsel Vatandaşlık",
+        "Ekstra Rol Davranışı",
+        "Gönüllülük"
+      ]
+    },
+    {
+      "id": "eb-t41-s09",
+      "kazanim": "Meyer-Allen bağlılık türlerini özellikleriyle eşleştirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Meyer ve Allen'ın örgütsel bağlılık modelindeki üç bağlılık türüyle ilgili aşağıdaki eşleştirmelerden hangileri doğrudur?\nI. Duygusal bağlılık — İstediği için okulda kalır.\nII. Devam bağlılığı — Ayrılmanın maliyeti yüksek olduğu için kalır.\nIII. Normatif bağlılık — Ahlaki görev ve vefa duygusuyla kalır.",
+      "siklar": {
+        "A": "I ve II",
+        "B": "I, II ve III",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "Yalnız I"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Meyer ve Allen modelinde duygusal bağlılık istek ve özdeşleşmeye (I), devam bağlılığı zorunluluk ve ayrılma maliyetine (II), normatif bağlılık ise ahlaki yükümlülük ve vefa duygusuna (III) dayanır. Dolayısıyla üç eşleştirmenin tamamı doğrudur ve eksik olan A, C, D, E seçenekleri yanlıştır.",
+      "ilgili_kavramlar": [
+        "Duygusal Bağlılık",
+        "Devam Bağlılığı",
+        "Normatif Bağlılık"
+      ]
+    },
+    {
+      "id": "eb-t41-s10",
+      "kazanim": "Kapsam ve süreç motivasyon kuramlarını sınıflandırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Motivasyon kuramları genellikle 'Kapsam (İçerik)' ve 'Süreç' kuramları olarak ikiye ayrılır. Aşağıdakilerden hangileri bireyin nasıl motive olduğunu açıklamaya çalışan 'süreç kuramları' arasında yer alır?\nI. Vroom'un Beklenti Kuramı\nII. Adams'ın Eşitlik Kuramı\nIII. Maslow'un İhtiyaçlar Hiyerarşisi",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Süreç kuramları bireyin davranışının nasıl yönlendirildiğine ve sürdürüldüğüne odaklanır; Vroom'un Beklenti Kuramı (I) ve Adams'ın Eşitlik Kuramı (II) süreç kuramlarıdır. Maslow'un İhtiyaçlar Hiyerarşisi (III) ise insanı neyin motive ettiğine odaklanan bir kapsam (içerik) kuramıdır. Bu nedenle diğer şıklar elenir.",
+      "ilgili_kavramlar": [
+        "Süreç Kuramları",
+        "Kapsam Kuramları",
+        "Vroom ve Adams"
+      ]
+    },
+    {
+      "id": "eb-t41-s11",
+      "kazanim": "Vroom'un Beklenti Kuramını okul senaryosunda yorumlama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okul müdürü, yeni bir STEM projesi yürütmek isteyen öğretmenlere 'Proje çok başarılı olursa bile kurumda takdir, teşekkür belgesi veya herhangi bir ödül verilmesi mümkün değil.' açıklamasını yapar. Öğretmenler projeyi değerli bulmalarına ve başarabileceklerine inanmalarına rağmen isteklerini kaybederler. Vroom'un kuramına göre burada sıfırlanan değişken hangisidir?",
+      "siklar": {
+        "A": "Öğretmenin çabasının başarı getireceğine dair inancı olan beklenti",
+        "B": "Öğretmenlerin başlangıçtaki içsel mesleki yeterlik algısı",
+        "C": "Okulun fiziki şartlarına yönelik hijyen faktörü beklentisi",
+        "D": "Araçsallık (performansın ödüle dönüşeceği inancı)",
+        "E": "Öğrencilerin derse yönelik dışsal pekiştireç gereksinimi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Öğretmenler projeyi başarabileceklerine inanıyor (beklenti yüksek) ve projeyi değerli görüyorlar (valens yüksek). Ancak yüksek performansın herhangi bir ödüle veya takdire yol açmayacağı belirtildiği için sıfırlanan bileşen araçsallıktır. A beklentiyi, B yeterliği, C hijyeni, E ise öğrenciyi ifade ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Araçsallık",
+        "Vroom",
+        "Motivasyon"
+      ]
+    },
+    {
+      "id": "eb-t41-s12",
+      "kazanim": "Herzberg'in kuramıyla maaş ve fiziki şart beklentisini açıklama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yeni atanan bir okul müdürü, öğretmenlerin motivasyonunu en üst düzeye çıkarmak için yalnızca okulun boyasını yeniler, öğretmenler odasına yeni koltuklar alır ve çay-kahve imkânlarını iyileştirir. Ancak bir dönem sonra öğretmenlerin derse ve projelere olan isteğinde kayda değer bir artış olmaz. Herzberg'e göre bu durumun temel nedeni aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Müdürün öğretmenlere yönelik devamsızlık denetimini artırmaması",
+        "B": "Fiziki şartlar hijyen faktörüdür, tek başına motive etmez",
+        "C": "Öğretmenlerin mesleki gelişim yerine sadece ücreti önemsemesi",
+        "D": "Kurumdaki tüm öğretmenlerin devam bağlılığının zayıf olması",
+        "E": "Fiziki iyileştirmelerin her okulda daima ters etki yaratması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Herzberg'in Çift Etmen Kuramına göre boya, mobilya ve ikram gibi fiziki çalışma koşulları hijyen faktörüdür; sadece doyumsuzluğu önler, tek başına yüksek motivasyon yaratmaz. Gerçek motivasyon için takdir, sorumluluk ve başarı fırsatları gerekir. A, C, D ve E kuramsal açıklamayla örtüşmez.",
+      "ilgili_kavramlar": [
+        "Herzberg",
+        "Hijyen Faktörü",
+        "Fiziki Koşullar"
+      ]
+    },
+    {
+      "id": "eb-t41-s13",
+      "kazanim": "Adams'ın Eşitlik Kuramını öğretmen kıyaslamasında uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Aynı okulda çalışan iki öğretmenden Ayşe Öğretmen hafta sonları gönüllü etüt yapıp proje hazırlarken, benzer çabayı göstermeyen bir meslektaşının aynı övgüyü ve başarı belgesini aldığını görür. Bunun üzerine Ayşe Öğretmen artık ekstra çalışmalara katılmamaya karar verir. Bu tepkiyi en iyi açıklayan motivasyon kuramı aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Bireyin potansiyelini gerçekleştirmesini anlatan Maslow kuramı",
+        "B": "Örgüt içi yazılı olmayan kurallara uyum sağlayan bürokrasi yaklaşımı",
+        "C": "Ödev ve kural merkezli hareket etmeyi savunan deontolojik etik",
+        "D": "Çalışanın işini kaybetme kaygısına dayalı devam bağlılığı modeli",
+        "E": "Adams'ın Eşitlik Kuramı"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Ayşe Öğretmen kendi girdi/çıktı oranını meslektaşınınkiyle kıyaslamış ve haksızlık/eşitsizlik algıladığı için çabasını (girdisini) azaltarak denge kurmaya çalışmıştır. Bu davranış Adams'ın Eşitlik Kuramının tipik sonucudur. A Maslow, B bürokrasi, C etik ve D devam bağlılığı ile ilgili olduğundan yanlıştır.",
+      "ilgili_kavramlar": [
+        "Adams Eşitlik Kuramı",
+        "Algılanan Adalet",
+        "Çaba Azaltma"
+      ]
+    },
+    {
+      "id": "eb-t41-s14",
+      "kazanim": "Devam ve normatif bağlılık ayrımını senaryoda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir öğretmen, 'Aslında başka bir okula geçmeyi çok isterdim ama burada evime yakınım, ulaşım masrafım yok ve yeni bir düzen kurmak bana çok maliyetli gelecek.' diyerek görevine devam etmektedir. Bu öğretmenin okuluna duyduğu bağlılık türü Meyer ve Allen'ın sınıflamasına göre aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Devam bağlılığı",
+        "B": "Okul değerlerini içselleştirmeye dayanan yüksek duygusal bağlılık",
+        "C": "Kendisinden emeği olan müdüre duyduğu vefa kaynaklı normatif bağlılık",
+        "D": "Ekstra rol davranışlarıyla ölçülen örgütsel vatandaşlık düzeyi",
+        "E": "Ait olma ve sevilme ihtiyacına dayanan sosyal motivasyon"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Öğretmenin kurumda kalma nedeni istek veya vefa değil; ayrılmanın getireceği maliyet, ulaşım kolaylığı ve düzen değiştirme zorluğudur. Bu durum Meyer ve Allen modelinde devam bağlılığına karşılık gelir. B içselleştirmeyi, C ahlaki vefayı, D vatandaşlığı, E ise Maslow'un sosyal ihtiyacını anlatır.",
+      "ilgili_kavramlar": [
+        "Devam Bağlılığı",
+        "Ayrılma Maliyeti",
+        "Meyer ve Allen"
+      ]
+    },
+    {
+      "id": "eb-t41-s15",
+      "kazanim": "McClelland'ın başarma ihtiyacı yüksek çalışan profilini analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir okulda orta düzeyde risk içeren, somut ve ölçülebilir hedefler belirlemekten hoşlanan, yaptığı çalışmaların sonucuna dair hemen geri bildirim almak isteyen bir zümre başkanı bulunmaktadır. McClelland'ın Başarma İhtiyacı Kuramına göre bu öğretmenin aşağıdaki gereksinimlerden hangisinin baskın olduğu söylenebilir?",
+      "siklar": {
+        "A": "Çatışmadan kaçınarak herkesle uyumlu olma yönündeki bağlanma ihtiyacı",
+        "B": "İş güvencesini her şeyin önünde tutan temel güvenlik gereksinimi",
+        "C": "Başarma ihtiyacı",
+        "D": "Yalnızca başkaları üzerinde otorite kurma yönündeki güç ihtiyacı",
+        "E": "Ücret ve yan hakların yetersizliğinden kaynaklanan hijyen ihtiyacı"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Orta düzeyde risk alma, net hedeflere yönelme ve performans hakkında hızlı geri bildirim isteme McClelland'ın kuramında başarma ihtiyacı yüksek bireylerin temel özellikleridir. A bağlanma, B güvenlik (Maslow), D güç ihtiyacı ve E hijyen faktörü (Herzberg) ile ilgili olduğundan doğru yanıt değildir.",
+      "ilgili_kavramlar": [
+        "McClelland",
+        "Başarma İhtiyacı",
+        "Geri Bildirim"
+      ]
+    }
+  ]
+}

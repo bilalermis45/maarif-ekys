@@ -1,0 +1,325 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-yeterlilik",
+  "modul_adi": "Okul Yöneticisinin Yeterlilik ve Liderlik Alanları",
+  "test_no": 39,
+  "test_adi": "Eğitimde Etik, Etik İkilemler ve Yönetici Etiği (Test 39)",
+  "sorular": [
+    {
+      "id": "eb-t39-s01",
+      "kazanim": "Teleolojik (sonuçsal) etik yaklaşımını tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir eylemin ahlaki açıdan doğru olup olmadığını, eylemin kendisindeki niyetten veya kuraldan ziyade ortaya çıkardığı faydaya ve en çok sayıda kişiye sağladığı olumlu sonuca göre değerlendiren etik kuram aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Teleolojik (sonuçsal) etik",
+        "B": "Deontolojik (ödev) etiğini esas alan kuralcı yaklaşım",
+        "C": "Karakter ve erdem alışkanlıklarını önceleyen Aristotelesçi etik",
+        "D": "Kişisel sezgi ve vicdani duygulara dayalı öznelci yaklaşım",
+        "E": "Yalnızca yasal yaptırımları temel alan pozitivist hukuk görüşü"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Teleolojik (sonuçsal/faydacı) etik, eylemin doğruluğunu doğurduğu sonuçlara ve en çok kişi için en büyük yararı üretip üretmediğine bakarak yargılar. B seçeneğindeki deontolojik etik sonuçtan bağımsız ödev ve kuralları, C seçeneğindeki erdem etiği ise failin karakterini merkeze alır. D öznel sezgiyi, E ise yalnızca yasal yaptırımları esas alır.",
+      "ilgili_kavramlar": [
+        "Teleolojik Etik",
+        "Faydacı Etik",
+        "Sonuçsalcılık"
+      ]
+    },
+    {
+      "id": "eb-t39-s02",
+      "kazanim": "Deontolojik (ödev) etik kuramını ayırt etme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Immanuel Kant ile özdeşleşen; bir davranışın sonuçları ne olursa olsun evrensel ahlak yasasına ve görevin gerektirdiği ödeve uygun olmasını şart koşan etik yaklaşım aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Toplumsal faydayı en üst düzeye çıkarmayı hedefleyen sonuçsal etik",
+        "B": "Bireyin mutluluğunu ve hazzını önceleyen hedonist etik anlayışı",
+        "C": "Deontolojik (ödev) etik",
+        "D": "Durumun koşullarına göre doğruyu esneten göreceli etik yaklaşımı",
+        "E": "Çalışanın mesleki doyumunu ve verimliliğini öne çıkaran yaklaşım"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Deontolojik (ödev) etik, eylemin sonucundan bağımsız olarak evrensel ahlak kurallarına ve görevin gerektirdiği ödeve uygun hareket etmeyi temel alır. A sonuçlara ve faydaya, B hazza, D koşullara göre değişen göreceliğe, E ise örgütsel verimliliğe odaklandığı için doğru yanıt değildir.",
+      "ilgili_kavramlar": [
+        "Deontolojik Etik",
+        "Kant",
+        "Ödev Ahlakı"
+      ]
+    },
+    {
+      "id": "eb-t39-s03",
+      "kazanim": "Erdem etiği yaklaşımının temel odağını kavrama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Aristoteles geleneğinden beslenen ve okul yöneticisinin 'hangi kurala uymalıyım?' sorusundan önce 'nasıl bir insan ve yönetici olmalıyım?' sorusuna yanıt arayarak dürüstlük, adalet ve ölçülülük gibi kişilik özelliklerini merkeze alan etik yaklaşım aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kuralların harfiyen uygulanmasını savunan bürokratik kuralcılık",
+        "B": "En yüksek yarar hesabına dayanan klasik sonuçsal etik anlayışı",
+        "C": "Evrensel yasaya koşulsuz itaati gerektiren katı ödev yaklaşımı",
+        "D": "Davranışları yalnızca dışsal ödül ve cezayla açıklayan tutum",
+        "E": "Erdem etiği"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Erdem etiği, eylemden ve kurallardan çok eylemi gerçekleştiren kişinin karakterini ve dürüstlük, adalet, ölçülülük gibi yerleşik erdemlerini temel alır. A katı bürokrasiden, B sonuçsal faydacılıktan, C Kantçı ödev etiğinden, D ise davranışçı dışsal pekiştirmeden söz ettiği için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Erdem Etiği",
+        "Aristoteles",
+        "Yönetici Karakteri"
+      ]
+    },
+    {
+      "id": "eb-t39-s04",
+      "kazanim": "Etik ikilem kavramını doğru tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Bir okul yöneticisinin iki veya daha fazla olumlu değer ya da ilke arasında kaldığı, birini seçtiğinde diğerinden ödün vermek zorunda hissettiği karar verme durumu aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Hukuki yaptırım gerektiren açık bir görevi kötüye kullanma suçu",
+        "B": "Etik ikilem",
+        "C": "Kurum içi görev dağılımında yaşanan sıradan bir iletişim kazası",
+        "D": "Yöneticinin mevzuat bilgisindeki eksiklikten kaynaklanan hata",
+        "E": "Örgüt kültüründeki yazılı olmayan kurallara gösterilen uyum"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Etik ikilem, yöneticinin iki geçerli ve savunulabilir değer (örneğin adalet ile merhamet ya da doğruluk ile sadakat) arasında kalıp her seçimin bir başka değerden fedakârlık gerektirdiği durumdur. A açık bir suç, C iletişim kazası, D bilgi eksikliği, E ise kültürel uyum olduğu için etik ikilemi ifade etmez.",
+      "ilgili_kavramlar": [
+        "Etik İkilem",
+        "Değer Çatışması",
+        "Karar Verme"
+      ]
+    },
+    {
+      "id": "eb-t39-s05",
+      "kazanim": "Okul yöneticisinin karşılaştığı etik ikilem türlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Eğitim yönetiminde okul müdürlerinin karar süreçlerinde karşılaştıkları temel etik ikilem eksenleri arasında aşağıdakilerden hangileri yer alır?\nI. Adalet ve merhamet\nII. Birey ve topluluk\nIII. Doğruluk ve sadakat\nIV. Kısa vade ve uzun vade",
+      "siklar": {
+        "A": "I ve II",
+        "B": "I ve III",
+        "C": "II ve IV",
+        "D": "I, II, III ve IV",
+        "E": "III ve IV"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kidder ve eğitim yönetimi literatüründe yöneticilerin en sık karşılaştığı dört temel etik ikilem ekseni; adalet-merhamet (I), birey-topluluk (II), doğruluk-sadakat (III) ve kısa vade-uzun vade (IV) ikilemleridir. Dolayısıyla öncüllerde verilen dört eksenin dördü de doğru olduğundan A, B, C ve E seçenekleri eksik kalmaktadır.",
+      "ilgili_kavramlar": [
+        "Etik İkilem Eksenleri",
+        "Adalet",
+        "Sadakat"
+      ]
+    },
+    {
+      "id": "eb-t39-s06",
+      "kazanim": "Okul yöneticisinin etik karar alma ölçütlerini değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul müdürünün karşılaştığı zorlu bir etik ikilemi çözerken öncelik vermesi gereken temel ölçütler arasında aşağıdakilerden hangileri bulunur?\nI. Öğrencinin yüksek yararını gözetme\nII. Yürürlükteki mevzuata ve şeffaflığa uygunluk\nIII. Kararın okul dışındaki yakın çevrenin beklentilerini karşılaması",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Etik ikilemlerde okul yöneticisinin ilk pusulası öğrencinin yüksek yararı (I), mevzuat çerçevesinde eşitlik ve şeffaflıktır (II). Kararın yöneticinin yakın çevresinin beklentilerini karşılaması (III) ise tarafsızlık ve kamu yararı ilkesiyle doğrudan çelişir. Bu nedenle III içeren C, D, E ve II'yi dışlayan B yanlıştır.",
+      "ilgili_kavramlar": [
+        "Öğrencinin Yüksek Yararı",
+        "Şeffaflık",
+        "Etik Karar Verme"
+      ]
+    },
+    {
+      "id": "eb-t39-s07",
+      "kazanim": "Okulda yönetici etiği ilkelerinin yansımalarını analiz etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Bir okul yöneticisinin eğitim-öğretim süreçlerinde mesleki etik ilkelere uygun davrandığını gösteren uygulamalar arasında aşağıdakilerden hangileri sayılabilir?\nI. Öğretmenler arasında görev dağılımını nesnel ölçütlerle yapması\nII. Öğrencilere ait özel bilgileri gizlilik ilkesiyle koruması\nIII. Veli bağışlarını okul hesabına almadan elden toplaması",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Görev dağılımını nesnel ölçütlere göre yapmak (I) adalet ve eşitlik ilkesine, öğrenci bilgilerini korumak (II) gizlilik ve mahremiyet ilkesine uygundur. Veli bağışlarını kayıt dışı elden toplamak (III) ise hesap verebilirlik ve şeffaflık ilkelerini ihlal eder. Bu yüzden III içeren C ve E ile eksik A ve B yanlıştır.",
+      "ilgili_kavramlar": [
+        "Yönetici Etiği",
+        "Adalet",
+        "Gizlilik İlkesi"
+      ]
+    },
+    {
+      "id": "eb-t39-s08",
+      "kazanim": "Eğitim yönetiminde etik dışı davranış türlerini ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Okul yönetiminde etik dışı davranış olarak nitelendirilen durumlardan biri olan 'kayırmacılık' türleri arasında aşağıdakilerden hangileri yer alır?\nI. Akraba kayırmacılığı (nepotizm)\nII. Eş-dost ve hemşehri kayırmacılığı (kronizm)\nIII. Görev tanımına uygun liyakat temelli atama yapılması",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Akraba kayırmacılığı olan nepotizm (I) ve eş-dost ile yakın çevre kayırmacılığı olan kronizm (II) etik dışı davranış türlerindendir. Görev tanımına uygun liyakat temelli atama yapılması (III) ise kayırmacılığın tam zıttı olup etik yönetimin temelidir. Dolayısıyla III içeren C, D, E ve eksik A seçeneği yanlıştır.",
+      "ilgili_kavramlar": [
+        "Nepotizm",
+        "Kronizm",
+        "Kayırmacılık"
+      ]
+    },
+    {
+      "id": "eb-t39-s09",
+      "kazanim": "Etik kuramların okul kararlarına yansımasını karşılaştırma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Etik kuramların okul yönetimindeki karar alma pratiklerine yansımasıyla ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Sonuçsal etik, bir uygulamanın okul genelinde doğuracağı yararı hesaplar.\nII. Ödev etiği, sonucu olumsuz görünse bile kuralı ve doğruluğu esas alır.\nIII. Erdem etiği, yalnızca yazılı disiplin cezalarını artırmayı önerir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Sonuçsal etik eylemin üreteceği toplam yarara odaklanır (I). Ödev etiği sonuçtan bağımsız evrensel kurallara ve doğruluğa bağlı kalır (II). Erdem etiği ise disiplin cezalarını artırmayı değil, yöneticinin dürüstlük ve adalet gibi karakter niteliklerini geliştirmesini önerdiği için III yanlıştır. Bu nedenle A, B, C ve D elenir.",
+      "ilgili_kavramlar": [
+        "Sonuçsal Etik",
+        "Ödev Etiği",
+        "Erdem Etiği"
+      ]
+    },
+    {
+      "id": "eb-t39-s10",
+      "kazanim": "Etik liderlik davranışlarını belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Bir okul yöneticisinin okulda etik bir iklim oluşturabilmesi için sergilemesi beklenen davranışlar arasında aşağıdakilerden hangileri yer alır?\nI. Karar süreçlerinde tüm paydaşlara eşit mesafede durmak\nII. Hata yaptığında sorumluluğu üstlenmek ve şeffaf davranmak\nIII. Öğretmenlerin etik olmayan davranışlarını kurum imajı için gizlemek",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Etik iklim oluşturmada yöneticinin tarafsızlığı (I) ve hesap verebilirliği ile dürüstlüğü (II) belirleyicidir. Etik ihlalleri kurum imajını korumak adına gizlemek (III) ise örtbas etmeye ve etik kültürün aşınmasına yol açar. Bu nedenle III'ü içeren D ve E ile tek başına eksik kalan A ve B seçenekleri yanlıştır.",
+      "ilgili_kavramlar": [
+        "Etik İklim",
+        "Etik Liderlik",
+        "Hesap Verebilirlik"
+      ]
+    },
+    {
+      "id": "eb-t39-s11",
+      "kazanim": "Adalet ve merhamet ikilemini bir okul senaryosunda çözümleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okul müdürü Hakan Bey, sınavda kopya çekerken yakalanan ancak ailesi ağır ekonomik ve sağlık sorunları yaşayan son sınıf öğrencisiyle ilgili karar verecektir. Yönetmelik disiplin cezası öngörürken sınıf rehber öğretmeni öğrencinin özel durumunun dikkate alınmasını ister. Hakan Bey'in bu durumda yaşadığı etik ikilem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Yalnızca bireysel çıkar ile kurumsal kârlılık arasındaki gerilim",
+        "B": "Adalet ile merhamet ikilemi",
+        "C": "Yasal mevzuata uyum ile yöneticinin kişisel kariyer kaygısı",
+        "D": "Kısa vadeli bütçe dengesi ile uzun vadeli yatırım planlaması",
+        "E": "Teknolojik gelişme ile geleneksel öğretim alışkanlığı çatışması"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Burada bir yanda kuralların herkese eşit ve tutarlı uygulanmasını gerektiren adalet, diğer yanda öğrencinin ağır özel koşullarını gözetme isteğini yansıtan merhamet vardır. A kârlılıkla, C kariyerle, D bütçeyle, E ise teknolojiyle ilgili olduğundan senaryodaki temel etik ikilemi karşılamaz.",
+      "ilgili_kavramlar": [
+        "Adalet ve Merhamet",
+        "Etik İkilem",
+        "Disiplin Kararı"
+      ]
+    },
+    {
+      "id": "eb-t39-s12",
+      "kazanim": "Doğruluk ve sadakat ikilemini okul örneğinde değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Müdür yardımcısı Selin Hanım, okulun yakın arkadaşı olan diğer bir müdür yardımcısının nöbet çizelgesini kasıtlı biçimde bazı öğretmenlerin lehine değiştirdiğini fark eder. Arkadaşı durumu kimseye söylememesini rica eder. Selin Hanım'ın yaşadığı bu durum aşağıdaki etik ikilem türlerinden hangisine örnektir?",
+      "siklar": {
+        "A": "Kurumsal verimlilik ile bireysel performans değerlendirme çatışması",
+        "B": "Öğrenci başarısı ile öğretmenlerin mesleki özerkliği gerilimi",
+        "C": "Kısa vadeli planlama ile uzun vadeli stratejik hedef uyuşmazlığı",
+        "D": "Merkezi yönetim talimatları ile yerel veli beklentisi ayrılığı",
+        "E": "Doğruluk ile sadakat ikilemi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Selin Hanım bir yandan haksızlığı açıkça bildirerek doğru ve dürüst davranma sorumluluğu, diğer yandan arkadaşına duyduğu kişisel bağlılık (sadakat) arasında kalmıştır. A verimlilik, B özerklik, C stratejik planlama, D ise merkezi-yerel beklenti farkı ile ilgili olduğundan doğru yanıt değildir.",
+      "ilgili_kavramlar": [
+        "Doğruluk ve Sadakat",
+        "Etik İkilem",
+        "Dürüstlük"
+      ]
+    },
+    {
+      "id": "eb-t39-s13",
+      "kazanim": "Deontolojik etik bakış açısıyla karar örneğini belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir lise müdürü, okula yüksek miktarda bağış yapacağını belirten bir velinin çocuğunu kontenjan dışı ve sıraya uymadan istediği şubeye almayı reddeder. 'Sonucu okula maddi katkı sağlasa bile kurallar herkes için geçerlidir ve eşitlik ilkesi çiğnenemez.' diyen bu müdür aşağıdaki etik kuramlardan hangisine göre hareket etmiştir?",
+      "siklar": {
+        "A": "Deontolojik (ödev) etiği",
+        "B": "Faydayı öne çıkaran klasik sonuçsal (teleolojik) etik kuramı",
+        "C": "Duruma göre kural esnetmeyi savunan pragmatik çıkar yaklaşımı",
+        "D": "Bireysel sezgileri merkeze alan öznelci değer kuramı",
+        "E": "Maliyet-fayda analizine dayanan iktisadi verimlilik yaklaşımı"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Müdür, okulun elde edeceği büyük maddi kazanç (olumlu sonuç) yerine evrensel eşitlik kuralına ve görev ödevine bağlı kalarak karar vermiştir. Bu yaklaşım deontolojik (ödev) etiğin doğrudan göstergesidir. B ve E sonuç/maliyet hesabını, C çıkara göre esnetmeyi, D ise kişisel sezgiyi öne çıkardığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "Deontolojik Etik",
+        "Eşitlik İlkesi",
+        "Kuralcılık"
+      ]
+    },
+    {
+      "id": "eb-t39-s14",
+      "kazanim": "Okul yönetiminde etik ve yasal karar ilişkisini ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Mevzuatta açıkça yasaklanmamış olmasına rağmen bir okul müdürünün, okulun sosyal medya hesabını yalnızca kendi yakınındaki öğretmenlerin etkinliklerini öne çıkarmak için kullanması öğretmenler arasında huzursuzluk yaratır. Bu durum hakkında aşağıdaki yargılardan hangisi **söylenemez**?",
+      "siklar": {
+        "A": "Davranış yasal açıdan suç olmasa bile etik açıdan sorunludur",
+        "B": "Okuldaki eşitlik ve adalet algısının zedelenmesine yol açar",
+        "C": "Yönetici etik açıdan da tamamen kusursuz davranmıştır",
+        "D": "Kurum içi güven iklimini ve öğretmen motivasyonunu düşürür",
+        "E": "Etik ilkeler yazılı mevzuattan daha geniş bir sorumluluk alanı çizer"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Bir davranışın mevzuatta açıkça yasaklanmamış olması onun etik olduğu anlamına gelmez; etik ilkeler hukuktan daha geniş bir sorumluluk alanı kapsar (E). A, B ve D bu durumun doğal ve doğru sonuçlarıdır. Müdürün etik açıdan kusursuz davrandığını söyleyen C yargısı ise adalet ve tarafsızlık ilkelerine açıkça aykırıdır.",
+      "ilgili_kavramlar": [
+        "Etik ve Hukuk",
+        "Tarafsızlık",
+        "Güven İklimi"
+      ]
+    },
+    {
+      "id": "eb-t39-s15",
+      "kazanim": "Birey ve topluluk ikilemini senaryo üzerinde çözme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okulda sürekli yüksek sesle ders işleyip diğer sınıfların dikkatini dağıtan bir öğretmene yönelik çok sayıda şikâyet gelmiştir. Öğretmen bu yöntemin kendi dersinde öğrenci katılımını artırdığını savunurken müdür tüm okulun öğrenme ortamının zarar gördüğünü düşünmektedir. Müdürün çözüm ararken yaşadığı ikilem aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kısa vadeli akademik başarı ile uzun vadeli sosyal gelişim farkı",
+        "B": "Öğretmenler arası kıdem üstünlüğü ile mesleki yeterlik kıyaslaması",
+        "C": "Akraba kayırmacılığı ile profesyonel işe alım süreçleri çatışması",
+        "D": "Birey ile topluluk ikilemi",
+        "E": "Mevzuata bağlı karar verme ile dış kaynaklı siyasi baskı gerilimi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Senaryoda bir tek öğretmenin kendi sınıfı için benimsediği yöntem ile okulun genelindeki tüm sınıfların ortak öğrenme hakkı karşı karşıya gelmektedir. Bu durum birey-topluluk ikileminin tipik bir örneğidir. A zaman ekseni, B kıdem, C kayırmacılık, E ise siyasi baskı ile ilgili olduğundan doğru cevap değildir.",
+      "ilgili_kavramlar": [
+        "Birey ve Topluluk",
+        "Etik İkilem",
+        "Ortak Yarar"
+      ]
+    }
+  ]
+}

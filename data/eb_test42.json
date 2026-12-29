@@ -1,0 +1,325 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-insan-kaynaklari",
+  "modul_adi": "Okulda İnsan Kaynakları Yönetimi",
+  "test_no": 42,
+  "test_adi": "Çatışma Yönetimi, Örgütsel Adalet ve Mobbing (Test 42)",
+  "sorular": [
+    {
+      "id": "eb-t42-s01",
+      "kazanim": "Çatışma yönetiminde tümleştirme stilini tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Rahim ve Thomas-Kilmann çatışma yönetimi stillerinden; tarafların sorunları açıkça konuşarak ortak çıkarları gözetip her iki tarafın da kazandığı (kazan-kazan) kalıcı çözümler ürettiği en etkili stil aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Tarafların birbirine belirli ölçüde taviz verdiği uzlaşma yaklaşımı",
+        "B": "Kriz anlarında otoriteye dayalı karar verilen hükmetme stratejisi",
+        "C": "Sorunu geçici olarak erteleyip görmezden gelme temelli kaçınma",
+        "D": "Tümleştirme (iş birliği)",
+        "E": "Kendi beklentisinden vazgeçip karşı tarafı kabul eden uyma stili"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Tümleştirme (iş birliği) stili, yüksek kendine ilgi ve yüksek başkasına ilgi düzeyine sahip olup tarafların açık iletişimle kazan-kazan sonucu üretmesini sağlar; uzun vadede en etkili çözümdür. A orta yolu bulmayı, B kazan-kaybet yaklaşımını, C ertelemeyi, E ise tek taraflı fedakârlığı ifade eder.",
+      "ilgili_kavramlar": [
+        "Tümleştirme",
+        "Kazan-Kazan",
+        "Çatışma Yönetimi"
+      ]
+    },
+    {
+      "id": "eb-t42-s02",
+      "kazanim": "Hükmetme (rekabet) çatışma stilinin temel özelliğini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Çatışma yönetimi stillerinden hangisinde yönetici veya taraf kendi ilgi ve beklentisini en üst düzeyde tutar, karşı tarafın görüşlerini dikkate almaz ve genellikle 'kazan-kaybet' mantığıyla hareket eder?",
+      "siklar": {
+        "A": "Hükmetme (rekabet)",
+        "B": "Karşılıklı anlayış ve ortak çözüm aramaya dayalı tümleştirme stili",
+        "C": "İlişkiyi bozmamak için kendi isteğinden vazgeçilen uyma yaklaşımı",
+        "D": "Her iki tarafın da eşit taviz vererek buluştuğu uzlaşma stratejisi",
+        "E": "Konunun önemsiz olduğu durumlarda seçilen pasif kaçınma tutumu"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Hükmetme (rekabet/zorlama) stilinde birey kendi çıkarını öne çıkarır, karşı tarafı göz ardı eder ve kazan-kaybet sonucunu benimser; daha çok acil kriz ve güvenlik durumlarında kullanılır. B tümleştirme, C uyma, D uzlaşma ve E kaçınma stilleri ise farklı ilgi düzeylerini temsil ettiğinden yanlıştır.",
+      "ilgili_kavramlar": [
+        "Hükmetme",
+        "Kazan-Kaybet",
+        "Çatışma Stilleri"
+      ]
+    },
+    {
+      "id": "eb-t42-s03",
+      "kazanim": "Mobbing (psikolojik yıldırma) kavramının temel ölçütlerini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "İş yerinde bir veya birden fazla kişi tarafından belirli bir çalışana yönelik kasıtlı, sistematik biçimde sürdürülen dışlama, küçük düşürme ve baskı sürecinin 'mobbing (psikolojik yıldırma)' sayılabilmesi için literatürde kabul edilen asgari süre kuralı genellikle nedir?",
+      "siklar": {
+        "A": "Tek bir tartışmada yüksek sesle karşılık verilmiş olması yeterlidir",
+        "B": "Üst üste en az iki hafta boyunca görev değişikliği yapılmasıdır",
+        "C": "En az 6 ay sürmesi",
+        "D": "Yalnızca yöneticiden çalışana doğru üç gün süren eleştiridir",
+        "E": "Meslektaşlar arasında yaşanan bir defalık iletişim kopukluğudur"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Heinz Leymann ve ilgili literatüre göre mobbing (psikolojik yıldırma), kasıtlı ve sistematik olarak en az 6 ay boyunca haftada en az bir kez tekrarlanan düşmanca tutum ve dışlama sürecidir. Tek seferlik tartışmalar (A), kısa süreli eleştiriler (B, D) veya iletişim kopuklukları (E) mobbing olarak tanımlanmaz.",
+      "ilgili_kavramlar": [
+        "Mobbing",
+        "Psikolojik Yıldırma",
+        "Sistematik Baskı"
+      ]
+    },
+    {
+      "id": "eb-t42-s04",
+      "kazanim": "Örgütsel adalet türlerinden dağıtım adaletini tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Örgütsel adalet kuramında; ek ders, nöbet, başarı belgesi, ödül ve görev gibi kazanımların çalışanlara ne derece adil paylaştırıldığına yönelik algıyı ifade eden boyut aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Karar alınırken kullanılan kuralların nesnelliğini ölçen süreç adaleti",
+        "B": "Yöneticinin iletişimde gösterdiği saygıyı anlatan etkileşim adaleti",
+        "C": "Kurumun yazılı mevzuata harfiyen uymasını anlatan bürokratik uyum",
+        "D": "Çalışanın örgüte karşı geliştirdiği gönüllü vatandaşlık tutumu",
+        "E": "Dağıtım (dağıtımsal) adaleti"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Dağıtımsal adalet, ödül, kaynak, görev ve sorumluluk gibi çıktıların çalışanlar arasında hakkaniyetli paylaşılıp paylaşılmadığına dair algıdır. A süreç adaleti (karar mekanizmalarının adilliği), B etkileşim adaleti (iletişimde saygı ve bilgilendirme), C bürokratik uyum ve D vatandaşlık kavramlarıdır.",
+      "ilgili_kavramlar": [
+        "Dağıtım Adaleti",
+        "Örgütsel Adalet",
+        "Hakkaniyet"
+      ]
+    },
+    {
+      "id": "eb-t42-s05",
+      "kazanim": "Örgütsel adaletin üç boyutunu ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Alanyazında yaygın olarak kabul edilen örgütsel adaletin temel boyutları arasında aşağıdakilerden hangileri yer alır?\nI. Dağıtımsal adalet\nII. İşlemsel (süreç) adalet\nIII. Etkileşimsel adalet",
+      "siklar": {
+        "A": "I ve II",
+        "B": "I, II ve III",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "Yalnız I"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Örgütsel adalet üç temel boyutta incelenir: çıktıların hakkaniyetini ifade eden dağıtımsal adalet (I), karar alma kurallarının tarafsızlığını anlatan işlemsel/süreç adaleti (II) ve yöneticinin iletişimde gösterdiği saygı ile açıklamaları kapsayan etkileşimsel adalet (III). Diğer şıklar eksiktir.",
+      "ilgili_kavramlar": [
+        "Örgütsel Adalet",
+        "İşlemsel Adalet",
+        "Etkileşimsel Adalet"
+      ]
+    },
+    {
+      "id": "eb-t42-s06",
+      "kazanim": "Çatışma yönetimi stillerinin kullanım koşullarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Çatışma yönetimi stillerinin etkili kullanılabileceği durumlara ilişkin aşağıdaki ifadelerden hangileri doğrudur?\nI. Tümleştirme stili, karmaşık sorunlarda kalıcı çözüm üretmek için uygundur.\nII. Hükmetme stili, acil kriz ve güvenlik tehditlerinde hızlı karar almak için kullanılabilir.\nIII. Kaçınma stili, tüm önemli okul sorunlarını çözmede en etkili uzun vadeli yoldur.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Tümleştirme karmaşık sorunlarda en etkili kalıcı çözümdür (I). Hükmetme ise acil krizlerde ve hızlı müdahale gerektiren güvenlik durumlarında işe yarayabilir (II). Kaçınma önemli sorunları çözmez, sadece erteler ve büyütür; bu yüzden III yanlıştır. III'ü içeren C ve E ile eksik A ve B elenir.",
+      "ilgili_kavramlar": [
+        "Tümleştirme",
+        "Hükmetme",
+        "Kaçınma"
+      ]
+    },
+    {
+      "id": "eb-t42-s07",
+      "kazanim": "Mobbing davranışlarını sıradan iş çatışmasından ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Aşağıdakilerden hangileri bir okulda yaşanan olumsuz davranışların mobbing (psikolojik yıldırma) kapsamında değerlendirilmesini sağlayan ayırt edici özelliklerdendir?\nI. Tekrarlayıcı ve sistematik olması\nII. Kasıtlı olarak kişiyi yıldırma veya dışlama amacı taşıması\nIII. Bir defaya mahsus fikir ayrılığı yaşanması",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I ve II"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Mobbingin temel belirleyicileri davranışın sistematik/tekrarlayıcı biçimde sürmesi (I) ve kasıtlı olarak hedef kişiyi dışlama veya yıldırma amacı taşımasıdır (II). Bir defaya mahsus fikir ayrılığı veya tartışma (III) mobbing değil normal iş çatışmasıdır. Bu nedenle III içeren C ve D ile eksik A ve B yanlıştır.",
+      "ilgili_kavramlar": [
+        "Mobbing Ölçütleri",
+        "Sistematiklik",
+        "İş Çatışması"
+      ]
+    },
+    {
+      "id": "eb-t42-s08",
+      "kazanim": "Çatışmanın örgütsel sonuçlarına dair modern bakışı kavrama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Örgütsel davranışta modern (etkileşimci) çatışma yaklaşımına göre okul içi çatışmalarla ilgili aşağıdakilerden hangileri doğrudur?\nI. Belirli ve yönetilebilir düzeydeki çatışma yenilikçiliği besleyebilir.\nII. Tüm çatışmalar tamamen yok edilmeli ve bastırılmalıdır.\nIII. Aşırı düzeydeki çatışma okul iklimine ve iş birliğine zarar verir.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve III",
+        "C": "Yalnız II",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Etkileşimci/modern yaklaşıma göre uygun düzeyde yönetilen çatışma farklı görüşleri açığa çıkararak yaratıcılığı ve gelişimi destekler (I); ancak aşırıya kaçtığında iş birliğine zarar verir (III). Çatışmanın tamamen bastırılması gerektiğini savunan görüş (II) geleneksel yaklaşıma aittir. Diğer şıklar yanlıştır.",
+      "ilgili_kavramlar": [
+        "Etkileşimci Yaklaşım",
+        "Çatışmanın Yararı",
+        "Okul İklimi"
+      ]
+    },
+    {
+      "id": "eb-t42-s09",
+      "kazanim": "Süreç ve etkileşim adaleti uygulamalarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Bir okul yöneticisinin okul içi adalet algısını güçlendirmek için yaptığı aşağıdaki uygulamalardan hangileri 'etkileşimsel adalet' kapsamında değerlendirilir?\nI. Öğretmenlerle iletişim kurarken saygılı ve nazik bir dil kullanması\nII. Alınan kararların gerekçelerini ilgili öğretmenlere açıkça izah etmesi\nIII. Nöbet sayısını herkese eşit sayıda belirlemesi",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Etkileşimsel adalet; kişilerarası ilişkilerde saygı/nezaket (I) ve kararların gerekçeleri hakkında şeffaf bilgilendirme yapılmasını (II) kapsar. Nöbet sayısını herkese eşit belirlemek (III) ise kaynak ve görev paylaşımına dayalı dağıtımsal adaletin örneğidir. Bu nedenle B, C, D ve E elenir.",
+      "ilgili_kavramlar": [
+        "Etkileşimsel Adalet",
+        "Dağıtımsal Adalet",
+        "Saygı"
+      ]
+    },
+    {
+      "id": "eb-t42-s10",
+      "kazanim": "Uzlaşma ve uyma stillerinin temel farklarını belirleme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Çatışma yönetimi stillerinden 'uzlaşma' ve 'uyma' ile ilgili aşağıdaki yargılardan hangileri doğrudur?\nI. Uzlaşma stilinde her iki taraf da kendi beklentilerinin bir kısmından taviz verir.\nII. Uyma stilinde birey, ilişkiyi korumak için karşı tarafın isteğini büyük ölçüde kabul eder.\nIII. Uzlaşma stili her zaman karşı tarafı tamamen mağlup etmeyi hedefler.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve II",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Uzlaşma stilinde taraflar karşılıklı taviz vererek orta noktada buluşur (I). Uyma stilinde ise birey karşı tarafın beklentisini ön planda tutarak uyum sağlar (II). Karşı tarafı mağlup etmeyi hedefleyen stil uzlaşma değil hükmetme stilidir (III yanlıştır). Bu yüzden III'ü içeren D ve E ile eksik A, B elenir.",
+      "ilgili_kavramlar": [
+        "Uzlaşma",
+        "Uyma",
+        "Taviz"
+      ]
+    },
+    {
+      "id": "eb-t42-s11",
+      "kazanim": "Ders programı çatışmasında tümleştirme stilini ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Fen Bilimleri ve Teknoloji Tasarım zümreleri, okuldaki tek laboratuvarın aynı gün ve saatlerde kullanımına ihtiyaç duydukları için anlaşmazlığa düşer. Okul müdürü tek taraflı emir vermek yerine iki zümreyi ortak masada toplar ve blok ders düzenlemesiyle dönüşümlü kullanım planı geliştirerek iki tarafın da ihtiyacını tam karşılar. Müdürün kullandığı stil hangisidir?",
+      "siklar": {
+        "A": "Zaman kazanmak için sorunu yok sayan kaçınma yaklaşımı",
+        "B": "Otoritesini kullanarak karar dayatan hükmetme stratejisi",
+        "C": "Bir zümrenin diğerine tamamen boyun eğdiği uyma stili",
+        "D": "Sadece geçici bir erteleme sağlayan idari pasiflik tutumu",
+        "E": "Tümleştirme (iş birliği) stili"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Müdür, her iki zümreyi de sürece dâhil ederek ihtiyaçlarını tam karşılayan yaratıcı ve kalıcı bir kazan-kazan çözümü üretmiştir. Bu yaklaşım tümleştirme (iş birliği) stilinin doğrudan örneğidir. A kaçınma, B hükmetme, C uyma ve D pasiflik olduğu için senaryoyla örtüşmez.",
+      "ilgili_kavramlar": [
+        "Tümleştirme",
+        "Kazan-Kazan",
+        "Laboratuvar Paylaşımı"
+      ]
+    },
+    {
+      "id": "eb-t42-s12",
+      "kazanim": "Okulda yaşanan bir olayı mobbing açısından analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir öğretmen, okulda yaklaşık sekiz aydır her hafta kasıtlı olarak önemli duyurulardan haberdar edilmemekte, toplantılarda sözü kesilmekte ve diğer öğretmenlerin kendisiyle iletişim kurmaması yönünde baskı oluşturulmaktadır. Yaşanan bu süreci en doğru tanımlayan kavram aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğretmenler arası sağlıklı rekabete dayalı etkileşimci çatışma",
+        "B": "Örgütsel verimliliği artırmaya yönelik rutin görev rotasyonu",
+        "C": "Mobbing (psikolojik yıldırma)",
+        "D": "Yeni göreve başlayan personelin doğal uyum süreci zorluğu",
+        "E": "Kurum içi karar mekanizmalarının hızlandığı açık iletişim"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Olayın sekiz aydır (6 aydan uzun) sürmesi, her hafta tekrarlanması, kasıtlı dışlama, susturma ve iletişimi engelleme unsurlarını içermesi tipik bir mobbing (psikolojik yıldırma) tablosudur. A sağlıklı çatışma, B rotasyon, D uyum süreci ve E açık iletişim kavramları bu durumu açıklamaz.",
+      "ilgili_kavramlar": [
+        "Mobbing",
+        "Dışlama",
+        "Psikolojik Yıldırma"
+      ]
+    },
+    {
+      "id": "eb-t42-s13",
+      "kazanim": "İşlemsel (süreç) adalet ihlalini senaryoda belirleme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okulda düzenlenen yıllık ödül ve teşekkür belgesi seçimlerinde, öğretmenlerin hangi ölçütlere göre değerlendirileceği önceden duyurulmamış ve kurulun nasıl karar aldığı açıklanmamıştır. Ödül alamayan öğretmenler sonuçtan çok 'kuralların belirsizliği ve karar sürecinin kapalı olmasından' şikâyet etmektedir. Zedelediği temel boyut aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Kurum içi iletişimde nezaket göstermeyi anlatan etkileşim adaleti",
+        "B": "İşlemsel (süreç) adalet",
+        "C": "Ödül miktarının kişiden kişiye eşit bölünmesi olan dağıtım adaleti",
+        "D": "Çalışanın kurumdan ayrılma maliyetine dayanan devam bağlılığı",
+        "E": "Mesleki rol dışındaki gönüllü davranışları anlatan vatandaşlık"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Öğretmenler doğrudan sonucun miktarından ziyade karar alınırken izlenen yöntemlerin, ölçütlerin ve şeffaflığın eksikliğinden yakınmaktadır. Bu durum işlemsel (süreç) adaletinin zedelendiğini gösterir. A etkileşim adaleti, C dağıtım adaleti, D devam bağlılığı ve E vatandaşlık ile ilgilidir.",
+      "ilgili_kavramlar": [
+        "İşlemsel Adalet",
+        "Süreç Şeffaflığı",
+        "Örgütsel Adalet"
+      ]
+    },
+    {
+      "id": "eb-t42-s14",
+      "kazanim": "Acil kriz anında uygun çatışma stilini seçme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okul bahçesinde çıkan ani bir yangın alarmı sırasında tahliye kapısı konusunda iki görevli öğretmen tartışmaya başlar ve zaman kaybedilir. Okul müdürünün öğrencilerin can güvenliğini korumak amacıyla tartışmayı derhâl kesip net ve kesin bir tahliye talimatı vermesi aşağıdaki çatışma yönetimi stillerinden hangisine uygundur?",
+      "siklar": {
+        "A": "İki öğretmenin uzun süre tartışıp uzlaşmasını bekleyen kaçınma",
+        "B": "Ortak toplantı düzenleyip fikir birliği arayan uzun tümleştirme",
+        "C": "Görevlilerin kendi isteklerinden vazgeçip müdüre uyduğu uyma stili",
+        "D": "Hükmetme (rekabet) stili",
+        "E": "Karşılıklı küçük tavizlerle orta yolu bulmaya çalışan uzlaşma"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Hükmetme (zorlama) stili normal koşullarda ilişkilere zarar verebilse de yangın ve acil can güvenliği gibi saniyelerin önemli olduğu kriz anlarında yöneticinin hızlı ve kesin karar almasını gerektirdiği için en uygun stildir. A, B, C ve E acil tahliye durumunda zaman kaybına ve riske yol açar.",
+      "ilgili_kavramlar": [
+        "Hükmetme",
+        "Kriz Yönetimi",
+        "Can Güvenliği"
+      ]
+    },
+    {
+      "id": "eb-t42-s15",
+      "kazanim": "Örgütsel adalet ve mobbing önleme uygulamalarını değerlendirme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Yeni atanan bir okul müdürü, kurum içinde psikolojik yıldırma (mobbing) ve yıkıcı çatışma riskini azaltmak amacıyla çeşitli önlemler almayı planlamaktadır. Aşağıdaki uygulamalardan hangisi müdürün bu amacına ulaşmasını **desteklemez**?",
+      "siklar": {
+        "A": "Görevleri sürekli belirsiz biçimde dağıtmak",
+        "B": "Görev dağılımını nesnel ve yazılı ölçütlerle şeffaf şekilde yapmak",
+        "C": "Tüm öğretmenlere eşit mesafede durarak açık iletişim kanalı kurmak",
+        "D": "Çatışma çıktığında tarafları dinleyip tümleştirme yaklaşımını benimsemek",
+        "E": "Kurum içinde saygı ve nezaket ilkelerini koruyan etik iklim kurmak"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Görev ve sorumlulukları belirsiz bırakmak rol belirsizliğini, kayırmacılık algısını ve çatışmayı artırarak mobbinge zemin hazırlar. B şeffaf görev dağılımı, C eşit mesafeli açık iletişim, D tümleştirme yaklaşımı ve E saygılı etik iklim ise mobbingi önleyen ve adaleti güçlendiren doğru uygulamalardır.",
+      "ilgili_kavramlar": [
+        "Mobbing Önleme",
+        "Rol Belirsizliği",
+        "Örgütsel Adalet"
+      ]
+    }
+  ]
+}

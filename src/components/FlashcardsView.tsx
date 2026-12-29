@@ -256,8 +256,8 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
         </div>
       )}
 
-      {/* Row 2: Single compact filter strip (subjects + status segmented control) */}
-      <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+      {/* Row 2: Clean stacked filter strip on narrow widths, never overlapping */}
+      <div className="flex flex-col gap-2">
         <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
           <button
             type="button"

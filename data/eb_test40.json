@@ -1,0 +1,325 @@
+{
+  "ders_id": "egitim-bilimleri",
+  "ders_adi": "Eğitim Bilimleri",
+  "modul_id": "eb-yeterlilik",
+  "modul_adi": "Okul Yöneticisinin Yeterlilik ve Liderlik Alanları",
+  "test_no": 40,
+  "test_adi": "5176 Sayılı Kamu Görevlileri Etik Kurulu ve İlkeleri (Test 40)",
+  "sorular": [
+    {
+      "id": "eb-t40-s01",
+      "kazanim": "Kamu Görevlileri Etik Kurulunun üye sayısını bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun'a göre, Kamu Görevlileri Etik Kurulu kaç üyeden oluşur?",
+      "siklar": {
+        "A": "Görev süresi altı yıl olan toplam dokuz üyeden",
+        "B": "11 üye",
+        "C": "Meclis tarafından seçilen toplam yedi daimi üyeden",
+        "D": "Bakanlıklar tarafından önerilen toplam on beş üyeden",
+        "E": "Yüksek yargı organlarından atanan toplam on üç üyeden"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "5176 sayılı Kanun uyarınca Kamu Görevlileri Etik Kurulu 11 üyeden oluşur ve üyeler Cumhurbaşkanı tarafından 4 yıllığına atanır. A seçeneğindeki 9 üye ve 6 yıl, C'deki 7 üye, D'deki 15 üye ve E'deki 13 üye ile yüksek yargıdan atama ifadeleri Kanun'un mevcut içeriğiyle uyuşmamaktadır.",
+      "ilgili_kavramlar": [
+        "5176 Sayılı Kanun",
+        "Kamu Görevlileri Etik Kurulu",
+        "Üye Sayısı"
+      ]
+    },
+    {
+      "id": "eb-t40-s02",
+      "kazanim": "Etik Kurulu üyelerinin görev süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "5176 sayılı Kanun kapsamında Cumhurbaşkanı tarafından atanan Kamu Görevlileri Etik Kurulu üyelerinin görev süresi kaç yıldır?",
+      "siklar": {
+        "A": "İki yıl olup yeniden atanma imkânı bulunmayan bir süre",
+        "B": "Üç yıl olup yalnızca bir kez görev yapmaya imkân veren süre",
+        "C": "Beş yıl olup TBMM onayına bağlı biçimde uzatılabilen süre",
+        "D": "4 yıl",
+        "E": "Altı yıl olup kura yöntemiyle her iki yılda bir yenilenen süre"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Kamu Görevlileri Etik Kurulu üyeleri Cumhurbaşkanı tarafından 4 yıllığına atanır ve görev süresi dolan üyeler yeniden atanabilir. A (2 yıl), B (3 yıl), C (5 yıl) ve E (6 yıl) seçeneklerinde yer alan süreler ve yeniden atanma/onay/kura koşulları 5176 sayılı Kanun'da yer almadığı için yanlıştır.",
+      "ilgili_kavramlar": [
+        "5176 Sayılı Kanun",
+        "Görev Süresi",
+        "Etik Kurulu"
+      ]
+    },
+    {
+      "id": "eb-t40-s03",
+      "kazanim": "Etik Sözleşmesi imzalama süresini bilme",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Kamu Görevlileri Etik Davranış İlkeleri Yönetmeliği'ne göre, göreve yeni başlayan bir öğretmen veya okul yöneticisinin Etik Sözleşmesini imzalayarak özlük dosyasına konulmak üzere teslim etmesi gereken süre aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Göreve başladıktan sonraki 1 ay içinde",
+        "B": "Adaylık sürecinin sonunda yapılacak yazılı sınavdan hemen sonra",
+        "C": "Atama onayının tebliğinden itibaren en geç altı ay içinde",
+        "D": "İlk mali yılın tamamlanmasını takip eden üçüncü ayın sonunda",
+        "E": "İlk disiplin amiri değerlendirmesinin ardından bir yıl içinde"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Kamu görevlileri, göreve başlarken 1 ay içinde Etik Sözleşmesini imzalar ve bu belge özlük dosyalarına konulur. B adaylık sınavı sonrasını, C altı ayı, D mali yıl sonrasını ve E bir yılı ifade ettiği için ilgili yönetmelikteki bir aylık zorunlu süreyi karşılamamaktadır.",
+      "ilgili_kavramlar": [
+        "Etik Sözleşmesi",
+        "Özlük Dosyası",
+        "1 Ay Süresi"
+      ]
+    },
+    {
+      "id": "eb-t40-s04",
+      "kazanim": "5176 sayılı Kanun kapsamında çıkar çatışması kavramını tanımlama",
+      "zorluk": 1,
+      "tur": "kavram",
+      "soru_metni": "Kamu görevlilerinin görevlerini tarafsız ve objektif biçimde icra etmelerini etkileyen ya da etkiliyor izlenimini veren, kendilerine veya yakınlarına sağlanan her türlü menfaatle ilgili durum 5176 sayılı mevzuatta aşağıdakilerden hangisiyle adlandırılır?",
+      "siklar": {
+        "A": "Kurum içi iletişim kanallarında yaşanan yatay bilgi kopukluğu",
+        "B": "Yönetmeliklerdeki görev tanımının güncellenmemesi sorunu",
+        "C": "Hizmet içi eğitim planlamasında ortaya çıkan kaynak yetersizliği",
+        "D": "Kurumsal hesap verebilirliğin yüksek olduğu şeffaflık durumu",
+        "E": "Çıkar çatışması"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Çıkar çatışması, kamu görevlisinin görevini tarafsız yürütmesini etkileyen veya böyle bir izlenim doğuran her türlü maddi ya da manevi kişisel menfaatin varlığıdır. A iletişim kopukluğunu, B görev tanımını, C eğitim kaynağını, D ise şeffaflığı anlattığı için doğru cevap değildir.",
+      "ilgili_kavramlar": [
+        "Çıkar Çatışması",
+        "Tarafsızlık",
+        "Kamu Etiği"
+      ]
+    },
+    {
+      "id": "eb-t40-s05",
+      "kazanim": "5176 sayılı Kanun kapsamı dışında kalan görevlileri ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5176 sayılı Kamu Görevlileri Etik Kurulu Kurulması Hakkında Kanun hükümlerinin kapsamı **dışında** bırakılan kişiler arasında aşağıdakilerden hangileri yer alır?\nI. Cumhurbaşkanı ve Türkiye Büyük Millet Meclisi üyeleri\nII. Türk Silahlı Kuvvetleri ve yargı mensupları\nIII. Üniversite öğretim elemanları\nIV. Millî Eğitim Bakanlığına bağlı okul müdürleri ve öğretmenler",
+      "siklar": {
+        "A": "I ve II",
+        "B": "II ve IV",
+        "C": "I, II ve III",
+        "D": "I, III ve IV",
+        "E": "III ve IV"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "5176 sayılı Kanun'da Cumhurbaşkanı, TBMM üyeleri (I), TSK ve yargı mensupları (II) ile üniversite öğretim elemanları (III) kapsam dışı bırakılmıştır. Buna karşılık Millî Eğitim Bakanlığına bağlı okul müdürleri ve öğretmenler (IV) Kanun kapsamındadır. Dolayısıyla IV'ü içeren B, D, E ve eksik A yanlıştır.",
+      "ilgili_kavramlar": [
+        "5176 Kapsam Dışı",
+        "Öğretim Elemanları",
+        "Okul Müdürü"
+      ]
+    },
+    {
+      "id": "eb-t40-s06",
+      "kazanim": "Hediye alma yasağının istisnalarını ayırt etme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Kamu Görevlileri Etik Davranış İlkeleri Yönetmeliği'ne göre, kural olarak yasak olan hediye alma ve menfaat sağlama kapsamında aşağıdakilerden hangileri istisna olarak kabul edilebilir?\nI. Kitap, dergi, makale ve takvim gibi sembolik eğitim-kültür materyalleri\nII. Resmî protokol kapsamında verilen ve kuruma ait sayılan hediyeler\nIII. İhale sürecindeki firmanın yöneticiye verdiği yüksek bedelli elektronik eşya",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "I ve II",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Tarafsızlığı etkilemeyen kitap, dergi, makale, kaset, takvim, CD gibi sembolik kültür materyalleri (I) ile resmî protokol hediyeleri (II) hediye yasağının istisnaları arasındadır. İhale sürecindeki firmadan pahalı elektronik eşya kabul etmek (III) ise açık bir etik ihlaldir. Bu yüzden III'ü içeren C, D, E ve eksik A yanlıştır.",
+      "ilgili_kavramlar": [
+        "Hediye Alma Yasağı",
+        "İstisnalar",
+        "Protokol Hediyesi"
+      ]
+    },
+    {
+      "id": "eb-t40-s07",
+      "kazanim": "Kamu görevlileri etik davranış ilkelerini tanıma",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Kamu Görevlileri Etik Davranış İlkeleri arasında yer alan temel ilkelerden hangileri aşağıda doğru biçimde verilmiştir?\nI. Görevin yerine getirilmesinde kamu hizmeti bilinci\nII. Dürüstlük ve tarafsızlık\nIII. Çıkar çatışmasından kaçınma\nIV. Saygınlık ve güven",
+      "siklar": {
+        "A": "I ve II",
+        "B": "II ve III",
+        "C": "I, II ve IV",
+        "D": "III ve IV",
+        "E": "I, II, III ve IV"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kamu görevlileri etik davranış ilkeleri arasında kamu hizmeti bilinci (I), dürüstlük ve tarafsızlık (II), çıkar çatışmasından kaçınma (III) ve saygınlık ve güven (IV) ilkelerinin tümü açıkça yer almaktadır. Bu nedenle öncüllerden herhangi birini dışarıda bırakan A, B, C ve D seçenekleri yanlıştır.",
+      "ilgili_kavramlar": [
+        "Etik Davranış İlkeleri",
+        "Dürüstlük",
+        "Kamu Hizmeti Bilinci"
+      ]
+    },
+    {
+      "id": "eb-t40-s08",
+      "kazanim": "Kamu mallarının kullanımına ilişkin etik ilkeyi değerlendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Kamu malları ve kaynaklarının kullanımına ilişkin etik ilke doğrultusunda, bir okul yöneticisi ve öğretmenden beklenen davranışlar arasında aşağıdakilerden hangileri yer alır?\nI. Okul binası, araç ve gereçlerini yalnızca kamu amaçları doğrultusunda kullanmak\nII. Okula ait tüketim malzemelerinde israftan kaçınmak\nIII. Kurum aracını hafta sonu aile gezilerinde kişisel olarak kullanmak",
+      "siklar": {
+        "A": "I ve II",
+        "B": "Yalnız I",
+        "C": "Yalnız III",
+        "D": "I ve III",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "Kamu mallarını yalnızca görev ve kamu amacıyla kullanmak (I) ve kaynak israfından kaçınmak (II) kamu mallarının kullanımı ilkesinin gereğidir. Kurum aracını kişisel aile işlerinde kullanmak (III) ise kamu kaynağını özel amaçla kullanma yasağının açık ihlalidir. Bu yüzden B, C, D ve E elenir.",
+      "ilgili_kavramlar": [
+        "Kamu Mallarının Kullanımı",
+        "İsraftan Kaçınma",
+        "Etik İlke"
+      ]
+    },
+    {
+      "id": "eb-t40-s09",
+      "kazanim": "Etik Kuruluna başvuru kapsamını ve işleyişini kavrama",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "5176 sayılı Kanun kapsamında Kamu Görevlileri Etik Kurulunun görev ve başvuru süreçlerine ilişkin aşağıdakilerden hangileri doğrudur?\nI. Etik davranış ilkelerinin ihlal edildiği iddiasıyla inceleme ve araştırma yapabilir.\nII. Yargı organlarında görülmekte olan uyuşmazlıklar hakkında başvuru kabul edebilir.\nIII. Etik kültürünü yerleştirmek üzere eğitim ve farkındalık çalışmaları yürütür.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "II ve III",
+        "E": "I, II ve III"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Etik Kurulu, etik ihlal iddialarını inceleme/araştırma (I) ve etik kültürünü geliştirme (III) görevlerini yürütür. Ancak yargı organlarınca görülmekte olan veya karara bağlanmış uyuşmazlıklar hakkında Kurula başvuru yapılamaz; bu yüzden II yanlıştır. Dolayısıyla II'yi içeren B, D, E ve eksik A elenir.",
+      "ilgili_kavramlar": [
+        "Etik Kurulu Görevleri",
+        "Başvuru Şartları",
+        "Yargı İstisnası"
+      ]
+    },
+    {
+      "id": "eb-t40-s10",
+      "kazanim": "Mal bildiriminde bulunma ve şeffaflık ilkelerini ilişkilendirme",
+      "zorluk": 2,
+      "tur": "oncul",
+      "soru_metni": "Kamu görevlilerinin uyacağı etik ilkeler arasında yer alan 'bilgi verme, saydamlık ve katılımcılık' ile 'mal bildiriminde bulunma' sorumluluklarına göre aşağıdakilerden hangileri doğrudur?\nI. Kamu hizmetiyle ilgili doğru bilgiye vatandaşların erişimi kolaylaştırılır.\nII. Kanuni süreler içinde mal varlığındaki değişiklikler bildirilmelidir.\nIII. Gizli tutulması gereken kişisel veriler herkesle paylaşılmalıdır.",
+      "siklar": {
+        "A": "Yalnız I",
+        "B": "Yalnız II",
+        "C": "I ve III",
+        "D": "I ve II",
+        "E": "II ve III"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Saydamlık ilkesi, kamu hizmetlerine ilişkin doğru bilginin erişilebilir olmasını (I); mal bildirimi ilkesi ise kanuni sürelerde mal varlığı değişikliklerinin bildirilmesini (II) gerektirir. Buna karşılık gizli tutulması gereken kişisel verilerin paylaşılması (III) hukuka ve etiğe aykırıdır. Bu nedenle C ve E elenir.",
+      "ilgili_kavramlar": [
+        "Saydamlık",
+        "Mal Bildirimi",
+        "Kişisel Veriler"
+      ]
+    },
+    {
+      "id": "eb-t40-s11",
+      "kazanim": "Kantin ihalesi senaryosunda hediye yasağını uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Okul kantin ihalesinin yapılacağı haftadan iki gün önce ihaleye katılacak bir firma sahibi, okul müdürüne pahalı bir kahve makinesi bırakarak 'okulunuza küçük bir armağanımız olsun' der. Müdürün 5176 sayılı Kanun ve etik ilkeler çerçevesinde sergilemesi gereken en uygun davranış aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Hediyeyi kabul edip öğretmenler odasında ortak kullanıma açmak",
+        "B": "İhale sonuçlanana kadar makineyi müdür odasında emanet tutmak",
+        "C": "Hediyeyi reddetmek ve tutanak altına almak",
+        "D": "Hediyeyi kabul edip karşılığında ihaleyi eşit biçimde yürütmek",
+        "E": "İşletmeciden makineyi başka bir müdür yardımcısına vermesini istemek"
+      },
+      "dogru_cevap": "C",
+      "aciklama": "Tarafsızlığı ve karar sürecini etkileyebilecek ya da böyle bir izlenim doğurabilecek hiçbir hediye kabul edilemez. İhale öncesinde verilen pahalı bir kahve makinesinin reddedilmesi ve durumun tutanak altına alınması en doğru etik davranıştır. A, B, D ve E çıkar çatışması izlenimini ortadan kaldırmaz.",
+      "ilgili_kavramlar": [
+        "Hediye Alma Yasağı",
+        "Çıkar Çatışması",
+        "İhale Etiği"
+      ]
+    },
+    {
+      "id": "eb-t40-s12",
+      "kazanim": "5176 kapsamındaki öğretmenlerin sorumluluğunu senaryoda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilkokulda görevli kadrolu öğretmen, '5176 sayılı Kanun yalnızca merkez teşkilatındaki üst düzey yöneticiler ile bakanlık müfettişlerini kapsar; ben öğretmen olduğum için Etik Sözleşmesini imzalamak zorunda değilim.' iddiasında bulunur. Okul müdürünün bu öğretmene vermesi gereken doğru yanıt aşağıdakilerden hangisidir?",
+      "siklar": {
+        "A": "Öğretmenler de kapsamdadır ve sözleşme imzalanmalıdır",
+        "B": "Sözleşme yalnızca yükseköğretim öğretim elemanları için zorunludur",
+        "C": "Sözleşmeyi sadece müdür ve müdür yardımcıları imzalamakla yükümlüdür",
+        "D": "Öğretmenler sözleşmeyi isterlerse emeklilik öncesinde teslim edebilir",
+        "E": "İmzalama yükümlülüğü yalnızca sözleşmeli öğretmenler için geçerlidir"
+      },
+      "dogru_cevap": "A",
+      "aciklama": "5176 sayılı Kanun ve ilgili yönetmelik kapsamında Millî Eğitim Bakanlığına bağlı okul müdürleri ve öğretmenler de dâhil tüm kamu görevlileri yer alır; Etik Sözleşmesinin göreve başladıktan sonra 1 ay içinde imzalanması zorunludur. B'deki öğretim elemanları zaten kapsam dışıdır; C, D ve E ise yanlıştır.",
+      "ilgili_kavramlar": [
+        "5176 Kapsamı",
+        "Öğretmenler",
+        "Etik Sözleşmesi"
+      ]
+    },
+    {
+      "id": "eb-t40-s13",
+      "kazanim": "Görev sonrası ilişkiler ve çıkar çatışması ilkesini uygulama",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Kendi okulundaki öğrencilere hafta sonları özel bir dershanede ücretli ek ders vermek isteyen ve aynı zamanda dershanenin kayıt tanıtımını sınıfında yapan bir öğretmenin bu davranışı aşağıdaki etik ilkelerden hangisiyle doğrudan çelişmektedir?",
+      "siklar": {
+        "A": "Hizmet içi eğitime düzenli katılım gösterme sorumluluğu",
+        "B": "Okul binasının fiziki güvenliğini sağlama yükümlülüğü",
+        "C": "Kurum içi evrakların zamanında arşivlenmesi gerekliliği",
+        "D": "Çıkar çatışmasından kaçınma ve tarafsızlık ilkesi",
+        "E": "Öğrencilerin devamsızlık kayıtlarını düzenli tutma ilkesi"
+      },
+      "dogru_cevap": "D",
+      "aciklama": "Öğretmenin kendi öğrencilerini ücretli çalıştığı kuruma yönlendirmesi ve sınıf ortamında ticari tanıtım yapması, kişisel menfaat ile kamu görevi arasında doğrudan çıkar çatışması oluşturur ve tarafsızlık ilkesini zedeler. A hizmet içi eğitim, B fiziki güvenlik, C arşiv ve E devamsızlık kaydıyla ilgilidir.",
+      "ilgili_kavramlar": [
+        "Çıkar Çatışmasından Kaçınma",
+        "Tarafsızlık",
+        "Öğretmen Etiği"
+      ]
+    },
+    {
+      "id": "eb-t40-s14",
+      "kazanim": "Bilgiyi gizli tutma ve görev nüfuzunu kullanmama ilkesini analiz etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Bir ilçe millî eğitim şube müdürü, yakın bir arkadaşının katılacağı okul müdürlüğü mülakatında sorulması muhtemel soruları önceden öğrenip arkadaşıyla paylaşır. Şube müdürünün bu eylemi hakkında aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "siklar": {
+        "A": "Görev ve yetkinin sağladığı ayrıcalık kötüye kullanılmıştır",
+        "B": "Etik davranış ilkelerine tamamen uygundur",
+        "C": "Sınav sürecindeki eşitlik ve güven ilkesi ağır biçimde zedelenmiştir",
+        "D": "Dürüstlük ve tarafsızlık ilkelerine açıkça aykırı davranılmıştır",
+        "E": "Diğer adaylar açısından telafisi güç bir haksızlık yaratılmıştır"
+      },
+      "dogru_cevap": "B",
+      "aciklama": "Henüz yapılmamış bir sınavın sorularını bir adayla paylaşmak; görevin verdiği nüfuzu kötüye kullanma, dürüstlük, tarafsızlık ve eşitlik ilkelerini ağır biçimde ihlal etme anlamına gelir. Dolayısıyla A, C, D ve E doğru değerlendirmelerken bu eylemin etik ilkelere uygun olduğunu belirten B seçeneği açıkça yanlıştır.",
+      "ilgili_kavramlar": [
+        "Görev Nüfuzu",
+        "Dürüstlük",
+        "Fırsat Eşitliği"
+      ]
+    },
+    {
+      "id": "eb-t40-s15",
+      "kazanim": "Protokol ve sembolik hediye istisnasını somut olayda ayırt etme",
+      "zorluk": 3,
+      "tur": "senaryo",
+      "soru_metni": "Kardeş okul projesi kapsamında ilçeyi ziyaret eden bir belediye temsilcisi, okul müdürüne okul kütüphanesine konulmak üzere kendi kurumlarının bastırdığı üç adet yerel tarih kitabı ve bir duvar takvimi hediye eder. Müdürün bu durumda nasıl davranması 5176 sayılı mevzuata uygundur?",
+      "siklar": {
+        "A": "Kitap ve takvimi reddedip temsilci hakkında hemen şikâyette bulunması",
+        "B": "Kitapları kendi ev kütüphanesine götürerek kişisel kullanımına alması",
+        "C": "Durumu hiçbir yere bildirmeden gizlice çekmecesinde saklaması",
+        "D": "Belediyeden kitapların yerine nakit bağış yapılmasını talep etmesi",
+        "E": "Sembolik kültür materyali olarak kabul edip kütüphaneye kaydetmesi"
+      },
+      "dogru_cevap": "E",
+      "aciklama": "Kitap, dergi, makale, takvim gibi sembolik eğitim ve kültür materyalleri hediye alma yasağının istisnaları arasındadır. Müdürün bu materyalleri kabul ederek okul kütüphanesine kaydetmesi hem şeffaflığa hem mevzuata uygundur. A aşırı ve gereksizdir; B, C ve D ise etik ilkelere aykırı davranışlardır.",
+      "ilgili_kavramlar": [
+        "Sembolik Hediye",
+        "Hediye İstisnası",
+        "Şeffaflık"
+      ]
+    }
+  ]
+}

@@ -344,7 +344,7 @@ export default function App() {
   ];
 
   return (
-    <div className="min-h-screen bg-[#F7F8FA] text-slate-900 flex flex-col">
+    <div className="min-h-screen bg-[#F8F7F4] text-[#1A1D21] flex flex-col">
       <header className="sticky top-0 z-30 border-b border-[#E6E2DA] bg-[#F8F7F4]/92 backdrop-blur-md pt-safe">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 sm:gap-3 px-4 sm:px-6 py-2.5">
           <button
@@ -406,7 +406,7 @@ export default function App() {
                 <MoreHorizontal className="h-4 w-4" />
               </button>
               {showMoreMenu && (
-                <div className="absolute right-0 top-11 z-50 w-44 rounded-xl border border-[#E6E2DA] bg-white p-1.5 shadow-[0_8px_24px_rgba(24,24,27,0.08)] space-y-1">
+                <div className="fixed right-3 top-14 z-50 w-48 rounded-xl border border-[#E6E2DA] bg-white p-1.5 shadow-[0_8px_24px_rgba(24,24,27,0.16)] space-y-1">
                   <button
                     onClick={() => {
                       setActiveTab('flashcards');
