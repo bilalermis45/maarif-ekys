@@ -1,6 +1,8 @@
 import React, { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import {
   AlertTriangle,
+  ChevronRight,
   KeyRound,
   Maximize2,
   Minimize2,
@@ -9,6 +11,10 @@ import {
   Table2,
 } from 'lucide-react';
 import type { BranchTone, VisualConceptMap } from '../data/lessonConceptMaps';
+import {
+  ConceptLeafDetailDrawer,
+  type SelectedConceptLeaf,
+} from './ConceptLeafDetailDrawer';
 
 const TONE_STYLES: Record<
   BranchTone,
@@ -98,10 +104,12 @@ export const LessonConceptMap: React.FC<LessonConceptMapProps> = ({
   const [viewMode, setViewMode] = useState<'visual' | 'table'>('visual');
   const [focusedBranchId, setFocusedBranchId] = useState<string | null>(null);
   const [isExpanded, setIsExpanded] = useState<boolean>(defaultFullscreen);
+  const [selectedLeaf, setSelectedLeaf] = useState<SelectedConceptLeaf | null>(null);
 
   useEffect(() => {
     setSelectedMapId(maps[0]?.id ?? '');
     setFocusedBranchId(null);
+    setSelectedLeaf(null);
   }, [maps]);
 
   const activeMap = maps.find((m) => m.id === selectedMapId) ?? maps[0];
@@ -132,7 +140,7 @@ export const LessonConceptMap: React.FC<LessonConceptMapProps> = ({
               Görsel Kavram Haritası
             </div>
             <div className="text-[11px] text-slate-500">
-              Dala tıklayarak odaklan • Tek tıkla özet tabloya geç
+              Maddeye tıkla detay gör • Dala tıkla odaklan
             </div>
           </div>
         </div>
@@ -305,21 +313,53 @@ export const LessonConceptMap: React.FC<LessonConceptMapProps> = ({
 
                     {/* Sub-Nodes / Leaf Tree */}
                     <div className="p-3.5 space-y-2.5">
-                      <ul className={`space-y-2 border-l-2 pl-3 ${st.line}`}>
+                      <ul className={`space-y-1.5 border-l-2 pl-3 ${st.line}`}>
                         {branch.leaves.map((leaf, lIdx) => (
-                          <li key={lIdx} className="relative text-xs leading-relaxed">
+                          <li
+                            key={lIdx}
+                            role="button"
+                            tabIndex={0}
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              setSelectedLeaf({
+                                map: activeMap,
+                                branch,
+                                leaf,
+                                leafIndex: lIdx,
+                              });
+                            }}
+                            onKeyDown={(e) => {
+                              if (e.key === 'Enter' || e.key === ' ') {
+                                e.preventDefault();
+                                e.stopPropagation();
+                                setSelectedLeaf({
+                                  map: activeMap,
+                                  branch,
+                                  leaf,
+                                  leafIndex: lIdx,
+                                });
+                              }
+                            }}
+                            className="group/leaf relative text-xs leading-relaxed rounded-lg -mx-1.5 px-1.5 py-1 hover:bg-slate-50/90 transition cursor-pointer"
+                            title="Detaylı bilgi, konu anlatımı ve örnek soru için tıkla"
+                          >
                             <span
-                              className={`absolute -left-[17px] top-1.5 h-2 w-2 rounded-full ring-2 ring-white ${st.dot}`}
+                              className={`absolute -left-[11px] top-2.5 h-2 w-2 rounded-full ring-2 ring-white ${st.dot}`}
                             />
-                            <div className="flex flex-wrap items-center gap-1.5">
-                              <span className="font-bold text-slate-900">{leaf.label}</span>
-                              {leaf.badge && (
-                                <span
-                                  className={`rounded px-1.5 py-0.5 text-[10px] font-bold ${st.badge}`}
-                                >
-                                  {leaf.badge}
+                            <div className="flex items-start justify-between gap-1.5">
+                              <div className="flex flex-wrap items-center gap-1.5 min-w-0">
+                                <span className="font-bold text-slate-900 group-hover/leaf:text-[#1E3A5F] transition">
+                                  {leaf.label}
                                 </span>
-                              )}
+                                {leaf.badge && (
+                                  <span
+                                    className={`rounded px-1.5 py-0.5 text-[10px] font-bold ${st.badge}`}
+                                  >
+                                    {leaf.badge}
+                                  </span>
+                                )}
+                              </div>
+                              <ChevronRight className="h-3.5 w-3.5 shrink-0 text-slate-300 group-hover/leaf:text-[#1E3A5F] group-hover/leaf:translate-x-0.5 transition mt-0.5" />
                             </div>
                             {leaf.detail && (
                               <p className="mt-0.5 text-[11px] sm:text-xs text-slate-600 leading-snug">
@@ -367,7 +407,19 @@ export const LessonConceptMap: React.FC<LessonConceptMapProps> = ({
                 <tbody className="divide-y divide-slate-100">
                   {activeMap.branches.flatMap((b) =>
                     b.leaves.map((leaf, lIdx) => (
-                      <tr key={`${b.id}-${lIdx}`} className="hover:bg-slate-50/80">
+                      <tr
+                        key={`${b.id}-${lIdx}`}
+                        onClick={() =>
+                          setSelectedLeaf({
+                            map: activeMap,
+                            branch: b,
+                            leaf,
+                            leafIndex: lIdx,
+                          })
+                        }
+                        className="hover:bg-slate-50/90 cursor-pointer transition"
+                        title="Detaylı bilgi için tıkla"
+                      >
                         <td className="px-4 py-2.5 font-bold text-[#1E3A5F] align-top whitespace-nowrap">
                           {lIdx === 0 ? b.title : ''}
                         </td>
@@ -380,7 +432,10 @@ export const LessonConceptMap: React.FC<LessonConceptMapProps> = ({
                           )}
                         </td>
                         <td className="px-4 py-2.5 text-slate-700 align-top leading-relaxed">
-                          {leaf.detail || '—'}
+                          <div className="flex items-start justify-between gap-2">
+                            <span>{leaf.detail || '—'}</span>
+                            <ChevronRight className="h-4 w-4 shrink-0 text-slate-300 mt-0.5" />
+                          </div>
                         </td>
                       </tr>
                     ))
@@ -400,13 +455,33 @@ export const LessonConceptMap: React.FC<LessonConceptMapProps> = ({
     </div>
   );
 
+  const drawerPortal =
+    selectedLeaf && typeof document !== 'undefined'
+      ? createPortal(
+          <ConceptLeafDetailDrawer
+            selection={selectedLeaf}
+            onClose={() => setSelectedLeaf(null)}
+            onSelectLeaf={(next) => setSelectedLeaf(next)}
+          />,
+          document.body
+        )
+      : null;
+
   if (isExpanded) {
     return (
-      <div className="fixed inset-0 z-50 bg-slate-900/60 p-3 sm:p-6 backdrop-blur-[2px]">
-        <div className="mx-auto h-full max-w-6xl">{content}</div>
-      </div>
+      <>
+        <div className="fixed inset-0 z-50 bg-slate-900/60 p-3 sm:p-6 backdrop-blur-[2px]">
+          <div className="mx-auto h-full max-w-6xl">{content}</div>
+        </div>
+        {drawerPortal}
+      </>
     );
   }
 
-  return content;
+  return (
+    <>
+      {content}
+      {drawerPortal}
+    </>
+  );
 };
