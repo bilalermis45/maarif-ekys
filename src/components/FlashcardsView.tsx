@@ -1,16 +1,19 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
   Check,
   CheckCircle2,
+  Headphones,
   List,
   RotateCw,
   Search,
   Shuffle,
+  Square,
   X,
 } from 'lucide-react';
 import { portalData, SUBJECT_MAP, SUBJECTS } from '../data/dataLoader';
+import { isTtsSupported, speakTurkish, stopSpeech } from '../lib/tts';
 import type { FlashcardStatus, StudyState, SubjectId } from '../types';
 
 interface FlashcardsViewProps {
@@ -40,6 +43,30 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
   const [isFlipped, setIsFlipped] = useState<boolean>(false);
   const [shuffledOrder, setShuffledOrder] = useState<string[] | null>(null);
   const [touchStartX, setTouchStartX] = useState<number | null>(null);
+
+  // Headphone Auto-Flow Audio Mode (Front -> 3s active recall pause -> Flip & Back -> Next)
+  const ttsSupported = useMemo(() => isTtsSupported(), []);
+  const [audioPlaying, setAudioPlaying] = useState<boolean>(false);
+  const [audioPhase, setAudioPhase] = useState<'front' | 'pause' | 'back' | null>(null);
+  const [audioRate, setAudioRate] = useState<1 | 1.2 | 1.4>(1);
+  const audioTimerRef = useRef<number | null>(null);
+
+  const stopAudioFlow = () => {
+    setAudioPlaying(false);
+    setAudioPhase(null);
+    stopSpeech();
+    if (audioTimerRef.current !== null) {
+      window.clearTimeout(audioTimerRef.current);
+      audioTimerRef.current = null;
+    }
+  };
+
+  useEffect(() => {
+    return () => {
+      stopSpeech();
+      if (audioTimerRef.current !== null) window.clearTimeout(audioTimerRef.current);
+    };
+  }, []);
 
   // Available units for the currently selected subject (only those that have cards)
   const subjectUnits = useMemo(() => {
@@ -94,6 +121,75 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
 
   const safeIndex = Math.min(cardIndex, Math.max(0, filteredCards.length - 1));
   const currentCard = filteredCards[safeIndex] ?? null;
+
+  // Drive headphone auto-flow loop whenever audioPlaying or currentCard changes
+  useEffect(() => {
+    if (!audioPlaying || !currentCard) return;
+    let cancelled = false;
+
+    const clearT = () => {
+      if (audioTimerRef.current !== null) {
+        window.clearTimeout(audioTimerRef.current);
+        audioTimerRef.current = null;
+      }
+    };
+
+    setIsFlipped(false);
+    setAudioPhase('front');
+
+    const frontText = currentCard.karistirilan_kavram
+      ? `${currentCard.kavram}. Karıştırılan kavram: ${currentCard.karistirilan_kavram}.`
+      : currentCard.kavram;
+
+    speakTurkish(frontText, {
+      rate: audioRate,
+      onDone: () => {
+        if (cancelled) return;
+        setAudioPhase('pause');
+        audioTimerRef.current = window.setTimeout(() => {
+          if (cancelled) return;
+          setIsFlipped(true);
+          setAudioPhase('back');
+          const backText = currentCard.farki
+            ? `${currentCard.tanim}. Farkı: ${currentCard.farki}`
+            : currentCard.tanim;
+          speakTurkish(backText, {
+            rate: audioRate,
+            onDone: () => {
+              if (cancelled) return;
+              audioTimerRef.current = window.setTimeout(() => {
+                if (cancelled) return;
+                if (filteredCards.length > 1) {
+                  setCardIndex((prev) => (prev + 1) % filteredCards.length);
+                } else {
+                  setAudioPlaying(false);
+                  setAudioPhase(null);
+                }
+              }, 1100);
+            },
+            onError: () => {
+              if (!cancelled) {
+                setAudioPlaying(false);
+                setAudioPhase(null);
+              }
+            },
+          });
+        }, 3000);
+      },
+      onError: () => {
+        if (!cancelled) {
+          setAudioPlaying(false);
+          setAudioPhase(null);
+        }
+      },
+    });
+
+    return () => {
+      cancelled = true;
+      clearT();
+      stopSpeech();
+    };
+  }, [audioPlaying, currentCard?.id, audioRate, filteredCards.length]);
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
@@ -185,6 +281,26 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
         </div>
 
         <div className="flex items-center gap-1.5 shrink-0">
+          {ttsSupported && filteredCards.length > 0 && (
+            <button
+              type="button"
+              onClick={() => (audioPlaying ? stopAudioFlow() : setAudioPlaying(true))}
+              aria-pressed={audioPlaying}
+              className={`inline-flex h-9 w-9 items-center justify-center rounded-lg border transition cursor-pointer ${
+                audioPlaying
+                  ? 'border-[#1E3A5F] bg-[#1E3A5F] text-white'
+                  : 'border-[#E6E2DA] bg-white text-[#52555A] hover:bg-[#F8F7F4] hover:text-[#1E3A5F]'
+              }`}
+              title={audioPlaying ? 'Kulaklık modunu durdur' : 'Kulaklık sesli oto-akış modu'}
+              aria-label={audioPlaying ? 'Kulaklık modunu durdur' : 'Kulaklık sesli oto-akış modu'}
+            >
+              {audioPlaying ? (
+                <Square className="h-3.5 w-3.5 fill-current" />
+              ) : (
+                <Headphones className="h-4 w-4" />
+              )}
+            </button>
+          )}
           <button
             type="button"
             onClick={() => {
@@ -230,6 +346,45 @@ export const FlashcardsView: React.FC<FlashcardsViewProps> = ({
           </button>
         </div>
       </div>
+
+      {/* Headphone Audio Flow Status Bar */}
+      {audioPlaying && (
+        <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[#E2D5B5] bg-[#F6F1E3] px-3.5 py-2.5 text-xs">
+          <div className="flex items-center gap-2 font-semibold text-[#7A5C1B]">
+            <Headphones className="h-3.5 w-3.5 shrink-0" />
+            <span>
+              {audioPhase === 'front'
+                ? 'Kavram okunuyor…'
+                : audioPhase === 'pause'
+                  ? 'Hatırla… (3 sn sessiz boşluk)'
+                  : 'Tanım ve fark okunuyor…'}
+            </span>
+          </div>
+          <div className="flex items-center gap-1.5">
+            {([1, 1.2, 1.4] as const).map((r) => (
+              <button
+                key={r}
+                type="button"
+                onClick={() => setAudioRate(r)}
+                className={`rounded-md px-2 py-0.5 text-[11px] font-semibold tabular-nums cursor-pointer ${
+                  audioRate === r
+                    ? 'bg-[#1E3A5F] text-white'
+                    : 'bg-white border border-[#E2D5B5] text-[#7A5C1B]'
+                }`}
+              >
+                {r}x
+              </button>
+            ))}
+            <button
+              type="button"
+              onClick={stopAudioFlow}
+              className="rounded-md border border-[#E2D5B5] bg-white px-2 py-0.5 text-[11px] font-semibold text-[#1A1D21] hover:bg-[#F8F7F4] cursor-pointer"
+            >
+              Durdur
+            </button>
+          </div>
+        </div>
+      )}
 
       {/* Optional Inline Search (hidden by default) */}
       {showSearch && (

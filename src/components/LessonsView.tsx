@@ -19,11 +19,14 @@ import {
   RefreshCw,
   Search,
   Sparkles,
+  Square,
   Star,
+  Volume2,
   Wand2,
   X,
 } from 'lucide-react';
 import { requestAiExplain } from '../api/aiClient';
+import { isTtsSupported, speakTurkish, stopSpeech } from '../lib/tts';
 import { portalData, SUBJECT_MAP, SUBJECTS } from '../data/dataLoader';
 import { getConceptMapsForLesson } from '../data/lessonConceptMaps';
 import type {
@@ -104,6 +107,41 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
 
   // Mini check state per lesson
   const [miniSelected, setMiniSelected] = useState<Record<string, number>>({});
+
+  // Audio summary (Web Speech API Turkish TTS)
+  const ttsSupported = useMemo(() => isTtsSupported(), []);
+  const [isSpeaking, setIsSpeaking] = useState(false);
+  const [speechRate, setSpeechRate] = useState<1 | 1.2>(1);
+
+  useEffect(() => {
+    stopSpeech();
+    setIsSpeaking(false);
+    return () => {
+      stopSpeech();
+    };
+  }, [activeLessonId]);
+
+  const handleToggleSpeakLesson = (overrideRate?: 1 | 1.2) => {
+    if (!activeLesson) return;
+    const rateToUse = overrideRate ?? speechRate;
+    if (isSpeaking && !overrideRate) {
+      stopSpeech();
+      setIsSpeaking(false);
+      return;
+    }
+    const script = [
+      activeLesson.baslik,
+      `Konu özeti: ${activeLesson.ozet}`,
+      `Hafıza şifresi, ${activeLesson.hafiza_sifresi.kod}: ${activeLesson.hafiza_sifresi.acilim}`,
+      `ÖSYM sınav tuzağı: ${activeLesson.sinav_tuzagi}`,
+    ].join('. ');
+    setIsSpeaking(true);
+    speakTurkish(script, {
+      rate: rateToUse,
+      onDone: () => setIsSpeaking(false),
+      onError: () => setIsSpeaking(false),
+    });
+  };
 
   // "Basit Anlat" panel state
   const [showSimplePanel, setShowSimplePanel] = useState(false);
@@ -634,6 +672,46 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                       </div>
 
                       <div className="flex flex-wrap items-center gap-1.5">
+                        {ttsSupported && (
+                          <div className="inline-flex items-center gap-1">
+                            <button
+                              type="button"
+                              onClick={() => handleToggleSpeakLesson()}
+                              aria-label={isSpeaking ? 'Sesli özeti durdur' : '90 saniyelik konu özetini dinle'}
+                              className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition cursor-pointer ${
+                                isSpeaking
+                                  ? 'border-[#1E3A5F] bg-[#1E3A5F] text-white'
+                                  : 'border-[#E6E2DA] bg-white text-[#52555A] hover:bg-[#F8F7F4]'
+                              }`}
+                            >
+                              {isSpeaking ? (
+                                <>
+                                  <Square className="h-3 w-3 fill-current" />
+                                  Durdur
+                                </>
+                              ) : (
+                                <>
+                                  <Volume2 className="h-3.5 w-3.5" />
+                                  Dinle
+                                </>
+                              )}
+                            </button>
+                            {isSpeaking && (
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  const nextRate = speechRate === 1 ? 1.2 : 1;
+                                  setSpeechRate(nextRate);
+                                  handleToggleSpeakLesson(nextRate);
+                                }}
+                                className="inline-flex min-h-[36px] items-center rounded-lg border border-[#E6E2DA] bg-[#F2EFE9] px-2 text-[11px] font-semibold text-[#1E3A5F] tabular-nums cursor-pointer"
+                                title="Okuma hızını değiştir"
+                              >
+                                {speechRate}x
+                              </button>
+                            )}
+                          </div>
+                        )}
                         <button
                           type="button"
                           onClick={() => handleAskNotUnderstood('simple')}
