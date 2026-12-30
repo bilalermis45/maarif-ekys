@@ -232,6 +232,230 @@ export const CUSTOM_CONCEPT_MAPS: VisualConceptMap[] = [
     ],
     examTrap: 'Anayasa değişikliklerinde AYM yalnızca ŞEKİL denetimi yapar (10 gün içinde); milletlerarası antlaşmalara karşı iptal davası açılamaz.',
   },
+  {
+    id: 'map-ana-temel-haklar',
+    lessonId: 'konu-mev-01',
+    subjectId: 'mevzuat',
+    tabLabel: 'Temel Hak ve Ödevler',
+    rootTitle: 'TEMEL HAK VE ÖDEVLER',
+    rootSubtitle: 'Üçlü Hak Ayrımı • Md. 13 Sınırlandırma • Md. 15 Çekirdek Haklar',
+    mnemonic: 'Kişi (Koruyucu) • Sosyal (İsteme) • Siyasi (Katılma) | Md. 13 = Kanun + Öz + Ölçülülük',
+    branches: [
+      {
+        id: 'hak-kisi',
+        title: 'Kişinin Hakları ve Ödevleri',
+        subtitle: 'Koruyucu (Negatif Statü) Hakları',
+        tone: 'navy',
+        leaves: [
+          { label: 'Kişi Güvenliği', detail: 'Kişi dokunulmazlığı, özel hayat, konut dokunulmazlığı, haberleşme hürriyeti' },
+          { label: 'Düşünce & İnanç', detail: 'Din-vicdan, düşünce-kanaat, basın, ispat hakkı, bilim ve sanat hürriyeti' },
+          { label: 'Mülkiyet & Toplantı', detail: 'Mülkiyet hakkı, dernek kurma, toplantı ve gösteri yürüyüşü, hak arama hürriyeti', badge: 'KİŞİ HAKKI' },
+        ],
+      },
+      {
+        id: 'hak-sosyal',
+        title: 'Sosyal ve Ekonomik Haklar',
+        subtitle: 'İsteme (Pozitif Statü) Hakları',
+        tone: 'emerald',
+        leaves: [
+          { label: 'Eğitim & Aile', detail: 'Ailenin korunması, eğitim-öğretim hakkı ve ödevi, gençliğin/sanatın korunması' },
+          { label: 'Çalışma & Sendika', detail: 'Çalışma hürriyeti, sendika kurma, toplu iş sözleşmesi, grev ve lokavt' },
+          { label: 'Sağlık & Güvenlik', detail: 'Sağlık, konut, sosyal güvenlik hakkı (Md. 65: mali kaynakların yeterliliği ölçüsünde)', badge: 'MD. 65' },
+        ],
+      },
+      {
+        id: 'hak-siyasi',
+        title: 'Siyasi Haklar ve Ödevler',
+        subtitle: 'Katılma (Aktif Statü) Hakları',
+        tone: 'gold',
+        leaves: [
+          { label: 'Vatandaşlık & Seçim', detail: 'Türk vatandaşlığı, seçme-seçilme, siyasi parti kurma ve faaliyette bulunma' },
+          { label: 'Kamu & Ödevler', detail: 'Kamu hizmetine girme, mal bildirimi, vatan hizmeti, vergi ödevi' },
+          { label: 'Başvuru Hakları', detail: 'Dilekçe, bilgi edinme ve Kamu Denetçisine başvurma hakkı', badge: 'SİYASİ HAK' },
+        ],
+      },
+      {
+        id: 'hak-md13',
+        title: 'Md. 13 Sınırlandırma Şartları',
+        tone: 'indigo',
+        leaves: [
+          { label: 'Kanunilik', detail: 'Yalnızca KANUNLA sınırlanabilir (olağan CBK ile sınırlanamaz)', badge: 'KANUNLA' },
+          { label: 'Özel Sebep & Öz', detail: 'Yalnızca ilgili maddede yazılı sebeplerle ve hakkın ÖZÜNE dokunmadan' },
+          { label: 'Ölçülülük', detail: 'Demokratik toplum düzeni, laik Cumhuriyet gerekleri ve ölçülülük ilkesine uygun' },
+        ],
+      },
+      {
+        id: 'hak-md15',
+        title: 'Md. 15 Çekirdek Haklar (OHAL)',
+        tone: 'rose',
+        leaves: [
+          { label: 'Yaşama & Bütünlük', detail: 'Yaşama hakkı ve maddi-manevi varlığın bütünlüğü (savaş/meşru müdafaa saklı)', badge: 'DOKUNULMAZ' },
+          { label: 'Vicdan & Düşünce', detail: 'Kimse din, vicdan, düşünce ve kanaatlerini açıklamaya zorlanamaz' },
+          { label: 'Ceza İlkeleri', detail: 'Suç ve cezalar geçmişe yürütülemez; suçluluğu hükmen sabit olana kadar masumiyet karinesi' },
+        ],
+      },
+    ],
+    examTrap: 'Eğitim-öğretim hakkı SOSYAL HAK, Mülkiyet ve Toplantı/Gösteri yürüyüşü KİŞİ HAKKI, Dilekçe ve Kamu hizmetine girme SİYASİ HAKTIR! Olağan CBK ile yalnızca Sosyal ve Ekonomik Haklar düzenlenebilir.',
+  },
+  {
+    id: 'map-ana-hsk-uyusmazlik',
+    lessonId: 'konu-mev-01',
+    subjectId: 'mevzuat',
+    tabLabel: 'HSK & Uyuşmazlık Mah.',
+    rootTitle: 'HSK & UYUŞMAZLIK MAHKEMESİ',
+    rootSubtitle: 'Hâkimler ve Savcılar Kurulu (13 Üye) • Uyuşmazlık Mahkemesi',
+    mnemonic: 'HSK = 13 Üye (2 Tabii + 4 CB + 7 TBMM) • 2 Daire • 4 Yıl',
+    branches: [
+      {
+        id: 'hsk-yapi',
+        title: 'HSK Üye Yapısı (13 Üye)',
+        tone: 'navy',
+        leaves: [
+          { label: 'Tabii Üyeler (2)', detail: 'Başkan: Adalet Bakanı; Tabii üye: Adalet Bakanlığı ilgili Bakan Yardımcısı', badge: '2 TABİİ' },
+          { label: 'Cumhurbaşkanı (4)', detail: '3 adli yargı + 1 idari yargı hâkim/savcısı arasından Cumhurbaşkanı seçer', badge: '4 CB' },
+          { label: 'TBMM (7)', detail: '3 Yargıtay + 1 Danıştay + 3 hukuk öğretim üyesi/avukat arasından TBMM seçer', badge: '7 TBMM' },
+        ],
+      },
+      {
+        id: 'hsk-calisma',
+        title: 'HSK Daireleri & Görev Süresi',
+        tone: 'gold',
+        leaves: [
+          { label: 'Daire & Süre', detail: '2 Daire hâlinde çalışır; üyeler 4 yıl için seçilir, yeniden seçilebilir', badge: '2 DAİRE • 4 YIL' },
+          { label: 'Temel Görevler', detail: 'Adli ve idari yargı hâkim/savcılarının kabul, atama, nakil, yükselme ve disiplin işleri' },
+        ],
+      },
+      {
+        id: 'hsk-yargi',
+        title: 'HSK Kararlarına Yargı Yolu',
+        tone: 'rose',
+        leaves: [
+          { label: 'Genel Kural', detail: 'HSK kararlarına karşı yargı mercilerine BAŞVURULAMAZ', badge: 'KAPALI' },
+          { label: 'Tek İstisna', detail: 'Meslekten çıkarma cezasına ilişkin kararlara karşı yargı yolu AÇIKTIR', badge: 'İSTİSNA' },
+          { label: 'Statü', detail: 'HSK yüksek mahkeme DEĞİLDİR (idari yargı kurulu)' },
+        ],
+      },
+      {
+        id: 'hsk-uyusmazlik',
+        title: 'Uyuşmazlık Mahkemesi',
+        tone: 'emerald',
+        leaves: [
+          { label: 'Görevi', detail: 'Adli ve idari yargı mercileri arasındaki görev ve hüküm uyuşmazlıklarını kesin çözer', badge: 'YÜKSEK MAH.' },
+          { label: 'Başkanı', detail: 'Anayasa Mahkemesince kendi üyeleri arasından görevlendirilir', badge: 'AYM ÜYESİ' },
+        ],
+      },
+    ],
+    examTrap: 'HSK 13 üyelidir (2017 öncesi 22 idi) ve YÜKSEK MAHKEME DEĞİLDİR! Meslekten çıkarma hariç HSK kararlarına yargı yolu kapalıdır. Uyuşmazlık Mahkemesi başkanını AYM kendi üyeleri arasından görevlendirir.',
+  },
+  {
+    id: 'map-ana-yasama',
+    lessonId: 'konu-mev-01',
+    subjectId: 'mevzuat',
+    tabLabel: 'Yasama (TBMM) & Yeter Sayılar',
+    rootTitle: 'YASAMA (TBMM) — YETKİ & YETER SAYILAR',
+    rootSubtitle: '600 Milletvekili • Yeter Sayılar • Dokunulmazlık • Kanun Süreci',
+    mnemonic: '200 Toplan • 151 Karar • 301 Salt • 360 (3/5) • 400 (2/3)',
+    branches: [
+      {
+        id: 'yas-yeter',
+        title: 'TBMM Yeter Sayıları',
+        tone: 'navy',
+        leaves: [
+          { label: '200 & 151', detail: 'Toplantı yeter sayısı 1/3 (200); en az karar yeter sayısı 1/4+1 (151)', badge: '200 / 151' },
+          { label: '301 (Salt)', detail: 'CB vetosundan sonra kanunu aynen kabul; Yüce Divan önergesi', badge: '301' },
+          { label: '360 (3/5)', detail: 'Genel/özel af, seçim yenileme, referandumlu Anayasa değişikliği, soruşturma açma', badge: '360' },
+          { label: '400 (2/3)', detail: 'Referandumsuz Anayasa değişikliği, Yüce Divana sevk', badge: '400' },
+        ],
+      },
+      {
+        id: 'yas-kanun',
+        title: 'Kanun Süreci & 15 Gün Kuralı',
+        tone: 'gold',
+        leaves: [
+          { label: 'Teklif Yetkisi', detail: 'Kanun teklifini yalnız milletvekilleri verir (1 vekil yeterli; Anayasa değişikliği 120 vekil)' },
+          { label: 'CB İnceleme', detail: 'Cumhurbaşkanı 15 GÜN içinde yayımlar veya geri gönderir (Bütçe kanunu hariç)', badge: '15 GÜN' },
+          { label: 'Aynen Kabul', detail: 'TBMM geri gönderilen kanunu 301 oyla aynen kabul ederse CB yayımlar' },
+        ],
+      },
+      {
+        id: 'yas-denetim',
+        title: 'Bilgi Edinme & Denetim Yolları',
+        tone: 'emerald',
+        leaves: [
+          { label: 'Yazılı Soru', detail: 'CB Yardımcıları ve Bakanlar en geç 15 GÜN içinde yazılı cevaplar', badge: '15 GÜN' },
+          { label: 'Diğer 3 Yol', detail: 'Meclis Araştırması, Genel Görüşme, Meclis Soruşturması (301→360→400)' },
+          { label: 'Kaldırılanlar', detail: 'Gensoru ve Sözlü Soru 2017 değişikliği ile KALDIRILDI', badge: 'YOK' },
+        ],
+      },
+      {
+        id: 'yas-bagisiklik',
+        title: 'Sorumsuzluk vs. Dokunulmazlık',
+        tone: 'indigo',
+        leaves: [
+          { label: 'Yasama Sorumsuzluğu', detail: 'Meclisteki oy, söz ve düşüncelerden sorumlu tutulamama — MUTLAKTIR, kaldırılamaz, sürekli', badge: 'MUTLAK' },
+          { label: 'Yasama Dokunulmazlığı', detail: 'Tutulma/sorgu/tutuklama/yargılama engeli — NİSPİDİR, TBMM kaldırabilir, vekillik bitince biter', badge: 'NİSPİ' },
+        ],
+      },
+      {
+        id: 'yas-baskan',
+        title: 'TBMM Başkanlığı & Seçimler',
+        tone: 'teal',
+        leaves: [
+          { label: 'Başkanlık Süresi', detail: 'Bir yasama döneminde 2 kez seçilir: İlk 2 yıl + kalan süre (3 yıl)', badge: '2 + 3 YIL' },
+          { label: 'Seçim Dönemi', detail: 'TBMM (600 vekil) ve Cumhurbaşkanı seçimleri 5 yılda bir aynı gün yapılır', badge: '5 YIL' },
+        ],
+      },
+    ],
+    examTrap: 'Gensoru ve Sözlü Soru 2017 değişikliği ile KALDIRILDI! CB bütçe kanununu TBMM’ye geri gönderemez. Yazılı soru ve kanun yayım süresi 15 GÜNDÜR.',
+  },
+  {
+    id: 'map-ana-yurutme',
+    lessonId: 'konu-mev-01',
+    subjectId: 'mevzuat',
+    tabLabel: 'Yürütme, CBK, OHAL & İdare',
+    rootTitle: 'YÜRÜTME, CBK, OHAL & İDARE',
+    rootSubtitle: 'Cumhurbaşkanı • Olağan vs. OHAL CBK • Hiyerarşi vs. İdari Vesayet',
+    mnemonic: 'OHAL = 6 Ay İlan • 4 Ay Uzatma • 3 Ay TBMM Onayı',
+    branches: [
+      {
+        id: 'yur-cb',
+        title: 'Cumhurbaşkanı & Yürütme',
+        tone: 'navy',
+        leaves: [
+          { label: 'Şartlar & Süre', detail: '40 yaş, yükseköğrenim, vekil seçilme yeterliliği; halkça 5 yıl (en fazla 2 kez)', badge: '40 YAŞ • 5 YIL' },
+          { label: 'Aday Gösterme', detail: 'Parti grupları, son seçimde %5 oy alan partiler veya en az 100.000 seçmen' },
+        ],
+      },
+      {
+        id: 'yur-cbk',
+        title: 'Olağan CBK vs. OHAL CBK',
+        tone: 'gold',
+        leaves: [
+          { label: 'Olağan CBK', detail: 'Yalnız yürütme konularında; Kişi/Siyasi haklar düzenlenemez (sadece Sosyal); AYM denetimine TABİ', badge: 'AYM AÇIK' },
+          { label: 'OHAL CBK', detail: 'Çekirdek haklar hariç tüm hakları düzenler; 3 ay içinde TBMM görüşmezse düşer; AYM denetimine KAPALI', badge: '3 AY / AYM KAPALI' },
+        ],
+      },
+      {
+        id: 'yur-ohal',
+        title: 'OHAL İlan & Uzatma Süreleri',
+        tone: 'rose',
+        leaves: [
+          { label: 'İlan Yetkisi', detail: 'Cumhurbaşkanı en fazla 6 AY için ilan eder; aynı gün RG ve TBMM onayına sunulur', badge: '6 AY' },
+          { label: 'Uzatma Yetkisi', detail: 'CB talebiyle TBMM her defasında en fazla 4 AY uzatabilir (savaşta süre sınırı yok)', badge: '4 AY' },
+        ],
+      },
+      {
+        id: 'yur-idare',
+        title: 'İdarenin Bütünlüğü: Hiyerarşi vs. Vesayet',
+        tone: 'emerald',
+        leaves: [
+          { label: 'Hiyerarşi', detail: 'Aynı tüzel kişilik içinde (Bakan → Vali → İl MEM → Müdür); kanunla ayrıca öngörülmesi gerekmez', badge: 'AYNI TÜZEL' },
+          { label: 'İdari Vesayet', detail: 'Merkezin ayrı kamu tüzel kişileri (Belediye, Üniversite, Baro) üzerindeki denetimi; mutlaka KANUNLA', badge: 'AYRI TÜZEL' },
+        ],
+      },
+    ],
+    examTrap: 'OHAL’i Cumhurbaşkanı en fazla 6 AY için ilan eder; TBMM her defasında 4 AY uzatır; OHAL CBK’ları 3 AY içinde TBMM’de görüşülmezse düşer. Hiyerarşi aynı tüzel kişilik içinde, İdari Vesayet farklı tüzel kişilikler arasındadır!',
+  },
   // ===================== 657 DMK =====================
   {
     id: 'map-657-disiplin',
@@ -275,12 +499,298 @@ export const CUSTOM_CONCEPT_MAPS: VisualConceptMap[] = [
         tone: 'navy',
         leaves: [
           { label: 'Savunma Hakkı', detail: 'En az 7 gün süre verilir (savunmasız ceza yok)', badge: 'EN AZ 7 GÜN' },
-          { label: 'İtiraz Süresi', detail: 'Tebliğden itibaren 7 gün içinde üst merciye', badge: '7 GÜN' },
+          { label: 'İtiraz Süresi', detail: 'Tebliğden itibaren 7 gün içinde üst merciye (30 günde karar)', badge: '7 GÜN' },
           { label: 'Görevden Uzaklaştırma', detail: 'Tedbirdir! 10 iş gününde soruşturma, 2/3 aylık, disiplin azami 3 ay', badge: 'TEDBİR' },
         ],
       },
+      {
+        id: 'dmk-zamanasimi',
+        title: 'Zamanaşımı Süreleri (Md. 127)',
+        tone: 'indigo',
+        leaves: [
+          { label: 'Soruşturma (U-K-AK-KİD)', detail: 'Fiilin öğrenildiği tarihten itibaren 1 AY içinde soruşturmaya başlanmalıdır', badge: '1 AY' },
+          { label: 'Soruşturma (Çıkarma)', detail: 'Memurluktan çıkarma cezasında öğrenmeden itibaren 6 AY içinde', badge: '6 AY' },
+          { label: 'Ceza Verme Zamanaşımı', detail: 'Fiilin işlendiği tarihten itibaren her hâlde 2 YIL içinde ceza verilmelidir', badge: '2 YIL' },
+        ],
+      },
     ],
-    examTrap: 'Görevden uzaklaştırma bir DİSİPLİN CEZASI değildir; 10 İŞ GÜNÜ içinde soruşturma başlar ve maaşın 2/3’ü ödenir.',
+    examTrap: 'Görevden uzaklaştırma bir DİSİPLİN CEZASI değildir; 10 İŞ GÜNÜ içinde soruşturma başlar ve maaşın 2/3’ü ödenir. Zamanaşımı: 1 ay / 6 ay soruşturma, 2 yıl ceza!',
+  },
+  {
+    id: 'map-657-izinler',
+    lessonId: 'konu-mev-03',
+    subjectId: 'mevzuat',
+    tabLabel: 'İzinler Haritası',
+    rootTitle: '657 DMK — MEMUR İZİNLERİ HARİTASI',
+    rootSubtitle: 'Yıllık • Mazeret • Hastalık & Refakat • Aylıksız İzin Süreleri',
+    mnemonic: 'Yıllık 20/30g • Mazeret 7/10g • Refakat 3+3ay • Aylıksız 24ay / 5 Yıla 1 Yıl',
+    branches: [
+      {
+        id: 'izin-yillik',
+        title: 'Yıllık İzin (Md. 102–103)',
+        tone: 'navy',
+        leaves: [
+          { label: '1–10 Yıl (dâhil)', detail: '20 gün yıllık izin (zorunlu hâllerde gidiş-dönüş en çok 2+2 gün)', badge: '20 GÜN' },
+          { label: '10 Yıldan Fazla', detail: '30 gün yıllık izin (cari yıl + bir önceki yıl birleştirilebilir)', badge: '30 GÜN' },
+          { label: 'Öğretmen İstisnası', detail: 'Yaz ve dinlenme tatillerinde izinli sayılırlar; ayrıca yıllık izin verilmez' },
+        ],
+      },
+      {
+        id: 'izin-mazeret',
+        title: 'Mazeret, Analık & Süt İzni (Md. 104)',
+        tone: 'emerald',
+        leaves: [
+          { label: 'Babalık / Evlenme / Ölüm', detail: 'Babalık 10 gün; evlenme ve ölüm (eş, çocuk, anne, baba, kardeş) 7 gün', badge: '10g / 7g' },
+          { label: 'Analık & Süt İzni', detail: 'Doğum öncesi 8 + sonrası 8 = 16 hafta (çoğulda +2h); süt izni ilk 6 ay 3s, ikinci 6 ay 1,5s', badge: '8+8h / 3+1,5s' },
+          { label: 'Takdiri Mazeret', detail: 'Yılda 10 gün (zorunlulukta +10 gün yıllık izinden düşülür; öğretmenlere 2. 10 gün YOK)', badge: '10 GÜN' },
+        ],
+      },
+      {
+        id: 'izin-hastalik',
+        title: 'Hastalık İzni (Md. 105)',
+        tone: 'gold',
+        leaves: [
+          { label: 'Ağır Hastalıklar', detail: 'Kanser, verem, akıl hastalığı vb.: 18 aya kadar (iyileşmezse +18 ay)', badge: '18 AY' },
+          { label: 'Diğer Hastalıklar', detail: '12 aya kadar (iyileşmezse +12 ay uzatma)', badge: '12 AY' },
+          { label: 'Görev Kazası / Saldırı', detail: 'Görevi sırasında/dolayısıyla kaza veya saldırıda iyileşinceye kadar izinli' },
+        ],
+      },
+      {
+        id: 'izin-refakat',
+        title: 'Refakat İzni (Md. 105/son)',
+        tone: 'indigo',
+        leaves: [
+          { label: 'Süre & Uzatma', detail: 'Aylık ve özlük hakları korunarak 3 aya kadar; gerektiğinde 1 katı (+3 ay) uzatılır', badge: '3+3 AY' },
+          { label: 'Şartı', detail: 'Anne, baba, eş, çocuk veya kardeşin hayati tehlikesi için sağlık kurulu raporu' },
+        ],
+      },
+      {
+        id: 'izin-ayliksiz',
+        title: 'Aylıksız İzin (Md. 108)',
+        tone: 'rose',
+        leaves: [
+          { label: 'Doğum / Evlat Edinme', detail: 'Analık izni bitiminden itibaren 24 aya kadar aylıksız izin', badge: '24 AY' },
+          { label: '5 Yıl Hizmete 1 Yıl', detail: '5 hizmet yılını tamamlayana memuriyet boyunca en fazla 2 defada toplam 1 yıl', badge: '5 YIL → 1 YIL' },
+          { label: 'Refakat Sonrası', detail: 'Refakat izni bitiminde sağlık kurulu raporuyla 18 aya kadar', badge: '18 AY' },
+        ],
+      },
+    ],
+    examTrap: 'Babalık izni 10 GÜN, Evlenme ve Ölüm izni 7 GÜNDÜR! Öğretmenlere takdiri mazeret izninde ikinci 10 gün (yıllık izinden düşülen) VERİLMEZ. 5 yılını dolduran memur en fazla 2 defada toplam 1 YIL aylıksız izin alabilir.',
+  },
+  // ===================== 3071 & 4982 =====================
+  {
+    id: 'map-3071-4982-karsilastirma',
+    lessonId: 'konu-mev-05',
+    subjectId: 'mevzuat',
+    tabLabel: '3071 Dilekçe vs. 4982 Bilgi Edinme',
+    rootTitle: '3071 DİLEKÇE vs. 4982 BİLGİ EDİNME',
+    rootSubtitle: 'Süreler • Başvuru Şartları • İtiraz & İstisnalar Karşılaştırması',
+    mnemonic: '3071 = 30 / 60 Takvim Günü | 4982 = 15 / 30 İş Günü',
+    branches: [
+      {
+        id: 'k3071-sure',
+        title: '3071 Dilekçe Hakkı Süreleri',
+        tone: 'navy',
+        leaves: [
+          { label: 'İdari Makam Cevabı', detail: 'Başvurulara en geç 30 GÜN (takvim günü) içinde gerekçeli cevap verilir', badge: '30 GÜN' },
+          { label: 'TBMM Komisyonu', detail: 'TBMM Dilekçe Komisyonu 60 GÜN içinde inceler ve karara bağlar', badge: '60 GÜN' },
+          { label: 'Kurumun TBMM Cevabı', detail: 'İlgili kamu kurumları Komisyon talebine 30 GÜN içinde yanıt verir', badge: '30 GÜN' },
+        ],
+      },
+      {
+        id: 'k3071-sart',
+        title: '3071 Şartlar & Md. 11',
+        tone: 'gold',
+        leaves: [
+          { label: 'Zorunlu Bilgiler', detail: 'Ad-soyad, imza, iş veya ikametgâh adresi (T.C. kimlik no zorunlu değil)' },
+          { label: 'Yabancılar', detail: 'Türkiye’de ikamet + karşılıklılık + Türkçe yazılma şartıyla başvurabilir' },
+          { label: 'Md. 11 Rapor/Bilgi', detail: 'TBMM Başkanı ve Cumhurbaşkanı kanunun uygulanması hakkında bilgilendirme yapar', badge: 'MD. 11' },
+        ],
+      },
+      {
+        id: 'k4982-sure',
+        title: '4982 Bilgi Edinme Süreleri',
+        tone: 'emerald',
+        leaves: [
+          { label: 'Standart Cevap', detail: 'İdare başvuruya 15 İŞ GÜNÜ içinde cevap verir', badge: '15 İŞ GÜNÜ' },
+          { label: 'Uzatılmış Süre', detail: 'Başka birim/kurumdan sağlanacaksa 30 İŞ GÜNÜ (ilk 15 iş gününde bildirimle)', badge: '30 İŞ GÜNÜ' },
+          { label: 'Ücret Ödeme', detail: 'Bildirilen ücret 15 iş günü içinde ödenmezse başvuru geri çekilmiş sayılır' },
+        ],
+      },
+      {
+        id: 'k4982-itiraz',
+        title: '4982 İtiraz (BEDK) & İstisnalar',
+        tone: 'rose',
+        leaves: [
+          { label: 'BEDK İtiraz', detail: 'Ret kararından itibaren 15 GÜN içinde itiraz; BEDK (9 üye) 30 İŞ GÜNÜ içinde karar verir', badge: '15g / 30 İŞ GÜNÜ' },
+          { label: 'Kapsam Dışı', detail: 'Devlet sırrı, yargı denetimi dışı işlemler, özel hayatın gizliliği ve soruşturma gizliliği' },
+        ],
+      },
+    ],
+    examTrap: '3071’de süreler TAKVİM GÜNÜ (30 gün / 60 gün), 4982’de ise İŞ GÜNÜDÜR (15 iş günü / 30 iş günü)! 3071’de T.C. kimlik numarası zorunlu değildir; ad-soyad, imza ve adres yeterlidir.',
+  },
+  // ===================== 4483 =====================
+  {
+    id: 'map-4483-sorusturma',
+    lessonId: 'konu-mev-06',
+    subjectId: 'mevzuat',
+    tabLabel: 'Soruşturma İzni & Süreler',
+    rootTitle: '4483 — SORUŞTURMA İZNİ HARİTASI',
+    rootSubtitle: 'Yetkili Merciler • 30+15 Gün • 10 Gün İtiraz • BİM vs. Danıştay',
+    mnemonic: '30+15 Gün Karar • 10 Gün İtiraz • 3 Ay Kesin Sonuç',
+    branches: [
+      {
+        id: 'm4483-merci',
+        title: 'Yetkili İzin Mercileri (Md. 3)',
+        tone: 'navy',
+        leaves: [
+          { label: 'İlçe Memurları', detail: 'İlçede görevli memurlar ve diğer kamu görevlileri için KAYMAKAM', badge: 'KAYMAKAM' },
+          { label: 'İl & Merkez İlçe', detail: 'İlde, merkez ilçede ve bölge teşkilatlarında görev yapanlar için VALİ', badge: 'VALİ' },
+          { label: 'Merkez Teşkilatı', detail: 'Bakanlık/Cumhurbaşkanlığı merkez teşkilatı memurları için en üst idari amir' },
+          { label: 'Ast–Üst Birlikteliği', detail: 'Ast ile üst aynı suça iştirak ederse izin yetkisi ÜST memurun merciindedir' },
+        ],
+      },
+      {
+        id: 'm4483-sure',
+        title: 'Ön İnceleme & Karar Süreleri',
+        tone: 'gold',
+        leaves: [
+          { label: 'Karar Süresi', detail: 'Ön inceleme dâhil en geç 30 GÜN (+ zorunlu hâlde en fazla 15 gün ek)', badge: '30+15 GÜN' },
+          { label: 'İtiraz Süresi', detail: 'Kararın tebliğinden itibaren 10 GÜN içinde itiraz edilebilir', badge: '10 GÜN' },
+          { label: 'İtirazın Sonucu', detail: 'İtiraz mercii en geç 3 AY içinde KESİN kararını verir', badge: '3 AY KESİN' },
+        ],
+      },
+      {
+        id: 'm4483-itiraz',
+        title: 'İtiraz Mercileri (Md. 9)',
+        tone: 'emerald',
+        leaves: [
+          { label: 'Danıştay 2. Daire', detail: 'CB, TBMM Başkanı, Bakanlar, Vali/Kaymakam/Büyükşehir Bld. Bşk. gibi üst düzey kararlara', badge: 'DANIŞTAY 2.' },
+          { label: 'Bölge İdare Mahkemesi', detail: 'Vali ve Kaymakamların il/ilçe memurları hakkında verdiği izin kararlarına itiraz', badge: 'BİM' },
+        ],
+      },
+      {
+        id: 'm4483-kapsam',
+        title: 'Kapsam Dışı Suçlar (Doğrudan Savcı)',
+        tone: 'rose',
+        leaves: [
+          { label: 'Ağır Ceza Suçüstü', detail: 'Ağır ceza mahkemesinin görevine giren suçüstü hâlleri izin dışındadır', badge: 'SUÇÜSTÜ' },
+          { label: '3628 & Özel Kanunlar', detail: 'Rüşvet, zimmet, irtikap, ihaleye fesat, işkence/eziyet ve 5816 sayılı Kanun suçları' },
+        ],
+      },
+    ],
+    examTrap: '4483 itiraz süresi 7 veya 15 gün değil KESİN 10 GÜNDÜR! İlçedeki öğretmene Kaymakam, merkez ilçedeki öğretmene VALİ izin verir; ağır ceza suçüstü hâlinde izin beklenmez!',
+  },
+  // ===================== 4688 =====================
+  {
+    id: 'map-4688-sendika',
+    lessonId: 'konu-mev-07',
+    subjectId: 'mevzuat',
+    tabLabel: 'Sendikalar & Toplu Sözleşme',
+    rootTitle: '4688 — SENDİKALAR & TOPLU SÖZLEŞME',
+    rootSubtitle: 'Temsilciler • Üyelik & Çekilme • KİK • Kamu Görevlileri Hakem Kurulu',
+    mnemonic: 'İşyeri Sendika Tems. = 4 Saat | Şube Yön. = 1 Gün | Çekilme = 30 Gün | Hakem = 11 Üye / 5 Gün',
+    branches: [
+      {
+        id: 's4688-temsilci',
+        title: 'Temsilci Farkları & İzin Hakları',
+        tone: 'navy',
+        leaves: [
+          { label: 'İşyeri Sendika Temsilcisi', detail: 'İşyerinde EN ÇOK ÜYEYE SAHİP sendika seçer — haftada 4 SAAT izinli sayılır', badge: '4 SAAT' },
+          { label: 'Sendika İşyeri Temsilcisi', detail: 'Yetkili OLMAYAN diğer sendikaların temsilcisidir — haftalık 4 saat izni YOKTUR', badge: 'İZİN YOK' },
+          { label: 'Şube Yönetim Kurulu', detail: 'Amatör şube yöneticileri haftada 1 GÜN kurumlarından izinli sayılır', badge: '1 GÜN' },
+        ],
+      },
+      {
+        id: 's4688-uyelik',
+        title: 'Kuruluş, Çekilme & Üyelik Yasağı',
+        tone: 'gold',
+        leaves: [
+          { label: 'Kuruluş', detail: 'Önceden izin gerekmez; genel merkez ilinin Valiliğine tüzük/belge teslimiyle kurulur' },
+          { label: 'Çekilme (İstifa)', detail: 'Kuruma bildirim tarihinden itibaren 30 GÜN sonra geçerli olur', badge: '30 GÜN' },
+          { label: 'Üye Olamayanlar', detail: 'Vali, Kaymakam, hâkim/savcı, TSK, Emniyet, MİT, infaz koruma, rektör/dekan, üst yöneticiler' },
+        ],
+      },
+      {
+        id: 's4688-toplu',
+        title: 'Toplu Sözleşme & Hakem Kurulu',
+        tone: 'emerald',
+        leaves: [
+          { label: 'Görüşme Zamanı', detail: 'Son rakamı TEK olan yılların AĞUSTOS ayında başlar; 2 mali yıl geçerlidir', badge: 'TEK YIL AĞUSTOS' },
+          { label: 'Hakem Kurulu (11 Üye)', detail: 'Uzlaşılamazsa 3 iş gününde başvurulur; Sayıştay Bşk. başkanlığında 11 üye', badge: '11 ÜYE' },
+          { label: 'Karar Süresi', detail: '5 GÜN içinde karar verir; kararı KESİNDİR ve toplu sözleşme hükmündedir', badge: '5 GÜN KESİN' },
+        ],
+      },
+      {
+        id: 's4688-kik',
+        title: 'Kurum İdari Kurulu (KİK)',
+        tone: 'indigo',
+        leaves: [
+          { label: 'Toplantı Ayları', detail: 'Kurum düzeyinde yılda 2 kez NİSAN ve EKİM aylarında toplanır', badge: 'NİSAN – EKİM' },
+          { label: 'Yapısı', detail: 'Eşit sayıda kamu işvereni temsilcisi ve yetkili sendika temsilcisinden oluşur' },
+        ],
+      },
+    ],
+    examTrap: 'Haftada 4 saat izin hakkı SADECE “İşyeri Sendika Temsilcisi”ne (en çok üyeli sendika) aittir; “Sendika İşyeri Temsilcisi”nin 4 saat izni yoktur! Üyelikten çekilme 30 GÜN sonra hüküm doğurur.',
+  },
+  // ===================== 7528 ÖMK =====================
+  {
+    id: 'map-7528-omk',
+    lessonId: 'konu-mev-11',
+    subjectId: 'mevzuat',
+    tabLabel: '7528 ÖMK & Akademi Haritası',
+    rootTitle: '7528 ÖMK & MİLLÎ EĞİTİM AKADEMİSİ',
+    rootSubtitle: 'Hazırlık Eğitimi • 3+1 Kadro • Kariyer Basamakları • Yönetici & Şiddet',
+    mnemonic: '3–4 Dönem Akademi → 3+1 Kadro → 10 Yıl Uzman → 10+10 (Geçici m.3: 20 Yıl) Başöğretmen',
+    branches: [
+      {
+        id: 'omk-akademi',
+        title: 'Millî Eğitim Akademisi & 3+1',
+        tone: 'navy',
+        leaves: [
+          { label: 'Hazırlık Eğitimi', detail: 'Öğretmenliğe ilk atamada Akademide 4 dönem (bazı alanlarda 3 dönem) zorunlu hazırlık', badge: '3–4 DÖNEM' },
+          { label: '3+1 Kadro Kuralı', detail: 'Hazırlığı başaranlar sözleşmeli atanır; 3 yıl sözleşmeli + 1 yıl aynı yerde kadrolu', badge: '3+1' },
+        ],
+      },
+      {
+        id: 'omk-kariyer',
+        title: 'Kariyer Basamakları (Sınavsız)',
+        tone: 'emerald',
+        leaves: [
+          { label: 'Uzman Öğretmen', detail: 'En az 10 yıl hizmet + kademe durdurma cezası olmamak + Akademi eğitimi (sınav YOK)', badge: '10 YIL' },
+          { label: 'Başöğretmen', detail: 'Uzman öğretmenlikte en az 10 yıl + Akademi eğitimi (sınav YOK)', badge: '10+10 YIL' },
+          { label: 'Geçici Madde 3', detail: 'Yürürlük tarihinde görevde olup 20 yılını tamamlayanlar doğrudan Başöğretmenliğe başvurabilir', badge: '20 YIL' },
+        ],
+      },
+      {
+        id: 'omk-yonetici',
+        title: 'Eğitim Kurumu Yöneticiliği',
+        tone: 'gold',
+        leaves: [
+          { label: 'İlk Defa Yönetici', detail: 'Millî Eğitim Akademisi yönetici yetiştirme programında başarılı olma şartı', badge: 'AKADEMİ ŞARTI' },
+          { label: 'Görev Süresi', detail: '4 ders yılı için görevlendirme; aynı unvanla aynı kurumda en fazla 8 ders yılı', badge: '4 / 8 YIL' },
+        ],
+      },
+      {
+        id: 'omk-disiplin',
+        title: 'Md. 24 Disiplin & Md. 25 Sona Erme',
+        tone: 'indigo',
+        leaves: [
+          { label: 'Md. 24 Disiplin', detail: 'İzinsiz ücretli ders/kurs, sınav güvenliğini ihlal, öğrenci görüntüsünü izinsiz paylaşma vb. ek cezalar' },
+          { label: 'Md. 25 Sona Erme', detail: 'Cinsel dokunulmazlık, uyuşturucu, terör vb. ağır kasten suç mahkûmiyetinde öğretmenlik sona erer', badge: 'MD. 25' },
+        ],
+      },
+      {
+        id: 'omk-siddet',
+        title: 'Md. 33 Eğitim Çalışanlarına Şiddet',
+        tone: 'rose',
+        leaves: [
+          { label: '%50 Ceza Artırımı', detail: 'Kasten yaralama, tehdit, hakaret ve görevi yaptırmamak için direnmede ceza yarı oranında artırılır', badge: '+%50 CEZA' },
+          { label: 'Erteleme Yasağı', detail: 'Bu suçlarda hapis cezasının ERTELENMESİ hükümleri uygulanmaz', badge: 'ERTELEME YOK' },
+        ],
+      },
+    ],
+    examTrap: '7528’de Uzman/Başöğretmenlikte YAZILI SINAV YOKTUR! 20 yıl kıdemli öğretmenler Geçici Md. 3 ile doğrudan Başöğretmen olabilir. Md. 33’te şiddet cezaları %50 artırılır ve erteleme YASAKTIR.',
   },
   // ===================== 5442 İL İDARESİ =====================
   {
@@ -303,33 +813,82 @@ export const CUSTOM_CONCEPT_MAPS: VisualConceptMap[] = [
       },
       {
         id: 'vk-emir',
-        title: 'Genel Emir & Yönetmelik',
+        title: 'Yetki Genişliği, Emir & Yazışma',
         tone: 'gold',
         leaves: [
-          { label: 'Vali', detail: 'Genel emir çıkarabilir ve ilan edebilir', badge: 'VAR' },
-          { label: 'Kaymakam', detail: 'Genel emir ÇIKARAMAZ', badge: 'YOK' },
+          { label: 'Yetki Genişliği & Emir', detail: 'Yalnızca VALİ yetki genişliğine sahiptir ve genel emir çıkarabilir (Kaymakam ÇIKARAMAZ)', badge: 'VALİ' },
+          { label: 'Yazışma Yetkisi', detail: 'Vali bakanlıklarla doğrudan yazışır; Kaymakam kural olarak Vali kanalıyla (acil hâlde doğrudan + bilgi)' },
         ],
       },
       {
         id: 'vk-atama',
-        title: 'Statü & Atama',
+        title: 'Statü, Atama & Disiplin',
         tone: 'emerald',
         leaves: [
-          { label: 'Vali', detail: 'İstisnai memur — Cumhurbaşkanı kararı ile atanır' },
-          { label: 'Kaymakam', detail: 'Meslek (kariyer) memuru — Cumhurbaşkanı onayı ile atanır' },
+          { label: 'Statü & Atama', detail: 'Vali istisnai memur (CB kararı); Kaymakam meslek memuru (CB onayı)' },
+          { label: 'Disiplin Yetkisi', detail: 'Vali uyarma/kınama/aylıktan kesme verir; Kaymakam uyarma/kınama verir, ağırını teklif eder' },
         ],
       },
       {
         id: 'vk-sinir',
-        title: 'Ortak Denetim Sınırları',
+        title: 'Denetim Sınırları & Askerî Yardım',
         tone: 'rose',
         leaves: [
-          { label: 'Denetleyemezler', detail: 'Adli yargı organları ve askeri birlikler denetim dışındadır' },
-          { label: 'Kolluk Yardımı', detail: 'Vali olağanüstü hâllerde en yakın askeri birlikten yardım isteyebilir' },
+          { label: 'Denetleyemezler', detail: 'Adli yargı organları ve askerî birlikler denetim dışındadır' },
+          { label: 'Askerî Yardım', detail: 'Vali olağanüstü hâllerde en yakın askerî birlikten yardım isteyebilir', badge: 'VALİ' },
         ],
       },
     ],
-    examTrap: '“Kaymakam ilçede devletin temsilcisidir ve genel emir çıkarabilir” ifadesi ÇİFT YANLIŞTIR!',
+    examTrap: '“Kaymakam ilçede devletin temsilcisidir ve genel emir çıkarabilir” ifadesi ÇİFT YANLIŞTIR! Yetki genişliği ve genel emir yalnızca Valiye aittir.',
+  },
+  {
+    id: 'map-5442-idare-kurullari',
+    lessonId: 'konu-mev-09',
+    subjectId: 'mevzuat',
+    tabLabel: 'İl & İlçe İdare Kurulları',
+    rootTitle: '5442 — İL & İLÇE İDARE KURULLARI',
+    rootSubtitle: 'Kurul Üyeleri • İdari & Danışma Görevleri • Bucakların Durumu',
+    mnemonic: 'İl = Hukuk + Defterdar + Bayındırlık | İlçe = Yazı İşleri + Malmüdürü (Bayındırlık YOK)',
+    branches: [
+      {
+        id: 'kurul-il',
+        title: 'İl İdare Kurulu Üyeleri',
+        tone: 'navy',
+        leaves: [
+          { label: 'Başkan', detail: 'Vali (veya görevlendireceği vali yardımcısı)', badge: 'VALİ' },
+          { label: 'Üyeler', detail: 'Hukuk İşleri Müdürü, Defterdar, Millî Eğitim, Çevre-Şehircilik (Bayındırlık), Sağlık, Tarım, Veteriner Müdürleri' },
+        ],
+      },
+      {
+        id: 'kurul-ilce',
+        title: 'İlçe İdare Kurulu Üyeleri',
+        tone: 'gold',
+        leaves: [
+          { label: 'Başkan', detail: 'Kaymakam', badge: 'KAYMAKAM' },
+          { label: 'Üyeler', detail: 'Yazı İşleri Müdürü, Malmüdürü, İlçe MEM, Hükûmet Tabibi (Sağlık), Tarım, Veteriner' },
+          { label: 'İl’den Farkı', detail: 'İlçede Hukuk İşleri ve Bayındırlık temsilcisi YOKTUR', badge: 'FARK' },
+        ],
+      },
+      {
+        id: 'kurul-gorev',
+        title: 'Kurulların Görevleri',
+        tone: 'emerald',
+        leaves: [
+          { label: 'İdari Görevler', detail: 'Köy sınır uyuşmazlıkları, kamu yararı/kamulaştırma, idari para cezası ve ruhsat işlemleri' },
+          { label: 'Danışma Görevi', detail: 'Vali veya Kaymakamın yönelttiği idari konularda görüş bildirmek (yargı yetkileri yoktur)' },
+        ],
+      },
+      {
+        id: 'kurul-bucak',
+        title: 'Bucakların Durumu (6360 / 6552)',
+        tone: 'rose',
+        leaves: [
+          { label: 'Kanun Metni', detail: '5442 metninde il → ilçe → bucak kademelenmesi yer alır' },
+          { label: 'Güncel Durum', detail: '6360 (2012) ve 6552 (2014) sayılı Kanunlarla Türkiye’deki tüm bucaklar KALDIRILMIŞTIR', badge: 'KALDIRILDI' },
+        ],
+      },
+    ],
+    examTrap: 'İl İdare Kurulunda Hukuk İşleri Müdürü ve Defterdar varken, İlçe İdare Kurulunda bunların yerine Yazı İşleri Müdürü ve Malmüdürü bulunur; ilçede Bayındırlık temsilcisi YOKTUR!',
   },
   // ===================== 5018 KMYK =====================
   {
@@ -371,6 +930,58 @@ export const CUSTOM_CONCEPT_MAPS: VisualConceptMap[] = [
       },
     ],
     examTrap: 'Harcama yetkilisi ile muhasebe yetkilisi görevi aynı kişide birleşemez; harcama talimatını harcama yetkilisi verir.',
+  },
+  {
+    id: 'map-5018-butce-denetim',
+    lessonId: 'konu-mev-08',
+    subjectId: 'mevzuat',
+    tabLabel: 'Bütçe Cetvelleri & Denetim',
+    rootTitle: '5018 — BÜTÇE CETVELLERİ, ÜST YÖNETİCİ & DENETİM',
+    rootSubtitle: 'I–IV Sayılı Cetveller • Md. 11 Üst Yönetici • İç/Dış Denetim • Kamu Zararı',
+    mnemonic: 'I Genel • II Özel • III DDK • IV SGK | Kamu Zararı = 10 Yıl',
+    branches: [
+      {
+        id: 'm5018-cetvel',
+        title: 'I–IV Sayılı Bütçe Cetvelleri',
+        tone: 'navy',
+        leaves: [
+          { label: 'I — Genel Bütçe', detail: 'TBMM, CB, MEB, Bakanlıklar ve yüksek yargı organları', badge: 'I CETVEL' },
+          { label: 'II — Özel Bütçe', detail: 'Üniversiteler, YÖK, ÖSYM, TÜBİTAK, KGM vb.', badge: 'II CETVEL' },
+          { label: 'III — DDK', detail: 'RTÜK, BDDK, SPK, EPDK, KİK (I+II+III = Merkezi Yönetim Bütçesi)', badge: 'III CETVEL' },
+          { label: 'IV — SGK', detail: 'SGK ve İŞKUR (Merkezi Yönetim Bütçesi DIŞINDADIR)', badge: 'IV CETVEL' },
+        ],
+      },
+      {
+        id: 'm5018-ust',
+        title: 'Md. 11 Üst Yönetici',
+        tone: 'gold',
+        leaves: [
+          { label: 'Bakanlıklar', detail: 'Tüm bakanlıklarda BAKAN üst yöneticidir (703 KHK ile MSB/Müsteşar istisnası kaldırıldı!)', badge: 'BAKAN' },
+          { label: 'Mahalli İdareler', detail: 'İl özel idarelerinde VALİ, belediyelerde BELEDİYE BAŞKANI üst yöneticidir' },
+          { label: 'Sorumluluk', detail: 'Bakanlar Cumhurbaşkanına, mahalli idare üst yöneticileri meclislerine karşı sorumludur' },
+        ],
+      },
+      {
+        id: 'm5018-denetim',
+        title: 'İç Kontrol • İç Denetim • Sayıştay',
+        tone: 'emerald',
+        leaves: [
+          { label: 'İç Kontrol', detail: 'İdarenin kendi içinde yürüttüğü ön mali kontrol ve yönetim güvencesi' },
+          { label: 'İç Denetim', detail: 'Bağımsız ve nesnel güvence/danışmanlık — İç Denetçiler doğrudan ÜST YÖNETİCİYE bağlıdır' },
+          { label: 'Dış Denetim', detail: 'TBMM adına SAYIŞTAY tarafından yapılan harcama sonrası denetim', badge: 'SAYIŞTAY' },
+        ],
+      },
+      {
+        id: 'm5018-zarar',
+        title: 'Kamu Zararı & Zamanaşımı (Md. 71–74)',
+        tone: 'rose',
+        leaves: [
+          { label: 'Sorumluluk', detail: 'Kamu görevlilerinin kasıt, kusur veya ihmallerinden doğan kamu zararı ilgililerden tahsil edilir' },
+          { label: 'Zamanaşımı', detail: 'Zararın oluştuğu tarihi izleyen malî yılın başından itibaren 10 YIL geçmekle zamanaşımına uğrar', badge: '10 YIL' },
+        ],
+      },
+    ],
+    examTrap: 'SGK ve İŞKUR (IV Sayılı Cetvel) Merkezi Yönetim Bütçesi (I+II+III) içinde DEĞİLDİR! 703 KHK ile 5018 m.11’deki MSB/Müsteşar ayrımı kaldırılmıştır; tüm bakanlıklarda üst yönetici BAKANDIR.',
   },
   // ===================== TYMM MODÜL 1, 2, 3 =====================
   {
