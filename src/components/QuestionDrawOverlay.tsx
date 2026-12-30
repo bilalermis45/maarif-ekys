@@ -158,7 +158,8 @@ export const QuestionDrawToolbar: React.FC<DrawToolbarProps> = ({
 
       {tool !== 'off' && (
         <span className="ml-auto shrink-0 whitespace-nowrap px-1.5 text-[11px] text-[#686C74]">
-          2 parmak: kaydır
+          <span className="sm:hidden">2 parmak: kaydır</span>
+          <span className="hidden sm:inline">Sağ tık: Kalem aç/kapat</span>
         </span>
       )}
     </div>
@@ -402,7 +403,7 @@ export const QuestionDrawCanvas: React.FC<QuestionDrawCanvasProps> = ({
   };
 
   const handlePointerDown = (e: React.PointerEvent<HTMLCanvasElement>) => {
-    if (e.pointerType === 'touch' || tool === 'off') return;
+    if (e.pointerType === 'touch' || tool === 'off' || e.button !== 0) return;
     e.preventDefault();
     e.currentTarget.setPointerCapture(e.pointerId);
     const pt = getNormPoint(e);

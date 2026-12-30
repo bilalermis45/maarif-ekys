@@ -28,13 +28,13 @@ import {
   saveGeminiConfig,
   triggerPdfReindex,
 } from './api/aiClient';
+import { ActivitiesView } from './components/ActivitiesView';
 import { AiAnalyticsView } from './components/AiAnalyticsView';
 import { AdminPanelModal } from './components/AdminPanelModal';
 import { AuthModal } from './components/AuthModal';
 import { ConceptMapsView } from './components/ConceptMapsView';
 import { DashboardView } from './components/DashboardView';
 import { ErrorNotebookView } from './components/ErrorNotebookView';
-import { FlashcardsView } from './components/FlashcardsView';
 import { LessonsView } from './components/LessonsView';
 import { PomodoroModal } from './components/PomodoroModal';
 import {
@@ -331,8 +331,8 @@ export default function App() {
     },
     {
       id: 'flashcards',
-      label: 'Kartlar',
-      mobileLabel: 'Kartlar',
+      label: 'Etkinlikler',
+      mobileLabel: 'Etkinlik',
       icon: <Layers className="h-4 w-4" />,
     },
     {
@@ -421,7 +421,7 @@ export default function App() {
                     }`}
                   >
                     <Layers className="h-4 w-4" />
-                    Kartlar
+                    Etkinlikler
                   </button>
                   <button
                     onClick={() => {
@@ -617,7 +617,10 @@ export default function App() {
         )}
 
         {activeTab === 'flashcards' && (
-          <FlashcardsView state={state} onSetStatus={setFlashcardStatus} />
+          <ActivitiesView
+            state={state}
+            onSetFlashcardStatus={setFlashcardStatus}
+          />
         )}
 
         {activeTab === 'ai-analysis' && (

@@ -2178,8 +2178,19 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
           />
         )}
 
-        {/* Warm Paper Question Card */}
-        <div className="rounded-2xl border border-[#E6E2DA] bg-[#FCFBF8] p-5 sm:p-7 space-y-5">
+        {/* Warm Paper Question Card — Desktop right-click toggles pen on/off cleanly */}
+        <div
+          onContextMenu={(e) => {
+            e.preventDefault();
+            if (drawTool === 'off') {
+              setDrawTool('pen');
+              setShowDrawToolbar(true);
+            } else {
+              setDrawTool('off');
+            }
+          }}
+          className="rounded-2xl border border-[#E6E2DA] bg-[#FCFBF8] p-5 sm:p-7 space-y-5"
+        >
           <div className="flex flex-wrap items-center justify-between gap-2.5 border-b border-[#E6E2DA] pb-3.5">
             <div className="flex flex-wrap items-center gap-2">
               <span className="rounded-md bg-[#1E3A5F] px-2.5 py-0.5 text-[11px] font-semibold text-white">
