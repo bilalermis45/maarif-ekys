@@ -12,11 +12,13 @@ import {
   History,
   KeyRound,
   Layers,
+  Map as MapIcon,
   MapPin,
   Sparkles,
   Wind,
   XCircle,
 } from 'lucide-react';
+import { HistoryVisualStudio } from './HistoryVisualStudio';
 import {
   HISTORY_CAUSE_EFFECT_BRIDGES,
   HISTORY_ERAS,
@@ -73,8 +75,8 @@ const ERA_TONE_STYLES: Record<
 };
 
 export const VisualAtlasView: React.FC = () => {
-  // Primary default tab: Tarih Görsel Zaman Şeridi
-  const [atlasTab, setAtlasTab] = useState<'history' | 'geography'>('history');
+  // Primary default tab: Tarih Görsel Stüdyosu (Haritalar, Posterler & Resimli Kartlar)
+  const [atlasTab, setAtlasTab] = useState<'studio' | 'history' | 'geography'>('studio');
 
   // --- History Tab State ---
   const [selectedEraId, setSelectedEraId] = useState<string>('all');
@@ -163,7 +165,9 @@ export const VisualAtlasView: React.FC = () => {
               Görsel Hafıza &amp; Harita Atlası
             </div>
             <h2 className="font-academic text-lg sm:text-xl font-bold text-[#1E3A5F]">
-              {atlasTab === 'history'
+              {atlasTab === 'studio'
+                ? 'Tarih Haritaları, İnfografik Posterler & Resimli Hikâyeler'
+                : atlasTab === 'history'
                 ? 'Tarih Görsel Zaman Şeridi & Neden-Sonuç Akışı'
                 : 'Etkileşimli Türkiye Coğrafya SVG Atlası'}
             </h2>
@@ -172,28 +176,42 @@ export const VisualAtlasView: React.FC = () => {
           <div
             role="tablist"
             aria-label="Görsel Atlas Bölümleri"
-            className="inline-flex w-full sm:w-auto rounded-xl border border-[#E6E2DA] bg-[#F8F7F4] p-1 text-xs font-semibold"
+            className="inline-flex w-full sm:w-auto rounded-xl border border-[#E6E2DA] bg-[#F8F7F4] p-1 text-xs font-semibold overflow-x-auto no-scrollbar"
           >
+            <button
+              type="button"
+              role="tab"
+              aria-selected={atlasTab === 'studio'}
+              onClick={() => setAtlasTab('studio')}
+              className={`flex-1 sm:flex-initial shrink-0 whitespace-nowrap inline-flex min-h-[38px] items-center justify-center gap-1.5 rounded-lg px-3 py-1.5 transition cursor-pointer ${
+                atlasTab === 'studio'
+                  ? 'bg-[#1E3A5F] text-white shadow-2xs'
+                  : 'text-[#52555A] hover:text-[#1A1D21]'
+              }`}
+            >
+              <MapIcon className="h-3.5 w-3.5 shrink-0" />
+              <span>Tarih Haritaları &amp; Posterler</span>
+            </button>
             <button
               type="button"
               role="tab"
               aria-selected={atlasTab === 'history'}
               onClick={() => setAtlasTab('history')}
-              className={`flex-1 sm:flex-initial inline-flex min-h-[38px] items-center justify-center gap-1.5 rounded-lg px-3.5 py-1.5 transition cursor-pointer ${
+              className={`flex-1 sm:flex-initial shrink-0 whitespace-nowrap inline-flex min-h-[38px] items-center justify-center gap-1.5 rounded-lg px-3 py-1.5 transition cursor-pointer ${
                 atlasTab === 'history'
                   ? 'bg-[#1E3A5F] text-white shadow-2xs'
                   : 'text-[#52555A] hover:text-[#1A1D21]'
               }`}
             >
               <History className="h-3.5 w-3.5 shrink-0" />
-              <span>Tarih Görsel Zaman Şeridi</span>
+              <span>Tarih Zaman Şeridi</span>
             </button>
             <button
               type="button"
               role="tab"
               aria-selected={atlasTab === 'geography'}
               onClick={() => setAtlasTab('geography')}
-              className={`flex-1 sm:flex-initial inline-flex min-h-[38px] items-center justify-center gap-1.5 rounded-lg px-3.5 py-1.5 transition cursor-pointer ${
+              className={`flex-1 sm:flex-initial shrink-0 whitespace-nowrap inline-flex min-h-[38px] items-center justify-center gap-1.5 rounded-lg px-3 py-1.5 transition cursor-pointer ${
                 atlasTab === 'geography'
                   ? 'bg-[#1E3A5F] text-white shadow-2xs'
                   : 'text-[#52555A] hover:text-[#1A1D21]'
@@ -206,7 +224,7 @@ export const VisualAtlasView: React.FC = () => {
         </div>
 
         {/* Contextual Filter Row */}
-        {atlasTab === 'history' ? (
+        {atlasTab === 'history' && (
           <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pt-1">
             <button
               type="button"
@@ -237,7 +255,8 @@ export const VisualAtlasView: React.FC = () => {
               );
             })}
           </div>
-        ) : (
+        )}
+        {atlasTab === 'geography' && (
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5 pt-1">
             <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
               {TURKEY_ATLAS_LAYERS.map((layer) => {
@@ -291,9 +310,11 @@ export const VisualAtlasView: React.FC = () => {
       </div>
 
       {/* ================================================================= */}
-      {/* TAB 1: TARİH GÖRSEL ZAMAN ŞERİDİ & NEDEN-SONUÇ AKIŞI              */}
+      {/* TAB 0 (DEFAULT): TARİH GÖRSEL STÜDYOSU (HARİTALAR & POSTERLER)    */}
       {/* ================================================================= */}
-      {atlasTab === 'history' ? (
+      {atlasTab === 'studio' ? (
+        <HistoryVisualStudio />
+      ) : atlasTab === 'history' ? (
         <div className="space-y-6">
           {/* Subtle Era Engraving Banner when a specific era is selected */}
           {activeEra && (
