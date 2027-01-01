@@ -6,6 +6,7 @@ export interface ConceptMapLeaf {
   label: string;
   detail?: string;
   badge?: string;
+  symbol?: string;
 }
 
 export interface ConceptMapBranch {
@@ -24,6 +25,7 @@ export interface VisualConceptMap {
   tabLabel: string;
   rootTitle: string;
   rootSubtitle: string;
+  visualImage?: string;
   mnemonic?: string;
   branches: ConceptMapBranch[];
   examTrap?: string;
@@ -1132,7 +1134,906 @@ export const CUSTOM_CONCEPT_MAPS: VisualConceptMap[] = [
     ],
     examTrap: 'Eğilimler 3 kümede 21 tanedir; Sistem Okuryazarlığı 9 tanedir (OB1–OB9).',
   },
-  // ===================== İNKILAP & GK & EB =====================
+  // ===================== GENEL KÜLTÜR — TARİH =====================
+  {
+    id: 'map-gk-islamiyet-oncesi',
+    lessonId: 'konu-gk-01',
+    subjectId: 'genel-kultur',
+    tabLabel: 'İslamiyet Öncesi Türk Tarihi',
+    rootTitle: 'İSLAMİYET ÖNCESİ TÜRK DEVLETLERİ & KÜLTÜR',
+    rootSubtitle: 'Devlet Yönetimi • Büyük Türk Devletleri • Yazıtlar & Destanlar • Sosyal-Ekonomi-Din',
+    visualImage: '/images/history/turk-tarihi.jpg',
+    mnemonic: 'O-U-B-B-İ (Oguş → Urug → Boy → Budun → İl) | Asya Hun (Ordu) • Köktürk (Ad) • Uygur (Yerleşik)',
+    branches: [
+      {
+        id: 'io-devlet',
+        title: 'Devlet Yönetimi & Töre',
+        subtitle: 'Kut • İkili Teşkilat • Kurultay (Toy / Kengeş)',
+        tone: 'navy',
+        leaves: [
+          {
+            symbol: '👑',
+            label: 'Kut Anlayışı',
+            detail: 'Devleti yönetme yetkisinin Gök Tanrı tarafından kağana ve kan yoluyla tüm hanedan erkeklerine verilmesi (taht kavgalarının temel sebebi)',
+            badge: 'VERASET',
+          },
+          {
+            symbol: '🧭',
+            label: 'İkili Teşkilat',
+            detail: 'Ülkenin doğu (merkez/kağan) ve batı (yabgu) olarak ikiye ayrılıp yönetilmesi — federal yapıya yol açar',
+            badge: 'DOĞU–BATI',
+          },
+          {
+            symbol: '🏛️',
+            label: 'Kurultay (Toy / Kengeş)',
+            detail: 'Siyasi, askerî ve ekonomik kararların alındığı danışma/yasama meclisi; Hatun da katılır, son söz kağanındır',
+            badge: 'MECLİS',
+          },
+          {
+            symbol: '⚖️',
+            label: 'Töre & Ülüş',
+            detail: 'Töre: Yazısız hukuk kuralları (kağan dâhil herkes uyar). Ülüş: Ekonomik refahın halka adil paylaştırılması',
+            badge: 'HUKUK',
+          },
+        ],
+        tip: 'Kağanın bile töreye uymak zorunda olması İslamiyet öncesi Türklerde hukuk devleti anlayışının göstergesidir.',
+      },
+      {
+        id: 'io-devletler',
+        title: 'Büyük Türk Devletleri',
+        subtitle: 'Asya Hun • I–II. Köktürk • Uygurlar',
+        tone: 'gold',
+        leaves: [
+          {
+            symbol: '⚔️',
+            label: 'Asya Hun Devleti',
+            detail: 'Kurucu: Teoman; en parlak: Mete Han (MÖ 209 — Onlu Sistem, ilk düzenli Türk ordusu, İpek Yolu mücadelesi)',
+            badge: 'MÖ 209',
+          },
+          {
+            symbol: '🛡️',
+            label: 'I. & II. Köktürk Devleti',
+            detail: 'I. Köktürk (Bumin Kağan, 552 — Türk adıyla kurulan ilk devlet); II. Köktürk / Kutluk (İlteriş, Bilge Kağan, Kültigin, Tonyukuk)',
+            badge: '552 / 682',
+          },
+          {
+            symbol: '🏛️',
+            label: 'Uygurlar (744–840)',
+            detail: 'Kurucu: Kutluk Bilge Kül Kağan; Bögü Kağan döneminde Maniheizm’i benimseyerek YERLEŞİK HAYATA geçen ilk Türk devleti (matbaa, kâğıt, mimari)',
+            badge: 'YERLEŞİK',
+          },
+        ],
+      },
+      {
+        id: 'io-yazit-destan',
+        title: 'Yazıtlar & Destanlar',
+        subtitle: 'Türkçe İlk Yazılı Belgeler & Sözlü Kültür',
+        tone: 'indigo',
+        leaves: [
+          {
+            symbol: '📜',
+            label: 'Orhun (Köktürk) Abideleri',
+            detail: 'Türk tarihinin ve edebiyatının ilk yazılı belgeleri — Vezir Tonyukuk (720–725), Kültigin (732), Bilge Kağan (735); Yollug Tigin yazdı, W. Thomsen okudu',
+            badge: 'İLK YAZIT',
+          },
+          {
+            symbol: '🖋️',
+            label: 'Yenisey & Karabalgasun',
+            detail: 'Yenisey Yazıtları Kırgızlara (en eski mezar taşları), Karabalgasun ve Sine-Uşi Yazıtları Uygurlara aittir',
+            badge: 'YAZITLAR',
+          },
+          {
+            symbol: '🔥',
+            label: 'Büyük Destanlar',
+            detail: 'Asya Hun: Oğuz Kağan • Köktürk: Bozkurt & Ergenekon • Uygur: Türeyiş & Göç • Kırgız: Manas (en uzun) • İskit: Alp Er Tunga & Şu',
+            badge: 'DESTAN',
+          },
+        ],
+      },
+      {
+        id: 'io-sosyal-din',
+        title: 'Sosyal Yapı, Ekonomi & İnanç',
+        subtitle: 'Sınıfsız Toplum • Hayvancılık/Ticaret • Gök Tanrı & Maniheizm',
+        tone: 'emerald',
+        leaves: [
+          {
+            symbol: '🗺️',
+            label: 'Toplum Basamakları',
+            detail: 'Oguş (Aile) → Urug (Sülale) → Boy (Kabile) → Budun (Millet) → İl / El (Devlet); kölelik ve sınıf ayrımı yoktur',
+            badge: 'O-U-B-B-İ',
+          },
+          {
+            symbol: '🌾',
+            label: 'Ekonomi & İpek Yolu',
+            detail: 'Temel geçim konar-göçer hayvancılık; İpek ve Kürk Yolu ticareti; Uygurlarla birlikte tarım, sulama kanalları ve ticari hukuk',
+            badge: 'EKONOMİ',
+          },
+          {
+            symbol: '⭐',
+            label: 'Gök Tanrı & Ahiret',
+            detail: 'Tek tanrı inancı; Kurgan (oda mezar), Balbal (mezar taşı), Yuğ (cenaze töreni), Uçmağ (cennet), Tamu (cehennem) — ahiret inancının kanıtı',
+            badge: 'AHİRET',
+          },
+          {
+            symbol: '🕊️',
+            label: 'Maniheizm Etkisi',
+            detail: 'Uygurlarda et yeme ve savaş yasağı savaşçı özellikleri zayıflatmış; yerleşik yaşam, tapınak mimarisi, fresk ve minyatürü geliştirmiştir',
+            badge: 'UYGUR',
+          },
+        ],
+      },
+    ],
+    examTrap: 'Türk adıyla kurulan ilk devlet I. Köktürkler, yerleşik hayata geçen ilk Türk devleti Uygurlardır! Orhun Abideleri I. Köktürklere değil II. Köktürk (Kutluk) Devleti’ne aittir. Kurgan ve balbal ahiret inancının göstergesidir.',
+  },
+  {
+    id: 'map-gk-turk-islam',
+    lessonId: 'konu-gk-02',
+    subjectId: 'genel-kultur',
+    tabLabel: 'Türk-İslam Devletleri',
+    rootTitle: 'TÜRK-İSLAM DEVLETLERİ (İLKLER & DİVANLAR)',
+    rootSubtitle: 'Karahanlılar • Gazneliler • Büyük Selçuklu • Anadolu Selçuklu • Divanlar & İlk Eserler',
+    visualImage: '/images/history/turk-tarihi.jpg',
+    mnemonic: 'İstifa = Maliye • İşraf = Teftiş • Arz = Ordu • Tuğra/İnşa = Yazışma | Karahanlı = Orta Asya İlk',
+    branches: [
+      {
+        id: 'ti-devletler',
+        title: 'Başlıca Türk-İslam Devletleri',
+        subtitle: 'Kuruluşlar & Sınavda Çıkan İlkler',
+        tone: 'navy',
+        leaves: [
+          {
+            symbol: '👑',
+            label: 'Karahanlılar (840–1212)',
+            detail: 'Orta Asya’da kurulan İLK Türk-İslam devleti (Satuk Buğra Han); resmî dil Türkçe, ilk ribatlar (kervansaray), ilk burslu medrese, Bimarhane',
+            badge: 'ORTA ASYA İLK',
+          },
+          {
+            symbol: '⚔️',
+            label: 'Gazneliler (963–1187)',
+            detail: 'Alp Tigin kurdu; Gazneli Mahmut “Sultan” unvanını kullanan İLK Türk hükümdarı, Hindistan’a 17 sefer; 1040 Dandanakan ile yıkılış süreci',
+            badge: 'İLK SULTAN',
+          },
+          {
+            symbol: '🛡️',
+            label: 'Büyük Selçuklu (1040–1157)',
+            detail: '1040 Dandanakan ile kuruldu (Tuğrul–Çağrı Bey); 1048 Pasinler, 1071 Malazgirt (Alparslan — Anadolu’nun kapısı açıldı), Melikşah + Nizamülmülk',
+            badge: '1071 MALAZGİRT',
+          },
+          {
+            symbol: '🏛️',
+            label: 'Anadolu Selçuklu (1077–1308)',
+            detail: 'Süleyman Şah (İznik); 1176 Miryokefalon (Anadolu kesin Türk yurdu), devlet sigortası, ilk donanma (Sinop/Alanya), 1243 Kösedağ ile dağılış',
+            badge: '1176 MİRYOKEFALON',
+          },
+        ],
+      },
+      {
+        id: 'ti-divanlar',
+        title: 'Büyük Selçuklu Divan Teşkilatı',
+        subtitle: 'Divan-ı Saltanat ve Alt Divanlar',
+        tone: 'gold',
+        leaves: [
+          {
+            symbol: '🏛️',
+            label: 'Divan-ı Saltanat',
+            detail: 'Devletin en yüksek yönetim kurulu; başkanı Büyük Vezir (Sahib-i Divan-ı Devlet), haftada birkaç gün toplanır',
+            badge: 'BÜYÜK DİVAN',
+          },
+          {
+            symbol: '⚖️',
+            label: 'Divan-ı İstifa & İşraf',
+            detail: 'İstifa: Mali işler (başkanı Müstevfi) • İşraf: Mali ve idari teftiş (başkanı Müşrif — askerî ve adli işlere bakmaz)',
+            badge: 'MALİYE / TEFTİŞ',
+          },
+          {
+            symbol: '⚔️',
+            label: 'Divan-ı Arz',
+            detail: 'Ordunun maaş, teçhizat ve ihtiyaçlarını karşılar — başkanı Emir-i Arz (Arızü’l-Ceyş)',
+            badge: 'ORDU',
+          },
+          {
+            symbol: '🖋️',
+            label: 'Divan-ı Tuğra (İnşa)',
+            detail: 'Devletin iç ve dış yazışmalarını yürütür, fermanlara tuğra çeker — başkanı Tuğraî (Münşî)',
+            badge: 'YAZIŞMA',
+          },
+        ],
+        tip: 'Divan-ı Mezalim ise hükümdarın başkanlığında ağır siyasi/idari şikâyetlere bakan yüksek mahkemedir.',
+      },
+      {
+        id: 'ti-kurumlar',
+        title: 'Toprak, Ordu & Eğitim Kurumları',
+        subtitle: 'İkta • Gulam • Nizamiye Medreseleri',
+        tone: 'emerald',
+        leaves: [
+          {
+            symbol: '🌾',
+            label: 'İkta Sistemi',
+            detail: 'Nizamülmülk sistemleştirdi: Miri arazi geliri maaş karşılığı komutan/memura verilir; hazineden para çıkmadan ordu (Sipahiler) + üretim + asayiş sağlanır',
+            badge: 'İKTA',
+          },
+          {
+            symbol: '🛡️',
+            label: 'Gulam Sistemi',
+            detail: 'Farklı milletlerden seçilen gençlerin Gulamhane’de yetiştirilip saray/merkez ordusunda istihdamı; 3 ayda bir Bistegani maaşı alırlar (Osmanlı devşirmesinin temeli)',
+            badge: 'BİSTEGANİ',
+          },
+          {
+            symbol: '🎓',
+            label: 'Nizamiye Medreseleri',
+            detail: 'Alparslan/Melikşah döneminde Vezir Nizamülmülk kurdu (ilk Bağdat); devlet memuru yetiştirmek ve Batınilik zararlı akımlarına karşı Sünni ilmi güçlendirmek',
+            badge: 'İLK ÜNİVERSİTE',
+          },
+        ],
+      },
+      {
+        id: 'ti-eserler',
+        title: 'Türk-İslam İlk Edebi Eserleri',
+        subtitle: 'Karahanlı Dönemi 4 Büyük Eser + Siyasetname',
+        tone: 'indigo',
+        leaves: [
+          {
+            symbol: '📜',
+            label: 'Kutadgu Bilig',
+            detail: 'Yusuf Has Hacib (1069) — İlk Türk-İslam siyasetnamesi; “Mutluluk Veren Bilgi”, Tabgaç Buğra Han’a sunuldu',
+            badge: 'SİYASETNAME',
+          },
+          {
+            symbol: '🖋️',
+            label: 'Divan-ı Lügati’t-Türk',
+            detail: 'Kaşgarlı Mahmut (1072–1074) — İlk Türkçe sözlük ve Türk dünyası haritası; Araplara Türkçeyi öğretmek için yazıldı',
+            badge: 'İLK SÖZLÜK',
+          },
+          {
+            symbol: '⭐',
+            label: 'Atabetü’l-Hakayık & Divan-ı Hikmet',
+            detail: 'Edip Ahmet Yükneki (ahlak/öğüt kitabı) • Hoca Ahmet Yesevi (ilk Türk tasavvuf eseri, Yesevilik)',
+            badge: 'TASAVVUF',
+          },
+          {
+            symbol: '👑',
+            label: 'Siyasetname (Nizamülmülk)',
+            detail: 'Büyük Selçuklu Veziri Nizamülmülk’ün devlet yönetimi, ikta ve bürokrasi esaslarını anlattığı Farsça klasik eser',
+            badge: 'SELÇUKLU',
+          },
+        ],
+      },
+    ],
+    examTrap: 'İslamiyet’i kabul eden ilk Türk boyu Karluklar, ilk Türk-İslam devleti İtil Bulgarları (Avrupa), Orta Asya’da kurulan ilk Türk-İslam devleti ise Karahanlılardır! Anadolu’yu kesin Türk yurdu yapan savaş Malazgirt (1071) değil MİRYOKEFALON’dur (1176).',
+  },
+  {
+    id: 'map-gk-osmanli-kultur',
+    lessonId: 'konu-gk-02',
+    subjectId: 'genel-kultur',
+    tabLabel: 'Osmanlı Kültür & Medeniyet',
+    rootTitle: 'OSMANLI KÜLTÜR VE MEDENİYET',
+    rootSubtitle: 'Divan-ı Hümayun • 3 Yönetici Sınıf • Toprak Sistemi • Ordu • Ekonomi & Hukuk',
+    visualImage: '/images/history/osmanli-medeniyet.jpg',
+    mnemonic: 'Seyfiye (Kılıç) • İlmiye (İlim-Hukuk) • Kalemiye (Kalem-Maliye) | Has > 100 bin • Zeamet 20–100 bin • Tımar < 20 bin',
+    branches: [
+      {
+        id: 'ok-divan',
+        title: 'Divan-ı Hümayun & 3 Sınıf',
+        subtitle: 'Orhan Bey Kurdu • Fatih Sadrazama Devretti • II. Mahmut Kaldırdı',
+        tone: 'navy',
+        leaves: [
+          {
+            symbol: '⚔️',
+            label: 'Seyfiye (Yönetim & Askeriye)',
+            detail: 'Sadrazam (Veziriazam), Vezirler, Kaptan-ı Derya, Yeniçeri Ağası, Beylerbeyi, Sancakbeyi — kılıç ehli',
+            badge: 'KILIÇ',
+          },
+          {
+            symbol: '⚖️',
+            label: 'İlmiye (Din, Eğitim, Hukuk)',
+            detail: 'Şeyhülislam (fetva/ifta), Kazasker (kadı ve müderris atamaları, temyiz), Kadı ve Müderrisler — devşirme OLAMAZLAR',
+            badge: 'İLİM–HUKUK',
+          },
+          {
+            symbol: '🖋️',
+            label: 'Kalemiye (Bürokrasi & Maliye)',
+            detail: 'Nişancı (tuğra, tahrir/tapu defterleri, örfi hukuk), Defterdar (maliye), Reisülküttab (17. yy sonrası dışişleri)',
+            badge: 'BÜROKRASİ',
+          },
+        ],
+        tip: 'Fatih’ten itibaren Divan’a Sadrazam başkanlık etti; Padişah Kasr-ı Adl’den izledi. Bu durum Divan’ı karar organından danışma organına dönüştürdü.',
+      },
+      {
+        id: 'ok-toprak',
+        title: 'Toprak Sistemi & Mali Dönüşüm',
+        subtitle: 'Miri – Mülk – Vakıf • Dirlik (Has-Zeamet-Tımar) • İltizam & Malikâne',
+        tone: 'gold',
+        leaves: [
+          {
+            symbol: '🌾',
+            label: 'Miri Arazi & Dirlik',
+            detail: 'Mülkiyeti devlete ait topraklar; Dirlik gelirine göre: Has (100.000+ akçe), Zeamet (20.000–100.000), Tımar (3.000–20.000 — her 3.000 akçeye 1 Cebelü)',
+            badge: 'DİRLİK',
+          },
+          {
+            symbol: '🏛️',
+            label: 'Mülk & Vakıf Topraklar',
+            detail: 'Mülk: Öşri (Müslüman) & Haraci (Gayrimüslim). Vakıf: Geliri cami, medrese, imaret, darüşşifa gibi hayır kurumlarına ayrılan, alınıp satılamayan topraklar',
+            badge: 'VAKIF',
+          },
+          {
+            symbol: '📜',
+            label: 'Mukataa, İltizam & Malikâne',
+            detail: 'Mukataa geliri doğrudan hazineye gider; vergi toplama hakkının açık artırmayla mültezime kiralanması İltizam, ömür boyu verilmesi Malikâne’dir (Ayanların doğuşu)',
+            badge: 'İLTİZAM',
+          },
+        ],
+      },
+      {
+        id: 'ok-ordu',
+        title: 'Osmanlı Ordusu',
+        subtitle: 'Kapıkulu (Merkez) vs. Eyalet (Taşra)',
+        tone: 'rose',
+        leaves: [
+          {
+            symbol: '🛡️',
+            label: 'Kapıkulu Ocakları (Devşirme)',
+            detail: 'Merkezde yaşar, 3 ayda bir Ulufe ve taht değişikliğinde Cülus alır: Acemi Ocağı, Yeniçeriler, Cebeci, Topçu, Altı Bölük Halkı (Süvariler)',
+            badge: 'ULUFE',
+          },
+          {
+            symbol: '⚔️',
+            label: 'Eyalet Askerleri (Tımarlı Sipahi)',
+            detail: 'Ordunun en kalabalık ve Türk unsuru; hazineden maaş almaz, Tımar geliriyle beslenir; Akıncılar, Azaplar, Deliler yardımcı birliklerdir',
+            badge: 'CEBELÜ',
+          },
+          {
+            symbol: '⚓',
+            label: 'Donanma (Kaptan-ı Derya)',
+            detail: 'Karesioğulları ile temel atıldı; ilk büyük tersane Gelibolu (Yıldırım Bayezid), deniz askerlerine Levent denir',
+            badge: 'LEVENT',
+          },
+        ],
+      },
+      {
+        id: 'ok-ekonomi',
+        title: 'Eğitim, Hukuk & Ekonomi',
+        subtitle: 'Lonca • Gedik • Narh • Müsadere • Enderun',
+        tone: 'emerald',
+        leaves: [
+          {
+            symbol: '🎓',
+            label: 'Medrese & Enderun',
+            detail: 'Medrese: Örgün eğitim (Sahn-ı Seman, Süleymaniye — ilmiye yetişir). Enderun: Saray okulu (devşirmelerden üst düzey bürokrat ve komutan yetişir)',
+            badge: 'EĞİTİM',
+          },
+          {
+            symbol: '⚖️',
+            label: 'Lonca, Gedik & Narh',
+            detail: 'Lonca: Esnaf teşkilatı (kalite, çırak-kalfa-usta, Gayrimüslim de üye olabilir) • Gedik: Dükkân açma ruhsatı • Narh: Devletin tavan fiyat belirlemesi',
+            badge: 'ESNAF',
+          },
+          {
+            symbol: '🔥',
+            label: 'Müsadere & İaşe-Fiskalizm',
+            detail: 'Müsadere: Devletin haksız kazanç/idam hâlinde mala el koyması (özel mülkiyeti engelledi, II. Mahmut kaldırdı). Ekonomi 3 ilkesi: İaşecilik, Gelenekçilik, Fiskalizm',
+            badge: 'MÜSADERE',
+          },
+        ],
+      },
+    ],
+    examTrap: 'İlmiye sınıfına (Şeyhülislam, Kazasker, Kadı, Müderris) devşirmeler GİREMEZ; mutlaka Müslüman-Türk kökenli ve medrese mezunu olmaları gerekir! Lonca teşkilatında Gayrimüslim esnaf yer alabilir, ancak Ahilikte yer alamazdı.',
+  },
+  {
+    id: 'map-gk-osmanli-islahat',
+    lessonId: 'konu-gk-02',
+    subjectId: 'genel-kultur',
+    tabLabel: 'Osmanlı Islahatları (18–20. yy)',
+    rootTitle: 'OSMANLI ISLAHATLARI KRONOLOJİSİ (18.–20. YY)',
+    rootSubtitle: 'Lale Devri → III. Selim → II. Mahmut → Tanzimat & Islahat → I. & II. Meşrutiyet',
+    visualImage: '/images/history/osmanli-medeniyet.jpg',
+    mnemonic: '1718 Lale (Askerî YOK) → 1789 Nizam-ı Cedid → 1808 Sened-i İttifak → 1839 Tanzimat → 1856 Islahat → 1876/1908 Meşrutiyet',
+    branches: [
+      {
+        id: 'isl-18yy',
+        title: '18. Yüzyıl: Lale Devri & III. Selim',
+        subtitle: 'Batı’nın İlk Kez Örnek Alınması & İlk Radikal Islahat',
+        tone: 'gold',
+        leaves: [
+          {
+            symbol: '🖋️',
+            label: 'Lale Devri (1718–1730)',
+            detail: 'III. Ahmet & Nevşehirli Damat İbrahim Paşa: İlk geçici elçilikler (Paris — Yirmisekiz Çelebi Mehmet), ilk Türk matbaası (İbrahim Müteferrika — 1727), çiçek aşısı, Tulumbacılar. ASKERÎ ISLAHAT YOKTUR!',
+            badge: '1718–1730',
+          },
+          {
+            symbol: '⚔️',
+            label: 'III. Selim — Nizam-ı Cedid',
+            detail: 'İlk planlı/radikal ıslahat (Layıhalar); Nizam-ı Cedid ordusu + İrad-ı Cedid hazinesi, ilk DAİMİ elçilik (Londra — Yusuf Agâh Efendi), Fransızca ilk resmî yabancı dil; 1807 Kabakçı Mustafa ile son buldu',
+            badge: '1789–1807',
+          },
+        ],
+      },
+      {
+        id: 'isl-2mahmut',
+        title: 'II. Mahmut Dönemi (1808–1839)',
+        subtitle: 'Merkezi Otorite & Modern Devletin Kuruluşu',
+        tone: 'navy',
+        leaves: [
+          {
+            symbol: '📜',
+            label: 'Sened-i İttifak (1808)',
+            detail: 'Padişah ile Ayanlar arasında imzalandı — Osmanlı tarihinde padişahın yetkilerinin İLK KEZ sınırlandırıldığı belge (demokratikleşme başlangıcı)',
+            badge: '1808',
+          },
+          {
+            symbol: '🔥',
+            label: 'Vaka-i Hayriye (1826)',
+            detail: 'Yeniçeri Ocağı kaldırıldı → Asakir-i Mansure-i Muhammediye kuruldu; ıslahatların önündeki en büyük engel kalktı',
+            badge: '1826',
+          },
+          {
+            symbol: '🏛️',
+            label: 'Nazırlıklar, Muhtarlık & Posta',
+            detail: 'Divan-ı Hümayun kaldırılıp Nazırlıklar (Bakanlıklar) kuruldu; Tımar ve Müsadere kaldırıldı; ilk nüfus sayımı (askerî/vergi), ilk posta, pasaport/mürur tezkeresi, köy/mahalle muhtarlığı',
+            badge: 'İDARİ',
+          },
+          {
+            symbol: '🎓',
+            label: 'Takvim-i Vekayi & Eğitim',
+            detail: 'İlk resmî gazete Takvim-i Vekayi (1831); İstanbul’da ilköğretim zorunlu, Rüştiyeler, Mekteb-i Tıbbiye/Harbiye, Avrupa’ya ilk kez öğrenci gönderildi',
+            badge: '1831',
+          },
+        ],
+      },
+      {
+        id: 'isl-tanzimat',
+        title: 'Tanzimat (1839) & Islahat (1856)',
+        subtitle: 'Abdülmecit Dönemi — Hukuk Devleti & Gayrimüslim Eşitliği',
+        tone: 'emerald',
+        leaves: [
+          {
+            symbol: '⚖️',
+            label: 'Tanzimat Fermanı (3 Kasım 1839)',
+            detail: 'Mustafa Reşit Paşa Gülhane’de okudu: Can-mal-namus güvenliği, herkese gelirine göre vergi, askerlik vatan görevi, kanun üstünlüğü İLK KEZ kabul edildi',
+            badge: '1839',
+          },
+          {
+            symbol: '🕊️',
+            label: 'Islahat Fermanı (18 Şubat 1856)',
+            detail: 'Paris Barış Konferansı öncesi Avrupa baskısıyla ilan edildi: Gayrimüslimlere küçük düşürücü söz yasağı, memurluk/okul/banka açma hakkı, bedelli askerlik (Cizye kalktı)',
+            badge: '1856',
+          },
+        ],
+        tip: 'Tanzimat tüm tebaaya, Islahat ise özellikle Gayrimüslimlere yönelik haklar getirmiştir; her ikisinde de rejim değişikliği (meclis/anayasa) YOKTUR.',
+      },
+      {
+        id: 'isl-mesrutiyet',
+        title: 'I. Meşrutiyet (1876) & II. Meşrutiyet (1908)',
+        subtitle: 'Anayasal Monarşi & Parlamenter Sisteme Geçiş',
+        tone: 'indigo',
+        leaves: [
+          {
+            symbol: '🏛️',
+            label: 'I. Meşrutiyet & Kanun-i Esasi (1876)',
+            detail: 'Genç Osmanlılar (Jön Türkler) etkisiyle II. Abdülhamit ilan etti: Türk tarihinin İLK ANAYASASI, halk ilk kez yönetime katıldı (Meclis-i Mebusan + Ayan Meclisi); hükûmet padişaha karşı sorumlu',
+            badge: '1876',
+          },
+          {
+            symbol: '⭐',
+            label: 'II. Meşrutiyet & 1909 Değişiklikleri',
+            detail: 'İttihat ve Terakki + Reval Görüşmeleri etkisiyle ilan edildi (1908); 31 Mart Vakası (1909) sonrası anayasa değişti: Hükûmet Meclise karşı sorumlu oldu, padişahın sürgün/veto yetkisi kısıtlandı, çok partili hayat başladı',
+            badge: '1908 / 1909',
+          },
+        ],
+      },
+    ],
+    examTrap: 'Lale Devri’nde ASKERÎ ISLAHAT YOKTUR! Padişahın yetkisini sınırlayan ilk belge Sened-i İttifak (1808), kanun üstünlüğünün ilk kabulü Tanzimat (1839), ilk anayasa ve rejim değişikliği ise I. Meşrutiyet’tir (1876).',
+  },
+  {
+    id: 'map-gk-birinci-dunya',
+    lessonId: 'konu-gk-02',
+    subjectId: 'genel-kultur',
+    tabLabel: 'I. Dünya Savaşı & Mondros',
+    rootTitle: 'I. DÜNYA SAVAŞI CEPHELERİ & MONDROS',
+    rootSubtitle: 'Taarruz • Savunma • Yardım Cepheleri • Gizli Antlaşmalar • Wilson • Mondros',
+    visualImage: '/images/history/birinci-dunya.jpg',
+    mnemonic: 'Taarruz = KK (Kafkas, Kanal) • Yardım = GaRoMa (Galiçya, Romanya, Makedonya) • Mondros = 7. İşgal / 24. Ermeni',
+    branches: [
+      {
+        id: 'bd-taarruz',
+        title: 'Taarruz Cepheleri (KK)',
+        subtitle: 'Osmanlı’nın Açtığı İki Cephe',
+        tone: 'rose',
+        leaves: [
+          {
+            symbol: '⚔️',
+            label: 'Kafkas Cephesi (1914–1918)',
+            detail: 'İlk açılan cephe: Sarıkamış Harekâtı, 1915 Tehcir Kanunu; Mustafa Kemal Muş ve Bitlis’i geri aldı; 1918 Brest-Litovsk ile Kars, Ardahan, Batum (Elviye-i Selase) geri alındı (toprak kazanılan TEK cephe)',
+            badge: 'TOPRAK KAZANILAN',
+          },
+          {
+            symbol: '🗺️',
+            label: 'Kanal Cephesi (1915–1916)',
+            detail: 'Almanya’nın isteğiyle Süveyş Kanalı’nı alıp İngiltere’nin sömürge yolunu kesmek için Cemal Paşa komutasındaki harekât başarısız oldu',
+            badge: 'SÜVEYŞ',
+          },
+        ],
+      },
+      {
+        id: 'bd-savunma',
+        title: 'Savunma Cepheleri',
+        subtitle: 'Çanakkale • Irak • Hicaz-Yemen • Suriye-Filistin',
+        tone: 'navy',
+        leaves: [
+          {
+            symbol: '🛡️',
+            label: 'Çanakkale Cephesi (1915–1916)',
+            detail: 'Osmanlı’nın kazandığı TEK cephe: 18 Mart Deniz Zaferi (Nusret, Seyit Onbaşı), Arıburnu–Conkbayırı–Anafartalar (Mustafa Kemal). Savaş 2 yıl uzadı, Çarlık Rusya yıkıldı, Bulgaristan İttifak’a katıldı',
+            badge: 'TEK ZAFER',
+          },
+          {
+            symbol: '⚔️',
+            label: 'Irak & Hicaz-Yemen Cepheleri',
+            detail: 'Irak: Kut’ül Amare Zaferi (Halil Kut Paşa, 1916) ancak Bağdat/Musul elden çıktı. Hicaz-Yemen: Fahrettin Paşa (Çöl Kaplanı / Medine Müdafii) — Arap isyanıyla Ümmetçilik bitti',
+            badge: 'KUT’ÜL AMARE',
+          },
+          {
+            symbol: '🧭',
+            label: 'Suriye-Filistin Cephesi',
+            detail: 'Mustafa Kemal 7. Ordu ve Yıldırım Orduları Grup Komutanı olarak Halep’in kuzeyinde İngiliz ilerleyişini durdurdu (son savaştığı cephe)',
+            badge: 'YILDIRIM ORD.',
+          },
+        ],
+      },
+      {
+        id: 'bd-yardim-gizli',
+        title: 'Yardım Cepheleri, Gizli Antlaşmalar & Wilson',
+        subtitle: 'Sınır Dışı Cepheler & Paylaşım Planları',
+        tone: 'gold',
+        leaves: [
+          {
+            symbol: '🗺️',
+            label: 'Yardım Cepheleri (GaRoMa)',
+            detail: 'Müttefiklere yardım için sınır dışında savaşılan cepheler: Galiçya, Romanya ve Makedonya',
+            badge: 'SINIR DIŞI',
+          },
+          {
+            symbol: '📜',
+            label: 'Gizli Antlaşmalar',
+            detail: 'Boğazlar (Rusya), Londra (İtalya), Sykes-Picot (İngiltere–Fransa Orta Doğu), Petrograd, MacMahon (Şerif Hüseyin), St. Jean de Maurienne (İzmir İtalya’ya — sonra Yunanistan’a verildi); Sovyet Rusya dünyaya açıkladı',
+            badge: 'SYKES-PİCOT',
+          },
+          {
+            symbol: '🕊️',
+            label: 'Wilson İlkeleri (8 Ocak 1918)',
+            detail: 'Yenenler yenilenlerden toprak ve savaş tazminatı almayacak; Türklerin çoğunlukta olduğu yerlerde kesin egemenlik; Cemiyet-i Akvam (Milletler Cemiyeti) kurulacak',
+            badge: 'WİLSON',
+          },
+        ],
+      },
+      {
+        id: 'bd-mondros',
+        title: 'Mondros Ateşkes Antlaşması (30 Ekim 1918)',
+        subtitle: 'Rauf Orbay (Osmanlı) & Amiral Calthorpe (İngiltere) — Limni / Agamemnon',
+        tone: 'indigo',
+        leaves: [
+          {
+            symbol: '🔥',
+            label: '7. Madde (En Tehlikeli)',
+            detail: 'İtilaf Devletleri güvenliklerini tehdit eden herhangi bir stratejik noktayı işgal edebilecek — Anadolu’nun tamamının işgaline hukuki kılıf',
+            badge: 'MD. 7',
+          },
+          {
+            symbol: '🗺️',
+            label: '24. Madde (Vilayet-i Sitte)',
+            detail: 'Doğu’daki 6 ilde (Erzurum, Van, Bitlis, Sivas, Harput/Elazığ, Diyarbakır — BESDEV) karışıklık çıkarsa işgal hakkı — amaç Doğu’da Ermeni devleti kurmak',
+            badge: 'MD. 24',
+          },
+          {
+            symbol: '📡',
+            label: 'Ordu, Ulaşım & Haberleşme',
+            detail: 'Osmanlı ordusu terhis edilecek, tüm telsiz-telgraf, demiryolları, Toros tünelleri ve Boğazlar İtilaf denetimine bırakılacak — ilk işgal edilen yer MUSUL (3 Kasım 1918)',
+            badge: 'İLK İŞGAL: MUSUL',
+          },
+        ],
+      },
+    ],
+    examTrap: 'Mustafa Kemal’in I. Dünya Savaşı’nda savaştığı cepheler ÇA-KA-S (Çanakkale, Kafkas, Suriye-Filistin) sırasındadır! Mondros sonrası İLK işgal edilen Osmanlı toprağı Musul (İngiltere), Anadolu’da ilk direniş ise Hatay Dörtyol’dadır.',
+  },
+  // ===================== ATATÜRK İLKELERİ VE İNKILAP TARİHİ =====================
+  {
+    id: 'map-ink-hazirlik',
+    lessonId: 'konu-ink-01',
+    subjectId: 'inkilap-tarihi',
+    tabLabel: 'Millî Mücadele Hazırlık',
+    rootTitle: 'MİLLÎ MÜCADELE HAZIRLIK KRONOLOJİSİ',
+    rootSubtitle: 'Samsun → Havza → Amasya Genelgesi → Erzurum & Sivas → Amasya Görüşmeleri → Misak-ı Millî',
+    visualImage: '/images/history/milli-mucadele.jpg',
+    mnemonic: 'S-H-A-E-S-AG-MM (Samsun → Havza → Amasya → Erzurum → Sivas → Amasya Görüşm. → Misak-ı Millî) | KABSAR',
+    branches: [
+      {
+        id: 'haz-samsun-amasya',
+        title: 'Samsun, Havza & Amasya Genelgesi',
+        subtitle: 'Mayıs–Haziran 1919 — Millî Mücadele’nin Doğuşu',
+        tone: 'navy',
+        leaves: [
+          {
+            symbol: '⚓',
+            label: '19 Mayıs 1919 Samsun & Havza',
+            detail: '9. Ordu Müfettişi olarak Samsun’a çıkış; Havza Genelgesi (28 Mayıs): İşgallere karşı ilk ulusal miting/protesto çağrısı, azınlıklara taşkınlık yasağı',
+            badge: '19 MAYIS',
+          },
+          {
+            symbol: '📜',
+            label: 'Amasya Genelgesi (22 Haziran 1919)',
+            detail: 'Kurtuluş Savaşı’nın AMAÇ, GEREKÇE ve YÖNTEMİ ilk kez belirlendi: “Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır” (ulusal egemenliğe ilk vurgu, Sivas Kongresi çağrısı)',
+            badge: 'İHTİLAL BİLDİRİSİ',
+          },
+          {
+            symbol: '⭐',
+            label: 'Sine-i Millet (8–9 Temmuz)',
+            detail: 'Amasya sonrası Mustafa Kemal askerlik görevinden ve 9. Ordu Müfettişliğinden istifa etti; Erzurum Kongresi’ne sivil olarak katıldı',
+            badge: 'İSTİFA',
+          },
+        ],
+      },
+      {
+        id: 'haz-erzurum',
+        title: 'Erzurum Kongresi (23 Temmuz–7 Ağustos 1919)',
+        subtitle: 'Toplanışı Bölgesel — Aldığı Kararlar Ulusal',
+        tone: 'gold',
+        leaves: [
+          {
+            symbol: '🗺️',
+            label: 'Millî Sınırlar & Manda Reddi',
+            detail: '“Millî sınırlar içinde vatan bir bütündür, parçalanamaz” (ilk kez millî sınırlardan söz edildi); Manda ve himaye İLK KEZ reddedildi',
+            badge: 'İLK RED',
+          },
+          {
+            symbol: '🏛️',
+            label: 'Temsil Heyeti & Mebusan',
+            detail: 'Doğu illerini temsil eden 9 kişilik Temsil Heyeti kuruldu (Başkan: Mustafa Kemal); Mebusan Meclisi’nin derhâl toplanması istendi',
+            badge: '9 KİŞİ',
+          },
+        ],
+      },
+      {
+        id: 'haz-sivas',
+        title: 'Sivas Kongresi (4–11 Eylül 1919)',
+        subtitle: 'Her Yönüyle Ulusal Kongre',
+        tone: 'emerald',
+        leaves: [
+          {
+            symbol: '🛡️',
+            label: 'Cemiyetlerin Birleşmesi & Kesin Red',
+            detail: 'Tüm yararlı cemiyetler “Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti” çatısında birleşti; Manda ve himaye KESİN olarak reddedildi',
+            badge: 'TEK ÇATI',
+          },
+          {
+            symbol: '📡',
+            label: 'İrade-i Milliye & Yürütme Yetkisi',
+            detail: 'Temsil Heyeti tüm yurdu temsil eder hâle geldi; Ali Fuat Paşa’nın Batı Cephesi’ne atanmasıyla İLK KEZ yürütme yetkisi kullanıldı; İrade-i Milliye gazetesi çıkarıldı',
+            badge: 'İLK YÜRÜTME',
+          },
+        ],
+      },
+      {
+        id: 'haz-amasya-misak',
+        title: 'Amasya Görüşmeleri & Misak-ı Millî',
+        subtitle: 'Ekim 1919 – Ocak 1920',
+        tone: 'indigo',
+        leaves: [
+          {
+            symbol: '🕊️',
+            label: 'Amasya Görüşmeleri (20–22 Ekim 1919)',
+            detail: 'Temsil Heyeti (Mustafa Kemal) ile İstanbul Hükûmeti (Salih Paşa) arasında: İstanbul Hükûmeti Temsil Heyeti’nin varlığını RESMEN tanıdı',
+            badge: 'RESMÎ TANIMA',
+          },
+          {
+            symbol: '📜',
+            label: 'Misak-ı Millî (28 Ocak 1920)',
+            detail: 'Son Osmanlı Mebusan Meclisi’nde kabul edildi — KABSAR (Kapitülasyonlar, Azınlıklar, Boğazlar, Sınırlar, Araplar, Referandum: Kars-Ardahan-Batum, Batı Trakya, Arap yerleri). Ardından 16 Mart 1920’de İstanbul resmen işgal edildi!',
+            badge: 'KABSAR',
+          },
+        ],
+      },
+    ],
+    examTrap: 'Manda ve himaye Erzurum’da İLK KEZ, Sivas’ta KESİN olarak reddedildi! Misak-ı Millî’de “ulusal egemenlik” değil “ulusal bağımsızlık ve sınırlar” vardır; TBMM’de değil Son Osmanlı Mebusan Meclisi’nde kabul edilmiştir.',
+  },
+  {
+    id: 'map-ink-birinci-tbmm',
+    lessonId: 'konu-ink-01',
+    subjectId: 'inkilap-tarihi',
+    tabLabel: 'I. TBMM, Ayaklanmalar & Sevr',
+    rootTitle: 'I. TBMM, AYAKLANMALAR & SEVR ANTLAŞMASI',
+    rootSubtitle: '23 Nisan 1920 I. TBMM • Ayaklanma Türleri • Alınan Önlemler • Sevr (10 Ağustos 1920)',
+    visualImage: '/images/history/milli-mucadele.jpg',
+    mnemonic: 'I. TBMM = Kurucu • Savaş • Güçler Birliği • Meclis Hükûmeti • Tek İnkılap: Saltanatın Kaldırılması',
+    branches: [
+      {
+        id: 'tbmm-ozellik',
+        title: 'I. TBMM’nin Özellikleri (23 Nisan 1920)',
+        subtitle: '24 Nisan Önergesi & Yönetim Sistemi',
+        tone: 'navy',
+        leaves: [
+          {
+            symbol: '🏛️',
+            label: 'Kurucu & Olağanüstü Meclis',
+            detail: '1921 Teşkilat-ı Esasiye Anayasası’nı yaptığı için KURUCU; savaş şartlarında yasama-yürütme-yargıyı kendinde topladığı için GÜÇLER BİRLİĞİ esasına dayanır',
+            badge: 'KURUCU',
+          },
+          {
+            symbol: '⚖️',
+            label: 'Meclis Hükûmeti Sistemi',
+            detail: 'Meclis Başkanı aynı zamanda hükûmetin de başkanıdır; bakanlar Meclis içinden tek tek oylanarak seçilir (kabine sistemi 1923’te Cumhuriyetle geldi)',
+            badge: 'MECLİS HÜK.',
+          },
+          {
+            symbol: '👑',
+            label: 'Tek İnkılap & Siyasi Partisizlik',
+            detail: 'Önceliği bağımsızlık (savaş meclisi); siyasi partiler yok, gruplar var (Müdafaa-i Hukuk, İstiklal, Tesanüt vb.). Yaptığı TEK inkılap: 1 Kasım 1922 Saltanatın Kaldırılması',
+            badge: 'TEK İNKILAP',
+          },
+        ],
+      },
+      {
+        id: 'tbmm-ayaklanma',
+        title: 'TBMM’ye Karşı Ayaklanmalar',
+        subtitle: '4 Temel Grup',
+        tone: 'rose',
+        leaves: [
+          {
+            symbol: '🔥',
+            label: 'Doğrudan İstanbul Hükûmeti',
+            detail: 'Ahmet Anzavur Ayaklanması (Balıkesir) ve Kuvayı İnzibatiye / Halifelik Ordusu (İzmit–Adapazarı) — Boğazlar çevresinde',
+            badge: 'İSTANBUL',
+          },
+          {
+            symbol: '⚔️',
+            label: 'İstanbul + İtilaf Kışkırtması',
+            detail: 'Bolu-Düzce-Hendek-Adapazarı, Yozgat (Çapanoğlu), Konya (Delibaş Mehmet), Afyon (Çopur Musa), Millî Aşireti, Cemil Çeto, Şeyh Eşref, Koçgiri',
+            badge: 'ANADOLU',
+          },
+          {
+            symbol: '🛡️',
+            label: 'Kuvayımilliye Yanlısı & Azınlık',
+            detail: 'Düzenli orduya katılmak istemeyen Çerkez Ethem ve Demirci Mehmet Efe isyanları; azınlık isyanları: Pontus Rum ve Ermeni isyanları',
+            badge: 'DÜZENLİ ORDU',
+          },
+        ],
+      },
+      {
+        id: 'tbmm-onlem',
+        title: 'TBMM’nin Aldığı Önlemler',
+        subtitle: 'Hukuki, Dini ve İletişim Tedbirleri',
+        tone: 'emerald',
+        leaves: [
+          {
+            symbol: '⚖️',
+            label: 'Hıyanet-i Vataniye & İstiklal Mahkemeleri',
+            detail: '29 Nisan 1920 Hıyanet-i Vataniye Kanunu çıkarıldı; milletvekillerinden oluşan İstiklal Mahkemeleri kuruldu (TBMM’nin YARGI yetkisini kullandığının kanıtı)',
+            badge: 'YARGI YETKİSİ',
+          },
+          {
+            symbol: '📜',
+            label: 'Ankara Fetvası & Anadolu Ajansı',
+            detail: 'Dürrizade Abdullah’ın olumsuz fetvasına karşı Ankara Müftüsü Rıfat Börekçi ve 153 müftü karşı fetva yayımladı; halkı doğru bilgilendirmek için Anadolu Ajansı (6 Nisan 1920) ve Hâkimiyet-i Milliye kullanıldı',
+            badge: 'ANKARA FETVASI',
+          },
+        ],
+      },
+      {
+        id: 'tbmm-sevr',
+        title: 'Sevr Antlaşması (10 Ağustos 1920)',
+        subtitle: 'Ölü Doğan Antlaşma — San Remo Taslağı',
+        tone: 'gold',
+        leaves: [
+          {
+            symbol: '📜',
+            label: 'Ağır Parçalanma Hükümleri',
+            detail: 'İzmir ve Doğu Trakya Yunanistan’a, Güney/Güneybatı Fransa ve İtalya’ya, Doğu’da Ermeni/Kürt devleti, Boğazlar Türk üyesiz uluslararası komisyona, kapitülasyonlar tüm İtilaf’a, ordu 50.700 kişiyle sınırlı',
+            badge: '10 AĞUSTOS 1920',
+          },
+          {
+            symbol: '🔥',
+            label: 'Neden Hukuken Geçersizdir?',
+            detail: 'Saltanat Şûrası imzaladı; Kanun-i Esasi’ye göre antlaşmaların geçerliliği için Mebusan Meclisi onayı şarttır, Meclis kapalı olduğu için onaylanmadı — TBMM imzalayanları vatan haini ilan etti',
+            badge: 'ÖLÜ DOĞAN',
+          },
+        ],
+      },
+    ],
+    examTrap: 'I. TBMM’nin yaptığı TEK inkılap Saltanatın Kaldırılmasıdır (Cumhuriyet, Halifelik vb. II. TBMM dönemindedir)! İstiklal Mahkemeleri’nin üyelerinin milletvekili olması TBMM’nin YARGI yetkisini kullandığının en net kanıtıdır.',
+  },
+  {
+    id: 'map-ink-cepheler-lozan',
+    lessonId: 'konu-ink-02',
+    subjectId: 'inkilap-tarihi',
+    tabLabel: 'Cepheler, Mudanya & Lozan',
+    rootTitle: 'KURTULUŞ SAVAŞI CEPHELERİ, MUDANYA & LOZAN',
+    rootSubtitle: 'Doğu • Güney • Batı Cephesi (5 Savaş) • Mudanya (1922) • Lozan (1923)',
+    visualImage: '/images/history/kurtulus-cepheler.jpg',
+    mnemonic: 'I. İnönü Sonuç = MİLAT (Moskova • İstiklal Marşı • Londra • Afganistan • Teşkilat-ı Esasiye)',
+    branches: [
+      {
+        id: 'cl-dogu-guney',
+        title: 'Doğu & Güney Cepheleri',
+        subtitle: 'Kapanan İlk İki Cephe',
+        tone: 'gold',
+        leaves: [
+          {
+            symbol: '⚔️',
+            label: 'Doğu Cephesi — Gümrü (3 Aralık 1920)',
+            detail: 'Kazım Karabekir (15. Kolordu) Ermenileri yendi → Gümrü Antlaşması: TBMM’nin İLK askerî ve siyasi başarısı, TBMM’yi tanıyan ilk devlet Ermenistan, Sevr’i reddeden ilk devlet',
+            badge: 'İLK ANTLAŞMA',
+          },
+          {
+            symbol: '🛡️',
+            label: 'Güney Cephesi — 1921 Ankara Antlaşması',
+            detail: 'Düzenli ordu değil Kuvayımilliye savaştı (Maraş-Sütçü İmam, Urfa-Ali Saip, Antep-Şahin Bey). Sakarya Zaferi sonrası Fransa ile 20 Ekim 1921 Ankara Antlaşması: TBMM’yi tanıyan İLK İtilaf Devleti (Hatay hariç, Misak-ı Millî’den 2. taviz)',
+            badge: 'KUVAYIMİLLİYE',
+          },
+        ],
+      },
+      {
+        id: 'cl-bati-1',
+        title: 'Batı Cephesi: İnönüler & Kütahya-Eskişehir',
+        subtitle: 'Düzenli Ordunun Kuruluşu ve İlk Sınavlar',
+        tone: 'navy',
+        leaves: [
+          {
+            symbol: '⭐',
+            label: 'I. İnönü (6–10 Ocak 1921) — MİLAT',
+            detail: 'Düzenli ordunun İLK zaferi (İsmet İnönü). Sonuçları: Teşkilat-ı Esasiye (1921 Anayasası), Londra Konferansı, Afganistan Dostluk, İstiklal Marşı (12 Mart), Moskova Antlaşması (16 Mart — Batum ilk taviz)',
+            badge: 'MİLAT',
+          },
+          {
+            symbol: '🛡️',
+            label: 'II. İnönü & Kütahya-Eskişehir',
+            detail: 'II. İnönü (Mart 1921): “Siz orada yalnız düşmanı değil milletin makûs talihini de yendiniz”; İtalya çekilmeye başladı. Kütahya-Eskişehir (Temmuz 1921): Tek yenilgi → Sakarya’nın doğusuna çekilme, Başkomutanlık Kanunu (5 Ağustos) & Tekalif-i Milliye Emirleri (7–8 Ağustos)',
+            badge: 'TEKALİF-İ MİLLİYE',
+          },
+        ],
+      },
+      {
+        id: 'cl-bati-2',
+        title: 'Sakarya & Büyük Taarruz',
+        subtitle: 'Savunmadan Kesin Taarruza',
+        tone: 'rose',
+        leaves: [
+          {
+            symbol: '🔥',
+            label: 'Sakarya Meydan Muharebesi (23 Ağu–13 Eyl 1921)',
+            detail: '“Hattı müdafaa yoktur, sathı müdafaa vardır!” — 1683 Viyana’dan beri süren geri çekiliş bitti; Mustafa Kemal’e GAZİ ve MAREŞAL unvanı; Kars Antlaşması (Doğu sınırı kesinleşti) & 1921 Ankara Antlaşması',
+            badge: 'GAZİ & MAREŞAL',
+          },
+          {
+            symbol: '⚔️',
+            label: 'Büyük Taarruz & Başkomutanlık (26–30 Ağu 1922)',
+            detail: '“Ordular, ilk hedefiniz Akdeniz’dir, ileri!” — 30 Ağustos Dumlupınar Zaferi, 9 Eylül İzmir’in kurtuluşu, 18 Eylül Batı Anadolu’nun tamamen temizlenmesi',
+            badge: '30 AĞUSTOS',
+          },
+        ],
+      },
+      {
+        id: 'cl-mudanya-lozan',
+        title: 'Mudanya (1922) & Lozan (1923)',
+        subtitle: 'Askerî Zaferden Diplomatik Bağımsızlığa',
+        tone: 'emerald',
+        leaves: [
+          {
+            symbol: '🕊️',
+            label: 'Mudanya Ateşkesi (11 Ekim 1922)',
+            detail: 'İsmet İnönü imzaladı: Doğu Trakya, İstanbul ve Boğazlar SAVAŞSIZ kurtarıldı; İstanbul’un TBMM’ye devriyle Osmanlı Devleti HUKUKEN sona erdi',
+            badge: 'SAVAŞSIZ KAZANIM',
+          },
+          {
+            symbol: '📜',
+            label: 'Lozan Barış Antlaşması (24 Temmuz 1923)',
+            detail: 'Kapitülasyonlar ve Düyun-ı Umumiye kesin kaldırıldı; azınlıklar Türk vatandaşı sayıldı; savaş tazminatı olarak Karaağaç alındı. Çözülemeyen tek konu: Irak/Musul (ikili görüşmeye bırakıldı); Boğazlar komisyona (başkanı Türk) bırakıldı',
+            badge: 'TAPU SENEDİ',
+          },
+        ],
+      },
+    ],
+    examTrap: 'Tekalif-i Milliye Emirleri TBMM tarafından değil, Başkomutanlık yetkisine dayanarak doğrudan MUSTAFA KEMAL tarafından çıkarılmıştır! Doğu sınırı Gümrü ile çizildi, Moskova ile şekillendi, KARS ANTLAŞMASI (1921) ile kesinleşti.',
+  },
   {
     id: 'map-ink-ilkeler',
     lessonId: 'konu-ink-03',
@@ -1140,6 +2041,7 @@ export const CUSTOM_CONCEPT_MAPS: VisualConceptMap[] = [
     tabLabel: '6 İlke Kavram Haritası',
     rootTitle: 'ATATÜRK İLKELERİ (6 İLKE)',
     rootSubtitle: 'Anahtar Kelime → İnkılap Eşleştirme Haritası',
+    visualImage: '/images/history/cumhuriyet-inkilap.jpg',
     mnemonic: 'C-M-H-D-L-İ (Cumhuriyetçilik • Milliyetçilik • Halkçılık • Devletçilik • Laiklik • İnkılapçılık)',
     branches: [
       {
@@ -1147,8 +2049,8 @@ export const CUSTOM_CONCEPT_MAPS: VisualConceptMap[] = [
         title: 'Cumhuriyetçilik & Milliyetçilik',
         tone: 'navy',
         leaves: [
-          { label: 'Cumhuriyetçilik', detail: 'Ulusal egemenlik, TBMM, seçim, çok partili hayat, saltanatın kaldırılması' },
-          { label: 'Milliyetçilik', detail: 'Ulusal bağımsızlık, TTK, TDK, Kabotaj Kanunu, Misak-ı Millî' },
+          { symbol: '🏛️', label: 'Cumhuriyetçilik', detail: 'Ulusal egemenlik, TBMM, seçim, çok partili hayat, saltanatın kaldırılması', badge: 'EGEMENLİK' },
+          { symbol: '⭐', label: 'Milliyetçilik', detail: 'Ulusal bağımsızlık, TTK, TDK, Kabotaj Kanunu, Misak-ı Millî', badge: 'BAĞIMSIZLIK' },
         ],
       },
       {
@@ -1156,8 +2058,8 @@ export const CUSTOM_CONCEPT_MAPS: VisualConceptMap[] = [
         title: 'Halkçılık & Devletçilik',
         tone: 'gold',
         leaves: [
-          { label: 'Halkçılık', detail: 'Eşitlik, imtiyazsız toplum, Soyadı Kanunu, Aşar vergisinin kaldırılması' },
-          { label: 'Devletçilik', detail: 'Karma ekonomi, Sümerbank, Etibank, 1. Beş Yıllık Sanayi Planı' },
+          { symbol: '⚖️', label: 'Halkçılık', detail: 'Eşitlik, imtiyazsız toplum, Soyadı Kanunu, Aşar vergisinin kaldırılması', badge: 'EŞİTLİK' },
+          { symbol: '🌾', label: 'Devletçilik', detail: 'Karma ekonomi, Sümerbank, Etibank, 1. Beş Yıllık Sanayi Planı', badge: 'KARMA EKONOMİ' },
         ],
       },
       {
@@ -1165,12 +2067,222 @@ export const CUSTOM_CONCEPT_MAPS: VisualConceptMap[] = [
         title: 'Laiklik & İnkılapçılık',
         tone: 'emerald',
         leaves: [
-          { label: 'Laiklik', detail: 'Din-devlet ayrımı, akıl/bilim, Halifeliğin kaldırılması, Medeni Kanun' },
-          { label: 'İnkılapçılık', detail: 'Çağdaşlaşma, dinamizm, Harf İnkılabı, ölçü/takvim/saat değişiklikleri' },
+          { symbol: '🕊️', label: 'Laiklik', detail: 'Din-devlet ayrımı, akıl/bilim, Halifeliğin kaldırılması, Medeni Kanun', badge: 'AKIL & BİLİM' },
+          { symbol: '🔥', label: 'İnkılapçılık', detail: 'Çağdaşlaşma, dinamizm, Harf İnkılabı, ölçü/takvim/saat değişiklikleri', badge: 'ÇAĞDAŞLAŞMA' },
         ],
       },
     ],
     examTrap: 'Aşar vergisinin kaldırılması ve Soyadı Kanunu doğrudan HALKÇILIK; Kabotaj Kanunu ise MİLLİYETÇİLİK ilkesiyle ilgilidir.',
+  },
+  {
+    id: 'map-ink-inkilaplar',
+    lessonId: 'konu-ink-04',
+    subjectId: 'inkilap-tarihi',
+    tabLabel: 'Cumhuriyet İnkılapları Matrisi',
+    rootTitle: 'CUMHURİYET İNKILAPLARI MATRİSİ',
+    rootSubtitle: 'Siyasi • Hukuk • Eğitim-Kültür • Toplumsal & Ekonomi İnkılapları',
+    visualImage: '/images/history/cumhuriyet-inkilap.jpg',
+    mnemonic: '3 Mart 1924 (4 Büyük Kanun): Halifelik Kaldırıldı • Tevhid-i Tedrisat • Şeriye-Evkaf → Diyanet/Vakıflar • Erkan-ı Harbiye → Genelkurmay',
+    branches: [
+      {
+        id: 'ink-siyasi',
+        title: 'Siyasi Alandaki İnkılaplar',
+        subtitle: 'Ulusal Egemenlik & Laik Devlet İnşası',
+        tone: 'navy',
+        leaves: [
+          {
+            symbol: '👑',
+            label: 'Saltanatın Kaldırılması (1 Kasım 1922)',
+            detail: 'Lozan öncesi ikiliği önlemek için: Osmanlı resmen sona erdi, ulusal egemenlik güçlendi, laikliğe geçişin İLK aşaması (I. TBMM’nin tek inkılabı)',
+            badge: '1922',
+          },
+          {
+            symbol: '🏛️',
+            label: 'Cumhuriyetin İlanı (29 Ekim 1923)',
+            detail: 'Devletin adı, rejimi ve devlet başkanı sorunu çözüldü; Meclis Hükûmeti’nden KABİNE SİSTEMİ’ne geçildi (İlk CB: M. Kemal, Başbakan: İ. İnönü, TBMM Bşk.: F. Okyar)',
+            badge: '1923',
+          },
+          {
+            symbol: '🕊️',
+            label: 'Halifeliğin Kaldırılması (3 Mart 1924)',
+            detail: 'Laiklik yolunda en büyük adım; aynı gün Şeriye ve Evkaf Vekâleti (→ Diyanet), Erkan-ı Harbiye (→ Genelkurmay, ordu siyasetten ayrıldı) ve Tevhid-i Tedrisat yasalaştı',
+            badge: '3 MART 1924',
+          },
+        ],
+      },
+      {
+        id: 'ink-hukuk',
+        title: 'Hukuk Alanındaki İnkılaplar',
+        subtitle: 'Laik ve Modern Hukuk Birliği',
+        tone: 'gold',
+        leaves: [
+          {
+            symbol: '📜',
+            label: '1924 Anayasası & Laikleşme',
+            detail: '1928’de “Devletin dini İslam’dır” hükmü çıkarıldı; 1930 Belediye, 1933 Muhtarlık, 1934 Milletvekili (BMV / 0-3-4) seçme-seçilme hakkı kadınlara verildi; 1937’de 6 ilke Anayasa’ya girdi',
+            badge: '0-3-4 BMV',
+          },
+          {
+            symbol: '⚖️',
+            label: 'Türk Medeni Kanunu (17 Şubat 1926)',
+            detail: 'İsviçre’den alındı (Mecelle kalktı): Tek eşlilik, resmî nikâh, boşanma, miras ve şahitlikte kadın-erkek eşitliği; Patrikhanenin yargı yetkisi bitti. DİKKAT: Siyasi haklar Medeni Kanun’da YOKTUR!',
+            badge: '1926',
+          },
+        ],
+      },
+      {
+        id: 'ink-egitim',
+        title: 'Eğitim & Kültür İnkılapları',
+        subtitle: 'Millî, Laik ve Çağdaş Eğitim',
+        tone: 'indigo',
+        leaves: [
+          {
+            symbol: '🎓',
+            label: 'Tevhid-i Tedrisat (3 Mart 1924)',
+            detail: 'Tüm okullar (yabancı/azınlık dâhil) MEB’e bağlandı, medreseler kapatıldı — eğitimde birlik, laiklik ve millîleşme sağlandı (1926 Maarif Teşkilatı Kanunu ile pekiştirildi)',
+            badge: '1924',
+          },
+          {
+            symbol: '🖋️',
+            label: 'Harf İnkılabı (1 Kasım 1928) & Millet Mektepleri',
+            detail: 'Yeni Türk alfabesi kabul edildi; 16–45 yaş arası halka okuma-yazma öğretmek için Millet Mektepleri açıldı (24 Kasım 1928: Başöğretmenlik)',
+            badge: '1928',
+          },
+          {
+            symbol: '⭐',
+            label: 'TTK (1931), TDK (1932) & Üniversite (1933)',
+            detail: 'Türk Tarih Kurumu (1931) ve Türk Dil Kurumu (1932) millî kültürü güçlendirdi; 1933’te Albert Malche raporuyla Darülfünun kapatılıp İstanbul Üniversitesi açıldı',
+            badge: '1931–1933',
+          },
+        ],
+      },
+      {
+        id: 'ink-toplum-eko',
+        title: 'Toplumsal & Ekonomik İnkılaplar',
+        subtitle: 'Çağdaş Toplum & Millî Ekonomi',
+        tone: 'emerald',
+        leaves: [
+          {
+            symbol: '⚖️',
+            label: 'Şapka, Tekke-Zaviye & Soyadı Kanunu',
+            detail: '1925 Şapka Kanunu & Tekke-Zaviye-Türbelerin kapatılması; 1925–1931 Miladi takvim, uluslararası saat/rakam/ölçüler; 1934 Soyadı Kanunu (ayrıcalık unvanları kaldırıldı — Halkçılık)',
+            badge: 'TOPLUMSAL',
+          },
+          {
+            symbol: '🌾',
+            label: 'İzmir İktisat (1923) & Aşar (1925)',
+            detail: 'İzmir İktisat Kongresi’nde Misak-ı İktisadi kararları alındı; 1925’te köylünün sırtındaki ağır Aşar vergisi kaldırıldı (Halkçılık)',
+            badge: 'AŞAR 1925',
+          },
+          {
+            symbol: '⚓',
+            label: 'Kabotaj (1926), Teşvik-i Sanayi & 1. BYSP',
+            detail: '1 Temmuz 1926 Kabotaj Kanunu (Türk karasularında işletme hakkı Türklere — Milliyetçilik); 1927 Teşvik-i Sanayi başarısız olunca 1933’te Devletçilikle I. Beş Yıllık Sanayi Planı (Sümerbank, Etibank) uygulandı',
+            badge: 'KABOTAJ 1926',
+          },
+        ],
+      },
+    ],
+    examTrap: 'Türk Medeni Kanunu (1926) kadınlara toplumsal ve ekonomik eşitlik verdi ancak SİYASİ HAK (seçme-seçilme) VERMEDİ! Siyasi haklar 1930–1933–1934 yıllarında ayrı yasalarla tanındı.',
+  },
+  {
+    id: 'map-ink-dis-politika',
+    lessonId: 'konu-ink-05',
+    subjectId: 'inkilap-tarihi',
+    tabLabel: 'Atatürk Dönemi Dış Politika',
+    rootTitle: 'ATATÜRK DÖNEMİ TÜRK DIŞ POLİTİKASI (1923–1938)',
+    rootSubtitle: '1923–1930 Lozan’dan Kalan Sorunlar • 1930–1938 Bölgesel & Küresel Barış Hamleleri',
+    visualImage: '/images/history/cumhuriyet-inkilap.jpg',
+    mnemonic: 'Balkan Antantı (1934) = TaYGa (Türkiye, Yunanistan, Yugoslavya, Romanya) | Sadabat Paktı (1937) = İİAT (İran, Irak, Afganistan, Türkiye)',
+    branches: [
+      {
+        id: 'dp-lozan-kalan',
+        title: '1923–1930: Lozan’dan Kalan Sorunlar',
+        subtitle: 'Musul • Mübadele • Yabancı Okullar • Dış Borçlar',
+        tone: 'rose',
+        leaves: [
+          {
+            symbol: '🗺️',
+            label: 'Musul Sorunu & 1926 Ankara Antlaşması',
+            detail: 'Haliç Konferansı sonuçsuz kaldı; Şeyh Sait İsyanı nedeniyle askerî harekât yapılamadı; 5 Haziran 1926 Ankara Antlaşması ile Musul İngiliz mandasındaki Irak’a bırakıldı (Misak-ı Millî’den 3. taviz, 25 yıl %10 petrol payı)',
+            badge: '1926 ANKARA',
+          },
+          {
+            symbol: '🕊️',
+            label: 'Nüfus Mübadelesi (Etabli — 1930)',
+            detail: 'Yunanistan ile yerleşik (Etabli) tartışması 10 Haziran 1930 Ahali Antlaşması ile çözüldü: İstanbul Rumları ile Batı Trakya Türkleri yerleşme tarihine bakılmaksızın etabli sayıldı → Türk-Yunan dostluğu başladı',
+            badge: '1930 ETABLİ',
+          },
+          {
+            symbol: '🎓',
+            label: 'Yabancı Okullar & Dış Borçlar',
+            detail: 'Yabancı Okullar (Fransa ile): Türkiye “iç meselemiz” diyerek uluslararası görüşmeyi reddetti, MEB’e bağladı. Osmanlı Borçları (1928–1933): 1929 Dünya Ekonomik Bunalımı sonrası yeniden yapılandırılıp Türk Lirası/Frank ile ödendi',
+            badge: 'İÇ MESELE',
+          },
+        ],
+      },
+      {
+        id: 'dp-baris-1',
+        title: '1930–1936: Milletler Cemiyeti & Balkan Antantı',
+        subtitle: 'II. Dünya Savaşı Tehlikesine Karşı Batı Sınırı Güvencesi',
+        tone: 'navy',
+        leaves: [
+          {
+            symbol: '🕊️',
+            label: 'Milletler Cemiyeti’ne Üyelik (18 Temmuz 1932)',
+            detail: 'İspanya’nın önerisi, Yunanistan’ın desteğiyle DAVET üzerine üye olundu — Türkiye’nin “Yurtta sulh, cihanda sulh” barışçı politikasının uluslararası tescili',
+            badge: '1932 DAVET',
+          },
+          {
+            symbol: '🛡️',
+            label: 'Balkan Antantı (9 Şubat 1934)',
+            detail: 'Almanya ve İtalya’nın yayılmacı politikalarına karşı BATI SINIRINI güvenceye almak için: Türkiye, Yunanistan, Yugoslavya, Romanya (Bulgaristan revizyonist olduğu için, Arnavutluk İtalya etkisinde olduğu için katılmadı)',
+            badge: 'TaYGa • 1934',
+          },
+        ],
+      },
+      {
+        id: 'dp-montro-sadabat',
+        title: 'Montrö (1936) & Sadabat Paktı (1937)',
+        subtitle: 'Boğazlarda Tam Egemenlik & Doğu Sınırı Güvencesi',
+        tone: 'emerald',
+        leaves: [
+          {
+            symbol: '⚓',
+            label: 'Montrö Boğazlar Sözleşmesi (20 Temmuz 1936)',
+            detail: 'Lozan’daki Uluslararası Boğazlar Komisyonu kaldırıldı; Boğazların yönetimi ve askerî savunması TAMAMEN Türkiye’ye geçti (Misak-ı Millî’ye uygun büyük diplomatik zafer)',
+            badge: 'TAM EGEMENLİK',
+          },
+          {
+            symbol: '🧭',
+            label: 'Sadabat Paktı (8 Temmuz 1937)',
+            detail: 'İtalya’nın Habeşistan’ı işgali sonrası DOĞU SINIRINI güvenceye almak için Tahran’da imzalandı: Türkiye, İran, Irak, Afganistan (Suriye Hatay sorunu nedeniyle katılmadı)',
+            badge: 'İİAT • 1937',
+          },
+        ],
+      },
+      {
+        id: 'dp-hatay',
+        title: 'Hatay’ın Anavatana Katılması (1938–1939)',
+        subtitle: '“Kırk Asırlık Türk Yurdu Düşman Elinde Esir Kalamaz”',
+        tone: 'gold',
+        leaves: [
+          {
+            symbol: '⭐',
+            label: 'Hatay Devleti (2 Eylül 1938)',
+            detail: 'Fransa’nın Suriye’den çekilmesi üzerine Sandler Raporu sonrası bağımsız Hatay Cumhuriyeti kuruldu (Cumhurbaşkanı: Tayfur Sökmen, Başbakan: Abdurrahman Melek)',
+            badge: '1938 DEVLET',
+          },
+          {
+            symbol: '🔥',
+            label: 'Anavatana Katılış (30 Haziran 1939)',
+            detail: 'Hatay Meclisi kararıyla Türkiye’ye katıldı (Atatürk’ün vefatından sonra, İsmet İnönü döneminde); Türkiye’nin bugünkü güney sınırı kesinleşti',
+            badge: '1939 KATILIŞ',
+          },
+        ],
+      },
+    ],
+    examTrap: 'Balkan Antantı’na Bulgaristan ve Arnavutluk, Sadabat Paktı’na ise Hatay meselesi nedeniyle SURİYE katılmamıştır! Hatay Devleti Atatürk sağken (1938) kurulmuş, Anavatana katılması ise Atatürk’ün vefatından sonra (1939) gerçekleşmiştir.',
   },
   {
     id: 'map-eb-yonetim',

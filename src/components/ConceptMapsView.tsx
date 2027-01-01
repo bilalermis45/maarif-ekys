@@ -2,9 +2,11 @@ import React, { useMemo, useState } from 'react';
 import {
   ArrowDownAZ,
   BookOpen,
+  CheckCircle2,
   ChevronDown,
   ChevronUp,
   Network,
+  RotateCcw,
   Search,
 } from 'lucide-react';
 import { portalData, SUBJECT_MAP, SUBJECTS } from '../data/dataLoader';
@@ -13,6 +15,11 @@ import {
   getConceptMapsForLesson,
   type VisualConceptMap,
 } from '../data/lessonConceptMaps';
+import {
+  formatExactReview,
+  formatRelativeReview,
+  useMapReviews,
+} from '../lib/mapReviews';
 import type { SubjectId } from '../types';
 import { LessonConceptMap } from './LessonConceptMap';
 import { PdfLibraryModal } from './PdfLibraryModal';
@@ -30,8 +37,10 @@ export const ConceptMapsView: React.FC = () => {
   const [selectedSubject, setSelectedSubject] = useState<SubjectId>('tymm');
   const [selectedUnitTitle, setSelectedUnitTitle] = useState<string>('all');
   const [query, setQuery] = useState<string>('');
+  const [reviewFilter, setReviewFilter] = useState<'all' | 'unreviewed' | 'reviewed'>('all');
   const [collapsedIds, setCollapsedIds] = useState<Record<string, boolean>>({});
   const [showPdfLibrary, setShowPdfLibrary] = useState<boolean>(false);
+  const { reviews, markReviewed, resetReview } = useMapReviews();
 
   // Strictly ordered: Subject → Unit/Module/Law → Lesson → Main map then detailed sub-maps
   const orderedMaps = useMemo<OrderedMapEntry[]>(() => {
@@ -117,10 +126,18 @@ export const ConceptMapsView: React.FC = () => {
     return list;
   }, [subjectMaps]);
 
+  const reviewedCount = useMemo(
+    () => subjectMaps.filter((e) => Boolean(reviews[e.map.id])).length,
+    [subjectMaps, reviews]
+  );
+
   const visibleMaps = useMemo(() => {
     const q = query.trim().toLocaleLowerCase('tr-TR');
     return subjectMaps.filter((entry) => {
       if (selectedUnitTitle !== 'all' && entry.unitTitle !== selectedUnitTitle) return false;
+      const isReviewed = Boolean(reviews[entry.map.id]);
+      if (reviewFilter === 'reviewed' && !isReviewed) return false;
+      if (reviewFilter === 'unreviewed' && isReviewed) return false;
       if (!q) return true;
       const flat = entry.map.branches
         .map(
@@ -131,7 +148,7 @@ export const ConceptMapsView: React.FC = () => {
         .toLocaleLowerCase('tr-TR')
         .includes(q);
     });
-  }, [subjectMaps, selectedUnitTitle, query]);
+  }, [subjectMaps, selectedUnitTitle, query, reviewFilter, reviews]);
 
   const activeSubjectObj = SUBJECT_MAP[selectedSubject];
 
@@ -230,6 +247,37 @@ export const ConceptMapsView: React.FC = () => {
           </div>
         </div>
 
+        <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between border-t border-slate-100 pt-2.5">
+          <div className="inline-flex items-center rounded-lg border border-slate-200 bg-slate-100/80 p-0.5 text-[11px] font-bold self-start">
+            {(
+              [
+                { id: 'all', label: 'Tümü' },
+                { id: 'unreviewed', label: 'Tekrar Edilmedi' },
+                { id: 'reviewed', label: 'Tekrar Edildi' },
+              ] as const
+            ).map((opt) => (
+              <button
+                key={opt.id}
+                type="button"
+                onClick={() => setReviewFilter(opt.id)}
+                className={`rounded-md px-2.5 py-1 transition cursor-pointer ${
+                  reviewFilter === opt.id
+                    ? 'bg-[#1E3A5F] text-white shadow-2xs'
+                    : 'text-slate-600 hover:text-slate-900'
+                }`}
+              >
+                {opt.label}
+              </button>
+            ))}
+          </div>
+          <div className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-slate-500 tabular-nums">
+            <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" />
+            <span>
+              {reviewedCount} / {subjectMaps.length} tekrar edildi
+            </span>
+          </div>
+        </div>
+
         <div className="flex flex-wrap gap-1.5">
           <button
             onClick={() => setSelectedUnitTitle('all')}
@@ -264,19 +312,27 @@ export const ConceptMapsView: React.FC = () => {
       <div className="space-y-4">
         {visibleMaps.map((entry, idx) => {
           const isCollapsed = Boolean(collapsedIds[entry.map.id]);
+          const rec = reviews[entry.map.id];
+          const toggleCollapse = () =>
+            setCollapsedIds((prev) => ({
+              ...prev,
+              [entry.map.id]: !prev[entry.map.id],
+            }));
           return (
             <div
               key={entry.map.id}
               className="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-2xs"
             >
-              <button
-                type="button"
-                onClick={() =>
-                  setCollapsedIds((prev) => ({
-                    ...prev,
-                    [entry.map.id]: !prev[entry.map.id],
-                  }))
-                }
+              <div
+                role="button"
+                tabIndex={0}
+                onClick={toggleCollapse}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    toggleCollapse();
+                  }
+                }}
                 className="w-full flex items-center justify-between gap-3 bg-slate-50/70 px-4 py-3 text-left hover:bg-slate-100/70 transition cursor-pointer"
               >
                 <div className="flex flex-wrap items-center gap-2 min-w-0">
@@ -295,12 +351,57 @@ export const ConceptMapsView: React.FC = () => {
                     </span>
                   )}
                 </div>
-                {isCollapsed ? (
-                  <ChevronDown className="h-4 w-4 text-slate-500 shrink-0" />
-                ) : (
-                  <ChevronUp className="h-4 w-4 text-slate-500 shrink-0" />
-                )}
-              </button>
+
+                <div className="flex items-center gap-1.5 shrink-0">
+                  {rec ? (
+                    <>
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          markReviewed(entry.map.id);
+                        }}
+                        title={`${formatExactReview(rec.lastReviewedAt)} — Tekrar sayısını artırmak için tıkla`}
+                        className="inline-flex items-center gap-1 rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-1 text-[11px] font-bold text-emerald-800 hover:bg-emerald-100 transition cursor-pointer"
+                      >
+                        <span>
+                          ✓ {rec.count}x • {formatRelativeReview(rec.lastReviewedAt)}
+                        </span>
+                      </button>
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          resetReview(entry.map.id);
+                        }}
+                        title="Tekrar kaydını sıfırla"
+                        className="inline-flex h-6 w-6 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-400 hover:border-rose-200 hover:bg-rose-50 hover:text-rose-600 transition cursor-pointer"
+                      >
+                        <RotateCcw className="h-3 w-3" />
+                      </button>
+                    </>
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        markReviewed(entry.map.id);
+                      }}
+                      title="Bu kavram haritasını tekrar edildi olarak işaretle"
+                      className="inline-flex items-center gap-1 rounded-full border border-slate-200 bg-white px-2.5 py-1 text-[11px] font-bold text-slate-600 hover:border-emerald-300 hover:bg-emerald-50/70 hover:text-emerald-800 transition cursor-pointer"
+                    >
+                      <CheckCircle2 className="h-3.5 w-3.5" />
+                      <span>Tekrar Et</span>
+                    </button>
+                  )}
+
+                  {isCollapsed ? (
+                    <ChevronDown className="h-4 w-4 text-slate-500 shrink-0" />
+                  ) : (
+                    <ChevronUp className="h-4 w-4 text-slate-500 shrink-0" />
+                  )}
+                </div>
+              </div>
 
               {!isCollapsed && (
                 <div className="p-3 sm:p-4 border-t border-slate-100">

@@ -2,15 +2,22 @@ import React, { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
 import {
   AlertTriangle,
+  CheckCircle2,
   ChevronRight,
   KeyRound,
   Maximize2,
   Minimize2,
   Network,
+  RotateCcw,
   Sparkles,
   Table2,
 } from 'lucide-react';
 import type { BranchTone, VisualConceptMap } from '../data/lessonConceptMaps';
+import {
+  formatExactReview,
+  formatRelativeReview,
+  useMapReviews,
+} from '../lib/mapReviews';
 import {
   ConceptLeafDetailDrawer,
   type SelectedConceptLeaf,
@@ -105,6 +112,7 @@ export const LessonConceptMap: React.FC<LessonConceptMapProps> = ({
   const [focusedBranchId, setFocusedBranchId] = useState<string | null>(null);
   const [isExpanded, setIsExpanded] = useState<boolean>(defaultFullscreen);
   const [selectedLeaf, setSelectedLeaf] = useState<SelectedConceptLeaf | null>(null);
+  const { reviews, markReviewed, resetReview } = useMapReviews();
 
   useEffect(() => {
     setSelectedMapId(maps[0]?.id ?? '');
@@ -114,6 +122,9 @@ export const LessonConceptMap: React.FC<LessonConceptMapProps> = ({
 
   const activeMap = maps.find((m) => m.id === selectedMapId) ?? maps[0];
   if (!activeMap) return null;
+
+  const activeReview = reviews[activeMap.id];
+  const visualImage = (activeMap as { visualImage?: string }).visualImage;
 
   const branchCount = activeMap.branches.length;
   const gridColsClass =
@@ -145,7 +156,41 @@ export const LessonConceptMap: React.FC<LessonConceptMapProps> = ({
           </div>
         </div>
 
-        <div className="flex items-center gap-1.5">
+        <div className="flex flex-wrap items-center gap-1.5">
+          {activeReview ? (
+            <div className="inline-flex items-center gap-1">
+              <button
+                type="button"
+                onClick={() => markReviewed(activeMap.id)}
+                title={`${formatExactReview(activeReview.lastReviewedAt)} — Tekrar sayısını artırmak için tıkla`}
+                className="inline-flex items-center gap-1 rounded-lg border border-emerald-200 bg-emerald-50 px-2.5 py-1.5 text-[11px] font-bold text-emerald-800 hover:bg-emerald-100 transition cursor-pointer"
+              >
+                <CheckCircle2 className="h-3.5 w-3.5" />
+                <span>
+                  ✓ {activeReview.count}x • {formatRelativeReview(activeReview.lastReviewedAt)}
+                </span>
+              </button>
+              <button
+                type="button"
+                onClick={() => resetReview(activeMap.id)}
+                title="Tekrar kaydını sıfırla"
+                className="inline-flex h-7 w-7 items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-400 hover:border-rose-200 hover:bg-rose-50 hover:text-rose-600 transition cursor-pointer"
+              >
+                <RotateCcw className="h-3 w-3" />
+              </button>
+            </div>
+          ) : (
+            <button
+              type="button"
+              onClick={() => markReviewed(activeMap.id)}
+              title="Bu kavram haritasını tekrar edildi olarak işaretle"
+              className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-[11px] font-bold text-slate-700 hover:border-emerald-300 hover:bg-emerald-50/70 hover:text-emerald-800 transition cursor-pointer"
+            >
+              <CheckCircle2 className="h-3.5 w-3.5" />
+              <span>Tekrar Edildi</span>
+            </button>
+          )}
+
           <div className="inline-flex rounded-lg border border-slate-200 bg-slate-100 p-0.5 text-[11px] font-bold">
             <button
               onClick={() => setViewMode('visual')}
@@ -220,22 +265,48 @@ export const LessonConceptMap: React.FC<LessonConceptMapProps> = ({
           <div className="space-y-0">
             {/* 1. CENTRAL ROOT HUB NODE */}
             <div className="flex justify-center">
-              <div className="relative w-full max-w-xl rounded-2xl border-2 border-[#C9A227]/70 bg-gradient-to-br from-[#1E3A5F] via-[#234570] to-[#173050] px-5 py-4 text-center text-white shadow-lg">
-                <div className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-widest text-[#F3DE9A]">
-                  <Sparkles className="h-3 w-3" /> MERKEZ KAVRAM
-                </div>
-                <h3 className="mt-1.5 font-academic text-lg sm:text-xl font-bold tracking-tight">
-                  {activeMap.rootTitle}
-                </h3>
-                <p className="mt-0.5 text-xs text-slate-200 leading-relaxed">
-                  {activeMap.rootSubtitle}
-                </p>
-                {activeMap.mnemonic && (
-                  <div className="mt-2.5 inline-flex items-center gap-1.5 rounded-lg bg-[#C9A227]/20 border border-[#C9A227]/50 px-3 py-1 text-[11px] font-bold text-[#F3DE9A]">
-                    <KeyRound className="h-3.5 w-3.5 shrink-0" />
-                    <span>{activeMap.mnemonic}</span>
+              <div
+                className={`relative w-full rounded-2xl border-2 border-[#C9A227]/70 bg-gradient-to-br from-[#1E3A5F] via-[#234570] to-[#173050] px-5 py-4 text-white shadow-lg ${
+                  visualImage
+                    ? 'max-w-2xl flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left'
+                    : 'max-w-xl text-center'
+                }`}
+              >
+                {visualImage && (
+                  <div className="w-full max-w-[220px] sm:w-44 aspect-[4/3] rounded-xl overflow-hidden border border-[#C9A227]/45 shadow-sm shrink-0 bg-[#162C49]">
+                    <img
+                      src={visualImage}
+                      alt={activeMap.rootTitle}
+                      className="h-full w-full object-cover"
+                      loading="lazy"
+                      onError={(e) => {
+                        const wrapper = e.currentTarget.parentElement;
+                        if (wrapper) {
+                          wrapper.style.display = 'none';
+                        } else {
+                          e.currentTarget.style.display = 'none';
+                        }
+                      }}
+                    />
                   </div>
                 )}
+                <div className="min-w-0 flex-1">
+                  <div className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-widest text-[#F3DE9A]">
+                    <Sparkles className="h-3 w-3" /> MERKEZ KAVRAM
+                  </div>
+                  <h3 className="mt-1.5 font-academic text-lg sm:text-xl font-bold tracking-tight">
+                    {activeMap.rootTitle}
+                  </h3>
+                  <p className="mt-0.5 text-xs text-slate-200 leading-relaxed">
+                    {activeMap.rootSubtitle}
+                  </p>
+                  {activeMap.mnemonic && (
+                    <div className="mt-2.5 inline-flex items-center gap-1.5 rounded-lg bg-[#C9A227]/20 border border-[#C9A227]/50 px-3 py-1 text-[11px] font-bold text-[#F3DE9A]">
+                      <KeyRound className="h-3.5 w-3.5 shrink-0" />
+                      <span>{activeMap.mnemonic}</span>
+                    </div>
+                  )}
+                </div>
               </div>
             </div>
 
@@ -348,6 +419,14 @@ export const LessonConceptMap: React.FC<LessonConceptMapProps> = ({
                             />
                             <div className="flex items-start justify-between gap-1.5">
                               <div className="flex flex-wrap items-center gap-1.5 min-w-0">
+                                {(leaf as { symbol?: string }).symbol && (
+                                  <span
+                                    aria-hidden="true"
+                                    className="inline-flex h-5 w-5 items-center justify-center rounded-md bg-[#F8F7F4] border border-[#E6E2DA] text-xs shrink-0"
+                                  >
+                                    {(leaf as { symbol?: string }).symbol}
+                                  </span>
+                                )}
                                 <span className="font-bold text-slate-900 group-hover/leaf:text-[#1E3A5F] transition">
                                   {leaf.label}
                                 </span>
@@ -424,12 +503,22 @@ export const LessonConceptMap: React.FC<LessonConceptMapProps> = ({
                           {lIdx === 0 ? b.title : ''}
                         </td>
                         <td className="px-4 py-2.5 font-semibold text-slate-900 align-top">
-                          <span>{leaf.label}</span>
-                          {leaf.badge && (
-                            <span className="ml-1.5 rounded bg-[#FBF6E6] border border-[#E8D595] px-1.5 py-0.5 text-[10px] font-bold text-[#7D610C]">
-                              {leaf.badge}
-                            </span>
-                          )}
+                          <div className="inline-flex flex-wrap items-center gap-1.5">
+                            {(leaf as { symbol?: string }).symbol && (
+                              <span
+                                aria-hidden="true"
+                                className="inline-flex h-5 w-5 items-center justify-center rounded-md bg-[#F8F7F4] border border-[#E6E2DA] text-xs shrink-0"
+                              >
+                                {(leaf as { symbol?: string }).symbol}
+                              </span>
+                            )}
+                            <span>{leaf.label}</span>
+                            {leaf.badge && (
+                              <span className="rounded bg-[#FBF6E6] border border-[#E8D595] px-1.5 py-0.5 text-[10px] font-bold text-[#7D610C]">
+                                {leaf.badge}
+                              </span>
+                            )}
+                          </div>
                         </td>
                         <td className="px-4 py-2.5 text-slate-700 align-top leading-relaxed">
                           <div className="flex items-start justify-between gap-2">

@@ -359,6 +359,14 @@ export const ConceptLeafDetailDrawer: React.FC<ConceptLeafDetailDrawerProps> = (
                 </span>
               </div>
               <div className="mt-1.5 flex flex-wrap items-center gap-2">
+                {(leaf as { symbol?: string }).symbol && (
+                  <span
+                    aria-hidden="true"
+                    className="h-9 w-9 rounded-xl bg-[#F6F1E3] border border-[#E2D5B5] flex items-center justify-center text-lg shrink-0"
+                  >
+                    {(leaf as { symbol?: string }).symbol}
+                  </span>
+                )}
                 <h2 className="font-academic text-lg sm:text-xl font-bold text-[#1E3A5F] dark:text-white leading-snug">
                   {leaf.label}
                 </h2>
