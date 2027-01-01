@@ -324,7 +324,7 @@ export const ConceptLeafDetailDrawer: React.FC<ConceptLeafDetailDrawerProps> = (
 
   return (
     <div
-      className="fixed inset-0 z-[70] flex items-end md:items-stretch md:justify-end bg-slate-900/40 backdrop-blur-[1.5px]"
+      className="drawer-backdrop fixed inset-0 z-[70] flex items-end md:items-stretch md:justify-end bg-slate-900/40 backdrop-blur-[1.5px]"
       onClick={() => {
         stopSpeech();
         onClose();
@@ -336,7 +336,7 @@ export const ConceptLeafDetailDrawer: React.FC<ConceptLeafDetailDrawerProps> = (
       {/* Desktop: Right slide-over drawer | Mobile: Bottom sheet */}
       <div
         onClick={(e) => e.stopPropagation()}
-        className="w-full md:max-w-lg max-h-[88vh] md:max-h-none md:h-full bg-[#F8F7F4] dark:bg-slate-950 text-slate-900 dark:text-slate-100 rounded-t-3xl md:rounded-t-none md:rounded-l-2xl shadow-2xl border-t md:border-t-0 md:border-l border-[#E6E2DA] dark:border-slate-800 flex flex-col overflow-hidden"
+        className="drawer-panel w-full md:max-w-lg max-h-[88vh] md:max-h-none md:h-full bg-[#F8F7F4] dark:bg-slate-950 text-slate-900 dark:text-slate-100 rounded-t-3xl md:rounded-t-none md:rounded-l-2xl shadow-2xl border-t md:border-t-0 md:border-l border-[#E6E2DA] dark:border-slate-800 flex flex-col overflow-hidden"
       >
         {/* Mobile drag handle */}
         <div className="flex justify-center pt-2.5 pb-1 md:hidden bg-white dark:bg-slate-900">
@@ -407,7 +407,7 @@ export const ConceptLeafDetailDrawer: React.FC<ConceptLeafDetailDrawerProps> = (
             <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400">
               Temel Bilgi &amp; Kural
             </div>
-            <p className="text-sm leading-relaxed text-slate-800 dark:text-slate-200">
+            <p className="reading-prose text-sm leading-relaxed text-slate-800 dark:text-slate-200">
               {leaf.detail || 'Bu kavram, ilgili dalın temel başlıklarından biridir.'}
             </p>
 

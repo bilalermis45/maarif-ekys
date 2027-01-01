@@ -2265,7 +2265,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
               }
             />
 
-            <div className="text-base sm:text-[17px] font-medium text-[#1E2430]">
+            <div className="reading-prose text-base sm:text-[17px] leading-relaxed font-medium text-[#1E2430]">
               <RichStem text={currentQuestion.soru_metni} />
             </div>
 

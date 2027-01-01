@@ -137,6 +137,20 @@ export default function App() {
   } = useStudyStore(auth.user?.id ?? null);
 
   const [activeTab, setActiveTab] = useState<TabId>('dashboard');
+  const navigateTab = (next: TabId) => {
+    if (next === activeTab) return;
+    const doc = document as Document & {
+      startViewTransition?: (cb: () => void) => void;
+    };
+    const prefersReduced =
+      typeof window !== 'undefined' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (doc.startViewTransition && !prefersReduced) {
+      doc.startViewTransition(() => setActiveTab(next));
+    } else {
+      setActiveTab(next);
+    }
+  };
   const [testSubTab, setTestSubTab] = useState<EngineSubTab>('bank');
   const [selectedSubjectForTests, setSelectedSubjectForTests] = useState<SubjectId | 'all'>('all');
   const [selectedModulForTests, setSelectedModulForTests] = useState<string>('all');
@@ -374,7 +388,7 @@ export default function App() {
         <div className="mx-auto flex h-14 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
           {/* Left: Crisp Single-Line Brand */}
           <button
-            onClick={() => setActiveTab('dashboard')}
+            onClick={() => navigateTab('dashboard')}
             className="flex items-center gap-2.5 text-left shrink-0 cursor-pointer"
           >
             <img
@@ -394,7 +408,7 @@ export default function App() {
               return (
                 <button
                   key={item.id}
-                  onClick={() => setActiveTab(item.id)}
+                  onClick={() => navigateTab(item.id)}
                   className={`relative inline-flex h-full items-center gap-1.5 whitespace-nowrap px-2 xl:px-2.5 text-xs xl:text-[13px] transition cursor-pointer ${
                     isActive
                       ? 'text-[#1E3A5F] font-semibold'
@@ -713,7 +727,7 @@ export default function App() {
                   key={item.id}
                   onClick={() => {
                     setShowMoreMenu(false);
-                    setActiveTab(item.id);
+                    navigateTab(item.id);
                     window.scrollTo({ top: 0, behavior: 'smooth' });
                   }}
                   className={`relative flex flex-col items-center justify-center gap-0.5 py-2 min-h-[52px] text-[11px] transition cursor-pointer ${

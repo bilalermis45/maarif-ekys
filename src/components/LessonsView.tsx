@@ -958,14 +958,14 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                     </div>
                   )}
 
-                  {/* Main Reading Flow (max-w-3xl, 15-16px, calm editorial spacing) */}
-                  <div className="max-w-3xl space-y-7">
+                  {/* Main Reading Flow (optimal <= 65ch editorial reading measure) */}
+                  <div className="max-w-[65ch] space-y-7">
                     {/* Summary */}
                     <section className="space-y-2">
                       <h3 className="text-xs font-bold uppercase tracking-wider text-[#686C74]">
                         Konu Özeti
                       </h3>
-                      <p className="text-[15px] sm:text-base leading-7 text-[#1A1D21]">
+                      <p className="reading-prose text-[15px] sm:text-base leading-7 text-[#1A1D21]">
                         {activeLesson.ozet}
                       </p>
                     </section>
@@ -994,7 +994,7 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                             <h4 className="text-[15px] font-bold text-[#1E3A5F]">
                               {idx + 1}. {item.baslik}
                             </h4>
-                            <p className="text-[15px] leading-[1.75] text-[#52555A]">
+                            <p className="reading-prose text-[15px] leading-[1.75] text-[#52555A]">
                               {item.icerik}
                             </p>
                             {item.kodlama && (
