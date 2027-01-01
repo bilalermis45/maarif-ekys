@@ -4,7 +4,9 @@ import {
   ArrowRight,
   Check,
   CheckCircle2,
+  Clock,
   GitCompareArrows,
+  History,
   Layers,
   PenLine,
   RotateCcw,
@@ -12,6 +14,13 @@ import {
   Zap,
 } from 'lucide-react';
 import { CLOZE_ITEMS, TRUE_FALSE_ITEMS } from '../data/activitiesData';
+import {
+  CHRONOLOGY_ROUNDS,
+  ERA_MATCH_ITEMS,
+  type ChronologyItem,
+  type ChronologyRound,
+  type EraMatchItem,
+} from '../data/visualPracticeData';
 import { portalData, SUBJECT_MAP, SUBJECTS } from '../data/dataLoader';
 import type { EnrichedFlashcard, FlashcardStatus, StudyState, SubjectId } from '../types';
 import { FlashcardsView } from './FlashcardsView';
@@ -22,7 +31,13 @@ interface ActivitiesViewProps {
   onSetFlashcardStatus: (cardId: string, status: FlashcardStatus | null) => void;
 }
 
-type ActivityMode = 'hub' | 'flashcards' | 'pairs' | 'true-false' | 'cloze';
+type ActivityMode =
+  | 'hub'
+  | 'flashcards'
+  | 'pairs'
+  | 'true-false'
+  | 'cloze'
+  | 'visual-practice';
 type TrueFalseItem = (typeof TRUE_FALSE_ITEMS)[number];
 type ClozeItem = (typeof CLOZE_ITEMS)[number];
 
@@ -146,6 +161,696 @@ function buildClozeRound(items: readonly ClozeItem[]): ClozeRoundItem[] {
     }));
 }
 
+interface ShuffledChronologyRound {
+  round: ChronologyRound;
+  shuffledItems: ChronologyItem[];
+}
+
+function buildChronologyDeck(): ShuffledChronologyRound[] {
+  return fisherYatesShuffle(CHRONOLOGY_ROUNDS).map((round) => {
+    let shuffled = fisherYatesShuffle(round.items);
+    // Avoid trivial already-sorted order on initial display
+    if (shuffled[0].order === 1 && shuffled[1].order === 2 && shuffled[2].order === 3) {
+      shuffled = [shuffled[1], shuffled[2], shuffled[0]];
+    }
+    return { round, shuffledItems: shuffled };
+  });
+}
+
+function buildEraMatchDeck(): EraMatchItem[] {
+  return fisherYatesShuffle(ERA_MATCH_ITEMS);
+}
+
+const VisualPracticeStage: React.FC<{ onBack: () => void }> = ({ onBack }) => {
+  const [innerTab, setInnerTab] = useState<'chronology' | 'era-match'>('chronology');
+
+  // --- Chronology state ---
+  const [chronDeck, setChronDeck] = useState<ShuffledChronologyRound[]>(() =>
+    buildChronologyDeck()
+  );
+  const [chronIndex, setChronIndex] = useState<number>(0);
+  const [selectedOrderIds, setSelectedOrderIds] = useState<string[]>([]);
+  const [chronChecked, setChronChecked] = useState<boolean>(false);
+  const [chronScore, setChronScore] = useState<number>(0);
+  const [chronWrongList, setChronWrongList] = useState<WrongSummaryItem[]>([]);
+  const [chronFinished, setChronFinished] = useState<boolean>(false);
+
+  // --- Era Match state ---
+  const [eraDeck, setEraDeck] = useState<EraMatchItem[]>(() => buildEraMatchDeck());
+  const [eraIndex, setEraIndex] = useState<number>(0);
+  const [eraSelectedOption, setEraSelectedOption] = useState<number | null>(null);
+  const [eraScore, setEraScore] = useState<number>(0);
+  const [eraWrongList, setEraWrongList] = useState<WrongSummaryItem[]>([]);
+  const [eraFinished, setEraFinished] = useState<boolean>(false);
+
+  const restartChronology = () => {
+    setChronDeck(buildChronologyDeck());
+    setChronIndex(0);
+    setSelectedOrderIds([]);
+    setChronChecked(false);
+    setChronScore(0);
+    setChronWrongList([]);
+    setChronFinished(false);
+  };
+
+  const restartEraMatch = () => {
+    setEraDeck(buildEraMatchDeck());
+    setEraIndex(0);
+    setEraSelectedOption(null);
+    setEraScore(0);
+    setEraWrongList([]);
+    setEraFinished(false);
+  };
+
+  const currentChron = chronDeck[chronIndex];
+  const currentEra = eraDeck[eraIndex];
+
+  const handleToggleChronItem = (itemId: string) => {
+    if (chronChecked) return;
+    setSelectedOrderIds((prev) => {
+      if (prev.includes(itemId)) {
+        return prev.filter((id) => id !== itemId);
+      }
+      if (prev.length >= 3) return prev;
+      return [...prev, itemId];
+    });
+  };
+
+  const handleCheckChronology = () => {
+    if (!currentChron || chronChecked || selectedOrderIds.length !== 3) return;
+    const itemById = new Map(currentChron.shuffledItems.map((it) => [it.id, it]));
+    const isAllCorrect = selectedOrderIds.every((id, idx) => {
+      const item = itemById.get(id);
+      return item?.order === idx + 1;
+    });
+    setChronChecked(true);
+    if (isAllCorrect) {
+      setChronScore((s) => s + 1);
+    } else {
+      const sortedLabels = [...currentChron.round.items]
+        .sort((a, b) => a.order - b.order)
+        .map((it) => `${it.label} (${it.year})`)
+        .join(' → ');
+      setChronWrongList((prev) => [
+        ...prev,
+        {
+          id: currentChron.round.id,
+          label: `${currentChron.round.title}: ${sortedLabels}`,
+          note: currentChron.round.explanation,
+        },
+      ]);
+    }
+  };
+
+  const handleNextChronology = () => {
+    if (chronIndex + 1 >= chronDeck.length) {
+      setChronFinished(true);
+      return;
+    }
+    setChronIndex((i) => i + 1);
+    setSelectedOrderIds([]);
+    setChronChecked(false);
+  };
+
+  const handleSelectEraOption = (optIdx: number) => {
+    if (!currentEra || eraSelectedOption !== null) return;
+    setEraSelectedOption(optIdx);
+    if (optIdx === currentEra.correctIndex) {
+      setEraScore((s) => s + 1);
+    } else {
+      setEraWrongList((prev) => [
+        ...prev,
+        {
+          id: currentEra.id,
+          label: `${currentEra.concept} (${currentEra.year}) → ${currentEra.options[currentEra.correctIndex]}`,
+          note: currentEra.explanation,
+        },
+      ]);
+    }
+  };
+
+  const handleNextEra = () => {
+    if (eraIndex + 1 >= eraDeck.length) {
+      setEraFinished(true);
+      return;
+    }
+    setEraIndex((i) => i + 1);
+    setEraSelectedOption(null);
+  };
+
+  return (
+    <div className="mx-auto max-w-2xl space-y-4">
+      {/* Top Bar */}
+      <div className="flex items-center justify-between gap-2">
+        <button
+          type="button"
+          onClick={onBack}
+          className="inline-flex min-h-11 items-center gap-1.5 rounded-lg border border-[#E6E2DA] bg-white px-3.5 py-2 text-xs font-semibold text-[#1E3A5F] hover:bg-[#F8F7F4] transition cursor-pointer"
+        >
+          <ArrowLeft className="h-3.5 w-3.5" />
+          Etkinliklere Dön
+        </button>
+
+        <div className="flex items-center gap-1.5 text-xs font-semibold text-[#1E3A5F]">
+          <History className="h-4 w-4 text-[#9E7B2F]" />
+          <span>Tarih Görsel Pratik</span>
+        </div>
+      </div>
+
+      {/* Inner Mode Tabs */}
+      <div
+        role="tablist"
+        aria-label="Tarih Görsel Pratik Modları"
+        className="grid grid-cols-2 gap-2 rounded-2xl border border-[#E6E2DA] bg-[#F2EFE9] p-1.5"
+      >
+        <button
+          type="button"
+          role="tab"
+          aria-selected={innerTab === 'chronology'}
+          onClick={() => setInnerTab('chronology')}
+          className={`flex min-h-11 items-center justify-center gap-2 rounded-xl px-3 py-2 text-xs sm:text-sm font-semibold transition cursor-pointer ${
+            innerTab === 'chronology'
+              ? 'bg-[#1E3A5F] text-white shadow-2xs'
+              : 'text-[#52555A] hover:bg-white/70'
+          }`}
+        >
+          <Clock className="h-4 w-4 shrink-0" />
+          <span className="truncate">3&apos;lü Kronoloji (1→2→3)</span>
+        </button>
+        <button
+          type="button"
+          role="tab"
+          aria-selected={innerTab === 'era-match'}
+          onClick={() => setInnerTab('era-match')}
+          className={`flex min-h-11 items-center justify-center gap-2 rounded-xl px-3 py-2 text-xs sm:text-sm font-semibold transition cursor-pointer ${
+            innerTab === 'era-match'
+              ? 'bg-[#1E3A5F] text-white shadow-2xs'
+              : 'text-[#52555A] hover:bg-white/70'
+          }`}
+        >
+          <History className="h-4 w-4 shrink-0" />
+          <span className="truncate">Dönem &amp; Devlet Eşleştir</span>
+        </button>
+      </div>
+
+      {/* TAB 1: 3'LÜ KRONOLOJİ SIRALA */}
+      {innerTab === 'chronology' && (
+        <>
+          {chronFinished ? (
+            <div className="rounded-2xl border border-[#E6E2DA] bg-white p-6 sm:p-7 space-y-6">
+              <div className="space-y-1">
+                <div className="text-xs font-semibold uppercase tracking-wider text-[#9E7B2F]">
+                  Kronoloji Seti Tamamlandı
+                </div>
+                <h2 className="font-academic text-xl sm:text-2xl font-bold text-[#1E3A5F]">
+                  3&apos;lü Kronoloji Özeti
+                </h2>
+              </div>
+
+              <div className="grid grid-cols-3 gap-3">
+                <div className="rounded-xl border border-[#E6E2DA] bg-[#F8F7F4] p-3.5 text-center">
+                  <div className="text-xs font-medium text-[#686C74]">Doğru</div>
+                  <div className="mt-1 text-2xl font-bold text-emerald-700 tabular-nums">
+                    {chronScore}
+                  </div>
+                </div>
+                <div className="rounded-xl border border-[#E6E2DA] bg-[#F8F7F4] p-3.5 text-center">
+                  <div className="text-xs font-medium text-[#686C74]">Yanlış</div>
+                  <div className="mt-1 text-2xl font-bold text-rose-700 tabular-nums">
+                    {chronDeck.length - chronScore}
+                  </div>
+                </div>
+                <div className="rounded-xl border border-[#E6E2DA] bg-[#F8F7F4] p-3.5 text-center">
+                  <div className="text-xs font-medium text-[#686C74]">Başarı</div>
+                  <div className="mt-1 text-2xl font-bold text-[#1E3A5F] tabular-nums">
+                    %{Math.round((chronScore / chronDeck.length) * 100)}
+                  </div>
+                </div>
+              </div>
+
+              {chronWrongList.length > 0 ? (
+                <div className="space-y-3">
+                  <h3 className="text-xs font-bold uppercase tracking-wider text-[#52555A]">
+                    Tekrar Edilecek Kronolojiler ({chronWrongList.length})
+                  </h3>
+                  <div className="space-y-2.5">
+                    {chronWrongList.map((item) => (
+                      <div
+                        key={item.id}
+                        className="border-l-[3px] border-[#9E7B2F] bg-[#F8F7F4] py-2.5 pl-3.5 pr-3 rounded-r-lg"
+                      >
+                        <div className="text-xs font-semibold text-[#1A1D21]">
+                          {item.label}
+                        </div>
+                        <p className="mt-1 text-xs leading-relaxed text-[#52555A]">
+                          {item.note}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              ) : (
+                <div className="border-l-[3px] border-[#9E7B2F] bg-[#F8F7F4] py-2.5 pl-3.5 pr-3 rounded-r-lg text-sm text-[#1A1D21]">
+                  Tüm 12 kronoloji setini hatasız sıraladın.
+                </div>
+              )}
+
+              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 pt-1">
+                <button
+                  type="button"
+                  onClick={restartChronology}
+                  className="flex-1 inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#1E3A5F] px-5 text-sm font-semibold text-white hover:bg-[#162C49] transition cursor-pointer"
+                >
+                  <RotateCcw className="h-4 w-4" />
+                  Karıştırıp Tekrar Oyna
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setInnerTab('era-match')}
+                  className="flex-1 inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-[#E6E2DA] bg-white px-5 text-sm font-semibold text-[#1A1D21] hover:bg-[#F8F7F4] transition cursor-pointer"
+                >
+                  Dönem Eşleştirmeye Geç
+                  <ArrowRight className="h-4 w-4" />
+                </button>
+              </div>
+            </div>
+          ) : (
+            currentChron &&
+            (() => {
+              const progressPct = Math.round(((chronIndex + 1) / chronDeck.length) * 100);
+              const itemById = new Map(currentChron.shuffledItems.map((it) => [it.id, it]));
+              const isAllCorrect =
+                chronChecked &&
+                selectedOrderIds.every((id, idx) => itemById.get(id)?.order === idx + 1);
+              const sortedCorrect = [...currentChron.round.items].sort(
+                (a, b) => a.order - b.order
+              );
+
+              return (
+                <div className="space-y-4">
+                  {/* Progress strip */}
+                  <div className="space-y-1.5">
+                    <div className="flex items-center justify-between text-xs">
+                      <span className="font-semibold text-[#1A1D21] tabular-nums">
+                        Set {chronIndex + 1} / {chronDeck.length}
+                      </span>
+                      <span className="text-[#686C74] tabular-nums">
+                        Doğru: <strong className="text-[#1A1D21]">{chronScore}</strong>
+                      </span>
+                    </div>
+                    <div className="h-1 w-full overflow-hidden rounded-full bg-[#E6E2DA]">
+                      <div
+                        className="h-full rounded-full bg-[#1E3A5F] transition-all duration-300"
+                        style={{ width: `${progressPct}%` }}
+                      />
+                    </div>
+                  </div>
+
+                  {/* Card */}
+                  <div className="rounded-2xl border border-[#E6E2DA] bg-white p-5 sm:p-6 space-y-5">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <span className="inline-flex items-center rounded-full border border-[#E6E2DA] bg-[#F8F7F4] px-2.5 py-0.5 text-xs font-semibold text-[#1E3A5F]">
+                        {currentChron.round.era}
+                      </span>
+                      <span className="text-xs font-medium text-[#686C74]">
+                        Eskiden yeniye dokunarak sırala (1 → 2 → 3)
+                      </span>
+                    </div>
+
+                    <h2 className="font-academic text-lg sm:text-xl font-bold text-[#1A1D21]">
+                      {currentChron.round.title}
+                    </h2>
+
+                    {/* 3 Tappable Event Cards */}
+                    <div className="space-y-2.5">
+                      {currentChron.shuffledItems.map((item) => {
+                        const chosenPos = selectedOrderIds.indexOf(item.id);
+                        const isSelected = chosenPos !== -1;
+                        const chosenNumber = chosenPos + 1;
+                        const isSlotRight = chronChecked && chosenNumber === item.order;
+
+                        let cardStyle =
+                          'border-[#E6E2DA] bg-white text-[#1A1D21] hover:border-[#1E3A5F] hover:bg-[#F8F7F4]';
+                        if (!chronChecked && isSelected) {
+                          cardStyle = 'border-[#1E3A5F] bg-[#EDF1F6] text-[#1A1D21]';
+                        } else if (chronChecked) {
+                          cardStyle = isSlotRight
+                            ? 'border-emerald-500 bg-emerald-50 text-emerald-900'
+                            : 'border-rose-400 bg-rose-50 text-rose-900';
+                        }
+
+                        return (
+                          <button
+                            key={item.id}
+                            type="button"
+                            disabled={chronChecked}
+                            onClick={() => handleToggleChronItem(item.id)}
+                            className={`flex w-full min-h-[60px] items-center justify-between gap-3 rounded-xl border px-4 py-3 text-left transition ${
+                              chronChecked
+                                ? 'cursor-default'
+                                : 'cursor-pointer active:scale-[0.99]'
+                            } ${cardStyle}`}
+                          >
+                            <div className="flex items-center gap-3 min-w-0">
+                              <span
+                                aria-hidden="true"
+                                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#F8F7F4] border border-[#E6E2DA] text-xl"
+                              >
+                                {item.symbol}
+                              </span>
+                              <div className="min-w-0">
+                                <div className="text-sm sm:text-[15px] font-semibold leading-snug">
+                                  {item.label}
+                                </div>
+                                {chronChecked && (
+                                  <div className="mt-0.5 text-xs font-semibold tabular-nums opacity-85">
+                                    Tarih: {item.year} · Doğru sıra: {item.order}.
+                                  </div>
+                                )}
+                              </div>
+                            </div>
+
+                            <div className="flex shrink-0 items-center gap-2">
+                              {isSelected ? (
+                                <span
+                                  className={`flex h-8 w-8 items-center justify-center rounded-full text-sm font-bold tabular-nums ${
+                                    chronChecked
+                                      ? isSlotRight
+                                        ? 'bg-emerald-600 text-white'
+                                        : 'bg-rose-600 text-white'
+                                      : 'bg-[#1E3A5F] text-white'
+                                  }`}
+                                >
+                                  {chosenNumber}
+                                </span>
+                              ) : (
+                                <span className="flex h-8 w-8 items-center justify-center rounded-full border border-dashed border-[#D5CFC4] text-xs font-semibold text-[#686C74]">
+                                  —
+                                </span>
+                              )}
+                            </div>
+                          </button>
+                        );
+                      })}
+                    </div>
+
+                    {/* Action Bar before check */}
+                    {!chronChecked && (
+                      <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-2.5 pt-1">
+                        <button
+                          type="button"
+                          disabled={selectedOrderIds.length === 0}
+                          onClick={() => setSelectedOrderIds([])}
+                          className="inline-flex min-h-11 items-center justify-center gap-1.5 rounded-xl border border-[#E6E2DA] bg-white px-4 text-xs font-semibold text-[#52555A] hover:bg-[#F8F7F4] disabled:opacity-45 disabled:cursor-not-allowed transition cursor-pointer"
+                        >
+                          <RotateCcw className="h-3.5 w-3.5" />
+                          Seçimi Temizle
+                        </button>
+
+                        <button
+                          type="button"
+                          disabled={selectedOrderIds.length !== 3}
+                          onClick={handleCheckChronology}
+                          className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#1E3A5F] px-6 text-sm font-semibold text-white hover:bg-[#162C49] disabled:opacity-45 disabled:cursor-not-allowed transition cursor-pointer"
+                        >
+                          <Check className="h-4 w-4" />
+                          Sıralamayı Kontrol Et ({selectedOrderIds.length}/3)
+                        </button>
+                      </div>
+                    )}
+
+                    {/* Feedback after check */}
+                    {chronChecked && (
+                      <div className="space-y-4 pt-1">
+                        <div className="border-l-[3px] border-[#9E7B2F] pl-3.5 space-y-2">
+                          <div
+                            className={`text-xs font-bold ${
+                              isAllCorrect ? 'text-emerald-700' : 'text-rose-700'
+                            }`}
+                          >
+                            {isAllCorrect
+                              ? 'Doğru Kronoloji!'
+                              : 'Yanlış Sıralama — Doğru Kronoloji:'}
+                          </div>
+
+                          <div className="flex flex-wrap items-center gap-1.5 text-xs font-semibold text-[#1A1D21]">
+                            {sortedCorrect.map((it, idx) => (
+                              <React.Fragment key={it.id}>
+                                <span className="inline-flex items-center gap-1 rounded-lg border border-[#E6E2DA] bg-[#F8F7F4] px-2.5 py-1">
+                                  <span>{it.symbol}</span>
+                                  <span>{it.label}</span>
+                                  <span className="text-[#9E7B2F] tabular-nums">({it.year})</span>
+                                </span>
+                                {idx < sortedCorrect.length - 1 && (
+                                  <span className="text-[#686C74]">→</span>
+                                )}
+                              </React.Fragment>
+                            ))}
+                          </div>
+
+                          <p className="text-sm leading-relaxed text-[#52555A]">
+                            {currentChron.round.explanation}
+                          </p>
+                        </div>
+
+                        <div className="flex justify-end">
+                          <button
+                            type="button"
+                            onClick={handleNextChronology}
+                            className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-[#1E3A5F] px-5 text-sm font-semibold text-white hover:bg-[#162C49] transition cursor-pointer"
+                          >
+                            {chronIndex + 1 >= chronDeck.length ? 'Özeti Gör' : 'Sonraki Set'}
+                            <ArrowRight className="h-4 w-4" />
+                          </button>
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                </div>
+              );
+            })()
+          )}
+        </>
+      )}
+
+      {/* TAB 2: DÖNEM & DEVLET EŞLEŞTİR */}
+      {innerTab === 'era-match' && (
+        <>
+          {eraFinished ? (
+            <div className="rounded-2xl border border-[#E6E2DA] bg-white p-6 sm:p-7 space-y-6">
+              <div className="space-y-1">
+                <div className="text-xs font-semibold uppercase tracking-wider text-[#9E7B2F]">
+                  Eşleştirme Turu Tamamlandı
+                </div>
+                <h2 className="font-academic text-xl sm:text-2xl font-bold text-[#1E3A5F]">
+                  Dönem &amp; Devlet Eşleştirme Özeti
+                </h2>
+              </div>
+
+              <div className="grid grid-cols-3 gap-3">
+                <div className="rounded-xl border border-[#E6E2DA] bg-[#F8F7F4] p-3.5 text-center">
+                  <div className="text-xs font-medium text-[#686C74]">Doğru</div>
+                  <div className="mt-1 text-2xl font-bold text-emerald-700 tabular-nums">
+                    {eraScore}
+                  </div>
+                </div>
+                <div className="rounded-xl border border-[#E6E2DA] bg-[#F8F7F4] p-3.5 text-center">
+                  <div className="text-xs font-medium text-[#686C74]">Yanlış</div>
+                  <div className="mt-1 text-2xl font-bold text-rose-700 tabular-nums">
+                    {eraDeck.length - eraScore}
+                  </div>
+                </div>
+                <div className="rounded-xl border border-[#E6E2DA] bg-[#F8F7F4] p-3.5 text-center">
+                  <div className="text-xs font-medium text-[#686C74]">Başarı</div>
+                  <div className="mt-1 text-2xl font-bold text-[#1E3A5F] tabular-nums">
+                    %{Math.round((eraScore / eraDeck.length) * 100)}
+                  </div>
+                </div>
+              </div>
+
+              {eraWrongList.length > 0 ? (
+                <div className="space-y-3">
+                  <h3 className="text-xs font-bold uppercase tracking-wider text-[#52555A]">
+                    Yanlış Yapılan Kavramlar ({eraWrongList.length})
+                  </h3>
+                  <div className="space-y-2.5">
+                    {eraWrongList.map((item) => (
+                      <div
+                        key={item.id}
+                        className="border-l-[3px] border-[#9E7B2F] bg-[#F8F7F4] py-2.5 pl-3.5 pr-3 rounded-r-lg"
+                      >
+                        <div className="text-xs font-semibold text-[#1A1D21]">
+                          {item.label}
+                        </div>
+                        <p className="mt-1 text-xs leading-relaxed text-[#52555A]">
+                          {item.note}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              ) : (
+                <div className="border-l-[3px] border-[#9E7B2F] bg-[#F8F7F4] py-2.5 pl-3.5 pr-3 rounded-r-lg text-sm text-[#1A1D21]">
+                  Tüm 20 kavramı doğru dönem ve devletle eşleştirdin.
+                </div>
+              )}
+
+              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 pt-1">
+                <button
+                  type="button"
+                  onClick={restartEraMatch}
+                  className="flex-1 inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#1E3A5F] px-5 text-sm font-semibold text-white hover:bg-[#162C49] transition cursor-pointer"
+                >
+                  <RotateCcw className="h-4 w-4" />
+                  Karıştırıp Tekrar Oyna
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setInnerTab('chronology')}
+                  className="flex-1 inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-[#E6E2DA] bg-white px-5 text-sm font-semibold text-[#1A1D21] hover:bg-[#F8F7F4] transition cursor-pointer"
+                >
+                  3&apos;lü Kronolojiye Geç
+                  <ArrowRight className="h-4 w-4" />
+                </button>
+              </div>
+            </div>
+          ) : (
+            currentEra &&
+            (() => {
+              const progressPct = Math.round(((eraIndex + 1) / eraDeck.length) * 100);
+              const isAnswered = eraSelectedOption !== null;
+              const isCorrect = isAnswered && eraSelectedOption === currentEra.correctIndex;
+
+              return (
+                <div className="space-y-4">
+                  {/* Progress strip */}
+                  <div className="space-y-1.5">
+                    <div className="flex items-center justify-between text-xs">
+                      <span className="font-semibold text-[#1A1D21] tabular-nums">
+                        Kart {eraIndex + 1} / {eraDeck.length}
+                      </span>
+                      <span className="text-[#686C74] tabular-nums">
+                        Doğru: <strong className="text-[#1A1D21]">{eraScore}</strong>
+                      </span>
+                    </div>
+                    <div className="h-1 w-full overflow-hidden rounded-full bg-[#E6E2DA]">
+                      <div
+                        className="h-full rounded-full bg-[#1E3A5F] transition-all duration-300"
+                        style={{ width: `${progressPct}%` }}
+                      />
+                    </div>
+                  </div>
+
+                  {/* Concept Card */}
+                  <div className="rounded-2xl border border-[#E6E2DA] bg-white p-5 sm:p-7 space-y-6">
+                    <div className="flex flex-col items-center text-center space-y-3">
+                      <div
+                        aria-hidden="true"
+                        className="flex h-16 w-16 items-center justify-center rounded-2xl border border-[#E6E2DA] bg-[#F8F7F4] text-4xl"
+                      >
+                        {currentEra.symbol}
+                      </div>
+
+                      <div className="space-y-1.5">
+                        <div className="flex flex-wrap items-center justify-center gap-2">
+                          <h2 className="font-academic text-xl sm:text-2xl font-bold text-[#1A1D21]">
+                            {currentEra.concept}
+                          </h2>
+                          {isAnswered && (
+                            <span className="inline-flex items-center rounded-full bg-[#F6F1E3] border border-[#E2D5B5] px-2.5 py-0.5 text-xs font-bold text-[#7A5C1B] tabular-nums">
+                              {currentEra.year}
+                            </span>
+                          )}
+                        </div>
+                        <p className="max-w-lg text-sm leading-relaxed text-[#52555A]">
+                          {currentEra.clue}
+                        </p>
+                      </div>
+                    </div>
+
+                    {/* 4 Era/State Buttons */}
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                      {currentEra.options.map((opt, idx) => {
+                        const isChosen = eraSelectedOption === idx;
+                        const isRight = idx === currentEra.correctIndex;
+
+                        let btnStyle =
+                          'border-[#E6E2DA] bg-white text-[#1A1D21] hover:border-[#1E3A5F] hover:bg-[#F8F7F4]';
+                        if (isAnswered) {
+                          if (isRight) {
+                            btnStyle = 'border-emerald-500 bg-emerald-50 text-emerald-900';
+                          } else if (isChosen) {
+                            btnStyle = 'border-rose-400 bg-rose-50 text-rose-900';
+                          } else {
+                            btnStyle = 'border-[#E6E2DA] bg-[#F8F7F4] text-[#686C74] opacity-70';
+                          }
+                        }
+
+                        return (
+                          <button
+                            key={`${currentEra.id}-${idx}`}
+                            type="button"
+                            disabled={isAnswered}
+                            onClick={() => handleSelectEraOption(idx)}
+                            className={`inline-flex min-h-12 items-center justify-between gap-2 rounded-xl border px-4 py-3 text-left text-sm font-semibold transition ${
+                              isAnswered
+                                ? 'cursor-default'
+                                : 'cursor-pointer active:scale-[0.99]'
+                            } ${btnStyle}`}
+                          >
+                            <span className="leading-snug">{opt}</span>
+                            {isAnswered && isRight && (
+                              <Check className="h-4 w-4 shrink-0 text-emerald-600" />
+                            )}
+                            {isAnswered && isChosen && !isRight && (
+                              <X className="h-4 w-4 shrink-0 text-rose-600" />
+                            )}
+                          </button>
+                        );
+                      })}
+                    </div>
+
+                    {/* Feedback */}
+                    {isAnswered && (
+                      <div className="space-y-4 pt-1">
+                        <div className="border-l-[3px] border-[#9E7B2F] pl-3.5 space-y-1">
+                          <div
+                            className={`text-xs font-bold ${
+                              isCorrect ? 'text-emerald-700' : 'text-rose-700'
+                            }`}
+                          >
+                            {isCorrect
+                              ? `Doğru (${currentEra.year})`
+                              : `Yanlış — Doğru eşleşme: ${currentEra.options[currentEra.correctIndex]} (${currentEra.year})`}
+                          </div>
+                          <p className="text-sm leading-relaxed text-[#52555A]">
+                            {currentEra.explanation}
+                          </p>
+                        </div>
+
+                        <div className="flex justify-end">
+                          <button
+                            type="button"
+                            onClick={handleNextEra}
+                            className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-[#1E3A5F] px-5 text-sm font-semibold text-white hover:bg-[#162C49] transition cursor-pointer"
+                          >
+                            {eraIndex + 1 >= eraDeck.length ? 'Özeti Gör' : 'Sonraki Kart'}
+                            <ArrowRight className="h-4 w-4" />
+                          </button>
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                </div>
+              );
+            })()
+          )}
+        </>
+      )}
+    </div>
+  );
+};
+
 export const ActivitiesView: React.FC<ActivitiesViewProps> = ({
   state,
   onSetFlashcardStatus,
@@ -255,6 +960,11 @@ export const ActivitiesView: React.FC<ActivitiesViewProps> = ({
     else if (mode === 'true-false') startTrueFalseRound();
     else if (mode === 'cloze') startClozeRound();
   };
+
+  // --- VISUAL PRACTICE STAGE ---
+  if (mode === 'visual-practice') {
+    return <VisualPracticeStage onBack={returnToHub} />;
+  }
 
   // --- FLASHCARDS FULL STAGE ---
   if (mode === 'flashcards') {
@@ -1009,6 +1719,44 @@ export const ActivitiesView: React.FC<ActivitiesViewProps> = ({
           </div>
           <div className="mt-4 flex items-center justify-between border-t border-[#E6E2DA]/70 pt-3 text-xs font-semibold text-[#1E3A5F]">
             <span className="tabular-nums">{clozePool.length} cümle</span>
+            <span className="inline-flex items-center gap-1">
+              Başla
+              <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
+            </span>
+          </div>
+        </button>
+
+        {/* 5. Tarih Görsel Pratik (Kronoloji & Dönem) */}
+        <button
+          type="button"
+          onClick={() => setMode('visual-practice')}
+          className="sm:col-span-2 group flex flex-col justify-between rounded-2xl border border-[#E2D5B5] bg-white p-5 text-left transition hover:border-[#9E7B2F] hover:shadow-xs cursor-pointer"
+        >
+          <div className="space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#F6F1E3] text-[#9E7B2F]">
+                <History className="h-5 w-5" />
+              </div>
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-[#E2D5B5] bg-[#F6F1E3] px-3 py-1 text-xs font-semibold text-[#7A5C1B] tabular-nums">
+                <Clock className="h-3.5 w-3.5" />
+                {CHRONOLOGY_ROUNDS.length} Kronoloji + {ERA_MATCH_ITEMS.length} Dönem
+              </span>
+            </div>
+            <div className="space-y-1">
+              <h2 className="font-academic text-base sm:text-lg font-bold text-[#1A1D21] group-hover:text-[#1E3A5F] transition">
+                Tarih Görsel Pratik (Kronoloji &amp; Dönem)
+              </h2>
+              <p className="text-xs leading-relaxed text-[#52555A]">
+                ÖSYM&apos;nin en sık sorduğu olayları dokunarak 1 → 2 → 3 kronoloji sırasına diz, yüksek tuzaklı kavramları sembol ve ipuçlarıyla dönemine eşleştir.
+              </p>
+            </div>
+          </div>
+          <div className="mt-4 flex items-center justify-between border-t border-[#E6E2DA]/70 pt-3 text-xs font-semibold text-[#1E3A5F]">
+            <span className="inline-flex items-center gap-2 text-[#686C74]">
+              <span>3&apos;lü Kronoloji Sırala</span>
+              <span>·</span>
+              <span>Dönem &amp; Devlet Eşleştir</span>
+            </span>
             <span className="inline-flex items-center gap-1">
               Başla
               <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />

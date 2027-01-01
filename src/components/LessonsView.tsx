@@ -9,6 +9,7 @@ import {
   ChevronDown,
   ChevronUp,
   Clock,
+  Compass,
   Eye,
   EyeOff,
   HelpCircle,
@@ -38,6 +39,7 @@ import type {
 } from '../types';
 import { LessonConceptMap } from './LessonConceptMap';
 import { RichStem } from './RichStem';
+import { VisualAtlasView } from './VisualAtlasView';
 
 interface LessonsViewProps {
   state: StudyState;
@@ -59,7 +61,7 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
   onOpenAiConfig,
   onLaunchAiQuizForTopic,
 }) => {
-  const [viewMode, setViewMode] = useState<'lessons' | 'codes'>('lessons');
+  const [viewMode, setViewMode] = useState<'lessons' | 'codes' | 'atlas'>('lessons');
   const [selectedSubject, setSelectedSubject] = useState<SubjectId | 'all'>('all');
   const [onlyBookmarked, setOnlyBookmarked] = useState<boolean>(false);
   const [search, setSearch] = useState('');
@@ -323,11 +325,24 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
                 <KeyRound className="h-3.5 w-3.5" />
                 Kodlamalar ({totalInlineCodes})
               </button>
+              <button
+                type="button"
+                onClick={() => setViewMode('atlas')}
+                className={`inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 transition cursor-pointer ${
+                  viewMode === 'atlas'
+                    ? 'bg-[#1E3A5F] text-white'
+                    : 'text-[#52555A] hover:text-[#1A1D21]'
+                }`}
+              >
+                <Compass className="h-3.5 w-3.5" />
+                Görsel Atlas
+              </button>
             </div>
           </div>
         </div>
 
         {/* Single Compact Filter & Search Row */}
+        {viewMode !== 'atlas' && (
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
           <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
             <button
@@ -394,10 +409,13 @@ export const LessonsView: React.FC<LessonsViewProps> = ({
             )}
           </div>
         </div>
+        )}
       </div>
 
-      {/* VIEW MODE 2: ACTIVE-RECALL MNEMONIC CODES DIRECTORY */}
-      {viewMode === 'codes' ? (
+      {/* VIEW MODE 3: VISUAL ATLAS (HISTORY TIMELINE & TURKEY GEOGRAPHY SVG) */}
+      {viewMode === 'atlas' ? (
+        <VisualAtlasView />
+      ) : viewMode === 'codes' ? (
         <div className="space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[#E6E2DA] bg-white px-4 py-3">
             <span className="text-xs font-medium text-[#52555A]">
