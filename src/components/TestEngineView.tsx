@@ -1986,48 +1986,53 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
           : ''
       }
     >
-      <div className={isFullscreenQuiz ? 'max-w-4xl mx-auto space-y-3' : 'max-w-[740px] mx-auto space-y-4'}>
-        {/* Single calm top bar + thin h-1 progress bar */}
+      <div
+        className={
+          isFullscreenQuiz
+            ? 'max-w-5xl mx-auto space-y-4'
+            : 'max-w-3xl mx-auto space-y-5'
+        }
+      >
+        {/* Minimal Single-Line Top Exam Bar (Seçenek A — Sınav Kağıdı Odak Modu) */}
         <div className="rounded-2xl border border-[#E6E2DA] bg-white overflow-hidden">
-          <div className="px-3.5 sm:px-5 py-2.5 flex flex-wrap items-center justify-between gap-2">
-            <div className="flex items-center gap-2.5 min-w-0">
+          <div className="px-4 sm:px-5 py-3 flex flex-wrap items-center justify-between gap-3">
+            {/* Left: Back & Test Title */}
+            <div className="flex items-center gap-3 min-w-0">
               <button
+                type="button"
                 onClick={() => {
                   if (isFullscreenQuiz) exitFullscreenLandscape();
                   setDrawTool('off');
                   setShowDrawToolbar(false);
                   setActiveQuiz(null);
                 }}
-                className="inline-flex items-center gap-1 rounded-lg border border-[#E6E2DA] px-2.5 py-1.5 text-xs font-semibold text-[#525866] hover:bg-[#F8F7F4] cursor-pointer shrink-0"
+                className="inline-flex items-center gap-1.5 text-xs font-medium text-[#525866] hover:text-[#1E3A5F] transition cursor-pointer shrink-0"
               >
                 <ArrowLeft className="h-3.5 w-3.5" />
-                Çık
+                <span>Testlere Dön</span>
               </button>
-              <span className="text-xs sm:text-sm font-bold text-[#1E3A5F] truncate max-w-[160px] sm:max-w-[260px]">
+              <span className="h-4 w-px bg-[#E6E2DA] shrink-0" />
+              <span className="font-academic text-sm font-bold text-[#1A1D21] truncate max-w-[160px] sm:max-w-[240px]">
                 {activeQuiz.title}
               </span>
             </div>
 
-            <div className="flex items-center gap-1.5 sm:gap-2">
-              <button
-                type="button"
-                onClick={() => setShowPalette((v) => !v)}
-                className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-[11px] font-semibold transition cursor-pointer tabular-nums ${
-                  showPalette
-                    ? 'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F]'
-                    : 'border-[#E6E2DA] bg-white text-[#1E2430] hover:bg-[#F8F7F4]'
-                }`}
-                title="Soru gezinti paletini aç/kapat"
-              >
-                <span>
-                  Soru {currentIndex + 1}/{activeQuiz.questions.length}
-                </span>
-                <span className="text-[#CFCAC0]">•</span>
-                <span className="text-[#686C74]">
-                  Boş: {Math.max(0, activeQuiz.questions.length - answeredCount)}
-                </span>
-              </button>
+            {/* Center: Question Counter & Timer */}
+            <div className="flex items-center gap-3.5 shrink-0">
+              <span className="text-xs font-semibold text-[#1A1D21] tabular-nums">
+                Soru {currentIndex + 1} / {activeQuiz.questions.length}
+              </span>
+              <span className="h-4 w-px bg-[#E6E2DA]" />
+              <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1E3A5F] tabular-nums">
+                <Clock className="h-3.5 w-3.5 text-[#9E7B2F]" />
+                {remainingSec !== null
+                  ? formatClock(remainingSec)
+                  : formatClock(elapsedSeconds)}
+              </div>
+            </div>
 
+            {/* Right: Minimal Utility Controls */}
+            <div className="flex items-center gap-1.5 shrink-0">
               <button
                 type="button"
                 onClick={() => {
@@ -2038,31 +2043,43 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                     setShowDrawToolbar(true);
                   }
                 }}
-                className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1.5 text-[11px] font-semibold transition cursor-pointer ${
+                className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-[11px] font-medium transition cursor-pointer ${
                   drawToolbarOpen
-                    ? 'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F]'
-                    : 'border-[#E6E2DA] bg-white text-[#525866] hover:bg-[#F8F7F4]'
+                    ? 'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F] font-semibold'
+                    : 'border-[#E6E2DA] bg-white text-[#525866] hover:bg-[#F8F7F4] hover:text-[#1A1D21]'
                 }`}
-                title="Kalem ve vurgulama araçları"
+                title="Kalem ve vurgulama araçları (Masaüstünde sağ tık ile hızlı aç/kapa)"
                 aria-label="Kalem araç çubuğunu aç/kapat"
               >
                 <PenTool className="h-3.5 w-3.5" />
+                <span className="hidden md:inline">Kalem</span>
               </button>
 
-              <div className="inline-flex items-center gap-1.5 rounded-lg border border-[#E6E2DA] bg-[#FCFBF8] px-2.5 py-1.5 text-[11px] sm:text-xs font-semibold text-[#1E3A5F] tabular-nums">
-                <Clock className="h-3.5 w-3.5 text-[#9E7B2F]" />
-                {remainingSec !== null
-                  ? formatClock(remainingSec)
-                  : formatClock(elapsedSeconds)}
-              </div>
+              <button
+                type="button"
+                onClick={() => onToggleFavorite?.(currentQuestion.id)}
+                title={isFavorite ? 'Favorilerden çıkar' : 'Favorilere ekle'}
+                aria-label={isFavorite ? 'Favorilerden çıkar' : 'Favorilere ekle'}
+                aria-pressed={isFavorite}
+                className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-[11px] font-medium transition cursor-pointer ${
+                  isFavorite
+                    ? 'border-[#E2D5B5] bg-[#F6F1E3] text-[#7A5C1B] font-semibold'
+                    : 'border-[#E6E2DA] bg-white text-[#7A5C1B] hover:bg-[#F6F1E3]/60'
+                }`}
+              >
+                <Star
+                  className={`h-3.5 w-3.5 ${isFavorite ? 'fill-[#9E7B2F] text-[#9E7B2F]' : ''}`}
+                />
+                <span className="hidden md:inline">Favori</span>
+              </button>
 
               <button
                 type="button"
                 onClick={toggleFullscreenLandscape}
-                className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1.5 text-[11px] font-semibold transition cursor-pointer ${
+                className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-[11px] font-medium transition cursor-pointer ${
                   isFullscreenQuiz
-                    ? 'border-[#E2D5B5] bg-[#F6F1E3] text-[#7A5C1B]'
-                    : 'border-[#E6E2DA] bg-white text-[#525866] hover:bg-[#F8F7F4]'
+                    ? 'border-[#E2D5B5] bg-[#F6F1E3] text-[#7A5C1B] font-semibold'
+                    : 'border-[#E6E2DA] bg-white text-[#525866] hover:bg-[#F8F7F4] hover:text-[#1A1D21]'
                 }`}
                 title={isFullscreenQuiz ? 'Tam Ekrandan Çık' : 'Tam Ekran Yatay Mod'}
               >
@@ -2071,29 +2088,14 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                 ) : (
                   <Maximize2 className="h-3.5 w-3.5" />
                 )}
-              </button>
-
-              <button
-                onClick={() => {
-                  const blanks = Math.max(0, activeQuiz.questions.length - answeredCount);
-                  const msg =
-                    blanks > 0
-                      ? `${blanks} boş sorun var. Testi bitirmek istediğine emin misin?`
-                      : 'Testi bitirip sonucu görmek istiyor musun?';
-                  if (!window.confirm(msg)) return;
-                  if (isFullscreenQuiz) exitFullscreenLandscape();
-                  setDrawTool('off');
-                  setShowDrawToolbar(false);
-                  handleFinishQuiz();
-                }}
-                className="inline-flex items-center gap-1 rounded-lg bg-[#1E3A5F] px-2.5 sm:px-3 py-1.5 text-[11px] sm:text-xs font-semibold text-white hover:bg-[#162C49] cursor-pointer"
-              >
-                <Flag className="h-3.5 w-3.5" />
-                <span>Bitir</span>
+                <span className="hidden md:inline">
+                  {isFullscreenQuiz ? 'Çık' : 'Tam Ekran'}
+                </span>
               </button>
             </div>
           </div>
-          <div className="h-1 w-full bg-[#F2EFE9]">
+
+          <div className="h-0.5 w-full bg-[#F2EFE9]">
             <div
               className="h-full bg-[#1E3A5F] transition-all duration-300"
               style={{ width: `${progressPct}%` }}
@@ -2101,60 +2103,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
           </div>
         </div>
 
-        {showPalette && (
-          <div className="rounded-2xl border border-[#E6E2DA] bg-white p-3.5">
-            <div className="mb-2 flex items-center justify-between text-[11px] font-semibold text-[#686C74] tabular-nums">
-              <span>Hızlı Soru Gezintisi ({activeQuiz.questions.length} soru)</span>
-              <button
-                type="button"
-                onClick={() => setShowPalette(false)}
-                className="text-[#1E3A5F] hover:underline cursor-pointer"
-              >
-                Kapat
-              </button>
-            </div>
-            <div className="flex flex-wrap gap-1.5 max-h-44 overflow-y-auto">
-              {activeQuiz.questions.map((q, idx) => {
-                const ans = answers[q.id];
-                const isCur = idx === currentIndex;
-                const isUns = Boolean(state.errorPool[q.id]?.reasons.includes('unsure'));
-                let pillCls = 'border-[#E6E2DA] bg-[#FCFBF8] text-[#525866] hover:bg-[#F2EFE9]';
-                if (isCur) {
-                  pillCls = 'border-[#1E3A5F] bg-[#1E3A5F] text-white';
-                } else if (ans) {
-                  if (activeQuiz.mode === 'study') {
-                    pillCls =
-                      ans === q.dogru_cevap
-                        ? 'border-emerald-300 bg-emerald-50 text-emerald-800'
-                        : 'border-rose-300 bg-rose-50 text-rose-800';
-                  } else {
-                    pillCls = 'border-[#1E3A5F]/40 bg-[#EEF2F7] text-[#1E3A5F]';
-                  }
-                } else if (isUns) {
-                  pillCls = 'border-[#E2D5B5] bg-[#F6F1E3] text-[#7A5C1B]';
-                }
-                return (
-                  <button
-                    key={q.id}
-                    type="button"
-                    onClick={() => {
-                      setCurrentIndex(idx);
-                      setShowPalette(false);
-                    }}
-                    className={`relative h-8 w-8 rounded-lg border text-xs font-semibold transition cursor-pointer tabular-nums ${pillCls}`}
-                  >
-                    {idx + 1}
-                    {isUns && !isCur && (
-                      <span className="absolute -top-1 -right-1 h-2 w-2 rounded-full bg-[#9E7B2F] border border-white" />
-                    )}
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-        )}
-
-        {/* Draw Pen Toolbar — hidden by default, opens via top-bar PenTool button or while active */}
+        {/* Draw Pen Toolbar — hidden by default, opens via top-bar PenTool button or right-click */}
         {drawToolbarOpen && (
           <QuestionDrawToolbar
             tool={drawTool}
@@ -2178,8 +2127,8 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
           />
         )}
 
-        {/* Warm Paper Question Card — Desktop right-click toggles pen on/off cleanly */}
-        <div
+        {/* Sınav Kağıdı Kartı — Desktop right-click toggles pen on/off cleanly */}
+        <article
           onContextMenu={(e) => {
             e.preventDefault();
             if (drawTool === 'off') {
@@ -2189,70 +2138,36 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
               setDrawTool('off');
             }
           }}
-          className="rounded-2xl border border-[#E6E2DA] bg-[#FCFBF8] p-5 sm:p-7 space-y-5"
+          className="rounded-2xl border border-[#E6E2DA] bg-white p-6 sm:p-8 space-y-6"
         >
-          <div className="flex flex-wrap items-center justify-between gap-2.5 border-b border-[#E6E2DA] pb-3.5">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="rounded-md bg-[#1E3A5F] px-2.5 py-0.5 text-[11px] font-semibold text-white">
-                {SUBJECT_MAP[currentQuestion.ders_id]?.shortName}
-              </span>
-              <span
-                className={`rounded-md border px-2.5 py-0.5 text-[11px] font-semibold ${
-                  DIFFICULTY_META[currentQuestion.zorluk]?.badge ?? ''
-                }`}
-              >
-                {DIFFICULTY_META[currentQuestion.zorluk]?.label}
-              </span>
-              <span className="rounded-md bg-[#F2EFE9] px-2.5 py-0.5 text-[11px] font-medium text-[#525866]">
-                {TYPE_LABELS[currentQuestion.tur] ?? currentQuestion.tur}
+          {/* Calm Editorial Meta Row (zero badge clutter) */}
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-2.5">
+              <span className="text-xs font-semibold uppercase tracking-wider text-[#7A5C1B] tabular-nums">
+                {currentIndex + 1}. Soru
               </span>
               {poolEntry && (
-                <span className="rounded-md bg-[#F6F1E3] border border-[#E2D5B5] px-2.5 py-0.5 text-[11px] font-semibold text-[#7A5C1B] tabular-nums">
-                  Havuz Serisi: {poolEntry.streak}/2
+                <span className="rounded-full bg-[#F6F1E3] border border-[#E2D5B5] px-2 py-0.5 text-[11px] font-semibold text-[#7A5C1B] tabular-nums">
+                  Havuz Serisi {poolEntry.streak}/2
                 </span>
               )}
             </div>
 
-            <div className="flex items-center gap-1.5">
+            <div className="flex items-center gap-2.5 text-xs text-[#686C74]">
+              <span>
+                {SUBJECT_MAP[currentQuestion.ders_id]?.shortName} •{' '}
+                {DIFFICULTY_META[currentQuestion.zorluk]?.label} •{' '}
+                {TYPE_LABELS[currentQuestion.tur] ?? currentQuestion.tur}
+              </span>
               <ReportQuestionButton
                 questionId={currentQuestion.id}
                 subjectId={currentQuestion.ders_id}
               />
-              <button
-                onClick={() => onToggleUnsure(currentQuestion.id)}
-                className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-[11px] font-semibold transition cursor-pointer ${
-                  isUnsure
-                    ? 'border-[#E2D5B5] bg-[#F6F1E3] text-[#7A5C1B]'
-                    : 'border-[#E6E2DA] bg-white text-[#525866] hover:border-[#E2D5B5] hover:bg-[#F6F1E3]/60 hover:text-[#7A5C1B]'
-                }`}
-              >
-                <Bookmark
-                  className={`h-3.5 w-3.5 ${isUnsure ? 'fill-[#9E7B2F] text-[#9E7B2F]' : ''}`}
-                />
-                {isUnsure ? 'Emin Değilim' : 'Tekrar Et'}
-              </button>
-              <button
-                type="button"
-                onClick={() => onToggleFavorite?.(currentQuestion.id)}
-                title={isFavorite ? 'Favorilerden çıkar' : 'Favorilere ekle'}
-                aria-label={isFavorite ? 'Favorilerden çıkar' : 'Favorilere ekle'}
-                aria-pressed={isFavorite}
-                className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-[11px] font-semibold transition cursor-pointer ${
-                  isFavorite
-                    ? 'border-[#E2D5B5] bg-[#F6F1E3] text-[#7A5C1B]'
-                    : 'border-[#E6E2DA] bg-white text-[#52555A] hover:border-[#E2D5B5] hover:bg-[#F6F1E3]/60 hover:text-[#7A5C1B]'
-                }`}
-              >
-                <Star
-                  className={`h-3.5 w-3.5 ${isFavorite ? 'fill-[#9E7B2F] text-[#9E7B2F]' : ''}`}
-                />
-                <span className="hidden sm:inline">Favori</span>
-              </button>
             </div>
           </div>
 
           {/* Drawing surface wraps ONLY stem + options, never Next/Prev buttons! */}
-          <div className="relative rounded-xl space-y-5">
+          <div className="relative rounded-xl space-y-6">
             <QuestionDrawCanvas
               tool={drawTool}
               color={drawColor}
@@ -2265,19 +2180,27 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
               }
             />
 
-            <div className="reading-prose text-base sm:text-[17px] leading-relaxed font-medium text-[#1E2430]">
+            <div className="reading-prose font-academic text-[17px] sm:text-[19px] leading-[1.68] font-medium text-[#1A1D21]">
               <RichStem text={currentQuestion.soru_metni} />
             </div>
 
-            <div className={isFullscreenQuiz ? 'grid grid-cols-1 md:grid-cols-2 gap-2.5' : 'space-y-2.5'}>
+            <div
+              role="radiogroup"
+              aria-label="Soru Seçenekleri"
+              className={
+                isFullscreenQuiz
+                  ? 'grid grid-cols-1 md:grid-cols-2 gap-2.5'
+                  : 'flex flex-col gap-2.5'
+              }
+            >
               {OPTION_KEYS.map((key) => {
                 const isSelected = selectedOpt === key;
                 const isCorrectOpt = key === currentQuestion.dogru_cevap;
                 const isPassiveAfterReveal = isRevealed && !isCorrectOpt && !isSelected;
 
                 let styleClass =
-                  'border-[#E6E2DA] bg-white hover:border-[#1E3A5F]/50 hover:bg-[#F8F7F4] text-[#1E2430]';
-                let badgeClass = 'bg-[#F8F7F4] text-[#525866] border-[#CFCAC0]';
+                  'border-[#E6E2DA] bg-white hover:border-[#D5CFC4] hover:bg-[#F8F7F4] text-[#1A1D21]';
+                let badgeClass = 'bg-[#F8F7F4] text-[#1A1D21] border-[#E6E2DA]';
 
                 if (isRevealed) {
                   if (isCorrectOpt) {
@@ -2293,21 +2216,23 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                   }
                 } else if (isSelected) {
                   styleClass =
-                    'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F] font-semibold ring-1 ring-[#1E3A5F]';
+                    'border-[#1E3A5F] bg-[#EEF2F7] text-[#1E3A5F] font-medium';
                   badgeClass = 'bg-[#1E3A5F] text-white border-[#1E3A5F]';
                 }
 
                 return (
                   <button
                     key={key}
+                    type="button"
+                    aria-checked={isSelected}
                     onClick={() => handleSelectOption(key)}
                     disabled={isRevealed}
-                    className={`flex w-full items-start gap-3 sm:gap-3.5 rounded-xl border p-3.5 sm:p-4 min-h-[54px] text-left text-sm sm:text-[15px] leading-snug transition active:scale-[0.99] ${styleClass} ${
+                    className={`flex w-full items-start gap-3.5 rounded-xl border px-4 py-3.5 min-h-[54px] text-left text-sm sm:text-[15px] leading-snug transition active:scale-[0.995] ${styleClass} ${
                       isRevealed ? 'cursor-default' : 'cursor-pointer'
                     } ${isPassiveAfterReveal ? 'opacity-55' : ''}`}
                   >
                     <span
-                      className={`mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full border text-xs font-bold ${badgeClass}`}
+                      className={`mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full border text-xs font-semibold ${badgeClass}`}
                     >
                       {key}
                     </span>
@@ -2326,7 +2251,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
 
           {isRevealed && (
             <div
-              className={`rounded-xl border border-[#E6E2DA] border-l-4 bg-[#F8F7F3] p-5 space-y-3 ${
+              className={`rounded-xl border border-[#E6E2DA] border-l-4 bg-[#F8F7F4] p-5 space-y-3 ${
                 selectedOpt === currentQuestion.dogru_cevap
                   ? 'border-l-emerald-600'
                   : 'border-l-rose-600'
@@ -2366,7 +2291,7 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
                   )}
               </div>
 
-              <p className="text-sm leading-relaxed text-[#1E2430]">
+              <p className="reading-prose text-sm leading-relaxed text-[#1A1D21]">
                 <strong className="text-[#1E3A5F]">Kaynak Çözümü: </strong>
                 {currentQuestion.aciklama}
               </p>
@@ -2389,41 +2314,146 @@ export const TestEngineView: React.FC<TestEngineViewProps> = ({
             </div>
           )}
 
-          <div className="flex items-center justify-between border-t border-[#E6E2DA] pt-4">
-            <button
-              onClick={() => setCurrentIndex((i) => Math.max(0, i - 1))}
-              disabled={currentIndex === 0}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-[#E6E2DA] bg-white px-4 py-2 text-xs font-semibold text-[#1E2430] hover:bg-[#F8F7F4] disabled:opacity-40 cursor-pointer"
-            >
-              <ArrowLeft className="h-4 w-4" />
-              Önceki Soru
-            </button>
-
-            <span className="hidden sm:inline text-[11px] text-[#686C74]">
-              Kısayollar: A–E şık seçimi • ← / → gezinme
-            </span>
-
-            {currentIndex < activeQuiz.questions.length - 1 ? (
+          {/* Alt Gezinti Düğmeleri */}
+          <div className="pt-5 border-t border-[#E6E2DA] flex flex-wrap items-center justify-between gap-3">
+            <div className="flex items-center gap-2">
               <button
-                onClick={() =>
-                  setCurrentIndex((i) => Math.min(activeQuiz.questions.length - 1, i + 1))
-                }
-                className="inline-flex items-center gap-1.5 rounded-xl bg-[#1E3A5F] px-4 py-2 text-xs font-semibold text-white hover:bg-[#162C49] cursor-pointer"
+                type="button"
+                onClick={() => setCurrentIndex((i) => Math.max(0, i - 1))}
+                disabled={currentIndex === 0}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-[#E6E2DA] bg-white px-3.5 py-2 text-xs font-medium text-[#1A1D21] hover:bg-[#F8F7F4] disabled:opacity-40 transition cursor-pointer"
               >
-                Sonraki Soru
-                <ArrowRight className="h-4 w-4" />
+                <ArrowLeft className="h-3.5 w-3.5" />
+                Önceki Soru
               </button>
-            ) : (
+
               <button
-                onClick={handleFinishQuiz}
-                className="inline-flex items-center gap-1.5 rounded-xl bg-[#9E7B2F] px-5 py-2 text-xs font-semibold text-white hover:bg-[#7A5C1B] cursor-pointer"
+                type="button"
+                onClick={() => onToggleUnsure(currentQuestion.id)}
+                className={`inline-flex items-center gap-1.5 rounded-lg border px-3.5 py-2 text-xs font-medium transition cursor-pointer ${
+                  isUnsure
+                    ? 'border-[#E2D5B5] bg-[#F6F1E3] text-[#7A5C1B] font-semibold'
+                    : 'border-[#E6E2DA] bg-white text-[#525866] hover:bg-[#F8F7F4] hover:text-[#1A1D21]'
+                }`}
               >
-                Sonuçları Gör
-                <CheckCircle2 className="h-4 w-4" />
+                <Bookmark
+                  className={`h-3.5 w-3.5 ${isUnsure ? 'fill-[#9E7B2F] text-[#9E7B2F]' : ''}`}
+                />
+                {isUnsure ? 'İşaretlendi' : 'Tekrar İçin İşaretle'}
+              </button>
+            </div>
+
+            <div className="flex items-center gap-2">
+              {currentIndex < activeQuiz.questions.length - 1 ? (
+                <button
+                  type="button"
+                  onClick={() =>
+                    setCurrentIndex((i) => Math.min(activeQuiz.questions.length - 1, i + 1))
+                  }
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-[#1E3A5F] px-4 py-2 text-xs font-semibold text-white hover:bg-[#162C49] transition cursor-pointer"
+                >
+                  Sonraki Soru
+                  <ArrowRight className="h-3.5 w-3.5" />
+                </button>
+              ) : (
+                <button
+                  type="button"
+                  onClick={handleFinishQuiz}
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-[#9E7B2F] px-4 py-2 text-xs font-semibold text-white hover:bg-[#7A5C1B] transition cursor-pointer"
+                >
+                  Sonuçları Gör
+                  <CheckCircle2 className="h-3.5 w-3.5" />
+                </button>
+              )}
+
+              <button
+                type="button"
+                onClick={() => {
+                  const blanks = Math.max(0, activeQuiz.questions.length - answeredCount);
+                  const msg =
+                    blanks > 0
+                      ? `${blanks} boş sorun var. Testi bitirmek istediğine emin misin?`
+                      : 'Testi bitirip sonucu görmek istiyor musun?';
+                  if (!window.confirm(msg)) return;
+                  if (isFullscreenQuiz) exitFullscreenLandscape();
+                  setDrawTool('off');
+                  setShowDrawToolbar(false);
+                  handleFinishQuiz();
+                }}
+                className="inline-flex items-center gap-1.5 rounded-lg border border-[#E6E2DA] bg-[#F2EFE9] px-3.5 py-2 text-xs font-semibold text-[#1A1D21] hover:bg-[#E6E2DA] transition cursor-pointer"
+              >
+                <Flag className="h-3.5 w-3.5" />
+                Testi Bitir
+              </button>
+            </div>
+          </div>
+        </article>
+
+        {/* Alt Yatay 1–N Soru Numara Şeridi (Seçenek A) */}
+        <nav
+          aria-label="Soru Gezintisi"
+          className="rounded-2xl border border-[#E6E2DA] bg-white px-4 sm:px-5 py-3 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3"
+        >
+          <div className="flex items-center justify-between sm:justify-start gap-3 shrink-0">
+            <span className="text-xs font-medium text-[#686C74] tabular-nums">
+              {answeredCount} / {activeQuiz.questions.length} Yanıtlandı
+            </span>
+            {activeQuiz.questions.length > 20 && (
+              <button
+                type="button"
+                onClick={() => setShowPalette((v) => !v)}
+                className="text-[11px] font-semibold text-[#1E3A5F] hover:underline cursor-pointer"
+              >
+                {showPalette ? 'Tek Satır' : 'Tümünü Gör'}
               </button>
             )}
           </div>
-        </div>
+
+          <div
+            className={
+              showPalette
+                ? 'flex flex-wrap items-center gap-1.5 max-h-40 overflow-y-auto'
+                : 'flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5'
+            }
+          >
+            {activeQuiz.questions.map((q, idx) => {
+              const ans = answers[q.id];
+              const isCur = idx === currentIndex;
+              const isUns = Boolean(state.errorPool[q.id]?.reasons.includes('unsure'));
+              let pillCls =
+                'border-[#E6E2DA] bg-[#F8F7F4] text-[#525866] hover:border-[#D5CFC4]';
+              if (isCur) {
+                pillCls = 'border-[#1E3A5F] bg-[#1E3A5F] text-white font-bold';
+              } else if (isUns && !ans) {
+                pillCls = 'border-[#9E7B2F] bg-[#F6F1E3] text-[#7A5C1B] font-semibold';
+              } else if (ans) {
+                if (activeQuiz.mode === 'study') {
+                  pillCls =
+                    ans === q.dogru_cevap
+                      ? 'border-emerald-300 bg-emerald-50 text-emerald-800 font-semibold'
+                      : 'border-rose-300 bg-rose-50 text-rose-800 font-semibold';
+                } else {
+                  pillCls = 'border-[#E6E2DA] bg-[#EEF2F7] text-[#1E3A5F] font-semibold';
+                }
+              }
+              return (
+                <button
+                  key={q.id}
+                  type="button"
+                  aria-current={isCur ? 'step' : undefined}
+                  onClick={() => setCurrentIndex(idx)}
+                  className={`relative h-7 w-7 shrink-0 rounded-full border text-[11px] flex items-center justify-center transition cursor-pointer tabular-nums ${pillCls}`}
+                  title={`Soru ${idx + 1}${isUns ? ' (İşaretli)' : ''}`}
+                >
+                  {idx + 1}
+                  {isUns && !isCur && ans && (
+                    <span className="absolute -top-0.5 -right-0.5 h-2 w-2 rounded-full bg-[#9E7B2F] border border-white" />
+                  )}
+                </button>
+              );
+            })}
+          </div>
+        </nav>
       </div>
     </div>
   );
